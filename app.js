@@ -1,0 +1,353 @@
+{
+const CFG=window.NEURO_CONFIG||{};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function hoje(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function addDias(iso,n){const [y,m,d]=iso.split('-').map(Number);const x=new Date(y,m-1,d+n);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')}
+function fmtData(iso){if(!iso)return '—';const [,m,d]=iso.slice(0,10).split('-');return d+'/'+m}
+function md(t){
+ const L=esc(t||'').split('\n');let h='',inl=false;
+ const il=s=>s.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
+ for(const l of L){
+  if(/^\s*[-•]\s+/.test(l)){if(!inl){h+='<ul>';inl=true}h+='<li>'+il(l.replace(/^\s*[-•]\s+/,''))+'</li>';continue}
+  if(inl){h+='</ul>';inl=false}
+  if(/^#{1,6}\s/.test(l))h+='<h4>'+il(l.replace(/^#+\s/,''))+'</h4>';
+  else if(/^&gt;\s?/.test(l))h+='<div class="box">'+il(l.replace(/^&gt;\s?/,''))+'</div>';
+  else if(l.trim())h+='<p>'+il(l)+'</p>';
+ }
+ if(inl)h+='</ul>';return h;
+}
+function svgSeguro(src){
+ try{const doc=new DOMParser().parseFromString(src,'image/svg+xml');const s=doc.documentElement;if(!s||s.nodeName!=='svg')return '';
+  s.querySelectorAll('script,foreignObject,iframe,a,image,use,style').forEach(n=>n.remove());
+  [s,...s.querySelectorAll('*')].forEach(n=>{for(const a of [...n.attributes]){if(/^on/i.test(a.name)||/href/i.test(a.name)||/javascript:/i.test(a.value))n.removeAttribute(a.name)}});
+  s.removeAttribute('width');s.removeAttribute('height');s.setAttribute('style','width:100%;height:auto;max-height:420px');
+  return new XMLSerializer().serializeToString(s)}catch(e){return ''}
+}
+function urlSegura(u){try{const x=new URL(u);return x.protocol==='https:'?x.href:''}catch(e){return ''}}
+function imgSrc(im){return im&&im.src&&/^img\/[\w.-]+$/.test(im.src)?im.src:''}
+function pct(a,e){return a+e?Math.round(100*a/(a+e)):null}
+function aviso(m){let el=$('#aviso');if(!el){el=document.createElement('div');el.id='aviso';el.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--bad);color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;z-index:30;max-width:90vw';document.body.appendChild(el)}el.textContent=m;el.hidden=false;clearTimeout(el._t);el._t=setTimeout(()=>el.hidden=true,6000)}
+
+// ---------- dados ----------
+let AREAS=[],AREA={},CAPI={}; // CAPI['neuro.8'] = {n,titulo,...,area,parte}
+const caps={}; // cache de capítulos carregados
+let sb=null,usuario=null,uid=null,dono=false,loaded=false,offline=false,authPronto=false,authFalhou=false,dadosOk=false;
+let meu={},perfil=null,alunos={},alunoAberto=null;
+let rota=lerRota();
+let pratica=null; // {chave, tipo:'q'|'f', fila, pos, resp, certas}
+let rev=null;
+const ckey=(a,n)=>a+'.'+n;
+const partesId=id=>{const p=String(id).split('.');return {area:p[0],n:+p[1]}};
+function lerRota(){const h=decodeURIComponent(location.hash.slice(1)).split('/');const v=h[0]||'areas';
+ if(v==='area'&&h[1])return {v,area:h[1]};
+ if(v==='cap'&&h[1]&&h[2])return {v,area:h[1],n:+h[2],aba:h[3]||'resumo'};
+ return {v:['areas','revisao','desempenho','painel'].includes(v)?v:'areas'}}
+function hashDe(r){return r.v==='area'?'area/'+r.area:r.v==='cap'?`cap/${r.area}/${r.n}/${r.aba||'resumo'}`:r.v}
+async function getJSON(p){const r=await fetch(p,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);return r.json()}
+async function carregaCap(a,n){const k=ckey(a,n);if(caps[k])return caps[k];const c=await getJSON(`data/caps/${a}-${n}.json`);caps[k]=c;return c}
+function concluidos(){return (perfil&&perfil.capitulos)||{}}
+function itemPorId(id){const {area,n}=partesId(id);const c=caps[ckey(area,n)];if(!c)return null;return c.questoes.find(q=>q.id===id)||c.flash.find(q=>q.id===id)||null}
+
+// ---------- estatísticas ----------
+function resumoDe(resp){
+ const areas={},capsR={};let a=0,e=0,n=0;const dias={};
+ for(const [qid,r] of Object.entries(resp)){
+  const {area,n:cn}=partesId(qid);
+  const x=areas[area]||(areas[area]={n:0,a:0,e:0});x.n++;x.a+=r.acertos||0;x.e+=r.erros||0;
+  const y=capsR[ckey(area,cn)]||(capsR[ckey(area,cn)]={n:0,a:0,e:0});y.n++;y.a+=r.acertos||0;y.e+=r.erros||0;
+  a+=r.acertos||0;e+=r.erros||0;n++;
+  for(const [d,c] of Object.entries(r.hist||{}))dias[d]=(dias[d]||0)+c;
+ }
+ return {n,a,e,areas,caps:capsR,dias};
+}
+function devidas(){const h=hoje();return Object.entries(meu).filter(([,r])=>r.proxima&&r.proxima<=h).map(([id])=>id)}
+function capsDaArea(a){return (AREA[a]?AREA[a].partes:[]).flatMap(p=>p.caps)}
+
+// ---------- gravar ----------
+let fila=Promise.resolve();
+function salvar(qid,acertou,extra){
+ const h=hoje();const {area,n:cn}=partesId(qid);const ci=CAPI[ckey(area,cn)];
+ const s=meu[qid]||{int:0,ef:2.5,acertos:0,erros:0,hist:{}};const n={...s,hist:{...(s.hist||{})}};
+ if(acertou){n.acertos++;n.int=s.int<1?3:s.int<3?7:Math.round(s.int*s.ef);n.ef=Math.min(3,s.ef+.1)}
+ else{n.erros++;n.int=1;n.ef=Math.max(1.3,s.ef-.2)}
+ n.area=area;n.tema=ci?`Cap. ${cn} · ${ci.titulo}`:'';n.proxima=addDias(h,n.int);n.ultima=h;n.ult={data:h,ok:acertou,...extra};
+ n.hist[h]=(n.hist[h]||0)+1;const ks=Object.keys(n.hist).sort();while(ks.length>60)delete n.hist[ks.shift()];
+ meu[qid]=n;atualizaBadge();
+ if(!(sb&&uid))return;
+ const row={user_id:uid,qid,area:n.area,tema:n.tema,acertos:n.acertos,erros:n.erros,intervalo:n.int,ef:n.ef,proxima:n.proxima,ultima:n.ultima,ult:n.ult,hist:n.hist,atualizado:new Date().toISOString()};
+ fila=fila.then(async()=>{try{const {error}=await sb.from('rev_respostas').upsert(row);if(error)throw error;await gravarPerfil()}catch(e){aviso('Não consegui salvar a resposta. Verifique a conexão.')}});
+}
+async function gravarPerfil(){
+ if(!(sb&&uid&&perfil&&perfil.nome))return;
+ perfil={...perfil,atualizado:new Date().toISOString()};
+ const {error}=await sb.from('rev_perfis').upsert({user_id:uid,email:usuario.email||'',nome:perfil.nome,inicio:perfil.inicio||hoje(),capitulos:perfil.capitulos||{},atualizado:perfil.atualizado});
+ if(error)throw error;
+}
+function marcarCap(k,v){
+ if(!perfil)perfil={nome:'',capitulos:{}};
+ const c={...(perfil.capitulos||{})};if(v)c[k]=hoje();else delete c[k];perfil={...perfil,capitulos:c};
+ fila=fila.then(async()=>{try{await gravarPerfil()}catch(e){aviso('Não consegui salvar o capítulo.')}});render();
+}
+function rowParaSRS(r){return {area:r.area,tema:r.tema,acertos:r.acertos||0,erros:r.erros||0,int:r.intervalo||0,ef:r.ef||2.5,proxima:r.proxima,ultima:r.ultima,ult:r.ult,hist:r.hist||{}}}
+async function tudo(q){const out=[];for(let p=0;p<100;p++){const {data,error}=await q().range(p*1000,p*1000+999);if(error)throw error;out.push(...data);if(data.length<1000)break}return out}
+async function pull(){
+ try{
+  const rs=await tudo(()=>sb.from('rev_respostas').select('*').eq('user_id',uid));
+  meu={};for(const r of rs)meu[r.qid]=rowParaSRS(r);
+  const {data:p}=await sb.from('rev_perfis').select('*').eq('user_id',uid).maybeSingle();perfil=p||null;
+  const {data:adm}=await sb.rpc('rev_is_admin');dono=!!adm;
+  loaded=true;offline=false;render();if(dono)carregaPainel();
+ }catch(e){loaded=true;offline=true;render()}
+}
+async function carregaPainel(){
+ try{
+  const ps=await tudo(()=>sb.from('rev_perfis').select('*'));
+  const rs=await tudo(()=>sb.from('rev_respostas').select('qid,user_id,area,tema,acertos,erros,hist,atualizado'));
+  const porU={};for(const r of rs)(porU[r.user_id]||(porU[r.user_id]={}))[r.qid]=rowParaSRS(r);
+  alunos={};
+  for(const p of ps){const m=porU[p.user_id]||{};const r=resumoDe(m);
+   alunos[p.user_id]={nome:p.nome,email:p.email,inicio:p.inicio,atualizado:p.atualizado,capitulos:p.capitulos||{},resp:m,...r}}
+  render();
+ }catch(e){aviso('Não consegui carregar o painel dos residentes.')}
+}
+
+// ---------- itens (questão, caso, flashcard) ----------
+function imagemHTML(q){
+ const src=imgSrc(q.img);if(!src)return '';const f=urlSegura(q.img.fonte||'');
+ return `<div class="img"><img src="${esc(src)}" alt="${esc(q.img.alt||'Imagem do caso')}" data-zoom="1" id="qimg"></div>
+ <div class="tools"><span>Brilho</span><input type="range" min="50" max="180" value="100" data-f="b" aria-label="Brilho"><span>Contraste</span><input type="range" min="50" max="220" value="100" data-f="c" aria-label="Contraste"><button class="btn" data-inv="1">Inverter</button><button class="btn" data-zoom="1">Ampliar</button></div>
+ <div class="cred">${esc(q.img.credito||'')}${q.img.licenca?' · '+esc(q.img.licenca):''}${f?` · <a href="${esc(f)}" target="_blank" rel="noopener">fonte</a>`:''}</div>`;
+}
+function itemHTML(q,r){
+ const tag={mc:'Múltipla escolha',caso:'Caso clínico',flash:'Flashcard'}[q.tipo]||'Questão';
+ let h=`<div class="qtag">${tag}${q.tema?' · '+esc(q.tema):''}${q.modalidade?' · '+esc(q.modalidade):''}</div>`+imagemHTML(q);
+ h+=`<div style="margin:10px 0 4px;font-weight:500">${md(q.enunciado)}</div>`;
+ if(q.tipo==='mc'||!q.tipo){
+  const ri=r&&typeof r.i==='number'?r.i:null;
+  (q.opcoes||[]).forEach((o,i)=>{let c='opt';if(ri!==null){if(i===q.correta)c+=' ok';else if(i===ri)c+=' bad'}
+   h+=`<button class="${c}" data-q="${esc(q.id)}" data-i="${i}" ${ri!==null?'disabled':''}>${String.fromCharCode(65+i)}) ${esc(o)}</button>`});
+  if(ri!==null)h+=`<div class="exp"><b>${ri===q.correta?'✓ Correto.':'✗ Errado.'}</b> ${md(q.explicacao)}${q.novidade?`<div class="nov"><b>🆕 Atualização da literatura</b>${md(q.novidade)}</div>`:''}${q.ref?`<p class="mut">📖 ${esc(q.ref)}</p>`:''}</div>`;
+ }else{
+  if(!r||!r.rev)h+=`<div class="row" style="justify-content:center;margin-top:10px"><button class="btn p" data-rev="${esc(q.id)}">Mostrar resposta</button></div>`;
+  else{
+   h+=`<div class="exp">${md(q.resposta||q.explicacao)}</div>`;
+   if(r.g===undefined)h+=`<div class="row" style="margin-top:10px;justify-content:center"><span class="mut">Como foi?</span><button class="btn bad" data-grade="0" data-q="${esc(q.id)}">Errei</button><button class="btn ok" data-grade="1" data-q="${esc(q.id)}">Acertei</button></div>`;
+   else h+=`<p class="mut" style="margin-top:8px">${r.g?'✓ Acerto: volta em alguns dias.':'✗ Erro: volta amanhã na Revisão.'}</p>`;
+  }
+ }
+ return h;
+}
+function alvoAtual(){return rota.v==='revisao'?rev:pratica}
+
+// ---------- views ----------
+function telaNome(){
+ return `<div class="card"><div class="kicker">Bem-vindo</div><h2>Como você quer aparecer para o preceptor?</h2><p class="mut">Seu nome aparece só no painel do preceptor, com os capítulos concluídos e o acerto por área.</p>
+ <form id="fNome" class="row"><input type="text" id="nome" placeholder="Nome e ano de residência (ex.: Ana R2)" maxlength="60" autocomplete="name"><button class="btn p" type="submit">Começar</button></form></div>`;
+}
+function vAreas(){
+ let h='';
+ if(loaded&&uid&&!offline&&!(perfil&&perfil.nome))h+=telaNome();
+ const cc=concluidos();
+ h+=`<div class="card"><div class="kicker">Escolha a área</div><h2>Um livro-base por área, capítulo por capítulo</h2><p class="mut">Cada capítulo tem visão geral, novidades da literatura, questões no estilo da prova de título com imagens, flashcards e casos para ver.</p><div class="areas" style="margin-top:12px">`;
+ for(const a of AREAS){const cs=capsDaArea(a.id);const feitos=cs.filter(c=>cc[ckey(a.id,c.n)]).length;const prontos=cs.filter(c=>c.nq||c.nf).length;
+  const s=resumoDe(Object.fromEntries(Object.entries(meu).filter(([id])=>id.startsWith(a.id+'.'))));const p=pct(s.a,s.e);
+  h+=`<button class="area" data-area="${a.id}"><b>${esc(a.nome)}</b><span class="bk">📖 ${esc(a.livro)}${a.edicao?', '+esc(a.edicao):''}</span><span class="mut">${feitos} de ${cs.length} capítulos concluídos · ${prontos} com conteúdo${p!==null?' · '+p+'% de acerto':''}</span><span class="meter"><i style="width:${cs.length?100*feitos/cs.length:0}%"></i></span></button>`}
+ h+=`</div>${dadosOk?'':`<p class="mut">${offline?'Não consegui carregar o conteúdo. Verifique a conexão.':'Carregando…'}</p>`}</div>`;
+ return h;
+}
+function vArea(){
+ const a=AREA[rota.area];if(!a)return vAreas();
+ const cc=concluidos();const cs=capsDaArea(a.id);const feitos=cs.filter(c=>cc[ckey(a.id,c.n)]).length;
+ const s=resumoDe(Object.fromEntries(Object.entries(meu).filter(([id])=>id.startsWith(a.id+'.'))));
+ let h=`<div class="row" style="margin-bottom:10px"><button class="btn" data-v="areas">← Áreas</button></div>`;
+ h+=`<div class="card"><div class="kicker">Cronograma · ${esc(a.nome)}</div><h2>${esc(a.livro)}</h2><p class="mut">${a.edicao?esc(a.edicao)+' · ':''}${cs.length} capítulos · ${feitos} concluídos · ${s.n} itens respondidos</p><div class="prog"><i style="width:${cs.length?100*feitos/cs.length:0}%"></i></div>${a.nota?`<p class="mut">${esc(a.nota)}</p>`:''}<p class="mut">Abra qualquer capítulo, na ordem que quiser. Ao terminar, marque como concluído.</p>`;
+ for(const p of a.partes){
+  h+=`<div class="parte">${/^\d+$|^[IVX]+$/.test(p.id)?'Parte '+esc(p.id)+' · ':''}${esc(p.nome)}</div>`;
+  for(const c of p.caps){const k=ckey(a.id,c.n);const tem=c.nq||c.nf;const r=s.caps[k];
+   const info=tem?[c.resumo?'resumo':'',c.nq?c.nq+' questões':'',c.ni?c.ni+' com imagem':'',c.nf?c.nf+' flashcards':''].filter(Boolean).join(' · '):'em preparação';
+   const datas=c.de?` · sugerido ${fmtData(c.de)}${c.ate&&c.ate!==c.de?'–'+fmtData(c.ate):''}`:'';
+   h+=`<button class="caprow${cc[k]?' done':''}${tem?'':' vazio'}" ${tem?`data-cap="${a.id}/${c.n}"`:'disabled'}>${cc[k]?'<span class="ok-dot">✓</span>':'<span class="no-dot"></span>'}<span class="num">${c.n>200?'+':c.n}</span><span class="t">${esc(c.titulo)}<small>${esc(info)}${datas}</small></span><span class="st">${r?`${r.n} feitas · ${pct(r.a,r.e)}%`:''}</span></button>`}
+ }
+ return h+'</div>';
+}
+function vCap(){
+ const k=ckey(rota.area,rota.n);const ci=CAPI[k];const a=AREA[rota.area];
+ if(!ci||!a)return vAreas();
+ const c=caps[k];
+ let h=`<div class="row" style="margin-bottom:10px"><button class="btn" data-area="${a.id}">← ${esc(a.nome)}: cronograma</button></div>`;
+ const feito=concluidos()[k];
+ const resp=c?c.questoes.filter(q=>meu[q.id]).length:0,respF=c?c.flash.filter(q=>meu[q.id]).length:0;
+ h+=`<div class="card"><div class="kicker">${esc(a.livro)} · capítulo ${ci.n>200?'complementar':ci.n}</div><h2>${esc(ci.titulo)}</h2>`;
+ if(c)h+=`<p class="mut">${resp} de ${c.questoes.length} questões · ${respF} de ${c.flash.length} flashcards${ci.pagina?' · a partir da p. '+ci.pagina:''}</p><div class="prog"><i style="width:${(c.questoes.length+c.flash.length)?100*(resp+respF)/(c.questoes.length+c.flash.length):0}%"></i></div>`;
+ h+=`<div class="row" style="margin-top:8px"><button class="btn ${feito?'ok':'p'}" data-concluir="${k}">${feito?'✓ Concluído em '+fmtData(feito)+' (desfazer)':'Marcar capítulo como concluído'}</button></div></div>`;
+ if(!c)return h+`<div class="card"><p class="mut">Carregando capítulo…</p></div>`;
+ const abas=[['resumo','Visão geral',c.secoes.length],['novidades','Novidades',!!c.novidades],['questoes','Questões',c.questoes.length],['flash','Flashcards',c.flash.length],['casos','Casos e esquemas',c.links.length+c.figuras.length],['refs','Referências',!!c.referencias]].filter(x=>x[2]);
+ if(!abas.some(x=>x[0]===rota.aba))rota.aba=abas[0]?abas[0][0]:'resumo';
+ h+=`<div class="tabs">${abas.map(([id,nome,n])=>`<button class="${rota.aba===id?'on':''}" data-aba="${id}">${nome}${typeof n==='number'&&id!=='resumo'?' ('+n+')':''}</button>`).join('')}</div>`;
+ if(rota.aba==='resumo'){
+  if(c.roteiro&&c.roteiro.length>1)h+=`<div class="card"><div class="kicker">Roteiro do capítulo</div>${c.roteiro.map((r,i)=>`<div class="mut" style="margin:4px 0">${i+1}. ${esc(r.titulo)}${r.paginas?' <span class="pill">'+esc(r.paginas)+'</span>':''}</div>`).join('')}</div>`;
+  h+=c.secoes.map(s=>`<div class="card resumo"><div class="kicker">${esc(s.titulo)}</div>${md(s.md)}</div>`).join('');
+ }else if(rota.aba==='novidades')h+=`<div class="card resumo"><div class="kicker">🆕 Novidades da literatura</div>${md(c.novidades)}</div>`;
+ else if(rota.aba==='refs')h+=`<div class="card resumo"><div class="kicker">Referências</div>${md(c.referencias)}</div>`;
+ else if(rota.aba==='casos'){
+  if(c.links.length)h+=`<div class="card"><div class="kicker">Casos reais para ver</div>${c.links.map(l=>{const u=urlSegura(l.url);return u?`<a class="lk" href="${esc(u)}" target="_blank" rel="noopener">🖼 ${esc(l.titulo)}<span class="mut">${l.nota?esc(l.nota)+', ':''}${esc(new URL(u).hostname.replace('www.',''))}</span></a>`:''}).join('')}</div>`;
+  if(c.figuras.length)h+=`<div class="card"><div class="kicker">Esquemas</div>${c.figuras.map(f=>`<figure style="margin:14px 0">${f.titulo?`<div style="font-weight:600;margin-bottom:6px">${esc(f.titulo)}</div>`:''}<div class="fig">${svgSeguro(f.svg||'')}</div>${f.legenda?`<figcaption class="mut" style="margin-top:6px">${md(f.legenda)}</figcaption>`:''}</figure>`).join('')}</div>`;
+ }else h+=vPratica(k,rota.aba==='flash'?'f':'q',c);
+ return h;
+}
+function montaPratica(k,tipo,c,soImg){
+ let lst=tipo==='f'?c.flash:c.questoes;if(soImg)lst=lst.filter(q=>imgSrc(q.img));
+ const novas=lst.filter(q=>!meu[q.id]).map(q=>q.id);
+ const erradas=lst.filter(q=>meu[q.id]&&meu[q.id].erros>meu[q.id].acertos).map(q=>q.id);
+ return {chave:k,tipo,soImg:!!soImg,fila:novas.concat(erradas),pos:0,resp:{},certas:0,total:lst.length};
+}
+function vPratica(k,tipo,c){
+ if(!pratica||pratica.chave!==k||pratica.tipo!==tipo)pratica=montaPratica(k,tipo,c,false);
+ const p=pratica;const nome=tipo==='f'?'flashcards':'questões';
+ const temImg=tipo==='q'&&c.questoes.some(q=>imgSrc(q.img));
+ let h=`<div class="row" style="justify-content:space-between;margin-bottom:10px"><span class="mut">${p.fila.length?`${Math.min(p.pos+1,p.fila.length)} de ${p.fila.length} · ${p.certas} certas`:''}</span>${temImg?`<label class="mut row"><input type="checkbox" class="chk" data-soimg="1" ${p.soImg?'checked':''}> só com imagem</label>`:''}</div>`;
+ if(!p.fila.length)return h+`<div class="card"><h2>Tudo feito por aqui</h2><p class="mut">Você já respondeu todos os ${nome} deste capítulo${p.soImg?' com imagem':''} sem pendências. Eles voltam na aba Revisão, em intervalos crescentes.</p><button class="btn" data-refazer="1">Refazer todos</button></div>`;
+ if(p.pos>=p.fila.length)return h+`<div class="card"><h2>${p.certas} de ${p.fila.length} certas</h2><p class="mut">As erradas voltam amanhã na Revisão; as certas, em alguns dias.</p><div class="row"><button class="btn p" data-refazer="0">Continuar</button>${concluidos()[k]?'':`<button class="btn" data-concluir="${k}">Marcar capítulo como concluído</button>`}</div></div>`;
+ const q=itemPorId(p.fila[p.pos]);const r=p.resp[q.id]||null;
+ h+=`<div class="card${q.tipo==='flash'?' flash':''}">${itemHTML(q,r)}`;
+ if(r&&(r.i!==undefined||r.g!==undefined))h+=`<div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn p" data-prox="1">${p.pos+1<p.fila.length?'Próxima →':'Ver resultado'}</button></div>`;
+ return h+'</div>';
+}
+function vRevisao(){
+ if(!rev){const d=devidas().sort(()=>Math.random()-.5).slice(0,30);rev={fila:d,pos:0,resp:{},certas:0,pronto:false};
+  Promise.all([...new Set(d.map(id=>{const p=partesId(id);return p.area+'|'+p.n}))].map(x=>{const [a,n]=x.split('|');return carregaCap(a,+n).catch(()=>null)})).then(()=>{rev.fila=rev.fila.filter(id=>itemPorId(id));rev.pronto=true;render()})}
+ if(!rev.pronto)return `<div class="card"><p class="mut">Carregando a revisão…</p></div>`;
+ if(!rev.fila.length)return `<div class="card"><h2>Nada para revisar hoje</h2><p class="mut">O que você responde nos capítulos volta aqui em intervalos crescentes; o que você erra volta no dia seguinte.</p></div>`;
+ if(rev.pos>=rev.fila.length)return `<div class="card"><h2>Revisão concluída</h2><p class="mut">${rev.certas} de ${rev.fila.length} certas.</p><button class="btn p" data-novarev="1">Atualizar</button></div>`;
+ const q=itemPorId(rev.fila[rev.pos]);const r=rev.resp[q.id]||null;const {area,n}=partesId(q.id);const ci=CAPI[ckey(area,n)];
+ let h=`<div class="row" style="justify-content:space-between;margin-bottom:10px"><span class="kicker">Revisão espaçada · ${esc(AREA[area]?AREA[area].nome:area)}${ci?', cap. '+(n>200?'compl.':n):''}</span><span class="mut">${rev.pos+1} de ${rev.fila.length}</span></div><div class="card${q.tipo==='flash'?' flash':''}">${itemHTML(q,r)}`;
+ if(r&&(r.i!==undefined||r.g!==undefined))h+=`<div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn p" data-prox="1">Próxima →</button></div>`;
+ return h+'</div>';
+}
+function barrasAreas(areas,capsFeitos){
+ return AREAS.map(a=>{const x=areas[a.id];const cs=capsDaArea(a.id).length;const f=capsFeitos?Object.keys(capsFeitos).filter(k=>k.startsWith(a.id+'.')).length:0;
+  const p=x?pct(x.a,x.e):null;
+  return `<div class="bar"><span class="n">${esc(a.nome)}</span><span class="b"><i class="${p===null?'':p<50?'lo':p<70?'md':''}" style="width:${p||0}%"></i></span><span class="v">${p===null?'—':p+'%'} · ${x?x.n:0} itens · ${f}/${cs} caps</span></div>`}).join('');
+}
+function miniDias(dias){const out=[];const h=hoje();let mx=1;for(let i=13;i>=0;i--){const d=addDias(h,-i);out.push([d,dias[d]||0]);mx=Math.max(mx,dias[d]||0)}
+ return `<div class="mini" title="Respostas nos últimos 14 dias">${out.map(([d,v])=>`<i style="height:${v?Math.max(8,100*v/mx):2}%" title="${fmtData(d)}: ${v}"></i>`).join('')}</div>`}
+function capsFracos(rc){
+ return Object.entries(rc).filter(([,t])=>t.e>0).sort((a,b)=>pct(a[1].a,a[1].e)-pct(b[1].a,b[1].e)).slice(0,8)
+  .map(([k,t])=>{const ci=CAPI[k];const a=AREA[k.split('.')[0]];return `<div class="bar"><span style="flex:1">${esc(a?a.nome:'')} · ${ci?esc(ci.titulo):k}</span><span class="v">${pct(t.a,t.e)}% · ${t.a+t.e} resp.</span></div>`}).join('');
+}
+function vDesempenho(){
+ const r=resumoDe(meu);const p=pct(r.a,r.e);const cc=concluidos();
+ let h=`<div class="stat"><div><b>${Object.keys(cc).length}</b><span>capítulos concluídos</span></div><div><b>${p===null?'—':p+'%'}</b><span>acerto (${r.n} itens)</span></div><div><b>${devidas().length}</b><span>para revisar hoje</span></div></div>`;
+ h+=`<div class="card"><div class="kicker">Por área</div>${barrasAreas(r.areas,cc)}</div>`;
+ const fr=capsFracos(r.caps);
+ h+=`<div class="card"><div class="kicker">Capítulos para reforçar</div>${fr||'<p class="mut">Aparece depois das primeiras respostas erradas.</p>'}</div>`;
+ h+=`<div class="card"><div class="kicker">Ritmo · últimos 14 dias</div>${miniDias(r.dias)}</div>`;
+ return h;
+}
+function vPainel(){
+ if(!dono)return `<div class="card"><p class="mut">Só o preceptor vê este painel.</p></div>`;
+ const lista=Object.entries(alunos).filter(([id])=>id!==uid).map(([id,a])=>({id,...a}));
+ const h7=addDias(hoje(),-6);const semana=a=>Object.entries(a.dias||{}).filter(([d])=>d>=h7).reduce((s,[,v])=>s+v,0);
+ const ta=lista.reduce((s,x)=>s+(x.a||0),0),te=lista.reduce((s,x)=>s+(x.e||0),0);
+ let h=`<div class="stat"><div><b>${lista.length}</b><span>residentes</span></div><div><b>${ta+te}</b><span>respostas no total</span></div><div><b>${pct(ta,te)===null?'—':pct(ta,te)+'%'}</b><span>acerto médio</span></div></div>`;
+ if(!lista.length)return h+`<div class="card"><h2>Nenhum residente ainda</h2><p class="mut">Mande o link desta página para os residentes. Eles entram com o e-mail e aparecem aqui assim que digitarem o nome.</p></div>`;
+ lista.sort((x,y)=>(y.atualizado||'').localeCompare(x.atualizado||''));
+ h+=`<div class="card"><div class="kicker">Residentes · toque num nome para ver o detalhe</div><div class="scroll"><table><thead><tr><th>Residente</th><th>Itens</th><th>Acerto</th><th class="hide-sm">7 dias</th>${AREAS.map(a=>`<th class="hide-sm">${esc(a.nome)}<br><span style="font-weight:400">caps · acerto</span></th>`).join('')}<th>Último acesso</th></tr></thead><tbody>`;
+ for(const a of lista){const p=pct(a.a||0,a.e||0);
+  h+=`<tr class="al" data-aluno="${esc(a.id)}"><td><b>${esc(a.nome||'Sem nome')}</b><div class="mut" style="font-size:12px">${esc(a.email||'')}</div></td><td class="num">${a.n||0}</td><td class="num">${p===null?'—':p+'%'}</td><td class="num hide-sm">${semana(a)}</td>${AREAS.map(ar=>{const x=(a.areas||{})[ar.id];const f=Object.keys(a.capitulos||{}).filter(k=>k.startsWith(ar.id+'.')).length;const pp=x?pct(x.a,x.e):null;return `<td class="num hide-sm">${f}/${capsDaArea(ar.id).length}${pp!==null?` <span class="mut">· ${pp}%</span>`:''}</td>`}).join('')}<td class="num">${fmtData(a.atualizado)}</td></tr>`;
+  if(alunoAberto===a.id)h+=`<tr><td colspan="${5+AREAS.length}">${detalheAluno(a)}</td></tr>`;
+ }
+ return h+`</tbody></table></div></div>`;
+}
+function detalheAluno(a){
+ const ult=Object.entries(a.capitulos||{}).sort((x,y)=>y[1].localeCompare(x[1])).slice(0,8);
+ let h=`<div style="padding:6px 0"><div class="kicker">Por área</div>${barrasAreas(a.areas||{},a.capitulos)}<div class="kicker" style="margin-top:10px">Ritmo · 14 dias</div>${miniDias(a.dias||{})}`;
+ h+=`<div class="kicker" style="margin-top:10px">Últimos capítulos concluídos</div>${ult.length?ult.map(([k,d])=>{const ci=CAPI[k];const ar=AREA[k.split('.')[0]];return `<div class="mut">${fmtData(d)} · ${esc(ar?ar.nome:'')}: ${ci?esc(ci.titulo):k}</div>`}).join(''):'<p class="mut">Nenhum ainda.</p>'}`;
+ const fr=capsFracos(a.caps||{});
+ h+=`<div class="kicker" style="margin-top:10px">Capítulos com mais erros</div>${fr||'<p class="mut">Nenhum erro ainda.</p>'}`;
+ return h+`<p class="mut">Desde ${fmtData(a.inicio)}</p></div>`;
+}
+function atualizaBadge(){const n=devidas().length,b=$('#due');if(!b)return;b.hidden=!n;b.textContent=n}
+function render(){
+ if(!usuario){$('#nav').hidden=true;$('#main').innerHTML=vPortao();const fl=$('#flogin');if(fl)fl.onsubmit=entrar;return}
+ $('#nav').hidden=false;
+ if(rota.v==='painel'&&!dono)rota={v:'areas'};
+ const nv=rota.v==='area'||rota.v==='cap'?'areas':rota.v;
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===nv));
+ $('#navPainel').hidden=!dono;
+ $('#sub').innerHTML=(perfil&&perfil.nome?`${esc(perfil.nome)} · ${Object.keys(concluidos()).length} capítulos concluídos`:esc(usuario.email||''))+` · <button class="lnk" data-logout="1">Sair</button>`;
+ if(rota.v==='cap'&&!caps[ckey(rota.area,rota.n)]&&CAPI[ckey(rota.area,rota.n)])carregaCap(rota.area,rota.n).then(render).catch(()=>aviso('Não consegui abrir o capítulo.'));
+ $('#main').innerHTML=({areas:vAreas,area:vArea,cap:vCap,revisao:vRevisao,desempenho:vDesempenho,painel:vPainel}[rota.v]||vAreas)();
+ aplicaFiltro();atualizaBadge();
+}
+function ir(r){rota=r;pratica=r.v==='cap'?pratica:null;try{history.replaceState(null,'','#'+hashDe(r))}catch(e){}render();window.scrollTo(0,0)}
+
+// ---------- eventos ----------
+const filtro={b:100,c:100,inv:false};
+function aplicaFiltro(){const i=$('#qimg');if(i)i.style.filter=`brightness(${filtro.b}%) contrast(${filtro.c}%)${filtro.inv?' invert(1)':''}`}
+function resetFiltro(){filtro.b=100;filtro.c=100;filtro.inv=false}
+document.addEventListener('input',e=>{const f=e.target.dataset&&e.target.dataset.f;if(f){filtro[f]=+e.target.value;aplicaFiltro()}});
+document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.soimg){const c=caps[pratica.chave];pratica=montaPratica(pratica.chave,'q',c,e.target.checked);render()}});
+document.addEventListener('submit',async e=>{
+ if(e.target.id!=='fNome')return;e.preventDefault();
+ const n=$('#nome').value.trim();if(!n)return;
+ perfil={...(perfil||{}),nome:n,inicio:(perfil&&perfil.inicio)||hoje(),capitulos:(perfil&&perfil.capitulos)||{}};
+ try{await gravarPerfil()}catch(x){aviso('Não consegui salvar o nome.')}render();
+});
+document.addEventListener('click',e=>{
+ if(e.target.closest('#zoom')){$('#zoom').hidden=true;return}
+ const t=e.target.closest('button,img,tr.al');if(!t)return;
+ const d=t.dataset;
+ if(d.logout){sair();return}
+ if(d.zoom){const i=$('#qimg');if(i){const z=$('#zoom img');z.src=i.src;z.style.filter=i.style.filter;$('#zoom').hidden=false}return}
+ if(d.inv){filtro.inv=!filtro.inv;aplicaFiltro();return}
+ if(d.v){if(d.v==='revisao')rev=null;if(d.v==='painel'&&dono)carregaPainel();ir({v:d.v});return}
+ if(d.area){ir({v:'area',area:d.area});return}
+ if(d.cap){const [a,n]=d.cap.split('/');pratica=null;ir({v:'cap',area:a,n:+n,aba:'resumo'});return}
+ if(d.aba){ir({...rota,aba:d.aba});return}
+ if(d.concluir){marcarCap(d.concluir,!concluidos()[d.concluir]);return}
+ if(d.refazer!==undefined){const c=caps[pratica.chave];if(d.refazer==='1'){const lst=pratica.tipo==='f'?c.flash:c.questoes;pratica={...montaPratica(pratica.chave,pratica.tipo,c,pratica.soImg),fila:lst.filter(q=>!pratica.soImg||imgSrc(q.img)).map(q=>q.id)}}else pratica=montaPratica(pratica.chave,pratica.tipo,c,pratica.soImg);render();return}
+ if(d.prox){const a=alvoAtual();if(a){a.pos++;resetFiltro();render();window.scrollTo(0,0)}return}
+ if(d.novarev){rev=null;render();return}
+ if(d.aluno){alunoAberto=alunoAberto===d.aluno?null:d.aluno;render();return}
+ if(d.rev){const a=alvoAtual();if(a){a.resp[d.rev]={rev:true};render()}return}
+ if(d.grade!==undefined){const a=alvoAtual();const q=itemPorId(d.q);if(!a||!q)return;const r=a.resp[q.id]||{rev:true};if(r.g!==undefined)return;r.g=+d.grade;a.resp[q.id]=r;if(r.g)a.certas++;salvar(q.id,!!r.g,{g:r.g});render();return}
+ if(t.classList.contains('opt')){
+  const a=alvoAtual();const q=itemPorId(d.q);if(!a||!q||a.resp[q.id])return;const i=+d.i;
+  a.resp[q.id]={i};if(i===q.correta)a.certas++;salvar(q.id,i===q.correta,{i});render();
+ }
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#zoom').hidden=true});
+window.addEventListener('hashchange',()=>{const r=lerRota();if(hashDe(r)!==hashDe(rota)){rota=r;if(r.v==='revisao')rev=null;render()}});
+async function entrar(ev){
+ ev.preventDefault();if(!sb)return;const email=$('#email').value.trim(),msg=$('#lmsg');if(!email)return;
+ msg.textContent='Enviando…';
+ const {error}=await sb.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+location.pathname}});
+ if(error){msg.textContent='Não consegui enviar: '+error.message;return}
+ msg.innerHTML=`Enviamos um e-mail para <b>${esc(email)}</b>. Toque no link ou digite aqui o código que veio nele.<form id="fcod" style="margin-top:10px"><input id="cod" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="Código do e-mail" style="width:100%;letter-spacing:.2em"><div class="row" style="margin-top:10px"><button class="btn p" type="submit" style="width:100%">Entrar</button></div></form><span id="cmsg"></span>`;
+ $('#fcod').onsubmit=async e=>{e.preventDefault();const token=$('#cod').value.replace(/\D/g,''),cm=$('#cmsg');if(token.length<6){cm.textContent='Digite o código completo.';return}
+  cm.textContent='Verificando…';const {error:er}=await sb.auth.verifyOtp({email,token,type:'email'});
+  cm.textContent=er?'Código inválido ou expirado. Peça um novo link.':''};
+}
+async function sair(){await fila;await sb.auth.signOut();usuario=null;uid=null;meu={};perfil=null;dono=false;alunos={};pratica=null;rev=null;rota={v:'areas'};render()}
+function vPortao(){
+ if(authFalhou)return `<div class="card"><h2>Não foi possível carregar o login</h2><p class="mut">Verifique a conexão e recarregue a página.</p></div>`;
+ if(!authPronto)return `<div class="card"><p class="mut">Carregando…</p></div>`;
+ return `<div class="card"><div class="kicker">Revisões em Radiologia</div><h2>Entre com seu e-mail</h2><p class="mut">Você recebe um link ou um código de acesso; não há senha. É o mesmo login do Neurorradio.</p><form id="flogin" class="row"><input type="email" id="email" required placeholder="seu@email.com" autocomplete="email"><button class="btn p" type="submit">Enviar código</button></form><p class="mut" id="lmsg"></p><p class="mut" style="font-size:13px">Guardamos seu e-mail, o nome que você digitar, os capítulos concluídos e suas respostas. O preceptor vê o seu desempenho para acompanhar a residência.</p></div>`;
+}
+
+render();
+(async()=>{
+ try{AREAS=await getJSON('data/areas.json');AREA=Object.fromEntries(AREAS.map(a=>[a.id,a]));
+  for(const a of AREAS)for(const p of a.partes)for(const c of p.caps)CAPI[ckey(a.id,c.n)]={...c,area:a.id,parte:p.id};dadosOk=true}catch(e){offline=true}
+ if(!(CFG.supabaseUrl&&CFG.supabaseAnonKey)){authFalhou=true;render();return}
+ try{
+  await new Promise((ok,err)=>{const x=document.createElement('script');x.src='vendor/supabase.js';x.onload=ok;x.onerror=err;document.head.appendChild(x)});
+  sb=window.supabase.createClient(CFG.supabaseUrl,CFG.supabaseAnonKey);
+  const {data}=await sb.auth.getSession();usuario=data.session&&data.session.user||null;uid=usuario&&usuario.id;
+  sb.auth.onAuthStateChange((_ev,sess)=>{const u=sess&&sess.user||null;const novo=u&&(!usuario||u.id!==usuario.id);usuario=u;uid=u&&u.id;if(novo)pull();else render()});
+  authPronto=true;if(usuario)pull();else render();
+ }catch(e){sb=null;authFalhou=true;render()}
+})();
+}

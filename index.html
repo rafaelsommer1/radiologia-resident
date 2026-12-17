@@ -82,16 +82,44 @@ tr.al{cursor:pointer}tr.al:hover{background:var(--acc2)}
 .scroll{overflow-x:auto}
 @media (max-width:600px){.stat b{font-size:19px}.hide-sm{display:none}.bar .n{width:70px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.resumo{font-size:15.5px}.resumo ul{padding-left:20px;margin:6px 0}.resumo li{margin:3px 0}.resumo p{margin:8px 0}
+.resumo h4{font-size:15px;margin:16px 0 4px;color:var(--acc)}
+.box{background:var(--acc2);border-radius:10px;padding:10px 14px;margin:10px 0}
+.parte{margin:18px 0 6px;font:700 15px var(--disp)}
+.caprow{display:flex;gap:10px;align-items:center;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:inherit;padding:10px 4px;cursor:pointer;min-height:44px}
+.caprow:hover{background:var(--acc2)}
+.caprow .num{min-width:34px;font-variant-numeric:tabular-nums;color:var(--mut);font-size:13px}
+.caprow .t{flex:1}
+.caprow .t small{display:block;color:var(--mut);font-size:12.5px}
+.caprow.done .t{color:var(--mut)}
+.caprow .st{font-size:12px;color:var(--mut);white-space:nowrap}
+.caprow.vazio{cursor:default;opacity:.62}.caprow.vazio:hover{background:none}
+.ok-dot{display:inline-block;width:20px;height:20px;border-radius:50%;background:var(--ok);color:#fff;font-size:13px;line-height:20px;text-align:center;flex:none}
+.no-dot{display:inline-block;width:20px;height:20px;border-radius:50%;border:2px solid var(--line);flex:none}
+.tabs{display:flex;gap:4px;overflow-x:auto;margin:0 0 14px;border-bottom:1px solid var(--line)}
+.tabs button{border:0;background:none;color:var(--mut);font:600 14px var(--txt);padding:10px 12px;cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent;min-height:44px}
+.tabs button.on{color:var(--acc);border-bottom-color:var(--acc)}
+.flash{min-height:180px;display:flex;flex-direction:column;justify-content:center;text-align:center;font-size:17px}
+.flash .exp{text-align:left}
+.fig svg{max-width:100%}
+.lk{display:block;padding:10px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.lk span{display:block}
+.prog{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:8px 0}
+.prog i{display:block;height:100%;background:var(--ok)}
+.btn.ok{background:var(--okb);border-color:var(--ok);color:var(--ok)}
+.btn.bad{background:var(--badb);border-color:var(--bad);color:var(--bad)}
+.chk{accent-color:var(--acc);width:18px;height:18px}
 </style>
 </head>
 <body>
 <header>
  <div class="top">
   <h1>Revisões em Radiologia</h1>
-  <div class="sub" id="sub">Questões com imagens reais · Neuro, Tórax, Abdome, MSK e US</div>
+  <div class="sub" id="sub">Neuro, Tórax, Abdome, MSK e US, capítulo por capítulo</div>
  </div>
  <nav id="nav">
-  <button data-v="estudar" class="on">Estudar</button>
+  <button data-v="areas" class="on">Estudar</button>
   <button data-v="revisao">Revisão<span class="badge" id="due" hidden></span></button>
   <button data-v="desempenho">Meu desempenho</button>
   <button data-v="painel" id="navPainel" hidden>Residentes</button>
@@ -100,283 +128,6 @@ tr.al{cursor:pointer}tr.al:hover{background:var(--acc2)}
 <main id="main"><div class="card"><p class="mut">Carregando…</p></div></main>
 <div id="zoom" hidden><img alt=""></div>
 <script src="config.js"></script>
-<script>
-{
-const AREAS=[
- {id:'neuro',nome:'Neuro',livro:'Osborn — Encéfalo'},
- {id:'torax',nome:'Tórax',livro:'Webb & Higgins — Thoracic Imaging'},
- {id:'abd',nome:'Abdome',livro:'Gore & Levine — Textbook of Gastrointestinal Radiology'},
- {id:'msk',nome:'MSK',livro:'Helms — Fundamentals of Skeletal Radiology'},
- {id:'us',nome:'US',livro:'Rumack — Tratado de Ultrassonografia Diagnóstica'}
-];
-const AREA=Object.fromEntries(AREAS.map(a=>[a.id,a]));
-const TAM=10; // questões por sessão
-const VIEWS=['estudar','revisao','desempenho','painel'];
-const CFG=window.NEURO_CONFIG||{};
-let sb=null,usuario=null,uid=null,dono=false,canWrite=false,loaded=false,offline=false,authPronto=false,authFalhou=false;
-let questoes={},meu={},perfil=null,alunos={},alunoAberto=null,alunoResp={};
-let view=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'estudar';
-let sessao=null; // {area, fila:[ids], pos, certas, resp:{}}
-const $=s=>document.querySelector(s);
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function hoje(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
-function addDias(iso,n){const [y,m,d]=iso.split('-').map(Number);const x=new Date(y,m-1,d+n);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')}
-function fmtData(iso){if(!iso)return '—';const [y,m,d]=iso.slice(0,10).split('-');return d+'/'+m}
-function md(t){const L=esc(t).split('\n');let h='',inl=false;const il=s=>s.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
- for(const l of L){if(/^\s*[-•]\s+/.test(l)){if(!inl){h+='<ul>';inl=true}h+='<li>'+il(l.replace(/^\s*[-•]\s+/,''))+'</li>';continue}
-  if(inl){h+='</ul>';inl=false}if(l.trim())h+='<p>'+il(l)+'</p>'}if(inl)h+='</ul>';return h}
-function urlSegura(u){try{const x=new URL(u);return x.protocol==='https:'?x.href:''}catch(e){return ''}}
-function imgSrc(im){if(!im)return '';if(im.src&&/^img\/[\w.-]+$/.test(im.src))return im.src;return ''}
-function pct(a,e){return a+e?Math.round(100*a/(a+e)):null}
-function aviso(m){let el=$('#aviso');if(!el){el=document.createElement('div');el.id='aviso';el.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--bad);color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;z-index:30;max-width:90vw';document.body.appendChild(el)}el.textContent=m;el.hidden=false;clearTimeout(el._t);el._t=setTimeout(()=>el.hidden=true,6000)}
-
-// ---------- estatísticas ----------
-function resumoDe(resp){
- const areas={};let a=0,e=0,n=0;const dias={};
- for(const [qid,r] of Object.entries(resp)){
-  const ar=r.area||(questoes[qid]&&questoes[qid].area)||'outra';
-  const x=areas[ar]||(areas[ar]={n:0,a:0,e:0});x.n++;x.a+=r.acertos||0;x.e+=r.erros||0;
-  a+=r.acertos||0;e+=r.erros||0;n++;
-  for(const [d,c] of Object.entries(r.hist||{}))dias[d]=(dias[d]||0)+c;
- }
- return {n,a,e,areas,dias};
-}
-function devidas(){const h=hoje();return Object.entries(meu).filter(([id,r])=>questoes[id]&&r.proxima&&r.proxima<=h).map(([id])=>id)}
-function feitasArea(ar){return Object.keys(meu).filter(id=>questoes[id]&&questoes[id].area===ar).length}
-function totalArea(ar){return Object.values(questoes).filter(q=>q.area===ar).length}
-
-// ---------- gravar resposta ----------
-let fila=Promise.resolve();
-function salvar(qid,acertou,i){
- const q=questoes[qid];if(!q)return;const h=hoje();
- const s=meu[qid]||{int:0,ef:2.5,acertos:0,erros:0,hist:{}};const n={...s,hist:{...(s.hist||{})}};
- if(acertou){n.acertos++;n.int=s.int<1?3:s.int<3?7:Math.round(s.int*s.ef);n.ef=Math.min(3,s.ef+.1)}
- else{n.erros++;n.int=1;n.ef=Math.max(1.3,s.ef-.2)}
- n.area=q.area;n.tema=q.tema||'';n.proxima=addDias(h,n.int);n.ultima=h;n.ult={data:h,i,ok:acertou};
- n.hist[h]=(n.hist[h]||0)+1;
- const ks=Object.keys(n.hist).sort();while(ks.length>60)delete n.hist[ks.shift()];
- meu[qid]=n;atualizaBadge();
- if(!(sb&&uid))return;
- const row={user_id:uid,qid,area:n.area,tema:n.tema,acertos:n.acertos,erros:n.erros,intervalo:n.int,ef:n.ef,proxima:n.proxima,ultima:n.ultima,ult:n.ult,hist:n.hist,atualizado:new Date().toISOString()};
- fila=fila.then(async()=>{
-  try{const {error}=await sb.from('rev_respostas').upsert(row);if(error)throw error;await gravarPerfil()}
-  catch(e){aviso('Não consegui salvar a resposta. Verifique a conexão.')}
- });
-}
-async function gravarPerfil(){
- if(!(sb&&uid&&perfil&&perfil.nome))return;
- perfil={...perfil,atualizado:new Date().toISOString()};
- const {error}=await sb.from('rev_perfis').upsert({user_id:uid,email:usuario.email||'',nome:perfil.nome,inicio:perfil.inicio||hoje(),atualizado:perfil.atualizado});
- if(error)throw error;
-}
-function rowParaSRS(r){return {area:r.area,tema:r.tema,acertos:r.acertos||0,erros:r.erros||0,int:r.intervalo||0,ef:r.ef||2.5,proxima:r.proxima,ultima:r.ultima,ult:r.ult,hist:r.hist||{}}}
-async function tudo(q){const out=[];for(let p=0;p<50;p++){const {data,error}=await q().range(p*1000,p*1000+999);if(error)throw error;out.push(...data);if(data.length<1000)break}return out}
-async function pull(){
- try{
-  const rs=await tudo(()=>sb.from('rev_respostas').select('*').eq('user_id',uid));
-  meu={};for(const r of rs)meu[r.qid]=rowParaSRS(r);
-  const {data:p}=await sb.from('rev_perfis').select('*').eq('user_id',uid).maybeSingle();perfil=p||null;
-  const {data:adm}=await sb.rpc('rev_is_admin');dono=!!adm;
-  loaded=true;offline=false;render();
-  if(dono)carregaPainel();
- }catch(e){loaded=true;offline=true;render()}
-}
-async function carregaPainel(){
- try{
-  const ps=await tudo(()=>sb.from('rev_perfis').select('*'));
-  const rs=await tudo(()=>sb.from('rev_respostas').select('*'));
-  const porU={};for(const r of rs)(porU[r.user_id]||(porU[r.user_id]={}))[r.qid]=rowParaSRS(r);
-  alunos={};alunoResp={};
-  for(const p of ps){const m=porU[p.user_id]||{};const r=resumoDe(m);alunoResp[p.user_id]=m;
-   alunos[p.user_id]={nome:p.nome,email:p.email,inicio:p.inicio,atualizado:p.atualizado,n:r.n,a:r.a,e:r.e,areas:r.areas,dias:r.dias}}
-  render();
- }catch(e){aviso('Não consegui carregar o painel dos residentes.')}
-}
-// ---------- questão ----------
-function imagemHTML(q){
- const src=imgSrc(q.img);if(!src)return '';
- const f=urlSegura(q.img.fonte||'');
- return `<div class="img"><img src="${esc(src)}" alt="${esc(q.img.alt||'Imagem do caso')}" data-zoom="1" id="qimg"></div>
- <div class="tools"><span>Brilho</span><input type="range" min="50" max="180" value="100" data-f="b" aria-label="Brilho"><span>Contraste</span><input type="range" min="50" max="220" value="100" data-f="c" aria-label="Contraste"><button class="btn" data-inv="1">Inverter</button><button class="btn" data-zoom="1">Ampliar</button></div>
- <div class="cred">${esc(q.img.credito||'')}${q.img.licenca?' · '+esc(q.img.licenca):''}${f?` · <a href="${esc(f)}" target="_blank" rel="noopener">fonte</a>`:''}</div>`;
-}
-function questaoHTML(q,r,ctx){
- const a=AREA[q.area];
- let h=`<div class="qtag">${esc(a?a.nome:q.area)}${q.tema?' · '+esc(q.tema):''}${q.modalidade?' · '+esc(q.modalidade):''}</div>`;
- h+=imagemHTML(q);
- h+=`<div style="margin:10px 0 4px;font-weight:500">${md(q.enunciado)}</div>`;
- const ri=r?r.i:null;
- (q.opcoes||[]).forEach((o,i)=>{let c='opt';if(ri!==null){if(i===q.correta)c+=' ok';else if(i===ri)c+=' bad'}
-  h+=`<button class="${c}" data-q="${esc(q.id)}" data-i="${i}" data-ctx="${ctx}" ${ri!==null?'disabled':''}>${String.fromCharCode(65+i)}) ${esc(o)}</button>`});
- if(ri!==null){h+=`<div class="exp"><b>${ri===q.correta?'✓ Correto.':'✗ Errado.'}</b> ${md(q.explicacao)}${q.novidade?`<div class="nov"><b>🆕 Atualização da literatura</b>${md(q.novidade)}</div>`:''}${q.ref?`<p class="mut">📖 ${esc(q.ref)}</p>`:''}</div>`}
- return h;
-}
-
-// ---------- views ----------
-function telaNome(){
- return `<div class="card"><div class="kicker">Bem-vindo</div><h2>Como você quer aparecer para o preceptor?</h2><p class="mut">Seu nome aparece só no painel do preceptor, junto com o número de questões e o seu acerto por área.</p>
- <form id="fNome" class="row"><input type="text" id="nome" placeholder="Nome e ano de residência (ex.: Ana R2)" maxlength="60" autocomplete="name"><button class="btn p" type="submit">Começar</button></form></div>`;
-}
-function vEstudar(){
- if(sessao)return vSessao();
- let h='';
- if(loaded&&uid&&!offline&&!(perfil&&perfil.nome))h+=telaNome();
- const tot=Object.keys(questoes).length;
- h+=`<div class="card"><div class="kicker">Escolha a área</div><h2>Sessão de ${TAM} questões com imagem</h2><p class="mut">Primeiro vêm as questões que você ainda não fez; depois, as que você errou mais.</p><div class="areas">`;
- for(const a of AREAS){const t=totalArea(a.id),f=feitasArea(a.id);const s=resumoDe(Object.fromEntries(Object.entries(meu).filter(([id])=>questoes[id]&&questoes[id].area===a.id)));const p=pct(s.a,s.e);
-  h+=`<button class="area" data-area="${a.id}" ${t?'':'disabled'}><b>${a.nome}</b><span class="bk">📖 ${esc(a.livro)}</span><span class="mut">${f} de ${t} feitas${p!==null?' · '+p+'% de acerto':''}</span><span class="meter"><i style="width:${t?100*f/t:0}%"></i></span></button>`}
- h+=`</div>${tot?'':`<p class="mut">${loaded?(offline?'Sem conexão com o banco de questões.':'O banco de questões ainda está vazio.'):'Carregando questões…'}</p>`}</div>`;
- h+=`<div class="row" style="justify-content:center"><button class="btn" data-area="mix" ${tot?'':'disabled'}>Sessão mista (todas as áreas)</button></div>`;
- return h;
-}
-function montarFila(area){
- const ids=Object.values(questoes).filter(q=>area==='mix'||q.area===area).map(q=>q.id);
- const rnd=()=>Math.random()-.5;
- const novas=ids.filter(id=>!meu[id]).sort(rnd);
- const velhas=ids.filter(id=>meu[id]).sort((x,y)=>{const a=meu[x],b=meu[y];return (b.erros-b.acertos)-(a.erros-a.acertos)||rnd()});
- return novas.concat(velhas).slice(0,TAM);
-}
-function vSessao(){
- const s=sessao;
- if(s.pos>=s.fila.length){
-  const n=s.fila.length;
-  return `<div class="card"><div class="kicker">Sessão concluída · ${s.area==='mix'?'Mista':AREA[s.area].nome}</div><h2>${s.certas} de ${n} certas (${Math.round(100*s.certas/n)}%)</h2><p class="mut">As que você errou voltam amanhã na aba Revisão; as certas voltam em alguns dias.</p><div class="row"><button class="btn p" data-area="${s.area}">Outra sessão</button><button class="btn" data-sair="1">Escolher área</button></div></div>`;
- }
- const q=questoes[s.fila[s.pos]];const r=s.resp[q.id]||null;
- let h=`<div class="row" style="justify-content:space-between;margin-bottom:10px"><button class="btn" data-sair="1">← Áreas</button><span class="mut">Questão ${s.pos+1} de ${s.fila.length} · ${s.certas} certas</span></div>`;
- h+=`<div class="card">${questaoHTML(q,r,'sessao')}`;
- if(r)h+=`<div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn p" data-prox="1">${s.pos+1<s.fila.length?'Próxima →':'Ver resultado'}</button></div>`;
- return h+'</div>';
-}
-let rev=null; // {fila, pos, resp}
-function vRevisao(){
- if(!rev||rev.pos>=rev.fila.length&&!rev.fila.length){const d=devidas();rev={fila:d.sort(()=>Math.random()-.5).slice(0,20),pos:0,resp:{},certas:0}}
- if(!rev.fila.length)return `<div class="card"><h2>Nada para revisar hoje</h2><p class="mut">As questões que você responde voltam aqui em intervalos crescentes; as erradas voltam no dia seguinte.</p></div>`;
- if(rev.pos>=rev.fila.length)return `<div class="card"><h2>Revisão concluída</h2><p class="mut">${rev.certas} de ${rev.fila.length} certas.</p><button class="btn p" data-novarev="1">Atualizar</button></div>`;
- const q=questoes[rev.fila[rev.pos]];const r=rev.resp[q.id]||null;
- let h=`<div class="row" style="justify-content:space-between;margin-bottom:10px"><span class="kicker">Revisão espaçada</span><span class="mut">${rev.pos+1} de ${rev.fila.length}</span></div><div class="card">${questaoHTML(q,r,'rev')}`;
- if(r)h+=`<div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn p" data-proxrev="1">Próxima →</button></div>`;
- return h+'</div>';
-}
-function barras(areas){
- return AREAS.map(a=>{const x=areas[a.id];if(!x||!(x.a+x.e))return `<div class="bar"><span class="n">${a.nome}</span><span class="b"></span><span class="v">—</span></div>`;
-  const p=pct(x.a,x.e);return `<div class="bar"><span class="n">${a.nome}</span><span class="b"><i class="${p<50?'lo':p<70?'md':''}" style="width:${p}%"></i></span><span class="v">${p}% · ${x.n} q</span></div>`}).join('');
-}
-function miniDias(dias){const out=[];const h=hoje();let mx=1;for(let i=13;i>=0;i--){const d=addDias(h,-i);out.push([d,dias[d]||0]);mx=Math.max(mx,dias[d]||0)}
- return `<div class="mini" title="Respostas nos últimos 14 dias">${out.map(([d,v])=>`<i style="height:${v?Math.max(8,100*v/mx):2}%" title="${fmtData(d)}: ${v}"></i>`).join('')}</div>`}
-function vDesempenho(){
- const r=resumoDe(meu);const p=pct(r.a,r.e);
- let h=`<div class="stat"><div><b>${r.n}</b><span>questões feitas de ${Object.keys(questoes).length}</span></div><div><b>${p===null?'—':p+'%'}</b><span>acerto (${r.a+r.e} respostas)</span></div><div><b>${devidas().length}</b><span>para revisar hoje</span></div></div>`;
- h+=`<div class="card"><div class="kicker">Acerto por área</div>${barras(r.areas)}</div>`;
- const temas={};for(const [id,x] of Object.entries(meu)){const q=questoes[id];if(!q)continue;const k=(AREA[q.area]?AREA[q.area].nome:q.area)+' · '+(q.tema||'—');const t=temas[k]||(temas[k]={a:0,e:0});t.a+=x.acertos;t.e+=x.erros}
- const fracos=Object.entries(temas).filter(([k,t])=>t.e>0).sort((a,b)=>pct(a[1].a,a[1].e)-pct(b[1].a,b[1].e)).slice(0,8);
- h+=`<div class="card"><div class="kicker">Temas para reforçar</div>${fracos.length?fracos.map(([k,t])=>`<div class="bar"><span style="flex:1">${esc(k)}</span><span class="v">${pct(t.a,t.e)}%</span></div>`).join(''):'<p class="mut">Aparece depois das primeiras questões erradas.</p>'}</div>`;
- h+=`<div class="card"><div class="kicker">Ritmo · últimos 14 dias</div>${miniDias(r.dias)}</div>`;
- return h;
-}
-function vPainel(){
- if(!dono)return `<div class="card"><p class="mut">Só o preceptor vê este painel.</p></div>`;
- const lista=Object.entries(alunos).filter(([id])=>id!==uid).map(([id,a])=>({id,...a}));
- const h7=addDias(hoje(),-6);
- const semana=a=>Object.entries(a.dias||{}).filter(([d])=>d>=h7).reduce((s,[,v])=>s+v,0);
- let h=`<div class="stat"><div><b>${lista.length}</b><span>residentes ativos</span></div><div><b>${lista.reduce((s,a)=>s+(a.a||0)+(a.e||0),0)}</b><span>respostas no total</span></div><div><b>${(()=>{const a=lista.reduce((s,x)=>s+(x.a||0),0),e=lista.reduce((s,x)=>s+(x.e||0),0);const p=pct(a,e);return p===null?'—':p+'%'})()}</b><span>acerto médio</span></div></div>`;
- if(!lista.length)return h+`<div class="card"><h2>Nenhum residente ainda</h2><p class="mut">Mande o link desta página para os residentes. Eles entram com o e-mail e aparecem aqui assim que digitarem o nome.</p></div>`;
- lista.sort((x,y)=>(y.atualizado||'').localeCompare(x.atualizado||''));
- h+=`<div class="card"><div class="kicker">Residentes · toque num nome para ver o detalhe</div><div class="scroll"><table><thead><tr><th>Residente</th><th>Questões</th><th>Acerto</th><th class="hide-sm">7 dias</th>${AREAS.map(a=>`<th class="hide-sm">${a.nome}</th>`).join('')}<th>Último acesso</th></tr></thead><tbody>`;
- for(const a of lista){const p=pct(a.a||0,a.e||0);
-  h+=`<tr class="al" data-aluno="${esc(a.id)}"><td><b>${esc(a.nome||'Sem nome')}</b><div class="mut" style="font-size:12px">${esc(a.email||'')}</div></td><td class="num">${a.n||0}</td><td class="num">${p===null?'—':p+'%'}</td><td class="num hide-sm">${semana(a)}</td>${AREAS.map(ar=>{const x=(a.areas||{})[ar.id];const pp=x?pct(x.a,x.e):null;return `<td class="num hide-sm">${x?x.n+(pp!==null?` <span class="mut">(${pp}%)</span>`:''):'—'}</td>`}).join('')}<td class="num">${fmtData(a.atualizado)}</td></tr>`;
-  if(alunoAberto===a.id)h+=`<tr><td colspan="${5+AREAS.length}">${detalheAluno(a)}</td></tr>`;
- }
- h+=`</tbody></table></div></div>`;
- return h;
-}
-function detalheAluno(a){
- let h=`<div style="padding:6px 0"><div class="kicker">Acerto por área</div>${barras(a.areas||{})}<div class="kicker" style="margin-top:10px">Ritmo · 14 dias</div>${miniDias(a.dias||{})}`;
- const r=alunoResp[a.id];
- if(!r)h+=`<p class="mut">Carregando temas…</p>`;
- else{const temas={};for(const x of Object.values(r)){const k=(AREA[x.area]?AREA[x.area].nome:x.area)+' · '+(x.tema||'—');const t=temas[k]||(temas[k]={a:0,e:0});t.a+=x.acertos||0;t.e+=x.erros||0}
-  const fr=Object.entries(temas).filter(([,t])=>t.e>0).sort((x,y)=>pct(x[1].a,x[1].e)-pct(y[1].a,y[1].e)).slice(0,6);
-  h+=`<div class="kicker" style="margin-top:10px">Temas mais errados</div>${fr.length?fr.map(([k,t])=>`<div class="bar"><span style="flex:1">${esc(k)}</span><span class="v">${pct(t.a,t.e)}% · ${t.a+t.e} resp.</span></div>`).join(''):'<p class="mut">Nenhum erro ainda.</p>'}`}
- return h+`<p class="mut">Desde ${fmtData(a.inicio)}</p></div>`;
-}
-function atualizaBadge(){const n=devidas().length,b=$('#due');b.hidden=!n;b.textContent=n}
-function render(){
- if(!usuario){$('#nav').hidden=true;$('#main').innerHTML=vPortao();const fl=$('#flogin');if(fl)fl.onsubmit=entrar;return}
- $('#nav').hidden=false;
- if(view==='painel'&&!dono)view='estudar';
- document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===view));
- $('#navPainel').hidden=!dono;
- const r=resumoDe(meu);
- $('#sub').innerHTML=(perfil&&perfil.nome?`${esc(perfil.nome)} · ${r.n} questões feitas`:esc(usuario.email||''))+` · <button class="lnk" data-logout="1">Sair</button>`;
- $('#main').innerHTML={estudar:vEstudar,revisao:vRevisao,desempenho:vDesempenho,painel:vPainel}[view]();
- atualizaBadge();
-}
-function go(v){view=v;try{history.replaceState(null,'','#'+v)}catch(e){}render();window.scrollTo(0,0)}
-
-// ---------- eventos ----------
-const filtro={b:100,c:100,inv:false};
-function aplicaFiltro(){const i=$('#qimg');if(i)i.style.filter=`brightness(${filtro.b}%) contrast(${filtro.c}%)${filtro.inv?' invert(1)':''}`}
-document.addEventListener('input',e=>{const f=e.target.dataset&&e.target.dataset.f;if(f){filtro[f]=+e.target.value;aplicaFiltro()}});
-document.addEventListener('submit',async e=>{
- if(e.target.id!=='fNome')return;e.preventDefault();
- const n=$('#nome').value.trim();if(!n)return;
- perfil={...(perfil||{}),nome:n,inicio:(perfil&&perfil.inicio)||hoje()};
- try{await gravarPerfil()}catch(x){aviso('Não consegui salvar o nome.')}render();
-});
-document.addEventListener('click',e=>{
- if(e.target.closest('#zoom')){$('#zoom').hidden=true;return}
- const t=e.target.closest('button,img,tr.al');if(!t)return;
- if(t.dataset.logout){sair();return}
- if(t.dataset.zoom){const i=$('#qimg');if(i){const z=$('#zoom img');z.src=i.src;z.style.filter=i.style.filter;$('#zoom').hidden=false}return}
- if(t.dataset.inv){filtro.inv=!filtro.inv;aplicaFiltro();return}
- if(t.dataset.v){if(t.dataset.v==='revisao')rev=null;if(t.dataset.v==='painel'&&dono)carregaPainel();go(t.dataset.v);return}
- if(t.dataset.area){const f=montarFila(t.dataset.area);if(!f.length)return;sessao={area:t.dataset.area,fila:f,pos:0,certas:0,resp:{}};render();window.scrollTo(0,0);return}
- if(t.dataset.sair){sessao=null;render();return}
- if(t.dataset.prox){sessao.pos++;resetFiltro();render();window.scrollTo(0,0);return}
- if(t.dataset.proxrev){rev.pos++;resetFiltro();render();window.scrollTo(0,0);return}
- if(t.dataset.novarev){rev=null;render();return}
- if(t.dataset.aluno){alunoAberto=alunoAberto===t.dataset.aluno?null:t.dataset.aluno;if(alunoAberto&&!alunoResp[alunoAberto])carregaAluno(alunoAberto);render();return}
- if(t.classList.contains('opt')){
-  const qid=t.dataset.q,i=+t.dataset.i,q=questoes[qid];if(!q)return;
-  const alvo=t.dataset.ctx==='rev'?rev:sessao;if(!alvo||alvo.resp[qid])return;
-  alvo.resp[qid]={i};if(i===q.correta)alvo.certas++;
-  salvar(qid,i===q.correta,i);render();
- }
-});
-function resetFiltro(){filtro.b=100;filtro.c=100;filtro.inv=false}
-document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#zoom').hidden=true});
-window.addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(VIEWS.includes(v)&&v!==view){view=v;render()}});
-async function carregaAluno(id){render()}
-async function entrar(ev){
- ev.preventDefault();if(!sb)return;const email=$('#email').value.trim(),msg=$('#lmsg');if(!email)return;
- msg.textContent='Enviando…';
- const {error}=await sb.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+location.pathname}});
- if(error){msg.textContent='Não consegui enviar: '+error.message;return}
- msg.innerHTML=`Enviamos um e-mail para <b>${esc(email)}</b>. Toque no link ou digite aqui o código que veio nele.<form id="fcod" style="margin-top:10px"><input id="cod" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="Código do e-mail" style="width:100%;letter-spacing:.2em"><div class="row" style="margin-top:10px"><button class="btn p" type="submit" style="width:100%">Entrar</button></div></form><span id="cmsg"></span>`;
- $('#fcod').onsubmit=async e=>{e.preventDefault();const token=$('#cod').value.replace(/\D/g,''),cm=$('#cmsg');if(token.length<6){cm.textContent='Digite o código completo.';return}
-  cm.textContent='Verificando…';const {error:er}=await sb.auth.verifyOtp({email,token,type:'email'});
-  cm.textContent=er?'Código inválido ou expirado. Peça um novo link.':''};
-}
-async function sair(){await fila;await sb.auth.signOut();usuario=null;uid=null;meu={};perfil=null;dono=false;alunos={};sessao=null;rev=null;view='estudar';render()}
-function vPortao(){
- if(authFalhou)return `<div class="card"><h2>Não foi possível carregar o login</h2><p class="mut">Verifique a conexão e recarregue a página.</p></div>`;
- if(!authPronto)return `<div class="card"><p class="mut">Carregando…</p></div>`;
- return `<div class="card"><div class="kicker">Revisões em Radiologia</div><h2>Entre com seu e-mail</h2><p class="mut">Você recebe um link ou um código de acesso; não há senha. É o mesmo login do Neurorradio.</p><form id="flogin" class="row"><input type="email" id="email" required placeholder="seu@email.com" autocomplete="email"><button class="btn p" type="submit">Enviar código</button></form><p class="mut" id="lmsg"></p><p class="mut" style="font-size:13px">Guardamos seu e-mail, o nome que você digitar e suas respostas. O preceptor vê o seu desempenho para acompanhar a residência.</p></div>`;
-}
-
-render();
-(async()=>{
- try{const r=await fetch('data/questoes.json',{cache:'no-cache'});const arr=await r.json();questoes={};for(const q of arr)if(!q.oculta)questoes[q.id]=q}catch(e){offline=true}
- if(!(CFG.supabaseUrl&&CFG.supabaseAnonKey)){authFalhou=true;render();return}
- try{
-  await new Promise((ok,err)=>{const x=document.createElement('script');x.src='vendor/supabase.js';x.onload=ok;x.onerror=err;document.head.appendChild(x)});
-  sb=window.supabase.createClient(CFG.supabaseUrl,CFG.supabaseAnonKey);
-  const {data}=await sb.auth.getSession();usuario=data.session&&data.session.user||null;uid=usuario&&usuario.id;
-  sb.auth.onAuthStateChange((_ev,sess)=>{const u=sess&&sess.user||null;const novo=u&&(!usuario||u.id!==usuario.id);usuario=u;uid=u&&u.id;if(novo)pull();else render()});
-  authPronto=true;if(usuario)pull();else render();
- }catch(e){sb=null;authFalhou=true;render()}
-})();
-}
-</script>
+<script src="app.js"></script>
 </body>
 </html>

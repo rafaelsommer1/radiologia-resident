@@ -18,8 +18,10 @@ create table if not exists public.rev_perfis (
   email text,
   nome text not null,
   inicio date not null default current_date,
+  capitulos jsonb not null default '{}'::jsonb, -- {"neuro.8": "2026-12-17"} capítulos concluídos
   atualizado timestamptz not null default now()
 );
+alter table public.rev_perfis add column if not exists capitulos jsonb not null default '{}'::jsonb;
 alter table public.rev_perfis enable row level security;
 
 -- 3) Uma linha por residente e questão (revisão espaçada e histórico)
