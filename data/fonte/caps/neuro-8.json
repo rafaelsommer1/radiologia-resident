@@ -1,0 +1,47 @@
+{
+ "questoes": [
+  {
+   "id": "img-acm-densa",
+   "tema": "AVC isquêmico",
+   "modalidade": "TC",
+   "enunciado": "Paciente de 74 anos com hemiparesia direita e afasia de início há 2 horas. TC sem contraste (corte basal à esquerda, corte supraventricular à direita). O achado mais relevante do corte basal indica:",
+   "opcoes": [
+    "Trombo no segmento M1 da artéria cerebral média esquerda (sinal da ACM hiperdensa)",
+    "Calcificação aterosclerótica sem significado agudo",
+    "Hemorragia subaracnóidea na fissura sylviana",
+    "Aneurisma gigante trombosado da ACM"
+   ],
+   "correta": 0,
+   "explicacao": "A ACM esquerda está espontaneamente hiperdensa, linear, no trajeto de M1: é o trombo agudo. O sinal tem alta especificidade e baixa sensibilidade, indica oclusão de grande vaso e deve levar à angio-TC para avaliar trombectomia. A HSA ocuparia as cisternas e sulcos, e não um segmento tubular.",
+   "novidade": "Com a ampliação das janelas de trombectomia (até 24 h com seleção por imagem, e estudos recentes em grandes infartos com ASPECTS baixo), o laudo da TC inicial deve trazer o ASPECTS e apontar o sinal da artéria hiperdensa.",
+   "img": {
+    "src": "img/neuro_acm_densa.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Dens_media_sign_mit_Mediainfarkt_-_CCT_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC sem contraste axial com artéria cerebral média esquerda hiperdensa"
+   }
+  },
+  {
+   "id": "img-avc-dwi",
+   "tema": "AVC isquêmico",
+   "modalidade": "RM",
+   "enunciado": "RM 6 horas após déficit motor súbito no membro superior esquerdo. Sequência de difusão (b = 1000). O achado é mais compatível com:",
+   "opcoes": [
+    "Infarto agudo cortical e subcortical no território da ACM direita",
+    "Edema vasogênico ao redor de metástase",
+    "Placa desmielinizante aguda",
+    "Encefalite herpética"
+   ],
+   "correta": 0,
+   "explicacao": "Hipersinal em difusão restrito a um território arterial, acometendo córtex e substância branca subjacente, com quadro súbito: infarto agudo. A confirmação é o hipossinal no mapa de ADC. O edema vasogênico não restringe; a encefalite herpética acomete o lobo temporal medial e a ínsula.",
+   "img": {
+    "src": "img/neuro_avc_dwi.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:DWI_MRI_of_a_cerebral_infarction.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "RM difusão axial com hipersinal frontal direito"
+   }
+  }
+ ]
+}

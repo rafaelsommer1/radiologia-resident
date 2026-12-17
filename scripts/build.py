@@ -101,6 +101,10 @@ for f in glob.glob(os.path.join(RAIZ, 'data', 'fonte', 'caps', '*.json')):
                 q['opcoes'] = [q['opcoes'][i] for i in ordem]
             c[k].append(q)
 
+# questões com imagem primeiro
+for c in caps.values():
+    c['questoes'].sort(key=lambda q: 0 if q.get('img') else 1)
+
 # ---------- índice ----------
 def area_de(id_, nome, livro, edicao, nota, partes):
     out = {'id': id_, 'nome': nome, 'livro': livro, 'edicao': edicao, 'nota': nota, 'partes': []}
