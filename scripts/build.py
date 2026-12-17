@@ -155,9 +155,14 @@ for a in areas:
 import hashlib as _h, re as _re, pathlib as _p
 _raiz = _p.Path(__file__).resolve().parent.parent
 _v = _h.md5((_raiz / 'app.js').read_bytes()).hexdigest()[:8]
-_idx = _raiz / 'index.html'
-_s = _idx.read_text(encoding='utf-8')
-_s2 = _re.sub(r'<script src="app\.js(\?v=\w+)?"></script>', f'<script src="app.js?v={_v}"></script>', _s)
-if _s2 != _s:
-    _idx.write_text(_s2, encoding='utf-8')
+_vc = _h.md5((_raiz / 'css' / 'app.css').read_bytes()).hexdigest()[:8] if (_raiz / 'css' / 'app.css').exists() else '0'
+for _nome in ('index.html', 'preview.html'):
+    _idx = _raiz / _nome
+    if not _idx.exists():
+        continue
+    _s = _idx.read_text(encoding='utf-8')
+    _s2 = _re.sub(r'<script src="app\.js(\?v=\w+)?"></script>', f'<script src="app.js?v={_v}"></script>', _s)
+    _s2 = _re.sub(r'href="css/app\.css(\?v=\w+)?"', f'href="css/app.css?v={_vc}"', _s2)
+    if _s2 != _s:
+        _idx.write_text(_s2, encoding='utf-8')
 print('app.js versão', _v)

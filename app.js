@@ -289,7 +289,7 @@ function render(){
  $('#navPainel').hidden=!dono;
  $('#sub').innerHTML=(perfil&&perfil.nome?`${esc(perfil.nome)} · ${Object.keys(concluidos()).length} capítulos concluídos`:esc(usuario.email||''))+` · <button class="lnk" data-logout="1">Sair</button>`;
  if(rota.v==='cap'&&!caps[ckey(rota.area,rota.n)]&&CAPI[ckey(rota.area,rota.n)])carregaCap(rota.area,rota.n).then(render).catch(()=>aviso('Não consegui abrir o capítulo.'));
- $('#main').innerHTML=({areas:vAreas,area:vArea,cap:vCap,revisao:vRevisao,desempenho:vDesempenho,painel:vPainel}[rota.v]||vAreas)();
+ document.documentElement.dataset.area=rota.area||'';$('#main').innerHTML=({areas:vAreas,area:vArea,cap:vCap,revisao:vRevisao,desempenho:vDesempenho,painel:vPainel}[rota.v]||vAreas)();
  aplicaFiltro();atualizaBadge();
 }
 function ir(r){rota=r;pratica=r.v==='cap'?pratica:null;try{history.replaceState(null,'','#'+hashDe(r))}catch(e){}render();window.scrollTo(0,0)}
