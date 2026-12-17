@@ -149,3 +149,15 @@ with open(os.path.join(RAIZ, 'data', 'areas.json'), 'w', encoding='utf-8') as f:
 for a in areas:
     cs = [c for p in a['partes'] for c in p['caps']]
     print(a['id'], len(cs), 'capítulos,', sum(1 for c in cs if 'nq' in c), 'com conteúdo,', sum(c.get('nq', 0) for c in cs), 'questões,', sum(c.get('nf', 0) for c in cs), 'flashcards')
+
+# Cache-busting: o GitHub Pages guarda app.js por 10 min; sem isso o navegador
+# pode juntar app.js antigo com dados novos (ex.: linhas @img aparecendo como texto).
+import hashlib as _h, re as _re, pathlib as _p
+_raiz = _p.Path(__file__).resolve().parent.parent
+_v = _h.md5((_raiz / 'app.js').read_bytes()).hexdigest()[:8]
+_idx = _raiz / 'index.html'
+_s = _idx.read_text(encoding='utf-8')
+_s2 = _re.sub(r'<script src="app\.js(\?v=\w+)?"></script>', f'<script src="app.js?v={_v}"></script>', _s)
+if _s2 != _s:
+    _idx.write_text(_s2, encoding='utf-8')
+print('app.js versão', _v)
