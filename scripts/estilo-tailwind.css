@@ -1,6 +1,6 @@
 @import "tailwindcss" source(none);
 @source "../app.js";
-@source "../preview.html";
+@source "../index.html";
 @plugin "daisyui" { themes: false; }
 @plugin "daisyui/theme" {
   name: "radio"; default: true; color-scheme: light;
