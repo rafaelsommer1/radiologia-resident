@@ -12,6 +12,7 @@ function md(t){
  for(const l of L){
   if(/^\s*\|.*\|\s*$/.test(l)){if(inl){h+='</ul>';inl=false}if(/^\s*\|[\s:|-]+\|\s*$/.test(l))continue;(tb||(tb=[])).push(l.trim().slice(1,-1).split('|').map(c=>c.trim()));continue}
   fechaT();
+  if(/^@img\s/.test(l)){if(inl){h+='</ul>';inl=false}h+=figImg(l.slice(5));continue}
   if(/^\s*[-•]\s+/.test(l)){if(!inl){h+='<ul>';inl=true}h+='<li>'+il(l.replace(/^\s*[-•]\s+/,''))+'</li>';continue}
   if(inl){h+='</ul>';inl=false}
   if(/^#{1,6}\s/.test(l))h+='<h4>'+il(l.replace(/^#+\s/,''))+'</h4>';
@@ -19,6 +20,13 @@ function md(t){
   else if(l.trim())h+='<p>'+il(l)+'</p>';
  }
  if(inl)h+='</ul>';fechaT();return h;
+}
+function figImg(t){ // @img arquivo.jpg | legenda | autor | licença | Nome do arquivo no Commons
+ const [arq,leg,aut,lic,com]=t.split('|').map(x=>(x||'').trim());
+ if(!/^[\w.-]+$/.test(arq))return '';
+ const f=com?'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(com.replace(/&amp;/g,'&').replace(/ /g,'_')):'';
+ const il=s=>s.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+ return `<figure class="rimg"><div class="img"><img src="img/${arq}" alt="${leg}" data-zoomsrc="1" loading="lazy"></div><figcaption>${il(leg)}<span class="cred">${aut}${lic?' · '+lic:''}${f?` · <a href="${f}" target="_blank" rel="noopener">fonte</a>`:''}</span></figcaption></figure>`;
 }
 function svgSeguro(src){
  try{const doc=new DOMParser().parseFromString(src,'image/svg+xml');const s=doc.documentElement;if(!s||s.nodeName!=='svg')return '';
@@ -303,6 +311,7 @@ document.addEventListener('click',e=>{
  const t=e.target.closest('button,img,tr.al');if(!t)return;
  const d=t.dataset;
  if(d.logout){sair();return}
+ if(d.zoomsrc){const z=$('#zoom img');z.src=t.src;z.style.filter='';$('#zoom').hidden=false;return}
  if(d.zoom){const i=$('#qimg');if(i){const z=$('#zoom img');z.src=i.src;z.style.filter=i.style.filter;$('#zoom').hidden=false}return}
  if(d.inv){filtro.inv=!filtro.inv;aplicaFiltro();return}
  if(d.v){if(d.v==='revisao')rev=null;if(d.v==='painel'&&dono)carregaPainel();ir({v:d.v});return}
