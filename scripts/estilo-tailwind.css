@@ -1,0 +1,142 @@
+@import "tailwindcss" source(none);
+@source "../app.js";
+@source "../preview.html";
+@plugin "daisyui" { themes: false; }
+@plugin "daisyui/theme" {
+  name: "radio"; default: true; color-scheme: light;
+  --color-base-100: oklch(100% 0 0); --color-base-200: oklch(97% 0.006 240); --color-base-300: oklch(92% 0.012 240);
+  --color-base-content: oklch(24% 0.03 245);
+  --color-primary: oklch(52% 0.19 265); --color-primary-content: oklch(98% 0.01 265);
+  --color-secondary: oklch(62% 0.14 195); --color-secondary-content: oklch(98% 0.01 195);
+  --color-accent: oklch(70% 0.15 60); --color-accent-content: oklch(22% 0.03 60);
+  --color-neutral: oklch(28% 0.03 245); --color-neutral-content: oklch(96% 0.01 245);
+  --color-info: oklch(55% 0.13 245); --color-info-content: oklch(98% 0.01 240);
+  --color-success: oklch(55% 0.13 160); --color-success-content: oklch(98% 0.01 160);
+  --color-warning: oklch(72% 0.15 70); --color-warning-content: oklch(22% 0.03 70);
+  --color-error: oklch(56% 0.19 18); --color-error-content: oklch(98% 0.01 18);
+  --radius-selector: 1rem; --radius-field: 0.75rem; --radius-box: 1.25rem;
+  --size-selector: 0.25rem; --size-field: 0.25rem; --border: 1px; --depth: 1; --noise: 0;
+}
+@plugin "daisyui/theme" {
+  name: "radio-escuro"; prefersdark: true; color-scheme: dark;
+  --color-base-100: oklch(23% 0.02 245); --color-base-200: oklch(19% 0.018 245); --color-base-300: oklch(30% 0.02 245);
+  --color-base-content: oklch(92% 0.01 240);
+  --color-primary: oklch(72% 0.14 265); --color-primary-content: oklch(18% 0.03 265);
+  --color-secondary: oklch(74% 0.11 195); --color-secondary-content: oklch(18% 0.03 195);
+  --color-accent: oklch(78% 0.13 70); --color-accent-content: oklch(20% 0.03 70);
+  --color-neutral: oklch(32% 0.02 245); --color-neutral-content: oklch(92% 0.01 245);
+  --color-info: oklch(74% 0.11 240); --color-info-content: oklch(18% 0.03 240);
+  --color-success: oklch(74% 0.14 160); --color-success-content: oklch(18% 0.03 160);
+  --color-warning: oklch(80% 0.14 75); --color-warning-content: oklch(20% 0.03 75);
+  --color-error: oklch(70% 0.17 18); --color-error-content: oklch(18% 0.03 18);
+  --radius-selector: 1rem; --radius-field: 0.75rem; --radius-box: 1.25rem;
+  --size-selector: 0.25rem; --size-field: 0.25rem; --border: 1px; --depth: 0; --noise: 0;
+}
+@font-face{font-family:"Bricolage Grotesque";src:url(../fonts/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@theme { --font-display: "Bricolage Grotesque", system-ui, sans-serif; --font-sans: "Atkinson Hyperlegible", system-ui, sans-serif; }
+
+@layer components {
+
+body{ @apply bg-base-200 text-base-content font-sans antialiased; font-size:16px; line-height:1.55; overflow-x:clip }
+header{ @apply sticky top-0 z-10 border-b border-base-300 bg-base-100/85 backdrop-blur; }
+.top{ @apply mx-auto max-w-3xl px-4 pt-4 flex items-center gap-3; }
+.top .logo{ @apply grid size-10 place-items-center rounded-xl bg-primary text-primary-content font-display text-lg font-bold shadow-sm; }
+.top h1{ @apply m-0 font-display text-xl font-bold tracking-tight; }
+.top .sub{ @apply text-sm opacity-70; }
+nav{ @apply mx-auto flex max-w-3xl gap-1 overflow-x-auto px-3 py-2; }
+nav button{ @apply btn btn-ghost btn-sm flex-1 rounded-full font-semibold whitespace-nowrap min-h-10; }
+nav button.on{ background:var(--color-primary); color:var(--color-primary-content); border-color:var(--color-primary) }
+nav .badge{ @apply badge badge-accent badge-sm ml-1; }
+main{ @apply mx-auto max-w-3xl px-4 pt-5 pb-24; }
+.card{ @apply bg-base-100 rounded-box border border-base-300 mb-4 p-5 shadow-sm block; }
+.kicker{ @apply text-xs font-bold uppercase tracking-wider text-primary; }
+h2{ @apply font-display text-2xl font-bold leading-tight tracking-tight mt-1 mb-1; }
+h3{ @apply text-lg font-bold mt-5 mb-2; }
+.mut{ @apply text-sm opacity-70; }
+.row{ @apply flex flex-wrap items-center gap-2; }
+.btn.p{ @apply btn-primary; }
+.btn.ok{ @apply btn-success btn-soft; }
+.btn.bad{ @apply btn-error btn-soft; }
+input[type=text],input[type=email]{ @apply input w-full flex-1; }
+.areas{ @apply grid gap-4; grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr)) }
+.area{ @apply bg-base-100 border border-base-300 rounded-box p-5 text-left cursor-pointer flex flex-col gap-1 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md hover:border-primary; font:inherit }
+.area b{ @apply font-display text-xl; }
+.area .bk{ @apply text-sm opacity-70; }
+.area .meter{ @apply mt-3 h-2 rounded-full bg-base-300 overflow-hidden; }
+.area .meter i{ @apply block h-full bg-success rounded-full; }
+.qtag{ @apply badge badge-ghost badge-sm font-semibold; }
+.opt{ @apply block w-full text-left rounded-field border border-base-300 bg-base-100 px-4 py-3 my-2 cursor-pointer transition hover:border-primary; font-size:15px; line-height:1.4; color:inherit }
+.opt.ok{ @apply border-success bg-success/10; }
+.opt.bad{ @apply border-error bg-error/10; }
+.exp{ @apply mt-3 block rounded-field border-l-4 border-primary bg-primary/8 px-4 py-3; font-size:14.5px }
+.exp p{ @apply my-1.5; }
+.nov{ @apply mt-3 rounded-field border border-base-300 bg-base-200 px-3 py-2; }
+.img{ @apply relative my-3 overflow-hidden rounded-box bg-black; }
+.img img{ @apply mx-auto block max-w-full cursor-zoom-in; max-height:62vh }
+.tools{ @apply my-2 flex flex-wrap items-center gap-2 text-sm opacity-80; }
+.tools input[type=range]{ @apply range range-xs range-primary w-28; }
+.tools .btn{ @apply btn-sm; }
+.cred{ @apply text-xs opacity-60; }
+.cred a{ @apply underline; }
+.stat{ @apply mb-4 grid grid-cols-3 gap-3; }
+.stat div{ @apply rounded-box border border-base-300 bg-base-100 p-4 shadow-sm; }
+.stat b{ @apply block font-display text-2xl tabular-nums; }
+.stat span{ @apply text-xs opacity-70; }
+.bar{ @apply my-2 flex items-center gap-3 text-sm; }
+.bar .n{ @apply w-24 flex-none; }
+.bar .b{ @apply h-2.5 flex-1 overflow-hidden rounded-full bg-base-300; }
+.bar .b i{ @apply block h-full bg-success; }
+.bar .b i.lo{ @apply bg-error; }
+.bar .b i.md{ @apply bg-warning; }
+.bar .v{ @apply min-w-24 text-right tabular-nums opacity-70; }
+table{ @apply w-full text-sm; border-collapse:collapse }
+th,td{ @apply border-b border-base-300 px-2 py-2 text-left align-top; }
+th{ @apply text-xs font-semibold opacity-70; }
+td.num{ @apply tabular-nums; }
+tr.al{ @apply cursor-pointer hover:bg-base-200; }
+.mini{ @apply flex h-6 items-end gap-0.5; }
+.mini i{ @apply w-2.5 rounded-t-sm bg-primary; }
+.pill{ @apply badge badge-ghost badge-sm; }
+.lnk{ @apply text-primary underline bg-transparent border-0 p-0 cursor-pointer; font:inherit }
+.note{ @apply mt-2 text-center text-sm opacity-70; }
+#zoom{ @apply fixed inset-0 z-50 flex items-center justify-center bg-black/90 cursor-zoom-out; }
+#zoom img{ max-width:98vw; max-height:96vh }
+#zoom[hidden]{ display:none }
+.scroll{ @apply overflow-x-auto; }
+.resumo{ font-size:15.5px }
+.resumo ul{ @apply list-disc pl-5 my-1.5; }
+.resumo li{ @apply my-1; }
+.resumo p{ @apply my-2; }
+.resumo h4{ @apply font-display text-base font-bold mt-5 mb-1 text-primary; }
+.box{ @apply my-3 rounded-field bg-primary/8 px-4 py-3; }
+.parte{ @apply font-display mt-6 mb-2 text-sm font-bold uppercase tracking-wider opacity-70; }
+.caprow{ @apply flex w-full items-center gap-3 rounded-field border-0 bg-transparent px-2 py-3 text-left cursor-pointer transition hover:bg-base-200; font:inherit; color:inherit; min-height:44px }
+.caprow .num{ @apply min-w-9 text-sm tabular-nums opacity-60; }
+.caprow .t{ @apply flex-1; }
+.caprow .t small{ @apply block text-xs opacity-60; }
+.caprow.done .t{ @apply opacity-60; }
+.caprow .st{ @apply text-xs whitespace-nowrap opacity-60; }
+.caprow.vazio{ @apply cursor-default opacity-50 hover:bg-transparent; }
+.ok-dot{ @apply grid size-6 flex-none place-items-center rounded-full bg-success text-success-content text-xs; }
+.no-dot{ @apply size-6 flex-none rounded-full border-2 border-base-300; }
+.tabs{ @apply mb-4 flex gap-1 overflow-x-auto rounded-full border border-base-300 bg-base-100 p-1; }
+.tabs button{ @apply btn btn-ghost btn-sm rounded-full font-semibold whitespace-nowrap; }
+.tabs button.on{ background:var(--color-primary); color:var(--color-primary-content); border-color:var(--color-primary) }
+.flash{ @apply flex min-h-44 flex-col justify-center text-center text-lg; }
+.flash .exp{ @apply text-left; }
+.fig svg{ @apply max-w-full; }
+.lk{ @apply block border-b border-base-300 py-3 no-underline hover:text-primary; color:inherit }
+.lk span{ @apply block; }
+.prog{ @apply my-2 h-2 overflow-hidden rounded-full bg-base-300; }
+.prog i{ @apply block h-full bg-success; }
+.rimg{ @apply my-5; }
+.rimg img{ @apply mx-auto block max-w-full rounded-box; max-height:52vh }
+.rimg figcaption{ @apply mt-2 text-sm opacity-75; }
+.rimg .cred{ @apply block; }
+.chk{ @apply checkbox checkbox-primary checkbox-sm; }
+.btn:focus-visible,.opt:focus-visible,nav button:focus-visible,input:focus-visible{ outline:2px solid var(--color-primary); outline-offset:2px }
+@media (max-width:600px){ .stat b{ @apply text-xl; } .hide-sm{ display:none } .bar .n{ @apply w-16; } }
+
+}

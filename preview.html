@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisões em Radiologia</title>
+<meta name="description" content="Revisões em radiologia para residentes: questões no estilo CBR com imagens reais, revisão espaçada e acompanhamento do preceptor.">
+<meta name="theme-color" content="#EEF2F4" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0F161B" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header>
+ <div class="top"><div class="logo">R</div><div>
+  <h1>Revisões em Radiologia</h1>
+  <div class="sub" id="sub">Neuro, Tórax, Abdome, MSK e US, capítulo por capítulo</div></div>
+ </div>
+ <nav id="nav">
+  <button data-v="areas" class="on">Estudar</button>
+  <button data-v="revisao">Revisão<span class="badge" id="due" hidden></span></button>
+  <button data-v="desempenho">Meu desempenho</button>
+  <button data-v="painel" id="navPainel" hidden>Residentes</button>
+ </nav>
+</header>
+<main id="main"><div class="card"><p class="mut">Carregando…</p></div></main>
+<div id="zoom" hidden><img alt=""></div>
+<script src="config.js"></script>
+<script src="app.js?v=171a724c"></script>
+</body>
+</html>
