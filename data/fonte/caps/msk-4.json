@@ -42,13 +42,6 @@
  "questoes": [
   {
    "enunciado": "Achado incidental em RM de coluna torácica (sagitais T1, T2 e STIR, da esquerda para a direita). A lesão do corpo vertebral é mais compatível com:",
-   "imagem": {
-    "src": "img/msk_hemangioma_vert.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Wirbelkoerperhaemangiom_-_MRT_sagittal_T1_T2_STIR.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 3.0",
-    "alt": "RM sagital da coluna torácica em T1, T2 e STIR com lesão focal em corpo vertebral"
-   },
    "opcoes": [
     "Hemangioma vertebral típico, sem necessidade de seguimento",
     "Metástase, indicar biópsia",
@@ -56,7 +49,14 @@
     "Espondilodiscite, indicar punção"
    ],
    "correta": 0,
-   "explicacao": "Lesão com **sinal alto em T1 e T2 que cai no STIR** indica conteúdo de **gordura**: é o hemangioma vertebral típico, lesão \"não toque\". Metástases e mieloma costumam ter **sinal baixo em T1** (substituem a medula gordurosa) e alto no STIR. Hemangiomas atípicos (pouca gordura, sinal baixo em T1) podem exigir TC (pontos escleróticos) para confirmação."
+   "explicacao": "Lesão com **sinal alto em T1 e T2 que cai no STIR** indica conteúdo de **gordura**: é o hemangioma vertebral típico, lesão \"não toque\". Metástases e mieloma costumam ter **sinal baixo em T1** (substituem a medula gordurosa) e alto no STIR. Hemangiomas atípicos (pouca gordura, sinal baixo em T1) podem exigir TC (pontos escleróticos) para confirmação.",
+   "img": {
+    "src": "img/msk_hemangioma_vert.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Wirbelkoerperhaemangiom_-_MRT_sagittal_T1_T2_STIR.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "RM sagital da coluna torácica em T1, T2 e STIR com lesão focal em corpo vertebral"
+   }
   },
   {
    "enunciado": "Adolescente com lucência e irregularidade cortical na face posteromedial da metáfise distal do fêmur, sem massa de partes moles. A conduta adequada é:",
