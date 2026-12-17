@@ -8,14 +8,17 @@ function fmtData(iso){if(!iso)return '—';const [,m,d]=iso.slice(0,10).split('-
 function md(t){
  const L=esc(t||'').split('\n');let h='',inl=false;
  const il=s=>s.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
+ let tb=null;const fechaT=()=>{if(tb){h+='<div class="scroll"><table>'+tb.map((r,i)=>'<tr>'+r.map(c=>i?'<td>'+il(c)+'</td>':'<th>'+il(c)+'</th>').join('')+'</tr>').join('')+'</table></div>';tb=null}};
  for(const l of L){
+  if(/^\s*\|.*\|\s*$/.test(l)){if(inl){h+='</ul>';inl=false}if(/^\s*\|[\s:|-]+\|\s*$/.test(l))continue;(tb||(tb=[])).push(l.trim().slice(1,-1).split('|').map(c=>c.trim()));continue}
+  fechaT();
   if(/^\s*[-•]\s+/.test(l)){if(!inl){h+='<ul>';inl=true}h+='<li>'+il(l.replace(/^\s*[-•]\s+/,''))+'</li>';continue}
   if(inl){h+='</ul>';inl=false}
   if(/^#{1,6}\s/.test(l))h+='<h4>'+il(l.replace(/^#+\s/,''))+'</h4>';
   else if(/^&gt;\s?/.test(l))h+='<div class="box">'+il(l.replace(/^&gt;\s?/,''))+'</div>';
   else if(l.trim())h+='<p>'+il(l)+'</p>';
  }
- if(inl)h+='</ul>';return h;
+ if(inl)h+='</ul>';fechaT();return h;
 }
 function svgSeguro(src){
  try{const doc=new DOMParser().parseFromString(src,'image/svg+xml');const s=doc.documentElement;if(!s||s.nodeName!=='svg')return '';

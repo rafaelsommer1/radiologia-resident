@@ -9,7 +9,7 @@ Fontes:
 - Conteúdo escrito à mão: data/fonte/caps/<area>-<n>.json
   {visao, novidades, referencias, figuras, links, questoes, flash}
 """
-import json, os, sys, glob
+import json, os, sys, glob, random
 sys.path.insert(0, os.path.dirname(__file__))
 from livros import RUMACK, HELMS, GORE, WEBB, MAPA_Q
 
@@ -92,6 +92,13 @@ for f in glob.glob(os.path.join(RAIZ, 'data', 'fonte', 'caps', '*.json')):
             q = dict(q)
             q['id'] = f"{area}.{n}.{q.get('id') or k[0] + str(i + 1)}"
             q.setdefault('tipo', 'flash' if k == 'flash' else 'mc')
+            if q.get('opcoes') and q.get('embaralhar', True):
+                # alternativas escritas com a certa em primeiro: embaralha de forma fixa pelo id
+                rnd = random.Random(q['id'])
+                ordem = list(range(len(q['opcoes'])))
+                rnd.shuffle(ordem)
+                q['correta'] = ordem.index(q['correta'])
+                q['opcoes'] = [q['opcoes'][i] for i in ordem]
             c[k].append(q)
 
 # ---------- índice ----------

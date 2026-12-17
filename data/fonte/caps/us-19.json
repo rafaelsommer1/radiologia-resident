@@ -1,0 +1,157 @@
+{
+ "visao": "#### Técnica e anatomia\n- Transdutor linear de alta frequência, paciente com o pescoço estendido. Medir os três eixos de cada lobo e do nódulo; o istmo é medido no anteroposterior.\n- Relações: carótida e jugular laterais, esôfago posterior ao lobo esquerdo (não confundir com nódulo), músculos pré-tireoidianos anteriores.\n\n#### Doença difusa\n- **Tireoidite de Hashimoto**: parênquima heterogêneo e hipoecoico, com micronódulos hipoecoicos e septos ecogênicos (aspecto em \"favo\"), vascularização variável; pseudonódulos. Risco de linfoma tireoidiano (crescimento rápido de massa muito hipoecoica).\n- **Doença de Graves**: glândula aumentada e hipervascularizada (\"inferno tireoidiano\") e velocidades altas na artéria tireoidiana inferior.\n- **Tireoidite subaguda (de Quervain)**: áreas hipoecoicas mal definidas, dolorosas, **pouco vascularizadas**, que migram; não confundir com neoplasia.\n\n#### ACR TI-RADS: pontuação\n- **Composição**: cística ou quase toda cística 0; espongiforme 0; mista 1; sólida ou quase toda sólida 2.\n- **Ecogenicidade**: anecoico 0; hiper ou isoecoico 1; hipoecoico 2; muito hipoecoico (mais que a musculatura) 3.\n- **Forma**: mais largo que alto 0; **mais alto que largo** (no corte transversal) 3.\n- **Margens**: lisas ou mal definidas 0; lobuladas ou irregulares 2; **extensão extratireoidiana** 3.\n- **Focos ecogênicos** (somam-se todos): nenhum ou artefato em cauda de cometa grande 0; macrocalcificações 1; calcificação periférica (em casca) 2; **focos ecogênicos puntiformes** 3.\n\n#### ACR TI-RADS: categorias e conduta\n| Categoria | Pontos | PAAF se | Seguimento se |\n|---|---|---|---|\n| TR1 benigno | 0 | não | não |\n| TR2 não suspeito | 2 | não | não |\n| TR3 levemente suspeito | 3 | ≥ 2,5 cm | ≥ 1,5 cm |\n| TR4 moderadamente suspeito | 4–6 | ≥ 1,5 cm | ≥ 1,0 cm |\n| TR5 altamente suspeito | ≥ 7 | ≥ 1,0 cm | ≥ 0,5 cm |\n- Máximo de **quatro nódulos** puncionados, os de maior pontuação.\n\n#### Linfonodos\n- Suspeitos de metástase de carcinoma papilífero: microcalcificações, componente cístico, hiperecogenicidade (aspecto \"tireoidiano\"), vascularização periférica, forma arredondada. Níveis III, IV e VI são os mais acometidos.\n\n#### Classificação citológica (Bethesda)\n- I não diagnóstico; II benigno; III atipia de significado indeterminado; IV neoplasia folicular; V suspeito de malignidade; VI maligno. A edição de 2023 usa só uma designação por categoria e adiciona estimativas de risco de malignidade atualizadas.\n",
+ "novidades": "#### Diretriz da American Thyroid Association para câncer diferenciado (2025)\n- Substitui a de 2015, com o modelo **DATA** (diagnóstico, avaliação de risco e benefício, decisão de tratamento e avaliação de resposta).\n- Mais espaço para **vigilância ativa** e **lobectomia** nos cânceres de baixo risco, para os **testes moleculares** nas citologias indeterminadas e para os procedimentos **ablativos**; seguimento menos intenso nos pacientes de baixo risco.\n- A PAAF de nódulos menores que 1 cm continua desaconselhada na ausência de linfonodos suspeitos ou invasão local.\n\n#### Bethesda 2023\n- A 3ª edição do Sistema Bethesda para citopatologia tireoidiana unificou os nomes das categorias (a categoria III passou a ser só \"atipia de significado indeterminado\") e atualizou as faixas de risco de malignidade.\n",
+ "referencias": "- Rumack — Tratado de Ultrassonografia Diagnóstica, 5ª ed., capítulo de tireoide.\n- Tessler FN et al. ACR Thyroid Imaging, Reporting and Data System (TI-RADS): White Paper of the ACR TI-RADS Committee. J Am Coll Radiol. 2017;14(5):587-595.\n- Praw SS et al. Executive Summary of the 2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer. Thyroid. 2025;35(11):1214-1220. doi:10.1177/10507256251390877\n- Ali SZ et al. The 2023 Bethesda System for Reporting Thyroid Cytopathology. Thyroid. 2023;33(9):1039-1044.",
+ "links": [
+  {
+   "titulo": "ACR TI-RADS",
+   "url": "https://radiopaedia.org/search?q=ACR+TI-RADS",
+   "nota": ""
+  },
+  {
+   "titulo": "Tireoidite de Hashimoto",
+   "url": "https://radiopaedia.org/search?q=hashimoto+thyroiditis",
+   "nota": ""
+  },
+  {
+   "titulo": "Tireoidite de De Quervain",
+   "url": "https://radiopaedia.org/search?q=de+quervain+thyroiditis",
+   "nota": ""
+  },
+  {
+   "titulo": "Carcinoma papilífero da tireoide",
+   "url": "https://radiopaedia.org/search?q=papillary+thyroid+cancer",
+   "nota": ""
+  },
+  {
+   "titulo": "Nódulo espongiforme",
+   "url": "https://radiopaedia.org/search?q=spongiform+thyroid+nodule",
+   "nota": ""
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "Nódulo sólido, **muito hipoecoico**, mais alto que largo, margens lisas, sem focos ecogênicos, medindo 0,8 cm. Pelo ACR TI-RADS, a categoria e a conduta são:",
+   "opcoes": [
+    "TR5; seguimento ultrassonográfico",
+    "TR5; PAAF",
+    "TR4; PAAF",
+    "TR4; nenhuma conduta"
+   ],
+   "correta": 0,
+   "explicacao": "Sólido 2 + muito hipoecoico 3 + mais alto que largo 3 = 8 pontos (TR5). TR5 indica PAAF a partir de 1,0 cm e seguimento a partir de 0,5 cm; com 0,8 cm, seguimento."
+  },
+  {
+   "enunciado": "Nódulo espongiforme de 2,8 cm, sem outros achados. Pelo ACR TI-RADS:",
+   "opcoes": [
+    "TR1; nenhuma conduta",
+    "TR3; PAAF",
+    "TR2; seguimento",
+    "TR4; PAAF"
+   ],
+   "correta": 0,
+   "explicacao": "Espongiforme recebe 0 em composição e, por definição, não soma pontos de ecogenicidade (nódulos espongiformes pontuam 0 no total). É benigno: não precisa de PAAF nem seguimento."
+  },
+  {
+   "enunciado": "No ACR TI-RADS, focos ecogênicos com **artefato em cauda de cometa grande** dentro de componente cístico correspondem a:",
+   "opcoes": [
+    "Coloide, 0 ponto",
+    "Microcalcificações, 3 pontos",
+    "Macrocalcificações, 1 ponto",
+    "Calcificação periférica, 2 pontos"
+   ],
+   "correta": 0,
+   "explicacao": "A cauda de cometa grande corresponde a cristais de coloide e é sinal benigno. Focos puntiformes sem cauda de cometa (microcalcificações) valem 3 pontos."
+  },
+  {
+   "enunciado": "Glândula aumentada, difusamente hipervascularizada ao Doppler colorido, em paciente com hipertireoidismo e oftalmopatia. O diagnóstico mais provável é:",
+   "opcoes": [
+    "Doença de Graves",
+    "Tireoidite de Hashimoto em fase atrófica",
+    "Tireoidite subaguda",
+    "Bócio multinodular atóxico"
+   ],
+   "correta": 0,
+   "explicacao": "O padrão de \"inferno tireoidiano\" é típico da doença de Graves; na tireoidite subaguda as áreas acometidas são hipovascularizadas."
+  },
+  {
+   "enunciado": "Paciente com dor cervical, febre baixa e área hipoecoica mal definida, dolorosa à compressão e pouco vascularizada no lobo direito, que surgiu após infecção viral. O diagnóstico mais provável é:",
+   "opcoes": [
+    "Tireoidite subaguda de De Quervain",
+    "Carcinoma anaplásico",
+    "Linfoma tireoidiano",
+    "Adenoma folicular"
+   ],
+   "correta": 0,
+   "explicacao": "Lesões hipoecoicas mal definidas, dolorosas e hipovascularizadas no contexto pós-viral sugerem tireoidite subaguda; costumam migrar e regredir em semanas, e o seguimento evita punção desnecessária."
+  },
+  {
+   "enunciado": "Qual característica de linfonodo cervical é mais sugestiva de metástase de carcinoma papilífero da tireoide?",
+   "opcoes": [
+    "Microcalcificações e componente cístico",
+    "Hilo ecogênico preservado e forma alongada",
+    "Vascularização hilar",
+    "Eixo curto de 4 mm no nível IB"
+   ],
+   "correta": 0,
+   "explicacao": "Microcalcificações, degeneração cística, hiperecogenicidade e vascularização periférica são sinais de metástase de carcinoma papilífero."
+  },
+  {
+   "enunciado": "Pelo ACR TI-RADS, numa glândula com vários nódulos que preenchem critério de punção, recomenda-se puncionar:",
+   "opcoes": [
+    "No máximo quatro nódulos, os de maior pontuação",
+    "Todos os nódulos maiores que 1 cm",
+    "Apenas o maior nódulo",
+    "Apenas os nódulos com vascularização central"
+   ],
+   "correta": 0,
+   "explicacao": "O sistema limita a PAAF a até quatro nódulos, escolhidos pela pontuação e não só pelo tamanho."
+  },
+  {
+   "enunciado": "A diretriz de 2025 da American Thyroid Association para câncer diferenciado da tireoide, em relação à de 2015, dá mais espaço a:",
+   "opcoes": [
+    "Vigilância ativa e lobectomia nos tumores de baixo risco",
+    "Tireoidectomia total com iodo em todos os casos",
+    "PAAF de todos os nódulos subcentimétricos",
+    "Abandono dos testes moleculares"
+   ],
+   "correta": 0,
+   "explicacao": "A diretriz de 2025 reforça a individualização (modelo DATA), com vigilância ativa, lobectomia, testes moleculares e seguimento menos intenso no baixo risco.",
+   "novidade": "ATA 2025: mais vigilância ativa e lobectomia nos cânceres de baixo risco."
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "ACR TI-RADS: os cinco grupos de características?",
+   "resposta": "Composição, ecogenicidade, forma, margens e focos ecogênicos."
+  },
+  {
+   "enunciado": "Mais alto que largo: quantos pontos e em que corte?",
+   "resposta": "**3 pontos**, avaliado no corte **transversal**."
+  },
+  {
+   "enunciado": "Limiares de PAAF no ACR TI-RADS (TR3, TR4, TR5)?",
+   "resposta": "TR3 ≥ 2,5 cm; TR4 ≥ 1,5 cm; TR5 ≥ 1,0 cm."
+  },
+  {
+   "enunciado": "Limiares de seguimento no ACR TI-RADS (TR3, TR4, TR5)?",
+   "resposta": "TR3 ≥ 1,5 cm; TR4 ≥ 1,0 cm; TR5 ≥ 0,5 cm."
+  },
+  {
+   "enunciado": "Extensão extratireoidiana: quantos pontos?",
+   "resposta": "3 pontos (margens)."
+  },
+  {
+   "enunciado": "Inferno tireoidiano?",
+   "resposta": "Hipervascularização difusa ao Doppler, típica da doença de Graves."
+  },
+  {
+   "enunciado": "Bethesda IV?",
+   "resposta": "Neoplasia folicular (ou suspeita de neoplasia folicular)."
+  },
+  {
+   "enunciado": "Massa tireoidiana muito hipoecoica de crescimento rápido em paciente com Hashimoto?",
+   "resposta": "Pensar em **linfoma** tireoidiano."
+  }
+ ]
+}
