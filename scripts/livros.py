@@ -1,7 +1,7 @@
 # Índices dos livros-base. Neuro vem do plano do Neurorradio (Osborn).
 # Rumack 5ª ed. e Helms 5ª ed.: conferidos na página da Elsevier.
 # Gore & Levine: sumário da 4ª ed. (2015); a 5ª ed. (2021) pode numerar diferente.
-# Webb & Higgins: temas provisórios até conferir o sumário do livro.
+# Tórax: Webb, Müller & Naidich, High-Resolution CT of the Lung, 5ª ed. (sumário enviado pelo Rafael).
 
 RUMACK = {
  'livro': 'Rumack — Tratado de Ultrassonografia Diagnóstica', 'edicao': '5ª ed.',
@@ -44,22 +44,19 @@ GORE = {
  ]}
 
 WEBB = {
- 'livro': 'Webb & Higgins — Thoracic Imaging', 'edicao': '3ª ed.',
- 'nota': 'Temas provisórios: a ordem e os títulos serão ajustados ao sumário do livro.',
+ 'livro': 'Webb, Müller & Naidich — High-Resolution CT of the Lung', 'edicao': '5ª ed.',
+ 'nota': 'Sumário conferido nas fotos enviadas pelo Rafael (18/12). Capítulos 101-103 são complementares, fora do livro.',
  'partes': [
-  ('A', 'Bases', [(1,'Técnicas e anatomia radiográfica normal'),(2,'Anatomia na TC e TC de alta resolução'),(3,'Atelectasia e colapso lobar'),(4,'Padrões de doença pulmonar e sinais radiológicos')]),
-  ('B', 'Neoplasias e massas', [(5,'Nódulo pulmonar solitário'),(6,'Câncer de pulmão e estadiamento'),(7,'Outras neoplasias pulmonares e linfoma'),(8,'Mediastino: anatomia e massas'),(9,'Hilos pulmonares')]),
-  ('C', 'Pleura, parede e diafragma', [(10,'Pleura'),(11,'Parede torácica e diafragma')]),
-  ('D', 'Infecção e imunossupressão', [(12,'Infecções pulmonares'),(13,'Pulmão no imunossuprimido')]),
-  ('E', 'Doenças difusas', [(14,'Pneumonias intersticiais idiopáticas'),(15,'Pneumoconioses e doenças ocupacionais'),(16,'Lesão pulmonar por fármacos e radiação'),(17,'Sarcoidose e outras doenças granulomatosas'),(18,'Doenças císticas do pulmão')]),
-  ('F', 'Vias aéreas', [(19,'Traqueia e brônquios centrais'),(20,'Bronquiectasias e pequenas vias aéreas'),(21,'Enfisema e DPOC')]),
-  ('G', 'Circulação pulmonar e situações agudas', [(22,'Embolia pulmonar'),(23,'Hipertensão pulmonar'),(24,'Edema pulmonar'),(25,'Trauma torácico'),(26,'Radiologia na UTI'),(27,'Anomalias congênitas do tórax')]),
-  ('H', 'Cardiovascular', [(28,'Coração: técnicas e anatomia'),(29,'Doença arterial coronariana'),(30,'Cardiomiopatias e RM cardíaca'),(31,'Valvopatias'),(32,'Pericárdio'),(33,'Massas cardíacas'),(34,'Aorta torácica'),(35,'Cardiopatias congênitas no adulto')]),
+  ('I', 'Técnicas de TCAR e anatomia normal', [(1,'Aspectos técnicos da TC de alta resolução'),(2,'Anatomia pulmonar normal')]),
+  ('II', 'Abordagem diagnóstica e achados de TCAR', [(3,'Achados: opacidades lineares e reticulares'),(4,'Achados: nódulos múltiplos e opacidades nodulares'),(5,'Achados: opacificação do parênquima'),(6,'Achados: lesões císticas com ar'),(7,'Achados: atenuação pulmonar reduzida')]),
+  ('III', 'Diagnóstico das doenças pulmonares difusas pela TCAR', [(8,'Pneumonias intersticiais idiopáticas I: PIU/FPI e PINE'),(9,'Pneumonias intersticiais idiopáticas II: POC, PIA, BR-DPI, PID, PIL e FEPP'),(10,'Doenças do colágeno'),(11,'Neoplasias pulmonares difusas e doenças linfoproliferativas'),(12,'Sarcoidose'),(13,'Pneumoconioses e doenças ocupacionais e ambientais'),(14,'Pneumonite de hipersensibilidade e doenças pulmonares eosinofílicas'),(15,'Doenças pulmonares induzidas por fármacos e pneumonite actínica'),(16,'Doenças pulmonares infiltrativas diversas'),(17,'Infecções'),(18,'Edema pulmonar e SDRA'),(19,'Doenças pulmonares císticas'),(20,'Enfisema e DPOC'),(21,'Doenças das vias aéreas'),(22,'Hipertensão pulmonar e doença vascular pulmonar')]),
+  ('IV', 'Revisão em TCAR', [(23,'Glossário ilustrado de termos de TCAR'),(24,'Aspecto e características das doenças comuns')]),
+  ('C', 'Complementar (fora do livro)', [(101,'Pleura'),(102,'Radiologia na UTI'),(103,'Nódulo pulmonar solitário')]),
  ]}
 
 # questões com imagem já escritas → capítulo
 MAPA_Q = {'neuro-001':('neuro',2),'neuro-003':('neuro',2),'neuro-002':('neuro',6),'neuro-004':('neuro',8),'neuro-005':('neuro',15),'neuro-006':('neuro',17),
- 'torax-001':('torax',10),'torax-004':('torax',10),'torax-002':('torax',26),'torax-003':('torax',22),'torax-005':('torax',5),
+ 'torax-001':('torax',101),'torax-004':('torax',101),'torax-002':('torax',102),'torax-003':('torax',22),'torax-005':('torax',103),
  'abd-001':('abd',201),'abd-002':('abd',87),'abd-003':('abd',97),'abd-004':('abd',97),
  'msk-001':('msk',5),'msk-002':('msk',5),'msk-003':('msk',3),
  'us-001':('us',19),'us-002':('us',16),'us-003':('us',6),'us-004':('us',27)}

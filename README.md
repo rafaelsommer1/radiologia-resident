@@ -5,7 +5,7 @@ Revisão da residência capítulo por capítulo, em cinco áreas, cada uma com u
 | Área | Livro-base |
 |---|---|
 | Neuro | Osborn, *Encéfalo* |
-| Tórax | Webb & Higgins, *Thoracic Imaging* |
+| Tórax | Webb, Müller & Naidich, *High-Resolution CT of the Lung* (5ª ed.) |
 | Abdome | Gore & Levine, *Textbook of Gastrointestinal Radiology* |
 | MSK | Helms, *Fundamentals of Skeletal Radiology* |
 | US | Rumack, *Tratado de Ultrassonografia Diagnóstica* |
