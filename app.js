@@ -72,17 +72,54 @@ function resumoDe(resp){
  }
  return {n,a,e,areas,caps:capsR,dias};
 }
-function devidas(){const h=hoje();return Object.entries(meu).filter(([,r])=>r.proxima&&r.proxima<=h).map(([id])=>id)}
+function devidasTodas(){const h=hoje();return Object.entries(meu).filter(([,r])=>r.proxima&&r.proxima<=h).map(([id,r])=>{const f=estadoF(r);return [id,f?retr(diasEntre(r.ultima,h),f.s):0]}).sort((a,b)=>a[1]-b[1]).map(x=>x[0])}
+function revisadasHoje(){const h=hoje();return Object.values(meu).filter(r=>r.ult&&r.ult.data===h&&r.ult.rv).length}
+function devidas(){const c=cfg();const d=devidasTodas();if(!c.revDia)return d;return d.slice(0,Math.max(0,c.revDia-revisadasHoje()))}
 function capsDaArea(a){return (AREA[a]?AREA[a].partes:[]).flatMap(p=>p.caps)}
 
 // ---------- gravar ----------
 let fila=Promise.resolve();
-function salvar(qid,acertou,extra){
+// ---------- revisão espaçada: FSRS-5 (o algoritmo do Anki desde a versão 23.10) ----------
+// Parâmetros padrão do FSRS-5 (open-spaced-repetition). Estado guardado em ult.f = {s: estabilidade (dias), d: dificuldade 1-10, n: revisões, l: lapsos}.
+const W=[0.40255,1.18385,3.173,15.69105,7.1949,0.5345,1.4604,0.0046,1.54575,0.1192,1.01925,1.9395,0.11,0.29605,2.2698,0.2315,2.9898,0.51655,0.6621];
+const DEC=-0.5,FAT=19/81;
+const CFG_PADRAO={ret:0.9,revDia:100,sessao:30,max:365};
+function cfg(){let c={};try{c=JSON.parse(localStorage.getItem('spacedrad-cfg')||'{}')}catch(e){}const m=(usuario&&usuario.user_metadata&&usuario.user_metadata.rev_cfg)||{};return {...CFG_PADRAO,...c,...m}}
+const clampD=d=>Math.min(10,Math.max(1,d));
+const dIni=g=>clampD(W[4]-Math.exp(W[5]*(g-1))+1);
+const retr=(t,s)=>Math.pow(1+FAT*t/s,DEC);
+function diasEntre(a,b){if(!a||!b)return 0;const [y1,m1,d1]=a.split('-').map(Number),[y2,m2,d2]=b.split('-').map(Number);return Math.round((new Date(y2,m2-1,d2)-new Date(y1,m1-1,d1))/864e5)}
+function estadoF(x){
+ if(!x)return null;if(x.ult&&x.ult.f)return {...x.ult.f};
+ if(!((x.acertos||0)+(x.erros||0)))return null;
+ // histórico antigo (SM-2): estabilidade ≈ intervalo atual; dificuldade a partir do fator de facilidade
+ return {s:Math.max(1,x.int||1),d:clampD(9-((x.ef||2.5)-1.3)/1.7*6),n:(x.acertos||0)+(x.erros||0),l:x.erros||0};
+}
+function passoF(f,g,t){
+ if(!f)return {s:W[g-1],d:dIni(g),n:1,l:g===1?1:0};
+ let s;
+ if(t<1){s=f.s*Math.exp(W[17]*(g-3+W[18]));if(g>=3)s=Math.max(s,f.s)}
+ else{const R=retr(t,f.s);
+  if(g===1)s=Math.min(f.s,W[11]*Math.pow(f.d,-W[12])*(Math.pow(f.s+1,W[13])-1)*Math.exp(W[14]*(1-R)));
+  else s=f.s*(1+Math.exp(W[8])*(11-f.d)*Math.pow(f.s,-W[9])*(Math.exp(W[10]*(1-R))-1)*(g===2?W[15]:1)*(g===4?W[16]:1));}
+ let d=f.d+(-W[6]*(g-3))*(10-f.d)/9;d=clampD(W[7]*dIni(4)+(1-W[7])*d);
+ return {s:Math.max(0.1,s),d,n:(f.n||0)+1,l:(f.l||0)+(g===1?1:0)};
+}
+function intervaloF(f,g){if(g===1)return 1;const c=cfg();const i=f.s/FAT*(Math.pow(c.ret,1/DEC)-1);return Math.min(c.max,Math.max(1,Math.round(i)))}
+function previaF(base,g){const h=hoje();const f=passoF(estadoF(base),g,base&&base.ultima?diasEntre(base.ultima,h):0);return intervaloF(f,g)}
+const fmtInt=d=>d<30?d+' d':d<365?Math.round(d/30)+' m':(d/365).toFixed(1).replace('.',',')+' a';
+const anterior={}; // estado antes da resposta, para trocar a nota (Difícil/Bom/Fácil) sem contar duas vezes
+function salvar(qid,acertou,extra,nota){
+ const g=nota||(acertou?3:1);
+ if(!(qid in anterior)||!(extra&&extra.troca))anterior[qid]=meu[qid]||null;
+ const base=anterior[qid];
  const h=hoje();const {area,n:cn}=partesId(qid);const ci=CAPI[ckey(area,cn)];
- const s=meu[qid]||{int:0,ef:2.5,acertos:0,erros:0,hist:{}};const n={...s,hist:{...(s.hist||{})}};
- if(acertou){n.acertos++;n.int=s.int<1?3:s.int<3?7:Math.round(s.int*s.ef);n.ef=Math.min(3,s.ef+.1)}
- else{n.erros++;n.int=1;n.ef=Math.max(1.3,s.ef-.2)}
- n.area=area;n.tema=ci?`Cap. ${cn} · ${ci.titulo}`:'';n.proxima=addDias(h,n.int);n.ultima=h;n.ult={data:h,ok:acertou,...extra};
+ const s=base||{int:0,ef:2.5,acertos:0,erros:0,hist:{}};const n={...s,hist:{...(s.hist||{})}};
+ const f=passoF(estadoF(base),g,base&&base.ultima?diasEntre(base.ultima,h):0);
+ if(g>1)n.acertos=(s.acertos||0)+1;else n.erros=(s.erros||0)+1;
+ n.int=intervaloF(f,g);n.ef=Math.round(f.d*100)/100;
+ const ex={...(extra||{})};delete ex.troca;
+ n.area=area;n.tema=ci?`Cap. ${cn} · ${ci.titulo}`:'';n.proxima=addDias(h,n.int);n.ultima=h;n.ult={data:h,ok:g>1,g,f,...ex};
  n.hist[h]=(n.hist[h]||0)+1;const ks=Object.keys(n.hist).sort();while(ks.length>60)delete n.hist[ks.shift()];
  meu[qid]=n;atualizaBadge();
  if(!(sb&&uid))return;
@@ -144,12 +181,25 @@ function itemHTML(q,r){
   if(!r||!r.rev)h+=`<div class="row" style="justify-content:center;margin-top:10px"><button class="btn p" data-rev="${esc(q.id)}">Mostrar resposta</button></div>`;
   else{
    h+=`<div class="exp">${md(q.resposta||q.explicacao)}</div>`;
-   if(r.g===undefined)h+=`<div class="row" style="margin-top:10px;justify-content:center"><span class="mut">Como foi?</span><button class="btn bad" data-grade="0" data-q="${esc(q.id)}">Errei</button><button class="btn ok" data-grade="1" data-q="${esc(q.id)}">Acertei</button></div>`;
-   else h+=`<p class="mut" style="margin-top:8px">${r.g?'✓ Acerto: volta em alguns dias.':'✗ Erro: volta amanhã na Revisão.'}</p>`;
+   if(r.g===undefined)h+=botoesNota(q.id,meu[q.id]||null,[1,2,3,4],'grade');
+   else h+=`<p class="mut" style="margin-top:8px">${r.g?'✓ Volta em '+fmtInt((meu[q.id]||{}).int||1)+'.':'✗ Volta amanhã na Revisão.'}</p>`;
   }
  }
  return h;
 }
+const NOTAS={1:['De novo','bad'],2:['Difícil',''],3:['Bom','p'],4:['Fácil','']};
+function botoesNota(qid,base,gs,attr){return `<div class="notas"><span class="mut">Como foi?</span>${gs.map(g=>`<button class="btn ${NOTAS[g][1]}" data-${attr}="${g}" data-q="${esc(qid)}">${NOTAS[g][0]}<small>${fmtInt(previaF(base,g))}</small></button>`).join('')}</div>`}
+function rodapeItem(q,r,ult){
+ if(!r)return '';
+ if(r.i!==undefined){
+  if(r.i===q.correta&&r.n===undefined)return `<div style="margin-top:12px">${botoesNota(q.id,anterior[q.id]||null,[2,3,4],'nota')}<p class="mut" style="text-align:center;margin-top:4px">Escolha conforme a dificuldade (Bom é o padrão). O intervalo segue o algoritmo FSRS.</p></div>`;
+  return `<div class="row" style="justify-content:space-between;margin-top:12px"><span class="mut">${r.i===q.correta?'':'Volta amanhã na Revisão.'}</span><button class="btn p" data-prox="1">${ult?'Ver resultado':'Próxima →'}</button></div>`;
+ }
+ if(r.g!==undefined)return `<div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn p" data-prox="1">${ult?'Ver resultado':'Próxima →'}</button></div>`;
+ return '';
+}
+function chaveResp(a,qid){return a&&a===rev?'p'+a.pos:qid}
+function reaprender(a,qid,g){if(a===rev&&g===1&&!a.repetidos[qid]){a.repetidos[qid]=1;a.fila.push(qid)}}
 function alvoAtual(){return rota.v==='revisao'?rev:pratica}
 
 // ---------- views ----------
@@ -224,18 +274,29 @@ function vPratica(k,tipo,c){
  if(p.pos>=p.fila.length)return h+`<div class="card"><h2>${p.certas} de ${p.fila.length} certas</h2><p class="mut">As erradas voltam amanhã na Revisão; as certas, em alguns dias.</p><div class="row"><button class="btn p" data-refazer="0">Continuar</button>${concluidos()[k]?'':`<button class="btn" data-concluir="${k}">Marcar capítulo como concluído</button>`}</div></div>`;
  const q=itemPorId(p.fila[p.pos]);const r=p.resp[q.id]||null;
  h+=`<div class="card${q.tipo==='flash'?' flash':''}">${itemHTML(q,r)}`;
- if(r&&(r.i!==undefined||r.g!==undefined))h+=`<div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn p" data-prox="1">${p.pos+1<p.fila.length?'Próxima →':'Ver resultado'}</button></div>`;
+ h+=rodapeItem(q,r,p.pos+1>=p.fila.length);
  return h+'</div>';
 }
+function vAjustes(){const c=cfg();const op=(v,l,a)=>`<option value="${v}" ${a==v?'selected':''}>${l}</option>`;
+ return `<div class="card"><div class="kicker">Ajustes da revisão</div><form id="fCfg" style="display:grid;gap:10px;max-width:420px">
+ <label>Retenção desejada<br><select name="ret">${[[0.8,'80% (menos revisões)'],[0.85,'85%'],[0.9,'90% (recomendado)'],[0.95,'95% (mais revisões)']].map(([v,l])=>op(v,l,c.ret)).join('')}</select></label>
+ <label>Máximo de revisões por dia (0 = sem limite)<br><input type="text" inputmode="numeric" name="revDia" value="${c.revDia}" style="flex:none"></label>
+ <label>Itens por sessão<br><input type="text" inputmode="numeric" name="sessao" value="${c.sessao}" style="flex:none"></label>
+ <label>Intervalo máximo<br><select name="max">${[[90,'3 meses'],[180,'6 meses'],[365,'1 ano'],[730,'2 anos']].map(([v,l])=>op(v,l,c.max)).join('')}</select></label>
+ <div class="row"><button class="btn p">Salvar</button><button type="button" class="btn" data-ajustes="0">Fechar</button></div>
+ <p class="mut">A retenção desejada é a chance de você lembrar de cada item no dia em que ele volta. Mais alta = intervalos menores e mais revisões. O agendamento usa o FSRS, o mesmo algoritmo do Anki.</p></form></div>`}
+let verAjustes=false;
 function vRevisao(){
- if(!rev){const d=devidas().sort(()=>Math.random()-.5).slice(0,30);rev={fila:d,pos:0,resp:{},certas:0,pronto:false};
+ const c=cfg();
+ const topo=`<div class="row" style="justify-content:space-between;margin-bottom:10px"><span class="mut">${devidasTodas().length} pendentes · ${revisadasHoje()} revisadas hoje${c.revDia?' · limite '+c.revDia+'/dia':''}</span><button class="btn" data-ajustes="1">⚙ Ajustes</button></div>`+(verAjustes?vAjustes():'');
+ if(!rev){const d=devidas().slice(0,Math.max(1,+c.sessao||30));rev={fila:d,pos:0,resp:{},certas:0,pronto:false,repetidos:{}};
   Promise.all([...new Set(d.map(id=>{const p=partesId(id);return p.area+'|'+p.n}))].map(x=>{const [a,n]=x.split('|');return carregaCap(a,+n).catch(()=>null)})).then(()=>{rev.fila=rev.fila.filter(id=>itemPorId(id));rev.pronto=true;render()})}
- if(!rev.pronto)return `<div class="card"><p class="mut">Carregando a revisão…</p></div>`;
- if(!rev.fila.length)return `<div class="card"><h2>Nada para revisar hoje</h2><p class="mut">O que você responde nos capítulos volta aqui em intervalos crescentes; o que você erra volta no dia seguinte.</p></div>`;
- if(rev.pos>=rev.fila.length)return `<div class="card"><h2>Revisão concluída</h2><p class="mut">${rev.certas} de ${rev.fila.length} certas.</p><button class="btn p" data-novarev="1">Atualizar</button></div>`;
- const q=itemPorId(rev.fila[rev.pos]);const r=rev.resp[q.id]||null;const {area,n}=partesId(q.id);const ci=CAPI[ckey(area,n)];
- let h=`<div class="row" style="justify-content:space-between;margin-bottom:10px"><span class="kicker">Revisão espaçada · ${esc(AREA[area]?AREA[area].nome:area)}${ci?', cap. '+(n>200?'compl.':n):''}</span><span class="mut">${rev.pos+1} de ${rev.fila.length}</span></div><div class="card${q.tipo==='flash'?' flash':''}">${itemHTML(q,r)}`;
- if(r&&(r.i!==undefined||r.g!==undefined))h+=`<div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn p" data-prox="1">Próxima →</button></div>`;
+ if(!rev.pronto)return topo+`<div class="card"><p class="mut">Carregando a revisão…</p></div>`;
+ if(!rev.fila.length){const resto=devidasTodas().length;return topo+`<div class="card"><h2>${resto?'Limite de hoje atingido':'Nada para revisar hoje'}</h2><p class="mut">${resto?`Você já fez ${revisadasHoje()} revisões hoje. Ainda há ${resto} pendentes; aumente o limite em Ajustes se quiser continuar.`:'O que você responde nos capítulos volta aqui no momento certo para não esquecer: o que você erra volta no dia seguinte, e o que acerta volta em intervalos cada vez maiores.'}</p></div>`}
+ if(rev.pos>=rev.fila.length){const mais=devidas().length;return topo+`<div class="card"><h2>Sessão concluída</h2><p class="mut">${rev.certas} acertos em ${rev.fila.length} respostas.${mais?` Ainda há ${mais} para hoje.`:''}</p><button class="btn p" data-novarev="1">${mais?'Próxima sessão':'Atualizar'}</button></div>`}
+ const q=itemPorId(rev.fila[rev.pos]);const r=rev.resp[chaveResp(rev,q.id)]||null;const {area,n}=partesId(q.id);const ci=CAPI[ckey(area,n)];
+ let h=topo+`<div class="row" style="justify-content:space-between;margin-bottom:10px"><span class="kicker">Revisão espaçada · ${esc(AREA[area]?AREA[area].nome:area)}${ci?', cap. '+(n>200?'compl.':n):''}</span><span class="mut">${rev.pos+1} de ${rev.fila.length}</span></div><div class="card${q.tipo==='flash'?' flash':''}">${itemHTML(q,r)}`;
+ h+=rodapeItem(q,r,false);
  return h+'</div>';
 }
 function barrasAreas(areas,capsFeitos){
@@ -282,6 +343,8 @@ function detalheAluno(a){
  return h+`<p class="mut">Desde ${fmtData(a.inicio)}</p></div>`;
 }
 function atualizaBadge(){const n=devidas().length,b=$('#due');if(!b)return;b.hidden=!n;b.textContent=n}
+function medeHdr(){const h=document.querySelector('header');if(h)document.documentElement.style.setProperty('--hdr',h.offsetHeight+'px')}
+window.addEventListener('resize',medeHdr);
 function render(){
  if(!usuario){$('#nav').hidden=true;$('#main').innerHTML=vPortao();const fl=$('#flogin');if(fl)fl.onsubmit=entrar;return}
  $('#nav').hidden=false;
@@ -292,7 +355,7 @@ function render(){
  $('#sub').innerHTML=`${esc(usuario.email||'')} · ${Object.keys(concluidos()).length} capítulos concluídos · <button class="lnk" data-senha="1">${usuario.user_metadata&&usuario.user_metadata.rev_senha?'Trocar senha':'Criar senha'}</button> · <button class="lnk" data-logout="1">Sair</button>`;
  if(rota.v==='cap'&&!caps[ckey(rota.area,rota.n)]&&CAPI[ckey(rota.area,rota.n)])carregaCap(rota.area,rota.n).then(render).catch(()=>aviso('Não consegui abrir o capítulo.'));
  document.documentElement.dataset.area=rota.area||'';$('#main').innerHTML=({areas:vAreas,area:vArea,cap:vCap,revisao:vRevisao,desempenho:vDesempenho,painel:vPainel}[rota.v]||vAreas)();
- aplicaFiltro();atualizaBadge();
+ aplicaFiltro();atualizaBadge();medeHdr();
 }
 function ir(r){rota=r;pratica=r.v==='cap'?pratica:null;try{history.replaceState(null,'','#'+hashDe(r))}catch(e){}render();window.scrollTo(0,0)}
 
@@ -303,6 +366,12 @@ function resetFiltro(){filtro.b=100;filtro.c=100;filtro.inv=false}
 document.addEventListener('input',e=>{const f=e.target.dataset&&e.target.dataset.f;if(f){filtro[f]=+e.target.value;aplicaFiltro()}});
 document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.soimg){const c=caps[pratica.chave];pratica=montaPratica(pratica.chave,'q',c,e.target.checked);render()}});
 document.addEventListener('submit',async e=>{
+ if(e.target.id==='fCfg'){e.preventDefault();const f=new FormData(e.target);const num=(v,lo,hi,d)=>{v=parseInt(v,10);return isNaN(v)?d:Math.min(hi,Math.max(lo,v))};
+  const c={ret:+f.get('ret')||0.9,revDia:num(f.get('revDia'),0,2000,100),sessao:num(f.get('sessao'),5,200,30),max:+f.get('max')||365};
+  try{localStorage.setItem('spacedrad-cfg',JSON.stringify(c))}catch(_){}
+  if(usuario)usuario={...usuario,user_metadata:{...(usuario.user_metadata||{}),rev_cfg:c}};
+  if(sb&&uid){const {error}=await sb.auth.updateUser({data:{rev_cfg:c}});if(error)aviso('Ajustes salvos só neste aparelho.')}
+  verAjustes=false;rev=null;render();return}
  if(e.target.id!=='fSenha')return;e.preventDefault();
  const a=$('#senha1').value,b=$('#senha2').value,m=$('#smsg');
  if(a.length<8){m.textContent='Use pelo menos 8 caracteres.';return}
@@ -332,11 +401,13 @@ document.addEventListener('click',e=>{
  if(d.prox){const a=alvoAtual();if(a){a.pos++;resetFiltro();render();window.scrollTo(0,0)}return}
  if(d.novarev){rev=null;render();return}
  if(d.aluno){alunoAberto=alunoAberto===d.aluno?null:d.aluno;render();return}
- if(d.rev){const a=alvoAtual();if(a){a.resp[d.rev]={rev:true};render()}return}
- if(d.grade!==undefined){const a=alvoAtual();const q=itemPorId(d.q);if(!a||!q)return;const r=a.resp[q.id]||{rev:true};if(r.g!==undefined)return;r.g=+d.grade;a.resp[q.id]=r;if(r.g)a.certas++;salvar(q.id,!!r.g,{g:r.g});render();return}
+ if(d.ajustes!==undefined){verAjustes=d.ajustes==='1';render();return}
+ if(d.rev){const a=alvoAtual();if(a){a.resp[chaveResp(a,d.rev)]={rev:true};render()}return}
+ if(d.nota!==undefined){const a=alvoAtual();const q=itemPorId(d.q);if(!a||!q)return;const k=chaveResp(a,q.id);const r=a.resp[k];if(!r||r.n!==undefined)return;const g=+d.nota;r.n=g;if(g!==3)salvar(q.id,true,{i:r.i,troca:1,...(a===rev?{rv:1}:{})},g);a.pos++;resetFiltro();render();window.scrollTo(0,0);return}
+ if(d.grade!==undefined){const a=alvoAtual();const q=itemPorId(d.q);if(!a||!q)return;const k=chaveResp(a,q.id);const r=a.resp[k]||{rev:true};if(r.g!==undefined)return;const g=+d.grade;r.g=g>1?1:0;r.n=g;a.resp[k]=r;if(r.g)a.certas++;salvar(q.id,g>1,a===rev?{rv:1}:{},g);reaprender(a,q.id,g);a.pos++;resetFiltro();render();window.scrollTo(0,0);return}
  if(t.classList.contains('opt')){
-  const a=alvoAtual();const q=itemPorId(d.q);if(!a||!q||a.resp[q.id])return;const i=+d.i;
-  a.resp[q.id]={i};if(i===q.correta)a.certas++;salvar(q.id,i===q.correta,{i});render();
+  const a=alvoAtual();const q=itemPorId(d.q);if(!a||!q)return;const k=chaveResp(a,q.id);if(a.resp[k])return;const i=+d.i;
+  a.resp[k]={i};const ok=i===q.correta;if(ok)a.certas++;salvar(q.id,ok,{i,...(a===rev?{rv:1}:{})});reaprender(a,q.id,ok?3:1);render();
  }
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#zoom').hidden=true});
