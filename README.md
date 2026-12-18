@@ -35,3 +35,5 @@ Revisão da residência capítulo por capítulo, em cinco áreas, cada uma com u
 ## Imagens
 
 As imagens vêm do Wikimedia Commons, com licença livre (CC BY ou CC BY-SA, conferida no Commons). O autor, a licença e o link para a página original aparecem embaixo de cada imagem. Muitas são do radiologista Hellerhoff.
+
+Ícones das áreas: [Healthicons](https://healthicons.org) (CC0).
