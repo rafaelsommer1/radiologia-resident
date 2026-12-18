@@ -1,0 +1,604 @@
+{
+ "visao": "#### Onde estamos\nA **PET/TC** combina a informação metabólica do radiofármaco com a anatomia da TC no mesmo exame. No trato gastrointestinal, o traçador dominante é a **¹⁸F-FDG** (fluordesoxiglicose), análogo da glicose captado por células com metabolismo glicolítico alto; ela entra pelos transportadores GLUT, é fosforilada pela hexoquinase e fica retida na célula. A FDG não é específica de câncer: **inflamação, infecção e captação fisiológica** do intestino também captam. Outros traçadores ganharam espaço: **⁶⁸Ga-DOTATATE/DOTATOC** (receptores de somatostatina) nos tumores neuroendócrinos e **FAPI** (inibidor da proteína de ativação de fibroblastos) em tumores com estroma desmoplásico, como câncer gástrico de células em anel de sinete e doença peritoneal.\n\n#### Técnica e preparo\n- **Jejum** de 4 a 6 horas; glicemia de preferência abaixo de 150 a 200 mg/dL, pois a hiperglicemia compete com a FDG e reduz a captação tumoral.\n- Evitar **exercício** nas 24 horas anteriores (captação muscular) e manter o paciente **aquecido** (evita captação na gordura marrom).\n- Aquisição cerca de **60 minutos** após a injeção; a TC pode ser de baixa dose (correção de atenuação e localização) ou diagnóstica com contraste.\n- A padronização da EANM (versão 2.0) define preparo, atividade injetada, tempo de captação, reconstrução e controle de qualidade para que o **SUV** seja comparável entre exames e centros (Boellaard et al., 2015).\n- **SUV** (valor de captação padronizado) = concentração no tecido / (atividade injetada / peso); depende de glicemia, tempo, peso, reconstrução e aparelho; **SUVmax** é o mais usado, e o **SUL** corrige pela massa magra.\n\n#### Captação fisiológica no trato GI\n- **Faringe e anel de Waldeyer** (tonsilas), glândulas salivares.\n- **Esôfago distal** e junção esofagogástrica: captação linear leve, que aumenta com esofagite de refluxo.\n- **Estômago**: captação difusa variável, maior quando pouco distendido.\n- **Intestino delgado e cólon**: captação **difusa ou segmentar** da musculatura lisa, da mucosa e do tecido linfoide; maior no **ceco** e no **cólon direito**, e na região retossigmoide.\n- **Metformina** aumenta muito a captação intestinal, sobretudo no **cólon**, e pode mascarar lesões; a captação se acumula principalmente no **lúmen** e exige suspensão do fármaco por vários dias para normalizar (Tsuchida et al., 2022).\n- Padrão **difuso e contínuo** ao longo de um segmento costuma ser fisiológico ou inflamatório; **foco** intenso é mais suspeito.\n\n@img pet_gastrite.jpg | Gastrite no PET-CT com FDG: alta captação de glicose na parede gástrica; o FDG-PET mostra tanto inflamação quanto tumores malignos (descrição da fonte). | Hg6996 | CC0 | Gastritis PET.jpg\n\n#### Inflamação e infecção\n- **Gastrite**, **esofagite** (refluxo, radiação, cândida), **colite** (infecciosa, inflamatória, isquêmica, por imunoterapia) e **doença de Crohn** captam FDG.\n- **Colite por inibidores de checkpoint** (imunoterapia): captação difusa ou segmentar do cólon é uma toxicidade relevante a reconhecer no reestadiamento.\n- **Diverticulite**, **apendicite**, abscessos e fístulas captam intensamente.\n- A FDG pode ajudar a avaliar **atividade inflamatória** na doença de Crohn, mas a enterografia por RM ou TC continua sendo a base.\n\n#### Incidentaloma colorretal\n- Captação **focal** incidental no cólon ou reto ocorre em cerca de **3,6%** dos exames de PET com FDG; quando investigada por colonoscopia ou histologia, cerca de **68%** correspondem a lesões **malignas ou pré-malignas** (adenomas avançados); o **SUV não diferencia** com segurança benigno, pré-maligno e maligno (Treglia et al., 2014).\n- Metanálise posterior mostrou sensibilidade de 0,87 e especificidade de 0,83 da PET/TC para caracterizar captações focais colorretais (Son e Kim, 2019).\n- **Conduta**: captação focal colorretal sem explicação na TC justifica **colonoscopia**; captação difusa segmentar geralmente não.\n\n@img abd_reto_petct.jpg | PET/TC (reformatações coronais, sagitais e axiais) no estadiamento de câncer de reto, com captação no tumor primário. | Hg6996 | Domínio público | RectalCancerStagingInPETCT+arrow.jpg\n\n#### Esôfago e estômago\n- **Câncer de esôfago**: a PET/TC é usada no estadiamento para detectar **metástases a distância** e linfonodos não regionais, e reduz laparotomias e esofagectomias fúteis; tem resolução limitada para profundidade de invasão (T), que é papel da ecoendoscopia.\n- Na **resposta à terapia neoadjuvante**, a redução da captação associa-se a melhor resposta histológica, mas a esofagite actínica gera falso-positivos.\n- **Pseudoacalasia**: o tumor da junção esofagogástrica que simula acalasia aparece como foco metabolicamente ativo.\n- **Câncer gástrico**: a captação depende do tipo histológico; adenocarcinomas do tipo **intestinal** captam mais; **tipos difusos, mucinosos e em anel de sinete** captam **pouco**, limitando a FDG.\n- **GIST**: capta FDG; a queda rápida da captação após **imatinibe** (dias a semanas) indica resposta, antes da redução do tamanho.\n- **Linfoma gástrico e intestinal**: em geral muito ávido por FDG (linfoma difuso de grandes células B); o MALT pode captar pouco.\n\n@img abd_esofago_pseudoacalasia_pet.jpg | Esofagograma e PET-CT: pseudoacalasia por carcinoma da junção esofagogástrica com estenose acentuada; o PET mostra o tumor metabolicamente ativo na junção. | Hellerhoff | CC BY-SA 4.0 | Pseudoachalasie bei Karzinom des oesophagogastralen Uebergangs 64M - RF und PET-CT - 001.jpg\n\n#### Intestino delgado, cólon, reto e ânus\n- **Linfoma do delgado**: espessamento circunferencial com captação intensa; a FDG integra o estadiamento e a resposta pelos **critérios de Lugano** (escala de Deauville de 5 pontos) (Cheson et al., 2014).\n- **Câncer colorretal**: a PET/TC **não** é exame de estadiamento inicial de rotina, mas é útil em **recidiva** suspeita (CEA em ascensão com imagem convencional negativa), antes de **ressecção de metástases** hepáticas ou pulmonares (para excluir doença extra-hepática) e na diferenciação de fibrose × recidiva pré-sacral.\n- **Tumores mucinosos** captam pouco (falso-negativo).\n- **Carcinoma do canal anal**: a PET/TC ajuda no estadiamento linfonodal (inguinal) e no planejamento da radioterapia.\n- **Tumores neuroendócrinos** bem diferenciados captam pouca FDG; o exame de escolha é a **PET com análogo da somatostatina** (⁶⁸Ga-DOTATATE/DOTATOC); captação alta de FDG indica tumor menos diferenciado e pior prognóstico.\n\n@img tc_pet_linfoma_ileo_terminal.jpg | TC e PET-CT: linfoma de células B do íleo terminal, com espessamento parietal circunferencial e homogêneo, alargamento da luz e captação intensa de FDG. | Hellerhoff | CC BY-SA 4.0 | Lymphom terminales Ileum 74M - CT 3 Eb und PET-CT axial - 001.jpg\n\n@img abd_pet_dotatoc.jpg | PET/TC com 68Ga-DOTATOC em tumor neuroendócrino: múltiplos focos de captação (metástases ósseas e outras) não identificáveis na TC isolada. | Hg6996 | Domínio público | Ga68Dotatoc.jpg\n\n#### Peritônio\n- Implantes peritoneais pequenos (< 1 cm) e mucinosos são difíceis na FDG; a TC com contraste e a RM com difusão são complementares.\n- O **FAPI** tem mostrado detecção muito superior de **metástases peritoneais** e linfonodais em câncer gástrico, inclusive nos tipos mucinoso e em anel de sinete (Ruan et al., 2023; Sun et al., 2024).\n\n#### Armadilhas\n- **Falso-positivos**: captação fisiológica intestinal, metformina, inflamação, pós-operatório recente, pós-radioterapia, granulomas, pólipos benignos.\n- **Falso-negativos**: tumores mucinosos, em anel de sinete, neuroendócrinos bem diferenciados, lesões pequenas (< 8-10 mm), hiperglicemia, proximidade com bexiga ou com captação fisiológica intensa.\n- **Desalinhamento** entre PET e TC (respiração, peristalse) pode deslocar um foco para a alça errada: confira nas imagens de fusão e nas reconstruções.\n\n#### Leitura sistemática da PET/TC do abdome\n- Comece pela **MIP** (projeção de intensidade máxima) para ter a visão geral da distribuição do traçador e dos focos fora do padrão fisiológico.\n- Depois percorra as **fusões** axiais, coronais e sagitais, sempre correlacionando cada foco com uma estrutura na TC: parede de alça, linfonodo, implante, fígado, osso.\n- Compare a captação do foco com referências internas: **pool sanguíneo do mediastino** e **fígado** (base da escala de Deauville no linfoma).\n- Descreva **localização, padrão (focal, segmentar, difuso), intensidade (SUVmax)** e o achado correspondente na TC; registre glicemia, tempo de captação e medicações relevantes (metformina, fatores de crescimento).\n- No seguimento, compare com exame no **mesmo aparelho e protocolo**, e com intervalo adequado após quimioterapia (de preferência 2 a 3 semanas ou mais) e radioterapia (de preferência 2 a 3 meses ou mais), para reduzir falso-positivos inflamatórios.\n- A TC da PET/TC também deve ser lida: achados sem captação (cistos, metástases mucinosas, hérnias, obstrução) mudam conduta.\n\n#### PET/RM\n- A **PET/RM** combina o metabolismo com o contraste de partes moles da RM e menor radiação.\n- No trato GI, interessa sobretudo para **reto** (estadiamento local e linfonodal com RM pélvica no mesmo exame), **fígado** (metástases pequenas com difusão e gadoxetato) e pacientes **jovens** com linfoma ou doença inflamatória.\n- Limitações: custo, disponibilidade, tempo de exame e correção de atenuação baseada na RM.\n\n#### Fatores de crescimento, quimioterapia e radioterapia\n- **Fatores estimuladores de colônias** (G-CSF) aumentam a captação difusa da **medula óssea** e do **baço**, o que pode simular infiltração.\n- Após **quimioterapia**, a captação difusa da medula e a inflamação mucosa do intestino (mucosite) são comuns.\n- Após **radioterapia**, o campo irradiado pode captar por semanas a meses (esofagite, proctite, enterite actínica).\n- **Pós-operatório**: anastomoses, estomas, drenos e cicatrizes captam por semanas; não confundir com recidiva precoce.\n- **Biópsia ou polipectomia** recente também pode deixar foco inflamatório.\n\n#### Captação fisiológica fora do trato GI que confunde o abdome\n- **Musculatura**: exercício, tensão ou contrações involuntárias aumentam a captação em músculos do pescoço, paravertebrais, psoas e diafragma; o padrão simétrico e alongado, acompanhando o músculo, ajuda a reconhecer.\n@img pet_captacao_muscular.jpg | PET/TC com FDG: captação muscular fisiológica (descrição da fonte), em reconstruções volumétricas e MIP. | Hg6996 | Domínio público | PET physiologic muscle activity.jpg\n- **Gordura marrom**: supraclavicular, paravertebral e perirrenal, mais comum em jovens e no frio.\n- **Vias urinárias**: rins, ureteres e bexiga excretam FDG; um ureter com urina retida pode simular linfonodo retroperitoneal ou implante pélvico; conferir na TC e, se preciso, em imagens tardias após diurese.\n- **Útero e ovários**: endométrio na fase menstrual e ovário na ovulação captam fisiologicamente em mulheres em idade fértil.\n- **Fígado e baço**: captação difusa moderada é normal; o baço acima do fígado pode indicar ativação medular, G-CSF ou infiltração.\n\n#### Pérolas para a prova e para o laudo\n- FDG: **GLUT + hexoquinase**, retenção como FDG-6-fosfato.\n- **Glicemia alta** reduz captação tumoral; frio aumenta gordura marrom; exercício aumenta músculo.\n- **Metformina**: captação intestinal intensa (sobretudo cólon).\n- **Foco colorretal incidental**: ~3,6% dos exames, ~68% maligno ou pré-maligno → **colonoscopia**.\n- Captam pouco: **mucinosos, anel de sinete, TNE bem diferenciados**.\n- **GIST**: queda precoce da captação com imatinibe.\n- TNE: **⁶⁸Ga-DOTATATE**; câncer gástrico difuso e peritônio: **FAPI** promissor.\n- Linfoma: **Lugano/Deauville**.\n- **Glicemia e medicações** devem constar no laudo: explicam captação intestinal ou tumoral alterada.\n- **Imagens tardias** (dupla fase) ajudam a separar urina retida, intestino e lesão verdadeira.\n- Lesões **pequenas** (< 8-10 mm) podem ser falso-negativas pela resolução da PET.\n- A **TC** do exame deve ser lida por inteiro.\n",
+ "novidades": "#### FAPI no câncer gástrico\n- Metanálise de 14 estudos (527 pacientes) mostrou que a **⁶⁸Ga-FAPI PET** tem sensibilidade agrupada maior que a FDG no câncer gástrico (0,84 × 0,46), com especificidade semelhante ou maior (0,91 × 0,88), e melhor sensibilidade para tumor primário, recidiva local, linfonodos, metástases a distância e **peritoneais** (Ruan et al., 2023).\n- Estudo prospectivo em adenocarcinoma **mucinoso** e carcinoma de **células em anel de sinete** gástrico: o FAPI teve acurácia maior que a FDG para linfonodos (87% × 71%) e metástases **peritoneais** (96% × 55%), mudou o tratamento em 30% dos pacientes, e o índice de câncer peritoneal no FAPI foi preditor independente de sobrevida livre de progressão (Sun et al., 2024).\n\n#### Metformina e captação intestinal\n- Revisão de 2022: a metformina aumenta a captação intestinal de FDG, que se acumula principalmente no **lúmen** intestinal (estudo com PET-RM), e a normalização exige suspensão por vários dias (Tsuchida et al., 2022).\n",
+ "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — PET/TC das vísceras ocas.\n- Boellaard R, Delgado-Bolton R, Oyen WJ, et al. FDG PET/CT: EANM procedure guidelines for tumour imaging: version 2.0. Eur J Nucl Med Mol Imaging. 2015;42(2):328-354. doi:10.1007/s00259-014-2961-x\n- Cheson BD, Fisher RI, Barrington SF, et al. Recommendations for initial evaluation, staging, and response assessment of Hodgkin and non-Hodgkin lymphoma: the Lugano classification. J Clin Oncol. 2014;32(27):3059-3068. doi:10.1200/JCO.2013.54.8800\n- Treglia G, Taralli S, Salsano M, et al. Prevalence and malignancy risk of focal colorectal incidental uptake detected by 18F-FDG-PET or PET/CT: a meta-analysis. Radiol Oncol. 2014;48(2):99-104. doi:10.2478/raon-2013-0035\n- Son GM, Kim SJ. Diagnostic accuracy of F-18 FDG PET/CT for characterization of colorectal focal FDG uptake: a systematic review and meta-analysis. Abdom Radiol (NY). 2019;44(2):456-463. doi:10.1007/s00261-018-1747-1\n- Tsuchida H, Morita Y, Nogami M, Ogawa W. Metformin action in the gut—insight provided by [18F]FDG PET imaging. Diabetol Int. 2022;13(1):35-40. doi:10.1007/s13340-021-00545-y\n- Ruan D, Zhao L, Cai J, et al. Evaluation of FAPI PET imaging in gastric cancer: a systematic review and meta-analysis. Theranostics. 2023;13(13):4694-4710. doi:10.7150/thno.88335\n- Sun Y, Xu J, Qiao Y, et al. Assessing the value of 68Ga-FAPI PET/CT in gastric mucinous adenocarcinoma or signet ring cell carcinoma. Radiol Imaging Cancer. 2024;6(6):e230195. doi:10.1148/rycan.230195\n",
+ "questoes": [
+  {
+   "enunciado": "A FDG fica retida na célula porque:",
+   "opcoes": [
+    "É fosforilada pela hexoquinase e não segue a glicólise",
+    "É excretada pela bile",
+    "Liga-se a receptores de somatostatina",
+    "É um análogo do iodo"
+   ],
+   "correta": 0,
+   "explicacao": "FDG-6-fosfato.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Transportadores de membrana da FDG:",
+   "opcoes": [
+    "GLUT",
+    "SSTR",
+    "PSMA",
+    "NIS"
+   ],
+   "correta": 0,
+   "explicacao": "GLUT.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Efeito da hiperglicemia no exame com FDG:",
+   "opcoes": [
+    "Reduz a captação tumoral por competição",
+    "Aumenta a captação tumoral",
+    "Não altera",
+    "Aumenta a especificidade"
+   ],
+   "correta": 0,
+   "explicacao": "Glicemia.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Jejum usual antes da PET com FDG:",
+   "opcoes": [
+    "4 a 6 horas",
+    "30 minutos",
+    "24 horas",
+    "Não é necessário"
+   ],
+   "correta": 0,
+   "explicacao": "Preparo.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Paciente com frio durante a captação apresenta:",
+   "opcoes": [
+    "Captação na gordura marrom",
+    "Captação no fígado reduzida",
+    "Captação na bexiga",
+    "Captação no cólon"
+   ],
+   "correta": 0,
+   "explicacao": "Gordura marrom.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Exercício intenso antes do exame causa:",
+   "opcoes": [
+    "Captação muscular",
+    "Captação gástrica",
+    "Captação esplênica",
+    "Nada"
+   ],
+   "correta": 0,
+   "explicacao": "Músculo.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Tempo usual entre injeção e aquisição:",
+   "opcoes": [
+    "~60 minutos",
+    "5 minutos",
+    "6 horas",
+    "24 horas"
+   ],
+   "correta": 0,
+   "explicacao": "Captação.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Diretriz que padroniza a PET/TC com FDG para tumores:",
+   "opcoes": [
+    "EANM versão 2.0 (2015)",
+    "RECIST 1.1",
+    "LI-RADS",
+    "PI-RADS"
+   ],
+   "correta": 0,
+   "explicacao": "Boellaard 2015.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "O SUV depende de:",
+   "opcoes": [
+    "Glicemia, tempo de captação, peso, reconstrução e aparelho",
+    "Apenas do tumor",
+    "Apenas da dose",
+    "Nada além da lesão"
+   ],
+   "correta": 0,
+   "explicacao": "SUV.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "SUL corrige o SUV por:",
+   "opcoes": [
+    "Massa magra",
+    "Glicemia",
+    "Altura",
+    "Idade"
+   ],
+   "correta": 0,
+   "explicacao": "SUL.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Local do intestino com captação fisiológica maior:",
+   "opcoes": [
+    "Ceco e cólon direito",
+    "Duodeno",
+    "Jejuno proximal",
+    "Apêndice sempre"
+   ],
+   "correta": 0,
+   "explicacao": "Fisiológico.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Medicamento que aumenta muito a captação intestinal de FDG:",
+   "opcoes": [
+    "Metformina",
+    "Insulina",
+    "Omeprazol",
+    "Paracetamol"
+   ],
+   "correta": 0,
+   "explicacao": "Tsuchida 2022.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Segundo estudo com PET-RM, a captação induzida por metformina acumula-se principalmente:",
+   "opcoes": [
+    "No lúmen intestinal",
+    "No fígado",
+    "No pâncreas",
+    "Na serosa"
+   ],
+   "correta": 0,
+   "explicacao": "Tsuchida 2022.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "PET/TC (imagem): gastrite com captação na parede gástrica. Conclusão correta:",
+   "opcoes": [
+    "FDG capta tanto em inflamação quanto em tumor",
+    "FDG só capta em câncer",
+    "FDG não capta em estômago",
+    "Indica sempre linfoma"
+   ],
+   "correta": 0,
+   "explicacao": "Inespecífico.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas",
+   "img": {
+    "src": "img/pet_gastrite.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Gastritis_PET.jpg",
+    "credito": "Hg6996 · Wikimedia Commons",
+    "licenca": "CC0",
+    "alt": "PET: gastrite"
+   }
+  },
+  {
+   "enunciado": "Padrão de captação intestinal geralmente fisiológico ou inflamatório:",
+   "opcoes": [
+    "Difuso e contínuo ao longo do segmento",
+    "Foco intenso isolado",
+    "Massa com SUV alto",
+    "Nódulo mesentérico"
+   ],
+   "correta": 0,
+   "explicacao": "Padrão.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Prevalência de captação focal colorretal incidental na PET com FDG:",
+   "opcoes": [
+    "~3,6%",
+    "~30%",
+    "~0,01%",
+    "~50%"
+   ],
+   "correta": 0,
+   "explicacao": "Treglia 2014.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Risco de lesão maligna ou pré-maligna em foco colorretal incidental investigado:",
+   "opcoes": [
+    "~68%",
+    "~5%",
+    "~100%",
+    "~20%"
+   ],
+   "correta": 0,
+   "explicacao": "Treglia 2014.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "SUV para diferenciar foco colorretal benigno × maligno:",
+   "opcoes": [
+    "Não é confiável",
+    "É confiável acima de 2,5",
+    "Sempre maligno se >5",
+    "Define o tipo histológico"
+   ],
+   "correta": 0,
+   "explicacao": "Treglia 2014.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Conduta diante de foco colorretal incidental sem explicação:",
+   "opcoes": [
+    "Colonoscopia",
+    "Ignorar",
+    "Repetir PET em 5 anos",
+    "Cirurgia imediata"
+   ],
+   "correta": 0,
+   "explicacao": "Conduta.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "PET/TC (imagem) no estadiamento de câncer de reto. Papel principal da PET/TC no câncer colorretal:",
+   "opcoes": [
+    "Recidiva suspeita e antes de ressecar metástases",
+    "Estadiamento T inicial de rotina",
+    "Rastreamento populacional",
+    "Substituir colonoscopia"
+   ],
+   "correta": 0,
+   "explicacao": "Colorretal.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas",
+   "img": {
+    "src": "img/abd_reto_petct.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:RectalCancerStagingInPETCT%2Barrow.jpg",
+    "credito": "Hg6996 · Wikimedia Commons",
+    "licenca": "Domínio público",
+    "alt": "PET/TC: câncer de reto"
+   }
+  },
+  {
+   "enunciado": "Esofagograma e PET-CT (imagem): pseudoacalasia por tumor da JEG. O PET mostra:",
+   "opcoes": [
+    "Foco metabolicamente ativo do tumor",
+    "Ausência de captação",
+    "Captação difusa fisiológica",
+    "Captação só no fígado"
+   ],
+   "correta": 0,
+   "explicacao": "Pseudoacalasia.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas",
+   "img": {
+    "src": "img/abd_esofago_pseudoacalasia_pet.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pseudoachalasie_bei_Karzinom_des_oesophagogastralen_Uebergangs_64M_-_RF_und_PET-CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Pseudoacalasia e PET"
+   }
+  },
+  {
+   "enunciado": "Na PET/TC do câncer de esôfago, o maior benefício é:",
+   "opcoes": [
+    "Detectar metástases a distância",
+    "Definir profundidade T",
+    "Avaliar mucosa",
+    "Medir distensão"
+   ],
+   "correta": 0,
+   "explicacao": "Esôfago.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Profundidade de invasão (T) no esôfago avalia-se melhor por:",
+   "opcoes": [
+    "Ecoendoscopia",
+    "PET/TC",
+    "Radiografia",
+    "Cintilografia"
+   ],
+   "correta": 0,
+   "explicacao": "T.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Falso-positivo após radioterapia do esôfago:",
+   "opcoes": [
+    "Esofagite actínica",
+    "Tumor mucinoso",
+    "TNE",
+    "Hiperglicemia"
+   ],
+   "correta": 0,
+   "explicacao": "Radiação.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Câncer gástrico com pouca captação de FDG:",
+   "opcoes": [
+    "Difuso, mucinoso e em anel de sinete",
+    "Intestinal",
+    "Linfoma DLBCL",
+    "GIST"
+   ],
+   "correta": 0,
+   "explicacao": "Histologia.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "GIST tratado com imatinibe responde na PET com:",
+   "opcoes": [
+    "Queda precoce da captação, antes da redução do tamanho",
+    "Aumento da captação",
+    "Sem mudança",
+    "Calcificação"
+   ],
+   "correta": 0,
+   "explicacao": "GIST.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "TC e PET-CT (imagem): linfoma B do íleo terminal. Critérios de resposta de linfoma na PET:",
+   "opcoes": [
+    "Lugano/Deauville",
+    "RECIST 1.1",
+    "mRECIST",
+    "Choi"
+   ],
+   "correta": 0,
+   "explicacao": "Cheson 2014.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas",
+   "img": {
+    "src": "img/tc_pet_linfoma_ileo_terminal.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lymphom_terminales_Ileum_74M_-_CT_3_Eb_und_PET-CT_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Linfoma do íleo"
+   }
+  },
+  {
+   "enunciado": "Linfoma com captação baixa de FDG no trato GI:",
+   "opcoes": [
+    "MALT pode captar pouco",
+    "DLBCL nunca capta",
+    "Burkitt não capta",
+    "Hodgkin não capta"
+   ],
+   "correta": 0,
+   "explicacao": "MALT.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "PET/TC com ⁶⁸Ga-DOTATOC (imagem). Traçador de escolha para TNE bem diferenciado:",
+   "opcoes": [
+    "Análogo da somatostatina (DOTATATE/DOTATOC)",
+    "FDG",
+    "Colina",
+    "PSMA"
+   ],
+   "correta": 0,
+   "explicacao": "TNE.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas",
+   "img": {
+    "src": "img/abd_pet_dotatoc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Ga68Dotatoc.jpg",
+    "credito": "Hg6996 · Wikimedia Commons",
+    "licenca": "Domínio público",
+    "alt": "DOTATOC"
+   }
+  },
+  {
+   "enunciado": "TNE com captação alta de FDG indica:",
+   "opcoes": [
+    "Tumor menos diferenciado e pior prognóstico",
+    "Tumor benigno",
+    "Melhor prognóstico",
+    "Artefato"
+   ],
+   "correta": 0,
+   "explicacao": "Dupla.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Tumores mucinosos na FDG:",
+   "opcoes": [
+    "Captam pouco (falso-negativo)",
+    "Captam muito",
+    "São sempre positivos",
+    "Captam só na bexiga"
+   ],
+   "correta": 0,
+   "explicacao": "Mucina.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Implantes peritoneais pequenos na FDG:",
+   "opcoes": [
+    "Difíceis de detectar",
+    "Sempre visíveis",
+    "Sempre falso-positivos",
+    "Não existem"
+   ],
+   "correta": 0,
+   "explicacao": "Peritônio.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Metanálise FAPI × FDG no câncer gástrico (sensibilidade agrupada):",
+   "opcoes": [
+    "0,84 × 0,46",
+    "0,46 × 0,84",
+    "Iguais",
+    "0,99 × 0,10"
+   ],
+   "correta": 0,
+   "explicacao": "Ruan 2023.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "FAPI em câncer gástrico mucinoso/anel de sinete, metástases peritoneais:",
+   "opcoes": [
+    "Acurácia 96% × 55% da FDG",
+    "Inferior à FDG",
+    "Igual",
+    "Não detecta peritônio"
+   ],
+   "correta": 0,
+   "explicacao": "Sun 2024.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "No estudo de Sun 2024, o FAPI mudou o tratamento em:",
+   "opcoes": [
+    "30% dos pacientes",
+    "1%",
+    "80%",
+    "Nenhum"
+   ],
+   "correta": 0,
+   "explicacao": "Sun 2024.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Colite por inibidores de checkpoint na PET:",
+   "opcoes": [
+    "Captação difusa ou segmentar do cólon",
+    "Ausência de captação",
+    "Foco único",
+    "Captação óssea"
+   ],
+   "correta": 0,
+   "explicacao": "Imunoterapia.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Desalinhamento PET-TC pode:",
+   "opcoes": [
+    "Deslocar foco para a alça errada",
+    "Melhorar a localização",
+    "Aumentar SUV",
+    "Eliminar fisiológico"
+   ],
+   "correta": 0,
+   "explicacao": "Fusão.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Metanálise de Son 2019: sensibilidade e especificidade da PET/TC para foco colorretal:",
+   "opcoes": [
+    "0,87 e 0,83",
+    "0,50 e 0,50",
+    "0,99 e 0,99",
+    "0,30 e 0,95"
+   ],
+   "correta": 0,
+   "explicacao": "Son 2019.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Câncer colorretal com CEA em ascensão e imagem convencional negativa:",
+   "opcoes": [
+    "PET/TC é útil para localizar recidiva",
+    "PET/TC é contraindicada",
+    "Só colonoscopia",
+    "Só RM de crânio"
+   ],
+   "correta": 0,
+   "explicacao": "Recidiva.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Carcinoma do canal anal: papel da PET/TC:",
+   "opcoes": [
+    "Estadiamento linfonodal inguinal e planejamento de radioterapia",
+    "Rastreamento",
+    "Nenhum",
+    "Avaliar esfíncter"
+   ],
+   "correta": 0,
+   "explicacao": "Ânus.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "FDG",
+   "resposta": "GLUT + hexoquinase"
+  },
+  {
+   "enunciado": "Glicemia alta",
+   "resposta": "↓ captação tumoral"
+  },
+  {
+   "enunciado": "Frio",
+   "resposta": "Gordura marrom"
+  },
+  {
+   "enunciado": "Exercício",
+   "resposta": "Músculo"
+  },
+  {
+   "enunciado": "Captação",
+   "resposta": "~60 min"
+  },
+  {
+   "enunciado": "EANM 2.0",
+   "resposta": "Padroniza SUV"
+  },
+  {
+   "enunciado": "SUL",
+   "resposta": "Massa magra"
+  },
+  {
+   "enunciado": "Metformina",
+   "resposta": "Cólon intenso; lúmen"
+  },
+  {
+   "enunciado": "Difuso segmentar",
+   "resposta": "Fisiológico/inflamatório"
+  },
+  {
+   "enunciado": "Foco colorretal",
+   "resposta": "3,6%; 68% → colonoscopia"
+  },
+  {
+   "enunciado": "Mucinoso",
+   "resposta": "Capta pouco"
+  },
+  {
+   "enunciado": "Anel de sinete",
+   "resposta": "Capta pouco"
+  },
+  {
+   "enunciado": "GIST",
+   "resposta": "Queda precoce c/ imatinibe"
+  },
+  {
+   "enunciado": "Linfoma",
+   "resposta": "Lugano/Deauville"
+  },
+  {
+   "enunciado": "TNE bem dif.",
+   "resposta": "⁶⁸Ga-DOTATATE"
+  },
+  {
+   "enunciado": "FDG alto em TNE",
+   "resposta": "Pior prognóstico"
+  },
+  {
+   "enunciado": "Esôfago",
+   "resposta": "PET: metástases; EUS: T"
+  },
+  {
+   "enunciado": "Colorretal",
+   "resposta": "Recidiva, pré-metastasectomia"
+  },
+  {
+   "enunciado": "FAPI",
+   "resposta": "Gástrico e peritônio"
+  },
+  {
+   "enunciado": "Imunoterapia",
+   "resposta": "Colite na PET"
+  }
+ ]
+}
