@@ -90,8 +90,8 @@ function salvar(qid,acertou,extra){
  fila=fila.then(async()=>{try{const {error}=await sb.from('rev_respostas').upsert(row);if(error)throw error;await gravarPerfil()}catch(e){aviso('Não consegui salvar a resposta. Verifique a conexão.')}});
 }
 async function gravarPerfil(){
- if(!(sb&&uid&&perfil&&perfil.nome))return;
- perfil={...perfil,atualizado:new Date().toISOString()};
+ if(!(sb&&uid&&usuario))return;
+ perfil={capitulos:{},...(perfil||{}),nome:usuario.email||'',atualizado:new Date().toISOString()};
  const {error}=await sb.from('rev_perfis').upsert({user_id:uid,email:usuario.email||'',nome:perfil.nome,inicio:perfil.inicio||hoje(),capitulos:perfil.capitulos||{},atualizado:perfil.atualizado});
  if(error)throw error;
 }
@@ -107,6 +107,7 @@ async function pull(){
   const rs=await tudo(()=>sb.from('rev_respostas').select('*').eq('user_id',uid));
   meu={};for(const r of rs)meu[r.qid]=rowParaSRS(r);
   const {data:p}=await sb.from('rev_perfis').select('*').eq('user_id',uid).maybeSingle();perfil=p||null;
+  if(!perfil||perfil.nome!==usuario.email){perfil={...(perfil||{}),inicio:(perfil&&perfil.inicio)||hoje(),capitulos:(perfil&&perfil.capitulos)||{}};try{await gravarPerfil()}catch(e){}}
   const {data:adm}=await sb.rpc('rev_is_admin');dono=!!adm;
   loaded=true;offline=false;render();if(dono)carregaPainel();
  }catch(e){loaded=true;offline=true;render()}
@@ -152,13 +153,14 @@ function itemHTML(q,r){
 function alvoAtual(){return rota.v==='revisao'?rev:pratica}
 
 // ---------- views ----------
-function telaNome(){
- return `<div class="card"><div class="kicker">Bem-vindo</div><h2>Como você quer aparecer para o preceptor?</h2><p class="mut">Seu nome aparece só no painel do preceptor, com os capítulos concluídos e o acerto por área.</p>
- <form id="fNome" class="row"><input type="text" id="nome" placeholder="Nome e ano de residência (ex.: Ana R2)" maxlength="60" autocomplete="name"><button class="btn p" type="submit">Começar</button></form></div>`;
+function telaSenha(){
+ return `<div class="card"><div class="kicker">Acesso mais rápido</div><h2>Crie uma senha</h2><p class="mut">Com a senha você entra direto, sem precisar abrir o e-mail a cada acesso.</p>
+ <form id="fSenha" class="row" style="flex-direction:column;align-items:stretch;max-width:420px"><input style="flex:none" type="password" id="senha1" placeholder="Nova senha (mín. 8 caracteres)" minlength="8" autocomplete="new-password"><input style="flex:none" type="password" id="senha2" placeholder="Repita a senha" minlength="8" autocomplete="new-password"><button class="btn p" type="submit">Salvar senha</button><button class="btn" type="button" data-semsenha="1">Agora não</button></form><p class="mut" id="smsg"></p></div>`;
 }
+let pularSenha=false;
 function vAreas(){
  let h='';
- if(loaded&&uid&&!offline&&!(perfil&&perfil.nome))h+=telaNome();
+ if(loaded&&uid&&!offline&&!pularSenha&&!(usuario.user_metadata&&usuario.user_metadata.rev_senha))h+=telaSenha();
  const cc=concluidos();
  h+=`<div class="card"><div class="kicker">Escolha a área</div><h2>Um livro-base por área, capítulo por capítulo</h2><p class="mut">Cada capítulo tem visão geral, novidades da literatura, questões no estilo da prova de título com imagens, flashcards e casos para ver.</p><div class="areas" style="margin-top:12px">`;
  for(const a of AREAS){const cs=capsDaArea(a.id);const feitos=cs.filter(c=>cc[ckey(a.id,c.n)]).length;const prontos=cs.filter(c=>c.nq||c.nf).length;
@@ -262,11 +264,11 @@ function vPainel(){
  const h7=addDias(hoje(),-6);const semana=a=>Object.entries(a.dias||{}).filter(([d])=>d>=h7).reduce((s,[,v])=>s+v,0);
  const ta=lista.reduce((s,x)=>s+(x.a||0),0),te=lista.reduce((s,x)=>s+(x.e||0),0);
  let h=`<div class="stat"><div><b>${lista.length}</b><span>residentes</span></div><div><b>${ta+te}</b><span>respostas no total</span></div><div><b>${pct(ta,te)===null?'—':pct(ta,te)+'%'}</b><span>acerto médio</span></div></div>`;
- if(!lista.length)return h+`<div class="card"><h2>Nenhum residente ainda</h2><p class="mut">Mande o link desta página para os residentes. Eles entram com o e-mail e aparecem aqui assim que digitarem o nome.</p></div>`;
+ if(!lista.length)return h+`<div class="card"><h2>Nenhum residente ainda</h2><p class="mut">Mande o link desta página para os residentes. Eles entram com o e-mail e aparecem aqui no primeiro acesso.</p></div>`;
  lista.sort((x,y)=>(y.atualizado||'').localeCompare(x.atualizado||''));
  h+=`<div class="card"><div class="kicker">Residentes · toque num nome para ver o detalhe</div><div class="scroll"><table><thead><tr><th>Residente</th><th>Itens</th><th>Acerto</th><th class="hide-sm">7 dias</th>${AREAS.map(a=>`<th class="hide-sm">${esc(a.nome)}<br><span style="font-weight:400">caps · acerto</span></th>`).join('')}<th>Último acesso</th></tr></thead><tbody>`;
  for(const a of lista){const p=pct(a.a||0,a.e||0);
-  h+=`<tr class="al" data-aluno="${esc(a.id)}"><td><b>${esc(a.nome||'Sem nome')}</b><div class="mut" style="font-size:12px">${esc(a.email||'')}</div></td><td class="num">${a.n||0}</td><td class="num">${p===null?'—':p+'%'}</td><td class="num hide-sm">${semana(a)}</td>${AREAS.map(ar=>{const x=(a.areas||{})[ar.id];const f=Object.keys(a.capitulos||{}).filter(k=>k.startsWith(ar.id+'.')).length;const pp=x?pct(x.a,x.e):null;return `<td class="num hide-sm">${f}/${capsDaArea(ar.id).length}${pp!==null?` <span class="mut">· ${pp}%</span>`:''}</td>`}).join('')}<td class="num">${fmtData(a.atualizado)}</td></tr>`;
+  h+=`<tr class="al" data-aluno="${esc(a.id)}"><td><b>${esc(a.email||a.nome||'')}</b></td><td class="num">${a.n||0}</td><td class="num">${p===null?'—':p+'%'}</td><td class="num hide-sm">${semana(a)}</td>${AREAS.map(ar=>{const x=(a.areas||{})[ar.id];const f=Object.keys(a.capitulos||{}).filter(k=>k.startsWith(ar.id+'.')).length;const pp=x?pct(x.a,x.e):null;return `<td class="num hide-sm">${f}/${capsDaArea(ar.id).length}${pp!==null?` <span class="mut">· ${pp}%</span>`:''}</td>`}).join('')}<td class="num">${fmtData(a.atualizado)}</td></tr>`;
   if(alunoAberto===a.id)h+=`<tr><td colspan="${5+AREAS.length}">${detalheAluno(a)}</td></tr>`;
  }
  return h+`</tbody></table></div></div>`;
@@ -287,7 +289,7 @@ function render(){
  const nv=rota.v==='area'||rota.v==='cap'?'areas':rota.v;
  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===nv));
  $('#navPainel').hidden=!dono;
- $('#sub').innerHTML=(perfil&&perfil.nome?`${esc(perfil.nome)} · ${Object.keys(concluidos()).length} capítulos concluídos`:esc(usuario.email||''))+` · <button class="lnk" data-logout="1">Sair</button>`;
+ $('#sub').innerHTML=`${esc(usuario.email||'')} · ${Object.keys(concluidos()).length} capítulos concluídos · <button class="lnk" data-senha="1">${usuario.user_metadata&&usuario.user_metadata.rev_senha?'Trocar senha':'Criar senha'}</button> · <button class="lnk" data-logout="1">Sair</button>`;
  if(rota.v==='cap'&&!caps[ckey(rota.area,rota.n)]&&CAPI[ckey(rota.area,rota.n)])carregaCap(rota.area,rota.n).then(render).catch(()=>aviso('Não consegui abrir o capítulo.'));
  document.documentElement.dataset.area=rota.area||'';$('#main').innerHTML=({areas:vAreas,area:vArea,cap:vCap,revisao:vRevisao,desempenho:vDesempenho,painel:vPainel}[rota.v]||vAreas)();
  aplicaFiltro();atualizaBadge();
@@ -301,13 +303,20 @@ function resetFiltro(){filtro.b=100;filtro.c=100;filtro.inv=false}
 document.addEventListener('input',e=>{const f=e.target.dataset&&e.target.dataset.f;if(f){filtro[f]=+e.target.value;aplicaFiltro()}});
 document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.soimg){const c=caps[pratica.chave];pratica=montaPratica(pratica.chave,'q',c,e.target.checked);render()}});
 document.addEventListener('submit',async e=>{
- if(e.target.id!=='fNome')return;e.preventDefault();
- const n=$('#nome').value.trim();if(!n)return;
- perfil={...(perfil||{}),nome:n,inicio:(perfil&&perfil.inicio)||hoje(),capitulos:(perfil&&perfil.capitulos)||{}};
- try{await gravarPerfil()}catch(x){aviso('Não consegui salvar o nome.')}render();
+ if(e.target.id!=='fSenha')return;e.preventDefault();
+ const a=$('#senha1').value,b=$('#senha2').value,m=$('#smsg');
+ if(a.length<8){m.textContent='Use pelo menos 8 caracteres.';return}
+ if(a!==b){m.textContent='As senhas não conferem.';return}
+ m.textContent='Salvando…';
+ const {data,error}=await sb.auth.updateUser({password:a,data:{rev_senha:true}});
+ if(error){m.textContent='Não consegui salvar: '+error.message;return}
+ if(data&&data.user)usuario=data.user;pularSenha=true;aviso('Senha criada. Da próxima vez, entre com e-mail e senha.');render();
 });
 document.addEventListener('click',e=>{
  if(e.target.closest('#zoom')){$('#zoom').hidden=true;return}
+ if(e.target.dataset&&e.target.dataset.semsenha){pularSenha=true;render();return}
+ if(e.target.dataset&&e.target.dataset.senha){pularSenha=false;if(usuario.user_metadata)usuario={...usuario,user_metadata:{...usuario.user_metadata,rev_senha:false}};ir({v:'areas'});return}
+ if(e.target.dataset&&e.target.dataset.modo){modoLogin=e.target.dataset.modo;render();return}
  const t=e.target.closest('button,img,tr.al');if(!t)return;
  const d=t.dataset;
  if(d.logout){sair();return}
@@ -332,21 +341,31 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#zoom').hidden=true});
 window.addEventListener('hashchange',()=>{const r=lerRota();if(hashDe(r)!==hashDe(rota)){rota=r;if(r.v==='revisao')rev=null;render()}});
+let modoLogin='senha';
 async function entrar(ev){
  ev.preventDefault();if(!sb)return;const email=$('#email').value.trim(),msg=$('#lmsg');if(!email)return;
+ if(modoLogin==='senha'){
+  const senha=$('#senha').value;if(!senha)return;msg.textContent='Entrando…';
+  const {error}=await sb.auth.signInWithPassword({email,password:senha});
+  msg.textContent=error?(/invalid/i.test(error.message)?'E-mail ou senha incorretos. Se ainda não criou senha, use "Primeiro acesso ou esqueci a senha".':'Não consegui entrar: '+error.message):'';
+  return}
  msg.textContent='Enviando…';
  const {error}=await sb.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+location.pathname}});
  if(error){msg.textContent='Não consegui enviar: '+error.message;return}
- msg.innerHTML=`Enviamos um e-mail para <b>${esc(email)}</b>. Toque no link ou digite aqui o código que veio nele.<form id="fcod" style="margin-top:10px"><input id="cod" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="Código do e-mail" style="width:100%;letter-spacing:.2em"><div class="row" style="margin-top:10px"><button class="btn p" type="submit" style="width:100%">Entrar</button></div></form><span id="cmsg"></span>`;
+ msg.innerHTML=`Enviamos um e-mail para <b>${esc(email)}</b>. Toque no link ou digite aqui o código que veio nele. Depois de entrar, você cria a senha nova.<form id="fcod" style="margin-top:10px"><input id="cod" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="Código do e-mail" style="width:100%;letter-spacing:.2em"><div class="row" style="margin-top:10px"><button class="btn p" type="submit" style="width:100%">Entrar</button></div></form><span id="cmsg"></span>`;
  $('#fcod').onsubmit=async e=>{e.preventDefault();const token=$('#cod').value.replace(/\D/g,''),cm=$('#cmsg');if(token.length<6){cm.textContent='Digite o código completo.';return}
   cm.textContent='Verificando…';const {error:er}=await sb.auth.verifyOtp({email,token,type:'email'});
-  cm.textContent=er?'Código inválido ou expirado. Peça um novo link.':''};
+  cm.textContent=er?'Código inválido ou expirado. Peça um novo.':'';if(!er)pularSenha=false};
 }
 async function sair(){await fila;await sb.auth.signOut();usuario=null;uid=null;meu={};perfil=null;dono=false;alunos={};pratica=null;rev=null;rota={v:'areas'};render()}
 function vPortao(){
  if(authFalhou)return `<div class="card"><h2>Não foi possível carregar o login</h2><p class="mut">Verifique a conexão e recarregue a página.</p></div>`;
  if(!authPronto)return `<div class="card"><p class="mut">Carregando…</p></div>`;
- return `<div class="card"><div class="kicker">Revisões em Radiologia</div><h2>Entre com seu e-mail</h2><p class="mut">Você recebe um link ou um código de acesso; não há senha. É o mesmo login do Neurorradio.</p><form id="flogin" class="row"><input type="email" id="email" required placeholder="seu@email.com" autocomplete="email"><button class="btn p" type="submit">Enviar código</button></form><p class="mut" id="lmsg"></p><p class="mut" style="font-size:13px">Guardamos seu e-mail, o nome que você digitar, os capítulos concluídos e suas respostas. O preceptor vê o seu desempenho para acompanhar a residência.</p></div>`;
+ const s=modoLogin==='senha';
+ return `<div class="card"><div class="kicker">Revisões em Radiologia</div><h2>${s?'Entrar':'Primeiro acesso ou esqueci a senha'}</h2><p class="mut">${s?'Entre com seu e-mail e senha. É o mesmo login do Neurorradio.':'Enviamos um código para o seu e-mail. Depois de entrar, você cria ou troca a senha.'}</p>
+ <form id="flogin" class="row" style="flex-direction:column;align-items:stretch;max-width:420px"><input style="flex:none" type="email" id="email" required placeholder="seu@email.com" autocomplete="email">${s?'<input style="flex:none" type="password" id="senha" required placeholder="Senha" autocomplete="current-password">':''}<button class="btn p" type="submit">${s?'Entrar':'Enviar código'}</button></form><p class="mut" id="lmsg"></p>
+ <p style="margin-top:6px"><button class="lnk" data-modo="${s?'codigo':'senha'}">${s?'Primeiro acesso ou esqueci a senha':'Já tenho senha: entrar com senha'}</button></p>
+ <p class="mut" style="font-size:13px">Você é identificado pelo e-mail. Guardamos o e-mail, os capítulos concluídos e suas respostas; o preceptor vê o seu desempenho para acompanhar a residência.</p></div>`;
 }
 
 render();

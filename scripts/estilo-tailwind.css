@@ -59,7 +59,7 @@ h3{ @apply text-lg font-bold mt-5 mb-2; }
 .btn.p{ @apply btn-primary; }
 .btn.ok{ @apply btn-success btn-soft; }
 .btn.bad{ @apply btn-error btn-soft; }
-input[type=text],input[type=email]{ @apply input w-full flex-1; }
+input[type=text],input[type=email],input[type=password]{ @apply input w-full flex-1; }
 .areas{ @apply grid gap-4; grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr)) }
 .area{ @apply bg-base-100 border border-base-300 rounded-box p-5 text-left cursor-pointer flex flex-col gap-1 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md hover:border-primary; font:inherit }
 .area b{ @apply font-display text-xl; }
