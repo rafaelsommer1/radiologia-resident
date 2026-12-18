@@ -1,0 +1,611 @@
+{
+ "visao": "#### Onde estamos\nA **angiorressonância (angio-RM)** estuda as artérias e veias do abdome sem radiação ionizante e, em várias técnicas, **sem contraste**. Na circulação mesentérica ela é especialmente útil em pacientes **jovens**, em **gestantes**, em quem tem **alergia ao iodo** ou **insuficiência renal**, e em doenças que pedem exames repetidos. Melhorias de hardware (3 T, bobinas multicanal) e de software (aceleração, compressed sensing, reconstrução por aprendizado profundo) ampliaram as aplicações da angio-RM com e sem contraste; ela se adapta muito bem à **isquemia mesentérica crônica**, à doença renovascular, à síndrome de congestão pélvica e às malformações vasculares (François, 2020). Na **isquemia mesentérica aguda**, porém, a angio-TC continua sendo o exame de escolha pela rapidez e disponibilidade.\n\n#### Angio-RM com contraste (CE-MRA)\n- Sequência **3D gradiente-eco T1 ultrarrápida** (spoiled GRE) adquirida durante a **primeira passagem** do gadolínio, em apneia, com subtração da máscara pré-contraste.\n- O gadolínio **encurta o T1** do sangue, que fica brilhante independentemente do fluxo, o que reduz artefatos de fluxo lento ou turbulento.\n- **Sincronização** da chegada do bolo: *bolus tracking* com fluoroscopia por RM, bolo-teste, ou aquisição **resolvida no tempo** (4D, TWIST/TRICKS) com várias fases arteriais e venosas.\n- O **centro do espaço k** (que define o contraste da imagem) deve ser adquirido no pico arterial; se for cedo demais, aparece artefato em anel e realce fraco; se tarde, contaminação venosa.\n- **Fase venosa/portal** em seguida estuda veia porta, mesentéricas, esplênica, veias hepáticas, renais e cava.\n- **Agentes**: extracelulares de gadolínio, de preferência macrocíclicos; agentes de *blood pool* (ligados à albumina) permitem imagens em equilíbrio de alta resolução.\n- **Segurança**: a fibrose sistêmica nefrogênica associa-se principalmente aos agentes do grupo I; com agentes do grupo II, o risco é tão baixo que o consenso ACR/NKF considera desnecessário rastrear a função renal antes da administração (Weinreb et al., 2021).\n\n#### Angio-RM sem contraste (NC-MRA)\n- Importante para insuficiência renal, gestantes e crianças, com técnicas de \"sangue brilhante\" (Gumus et al., 2025):\n- **Time-of-flight (TOF)**: realce relacionado ao influxo de spins não saturados; muito usado no crânio, limitado no abdome por cobertura e movimento.\n- **Contraste de fase (PC)**: codifica a **velocidade** do fluxo, permite medir **direção e velocidade** (por exemplo, fluxo portal hepatofugal) e quantificar fluxo.\n- **bSSFP (steady-state free precession balanceado)** com pulsos de inversão seletiva (como na técnica *inflow inversion recovery*): sangue arterial brilhante com fundo suprimido; ótimo para artérias renais, tronco celíaco, AMS e veia porta.\n- **3D fast spin-echo sincronizado ao ECG**: diferença entre aquisições sistólica e diastólica, usada sobretudo em membros e aorta.\n- **ASL (marcação de spins arteriais)**: marca magneticamente o sangue arterial; usada para angiografia e para **perfusão** de rim, fígado e pâncreas.\n- **4D flow**: contraste de fase tridimensional resolvido no tempo, com informação hemodinâmica completa (velocidade, fluxo, padrões helicoidais).\n\n@img rm_angio_mip_aneurisma_esplenico.jpg | Angio-RM: MIP colorida multifásica da aorta abdominal mostrando a anatomia e um aneurisma da artéria esplênica (descrição da fonte); quadro da animação em vista anterior. | Nevit Dilmen | CC BY-SA 3.0 / GFDL | Abdominal Aorta MRI Color MIP SAA.gif\n\n#### Pós-processamento e leitura\n- **MIP** com subtração: visão angiográfica global; sempre revise as **fontes** (imagens nativas) e as MPR, porque a MIP pode esconder estenoses, trombo mural e falso lúmen, e superestimar estenoses.\n- **Volume rendering**: relações espaciais para planejamento.\n- **Armadilhas**: artefatos de **suscetibilidade** de stents e clipes metálicos (podem simular oclusão), superestimação de estenoses por **desfasamento intravoxel** em fluxo turbulento, contaminação venosa, movimento respiratório e baixa resolução espacial nos ramos distais.\n- **Calcificação** não aparece na angio-RM: uma placa calcificada que estreita a origem da AMS pode ser subestimada; a angio-TC mostra melhor o cálcio.\n\n#### Isquemia mesentérica crônica\n- Quadro clássico: **dor pós-prandial**, **medo de comer** e **perda de peso**; doença subdiagnosticada, sem padrão-ouro único, que pode evoluir para isquemia aguda fatal (Terlouw et al., 2020).\n- A causa mais comum é a **aterosclerose ostial** do tronco celíaco e da AMS; outras: **compressão pelo ligamento arqueado**, vasculites (Takayasu, poliarterite nodosa), displasia fibromuscular, dissecção.\n- Como há colaterais ricas, a doença costuma ser sintomática quando **dois ou mais** troncos estão acometidos, mas pode haver isquemia com doença de um tronco.\n- A angio-RM com contraste mostra estenoses ostiais e colaterais dilatadas (arcadas pancreatoduodenais, arco de Riolan); o contraste de fase pode mostrar aumento do fluxo na AMS após refeição, menor que o normal na isquemia crônica.\n- A diretriz europeia de 2020 organiza o diagnóstico e o tratamento (revascularização por **stent** ou cirurgia) em abordagem multidisciplinar (Terlouw et al., 2020).\n\n@img dg_tronco_celiaco_gray.jpg | O tronco celíaco e seus ramos, com o estômago elevado e o peritônio removido (Gray, fig. 533): artérias gástrica esquerda, hepática e esplênica (lienal), ramos gástricos curtos e gastroepiploicos, pâncreas, baço e veia porta (descrição e rótulos da figura). | Henry Gray (Anatomy of the Human Body) | Domínio público | Gray533.png\n\n#### Síndrome do ligamento arqueado mediano\n- O ligamento arqueado comprime a **parede superior** do tronco celíaco, com aspecto em gancho, acentuado na **expiração**; aquisições em inspiração e expiração ajudam.\n- Diagnóstico de síndrome exige clínica compatível e exclusão de outras causas, pois a compressão é frequente em assintomáticos.\n- A diretriz ESVS 2025 dedica recomendações específicas a essa entidade (Koelemay et al., 2025).\n\n@img abd_ligamento_arqueado.jpg | Angio-TC (reformatação curva parassagital): compressão do tronco celíaco pelo ligamento arqueado mediano (seta). | MBq Disk | Domínio público | Coeliacus compression cta.JPG\n\n#### Sistema portal e mesentérico venoso\n- **Trombose portal e mesentérica**: falha de enchimento na fase venosa; em trombose crônica, transformação cavernomatosa com colaterais periportais.\n- **Contraste de fase**: direção do fluxo portal (hepatopetal normal × hepatofugal na hipertensão portal grave) e velocidade.\n- **Varizes e shunts** portossistêmicos espontâneos (esplenorrenal, gastrorrenal) e avaliação de TIPS.\n- **Síndrome de Budd-Chiari**: veias hepáticas não opacificadas, colaterais intra-hepáticas em \"teia de aranha\", realce em mosaico.\n- **Síndrome do quebra-nozes**: compressão da veia renal esquerda entre a aorta e a AMS, com dilatação a montante e colaterais gonadais; a angio-RM evita radiação em mulheres jovens com congestão pélvica.\n\n@img abd_trombose_porta.jpg | TC com contraste: grande falha de enchimento na veia porta (setas), correspondendo a trombose. | Hellerhoff | CC BY-SA 4.0 | Pfortaderthrombose mit grossem Thrombus 59M - CT - 001.jpg\n\n@img abd_cavernoma_portal.jpg | TC em fase portal (axial e coronal): transformação cavernomatosa da veia porta, com múltiplas colaterais tortuosas no hilo hepático no lugar do tronco portal. | Hellerhoff | CC BY-SA 4.0 | Kavernoese Transformation der Pfortader 67M - CT KM pv - 001.jpg\n\n#### Aneurismas viscerais e outras aplicações\n- **Aneurismas da artéria esplênica e hepática**: a angio-RM com contraste detecta, mede e acompanha sem radiação, útil para seguimento seriado de aneurismas pequenos e em mulheres em idade fértil.\n- **Vasculites** de grandes e médios vasos: espessamento e realce parietal da aorta e dos ramos viscerais, estenoses e aneurismas, com seguimento sem radiação.\n- **Doador hepático e renal**: anatomia arterial, venosa e biliar (com colangio-RM) no mesmo exame.\n- **Malformações vasculares** e síndrome de congestão pélvica (François, 2020).\n\n#### Angio-RM × angio-TC\n- **Angio-TC**: mais rápida, maior resolução espacial, mostra **cálcio** e stents, exame de escolha na **urgência** (isquemia aguda, sangramento, trauma).\n- **Angio-RM**: sem radiação, sem iodo, técnicas sem contraste, **informação de fluxo** (contraste de fase, 4D flow), melhor para jovens, gestantes, seguimento repetido e insuficiência renal; limitações: tempo, artefatos de metal, claustrofobia, menor resolução.\n\n#### Protocolo típico de angio-RM mesentérica\n- **Preparo**: jejum de algumas horas (reduz peristalse e fluxo esplâncnico pós-prandial variável); antiespasmódico opcional.\n- **Localizadores** e sequências anatômicas rápidas (T2 single-shot, bSSFP) em três planos.\n- **Angio-RM sem contraste** (bSSFP com inversão ou equivalente) centrada no tronco celíaco, AMS e artérias renais, útil como triagem ou quando o gadolínio deve ser evitado.\n- **Contraste de fase** na veia porta e, se necessário, na AMS (jejum e pós-prandial).\n- **CE-MRA coronal 3D** em apneia: máscara pré-contraste, fase arterial sincronizada ao bolo, fases portal e de equilíbrio.\n- **T1 3D pós-contraste axial** para alças, órgãos sólidos e trombos.\n- Reconstruções MIP, MPR e volume rendering; o laudo segue a mesma estrutura da angio-TC (aorta, origem e calibre dos troncos, colaterais, veias e órgãos-alvo).\n\n#### Trombose venosa mesentérica\n- Causas: estados de **hipercoagulabilidade**, cirrose e hipertensão portal, pancreatite, infecção abdominal, neoplasia, pós-operatório e uso de contraceptivos.\n- Na imagem, trombo na **veia mesentérica superior** e, muitas vezes, na porta e na esplênica; alças com **parede espessada e edemaciada**, ingurgitamento mesentérico e ascite.\n- A angio-RM com fase venosa e o T1 pós-contraste mostram o trombo e permitem seguimento da recanalização durante a anticoagulação sem radiação, mas na suspeita de isquemia aguda a angio-TC é o exame inicial.\n@img abd_trombose_vms.jpg | TC com contraste: isquemia intestinal por trombose da veia mesentérica superior, com alças dilatadas de parede espessada (seta). | James Heilman, MD | CC BY-SA 3.0 | Ischemicbowel.PNG\n\n#### Doador hepático e renal vivo\n- A RM no mesmo exame avalia **artérias** (variantes hepáticas, número de artérias renais), **veias** (veias hepáticas acessórias, veia renal esquerda retroaórtica ou circum-aórtica), **vias biliares** (colangio-RM, variantes do ducto hepático direito) e **volume** do enxerto e do remanescente.\n- Evita radiação em doadores saudáveis e jovens, e permite estimar gordura hepática (fração de gordura por densidade de prótons, PDFF) no mesmo estudo.\n\n#### Vasculites\n- **Arterite de Takayasu**: espessamento e realce parietal da aorta e dos ramos, estenoses longas e lisas, oclusões e aneurismas; a RM acompanha a atividade sem radiação.\n- **Poliarterite nodosa**: microaneurismas em artérias de médio calibre (renais, hepáticas, mesentéricas), em geral mais bem vistos na angiografia por cateter ou na angio-TC.\n\n#### Pérolas para a prova e para o laudo\n- CE-MRA: **3D GRE T1** na primeira passagem do gadolínio, com subtração.\n- **Centro do espaço k** no pico arterial.\n- **Sem contraste**: TOF, contraste de fase, bSSFP com inversão, ASL, 4D flow.\n- **Contraste de fase** mede **velocidade e direção** (fluxo portal hepatofugal).\n- Revise sempre as **fontes**: MIP engana.\n- **Stent metálico** pode simular oclusão; **cálcio** não aparece.\n- Isquemia crônica: **dor pós-prandial, medo de comer, emagrecimento**.\n- Isquemia aguda: **angio-TC**.\n- **Jejum** antes do exame reduz peristalse e variação do fluxo esplâncnico.\n- **Trombose venosa mesentérica**: parede espessa e edemaciada; seguimento da recanalização sem radiação.\n- **Doador vivo**: artérias, veias, vias biliares e volume no mesmo exame.\n- **Takayasu**: parede espessada e realçante; seguimento por RM.\n- **Aneurisma visceral pequeno**: seguimento seriado por angio-RM sem radiação.\n- Na dúvida sobre estenose calcificada, complemente com angio-TC.\n",
+ "novidades": "#### Angio-RM sem contraste no corpo (revisão 2025)\n- Revisão de 2025 destaca a importância crescente da **angio-RM sem contraste** no tórax, abdome e pelve, sobretudo em pacientes com doença renal, gestantes e crianças, e detalha técnicas de sangue brilhante: **3D fast spin-echo** com sincronização cardíaca, **bSSFP**, **ASL** e **4D flow**, com aplicações no fígado, rins e pelve (Gumus et al., 2025).\n\n#### Diretriz ESVS 2025\n- A diretriz europeia de 2025 para doenças das artérias e veias mesentéricas e renais traz **102 recomendações**, incluindo isquemia mesentérica crônica, síndrome do ligamento arqueado mediano, isquemia aguda arterial e não oclusiva, trombose venosa mesentérica, aneurismas e dissecções viscerais (Koelemay et al., 2025).\n\n#### Diretriz europeia de isquemia mesentérica crônica (2020)\n- Diretriz multissocietária (UEG, ESGAR, CIRSE e outras) reconhece a isquemia mesentérica crônica como doença subdiagnosticada, sem padrão-ouro diagnóstico, que pode evoluir para isquemia aguda fatal, e organiza diagnóstico e tratamento em abordagem multidisciplinar (Terlouw et al., 2020).\n",
+ "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Angio-RM da circulação mesentérica.\n- François CJ. Abdominal magnetic resonance angiography. Magn Reson Imaging Clin N Am. 2020;28(3):395-405. doi:10.1016/j.mric.2020.03.005\n- Gumus KZ, Virarkar M, Miyazaki M, et al. Non-contrast MR angiography: physical principles and clinical applications in chest, abdomen and pelvis imaging. Abdom Radiol (NY). 2025;50(1):453-466. doi:10.1007/s00261-024-04500-8\n- Terlouw LG, Moelker A, Abrahamsen J, et al. European guidelines on chronic mesenteric ischaemia. United European Gastroenterol J. 2020;8(4):371-395. doi:10.1177/2050640620916681\n- Koelemay MJ, Geelkerken RH, Kärkkäinen J, et al. ESVS 2025 clinical practice guidelines on the management of diseases of the mesenteric and renal arteries and veins. Eur J Vasc Endovasc Surg. 2025;70(2):153-218. doi:10.1016/j.ejvs.2025.06.010\n- Weinreb JC, Rodby RA, Yee J, et al. Use of intravenous gadolinium-based contrast media in patients with kidney disease: consensus statements from the American College of Radiology and the National Kidney Foundation. Radiology. 2021;298(1):28-35. doi:10.1148/radiol.2020202903\n",
+ "questoes": [
+  {
+   "enunciado": "Sequência básica da angio-RM com contraste:",
+   "opcoes": [
+    "3D gradiente-eco T1 na primeira passagem do gadolínio",
+    "T2 FSE",
+    "Difusão",
+    "FLAIR"
+   ],
+   "correta": 0,
+   "explicacao": "CE-MRA.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "O gadolínio torna o sangue brilhante na CE-MRA porque:",
+   "opcoes": [
+    "Encurta o T1",
+    "Encurta o T2*",
+    "Aumenta o T1",
+    "Suprime gordura"
+   ],
+   "correta": 0,
+   "explicacao": "T1.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Na CE-MRA, o centro do espaço k deve coincidir com:",
+   "opcoes": [
+    "Pico do realce arterial",
+    "Fase venosa tardia",
+    "Pré-contraste",
+    "Fase de equilíbrio"
+   ],
+   "correta": 0,
+   "explicacao": "Espaço k.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Aquisição cedo demais em relação ao bolo causa:",
+   "opcoes": [
+    "Artefato em anel e realce arterial fraco",
+    "Contaminação venosa",
+    "Suscetibilidade",
+    "Shine-through"
+   ],
+   "correta": 0,
+   "explicacao": "Timing.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Aquisição tarde demais causa:",
+   "opcoes": [
+    "Contaminação venosa",
+    "Artefato em anel",
+    "Ausência de sinal",
+    "Gordura"
+   ],
+   "correta": 0,
+   "explicacao": "Timing.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Angio-RM resolvida no tempo (4D):",
+   "opcoes": [
+    "Várias fases arteriais e venosas sequenciais",
+    "Uma única fase",
+    "Sem contraste obrigatório",
+    "Só para crânio"
+   ],
+   "correta": 0,
+   "explicacao": "4D.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Técnica sem contraste que mede velocidade e direção do fluxo:",
+   "opcoes": [
+    "Contraste de fase",
+    "TOF",
+    "DWI",
+    "Dixon"
+   ],
+   "correta": 0,
+   "explicacao": "PC.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Fluxo portal hepatofugal é avaliado na RM por:",
+   "opcoes": [
+    "Contraste de fase",
+    "T1 fora de fase",
+    "DWI",
+    "SWI"
+   ],
+   "correta": 0,
+   "explicacao": "PC.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Técnica sem contraste com bSSFP e pulsos de inversão seletiva é ótima para:",
+   "opcoes": [
+    "Artérias renais e viscerais",
+    "Cálcio coronário",
+    "Fraturas",
+    "Pulmão"
+   ],
+   "correta": 0,
+   "explicacao": "bSSFP-IR.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "TOF no abdome é limitado por:",
+   "opcoes": [
+    "Cobertura e movimento",
+    "Uso de iodo",
+    "Radiação",
+    "Gadolínio obrigatório"
+   ],
+   "correta": 0,
+   "explicacao": "TOF.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "ASL serve para:",
+   "opcoes": [
+    "Angiografia e perfusão sem contraste",
+    "Medir ADC",
+    "Medir gordura",
+    "Medir ferro"
+   ],
+   "correta": 0,
+   "explicacao": "ASL.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "4D flow fornece:",
+   "opcoes": [
+    "Informação hemodinâmica completa (velocidade, fluxo)",
+    "Só morfologia",
+    "Medida de cálcio",
+    "Perfusão por iodo"
+   ],
+   "correta": 0,
+   "explicacao": "4D flow.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Angio-RM (imagem): MIP colorida com aneurisma da artéria esplênica. Vantagem da angio-RM no seguimento desse achado:",
+   "opcoes": [
+    "Sem radiação para exames seriados",
+    "Mostra melhor o cálcio",
+    "É mais rápida que a TC",
+    "Dispensa leitura"
+   ],
+   "correta": 0,
+   "explicacao": "Seguimento.",
+   "ref": "Gore & Levine — Angio-RM mesentérica",
+   "img": {
+    "src": "img/rm_angio_mip_aneurisma_esplenico.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Abdominal_Aorta_MRI_Color_MIP_SAA.gif",
+    "credito": "Nevit Dilmen · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0 / GFDL",
+    "alt": "Angio-RM: aneurisma esplênico"
+   }
+  },
+  {
+   "enunciado": "Na leitura da angio-RM deve-se sempre revisar:",
+   "opcoes": [
+    "Imagens fonte e MPR, não só a MIP",
+    "Só a MIP",
+    "Só o topograma",
+    "Só o volume rendering"
+   ],
+   "correta": 0,
+   "explicacao": "Fontes.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Stent metálico na angio-RM pode:",
+   "opcoes": [
+    "Simular oclusão por suscetibilidade",
+    "Aparecer brilhante normal",
+    "Melhorar o sinal",
+    "Não alterar nada"
+   ],
+   "correta": 0,
+   "explicacao": "Artefato.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Calcificação de placa ostial na angio-RM:",
+   "opcoes": [
+    "Não aparece, podendo subestimar a placa",
+    "Aparece brilhante",
+    "Aparece igual à TC",
+    "Simula aneurisma"
+   ],
+   "correta": 0,
+   "explicacao": "Cálcio.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Superestimação de estenose na angio-RM decorre de:",
+   "opcoes": [
+    "Desfasamento intravoxel no fluxo turbulento",
+    "Gadolínio",
+    "Gordura",
+    "Cálcio"
+   ],
+   "correta": 0,
+   "explicacao": "Fluxo.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Consenso ACR/NKF 2021 sobre gadolínio do grupo II:",
+   "opcoes": [
+    "Rastreamento da função renal é desnecessário antes da administração",
+    "Contraindicado em TFG < 60",
+    "Exige diálise após",
+    "Proibido em gestantes"
+   ],
+   "correta": 0,
+   "explicacao": "Weinreb 2021.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Fibrose sistêmica nefrogênica associa-se principalmente a:",
+   "opcoes": [
+    "Agentes de gadolínio do grupo I",
+    "Agentes macrocíclicos do grupo II",
+    "Iodo",
+    "Bário"
+   ],
+   "correta": 0,
+   "explicacao": "FSN.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Exame de escolha na isquemia mesentérica aguda:",
+   "opcoes": [
+    "Angio-TC",
+    "Angio-RM sem contraste",
+    "US",
+    "Radiografia"
+   ],
+   "correta": 0,
+   "explicacao": "Urgência.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Tríade clínica da isquemia mesentérica crônica:",
+   "opcoes": [
+    "Dor pós-prandial, medo de comer e perda de peso",
+    "Febre, icterícia e dor",
+    "Hematêmese, melena e choque",
+    "Diarreia, febre e rash"
+   ],
+   "correta": 0,
+   "explicacao": "Terlouw 2020.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Causa mais comum de isquemia mesentérica crônica:",
+   "opcoes": [
+    "Aterosclerose ostial",
+    "Vasculite",
+    "Dissecção",
+    "Trauma"
+   ],
+   "correta": 0,
+   "explicacao": "Aterosclerose.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Isquemia mesentérica crônica costuma ser sintomática quando:",
+   "opcoes": [
+    "Dois ou mais troncos estão acometidos",
+    "Só a AMI está acometida",
+    "Há apenas variante anatômica",
+    "Há trombose portal"
+   ],
+   "correta": 0,
+   "explicacao": "Colaterais.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Diretriz europeia de 2020 descreve a isquemia mesentérica crônica como:",
+   "opcoes": [
+    "Subdiagnosticada, sem padrão-ouro, podendo evoluir para isquemia aguda",
+    "Rara e benigna",
+    "Sempre diagnosticada por US",
+    "Doença venosa"
+   ],
+   "correta": 0,
+   "explicacao": "Terlouw 2020.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Esquema (Gray): tronco celíaco. Colateral entre celíaco e AMS:",
+   "opcoes": [
+    "Arcadas pancreatoduodenais",
+    "Arco de Riolan",
+    "Artéria marginal",
+    "Artérias lombares"
+   ],
+   "correta": 0,
+   "explicacao": "Colaterais.",
+   "ref": "Gore & Levine — Angio-RM mesentérica",
+   "img": {
+    "src": "img/dg_tronco_celiaco_gray.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Gray533.png",
+    "credito": "Henry Gray (Anatomy of the Human Body) · Wikimedia Commons",
+    "licenca": "Domínio público",
+    "alt": "Tronco celíaco"
+   }
+  },
+  {
+   "enunciado": "Angio-TC (imagem): compressão do tronco celíaco pelo ligamento arqueado. Manobra que acentua a compressão:",
+   "opcoes": [
+    "Expiração",
+    "Inspiração",
+    "Valsalva em decúbito ventral",
+    "Nenhuma"
+   ],
+   "correta": 0,
+   "explicacao": "MALS.",
+   "ref": "Gore & Levine — Angio-RM mesentérica",
+   "img": {
+    "src": "img/abd_ligamento_arqueado.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Coeliacus_compression_cta.JPG",
+    "credito": "MBq Disk · Wikimedia Commons",
+    "licenca": "Domínio público",
+    "alt": "Ligamento arqueado"
+   }
+  },
+  {
+   "enunciado": "A compressão pelo ligamento arqueado acomete:",
+   "opcoes": [
+    "Parede superior do tronco celíaco",
+    "Parede inferior da AMS",
+    "Veia renal esquerda",
+    "Veia porta"
+   ],
+   "correta": 0,
+   "explicacao": "MALS.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Compressão pelo ligamento arqueado em assintomáticos:",
+   "opcoes": [
+    "É frequente; síndrome exige clínica compatível",
+    "Nunca ocorre",
+    "Indica cirurgia sempre",
+    "Indica stent sempre"
+   ],
+   "correta": 0,
+   "explicacao": "MALS.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "TC (imagem): trombose da veia porta. Na RM, a trombose aparece como:",
+   "opcoes": [
+    "Falha de enchimento na fase venosa",
+    "Hipersinal em DWI apenas",
+    "Ausência de sinal no T2",
+    "Gás"
+   ],
+   "correta": 0,
+   "explicacao": "Trombose.",
+   "ref": "Gore & Levine — Angio-RM mesentérica",
+   "img": {
+    "src": "img/abd_trombose_porta.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pfortaderthrombose_mit_grossem_Thrombus_59M_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Trombose portal"
+   }
+  },
+  {
+   "enunciado": "TC (imagem): transformação cavernomatosa da porta. Significa:",
+   "opcoes": [
+    "Trombose crônica com colaterais periportais",
+    "Trombose aguda",
+    "Tumor",
+    "Normal"
+   ],
+   "correta": 0,
+   "explicacao": "Cavernoma.",
+   "ref": "Gore & Levine — Angio-RM mesentérica",
+   "img": {
+    "src": "img/abd_cavernoma_portal.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Kavernoese_Transformation_der_Pfortader_67M_-_CT_KM_pv_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Cavernoma portal"
+   }
+  },
+  {
+   "enunciado": "Budd-Chiari na RM:",
+   "opcoes": [
+    "Veias hepáticas não opacificadas e colaterais em teia de aranha",
+    "AMS ocluída",
+    "Baço infartado",
+    "Pâncreas atrófico"
+   ],
+   "correta": 0,
+   "explicacao": "Budd-Chiari.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Síndrome do quebra-nozes:",
+   "opcoes": [
+    "Compressão da veia renal esquerda entre aorta e AMS",
+    "Compressão do celíaco",
+    "Compressão do duodeno",
+    "Trombose da cava"
+   ],
+   "correta": 0,
+   "explicacao": "Nutcracker.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Vantagem da angio-RM em mulheres jovens com congestão pélvica:",
+   "opcoes": [
+    "Evita radiação",
+    "Mostra melhor o cálcio",
+    "É mais barata",
+    "Dispensa preparo"
+   ],
+   "correta": 0,
+   "explicacao": "Radiação.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Vantagem da angio-TC sobre a angio-RM:",
+   "opcoes": [
+    "Rapidez, resolução espacial, mostra cálcio e stents",
+    "Sem radiação",
+    "Mede fluxo",
+    "Sem contraste"
+   ],
+   "correta": 0,
+   "explicacao": "Comparação.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Angio-RM é especialmente adequada (François 2020) para:",
+   "opcoes": [
+    "Isquemia mesentérica crônica, doença renovascular, congestão pélvica e malformações",
+    "Trauma",
+    "Sangramento ativo",
+    "Pneumoperitônio"
+   ],
+   "correta": 0,
+   "explicacao": "François 2020.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Revisão 2025 (Gumus): técnicas de sangue brilhante sem contraste incluem:",
+   "opcoes": [
+    "3D FSE com ECG, bSSFP, ASL e 4D flow",
+    "Só TOF",
+    "Só contraste de fase",
+    "DWI e Dixon"
+   ],
+   "correta": 0,
+   "explicacao": "Gumus 2025.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Diretriz ESVS 2025: número de recomendações:",
+   "opcoes": [
+    "102",
+    "10",
+    "500",
+    "1"
+   ],
+   "correta": 0,
+   "explicacao": "Koelemay 2025.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Agentes de blood pool permitem:",
+   "opcoes": [
+    "Imagens em equilíbrio de alta resolução",
+    "Imagens sem campo magnético",
+    "Medir ADC",
+    "Evitar gadolínio"
+   ],
+   "correta": 0,
+   "explicacao": "Blood pool.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "Contraste de fase após refeição na isquemia crônica:",
+   "opcoes": [
+    "Aumento do fluxo na AMS menor que o normal",
+    "Fluxo zero sempre",
+    "Fluxo invertido na aorta",
+    "Nenhuma mudança possível"
+   ],
+   "correta": 0,
+   "explicacao": "Pós-prandial.",
+   "ref": "Gore & Levine — Angio-RM mesentérica"
+  },
+  {
+   "enunciado": "TC (imagem): trombose da veia mesentérica superior. Aspecto das alças na trombose venosa mesentérica:",
+   "opcoes": [
+    "Parede espessada e edemaciada com ingurgitamento mesentérico",
+    "Parede fina como papel",
+    "Normal sempre",
+    "Calcificada"
+   ],
+   "correta": 0,
+   "explicacao": "Isquemia venosa.",
+   "ref": "Gore & Levine — Angio-RM mesentérica",
+   "img": {
+    "src": "img/abd_trombose_vms.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Ischemicbowel.PNG",
+    "credito": "James Heilman, MD · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC: trombose da VMS"
+   }
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "CE-MRA",
+   "resposta": "3D GRE T1 + gadolínio 1ª passagem"
+  },
+  {
+   "enunciado": "Espaço k central",
+   "resposta": "Pico arterial"
+  },
+  {
+   "enunciado": "Cedo",
+   "resposta": "Artefato em anel"
+  },
+  {
+   "enunciado": "Tarde",
+   "resposta": "Contaminação venosa"
+  },
+  {
+   "enunciado": "PC",
+   "resposta": "Velocidade e direção"
+  },
+  {
+   "enunciado": "TOF",
+   "resposta": "Influxo; limitado no abdome"
+  },
+  {
+   "enunciado": "bSSFP-IR",
+   "resposta": "Artérias viscerais sem contraste"
+  },
+  {
+   "enunciado": "ASL",
+   "resposta": "Angio e perfusão sem contraste"
+  },
+  {
+   "enunciado": "4D flow",
+   "resposta": "Hemodinâmica completa"
+  },
+  {
+   "enunciado": "MIP",
+   "resposta": "Revisar fontes"
+  },
+  {
+   "enunciado": "Stent",
+   "resposta": "Simula oclusão"
+  },
+  {
+   "enunciado": "Cálcio",
+   "resposta": "Invisível na RM"
+  },
+  {
+   "enunciado": "Grupo II",
+   "resposta": "Sem rastreio renal (ACR/NKF)"
+  },
+  {
+   "enunciado": "Isquemia aguda",
+   "resposta": "Angio-TC"
+  },
+  {
+   "enunciado": "Isquemia crônica",
+   "resposta": "Dor pós-prandial, medo de comer, emagrecimento"
+  },
+  {
+   "enunciado": "≥ 2 troncos",
+   "resposta": "Crônica sintomática"
+  },
+  {
+   "enunciado": "Ligamento arqueado",
+   "resposta": "Parede superior; expiração"
+  },
+  {
+   "enunciado": "Fluxo hepatofugal",
+   "resposta": "Contraste de fase"
+  },
+  {
+   "enunciado": "Nutcracker",
+   "resposta": "Veia renal E"
+  },
+  {
+   "enunciado": "ESVS 2025",
+   "resposta": "102 recomendações"
+  }
+ ]
+}
