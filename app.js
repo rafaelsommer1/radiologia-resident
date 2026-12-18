@@ -362,7 +362,7 @@ function vPortao(){
  if(authFalhou)return `<div class="card"><h2>Não foi possível carregar o login</h2><p class="mut">Verifique a conexão e recarregue a página.</p></div>`;
  if(!authPronto)return `<div class="card"><p class="mut">Carregando…</p></div>`;
  const s=modoLogin==='senha';
- return `<div class="card"><div class="kicker">Revisões em Radiologia</div><h2>${s?'Entrar':'Primeiro acesso ou esqueci a senha'}</h2><p class="mut">${s?'Entre com seu e-mail e senha. É o mesmo login do Neurorradio.':'Enviamos um código para o seu e-mail. Depois de entrar, você cria ou troca a senha.'}</p>
+ return `<div class="card"><div class="kicker">SpacedRad</div><h2>${s?'Entrar':'Primeiro acesso ou esqueci a senha'}</h2><p class="mut">${s?'Entre com seu e-mail e senha. É o mesmo login do Neurorradio.':'Enviamos um código para o seu e-mail. Depois de entrar, você cria ou troca a senha.'}</p>
  <form id="flogin" class="row" style="flex-direction:column;align-items:stretch;max-width:420px"><input style="flex:none" type="email" id="email" required placeholder="seu@email.com" autocomplete="email">${s?'<input style="flex:none" type="password" id="senha" required placeholder="Senha" autocomplete="current-password">':''}<button class="btn p" type="submit">${s?'Entrar':'Enviar código'}</button></form><p class="mut" id="lmsg"></p>
  <p style="margin-top:6px"><button class="lnk" data-modo="${s?'codigo':'senha'}">${s?'Primeiro acesso ou esqueci a senha':'Já tenho senha: entrar com senha'}</button></p>
  <p class="mut" style="font-size:13px">Você é identificado pelo e-mail. Guardamos o e-mail, os capítulos concluídos e suas respostas; o preceptor vê o seu desempenho para acompanhar a residência.</p></div>`;

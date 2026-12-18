@@ -1,4 +1,4 @@
-# Revisões em Radiologia
+# SpacedRad — revisão espaçada para a residência em radiologia
 
 Revisão da residência capítulo por capítulo, em cinco áreas, cada uma com um livro-texto base. Cada capítulo tem visão geral, novidades da literatura, questões no estilo da prova do CBR (com imagens reais quando há), flashcards, casos e esquemas. O residente abre qualquer capítulo do cronograma e marca como concluído.
 
