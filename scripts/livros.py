@@ -1,7 +1,7 @@
 # Índices dos livros-base. Neuro vem do plano do Neurorradio (Osborn).
 # Rumack 5ª ed. e Helms 5ª ed.: conferidos na página da Elsevier.
 # Gore & Levine: sumário da 4ª ed. (2015); a 5ª ed. (2021) pode numerar diferente.
-# Tórax: Webb, Müller & Naidich, High-Resolution CT of the Lung, 5ª ed. (sumário enviado pelo Rafael).
+# Tórax: Webb & Higgins' Thoracic Imaging, 4ª ed. (2024), escolha do Rafael; TCAR (Webb, Müller & Naidich) como complementar.
 
 RUMACK = {
  'livro': 'Rumack — Tratado de Ultrassonografia Diagnóstica', 'edicao': '5ª ed.',
@@ -44,19 +44,27 @@ GORE = {
  ]}
 
 WEBB = {
- 'livro': 'Webb, Müller & Naidich — High-Resolution CT of the Lung', 'edicao': '5ª ed.',
- 'nota': 'Sumário conferido nas fotos enviadas pelo Rafael (18/12). Capítulos 101-103 são complementares, fora do livro.',
+ 'livro': "Webb & Higgins' Thoracic Imaging: Pulmonary and Cardiovascular Radiology (Henry & Ordovas)", 'edicao': '4ª ed. (2024)',
+ 'nota': 'Numeração da 4ª edição (2024), conferida no sumário divulgado pela distribuidora. Os capítulos 101-102 são complementares, do High-Resolution CT of the Lung (Webb, Müller & Naidich).',
  'partes': [
-  ('I', 'Técnicas de TCAR e anatomia normal', [(1,'Aspectos técnicos da TC de alta resolução'),(2,'Anatomia pulmonar normal')]),
-  ('II', 'Abordagem diagnóstica e achados de TCAR', [(3,'Achados: opacidades lineares e reticulares'),(4,'Achados: nódulos múltiplos e opacidades nodulares'),(5,'Achados: opacificação do parênquima'),(6,'Achados: lesões císticas com ar'),(7,'Achados: atenuação pulmonar reduzida')]),
-  ('III', 'Diagnóstico das doenças pulmonares difusas pela TCAR', [(8,'Pneumonias intersticiais idiopáticas I: PIU/FPI e PINE'),(9,'Pneumonias intersticiais idiopáticas II: POC, PIA, BR-DPI, PID, PIL e FEPP'),(10,'Doenças do colágeno'),(11,'Neoplasias pulmonares difusas e doenças linfoproliferativas'),(12,'Sarcoidose'),(13,'Pneumoconioses e doenças ocupacionais e ambientais'),(14,'Pneumonite de hipersensibilidade e doenças pulmonares eosinofílicas'),(15,'Doenças pulmonares induzidas por fármacos e pneumonite actínica'),(16,'Doenças pulmonares infiltrativas diversas'),(17,'Infecções'),(18,'Edema pulmonar e SDRA'),(19,'Doenças pulmonares císticas'),(20,'Enfisema e DPOC'),(21,'Doenças das vias aéreas'),(22,'Hipertensão pulmonar e doença vascular pulmonar')]),
-  ('IV', 'Revisão em TCAR', [(23,'Glossário ilustrado de termos de TCAR'),(24,'Aspecto e características das doenças comuns')]),
-  ('C', 'Complementar (fora do livro)', [(101,'Pleura'),(102,'Radiologia na UTI'),(103,'Nódulo pulmonar solitário')]),
+  ('1', 'Bases', [(1,'Anatomia lobar, consolidação, sinal da silhueta e atelectasia'),(2,'Mediastino normal'),(3,'Hilos pulmonares'),(4,'RM do tórax')]),
+  ('2', 'Massas e lesões focais', [(5,'Câncer de pulmão e neoplasias broncopulmonares'),(6,'Metástases'),(7,'Linfoma e doenças linfoproliferativas'),(8,'Massas mediastinais'),(9,'Anomalias pulmonares congênitas e malformações vasculares'),(10,'Nódulos, massas, cavidades e cistos')]),
+  ('3', 'Doença pulmonar difusa e multifocal', [(11,'Radiografia e TC na doença pulmonar difusa'),(12,'Edema pulmonar, SDRA e radiologia na UTI'),(13,'Infecções pulmonares'),(14,'Pneumonias intersticiais idiopáticas'),(15,'Doenças do tecido conjuntivo'),(16,'Sarcoidose e doenças ocupacionais'),(17,'Pneumonite de hipersensibilidade e doença pulmonar eosinofílica'),(18,'Doença pulmonar por fármacos e pneumonite actínica'),(19,'Vasculites pulmonares e hemorragia alveolar difusa'),(20,'Doenças associadas a lipídios: pneumonia lipoide e proteinose alveolar'),(21,'Doenças pulmonares difusas com calcificação')]),
+  ('4', 'Vias aéreas', [(22,'Traqueia'),(23,'Bronquiectasias, bronquite crônica e bronquiolites')]),
+  ('5', 'DPOC e doença cística', [(24,'DPOC e enfisema'),(25,'Doenças pulmonares císticas difusas')]),
+  ('6', 'Pleura e diafragma', [(26,'Pleura e doenças pleurais'),(27,'Diafragma')]),
+  ('7', 'Grandes artérias', [(28,'Tromboembolia pulmonar'),(29,'Hipertensão pulmonar'),(30,'TC e RM da aorta torácica')]),
+  ('8', 'Radiografia nas cardiopatias', [(31,'Radiografia das cardiopatias adquiridas'),(32,'Radiografia das cardiopatias congênitas')]),
+  ('9', 'Cardiopatias adquiridas não isquêmicas', [(33,'Valvopatias'),(34,'Doenças do miocárdio'),(35,'Doenças do pericárdio'),(36,'Massas cardíacas e paracardíacas')]),
+  ('10', 'Cardiopatias congênitas', [(37,'Angio-TC das cardiopatias congênitas'),(38,'RM das cardiopatias congênitas')]),
+  ('11', 'Cardiopatia isquêmica', [(39,'RM da cardiopatia isquêmica'),(40,'TC das coronárias e da cardiopatia isquêmica')]),
+  ('12', 'Arritmias e procedimentos', [(41,'RM cardíaca para procedimentos de eletrofisiologia'),(42,'Angio-TC para procedimentos estruturais cardíacos')]),
+  ('C', 'Complementar: TCAR (Webb, Müller & Naidich)', [(101,'TCAR: técnica e anatomia do lóbulo pulmonar secundário'),(102,'Glossário ilustrado de termos de TCAR')]),
  ]}
 
 # questões com imagem já escritas → capítulo
 MAPA_Q = {'neuro-001':('neuro',2),'neuro-003':('neuro',2),'neuro-002':('neuro',6),'neuro-004':('neuro',8),'neuro-005':('neuro',15),'neuro-006':('neuro',17),
- 'torax-001':('torax',101),'torax-004':('torax',101),'torax-002':('torax',102),'torax-003':('torax',22),'torax-005':('torax',103),
+ 'torax-001':('torax',26),'torax-004':('torax',26),'torax-002':('torax',12),'torax-003':('torax',28),'torax-005':('torax',10),
  'abd-001':('abd',201),'abd-002':('abd',87),'abd-003':('abd',97),'abd-004':('abd',97),
  'msk-001':('msk',5),'msk-002':('msk',5),'msk-003':('msk',3),
  'us-001':('us',19),'us-002':('us',16),'us-003':('us',6),'us-004':('us',27)}
