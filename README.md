@@ -21,7 +21,7 @@ Revisão da residência capítulo por capítulo, em cinco áreas, cada uma com u
   - Neuro: plano e sessões do repositório Neurorradio, agrupados por capítulo do Osborn;
   - `data/fonte/questoes_img.json`: questões com imagem (o capítulo de cada uma está em `scripts/livros.py`);
   - `data/fonte/caps/<área>-<capítulo>.json`: conteúdo escrito para os outros livros.
-- Índices dos livros em `scripts/livros.py`. O de Tórax ainda é provisório.
+- Índices dos livros em `scripts/livros.py`.
 - Imagens em `img/`.
 - Login por e-mail (link ou código, sem senha) pelo Supabase, o mesmo projeto do Neurorradio.
 - Cada residente vê o próprio desempenho; o preceptor vê a aba **Residentes** com todos: capítulos concluídos e acerto por área.
