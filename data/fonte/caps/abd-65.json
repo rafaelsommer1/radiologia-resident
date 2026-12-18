@@ -1,0 +1,618 @@
+{
+ "visao": "#### Onde estamos\nA **TC multidetectores** é o método mais usado para avaliar fígado, pâncreas, baço, rins e adrenais. A qualidade do exame depende menos do aparelho que do **protocolo**: momento certo da aquisição em relação ao bolus de contraste, número de fases adequado à pergunta clínica, espessura de corte e reconstruções, e **dose de radiação** compatível com o objetivo. Novas tecnologias, como a **TC de dupla energia** e a **TC por contagem de fótons**, acrescentam informação espectral e quantitativa.\n\n#### Princípios do realce\n- O realce de cada órgão depende do **volume e da concentração de iodo**, da **velocidade de injeção**, do **débito cardíaco** e do **peso** do paciente.\n- **Bolus tracking**: uma região de interesse na aorta dispara a aquisição quando a atenuação atinge um limiar (por exemplo, 100 a 150 UH), compensando variações do débito cardíaco; a alternativa é o **bolus teste** ou um atraso fixo.\n- **Dose de iodo ajustada ao peso** (gramas de iodo por kg) dá realce hepático mais uniforme entre pacientes.\n- **Injeção rápida** (4 a 5 mL/s) é necessária para fases arteriais e angio-TC; injeções mais lentas bastam para exames só em fase portal.\n- **Flush de soro** após o contraste aproveita o contraste que ficaria na veia do braço e reduz artefatos na veia subclávia.\n\n#### Fases e seus usos\n- **Sem contraste**: calcificações, cálculos, hemorragia aguda, gordura e densidade basal para medir **realce** (diferença de mais de 15-20 UH indica realce) e para a **lavagem adrenal**.\n- **Arterial precoce** (cerca de 20 a 25 s): **angio-TC** (anatomia arterial, planejamento cirúrgico).\n- **Arterial tardia** ou **pancreática** (cerca de 35 a 45 s): lesões **hipervasculares** do fígado (CHC, HNF, adenoma, metástases hipervasculares), **pâncreas** (adenocarcinoma hipoatenuante, TNE hipervascular) e sangramento ativo.\n- **Portal** (cerca de 60 a 70 s): fase padrão do abdome; **metástases hipovasculares**, veias, parede das alças.\n- **Nefrográfica** (cerca de 90 a 120 s): parênquima renal homogêneo; melhor fase para **detectar massas renais**.\n- **Tardia/equilíbrio** (3 a 5 min): **washout** do CHC, **realce tardio** de tecidos fibrosos (colangiocarcinoma), preenchimento de hemangiomas.\n- **Excretora** (5 a 15 min): urotélio e vias urinárias (urotomografia), fístulas e lesões ureterais.\n- **Lavagem adrenal** (15 min): cálculo da lavagem absoluta e relativa para caracterizar nódulos adrenais.\n\n@img abd_chc_tc.jpg | CHC contendo gordura na TC trifásica: fases sem contraste (nativ), arterial e portal (portalvenös). | Hellerhoff | CC BY-SA 3.0 | Fetthaltiges HCC 68jm - CT nativ arteriell portalvenoes.jpg\n\n@img abd_hnf_tc.jpg | TC em fase arterial tardia e portal: hiperplasia nodular focal com hiper-realce arterial (seta) e isoatenuação na fase portal. | Kristie Guite, Louis Hinshaw, Fred Lee | CC BY 3.0 | Late arterial and portal venous phase CT of focal nodular hyperplasia.jpg\n\n#### Protocolos por órgão\n- **Fígado em hepatopata (suspeita de CHC)**: sem contraste opcional, **arterial tardia**, portal e tardia (LI-RADS).\n- **Metástases hipovasculares** (colorretal): fase **portal** isolada basta na maioria dos seguimentos.\n- **Metástases hipervasculares** (TNE, melanoma, renal, tireoide, mama): acrescentar fase arterial tardia.\n- **Pâncreas**: fases **pancreática** e **portal**, cortes finos, água via oral.\n- **Rins (massa renal)**: sem contraste, **corticomedular** (opcional), **nefrográfica** e excretora conforme a pergunta.\n- **Adrenais**: sem contraste (densidade **≤ 10 UH** = adenoma rico em lipídios), portal e tardia de 15 minutos se necessário.\n- **Trauma**: fase arterial e portal (ou **duplo bolus/split bolus** numa só aquisição) e fase tardia seletiva para via urinária ou extravasamento.\n- **Hemorragia digestiva**: sem contraste, arterial e portal (angio-TC).\n\n@img abd_esteatose_tc.jpg | TC sem contraste: comparação entre fígado normal (acima, mais denso que o baço) e esteatose (abaixo, fígado hipoatenuante em relação ao baço, com vasos aparentemente \"brancos\"). | Hellerhoff | CC BY-SA 3.0 | Vergleich normale Leber - Steatosis - CT axial 001.jpg\n\n@img tc_rm_adenoma_adrenal.jpg | Adenoma adrenal esquerdo: TC com contraste em fase arterial (acima, à esquerda) e portal (abaixo, à esquerda); RM T1 em fase (acima, à direita) e fora de fase (abaixo, à direita), com queda acentuada do sinal (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Nebennierenadenom links 71M - CT KM art pv MRT T1 IP OP - 001.jpg\n\n#### Parâmetros de aquisição e reconstrução\n- **Colimação fina** com reconstrução em cortes de 0,6 a 1,25 mm para **reformatações multiplanares** (MPR), **MIP** (vasos, ductos) e **renderização volumétrica** (VR).\n- Leitura habitual em cortes de 2,5 a 5 mm, com reconstruções coronais e sagitais rotineiras.\n- **Janelas**: partes moles (L 40-50, W 350-400), fígado com janela mais estreita para lesões sutis, óssea e pulmonar para as bases.\n- **Contraste oral positivo** (iodado diluído) ajuda a distinguir alças de coleções; **neutro** (água) é preferido para angio-TC, pâncreas e enterografia, pois não esconde o realce da mucosa e dos vasos.\n\n#### Dose de radiação\n- Princípio **ALARA**: dose tão baixa quanto razoavelmente exequível para responder à pergunta.\n- **Modulação automática da corrente** (mA) conforme a atenuação do paciente; **kV mais baixo** (80 a 100 kV) aumenta a atenuação do iodo, útil em angio-TC e em pacientes pequenos.\n- **Reconstrução iterativa** e **reconstrução por aprendizado profundo** reduzem o ruído e permitem diminuir a dose.\n- **Limitar o número de fases** é a medida mais eficaz: cada fase extra soma dose.\n- Descritores: **CTDIvol** (dose por volume) e **DLP** (CTDIvol × comprimento); níveis de referência diagnóstica orientam a comparação.\n\n#### Artefatos e armadilhas\n- **Endurecimento do feixe** e **raias** junto a metais, contraste denso na veia subclávia e entre os ombros; algoritmos de redução de artefato metálico ajudam.\n- **Refluxo de contraste** para a veia cava inferior e veias hepáticas na fase arterial sugere aumento da pressão no coração direito; o **refluxo para veias do pescoço** após injeção no braço pode simular trombo.\n- **Pseudorrealce** de cistos renais pequenos por volume parcial e endurecimento do feixe.\n- **Fluxo misto** na veia cava inferior infrarrenal na fase portal simula trombo.\n- **Excreção vicariante** de contraste pela vesícula biliar após exames contrastados prévios.\n\n@img tc_refluxo_contraste_jugular.jpg | TC em fase arterial: refluxo (backwash) de contraste para a veia jugular após injeção pelo braço esquerdo; o sangue contrastado não se mistura de imediato com o sangue não contrastado que desce da jugular, e o achado não deve ser confundido com trombose (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Backwash von Kontrastmittel in V jugularis bei Gabe vom linken Arm 63M - CT KM arteriell - 001.jpg\n\n@img tc_excrecao_vicariante_vesicula.jpg | TC (à esquerda axial sem contraste, arterial e portal; à direita coronal portal): excreção ectópica (vicariante) de contraste pela vesícula biliar após contraste administrado 3 dias antes, com múltiplos cálculos agora envoltos por contraste (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Ektope Kontrastmittelausscheidung ueber die Gallenblase 81W - CT - 001.jpg\n\n#### TC de dupla energia\n- Aquisição com **dois espectros** (fontes duplas, troca rápida de kV, detector em camadas ou feixe dividido) permite separar materiais pela atenuação dependente da energia.\n- **Imagens monoenergéticas virtuais de baixa energia** (40 a 70 keV) aumentam o contraste do iodo: melhoram a detecção de lesões hipervasculares e permitem **reduzir o volume de contraste**.\n- **Mapas de iodo** quantificam o realce (por exemplo, distinguir cisto hiperdenso de lesão sólida numa só fase).\n- **Imagem virtual sem contraste** pode substituir a fase sem contraste, economizando dose.\n- **Caracterização de cálculos** (ácido úrico × não ácido úrico) e de gota.\n\n#### Segurança do contraste iodado\n- **Reações de hipersensibilidade** (alérgico-símiles): leves (urticária, prurido), moderadas (broncoespasmo, edema facial) e graves (anafilaxia, hipotensão); a sala deve ter material e treinamento para tratá-las, com **adrenalina** como fármaco principal na anafilaxia.\n- **Reações fisiológicas** (calor, náuseas, gosto metálico, reação vasovagal) não são alérgicas e não exigem pré-medicação futura.\n- Pacientes com **reação prévia** ao contraste iodado têm maior risco; a conduta inclui trocar o agente e, conforme o caso, **pré-medicação** com corticoide e anti-histamínico, ou exame alternativo.\n- **Extravasamento** no local da injeção: elevar o membro, compressas e observação; raramente síndrome compartimental.\n- **Metformina**: em pacientes com lesão renal aguda ou TFG muito reduzida, suspender temporariamente após o contraste conforme protocolo.\n- **Tireoide**: o iodo pode precipitar tireotoxicose em pacientes predispostos e interfere em terapia com iodo radioativo por semanas.\n\n#### Situações especiais\n- **Gestantes**: a TC é feita quando o benefício supera o risco; a dose fetal de uma TC de abdome fica abaixo dos limiares de efeitos determinísticos, e o contraste iodado pode ser usado quando necessário.\n- **Crianças**: protocolos específicos por peso, menos fases, kV baixo e cuidado redobrado com a dose; preferir US e RM quando respondem à pergunta.\n- **Obesos**: aumentar kV e mA, usar o campo de visão adequado e dose de iodo ajustada ao peso magro ou ao peso total conforme protocolo.\n- **Pacientes em diálise**: o contraste pode ser usado sem necessidade de diálise extra imediata na maioria dos casos.\n\n#### Reformatações úteis por órgão\n- **Coronais** para fígado, baço e rins (extensão craniocaudal, relação com o diafragma); **sagitais** para mesentério e vasos viscerais (tronco celíaco, AMS, ligamento arqueado).\n- **Reformatações curvas** ao longo do **ducto pancreático** e dos vasos para estadiamento do câncer de pâncreas.\n- **MIP** em fase arterial para mapa arterial pré-operatório (variantes hepáticas) e em fase portal para veias e colaterais.\n- **Renderização volumétrica** para planejamento cirúrgico e comunicação com o cirurgião.\n- **Volumetria** hepática para hepatectomias e transplante com doador vivo.\n\n#### Perfusão por TC\n- Aquisições repetidas sobre o mesmo volume durante a passagem do contraste permitem calcular **fluxo**, **volume sanguíneo**, **tempo de trânsito médio** e **permeabilidade**; aplicações em avaliação de resposta de tumores a terapias antiangiogênicas e em hepatopatias, com custo de **dose maior**, o que limita o uso clínico rotineiro.\n\n#### Leitura sistemática\n- Conferir o **protocolo** realizado (fases, contraste oral e intravenoso) antes de interpretar o realce: uma lesão \"hipovascular\" na fase portal pode ser hipervascular na arterial que não foi feita.\n- Revisar cada órgão sólido em **todas as fases** disponíveis e nos três planos.\n- Avaliar **vasos** (aorta, tronco celíaco, AMS, veia porta, veias hepáticas, veias renais e cava), **linfonodos**, **peritônio**, **parede abdominal**, **bases pulmonares** e **ossos** com janela apropriada.\n- Comparar com exames anteriores, sobretudo para lesões pequenas e para avaliar **crescimento**.\n- No laudo, citar a **fase** em que o achado foi visto e as **limitações** técnicas (artefatos, ausência de fases, contraste inadequado).\n\n#### Pérolas para a prova e para o laudo\n- **Arterial tardia**: lesões hipervasculares; **portal**: metástases hipovasculares; **nefrográfica**: massas renais.\n- **≤ 10 UH sem contraste**: adenoma adrenal rico em lipídios.\n- **Realce**: aumento de mais de 15-20 UH.\n- **Bolus tracking**: compensa débito cardíaco.\n- **Menos fases** = menos dose.\n- **Baixo keV/baixo kV**: mais contraste do iodo.\n- **Refluxo de contraste** para cava e veias hepáticas na fase arterial: pressão elevada no coração direito.\n- **Dupla energia**: mapa de iodo e imagem virtual sem contraste; **contagem de fótons**: espectral em todo exame.\n- **TFG < 30** (sem diálise) ou lesão renal aguda: hidratação profilática antes do contraste iodado.\n",
+ "novidades": "#### Contraste iodado e função renal (ACR/NKF 2020)\n- O consenso do **ACR** e da **National Kidney Foundation** afirma que o risco de lesão renal aguda **causada** pelo contraste iodado intravenoso foi **superestimado**, por estudos antigos sem grupo controle que confundiam lesão renal **associada** ao contraste com lesão **induzida** por ele; a **hidratação profilática** com soro fisiológico está indicada em pacientes com **lesão renal aguda** ou **TFG < 30 mL/min/1,73 m²** que não estejam em diálise, e pode ser considerada entre **30 e 44** em situações individuais de alto risco (Davenport et al., 2020).\n\n#### TC por contagem de fótons\n- Os **detectores de contagem de fótons** contam cada fóton e medem sua energia, ao contrário dos detectores convencionais que integram a energia; o resultado é **maior razão contraste-ruído**, **maior resolução espacial**, imagem **espectral** em todos os exames, possibilidade de **reduzir dose e contraste** e de corrigir o endurecimento do feixe (Willemink et al., 2018).\n",
+ "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — TC dos órgãos sólidos.\n- Davenport MS, Perazella MA, Yee J, et al. Use of intravenous iodinated contrast media in patients with kidney disease: consensus statements from the American College of Radiology and the National Kidney Foundation. Radiology. 2020;294(3):660-668. doi:10.1148/radiol.2019192094\n- Willemink MJ, Persson M, Pourmorteza A, Pelc NJ, Fleischmann D. Photon-counting CT: technical principles and clinical prospects. Radiology. 2018;289(2):293-312. doi:10.1148/radiol.2018172656\n- Chernyak V, Fowler KJ, Kamaya A, et al. Liver Imaging Reporting and Data System (LI-RADS) version 2018: imaging of hepatocellular carcinoma in at-risk patients. Radiology. 2018;289(3):816-830. doi:10.1148/radiol.2018181494\n",
+ "questoes": [
+  {
+   "enunciado": "Técnica que dispara a aquisição quando a aorta atinge um limiar de atenuação:",
+   "opcoes": [
+    "Bolus tracking",
+    "Atraso fixo",
+    "Gating cardíaco",
+    "Modulação de mA"
+   ],
+   "correta": 0,
+   "explicacao": "Compensa o débito cardíaco.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Fatores que mais influenciam o realce hepático:",
+   "opcoes": [
+    "Dose de iodo, velocidade de injeção, débito cardíaco e peso",
+    "Altura do paciente apenas",
+    "Tipo de mesa",
+    "Cor do contraste"
+   ],
+   "correta": 0,
+   "explicacao": "Realce.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Finalidade do flush de soro após o contraste:",
+   "opcoes": [
+    "Aproveitar o contraste da veia e reduzir artefatos",
+    "Diluir a urina",
+    "Aumentar a dose",
+    "Evitar alergia"
+   ],
+   "correta": 0,
+   "explicacao": "Flush.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Velocidade de injeção típica para angio-TC e fases arteriais:",
+   "opcoes": [
+    "4 a 5 mL/s",
+    "0,5 mL/s",
+    "10 mL/min",
+    "Gota a gota"
+   ],
+   "correta": 0,
+   "explicacao": "Rápida.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Aumento de atenuação que caracteriza realce verdadeiro:",
+   "opcoes": [
+    "Mais de 15-20 UH",
+    "2 UH",
+    "Qualquer variação",
+    "Mais de 200 UH"
+   ],
+   "correta": 0,
+   "explicacao": "Realce.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "TC trifásica (imagem) de CHC com gordura. Fase para lesões hipervasculares:",
+   "opcoes": [
+    "Arterial tardia (~35-45 s)",
+    "Sem contraste",
+    "Excretora",
+    "Tardia de 15 min"
+   ],
+   "correta": 0,
+   "explicacao": "Arterial tardia.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos",
+   "img": {
+    "src": "img/abd_chc_tc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fetthaltiges_HCC_68jm_-_CT_nativ_arteriell_portalvenoes.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC trifásica de CHC"
+   }
+  },
+  {
+   "enunciado": "Washout do CHC é avaliado na fase:",
+   "opcoes": [
+    "Portal/tardia",
+    "Arterial precoce",
+    "Sem contraste",
+    "Excretora"
+   ],
+   "correta": 0,
+   "explicacao": "Washout.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos",
+   "img": {
+    "src": "img/abd_chc_tc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fetthaltiges_HCC_68jm_-_CT_nativ_arteriell_portalvenoes.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC trifásica de CHC"
+   }
+  },
+  {
+   "enunciado": "TC (imagem) arterial tardia e portal: HNF com hiper-realce arterial e isoatenuação portal. Por isso, só a fase portal:",
+   "opcoes": [
+    "Pode não mostrar a lesão",
+    "Mostra melhor",
+    "Mostra calcificação",
+    "Mostra gordura"
+   ],
+   "correta": 0,
+   "explicacao": "Hipervascular.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos",
+   "img": {
+    "src": "img/abd_hnf_tc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Late_arterial_and_portal_venous_phase_CT_of_focal_nodular_hyperplasia.jpg",
+    "credito": "Kristie Guite, Louis Hinshaw, Fred Lee · Wikimedia Commons",
+    "licenca": "CC BY 3.0",
+    "alt": "TC: HNF"
+   }
+  },
+  {
+   "enunciado": "Fase padrão do abdome e melhor para metástases hipovasculares:",
+   "opcoes": [
+    "Portal (~60-70 s)",
+    "Arterial precoce",
+    "Sem contraste",
+    "Excretora"
+   ],
+   "correta": 0,
+   "explicacao": "Portal.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Fase em que o parênquima renal fica homogêneo e é melhor para detectar massas renais:",
+   "opcoes": [
+    "Nefrográfica (~90-120 s)",
+    "Corticomedular",
+    "Arterial precoce",
+    "Sem contraste"
+   ],
+   "correta": 0,
+   "explicacao": "Nefrográfica.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Fase usada para avaliar urotélio na urotomografia:",
+   "opcoes": [
+    "Excretora",
+    "Arterial",
+    "Portal",
+    "Sem contraste"
+   ],
+   "correta": 0,
+   "explicacao": "Excretora.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Lesão hepática com realce tardio de tecido fibroso:",
+   "opcoes": [
+    "Colangiocarcinoma intra-hepático",
+    "Cisto simples",
+    "Adenoma",
+    "Esteatose"
+   ],
+   "correta": 0,
+   "explicacao": "Tardio.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "TC sem contraste (imagem): fígado com esteatose. Medida usada:",
+   "opcoes": [
+    "Densidade hepática (< ~40 UH ou menor que o baço)",
+    "Realce arterial",
+    "Washout",
+    "Excreção"
+   ],
+   "correta": 0,
+   "explicacao": "Esteatose.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos",
+   "img": {
+    "src": "img/abd_esteatose_tc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Vergleich_normale_Leber_-_Steatosis_-_CT_axial_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC de esteatose"
+   }
+  },
+  {
+   "enunciado": "Adenoma adrenal (imagem): densidade sem contraste diagnóstica de adenoma rico em lipídios:",
+   "opcoes": [
+    "≤ 10 UH",
+    "≥ 40 UH",
+    "≥ 100 UH",
+    "Negativa abaixo de -100 UH"
+   ],
+   "correta": 0,
+   "explicacao": "≤ 10 UH.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos",
+   "img": {
+    "src": "img/tc_rm_adenoma_adrenal.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Nebennierenadenom_links_71M_-_CT_KM_art_pv_MRT_T1_IP_OP_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Adenoma adrenal"
+   }
+  },
+  {
+   "enunciado": "Tempo da fase tardia para lavagem adrenal:",
+   "opcoes": [
+    "15 minutos",
+    "30 segundos",
+    "2 horas",
+    "24 horas"
+   ],
+   "correta": 0,
+   "explicacao": "Lavagem.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Seguimento de metástases de câncer colorretal: protocolo habitual:",
+   "opcoes": [
+    "Fase portal isolada",
+    "Quatro fases",
+    "Somente sem contraste",
+    "Somente arterial"
+   ],
+   "correta": 0,
+   "explicacao": "Portal.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Metástases hepáticas que justificam fase arterial adicional:",
+   "opcoes": [
+    "TNE, melanoma, renal, tireoide",
+    "Colorretal",
+    "Gástrica",
+    "Pancreática hipovascular"
+   ],
+   "correta": 0,
+   "explicacao": "Hipervasculares.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Contraste oral preferido em angio-TC e enterografia:",
+   "opcoes": [
+    "Neutro (água)",
+    "Positivo iodado denso",
+    "Bário denso",
+    "Ar"
+   ],
+   "correta": 0,
+   "explicacao": "Neutro.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Vantagem do contraste oral positivo:",
+   "opcoes": [
+    "Distinguir alças de coleções",
+    "Melhorar angio-TC",
+    "Reduzir dose",
+    "Avaliar mucosa"
+   ],
+   "correta": 0,
+   "explicacao": "Positivo.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Técnica de trauma que obtém arterial e portal numa só aquisição:",
+   "opcoes": [
+    "Split bolus (duplo bolus)",
+    "Bolus teste",
+    "Gating",
+    "Perfusão"
+   ],
+   "correta": 0,
+   "explicacao": "Split.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Espessura de reconstrução para MPR, MIP e VR de qualidade:",
+   "opcoes": [
+    "0,6 a 1,25 mm",
+    "10 mm",
+    "5 cm",
+    "20 mm"
+   ],
+   "correta": 0,
+   "explicacao": "Cortes finos.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Princípio que guia a dose de radiação:",
+   "opcoes": [
+    "ALARA",
+    "BI-RADS",
+    "TNM",
+    "RECIST"
+   ],
+   "correta": 0,
+   "explicacao": "ALARA.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Medida mais eficaz para reduzir dose no abdome:",
+   "opcoes": [
+    "Limitar o número de fases",
+    "Aumentar kV",
+    "Cortes mais finos",
+    "Aumentar mA"
+   ],
+   "correta": 0,
+   "explicacao": "Fases.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Reduzir o kV (80-100 kV) em angio-TC:",
+   "opcoes": [
+    "Aumenta a atenuação do iodo",
+    "Reduz o contraste",
+    "Aumenta a dose sempre",
+    "Não tem efeito"
+   ],
+   "correta": 0,
+   "explicacao": "Baixo kV.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Técnicas que reduzem ruído permitindo menor dose:",
+   "opcoes": [
+    "Reconstrução iterativa e por aprendizado profundo",
+    "Retroprojeção filtrada pura",
+    "Aumento do pitch apenas",
+    "Janelas largas"
+   ],
+   "correta": 0,
+   "explicacao": "Reconstrução.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "DLP corresponde a:",
+   "opcoes": [
+    "CTDIvol × comprimento escaneado",
+    "Dose efetiva por órgão",
+    "Ruído da imagem",
+    "Contraste-ruído"
+   ],
+   "correta": 0,
+   "explicacao": "DLP.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "TC (imagem) arterial: contraste refluindo para a veia jugular após injeção no braço. Risco:",
+   "opcoes": [
+    "Simular trombo ou lesão venosa",
+    "Indicar dissecção",
+    "Indicar embolia",
+    "Indicar fístula"
+   ],
+   "correta": 0,
+   "explicacao": "Artefato.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos",
+   "img": {
+    "src": "img/tc_refluxo_contraste_jugular.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Backwash_von_Kontrastmittel_in_V_jugularis_bei_Gabe_vom_linken_Arm_63M_-_CT_KM_arteriell_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: refluxo de contraste"
+   }
+  },
+  {
+   "enunciado": "Refluxo de contraste para cava inferior e veias hepáticas na fase arterial sugere:",
+   "opcoes": [
+    "Pressão elevada no coração direito",
+    "Cirrose",
+    "Trombose portal",
+    "Normalidade sempre"
+   ],
+   "correta": 0,
+   "explicacao": "Coração direito.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Fluxo misto na cava inferior infrarrenal na fase portal:",
+   "opcoes": [
+    "Pode simular trombo",
+    "Indica tumor",
+    "Indica fístula",
+    "Não ocorre"
+   ],
+   "correta": 0,
+   "explicacao": "Mistura.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "TC (imagem): contraste na vesícula sem injeção recente na colangiografia. Explicação:",
+   "opcoes": [
+    "Excreção vicariante após exame contrastado prévio",
+    "Fístula biliar",
+    "Cálculo",
+    "Hemorragia"
+   ],
+   "correta": 0,
+   "explicacao": "Vicariante.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos",
+   "img": {
+    "src": "img/tc_excrecao_vicariante_vesicula.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Ektope_Kontrastmittelausscheidung_ueber_die_Gallenblase_81W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: excreção vicariante"
+   }
+  },
+  {
+   "enunciado": "Pseudorrealce de pequenos cistos renais decorre de:",
+   "opcoes": [
+    "Volume parcial e endurecimento do feixe",
+    "Neoplasia",
+    "Infecção",
+    "Hemorragia"
+   ],
+   "correta": 0,
+   "explicacao": "Artefato.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Imagens monoenergéticas virtuais de baixa energia (40-70 keV):",
+   "opcoes": [
+    "Aumentam o contraste do iodo",
+    "Reduzem o contraste",
+    "Eliminam o iodo",
+    "Medem ferro"
+   ],
+   "correta": 0,
+   "explicacao": "DECT.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Mapa de iodo na dupla energia ajuda a:",
+   "opcoes": [
+    "Diferenciar cisto hiperdenso de lesão sólida numa só fase",
+    "Medir fibrose",
+    "Ver cálcio apenas",
+    "Medir gordura"
+   ],
+   "correta": 0,
+   "explicacao": "Iodo.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Imagem virtual sem contraste serve para:",
+   "opcoes": [
+    "Substituir a fase sem contraste e economizar dose",
+    "Medir pressão",
+    "Avaliar fluxo",
+    "Substituir a fase portal"
+   ],
+   "correta": 0,
+   "explicacao": "VNC.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Aplicação da dupla energia em cálculos:",
+   "opcoes": [
+    "Distinguir ácido úrico de não ácido úrico",
+    "Medir dureza",
+    "Prever eliminação",
+    "Ver cálculo radiotransparente na RX"
+   ],
+   "correta": 0,
+   "explicacao": "Cálculos.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "ACR/NKF 2020: hidratação profilática indicada em:",
+   "opcoes": [
+    "TFG < 30 ou lesão renal aguda, sem diálise",
+    "TFG < 90",
+    "Todos os diabéticos",
+    "Ninguém"
+   ],
+   "correta": 0,
+   "explicacao": "Davenport 2020.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "ACR/NKF 2020: risco de lesão renal causada pelo contraste IV foi:",
+   "opcoes": [
+    "Superestimado historicamente",
+    "Subestimado",
+    "Bem medido",
+    "Comprovado em todos"
+   ],
+   "correta": 0,
+   "explicacao": "Superestimado.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "TC por contagem de fótons: diferença do detector:",
+   "opcoes": [
+    "Conta cada fóton e mede sua energia",
+    "Integra energia como o convencional",
+    "Não usa raios X",
+    "Usa ultrassom"
+   ],
+   "correta": 0,
+   "explicacao": "Willemink 2018.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Benefício da contagem de fótons:",
+   "opcoes": [
+    "Maior resolução espacial e contraste-ruído, imagem espectral",
+    "Sem radiação",
+    "Sem contraste sempre",
+    "Menor resolução"
+   ],
+   "correta": 0,
+   "explicacao": "PCCT.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  },
+  {
+   "enunciado": "Fase pancreática na TC do pâncreas:",
+   "opcoes": [
+    "~35-45 s; adenocarcinoma hipoatenuante",
+    "15 min",
+    "Sem contraste",
+    "Excretora"
+   ],
+   "correta": 0,
+   "explicacao": "Pâncreas.",
+   "ref": "Gore & Levine — TC dos órgãos sólidos"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Bolus tracking",
+   "resposta": "Dispara pela aorta"
+  },
+  {
+   "enunciado": "Realce",
+   "resposta": "> 15-20 UH"
+  },
+  {
+   "enunciado": "Arterial precoce",
+   "resposta": "Angio-TC"
+  },
+  {
+   "enunciado": "Arterial tardia",
+   "resposta": "Hipervasculares"
+  },
+  {
+   "enunciado": "Portal",
+   "resposta": "Metástases hipovasculares"
+  },
+  {
+   "enunciado": "Nefrográfica",
+   "resposta": "Massas renais"
+  },
+  {
+   "enunciado": "Excretora",
+   "resposta": "Urotélio"
+  },
+  {
+   "enunciado": "Tardia 3-5 min",
+   "resposta": "Washout; fibrose"
+  },
+  {
+   "enunciado": "Adrenal ≤ 10 UH",
+   "resposta": "Adenoma"
+  },
+  {
+   "enunciado": "Lavagem adrenal",
+   "resposta": "15 min"
+  },
+  {
+   "enunciado": "Contraste neutro",
+   "resposta": "Água: angio, pâncreas, entero"
+  },
+  {
+   "enunciado": "Split bolus",
+   "resposta": "Trauma"
+  },
+  {
+   "enunciado": "ALARA",
+   "resposta": "Dose mínima razoável"
+  },
+  {
+   "enunciado": "Menos fases",
+   "resposta": "Menos dose"
+  },
+  {
+   "enunciado": "Baixo kV",
+   "resposta": "Mais iodo"
+  },
+  {
+   "enunciado": "DLP",
+   "resposta": "CTDIvol × comprimento"
+  },
+  {
+   "enunciado": "Refluxo para cava",
+   "resposta": "Coração direito"
+  },
+  {
+   "enunciado": "Baixo keV",
+   "resposta": "Mais contraste"
+  },
+  {
+   "enunciado": "ACR/NKF",
+   "resposta": "Profilaxia se TFG < 30"
+  },
+  {
+   "enunciado": "Contagem de fótons",
+   "resposta": "Energia por fóton"
+  }
+ ]
+}
