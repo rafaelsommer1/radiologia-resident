@@ -34,7 +34,8 @@ plano = ler(os.path.join(NEURO, 'data', 'plano.json'))
 neuro_partes = {}
 for c in plano['capitulos']:
     neuro_partes.setdefault(c['parte'], []).append((c['n'], c['titulo'], c.get('pagina')))
-NOMES_PARTE = {'I': 'Trauma', 'II': 'Hemorragias não traumáticas e lesões vasculares', 'III': 'Infecção, inflamação e doenças desmielinizantes',
+neuro_partes.setdefault('C', []).append((101, 'Neuroanatomia e técnicas de imagem', None))
+NOMES_PARTE = {'C': 'Complementar (fora do Osborn)', 'I': 'Trauma', 'II': 'Hemorragias não traumáticas e lesões vasculares', 'III': 'Infecção, inflamação e doenças desmielinizantes',
                'IV': 'Neoplasias, cistos e lesões pseudotumorais', 'V': 'Distúrbios tóxicos, metabólicos, degenerativos e do LCS',
                'VI': 'Malformações congênitas do crânio e do encéfalo'}
 sess = {}
@@ -136,7 +137,7 @@ def area_de(id_, nome, livro, edicao, nota, partes):
         out['partes'].append(p)
     return out
 
-neuro_lista = [(p, NOMES_PARTE.get(p, 'Parte ' + p), neuro_partes[p]) for p in sorted(neuro_partes, key=lambda r: ['I','II','III','IV','V','VI','VII','VIII'].index(r))]
+neuro_lista = [(p, NOMES_PARTE.get(p, 'Parte ' + p), neuro_partes[p]) for p in sorted(neuro_partes, key=lambda r: ['C','I','II','III','IV','V','VI','VII','VIII'].index(r))]
 areas = [
     area_de('neuro', 'Neuro', 'Osborn — Encéfalo', '', 'Conteúdo do Neurorradio, organizado por capítulo. As datas são as do cronograma original.', neuro_lista),
     area_de('torax', 'Tórax', WEBB['livro'], WEBB['edicao'], WEBB['nota'], WEBB['partes']),
