@@ -1,0 +1,653 @@
+{
+ "visao": "#### Por que padronizar a resposta\nDecidir se um tratamento oncológico está funcionando depende, em grande parte, da imagem. Para que exames feitos em datas, aparelhos e serviços diferentes possam ser comparados, e para que ensaios clínicos tenham desfechos reprodutíveis (taxa de resposta, sobrevida livre de progressão), foram criados **critérios de resposta**. O radiologista precisa saber **qual critério se aplica** a cada tumor e tratamento, **como escolher e medir** as lesões e **quais armadilhas** imitam progressão ou resposta.\n- **Critérios anatômicos**: medem tamanho (OMS, RECIST, RECIST 1.1).\n- **Critérios anatômicos modificados**: medem só o **tumor viável** (que realça) ou incluem a **densidade** (mRECIST e EASL no CHC, Choi no GIST).\n- **Critérios metabólicos**: usam a captação de FDG (Lugano para linfomas, PERCIST para tumores sólidos).\n- **Critérios para imunoterapia**: consideram a **pseudoprogressão** (iRECIST).\n- **Sistemas para terapias locorregionais**: LI-RADS de resposta ao tratamento (LR-TR) para o CHC.\n\n#### Da OMS ao RECIST 1.1\n- **OMS (1979-1981)**: medida **bidimensional** (produto dos dois maiores diâmetros perpendiculares); resposta parcial com redução de **50%** da soma dos produtos; progressão com aumento de **25%**.\n- **RECIST (2000)**: passou à medida **unidimensional** (maior diâmetro); até 10 lesões-alvo.\n- **RECIST 1.1 (2009)**: reduziu para no máximo **5 lesões-alvo no total e 2 por órgão**, incluiu os **linfonodos** (medidos no **menor eixo**), exigiu aumento **absoluto de 5 mm** além dos 20% para progressão e orientou o uso do **PET-FDG** na detecção de lesões novas.\n\n@img abd_ccr_metastases.jpg | TC com contraste (axial e coronal): metástases hepáticas e esplênicas de carcinoma colorretal. | Hellerhoff | CC BY-SA 3.0 | Milz- und Lebermetastasen bei kolorektalem Karzinom - CT axial und coronar - 001.jpg\n\n#### RECIST 1.1: o que é mensurável\n- **Lesão mensurável**: maior diâmetro **≥ 10 mm na TC** (cortes de até 5 mm), **≥ 20 mm na radiografia de tórax**, ou ≥ 10 mm com paquímetro no exame clínico.\n- **Linfonodo patológico mensurável**: **menor eixo ≥ 15 mm**; entre **10 e menos de 15 mm** é patológico mas **não mensurável** (lesão não-alvo); **menos de 10 mm** é considerado normal.\n- **Não mensuráveis**: lesões pequenas (< 10 mm), **doença leptomeníngea**, **ascite**, **derrame pleural ou pericárdico**, **linfangite** carcinomatosa, carcinoma inflamatório de mama, massas abdominais e visceromegalias não mensuráveis de forma reprodutível.\n- **Osso**: lesões líticas ou mistas com **componente de partes moles** ≥ 10 mm podem ser mensuráveis (mede-se o componente de partes moles); lesões **blásticas** não são mensuráveis.\n- **Lesões císticas**: cistos simples não são lesões malignas; metástases císticas podem ser alvo, mas lesões sólidas são preferidas.\n- **Lesões já irradiadas** ou tratadas localmente em geral não devem ser alvo, salvo se progrediram.\n\n#### RECIST 1.1: escolha e soma\n- **Lesões-alvo**: até **5 no total, 2 por órgão**, escolhidas por tamanho e por permitirem **medidas reprodutíveis**, representando os órgãos acometidos.\n- **Soma dos diâmetros** no início (basal): maior diâmetro das lesões não nodais + **menor eixo** dos linfonodos-alvo.\n- As **demais lesões** são **não-alvo**: registradas como presentes, ausentes ou em progressão inequívoca, sem medida.\n- Lesão-alvo que fica **muito pequena** para medir recebe valor padrão de **5 mm**; se desapareceu, **0 mm**. Lesões que se **fragmentam** têm os fragmentos somados; lesões que **coalescem** são medidas como uma só.\n\n#### RECIST 1.1: categorias de resposta\n- **Resposta completa (RC)**: desaparecimento de todas as lesões-alvo; todo linfonodo-alvo com **menor eixo < 10 mm**.\n- **Resposta parcial (RP)**: redução de **pelo menos 30%** da soma em relação à **soma basal**.\n- **Doença progressiva (DP)**: aumento de **pelo menos 20%** da soma em relação ao **nadir** (menor soma registrada no estudo, incluindo a basal), com aumento **absoluto de pelo menos 5 mm**; ou **lesão nova** inequívoca; ou progressão inequívoca das não-alvo.\n- **Doença estável (DE)**: nem redução suficiente para RP nem aumento suficiente para DP, tomando o nadir como referência.\n- **Lesão nova**: deve ser inequívoca (não atribuível a técnica diferente ou a lesão benigna); PET-FDG **positivo** em lesão nova, com PET basal negativo, indica DP; sem PET basal, a captação nova precisa de confirmação na TC.\n- **Confirmação** da resposta (nova avaliação após pelo menos 4 semanas) é exigida em estudos não randomizados cujo desfecho principal é a resposta.\n\n#### Armadilhas comuns\n- Usar a **mesma técnica** (fase do contraste, espessura de corte, janela) em todos os controles.\n- Não confundir com lesão nova: **cistos**, hemangiomas, granulomas, alterações pós-tratamento, fraturas por insuficiência, **esteatose focal**, **atelectasias**.\n- **Necrose e cavitação** podem representar resposta sem redução de tamanho, especialmente com terapias-alvo.\n- **Flare ósseo**: após tratamento eficaz, metástases ósseas podem parecer **mais escleróticas** e até surgir focos escleróticos \"novos\" (cicatrização), sem significar progressão.\n\n@img tc_pet_linfoma_ileo_terminal.jpg | TC e PET-CT: linfoma de células B do íleo terminal, com espessamento parietal circunferencial e homogêneo, alargamento da luz e captação intensa de FDG. | Hellerhoff | CC BY-SA 4.0 | Lymphom terminales Ileum 74M - CT 3 Eb und PET-CT axial - 001.jpg\n\n#### Linfoma: classificação de Lugano\n- O **PET-CT com FDG** foi incorporado ao estadiamento e à avaliação de resposta dos linfomas **ávidos por FDG** (a maioria, incluindo Hodgkin e o linfoma difuso de grandes células B).\n- **Escala de 5 pontos (Deauville)**, comparando a captação residual com o **mediastino** (pool sanguíneo) e o **fígado**: 1 = sem captação; 2 = ≤ mediastino; 3 = > mediastino e ≤ fígado; 4 = moderadamente acima do fígado; 5 = muito acima do fígado e/ou lesões novas.\n- **Resposta metabólica completa**: escores **1, 2 ou 3**, mesmo com **massa residual**.\n- **Resposta metabólica parcial**: escores 4 ou 5 com captação **reduzida** em relação ao basal; **sem resposta**: escores 4 ou 5 sem mudança significativa; **progressão**: escores 4 ou 5 com aumento da captação ou **lesões novas** ávidas.\n- **Critérios pela TC** (linfomas pouco ávidos): até **6 linfonodos-alvo**, soma dos **produtos** dos diâmetros perpendiculares (SPD); resposta parcial com redução de **≥ 50%** da SPD; a progressão pode ser definida por aumento de **um único linfonodo**.\n- **Exames de vigilância de rotina** após resposta completa são **desencorajados**.\n\n#### PERCIST\n- Proposto por **Wahl e colaboradores** (2009) para tumores sólidos: usa o **SUL de pico** (SUV corrigido pela massa magra) na lesão mais ativa, com o **fígado** (região de 3 cm) como referência de qualidade.\n- **Resposta metabólica parcial**: queda de pelo menos **30%** no SUL de pico (e de pelo menos 0,8 unidade); **progressão metabólica**: aumento de pelo menos 30% (e 0,8 unidade) ou **lesões novas**; **resposta completa**: captação abaixo do fígado e indistinguível do fundo.\n- Exige **protocolo de PET consistente** entre os exames; tumores pouco ávidos voltam ao RECIST 1.1.\n\n#### GIST: critérios de Choi\n- Sob **imatinibe**, o GIST respondedor frequentemente **não diminui** (pode até aumentar no início por hemorragia ou degeneração mixoide), mas fica **hipoatenuante, homogêneo, de aspecto cístico**, com perda do realce e da captação de FDG.\n- **Choi e colaboradores** mostraram que **redução de tamanho de mais de 10% ou redução da densidade (UH) de mais de 15%** na TC identifica respondedores do PET com sensibilidade de cerca de **97%** e especificidade de **100%**, contra apenas 52% de sensibilidade do RECIST.\n- **Progressão** pelo critério de Choi inclui aumento de tamanho de pelo menos 10% sem preencher os critérios de densidade, lesões novas e o **\"nódulo dentro da massa\"**: um nódulo sólido **novo e com realce** dentro de uma lesão que já tinha respondido (padrão de **resistência** secundária).\n- Lesões com resposta podem simular **cistos**: não confundir com lesões novas benignas, nem chamar de progressão uma lesão que cresceu mas ficou cística.\n\n@img abd_gist_mesenterico_multifocal.jpg | TC (axial, coronal e sagital): GIST multifocal no mesentério, com grandes massas heterogêneas com áreas de necrose. | Hellerhoff | CC BY-SA 4.0 | Mehrfokaler mesenterialer gastrointestinaler Stromatumor 64M - CT - 001.jpg\n\n#### Carcinoma hepatocelular: tumor viável\n- Após **quimioembolização (TACE)**, **ablação**, **radioembolização** e drogas-alvo, o CHC pode necrosar sem reduzir de tamanho: medir o diâmetro total **subestima** a resposta.\n- **EASL**: estima a redução do **tumor viável** (realce arterial), originalmente de forma bidimensional.\n- **mRECIST** (Lencioni e Llovet, 2010): adapta o RECIST medindo o **maior diâmetro do tumor viável** (porção com realce na fase arterial). Lesão-alvo deve ter **≥ 1 cm** e realce arterial.\n- **mRECIST**: RC = desaparecimento de **todo realce arterial intratumoral** nas lesões-alvo; RP = redução de **≥ 30%** na soma dos diâmetros viáveis; DP = aumento de **≥ 20%** da soma dos diâmetros viáveis a partir do nadir; DE = demais casos.\n- **mRECIST: pontos específicos**: **trombose tumoral da veia porta** é lesão **não mensurável**; derrame pleural ou ascite novos só contam como progressão com **confirmação citológica**; linfonodo do **hilo hepático** é considerado maligno se o menor eixo for **≥ 2 cm**; lesão nova deve ter **≥ 1 cm** e o padrão típico do CHC (realce arterial e *washout*), ou crescer pelo menos 1 cm nos controles.\n\n@img abd_chc_blush.jpg | Angiografia seletiva da artéria hepática: CHC volumoso com rede de vasos tumorais e \"blush\" (opacificação tumoral), antes da quimioembolização. | Hellerhoff | CC BY-SA 4.0 | Selektive Angiografie mit Tumorblush bei HCC 87W - RF - 007.jpg\n\n@img ag_chc_pos_tace.jpg | Angiografia seletiva em carcinoma hepatocelular após quimioembolização (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Selektive Angiografie bei HCC nach Chemoembolisation 87W - RF - 001.jpg\n\n#### Após TACE\n- O **lipiodol** (óleo iodado) fica retido no tumor e aparece **muito hiperdenso** na TC; deposição **densa e homogênea** se associa a necrose, mas o lipiodol **dificulta a avaliação do realce** residual na TC.\n- A **RM com subtração** é preferida para avaliar tumor viável após TACE com lipiodol.\n- **Achados esperados**: área tratada **sem realce**, às vezes com **gás** nos primeiros dias (necrose, sem infecção) e síndrome pós-embolização clínica.\n- **Tumor residual ou recidiva**: realce **nodular, espesso ou irregular** na margem ou dentro da lesão, geralmente com padrão de realce arterial e *washout*.\n- **Complicações**: **abscesso** (gás tardio, coleção, febre), **biloma**, **colecistite isquêmica** (embolização da artéria cística), **infarto hepático** e piora da função hepática.\n\n#### Após ablação (radiofrequência, micro-ondas)\n- A **zona de ablação** deve cobrir o tumor **com margem de segurança** (em geral 5 a 10 mm).\n- **Esperado**: zona hipoatenuante e **sem realce**, maior que o tumor original, que **diminui lentamente** ao longo dos meses; pode haver **gás** no início.\n- **Hiperemia periablacional benigna**: **anel fino, regular e concêntrico** de realce na periferia da zona, que surge cedo e regride ao longo do tempo.\n- **Doença residual ou recidiva local**: realce **nodular, excêntrico ou irregular** na margem, geralmente **crescente** nos controles.\n- No **CEUS**, a ausência de realce na zona de ablação indica tratamento eficaz.\n\n@img tc_rfa_figado.jpg | TC durante radiofrequência de lesão hepática: controle da posição do eletrodo com as hastes abertas em guarda-chuva; imagem reconstruída com 15 mm de espessura para mostrar as hastes (descrição da fonte). | Hellerhoff | CC BY-SA 3.0 | RFA CT Leber 001.jpg\n\n#### LI-RADS de resposta ao tratamento (LR-TR)\n- Categorias para lesões de CHC tratadas com terapias locorregionais: **LR-TR Não viável** (sem realce ou com padrão esperado do tratamento), **LR-TR Equívoco** e **LR-TR Viável** (realce nodular, semelhante a massa ou espesso e irregular, na lesão ou na margem, com hiperrealce arterial, *washout* ou realce semelhante ao pré-tratamento); **LR-TR Não avaliável** quando a qualidade técnica impede a avaliação.\n- A versão **2024** separou um algoritmo para **terapias com radiação** (radioembolização com ítrio-90, radioterapia estereotáxica), cuja resposta é **mais lenta** e que causa alterações do parênquima adjacente; acrescentou a categoria **LR-TR Não progressivo** para realce semelhante a massa que permanece **estável ou diminui**.\n\n#### Imunoterapia: pseudoprogressão e iRECIST\n- Com **inibidores de checkpoint imunológico**, uma minoria de pacientes mostra **aumento inicial** ou lesões novas seguidos de resposta (**pseudoprogressão**), atribuídos a infiltração inflamatória.\n- **iRECIST** (2017): a primeira progressão pelo RECIST 1.1 é **iUPD** (progressão **não confirmada**); se o paciente está clinicamente estável, o tratamento pode continuar e a progressão precisa ser **confirmada (iCPD)** no exame seguinte, em geral **4 a 8 semanas** depois.\n- **Lesões novas** são medidas e registradas **separadamente** (até 5, 2 por órgão), sem entrar na soma das lesões-alvo originais.\n- **Eventos adversos imunomediados** também aparecem na imagem e podem imitar doença: **colite**, **hepatite**, **pancreatite**, **pneumonite**, **hipofisite**, **tireoidite** e **linfonodomegalias sarcoide-símiles** (mediastinais e hilares simétricas).\n\n#### Alterações induzidas pela quimioterapia\n- **Esteatose** e **esteato-hepatite** (associadas ao irinotecano e ao 5-fluorouracil) dificultam a detecção de metástases.\n- **Síndrome de obstrução sinusoidal** (associada à oxaliplatina): fígado **heterogêneo**, esplenomegalia e sinais de hipertensão portal.\n- **Pseudocirrose**: contorno lobulado e retração capsular após tratamento de metástases hepáticas (classicamente de carcinoma de mama).\n- **Metástases que desaparecem** após quimioterapia: a **RM com contraste hepatobiliar e difusão** é o melhor exame antes da cirurgia, mas desaparecer na imagem nem sempre significa resposta patológica completa.\n\n#### Pérolas para a prova e para o laudo\n- **RECIST 1.1**: até **5 alvos, 2 por órgão**; lesão ≥ **10 mm** (TC); linfonodo-alvo com menor eixo ≥ **15 mm**; normal < **10 mm**.\n- **RP ≥ 30%** (contra a basal); **DP ≥ 20% + 5 mm** (contra o **nadir**) ou lesão nova.\n- **Blásticas, ascite, derrame, linfangite** e leptomeninge: não mensuráveis.\n- **OMS**: bidimensional, RP 50%, DP 25%.\n- **Lugano**: Deauville **1-3 = resposta metabólica completa**, mesmo com massa residual.\n- **PERCIST**: queda de 30% do SUL de pico.\n- **Choi (GIST)**: tamanho -10% **ou** densidade -15%; nódulo novo dentro da massa = progressão.\n- **mRECIST**: mede só o **tumor viável** arterial; RC = sem realce arterial.\n- **Ablação**: anel fino e regular = hiperemia benigna; realce **nodular excêntrico** = tumor residual.\n- **iRECIST**: iUPD precisa de **confirmação (iCPD)** em 4-8 semanas.\n",
+ "novidades": "#### LI-RADS 2024: resposta ao tratamento\n- A atualização **LI-RADS 2024** do algoritmo de resposta ao tratamento (TRA) para TC e RM revisou as limitações da versão 2017. As evidências mostram bom desempenho do algoritmo após **terapias embólicas arteriais e ablativas**, mas desempenho apenas razoável após **terapias com radiação**, com poucos dados de validação para estas; por isso a versão 2024 trouxe refinamentos baseados em evidência e em opinião de especialistas (Aslam et al., 2024).\n- O algoritmo específico para **terapias com radiação** (radioembolização com ítrio-90 e radioterapia externa/estereotáxica) reconhece que o parênquima adjacente também sofre alterações, que há inflamação e que o tempo até a resposta é variável. Harmath e colaboradores explicam como usá-lo e ilustram os achados esperados e inesperados após essas terapias (Harmath et al., 2025).\n\n#### iRECIST na prática\n- O **iRECIST** foi elaborado pelo grupo de trabalho do RECIST para uso em ensaios com **imunoterápicos**, padronizando as medidas, a definição de **progressão não confirmada (iUPD)** e **confirmada (iCPD)** e os dados mínimos a coletar para validação futura (Seymour et al., 2017).\n",
+ "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Resposta tumoral ao tratamento.\n- Eisenhauer EA, Therasse P, Bogaerts J, et al. New response evaluation criteria in solid tumours: revised RECIST guideline (version 1.1). Eur J Cancer. 2009;45(2):228-247. doi:10.1016/j.ejca.2008.10.026\n- Seymour L, Bogaerts J, Perrone A, et al. iRECIST: guidelines for response criteria for use in trials testing immunotherapeutics. Lancet Oncol. 2017;18(3):e143-e152. doi:10.1016/S1470-2045(17)30074-8\n- Lencioni R, Llovet JM. Modified RECIST (mRECIST) assessment for hepatocellular carcinoma. Semin Liver Dis. 2010;30(1):52-60. doi:10.1055/s-0030-1247132\n- Choi H, Charnsangavej C, Faria SC, et al. Correlation of computed tomography and positron emission tomography in patients with metastatic gastrointestinal stromal tumor treated at a single institution with imatinib mesylate: proposal of new computed tomography response criteria. J Clin Oncol. 2007;25(13):1753-1759. doi:10.1200/JCO.2006.07.3049\n- Cheson BD, Fisher RI, Barrington SF, et al. Recommendations for initial evaluation, staging, and response assessment of Hodgkin and non-Hodgkin lymphoma: the Lugano classification. J Clin Oncol. 2014;32(27):3059-3068. doi:10.1200/JCO.2013.54.8800\n- Wahl RL, Jacene H, Kasamon Y, Lodge MA. From RECIST to PERCIST: evolving considerations for PET response criteria in solid tumors. J Nucl Med. 2009;50 Suppl 1:122S-150S. doi:10.2967/jnumed.108.057307\n- Aslam A, Chernyak V, Tang A, et al. CT/MRI LI-RADS 2024 update: treatment response assessment. Radiology. 2024;313(2):e232408. doi:10.1148/radiol.232408\n- Harmath C, Fung A, Aslam A, et al. LI-RADS radiation-based treatment response algorithm for HCC: what to know and how to use it. Abdom Radiol (NY). 2025;50(5):2012-2021. doi:10.1007/s00261-024-04611-2\n",
+ "questoes": [
+  {
+   "enunciado": "TC (imagem): metástases hepáticas de câncer colorretal antes da quimioterapia. Pelo RECIST 1.1, o número máximo de lesões-alvo é:",
+   "opcoes": [
+    "5 no total, 2 por órgão",
+    "10 no total, 5 por órgão",
+    "3 no total, 1 por órgão",
+    "Ilimitado"
+   ],
+   "correta": 0,
+   "explicacao": "RECIST 1.1 reduziu de 10 para 5 (2 por órgão).",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento",
+   "img": {
+    "src": "img/abd_ccr_metastases.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Milz-_und_Lebermetastasen_bei_kolorektalem_Karzinom_-_CT_axial_und_coronar_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC com metástases hepáticas"
+   }
+  },
+  {
+   "enunciado": "Pelo RECIST 1.1, lesão não nodal é mensurável na TC (cortes ≤ 5 mm) quando o maior diâmetro é:",
+   "opcoes": [
+    "≥ 10 mm",
+    "≥ 5 mm",
+    "≥ 15 mm",
+    "≥ 20 mm"
+   ],
+   "correta": 0,
+   "explicacao": "10 mm na TC; 20 mm na radiografia de tórax.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Linfonodo-alvo pelo RECIST 1.1 deve ter:",
+   "opcoes": [
+    "Menor eixo ≥ 15 mm",
+    "Maior eixo ≥ 10 mm",
+    "Menor eixo ≥ 10 mm",
+    "Maior eixo ≥ 20 mm"
+   ],
+   "correta": 0,
+   "explicacao": "Medido e somado pelo menor eixo.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Linfonodo com menor eixo de 12 mm pelo RECIST 1.1 é:",
+   "opcoes": [
+    "Patológico, não mensurável (não-alvo)",
+    "Normal",
+    "Alvo",
+    "Excluído da avaliação"
+   ],
+   "correta": 0,
+   "explicacao": "10 a <15 mm: não-alvo.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Resposta parcial pelo RECIST 1.1:",
+   "opcoes": [
+    "Redução ≥ 30% da soma em relação à basal",
+    "Redução ≥ 50% da soma dos produtos",
+    "Redução ≥ 20% em relação ao nadir",
+    "Qualquer redução"
+   ],
+   "correta": 0,
+   "explicacao": "30% contra a basal.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento",
+   "img": {
+    "src": "img/abd_ccr_metastases.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Milz-_und_Lebermetastasen_bei_kolorektalem_Karzinom_-_CT_axial_und_coronar_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC com metástases hepáticas"
+   }
+  },
+  {
+   "enunciado": "Progressão pelo RECIST 1.1 nas lesões-alvo:",
+   "opcoes": [
+    "Aumento ≥ 20% em relação ao nadir, com aumento absoluto ≥ 5 mm",
+    "Aumento ≥ 20% em relação à basal",
+    "Aumento ≥ 25% do produto",
+    "Aumento ≥ 10% da densidade"
+   ],
+   "correta": 0,
+   "explicacao": "Nadir + 5 mm.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Soma basal 100 mm; nadir 80 mm; atual 90 mm, sem lesões novas. Classificação RECIST 1.1:",
+   "opcoes": [
+    "Doença estável",
+    "Resposta parcial",
+    "Doença progressiva",
+    "Resposta completa"
+   ],
+   "correta": 0,
+   "explicacao": "Contra a basal: -10% (não é RP); contra o nadir: +12,5% (não é DP).",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Soma basal 80 mm; nadir 40 mm; atual 49 mm. Classificação RECIST 1.1:",
+   "opcoes": [
+    "Doença progressiva (aumento de 22,5% e 9 mm sobre o nadir)",
+    "Doença estável",
+    "Resposta parcial",
+    "Resposta completa"
+   ],
+   "correta": 0,
+   "explicacao": "20% e ≥ 5 mm acima do nadir.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Soma nadir 15 mm; atual 18 mm (aumento de 20%). Pelo RECIST 1.1:",
+   "opcoes": [
+    "Não é progressão, pois o aumento absoluto é < 5 mm",
+    "Progressão",
+    "Resposta parcial",
+    "Resposta completa"
+   ],
+   "correta": 0,
+   "explicacao": "Regra dos 5 mm.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Resposta completa pelo RECIST 1.1 exige que linfonodos-alvo tenham:",
+   "opcoes": [
+    "Menor eixo < 10 mm",
+    "Desaparecimento total",
+    "Menor eixo < 15 mm",
+    "Maior eixo < 10 mm"
+   ],
+   "correta": 0,
+   "explicacao": "Linfonodo < 10 mm é normal.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Lesão não mensurável pelo RECIST 1.1:",
+   "opcoes": [
+    "Metástase óssea blástica",
+    "Metástase hepática de 15 mm",
+    "Linfonodo com menor eixo de 18 mm",
+    "Nódulo pulmonar de 12 mm"
+   ],
+   "correta": 0,
+   "explicacao": "Blásticas não são mensuráveis.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Lesão-alvo que fica pequena demais para medir com precisão recebe valor padrão de:",
+   "opcoes": [
+    "5 mm",
+    "0 mm",
+    "10 mm",
+    "Seu último valor"
+   ],
+   "correta": 0,
+   "explicacao": "Default de 5 mm.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Lesão nova com PET-FDG positivo e PET basal negativo indica:",
+   "opcoes": [
+    "Doença progressiva",
+    "Resposta parcial",
+    "Doença estável",
+    "Pseudoprogressão obrigatória"
+   ],
+   "correta": 0,
+   "explicacao": "Orientação do RECIST 1.1.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "PET-CT (imagem): linfoma do íleo terminal. Na escala de Deauville, resposta metabólica completa corresponde a:",
+   "opcoes": [
+    "Escores 1, 2 ou 3",
+    "Somente escore 1",
+    "Escores 4 e 5",
+    "Escore 5"
+   ],
+   "correta": 0,
+   "explicacao": "Lugano: 1-3, mesmo com massa residual.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento",
+   "img": {
+    "src": "img/tc_pet_linfoma_ileo_terminal.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lymphom_terminales_Ileum_74M_-_CT_3_Eb_und_PET-CT_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "PET-CT de linfoma"
+   }
+  },
+  {
+   "enunciado": "Escore 3 de Deauville significa captação:",
+   "opcoes": [
+    "Acima do mediastino e menor ou igual ao fígado",
+    "Menor ou igual ao mediastino",
+    "Moderadamente acima do fígado",
+    "Ausente"
+   ],
+   "correta": 0,
+   "explicacao": "Referências: mediastino e fígado.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento",
+   "img": {
+    "src": "img/tc_pet_linfoma_ileo_terminal.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lymphom_terminales_Ileum_74M_-_CT_3_Eb_und_PET-CT_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "PET-CT de linfoma"
+   }
+  },
+  {
+   "enunciado": "Pela classificação de Lugano, exames de imagem de vigilância de rotina após resposta completa:",
+   "opcoes": [
+    "São desencorajados",
+    "São obrigatórios a cada 3 meses",
+    "Devem ser PET anuais por 10 anos",
+    "Substituem a avaliação clínica"
+   ],
+   "correta": 0,
+   "explicacao": "Cheson 2014.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Critério de resposta parcial do linfoma pela TC (Lugano):",
+   "opcoes": [
+    "Redução ≥ 50% na soma dos produtos (SPD) de até 6 linfonodos",
+    "Redução ≥ 30% na soma dos diâmetros",
+    "Redução ≥ 10% do tamanho",
+    "Redução ≥ 15% da densidade"
+   ],
+   "correta": 0,
+   "explicacao": "SPD.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "PERCIST utiliza como medida principal:",
+   "opcoes": [
+    "SUL de pico da lesão mais ativa",
+    "SUV máximo do fígado",
+    "Maior diâmetro na TC",
+    "Volume metabólico total obrigatório"
+   ],
+   "correta": 0,
+   "explicacao": "Wahl 2009.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Resposta metabólica parcial no PERCIST:",
+   "opcoes": [
+    "Queda de pelo menos 30% do SUL de pico",
+    "Queda de 10%",
+    "Queda de 50% do volume",
+    "Qualquer queda"
+   ],
+   "correta": 0,
+   "explicacao": "30% e 0,8 unidade.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "TC (imagem): GIST mesentérico. Sob imatinibe, a resposta típica na TC é:",
+   "opcoes": [
+    "Lesão hipoatenuante, homogênea, de aspecto cístico, às vezes sem reduzir de tamanho",
+    "Aumento do realce",
+    "Calcificação imediata",
+    "Desaparecimento em 1 semana"
+   ],
+   "correta": 0,
+   "explicacao": "Redução de densidade.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento",
+   "img": {
+    "src": "img/abd_gist_mesenterico_multifocal.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Mehrfokaler_mesenterialer_gastrointestinaler_Stromatumor_64M_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC de GIST"
+   }
+  },
+  {
+   "enunciado": "Critério de Choi para resposta no GIST:",
+   "opcoes": [
+    "Redução de tamanho > 10% ou da densidade > 15%",
+    "Redução de tamanho ≥ 30%",
+    "Redução de densidade ≥ 50%",
+    "Desaparecimento do realce arterial"
+   ],
+   "correta": 0,
+   "explicacao": "Choi 2007.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "No GIST tratado, um nódulo sólido novo com realce dentro de massa que já tinha respondido indica:",
+   "opcoes": [
+    "Progressão (resistência secundária)",
+    "Resposta completa",
+    "Hemorragia benigna",
+    "Artefato"
+   ],
+   "correta": 0,
+   "explicacao": "Nódulo dentro da massa.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento",
+   "img": {
+    "src": "img/abd_gist_jejuno_recidiva.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:GIST_des_Jejunums_mit_Rezidiv_mesenterial_und_peritoneal_6979M_-_CT_-_001_-_Annotation.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC de GIST com recidiva peritoneal"
+   }
+  },
+  {
+   "enunciado": "Angiografia (imagem): CHC com blush tumoral antes da quimioembolização. Na avaliação de resposta pelo mRECIST mede-se:",
+   "opcoes": [
+    "O maior diâmetro do tumor viável com realce arterial",
+    "O diâmetro total incluindo necrose",
+    "O produto dos diâmetros",
+    "A densidade em UH"
+   ],
+   "correta": 0,
+   "explicacao": "Tumor viável.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento",
+   "img": {
+    "src": "img/abd_chc_blush.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Selektive_Angiografie_mit_Tumorblush_bei_HCC_87W_-_RF_-_007.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Angiografia com blush de CHC"
+   }
+  },
+  {
+   "enunciado": "Resposta completa pelo mRECIST:",
+   "opcoes": [
+    "Desaparecimento de todo realce arterial intratumoral nas lesões-alvo",
+    "Desaparecimento da lesão na TC sem contraste",
+    "Redução de 30% do tamanho total",
+    "Lipiodol denso"
+   ],
+   "correta": 0,
+   "explicacao": "Lencioni e Llovet.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Pelo mRECIST, a trombose tumoral da veia porta é:",
+   "opcoes": [
+    "Lesão não mensurável",
+    "Lesão-alvo",
+    "Ignorada",
+    "Resposta"
+   ],
+   "correta": 0,
+   "explicacao": "Não mensurável.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Pelo mRECIST, linfonodo do hilo hepático é considerado maligno quando o menor eixo é:",
+   "opcoes": [
+    "≥ 2 cm",
+    "≥ 1 cm",
+    "≥ 1,5 cm",
+    "≥ 3 cm"
+   ],
+   "correta": 0,
+   "explicacao": "Linfonodos reativos são comuns na cirrose.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Pelo mRECIST, derrame pleural ou ascite novos contam como progressão quando:",
+   "opcoes": [
+    "Há confirmação citológica",
+    "Sempre",
+    "Nunca",
+    "Se volume > 500 mL"
+   ],
+   "correta": 0,
+   "explicacao": "Comuns na cirrose.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Angiografia (imagem): CHC após quimioembolização. Na TC de controle, o lipiodol retido aparece:",
+   "opcoes": [
+    "Muito hiperdenso, dificultando avaliar realce residual",
+    "Hipodenso",
+    "Isodenso",
+    "Invisível"
+   ],
+   "correta": 0,
+   "explicacao": "RM com subtração é preferida.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento",
+   "img": {
+    "src": "img/ag_chc_pos_tace.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Selektive_Angiografie_bei_HCC_nach_Chemoembolisation_87W_-_RF_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Angiografia após TACE"
+   }
+  },
+  {
+   "enunciado": "Complicação da TACE relacionada à embolização da artéria cística:",
+   "opcoes": [
+    "Colecistite isquêmica",
+    "Pancreatite",
+    "Pneumotórax",
+    "Hérnia"
+   ],
+   "correta": 0,
+   "explicacao": "Artéria cística.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "TC (imagem): radiofrequência de lesão hepática. Após a ablação, o achado esperado é:",
+   "opcoes": [
+    "Zona hipoatenuante sem realce, maior que o tumor, que regride com o tempo",
+    "Realce nodular excêntrico",
+    "Aumento progressivo da zona",
+    "Lesão com washout"
+   ],
+   "correta": 0,
+   "explicacao": "Margem de segurança.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento",
+   "img": {
+    "src": "img/tc_rfa_figado.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:RFA_CT_Leber_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC durante radiofrequência"
+   }
+  },
+  {
+   "enunciado": "Anel fino, regular e concêntrico de realce na periferia da zona de ablação precoce:",
+   "opcoes": [
+    "Hiperemia periablacional benigna",
+    "Tumor residual",
+    "Abscesso",
+    "Recidiva"
+   ],
+   "correta": 0,
+   "explicacao": "Esperado.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento",
+   "img": {
+    "src": "img/tc_rfa_figado.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:RFA_CT_Leber_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC durante radiofrequência"
+   }
+  },
+  {
+   "enunciado": "Realce nodular excêntrico e crescente na margem da zona de ablação:",
+   "opcoes": [
+    "Tumor residual ou recidiva local",
+    "Hiperemia benigna",
+    "Gás",
+    "Necrose de coagulação"
+   ],
+   "correta": 0,
+   "explicacao": "Suspeito.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "CEUS (imagem): carcinoma renal após ablação térmica sem realce na lesão. Interpretação:",
+   "opcoes": [
+    "Tratamento eficaz (sem tumor viável)",
+    "Recidiva",
+    "Abscesso",
+    "Hiperemia"
+   ],
+   "correta": 0,
+   "explicacao": "Ausência de realce.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento",
+   "img": {
+    "src": "img/us_ceus_ablacao_renal.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Contrast-enhanced_ultrasonography_of_renal_cell_carcinoma_successfully_treated_with_thermal_ablation.jpg",
+    "credito": "Kristoffer Lindskov Hansen, Michael Bachmann Nielsen and Caroline Ewertsen · Wikimedia Commons",
+    "licenca": "CC BY 4.0",
+    "alt": "CEUS renal em tela dupla"
+   }
+  },
+  {
+   "enunciado": "LI-RADS 2024 de resposta ao tratamento acrescentou, para terapias com radiação, a categoria:",
+   "opcoes": [
+    "LR-TR Não progressivo",
+    "LR-TR Benigno",
+    "LR-M",
+    "LR-5"
+   ],
+   "correta": 0,
+   "explicacao": "Aslam 2024; Harmath 2025.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "iRECIST: a primeira progressão pelo RECIST 1.1 em paciente clinicamente estável é:",
+   "opcoes": [
+    "iUPD, a ser confirmada (iCPD) em 4-8 semanas",
+    "iCPD imediata",
+    "Resposta parcial",
+    "Doença estável"
+   ],
+   "correta": 0,
+   "explicacao": "Pseudoprogressão.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "No iRECIST, as lesões novas:",
+   "opcoes": [
+    "São medidas e registradas separadamente, fora da soma das lesões-alvo originais",
+    "Entram na soma basal",
+    "São ignoradas",
+    "Definem sempre progressão confirmada"
+   ],
+   "correta": 0,
+   "explicacao": "Seymour 2017.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Linfonodomegalias mediastinais e hilares simétricas surgindo durante imunoterapia podem ser:",
+   "opcoes": [
+    "Reação sarcoide-símile (evento imunomediado)",
+    "Sempre progressão",
+    "Linfoma",
+    "Tuberculose obrigatoriamente"
+   ],
+   "correta": 0,
+   "explicacao": "Não chamar progressão automaticamente.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "Quimioterápico associado à síndrome de obstrução sinusoidal hepática:",
+   "opcoes": [
+    "Oxaliplatina",
+    "Imatinibe",
+    "Rituximabe",
+    "Tamoxifeno"
+   ],
+   "correta": 0,
+   "explicacao": "Fígado heterogêneo e esplenomegalia.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  },
+  {
+   "enunciado": "PET-CT e TC (imagem): metástase miocárdica primeiro hipermetabólica no PET e visível na TC 5 meses depois. A imagem ilustra que:",
+   "opcoes": [
+    "A alteração metabólica pode preceder a alteração morfológica",
+    "A TC é sempre mais sensível",
+    "O PET não detecta metástases",
+    "A lesão regrediu"
+   ],
+   "correta": 0,
+   "explicacao": "Descrição da fonte.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento",
+   "img": {
+    "src": "img/pet_tc_metastase_miocardica_evolucao.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Myokardiale_Metastase_bei_Mammakarzinom_66W_-_PET-CT_und_CT_Verlauf_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Metástase miocárdica de carcinoma de mama: à esquerda, PET-CT com hipermetabolis"
+   }
+  },
+  {
+   "enunciado": "Flare ósseo após tratamento eficaz:",
+   "opcoes": [
+    "Lesões ficam mais escleróticas e surgem focos escleróticos por cicatrização",
+    "Indica progressão",
+    "Indica fratura",
+    "É exclusivo do linfoma"
+   ],
+   "correta": 0,
+   "explicacao": "Não é DP.",
+   "ref": "Gore & Levine — Resposta tumoral ao tratamento"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "RECIST 1.1: alvos",
+   "resposta": "5 no total, 2 por órgão"
+  },
+  {
+   "enunciado": "Mensurável (TC)",
+   "resposta": "≥ 10 mm"
+  },
+  {
+   "enunciado": "Linfonodo-alvo",
+   "resposta": "Menor eixo ≥ 15 mm"
+  },
+  {
+   "enunciado": "Linfonodo normal",
+   "resposta": "< 10 mm"
+  },
+  {
+   "enunciado": "RP RECIST",
+   "resposta": "≥ 30% vs basal"
+  },
+  {
+   "enunciado": "DP RECIST",
+   "resposta": "≥ 20% + 5 mm vs nadir, ou lesão nova"
+  },
+  {
+   "enunciado": "OMS",
+   "resposta": "Bidimensional; RP 50%, DP 25%"
+  },
+  {
+   "enunciado": "Não mensuráveis",
+   "resposta": "Blásticas, ascite, derrame, linfangite"
+  },
+  {
+   "enunciado": "Muito pequena",
+   "resposta": "5 mm por padrão"
+  },
+  {
+   "enunciado": "Deauville 1-3",
+   "resposta": "Resposta metabólica completa"
+  },
+  {
+   "enunciado": "PERCIST",
+   "resposta": "SUL de pico; queda ≥ 30%"
+  },
+  {
+   "enunciado": "Choi",
+   "resposta": "Tamanho -10% ou densidade -15%"
+  },
+  {
+   "enunciado": "GIST que responde",
+   "resposta": "Hipoatenuante, cístico"
+  },
+  {
+   "enunciado": "Nódulo dentro da massa",
+   "resposta": "Progressão no GIST"
+  },
+  {
+   "enunciado": "mRECIST",
+   "resposta": "Diâmetro do tumor viável arterial"
+  },
+  {
+   "enunciado": "mRECIST: porta",
+   "resposta": "Trombose tumoral = não mensurável"
+  },
+  {
+   "enunciado": "Após TACE",
+   "resposta": "Lipiodol mascara realce: RM com subtração"
+  },
+  {
+   "enunciado": "Ablação: anel fino",
+   "resposta": "Hiperemia benigna"
+  },
+  {
+   "enunciado": "Ablação: nódulo excêntrico",
+   "resposta": "Tumor residual"
+  },
+  {
+   "enunciado": "iRECIST",
+   "resposta": "iUPD → confirmar iCPD em 4-8 sem"
+  }
+ ]
+}
