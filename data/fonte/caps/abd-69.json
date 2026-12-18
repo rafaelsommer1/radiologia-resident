@@ -1,0 +1,597 @@
+{
+ "visao": "#### Onde estamos\nA **imagem ponderada em difusão (DWI)** nasceu na neurorradiologia (isquemia aguda), mas melhorias de hardware, bobinas e sequências tornaram-na rotina no **abdome e na pelve**. Ela mede o **movimento aleatório (browniano) das moléculas de água** nos tecidos, que depende da **celularidade**, da integridade das **membranas** e do espaço extracelular. É rápida, **não exige contraste** (valiosa na insuficiência renal grave e na gestação) e fornece informação qualitativa e quantitativa (**ADC**) útil para detectar, caracterizar e acompanhar lesões (Koh e Collins, 2007; Taouli e Koh, 2010).\n\n#### Princípios físicos\n- A sequência aplica **dois gradientes de difusão** simétricos em torno do pulso de 180°: moléculas paradas recuperam a fase e mantêm o sinal; moléculas que se movem entre os gradientes perdem fase e **perdem sinal**.\n- O **valor b** (s/mm²) expressa a força e a duração dos gradientes: quanto maior o b, maior a ponderação em difusão e menor o sinal dos tecidos com difusão livre.\n- Em tecidos com **difusão livre** (líquido, cistos, edema), o sinal cai muito em b alto; em tecidos com **difusão restrita** (tumores celulares, abscesso, linfoma, linfonodos), o sinal permanece alto.\n- O **coeficiente de difusão aparente (ADC)** é calculado a partir de dois ou mais valores de b (modelo monoexponencial) e apresentado como mapa: **restrição verdadeira = sinal alto em b alto e ADC baixo (escuro)**.\n- Em b baixos (< 100-200 s/mm²) o sinal também reflete a **perfusão capilar** (pseudodifusão); por isso, o ADC calculado com b muito baixo superestima a difusão. O modelo **IVIM** separa difusão verdadeira (D) e perfusão (D*, f).\n\n#### Técnica no abdome\n- Sequência **eco-planar (EPI)** single-shot com saturação de gordura, em respiração livre com múltiplas médias, com **sincronização respiratória** ou em apneia.\n- Valores de b típicos: **0-50** (b baixo, \"black blood\"), **400-500** e **800-1000** s/mm²; na próstata, b sintético ou adquirido de **1400 ou mais**.\n- O consenso internacional recomenda, para medidas monoexponenciais de ADC, pelo menos dois valores de b (um **acima de 100** e outro **entre 500 e 1000** s/mm²) e considera a respiração livre com múltiplas aquisições superior a técnicas complexas de sincronização (Padhani et al., 2009).\n- **Limitações**: baixa relação sinal-ruído e resolução, **distorção** e artefatos de **suscetibilidade** (gás intestinal, interface com pulmão, metais), artefato de **pulsação cardíaca** no lobo esquerdo do fígado, falha de saturação de gordura e baixa reprodutibilidade do ADC entre aparelhos.\n- Técnicas mais novas: **EPI com leitura segmentada** (RESOLVE), **campo de visão reduzido** (ZOOMit, FOCUS), **difusão por eco-planar multibanda** e **reconstrução por aprendizado profundo**.\n\n@img rm_dwi_adenocarcinoma_duodeno.jpg | RM, imagem ponderada em difusão (DWI), axial: adenocarcinoma do duodeno (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Adenokarzinom des Duodenums 65M - MR DWI - 001.jpg\n\n@img rm_adc_adenocarcinoma_duodeno.jpg | RM, mapa de ADC (coeficiente de difusão aparente), axial, do mesmo paciente com adenocarcinoma do duodeno (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Adenokarzinom des Duodenums 65M - MR ADC - 001.jpg\n\n#### Interpretação: armadilhas\n- **T2 shine-through**: lesão brilhante em b alto por ter **T2 muito longo** (cistos, hemangiomas), com **ADC normal ou alto**; sempre olhar o mapa de ADC.\n- **T2 blackout**: lesão escura em b alto e no ADC por T2 muito curto (hemossiderina, fibrose), sem significado de difusão livre.\n- **Restrição fisiológica**: **baço**, **linfonodos**, **medula óssea vermelha** em jovens, **endométrio** e mucosa intestinal, **ovários** funcionantes, **testículos** e **próstata periférica** normal; não confundir com doença.\n- **Benignos com restrição**: **abscessos** (pus viscoso), **hematomas** em certas fases, **cistos epidermoides**, alguns adenomas e HNF, inflamação (doença de Crohn ativa, pancreatite, pielonefrite).\n- **Malignos com pouca restrição**: tumores **mucinosos**, **necróticos** ou císticos, tumores bem diferenciados.\n- O ADC tem **sobreposição** entre benigno e maligno; deve ser interpretado com T2, T1 e contraste.\n\n#### Fígado\n- **Detecção de metástases**: a DWI com b baixo e intermediário é a sequência isolada **mais sensível** para metástases hepáticas pequenas, sobretudo em pacientes com câncer colorretal e pancreático; associada à fase **hepatobiliar** do gadoxetato tem a maior sensibilidade.\n- **Caracterização**: cistos e hemangiomas têm ADC alto; metástases e CHC tendem a ADC menor; HNF e adenoma podem ter ADC intermediário, com sobreposição.\n- **CHC**: restrição à difusão é **característica auxiliar** de malignidade no LI-RADS.\n- **Fibrose e cirrose**: o ADC hepático diminui com a fibrose, mas de forma pouco reprodutível; a elastografia é preferida.\n- **Abscesso** × tumor necrótico: pus restringe fortemente (ADC muito baixo no centro); necrose tumoral tem ADC alto.\n\n@img abd_abscesso_septado_rm.jpg | TC (à esquerda) e RM após drenagem (difusão, T1 e T2 SPIR): abscesso hepático septado, menor após a drenagem, com restrição à difusão. | Hellerhoff | CC BY-SA 4.0 | Septierter Leberabszess CT und nach Drainage MR 66W - CT und MR - 001.jpg\n\n#### Pâncreas, rins e trato gastrointestinal\n- **Pâncreas**: ajuda a detectar adenocarcinoma pequeno e metástases hepáticas; a **pancreatite autoimune** restringe intensamente de forma difusa ou focal e tende a normalizar com corticoide; tumores neuroendócrinos pequenos podem ser vistos melhor na DWI.\n- **Rins**: pielonefrite aguda (áreas em cunha com restrição), abscesso renal, caracterização de massas (carcinoma papilar com ADC menor que o de células claras), avaliação de transplante.\n- **Intestino**: na **doença de Crohn**, segmentos com inflamação ativa restringem; a DWI integra escores de atividade na enterografia por RM; também detecta **abscessos** e fístulas.\n- **Reto**: após quimiorradioterapia, a ausência de restrição no leito tumoral sugere **resposta completa**; restrição residual sugere tumor viável (com cuidado para fibrose e T2 blackout).\n- **Peritônio**: implantes peritoneais pequenos ficam brilhantes em b alto contra o fundo escuro, melhorando a detecção da **carcinomatose**.\n- **Linfonodos**: todos restringem; a DWI ajuda a **encontrar** linfonodos, mas não a diferenciar reativos de metastáticos pelo ADC.\n\n@img rm_pet_linfoma_pancreas.jpg | Linfoma não Hodgkin anaplásico de grandes células com acometimento do pâncreas: acima, RM T2 SPIR e T1 SPAIR axial e coronal após contraste; abaixo, difusão, fusão PET/TC e MIP (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Anaplastisches grosszelliges Non-Hodgkin-Lymphom mit Pankreasbefall 18M - MR und PET-CT - 001.jpg\n\n#### Oncologia: resposta ao tratamento\n- Tratamentos eficazes causam **morte celular** e perda da integridade das membranas, com **aumento do ADC** que pode preceder a redução do tamanho.\n- Um ADC basal **baixo** em alguns tumores associa-se a melhor resposta à quimioterapia (tumores mais celulares e menos necróticos).\n- **Resposta precoce** pode ser vista em dias a semanas em tumores como linfoma, metástases hepáticas e câncer de reto, mas a padronização é limitada.\n- A **RM de corpo inteiro com difusão** é usada em **mieloma múltiplo**, metástases ósseas do câncer de próstata e mama e em síndromes de predisposição ao câncer, evitando radiação.\n\n#### Leitura sistemática de um exame com difusão\n- Comece pelas imagens de **b baixo** (0-50 s/mm²): os vasos ficam escuros (\"black blood\") e lesões focais pequenas no fígado, baço e peritônio ficam mais conspícuas que no T2 com saturação de gordura.\n- Compare com o **b alto** (800-1000 s/mm²): o que continua brilhante tem difusão restrita **ou** T2 muito longo.\n- Confirme no **mapa de ADC** desenhado pelo próprio aparelho: restrição verdadeira fica escura; T2 shine-through fica claro ou igual ao parênquima.\n- Correlacione com **T2, T1 pré e pós-contraste**: a DWI é sensível, mas pouco específica; o diagnóstico vem do conjunto.\n- Ao medir o ADC, use **ROI** grande, evitando bordas, necrose e vasos, e informe os valores de b usados, pois o ADC muda com o protocolo e com o aparelho.\n- Em lesões heterogêneas, a **análise de histograma** (percentis, ADC mínimo) descreve melhor o tumor do que a média de uma ROI única (Padhani et al., 2009).\n\n#### Fatores que alteram o ADC\n- **Valores de b**: incluir b muito baixo eleva o ADC pelo componente de perfusão.\n- **Aparelho e campo**: 1,5 T e 3 T, fabricantes e bobinas diferentes geram valores distintos; compare o mesmo paciente no mesmo aparelho no seguimento.\n- **Movimento e ruído**: em b alto com baixa relação sinal-ruído, o ruído de fundo pode simular ADC falsamente baixo.\n- **Gordura**: saturação de gordura incompleta cria artefatos de deslocamento químico e mistura de sinal.\n- **Hemorragia e ferro**: efeito de suscetibilidade e T2 curto reduzem o sinal (T2 blackout) e alteram o cálculo.\n\n#### Pelve e órgãos retroperitoneais\n- **Próstata**: a DWI é a sequência **dominante na zona periférica** no PI-RADS; b alto (≥ 1400 s/mm²) e ADC baixo focal sugerem câncer clinicamente significativo.\n- **Útero e colo**: carcinoma de endométrio e de colo restringem e ajudam a medir invasão miometrial e paramétrio; o endométrio normal também tem sinal relativamente alto.\n- **Ovários e anexos**: teratoma maduro e endometrioma podem restringir ou ter T2 blackout; correlacionar com T1 com saturação de gordura.\n- **Bexiga**: tumores uroteliais restringem contra a urina escura em b alto, o que ajuda a estimar invasão da parede muscular.\n- **Adrenais**: a DWI não diferencia bem adenoma de metástase; a caracterização continua pelo chemical shift e pela TC.\n- **Testículos**: o parênquima normal tem restrição fisiológica; no seguimento de tumores de células germinativas a DWI ajuda a achar linfonodos retroperitoneais (De Visschere et al., 2025).\n\n#### Quando a difusão muda a conduta\n- Paciente com **câncer colorretal** e TC com fígado \"limpo\" antes de hepatectomia: a RM com DWI e gadoxetato encontra metástases pequenas adicionais.\n- **Gestante** com dor abdominal: a RM sem contraste com DWI ajuda a achar apendicite e abscessos.\n- **Insuficiência renal grave**: estadiamento e busca de coleções sem gadolínio.\n- **Doença de Crohn** em jovem: seguimento sem radiação e sem contraste em parte dos exames.\n- **Linfoma e mieloma**: RM de corpo inteiro com DWI como alternativa sem radiação em casos selecionados.\n\n#### Diagnóstico diferencial pelo padrão de difusão\n- **Brilho em b alto + ADC baixo**: abscesso, tumor sólido celular (linfoma, metástase, adenocarcinoma, tumor de pequenas células), hematoma em certas fases, cisto epidermoide, inflamação ativa.\n- **Brilho em b alto + ADC alto**: cistos e hemangiomas com T2 muito longo (shine-through), edema, necrose liquefeita.\n- **Escuro em b alto + ADC alto**: líquido livre simples (ascite, bile, urina, cisto simples).\n- **Escuro em b alto + ADC baixo ou escuro**: hemossiderina, calcificação, fibrose densa, gás (T2 blackout e ausência de prótons móveis).\n- **Restrição difusa de um órgão inteiro**: pancreatite autoimune, linfoma infiltrativo, pielonefrite difusa, infiltração da medula óssea.\n\n#### Pérolas para a prova e para o laudo\n- **Restrição verdadeira**: alto em b alto + **ADC baixo**.\n- **T2 shine-through**: alto em b alto, ADC normal/alto.\n- **Baço, linfonodos, medula jovem**: restrição fisiológica.\n- **Abscesso** restringe; **necrose** não.\n- **Mucinosos/necróticos**: pouca restrição apesar de malignos.\n- b baixo: detecção (\"black blood\"); b alto: caracterização.\n- Resposta ao tratamento: **ADC sobe**.\n- **Valor de b alto sintético** (calculado a partir de b menores) reduz tempo e ruído, muito usado na próstata.\n- Sempre descreva no laudo **onde** está a restrição e se ela é **concordante no ADC**.\n- **Restrição não é sinônimo de malignidade**: abscesso, hematoma e inflamação também restringem.\n- O ADC deve ser comparado **no mesmo aparelho e protocolo** no seguimento.\n",
+ "novidades": "#### Difusão no seguimento de tumores de células germinativas (ESUR 2025)\n- O grupo de trabalho de imagem escrotal e peniana da **ESUR** recomendou, no seguimento de adultos tratados de tumores de células germinativas do testículo em **estádio I**, a **RM** em vez da TC para detectar linfonodos retroperitoneais, pois evita radiação e a **difusão** aumenta a detecção sem contraste; requisitos mínimos: uma sequência anatômica de alta qualidade (T1 ou T2) axial e coronal e **DWI no mesmo plano axial**, com cortes contíguos de até 4 mm do diafragma ao períneo; a TC continua de escolha na doença avançada (De Visschere et al., 2025).\n\n#### DWI como biomarcador (consenso NCI)\n- O consenso patrocinado pelo **National Cancer Institute** recomendou padronizar a DWI como biomarcador de câncer: medir o ADC monoexponencial com pelo menos dois valores de b (um acima de 100 e outro entre 500 e 1000 s/mm²), preferir respiração livre com múltiplas aquisições, usar **fantomas** para controle de qualidade e estudos de **reprodutibilidade** no basal, e analisar o ADC por ROI e por histograma (Padhani et al., 2009).\n",
+ "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Difusão no abdome.\n- Koh DM, Collins DJ. Diffusion-weighted MRI in the body: applications and challenges in oncology. AJR Am J Roentgenol. 2007;188(6):1622-1635. doi:10.2214/AJR.06.1403\n- Taouli B, Koh DM. Diffusion-weighted MR imaging of the liver. Radiology. 2010;254(1):47-66. doi:10.1148/radiol.09090021\n- Padhani AR, Liu G, Koh DM, et al. Diffusion-weighted magnetic resonance imaging as a cancer biomarker: consensus and recommendations. Neoplasia. 2009;11(2):102-125. doi:10.1593/neo.81328\n- De Visschere P, Bertolotto M, Belfield J, et al. Abdominopelvic imaging in the follow-up of testicular germ-cell tumors in adults: recommendations of the Scrotal and Penile Imaging Working Group of the European Society of Urogenital Radiology. Eur Radiol. 2025;35(7):4057-4067. doi:10.1007/s00330-025-11380-z\n",
+ "questoes": [
+  {
+   "enunciado": "A DWI mede:",
+   "opcoes": [
+    "Movimento browniano das moléculas de água",
+    "Fluxo sanguíneo arterial",
+    "Concentração de ferro",
+    "Gordura intracelular"
+   ],
+   "correta": 0,
+   "explicacao": "Difusão.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Fatores teciduais que restringem a difusão:",
+   "opcoes": [
+    "Alta celularidade e membranas íntegras",
+    "Edema e líquido livre",
+    "Necrose",
+    "Cistos"
+   ],
+   "correta": 0,
+   "explicacao": "Celularidade.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "O valor b expressa:",
+   "opcoes": [
+    "Força e duração dos gradientes de difusão",
+    "Tempo de eco",
+    "Espessura de corte",
+    "Campo magnético"
+   ],
+   "correta": 0,
+   "explicacao": "b.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Restrição verdadeira à difusão:",
+   "opcoes": [
+    "Sinal alto em b alto e ADC baixo",
+    "Sinal baixo em b alto e ADC alto",
+    "Sinal alto em ambos",
+    "Sinal baixo em ambos"
+   ],
+   "correta": 0,
+   "explicacao": "Restrição.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "RM (imagem) DWI de adenocarcinoma do duodeno. Para confirmar restrição verdadeira deve-se:",
+   "opcoes": [
+    "Avaliar o mapa de ADC",
+    "Avaliar só o b alto",
+    "Ignorar o ADC",
+    "Avaliar o T1 fora de fase"
+   ],
+   "correta": 0,
+   "explicacao": "ADC.",
+   "ref": "Gore & Levine — Difusão no abdome",
+   "img": {
+    "src": "img/rm_dwi_adenocarcinoma_duodeno.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Adenokarzinom_des_Duodenums_65M_-_MR_DWI_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "DWI: adenocarcinoma do duodeno"
+   }
+  },
+  {
+   "enunciado": "RM (imagem): mapa de ADC. Em lesão com restrição verdadeira o ADC é:",
+   "opcoes": [
+    "Baixo (escuro)",
+    "Alto (claro)",
+    "Igual à água",
+    "Ausente"
+   ],
+   "correta": 0,
+   "explicacao": "ADC.",
+   "ref": "Gore & Levine — Difusão no abdome",
+   "img": {
+    "src": "img/rm_adc_adenocarcinoma_duodeno.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Adenokarzinom_des_Duodenums_65M_-_MR_ADC_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "ADC: adenocarcinoma do duodeno"
+   }
+  },
+  {
+   "enunciado": "ADC calculado com b muito baixo superestima a difusão por causa de:",
+   "opcoes": [
+    "Perfusão capilar (pseudodifusão)",
+    "Gordura",
+    "Ferro",
+    "Movimento cardíaco"
+   ],
+   "correta": 0,
+   "explicacao": "IVIM.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Modelo que separa difusão verdadeira e perfusão:",
+   "opcoes": [
+    "IVIM",
+    "Dixon",
+    "PDFF",
+    "ASL"
+   ],
+   "correta": 0,
+   "explicacao": "IVIM.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Sequência básica da DWI no abdome:",
+   "opcoes": [
+    "EPI single-shot com saturação de gordura",
+    "Spin-eco convencional",
+    "Gradiente-eco 3D T1",
+    "FLAIR"
+   ],
+   "correta": 0,
+   "explicacao": "EPI.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Valores de b típicos no abdome:",
+   "opcoes": [
+    "0-50, 400-500 e 800-1000 s/mm²",
+    "5000 s/mm² apenas",
+    "Somente 0",
+    "10-20"
+   ],
+   "correta": 0,
+   "explicacao": "b.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Consenso NCI (2009) para ADC monoexponencial:",
+   "opcoes": [
+    "Ao menos 2 b: um > 100 e outro entre 500 e 1000",
+    "Só b 0",
+    "Um único b de 50",
+    "b acima de 3000"
+   ],
+   "correta": 0,
+   "explicacao": "Padhani 2009.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Consenso NCI sobre respiração:",
+   "opcoes": [
+    "Respiração livre com múltiplas aquisições é superior a gating complexo",
+    "Apneia obrigatória",
+    "Gating sempre",
+    "Indiferente"
+   ],
+   "correta": 0,
+   "explicacao": "Padhani 2009.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Limitação da DWI EPI:",
+   "opcoes": [
+    "Distorção e artefatos de suscetibilidade",
+    "Alta resolução espacial",
+    "Uso de contraste",
+    "Radiação"
+   ],
+   "correta": 0,
+   "explicacao": "EPI.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Artefato de pulsação cardíaca na DWI afeta mais:",
+   "opcoes": [
+    "Lobo esquerdo do fígado",
+    "Rim direito",
+    "Baço inferior",
+    "Pelve"
+   ],
+   "correta": 0,
+   "explicacao": "Coração.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Técnica de campo de visão reduzido na DWI:",
+   "opcoes": [
+    "ZOOMit/FOCUS",
+    "Dixon",
+    "SPIR",
+    "HASTE"
+   ],
+   "correta": 0,
+   "explicacao": "rFOV.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "T2 shine-through:",
+   "opcoes": [
+    "Brilho em b alto por T2 longo, ADC normal/alto",
+    "ADC baixo verdadeiro",
+    "Escuro em b alto",
+    "Gordura"
+   ],
+   "correta": 0,
+   "explicacao": "Shine-through.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "T2 blackout:",
+   "opcoes": [
+    "Escuro em b alto e ADC por T2 muito curto",
+    "Brilho por T2 longo",
+    "Restrição verdadeira",
+    "Gordura"
+   ],
+   "correta": 0,
+   "explicacao": "Blackout.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Órgão com restrição fisiológica à difusão:",
+   "opcoes": [
+    "Baço",
+    "Vesícula",
+    "Cisto renal",
+    "Bexiga cheia"
+   ],
+   "correta": 0,
+   "explicacao": "Fisiológico.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Outra estrutura com restrição fisiológica:",
+   "opcoes": [
+    "Linfonodos",
+    "Líquor",
+    "Bile",
+    "Urina"
+   ],
+   "correta": 0,
+   "explicacao": "Linfonodos.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "RM (imagem): abscesso hepático com restrição à difusão. Por quê?",
+   "opcoes": [
+    "Pus viscoso com alta celularidade",
+    "Gás",
+    "Gordura",
+    "Calcificação"
+   ],
+   "correta": 0,
+   "explicacao": "Abscesso.",
+   "ref": "Gore & Levine — Difusão no abdome",
+   "img": {
+    "src": "img/abd_abscesso_septado_rm.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Septierter_Leberabszess_CT_und_nach_Drainage_MR_66W_-_CT_und_MR_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM: abscesso"
+   }
+  },
+  {
+   "enunciado": "Abscesso × tumor necrótico na DWI:",
+   "opcoes": [
+    "Pus restringe; necrose tumoral não",
+    "Ambos restringem igual",
+    "Necrose restringe mais",
+    "Nenhum restringe"
+   ],
+   "correta": 0,
+   "explicacao": "Diferença.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Tumores malignos com pouca restrição:",
+   "opcoes": [
+    "Mucinosos e necróticos",
+    "Linfoma",
+    "Tumores de pequenas células",
+    "Metástases sólidas celulares"
+   ],
+   "correta": 0,
+   "explicacao": "Mucina.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Sequência isolada mais sensível para metástases hepáticas pequenas:",
+   "opcoes": [
+    "DWI (b baixo/intermediário)",
+    "T1 sem contraste",
+    "T2 HASTE",
+    "Fora de fase"
+   ],
+   "correta": 0,
+   "explicacao": "DWI.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Maior sensibilidade para metástases hepáticas:",
+   "opcoes": [
+    "DWI + fase hepatobiliar do gadoxetato",
+    "TC sem contraste",
+    "US",
+    "Radiografia"
+   ],
+   "correta": 0,
+   "explicacao": "Combinação.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Cistos e hemangiomas hepáticos no ADC:",
+   "opcoes": [
+    "ADC alto",
+    "ADC muito baixo",
+    "ADC zero",
+    "Sem sinal"
+   ],
+   "correta": 0,
+   "explicacao": "ADC alto.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "No LI-RADS, a restrição à difusão é:",
+   "opcoes": [
+    "Característica auxiliar de malignidade",
+    "Critério maior",
+    "Critério de benignidade",
+    "Irrelevante"
+   ],
+   "correta": 0,
+   "explicacao": "Auxiliar.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Avaliação de fibrose pelo ADC hepático:",
+   "opcoes": [
+    "Pouco reprodutível; elastografia é preferida",
+    "Padrão-ouro",
+    "Melhor que biópsia",
+    "Impossível"
+   ],
+   "correta": 0,
+   "explicacao": "Fibrose.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "RM e PET (imagem): linfoma pancreático. Linfoma na DWI:",
+   "opcoes": [
+    "Restrição acentuada (muito celular)",
+    "Sem restrição",
+    "Gordura",
+    "Ferro"
+   ],
+   "correta": 0,
+   "explicacao": "Linfoma.",
+   "ref": "Gore & Levine — Difusão no abdome",
+   "img": {
+    "src": "img/rm_pet_linfoma_pancreas.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Anaplastisches_grosszelliges_Non-Hodgkin-Lymphom_mit_Pankreasbefall_18M_-_MR_und_PET-CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Linfoma pancreático"
+   }
+  },
+  {
+   "enunciado": "Pancreatite autoimune na DWI:",
+   "opcoes": [
+    "Restrição intensa que tende a normalizar com corticoide",
+    "Sem restrição",
+    "Gordura",
+    "Calcificação"
+   ],
+   "correta": 0,
+   "explicacao": "PAI.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Doença de Crohn ativa na enterografia por RM:",
+   "opcoes": [
+    "Segmentos inflamados restringem",
+    "Nunca restringem",
+    "Só a gordura restringe",
+    "DWI é contraindicada"
+   ],
+   "correta": 0,
+   "explicacao": "Crohn.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Câncer de reto após quimiorradioterapia: ausência de restrição no leito sugere:",
+   "opcoes": [
+    "Resposta completa",
+    "Tumor viável",
+    "Abscesso",
+    "Linfoma"
+   ],
+   "correta": 0,
+   "explicacao": "Resposta.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Implantes peritoneais na DWI:",
+   "opcoes": [
+    "Brilhantes em b alto contra fundo escuro",
+    "Invisíveis",
+    "Escuros em b alto",
+    "Só vistos na TC"
+   ],
+   "correta": 0,
+   "explicacao": "Carcinomatose.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "DWI e linfonodos:",
+   "opcoes": [
+    "Ajuda a encontrar, mas não diferencia reativo de metastático pelo ADC",
+    "Diferencia sempre",
+    "Não mostra linfonodos",
+    "Só mostra calcificados"
+   ],
+   "correta": 0,
+   "explicacao": "Linfonodos.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Tratamento eficaz de tumor causa no ADC:",
+   "opcoes": [
+    "Aumento",
+    "Redução",
+    "Sem mudança",
+    "ADC zero"
+   ],
+   "correta": 0,
+   "explicacao": "Resposta.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "RM de corpo inteiro com difusão é usada em:",
+   "opcoes": [
+    "Mieloma múltiplo e metástases ósseas",
+    "Apendicite",
+    "Cálculo renal",
+    "Fratura de punho"
+   ],
+   "correta": 0,
+   "explicacao": "WB-DWI.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Vantagem da DWI na insuficiência renal grave:",
+   "opcoes": [
+    "Não exige contraste",
+    "Usa iodo",
+    "Usa radiação",
+    "Exige gadolínio"
+   ],
+   "correta": 0,
+   "explicacao": "Sem contraste.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "ESUR 2025 no seguimento de TCGT estádio I:",
+   "opcoes": [
+    "RM com DWI preferida à TC para linfonodos retroperitoneais",
+    "TC sempre",
+    "PET obrigatório",
+    "US apenas"
+   ],
+   "correta": 0,
+   "explicacao": "De Visschere 2025.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "ESUR 2025: requisitos mínimos da RM no seguimento de TCGT:",
+   "opcoes": [
+    "Sequência anatômica axial e coronal + DWI axial, cortes ≤ 4 mm do diafragma ao períneo",
+    "Só DWI",
+    "Só T1 com contraste",
+    "Cortes de 10 mm"
+   ],
+   "correta": 0,
+   "explicacao": "De Visschere 2025.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Pielonefrite aguda na DWI:",
+   "opcoes": [
+    "Áreas em cunha com restrição",
+    "Sem alteração",
+    "Gordura",
+    "Calcificação"
+   ],
+   "correta": 0,
+   "explicacao": "Pielonefrite.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  },
+  {
+   "enunciado": "Carcinoma papilar × células claras no ADC:",
+   "opcoes": [
+    "Papilar tem ADC menor",
+    "Células claras tem ADC menor sempre",
+    "Iguais",
+    "Papilar não aparece"
+   ],
+   "correta": 0,
+   "explicacao": "Rim.",
+   "ref": "Gore & Levine — Difusão no abdome"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "DWI",
+   "resposta": "Movimento browniano"
+  },
+  {
+   "enunciado": "b",
+   "resposta": "Força/duração dos gradientes"
+  },
+  {
+   "enunciado": "Restrição",
+   "resposta": "b alto claro + ADC escuro"
+  },
+  {
+   "enunciado": "Shine-through",
+   "resposta": "ADC normal/alto"
+  },
+  {
+   "enunciado": "Blackout",
+   "resposta": "T2 curto; escuro em ambos"
+  },
+  {
+   "enunciado": "b baixo",
+   "resposta": "Black blood; detecção"
+  },
+  {
+   "enunciado": "IVIM",
+   "resposta": "Difusão × perfusão"
+  },
+  {
+   "enunciado": "Consenso NCI",
+   "resposta": "2 b: >100 e 500-1000"
+  },
+  {
+   "enunciado": "Fisiológico",
+   "resposta": "Baço, linfonodos, medula jovem"
+  },
+  {
+   "enunciado": "Abscesso",
+   "resposta": "Restringe"
+  },
+  {
+   "enunciado": "Necrose",
+   "resposta": "Não restringe"
+  },
+  {
+   "enunciado": "Mucinoso",
+   "resposta": "Pouca restrição"
+  },
+  {
+   "enunciado": "Metástase hepática",
+   "resposta": "DWI + hepatobiliar"
+  },
+  {
+   "enunciado": "LI-RADS",
+   "resposta": "Restrição = auxiliar"
+  },
+  {
+   "enunciado": "PAI",
+   "resposta": "Restrição; melhora com corticoide"
+  },
+  {
+   "enunciado": "Reto pós-QRT",
+   "resposta": "Sem restrição = resposta"
+  },
+  {
+   "enunciado": "Peritônio",
+   "resposta": "Implantes brilham em b alto"
+  },
+  {
+   "enunciado": "Resposta",
+   "resposta": "ADC sobe"
+  },
+  {
+   "enunciado": "WB-DWI",
+   "resposta": "Mieloma, ossos"
+  },
+  {
+   "enunciado": "ESUR 2025",
+   "resposta": "RM+DWI no TCGT I"
+  }
+ ]
+}
