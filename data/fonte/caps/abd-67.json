@@ -1,0 +1,611 @@
+{
+ "visao": "#### Onde estamos\nA **RM** é o melhor método para **caracterizar** lesões do fígado, do pâncreas, dos rins e das adrenais, por combinar contraste tecidual superior, **difusão**, **desvio químico** (gordura), sensibilidade ao **ferro**, **colangiorressonância** e estudo dinâmico com **contrastes extracelulares** e **hepatobiliares**, sem radiação ionizante. Suas limitações são o tempo de exame, a dependência de **apneia** e a disponibilidade. Conhecer as sequências e o que cada uma responde permite montar protocolos curtos e eficientes.\n\n#### Sequências básicas do abdome\n- **T2 single-shot (HASTE/SSFSE)**: rápido, pouco sensível a movimento; anatomia, líquidos, ductos, cistos.\n- **T2 com saturação de gordura (fast spin echo)**: lesões focais; **cistos e hemangiomas** muito brilhantes (sinal semelhante ao líquido), lesões sólidas moderadamente hiperintensas; edema.\n- **T2 com TE longo**: o hemangioma mantém o sinal alto, enquanto as lesões sólidas perdem sinal, ajudando na distinção.\n- **T1 gradiente-eco em fase e fora de fase (Dixon)**: **gordura intracelular** (queda de sinal fora de fase) e **ferro** (queda de sinal na imagem com TE mais longo, geralmente em fase).\n- **T1 3D gradiente-eco com saturação de gordura** antes e após contraste (VIBE, LAVA, THRIVE): estudo dinâmico com cortes finos em uma apneia.\n- **Difusão (DWI)** com mapa de **ADC**: detecção de lesões, sobretudo **metástases** pequenas e implantes peritoneais.\n- **Colangiorressonância (CPRM)**: T2 muito pesado, 2D espessa e 3D fina, para vias biliares e ducto pancreático.\n\n@img abd_hemangioma_rm.jpg | RM de hemangioma hepático: hiperintenso em T2 (A), hipointenso em T1 (B), realce na borda na fase arterial (C) e preenchimento completo na fase venosa tardia (D). | Nils Albiin | CC BY 2.5 | Angioma epatico-RM.jpg\n\n#### Desvio químico (chemical shift)\n- Água e gordura precessam em frequências ligeiramente diferentes; em certos TEs, os sinais ficam **em fase** (somam) ou **fora de fase** (anulam-se parcialmente).\n- Um voxel com **água e gordura juntas** (gordura intracelular) **perde sinal** fora de fase: esteatose hepática, **adenoma adrenal** rico em lipídios, adenoma hepatocelular com gordura, CHC com gordura, carcinoma de células claras renal.\n- O **artefato de tinta nanquim** (borda preta) aparece nas interfaces água-gordura fora de fase.\n- Na adrenal, a queda de sinal pode ser medida pelo **índice de intensidade de sinal** (queda > 16,5%) ou pela razão adrenal/baço; a gordura **macroscópica** (mielolipoma) é mais bem vista com saturação de gordura.\n- **Dixon** gera também imagens de **água** e **gordura** separadas.\n\n@img rm_adenoma_adrenal_ipop.jpg | Massa adrenal esquerda na RM T1 Dixon, com queda acentuada do sinal na fase oposta (à direita) em relação à fase (à esquerda), compatível com adenoma (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Nebennierenadenom In Phase Opposed Phase 64W - MR T1 Dixon in phase opposed phase - 001.jpg\n\n#### Ferro\n- O ferro encurta o T2 e o **T2***, causando **queda de sinal** proporcional à quantidade; a imagem com **TE mais longo** mostra maior perda.\n- **Padrões**: **hemocromatose hereditária** (fígado e pâncreas escuros, baço poupado), **hemossiderose transfusional** (fígado, **baço** e medula óssea escuros, pâncreas poupado no início), **eritropoiese ineficaz** (padrão misto).\n- Quantificação por **R2*** (multi-eco gradiente) ou R2 (técnica de relaxometria), com tabelas de conversão para concentração de ferro hepático; substitui a biópsia no acompanhamento da quelação.\n- **Nódulos sideróticos** em fígado cirrótico e **corpúsculos de Gamna-Gandy** no baço também perdem sinal.\n\n#### Quantificação da gordura\n- A **fração de gordura pela densidade de prótons (PDFF)**, obtida por sequências de desvio químico multi-eco com correção de T2* e de outros vieses, é o método mais **acurado e preciso** de quantificar a gordura hepática, superior ao US e à TC, e serve para diagnóstico e acompanhamento do tratamento (Starekova et al., 2021).\n- Valores de PDFF acima de cerca de **5%** indicam esteatose; o mapa permite medir em todo o fígado, evitando o erro de amostragem da biópsia.\n\n#### Difusão\n- Mede a mobilidade das moléculas de água; tecidos **celulares** (tumores, abscessos com pus viscoso, linfonodos) **restringem** a difusão: sinal alto em b alto e **ADC baixo**.\n- **b baixo** (0-50 s/mm²) funciona como \"black blood\" e facilita a detecção de lesões pequenas; **b alto** (800 s/mm² ou mais) caracteriza a restrição.\n- Armadilhas: **efeito T2 shine-through** (lesão brilhante em b alto por T2 longo, com ADC normal ou alto), baço e linfonodos normais restringem fisiologicamente, artefatos de suscetibilidade e de movimento cardíaco no lobo esquerdo.\n- Aplicações: detecção de metástases hepáticas, **abscesso** × necrose tumoral, estadiamento e resposta de tumores, pancreatite autoimune, implantes peritoneais.\n\n@img abd_abscesso_septado_rm.jpg | TC (à esquerda) e RM após drenagem (difusão, T1 e T2 SPIR): abscesso hepático septado, menor após a drenagem, com restrição à difusão. | Hellerhoff | CC BY-SA 4.0 | Septierter Leberabszess CT und nach Drainage MR 66W - CT und MR - 001.jpg\n\n#### Contrastes\n- **Extracelulares** (gadolínio macrocíclico na maioria dos serviços): fases arterial tardia, portal, de transição e tardia, como na TC.\n- **Hepatobiliares**: o **gadoxetato** é captado pelos hepatócitos (transportadores OATP) e excretado na bile em cerca de 50% da dose; a **fase hepatobiliar** ocorre em torno de **20 minutos**. Lesões **sem hepatócitos funcionantes** (metástases, colangiocarcinoma, a maioria dos CHC e dos adenomas) ficam **hipointensas**; a **HNF** fica **iso ou hiperintensa**.\n- No gadoxetato, a fase de **transição** (2-5 min) mistura realce vascular e captação hepatocitária, e o \"washout\" deve ser avaliado só na fase **portal** (LI-RADS).\n- **Fase hepatobiliar** também mostra **vazamento biliar** e anatomia biliar funcional.\n- Doses menores e relaxatividade diferente fazem a fase arterial do gadoxetato mais propensa a **artefato de movimento** transitório (dispneia).\n\n@img abd_hnf_adenoma_rm.jpg | RM com contraste hepatoespecífico em paciente com HNF (pontas de seta) e adenoma hepatocelular (seta): ambos levemente hiperintensos em T2 (A), com realce arterial (D) e isointensidade na fase venosa (E); na fase hepatobiliar (F) a HNF fica hiperintensa e o adenoma levemente hipointenso. | Nils Albiin | CC BY 2.5 | CMIR-8-107 F5.jpg\n\n#### Pâncreas, rins e adrenais na RM\n- **Pâncreas**: T1 com saturação de gordura mostra o pâncreas normal **brilhante**; a CPRM com **secretina** estuda ductos e função exócrina; RM é o método preferido para seguimento de **cistos** e IPMN.\n- **Rins**: caracterização de massas pequenas e cistos complexos (**Bosniak** versão 2019 inclui critérios de RM), realce por **subtração** em lesões com T1 alto, angiomiolipoma pobre em gordura, carcinoma de células claras (realce intenso, queda de sinal fora de fase), papilar (hipointenso em T2, realce discreto).\n- **Adrenais**: desvio químico para adenoma; feocromocitoma frequentemente muito brilhante em T2, mas com sobreposição.\n\n@img abd_ipmn_ramo_lateral_rm.jpg | RM, T2 axial: IPMN do tipo ramo lateral, lesão cística lobulada no pâncreas (destacada). | Hellerhoff | CC BY-SA 4.0 | IPMN vom Seitengangtyp 71W - MR T2 axial - 001 - Annotation.jpg\n\n@img rm_lipomatose_pancreas_fc.jpg | RM em paciente de 45 anos com fibrose cística: substituição lipomatosa completa do pâncreas (T2 axial à esquerda); na CPRM (à direita), o ducto pancreático já não é identificado com segurança. | Hellerhoff | CC BY-SA 3.0 | Pankreaslipomatose bei Mukoviszidose 45jm - MRT T2 axial und MRCP - 001.jpg\n\n#### Técnica e otimização\n- **Jejum** de 4 a 6 horas reduz o peristaltismo e enche a vesícula; **antiperistálticos** (butilescopolamina ou glucagon) melhoram T2 e difusão.\n- Sequências em **apneia** (expiração costuma ser mais reprodutível) ou com **sincronização respiratória** (navegador, cinta) para pacientes que não seguram a respiração.\n- **Bolus tracking** ou bolus teste para a fase arterial; aquisições **multiarteriais** rápidas reduzem o risco de perder o pico arterial.\n- **3 T** oferece maior relação sinal-ruído e resolução, mas com mais artefatos de suscetibilidade e de onda estacionária (ascite, obesidade); **1,5 T** é mais robusto no abdome com ascite.\n- **Protocolos abreviados** (por exemplo, para vigilância de CHC com fase hepatobiliar ou só sem contraste) reduzem tempo e custo.\n\n#### Segurança\n- Contraindicações principais: dispositivos não compatíveis (alguns marca-passos, implantes cocleares, neuroestimuladores), corpos estranhos metálicos ferromagnéticos em locais críticos (órbita).\n- **Fibrose sistêmica nefrogênica (FSN)**: ligada a agentes lineares de alto risco (grupo I) em pacientes com insuficiência renal grave; com agentes do **grupo II**, o risco é **muito baixo**.\n- **Depósito de gadolínio** no encéfalo e em outros tecidos é maior com agentes lineares; sem efeito clínico comprovado até o momento.\n- **Gestação**: RM sem contraste pode ser feita em qualquer trimestre quando indicada; o gadolínio é evitado, salvo necessidade clara.\n\n#### Elastografia por RM\n- Um dispositivo passivo sobre o abdome transmite **vibrações mecânicas** (cerca de 60 Hz) ao fígado; uma sequência sensível ao movimento registra as ondas e gera **elastogramas** com a rigidez em kPa.\n- Avalia uma área muito maior do fígado que a elastografia por US, é menos dependente do operador e funciona em **obesos** e com **ascite**; é considerada a técnica não invasiva mais acurada para estadiar **fibrose**.\n- Limitação importante: **sobrecarga de ferro** reduz o sinal e pode impedir a medida em sequências gradiente-eco.\n\n#### Angio-RM e venografia\n- **Angio-RM com contraste** (3D T1 rápido na fase arterial) mostra a anatomia arterial visceral e renal; técnicas **sem contraste** (balanced SSFP, inflow) servem para pacientes com contraindicação ao gadolínio.\n- **Fase portal e venosa** tardia avaliam **trombose** portal, mesentérica, esplênica e das veias hepáticas (Budd-Chiari), além de distinguir **trombo tumoral** (com realce e restrição à difusão) de **trombo brando**.\n\n#### Artefatos frequentes\n- **Movimento respiratório** e peristáltico: fantasmas na direção da codificação de fase; corrigir com apneia, navegador, antiperistálticos e aquisições radiais.\n- **Suscetibilidade magnética**: clipes cirúrgicos, próteses, gás intestinal e ferro; piores em gradiente-eco e na difusão (eco planar), e em 3 T.\n- **Desvio químico** na direção da codificação de frequência: faixa clara e escura nas interfaces com gordura.\n- **Aliasing (dobramento)** quando o campo de visão é menor que a anatomia.\n- **Pulsação** da aorta e do coração: artefatos lineares no lobo esquerdo do fígado e no pâncreas.\n- **Falha de saturação de gordura** em campos heterogêneos (bordas do campo, junto a metais), que pode simular realce ou lesão.\n\n#### Protocolo típico de fígado\n- Localizadores, **T2 single-shot** coronal e axial, **T2 com saturação de gordura**, **T1 em fase e fora de fase**, **difusão** (b baixo e alto, mapa de ADC), **T1 3D pré-contraste**, fases dinâmicas **arterial tardia**, **portal** e **transição/tardia**, e, com gadoxetato, **fase hepatobiliar** (cerca de 20 minutos).\n- Acrescentar **CPRM** quando houver suspeita biliar, **PDFF/R2*** para gordura e ferro e **elastografia por RM** quando a fibrose estiver em questão.\n\n#### Pérolas para a prova e para o laudo\n- **Queda fora de fase**: gordura intracelular; **queda com TE longo**: ferro.\n- **Hemocromatose hereditária** poupa o baço; **transfusional** escurece o baço.\n- **PDFF**: padrão de referência não invasivo da gordura hepática.\n- **T2 shine-through**: brilha em b alto, ADC não baixo.\n- **Gadoxetato**: fase hepatobiliar ~20 min; HNF iso/hiper; washout só na portal.\n- **Grupo II**: risco de FSN muito baixo.\n",
+ "novidades": "#### Gadolínio e doença renal (ACR/NKF 2021)\n- O consenso do **ACR** e da **National Kidney Foundation** concluiu que o risco de **fibrose sistêmica nefrogênica** com agentes do **grupo II** em pacientes com doença renal avançada é **muito baixo** (nenhum caso em quase 5 mil administrações com TFG < 30) e que não há casos não confundidos com o **gadoxetato** (grupo III); o prejuízo de adiar ou negar uma RM contrastada indicada a paciente com lesão renal aguda ou TFG < 30 pode **superar** o risco de FSN, e não é necessário iniciar ou alterar a diálise por causa do contraste (Weinreb et al., 2021).\n\n#### Quantificação de gordura hepática (Radiology, 2021)\n- A revisão de estado da arte da *Radiology* firma a **RM com codificação por desvio químico (PDFF)** como o método mais acurado e preciso para quantificar a gordura hepática, e a **TC** como ferramenta para detectar e quantificar esteatose incidental, com papel crescente em rastreamento oportunista e inteligência artificial (Starekova et al., 2021).\n",
+ "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — RM dos órgãos parenquimatosos.\n- Weinreb JC, Rodby RA, Yee J, et al. Use of intravenous gadolinium-based contrast media in patients with kidney disease: consensus statements from the American College of Radiology and the National Kidney Foundation. Radiology. 2021;298(1):28-35. doi:10.1148/radiol.2020202903\n- Starekova J, Hernando D, Pickhardt PJ, Reeder SB. Quantification of liver fat content with CT and MRI: state of the art. Radiology. 2021;301(2):250-262. doi:10.1148/radiol.2021204288\n- Chernyak V, Fowler KJ, Kamaya A, et al. Liver Imaging Reporting and Data System (LI-RADS) version 2018: imaging of hepatocellular carcinoma in at-risk patients. Radiology. 2018;289(3):816-830. doi:10.1148/radiol.2018181494\n",
+ "questoes": [
+  {
+   "enunciado": "Sequência rápida, pouco sensível a movimento, para anatomia e líquidos:",
+   "opcoes": [
+    "T2 single-shot (HASTE/SSFSE)",
+    "T1 pós-contraste",
+    "Difusão",
+    "Angio-RM"
+   ],
+   "correta": 0,
+   "explicacao": "SSFSE.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "RM (imagem) de hemangioma: sinal em T2:",
+   "opcoes": [
+    "Muito hiperintenso (semelhante a líquido)",
+    "Hipointenso",
+    "Isointenso ao músculo",
+    "Sem sinal"
+   ],
+   "correta": 0,
+   "explicacao": "Hemangioma.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos",
+   "img": {
+    "src": "img/abd_hemangioma_rm.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Angioma_epatico-RM.jpg",
+    "credito": "Nils Albiin · Wikimedia Commons",
+    "licenca": "CC BY 2.5",
+    "alt": "RM: hemangioma"
+   }
+  },
+  {
+   "enunciado": "Utilidade do T2 com TE longo:",
+   "opcoes": [
+    "Hemangioma mantém o sinal; lesões sólidas perdem",
+    "Mostra ferro",
+    "Mostra gordura",
+    "Mostra cálcio"
+   ],
+   "correta": 0,
+   "explicacao": "TE longo.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Queda de sinal fora de fase indica:",
+   "opcoes": [
+    "Gordura intracelular",
+    "Ferro",
+    "Calcificação",
+    "Hemorragia"
+   ],
+   "correta": 0,
+   "explicacao": "Chemical shift.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "RM (imagem) T1 Dixon de massa adrenal com queda acentuada fora de fase. Diagnóstico mais provável:",
+   "opcoes": [
+    "Adenoma rico em lipídios",
+    "Feocromocitoma",
+    "Metástase",
+    "Mielolipoma"
+   ],
+   "correta": 0,
+   "explicacao": "Adenoma.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos",
+   "img": {
+    "src": "img/rm_adenoma_adrenal_ipop.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Nebennierenadenom_In_Phase_Opposed_Phase_64W_-_MR_T1_Dixon_in_phase_opposed_phase_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM: adenoma adrenal"
+   }
+  },
+  {
+   "enunciado": "Índice de intensidade de sinal adrenal sugestivo de adenoma:",
+   "opcoes": [
+    "Queda > 16,5%",
+    "Queda < 1%",
+    "Aumento de 50%",
+    "Qualquer valor"
+   ],
+   "correta": 0,
+   "explicacao": "SII.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Artefato de tinta nanquim:",
+   "opcoes": [
+    "Borda preta nas interfaces água-gordura fora de fase",
+    "Artefato de movimento",
+    "Aliasing",
+    "Suscetibilidade"
+   ],
+   "correta": 0,
+   "explicacao": "Nanquim.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Gordura macroscópica (mielolipoma) é mais bem vista com:",
+   "opcoes": [
+    "Saturação de gordura",
+    "Fora de fase apenas",
+    "Difusão",
+    "Gadoxetato"
+   ],
+   "correta": 0,
+   "explicacao": "Macroscópica.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Queda de sinal na imagem com TE mais longo (geralmente em fase):",
+   "opcoes": [
+    "Ferro",
+    "Gordura",
+    "Água",
+    "Proteína"
+   ],
+   "correta": 0,
+   "explicacao": "Suscetibilidade.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Hemocromatose hereditária: órgãos escuros na RM:",
+   "opcoes": [
+    "Fígado e pâncreas, baço poupado",
+    "Baço e medula, pâncreas poupado",
+    "Rins",
+    "Adrenais"
+   ],
+   "correta": 0,
+   "explicacao": "Hereditária.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Hemossiderose transfusional:",
+   "opcoes": [
+    "Fígado, baço e medula escuros",
+    "Só pâncreas",
+    "Só rins",
+    "Poupa o fígado"
+   ],
+   "correta": 0,
+   "explicacao": "Transfusional.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Quantificação do ferro hepático na RM:",
+   "opcoes": [
+    "R2* (multi-eco) ou R2",
+    "Difusão",
+    "PDFF",
+    "Elastografia"
+   ],
+   "correta": 0,
+   "explicacao": "R2*.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "PDFF mede:",
+   "opcoes": [
+    "Fração de gordura hepática",
+    "Ferro",
+    "Fibrose",
+    "Perfusão"
+   ],
+   "correta": 0,
+   "explicacao": "PDFF.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Limiar de PDFF que indica esteatose:",
+   "opcoes": [
+    "Acima de ~5%",
+    "Acima de 50%",
+    "Acima de 0,1%",
+    "Acima de 30% apenas"
+   ],
+   "correta": 0,
+   "explicacao": "Esteatose.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Método mais acurado e preciso para gordura hepática (Radiology 2021):",
+   "opcoes": [
+    "RM com codificação por desvio químico (PDFF)",
+    "US em escala de cinza",
+    "TC com contraste",
+    "Radiografia"
+   ],
+   "correta": 0,
+   "explicacao": "Starekova 2021.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Difusão restrita: padrão de sinal:",
+   "opcoes": [
+    "Alto em b alto e ADC baixo",
+    "Baixo em b alto e ADC alto",
+    "Alto em ambos",
+    "Sem sinal"
+   ],
+   "correta": 0,
+   "explicacao": "DWI.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Efeito T2 shine-through:",
+   "opcoes": [
+    "Brilho em b alto com ADC normal ou alto",
+    "ADC baixo verdadeiro",
+    "Artefato de ferro",
+    "Gordura"
+   ],
+   "correta": 0,
+   "explicacao": "Shine-through.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Órgãos que restringem a difusão fisiologicamente:",
+   "opcoes": [
+    "Baço e linfonodos",
+    "Fígado e vesícula",
+    "Cistos",
+    "Gordura"
+   ],
+   "correta": 0,
+   "explicacao": "Fisiológico.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Imagens com b baixo servem como:",
+   "opcoes": [
+    "'Black blood' para detectar lesões pequenas",
+    "Medida de ferro",
+    "Fase hepatobiliar",
+    "Angiografia"
+   ],
+   "correta": 0,
+   "explicacao": "b baixo.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "RM (imagem) com difusão: abscesso hepático. Comportamento do pus:",
+   "opcoes": [
+    "Restrição à difusão",
+    "Sem restrição sempre",
+    "Gordura",
+    "Ferro"
+   ],
+   "correta": 0,
+   "explicacao": "Abscesso.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos",
+   "img": {
+    "src": "img/abd_abscesso_septado_rm.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Septierter_Leberabszess_CT_und_nach_Drainage_MR_66W_-_CT_und_MR_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM: abscesso"
+   }
+  },
+  {
+   "enunciado": "Aplicação da difusão em câncer:",
+   "opcoes": [
+    "Detectar metástases hepáticas e implantes peritoneais",
+    "Medir gordura",
+    "Medir ferro",
+    "Ver cálculos"
+   ],
+   "correta": 0,
+   "explicacao": "DWI.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Gadoxetato é captado pelos hepatócitos através de:",
+   "opcoes": [
+    "Transportadores OATP",
+    "Canais de sódio",
+    "Células de Kupffer",
+    "Difusão passiva só"
+   ],
+   "correta": 0,
+   "explicacao": "OATP.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Tempo da fase hepatobiliar do gadoxetato:",
+   "opcoes": [
+    "~20 minutos",
+    "20 segundos",
+    "2 horas",
+    "24 horas"
+   ],
+   "correta": 0,
+   "explicacao": "HBP.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "RM (imagem) hepatobiliar: HNF e adenoma. Comportamento da HNF:",
+   "opcoes": [
+    "Iso ou hiperintensa",
+    "Hipointensa sempre",
+    "Sem sinal",
+    "Igual ao líquido"
+   ],
+   "correta": 0,
+   "explicacao": "HNF.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos",
+   "img": {
+    "src": "img/abd_hnf_adenoma_rm.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:CMIR-8-107_F5.jpg",
+    "credito": "Nils Albiin · Wikimedia Commons",
+    "licenca": "CC BY 2.5",
+    "alt": "RM: HNF e adenoma"
+   }
+  },
+  {
+   "enunciado": "Metástase na fase hepatobiliar:",
+   "opcoes": [
+    "Hipointensa",
+    "Hiperintensa",
+    "Isointensa sempre",
+    "Invisível"
+   ],
+   "correta": 0,
+   "explicacao": "Sem hepatócitos.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Com gadoxetato, o washout do LI-RADS deve ser avaliado na fase:",
+   "opcoes": [
+    "Portal",
+    "Transição",
+    "Hepatobiliar",
+    "Arterial"
+   ],
+   "correta": 0,
+   "explicacao": "LI-RADS.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Fase hepatobiliar também é útil para:",
+   "opcoes": [
+    "Vazamento biliar e anatomia biliar funcional",
+    "Ver ferro",
+    "Medir gordura",
+    "Ver cálcio"
+   ],
+   "correta": 0,
+   "explicacao": "Bile.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Problema frequente da fase arterial com gadoxetato:",
+   "opcoes": [
+    "Artefato de movimento transitório (dispneia)",
+    "Hemorragia",
+    "Excesso de realce",
+    "Ausência de fase portal"
+   ],
+   "correta": 0,
+   "explicacao": "Dispneia.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Pâncreas normal no T1 com saturação de gordura:",
+   "opcoes": [
+    "Brilhante",
+    "Escuro",
+    "Igual ao líquido",
+    "Igual ao baço em T2"
+   ],
+   "correta": 0,
+   "explicacao": "T1.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "RM (imagem) T2: IPMN de ramo lateral. Sequência ideal para comunicação com o ducto:",
+   "opcoes": [
+    "CPRM",
+    "T1 sem contraste",
+    "Difusão isolada",
+    "Angio-RM"
+   ],
+   "correta": 0,
+   "explicacao": "CPRM.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos",
+   "img": {
+    "src": "img/abd_ipmn_ramo_lateral_rm.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:IPMN_vom_Seitengangtyp_71W_-_MR_T2_axial_-_001_-_Annotation.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM: IPMN"
+   }
+  },
+  {
+   "enunciado": "RM (imagem) na fibrose cística: achado pancreático:",
+   "opcoes": [
+    "Substituição lipomatosa",
+    "Calcificação esplênica",
+    "Pâncreas divisum",
+    "Cistos renais"
+   ],
+   "correta": 0,
+   "explicacao": "FC.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos",
+   "img": {
+    "src": "img/rm_lipomatose_pancreas_fc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pankreaslipomatose_bei_Mukoviszidose_45jm_-_MRT_T2_axial_und_MRCP_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "RM: lipomatose"
+   }
+  },
+  {
+   "enunciado": "Carcinoma papilar renal na RM:",
+   "opcoes": [
+    "Hipointenso em T2, realce discreto",
+    "Muito brilhante em T2 e realce intenso",
+    "Gordura macroscópica",
+    "Queda fora de fase sempre"
+   ],
+   "correta": 0,
+   "explicacao": "Papilar.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Lesão renal com T1 alto: como avaliar realce:",
+   "opcoes": [
+    "Subtração",
+    "Fora de fase",
+    "Difusão",
+    "T2"
+   ],
+   "correta": 0,
+   "explicacao": "Subtração.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Medicamento que reduz o peristaltismo na RM:",
+   "opcoes": [
+    "Butilescopolamina ou glucagon",
+    "Furosemida",
+    "Metformina",
+    "Adrenalina"
+   ],
+   "correta": 0,
+   "explicacao": "Antiperistáltico.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Paciente que não segura a respiração: alternativa:",
+   "opcoes": [
+    "Sincronização respiratória (navegador)",
+    "Aumentar TE",
+    "Desligar a bobina",
+    "Usar só difusão"
+   ],
+   "correta": 0,
+   "explicacao": "Navegador.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Desvantagem do 3 T no abdome com ascite:",
+   "opcoes": [
+    "Artefatos de onda estacionária e suscetibilidade",
+    "Menor sinal",
+    "Sem difusão",
+    "Sem contraste"
+   ],
+   "correta": 0,
+   "explicacao": "3 T.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Agentes de gadolínio associados à FSN:",
+   "opcoes": [
+    "Lineares do grupo I em insuficiência renal grave",
+    "Grupo II macrocíclicos",
+    "Iodados",
+    "Microbolhas"
+   ],
+   "correta": 0,
+   "explicacao": "FSN.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "ACR/NKF 2021 sobre grupo II em TFG < 30:",
+   "opcoes": [
+    "Risco de FSN muito baixo; não negar exame indicado",
+    "Contraindicação absoluta",
+    "Exige diálise imediata",
+    "Dobrar a dose"
+   ],
+   "correta": 0,
+   "explicacao": "Weinreb 2021.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "RM em gestantes:",
+   "opcoes": [
+    "Sem contraste pode ser feita quando indicada; evitar gadolínio",
+    "Contraindicada",
+    "Só no 3º trimestre",
+    "Sempre com gadolínio"
+   ],
+   "correta": 0,
+   "explicacao": "Gestação.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  },
+  {
+   "enunciado": "Protocolo abreviado de RM é usado em:",
+   "opcoes": [
+    "Vigilância de CHC",
+    "Trauma grave",
+    "Cálculo ureteral",
+    "Fratura"
+   ],
+   "correta": 0,
+   "explicacao": "AMRI.",
+   "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "SSFSE",
+   "resposta": "Rápido, anatomia"
+  },
+  {
+   "enunciado": "T2 TE longo",
+   "resposta": "Hemangioma brilha"
+  },
+  {
+   "enunciado": "Fora de fase",
+   "resposta": "Gordura intracelular"
+  },
+  {
+   "enunciado": "TE longo com queda",
+   "resposta": "Ferro"
+  },
+  {
+   "enunciado": "Nanquim",
+   "resposta": "Interface água-gordura"
+  },
+  {
+   "enunciado": "Adrenal SII",
+   "resposta": "> 16,5%"
+  },
+  {
+   "enunciado": "Hemocromatose hereditária",
+   "resposta": "Poupa o baço"
+  },
+  {
+   "enunciado": "Transfusional",
+   "resposta": "Baço escuro"
+  },
+  {
+   "enunciado": "R2*",
+   "resposta": "Ferro hepático"
+  },
+  {
+   "enunciado": "PDFF",
+   "resposta": "Gordura; > 5%"
+  },
+  {
+   "enunciado": "DWI",
+   "resposta": "b alto brilha, ADC baixo"
+  },
+  {
+   "enunciado": "Shine-through",
+   "resposta": "ADC não baixo"
+  },
+  {
+   "enunciado": "b baixo",
+   "resposta": "Black blood"
+  },
+  {
+   "enunciado": "Gadoxetato",
+   "resposta": "OATP; 20 min"
+  },
+  {
+   "enunciado": "HNF HBP",
+   "resposta": "Iso/hiper"
+  },
+  {
+   "enunciado": "Washout gadoxetato",
+   "resposta": "Só na portal"
+  },
+  {
+   "enunciado": "Pâncreas T1",
+   "resposta": "Brilhante"
+  },
+  {
+   "enunciado": "Papilar renal",
+   "resposta": "T2 baixo"
+  },
+  {
+   "enunciado": "Grupo II",
+   "resposta": "FSN muito rara"
+  },
+  {
+   "enunciado": "Antiperistáltico",
+   "resposta": "Butilescopolamina/glucagon"
+  }
+ ]
+}
