@@ -1,0 +1,626 @@
+{
+ "visao": "### Visão geral\nO ultrassom diagnóstico forma imagens a partir de **ondas mecânicas** de alta frequência (em geral **2 a 18 MHz**) que se propagam pelos tecidos, são parcialmente **refletidas** nas interfaces e retornam ao transdutor como **ecos**. O equipamento converte o **tempo de retorno** em **profundidade** e a **intensidade** do eco em **brilho** (modo B). Toda a imagem se apoia em pressupostos simples: o som anda em **linha reta**, com velocidade **constante de 1.540 m/s**, sofre **atenuação uniforme** e cada eco vem de uma única reflexão ao longo do eixo do feixe. Quando a anatomia viola esses pressupostos surgem os **artefatos** — alguns indesejados, outros úteis para o diagnóstico (Baad et al., 2017). Entender a física é, portanto, entender o porquê de cada ajuste de botão e de cada artefato.\n\n### O som e seus parâmetros\n- **Onda longitudinal** de compressão e rarefação; não se propaga no vácuo e se propaga mal no ar.\n- **Frequência (f)**: ciclos por segundo; ultrassom é > 20 kHz. **Comprimento de onda (λ)** = velocidade/frequência: a 5 MHz em tecido mole, λ ≈ **0,3 mm**.\n- **Velocidade de propagação** depende do **meio** (rigidez e densidade), não da frequência: ar ≈ 330 m/s, gordura ≈ 1.450 m/s, **tecido mole médio 1.540 m/s** (valor assumido pelo equipamento), músculo ≈ 1.580 m/s, osso ≈ 3.500-4.000 m/s.\n- **Equação da distância**: profundidade = (velocidade × tempo)/2; com 1.540 m/s, cada **13 µs** de ida e volta corresponde a **1 cm** de profundidade.\n- **Período, amplitude, potência e intensidade** (potência/área, em W/cm²); a intensidade é o parâmetro relevante para os efeitos biológicos.\n- **Decibel (dB)**: escala logarítmica de razões de intensidade; −3 dB = metade da intensidade, −10 dB = um décimo.\n\n### Interação do som com os tecidos\n- **Impedância acústica (Z)** = densidade × velocidade. A **reflexão** em uma interface depende da **diferença de impedância** entre os meios: pequena entre tecidos moles (pouca reflexão, permitindo ver estruturas profundas), enorme entre tecido e **ar** (≈ 99% refletido) ou **osso**. Daí a necessidade do **gel acoplante**.\n- **Reflexão especular**: em interfaces lisas e grandes em relação a λ (diafragma, parede vesical, cápsulas); depende muito do **ângulo** — o eco volta ao transdutor apenas com incidência próxima da perpendicular.\n- **Espalhamento (difusão)**: em refletores menores que λ (parênquima); produz o padrão granular de **speckle**, que dá a textura dos órgãos e é pouco dependente do ângulo. Espalhamento de **Rayleigh** (alvos muito menores que λ, como hemácias) aumenta com a quarta potência da frequência e é a base do sinal Doppler.\n- **Refração**: desvio do feixe ao atravessar obliquamente uma interface entre meios de **velocidades diferentes** (lei de Snell).\n- **Atenuação**: perda de energia com a profundidade por **absorção** (conversão em calor — principal componente), reflexão e espalhamento. Em tecido mole é cerca de **0,5 dB/cm/MHz**: proporcional à **frequência** e à **distância**. A água/líquido atenua muito pouco; osso e ar, muito.\n- Consequência prática: **frequências altas** dão melhor resolução, mas menor penetração (tireoide, mama, MSK, vasos superficiais: 7-18 MHz); **frequências baixas** penetram mais, com pior resolução (abdome, obstetrícia: 2-6 MHz).\n\n### O transdutor\n- O elemento ativo é um **cristal piezoelétrico** (cerâmica de titanato-zirconato de chumbo, PZT, ou compósitos): converte energia elétrica em vibração mecânica e vice-versa (**efeito piezoelétrico**, descrito pelos irmãos Curie). O mesmo transdutor **emite** e **recebe**; passa a maior parte do tempo \"ouvindo\" (fator de trabalho baixo no modo B).\n- **Camada de retaguarda (backing)**: amortece a vibração, encurtando o pulso (melhor resolução axial) e ampliando a **largura de banda**. **Camada de acoplamento (matching layer)**, com espessura de **¼ de λ**, reduz a diferença de impedância entre o cristal e a pele. **Lente acústica** focaliza o feixe no plano de elevação (espessura do corte).\n- **Arranjos (arrays)**: **linear** (elementos em linha, imagem retangular, alta frequência — vasos, partes moles); **convexo/curvo** (imagem em setor com base larga, baixa frequência — abdome, obstetrícia); **setorial de fase (phased array)** (base pequena, feixe direcionado eletronicamente por atrasos de disparo — janelas intercostais, ecocardiografia, transcraniano). Há ainda transdutores endocavitários e matriciais (2D) para volumes.\n\n@img esq_transdutores.jpg | Transdutores de arranjo usados em ultrassonografia: linear, convexo (curvo) e setorial de fase (phased array), da esquerda para a direita (composição a partir de três ilustrações da fonte). | Kalumet and Dirk Hünniger | CC BY-SA 3.0 | UltraSonicLinearArrayTransducer.png\n\n### Feixe, foco e resolução\n- O feixe tem um **campo próximo (zona de Fresnel)**, cujo comprimento aumenta com o diâmetro da abertura e com a frequência, e um **campo distante (zona de Fraunhofer)**, onde diverge. A **zona focal** é a região mais estreita do feixe, com melhor resolução lateral; o foco é ajustável eletronicamente e deve ficar **no nível ou logo abaixo** da estrutura de interesse.\n- **Resolução axial** (ao longo do feixe): depende do **comprimento espacial do pulso** (≈ metade dele); melhora com **frequência maior** e pulsos curtos. É sempre melhor que a lateral.\n- **Resolução lateral** (perpendicular ao feixe, no plano da imagem): depende da **largura do feixe**; é melhor na **zona focal**.\n- **Resolução de elevação (espessura do corte)**: depende da lente; é a pior das três e explica o **artefato de volume parcial** (ecos falsos dentro de cistos e da vesícula).\n- **Resolução temporal (taxa de quadros)**: cai com mais profundidade, mais zonas focais, setor mais largo e maior densidade de linhas; importa em estruturas móveis (coração, fetos).\n\n### Modos de imagem e processamento\n- **Modo A** (amplitude, histórico), **modo B** (brilho, base da imagem 2D em tempo real) e **modo M** (movimento ao longo de uma linha no tempo — usado para frequência cardíaca fetal e válvulas).\n- **Ganho** (amplificação global dos ecos recebidos) e **TGC/compensação de ganho com a profundidade**, que corrige a atenuação para tornar o órgão homogêneo. **Potência acústica** aumenta a energia emitida (e a exposição do paciente): pelo princípio **ALARA**, ajustar primeiro o ganho e só depois a potência.\n- **Faixa dinâmica (compressão)**: menor faixa dá imagem mais contrastada; maior faixa, mais tons de cinza.\n- **Imagem harmônica tecidual**: o pulso se distorce ao atravessar o tecido (propagação não linear), gerando **harmônicos** (múltiplos da frequência fundamental); o equipamento forma a imagem com o **segundo harmônico**, que é gerado em profundidade, tem feixe mais estreito e menos lobos laterais. Resultado: **menos reverberação e ruído de campo próximo**, melhor contraste em pacientes difíceis e cistos mais \"limpos\", à custa de alguma penetração.\n- **Composição espacial (compound)**: combina quadros obtidos com o feixe em vários ângulos; reduz speckle e ruído e melhora as margens, mas **atenua sombras e reforços** (pode esconder a sombra de um cálculo pequeno) e reduz a taxa de quadros.\n- **Redução de speckle** por filtros de pós-processamento, **imagem panorâmica (campo estendido)** e **3D/4D**.\n\n### Artefatos em escala de cinza\n- **Sombra acústica posterior**: atenuação/reflexão intensa (cálculos, osso, calcificações, gás). Sombra \"limpa\" (anecoica) é típica de cálculos e osso; sombra \"suja\" (com ecos de reverberação) sugere **gás**. Fica mais evidente com **frequência maior**, foco no nível do cálculo e composição desligada.\n- **Reforço acústico posterior**: atrás de estruturas que atenuam pouco (cistos, vesícula, bexiga), o TGC \"sobrecompensa\" e os tecidos posteriores ficam mais ecogênicos. Lesões sólidas muito homogêneas (linfoma) também podem mostrá-lo.\n- **Sombra de borda (refração lateral)**: faixas de sombra atrás das bordas de estruturas curvas (cistos, vesícula, testículo, feto), por refração e divergência do feixe na margem; não deve ser confundida com sombra de cálculo.\n\n@img us_artefatos_sombra_reforco.jpg | Artefatos inerentes ao método em US da vesícula biliar (Gb): reforço acústico posterior (SV), sombra acústica (SA) e sombra lateral de borda (LS), conforme a legenda da fonte. | Kalumet | CC BY-SA 3.0 | Sono Artefakte1.jpg\n\n- **Reverberação**: o som \"ricocheteia\" entre duas superfícies muito refletoras paralelas (ou entre o transdutor e uma interface) e o equipamento registra ecos repetidos, **equidistantes**, cada vez mais profundos e fracos — por exemplo, **linhas A** no pulmão normal, ecos falsos na parede anterior da bexiga e da vesícula, e reverberações atrás de agulhas.\n- **Cauda de cometa**: forma de reverberação com ecos muito próximos que se fundem numa faixa ecogênica afilada; típica dos **cristais de colesterol** na **adenomiomatose** da vesícula e de corpos estranhos metálicos.\n- **Ring-down**: faixa contínua atrás de **gás** (bolhas presas vibrando em ressonância); indica ar (pneumobilia, gás intestinal, abscesso com gás).\n\n@img us_reverberacao.jpg | Reverberações (Rv) causadas por acoplamento insuficiente da sonda à pele: ecos lineares repetidos e paralelos (conforme a legenda da fonte). | Kalumet | CC BY-SA 3.0 | Sono Artefakte 4.jpg\n\n- **Imagem em espelho**: diante de um refletor forte e curvo (o **diafragma**/interface pulmão-ar), parte do som é refletida para uma estrutura e volta pelo mesmo caminho; o equipamento posiciona a cópia **além** do refletor. Exemplo clássico: lesão hepática ou fígado \"duplicado\" acima do diafragma; também ocorre com vasos (pseudoduplicação arterial) e no Doppler.\n\n@img abd_hemangioma_us_espelho.jpg | Lesão hepática hiperecogênica e sua reprodução acima do diafragma: artefato em espelho (descrição da fonte: hemangioma hepático com artefato em espelho). | Hellerhoff | CC BY-SA 4.0 | Leberhaemangiom mit Spiegelartefakt 56M - US - 001.jpg\n\n- **Velocidade de propagação**: o equipamento assume 1.540 m/s. Em meio **mais lento** (gordura, lipoma, silicone), os ecos chegam mais tarde e as estruturas posteriores parecem **mais profundas** (descontinuidade/\"degrau\" do diafragma atrás de lipoma hepático); em meio **mais rápido**, parecem mais superficiais.\n- **Refração (duplicação)**: o feixe desviado pelo músculo reto abdominal e pela gordura da linha média pode **duplicar** estruturas (saco gestacional \"duplo\", aorta dupla) em cortes transversais.\n- **Lobos laterais e de grade (grating lobes)**: energia emitida fora do eixo principal; ecos de refletores fortes laterais são colocados no eixo do feixe, criando **pseudossedimento** em estruturas císticas. Reduzidos pela harmônica.\n- **Espessura do corte/volume parcial**: ecos de tecido adjacente aparecem dentro de cistos ou da vesícula (\"pseudolama\"); corrigir mudando o plano e o foco.\n- **Anisotropia**: tendões e nervos parecem **hipoecogênicos** quando o feixe não está **perpendicular** às fibras, simulando tendinopatia ou rotura; corrige-se ao inclinar a sonda (manobra de calcanhar-dedo).\n\n### Princípios do Doppler\n- **Efeito Doppler**: mudança de frequência do eco refletido por alvos em movimento (hemácias). **Equação do Doppler**: Δf = 2·f0·v·cos θ / c. O desvio é proporcional à **velocidade**, à **frequência emitida** e ao **cosseno do ângulo** θ entre o feixe e o fluxo.\n- Com **θ = 90°**, cos θ = 0: **não há sinal**. Para medir velocidades, o **ângulo de insonação deve ser ≤ 60°**; acima disso pequenos erros de ângulo produzem grandes erros de velocidade. A correção de ângulo deve ser alinhada às **paredes do vaso**/direção do fluxo.\n- **Doppler contínuo**: dois cristais (um emite, outro recebe sem parar); mede velocidades muito altas, mas **sem resolução de profundidade**.\n- **Doppler pulsado (espectral)**: emite pulsos e \"escuta\" um **volume de amostra** em profundidade definida; mostra o **espectro** (velocidades × tempo), permitindo medir pico sistólico, diastólico final e índices (**IR** = (PS − DF)/PS; **IP** = (PS − DF)/média).\n- **Doppler colorido**: estima a **velocidade média** e a **direção** em muitas amostras, codificadas em cores (por convenção, vermelho = em direção ao transdutor e azul = afastando-se, mas a escala pode ser invertida: sempre ler a **barra de cores**).\n- **Doppler de amplitude (power)**: codifica a **energia** do sinal, sem direção nem velocidade; mais **sensível a fluxo lento** e menos dependente do ângulo, porém muito sensível a **movimento** (flash).\n- **Técnicas microvasculares** (como SMI e similares): filtros adaptativos que separam o movimento do tecido do fluxo lento, mostrando vasos pequenos **sem contraste** (Cannella et al., 2023).\n\n### Artefatos do Doppler\n- **Aliasing**: ocorre quando o desvio Doppler excede o **limite de Nyquist** (metade da **PRF**, frequência de repetição de pulsos); no espectral, os picos \"dão a volta\" e aparecem abaixo da linha de base; no colorido, surge mosaico com transição **direta** de vermelho claro para azul claro (sem passar pelo preto). Correções: **aumentar a escala (PRF)**, **baixar a linha de base**, reduzir a profundidade, usar **frequência menor** ou aumentar o ângulo (até 60°), ou usar Doppler contínuo.\n- **Ruído/flash**: ganho de cor alto demais, movimentos respiratórios ou cardíacos e filtro de parede baixo enchem a caixa de cor com pixels aleatórios; reduzir o ganho até o ruído desaparecer e subir o filtro de parede.\n\n@img us_doppler_ruido_cor.jpg | Doppler colorido com intenso artefato de ruído (flash): a caixa de cor está preenchida por mosaico caótico de pixels vermelhos, azuis e amarelos sobre fundo de speckle homogêneo, sem estruturas vasculares definidas (descrição da fonte). | Goleisureintl | CC BY 4.0 | Color Doppler ultrasound noise artifact abdomen.jpg\n\n- **Twinkling (cintilação)**: mosaico de cores rapidamente alternantes atrás de superfícies **ásperas e muito refletoras** (cálculos urinários, calcificações); com espectro de ruído. É **útil** para confirmar cálculos renais pequenos e depende do equipamento e dos ajustes.\n- **Ângulo próximo de 90°**: ausência de cor em segmento de vaso perpendicular ao feixe, simulando **trombose**; em vasos curvos a cor pode **inverter** a direção no mesmo vaso.\n- **Escala alta/filtro de parede alto/ganho baixo**: podem fazer desaparecer o fluxo lento (falso \"sem fluxo\" em testículo, ovário, veias). Antes de diagnosticar ausência de fluxo, otimizar escala, ganho, filtro e usar o power Doppler (Campbell et al., 2004).\n- **Pseudofluxo**: movimento de líquidos não vasculares (jatos ureterais, ascite, urina) e de tecidos; o **espectral** esclarece.\n- **Imagem em espelho no Doppler**: duplicação do espectro dos dois lados da linha de base com ângulo perto de 90° ou ganho excessivo.\n",
+ "novidades": "#### Artefatos: entender para usar\nA revisão da RadioGraphics organiza os artefatos em escala de cinza em três grupos — relacionados ao feixe e à resolução (speckle, lobos secundários), à localização (reflexão, reverberação, refração e velocidade do som) e à atenuação (sombra e reforço) — e discute como os modos modernos, como composição espacial, imagem harmônica e redução de speckle, atenuam ou acentuam cada um; o radiologista deve saber recomendar ajustes de técnica para evitar erros ou aproveitar o artefato (Baad et al., RadioGraphics 2017).\n\n#### Ultrassom microvascular (MVUS)\nTécnicas microvasculares integradas aos equipamentos recentes detectam fluxo de baixa velocidade em vasos pequenos sem contraste intravenoso, com maior capacidade de mostrar fluxo intralesional que o Doppler colorido e de amplitude convencionais; a revisão descreve aplicações hepatobiliares, geniturinárias e vasculares (Cannella et al., Radiol Med 2023).\n\n#### SMI em nódulos de tireoide\nMetanálise de 10 estudos (1.083 nódulos) mostrou sensibilidade de 0,84, especificidade de 0,86 e AUC de 0,91 do SMI para diferenciar nódulos malignos de benignos, com heterogeneidade entre os estudos; os autores o consideram complemento ao Doppler colorido (Luo e Yin, Front Oncol 2023).\n",
+ "referencias": "- Rumack — Tratado de Ultrassonografia Diagnóstica, 5ª ed., capítulo 1 (Física do ultrassom).\n- Baad M, Lu ZF, Reiser I, Paushter D. Clinical significance of US artifacts. RadioGraphics 2017;37:1408-1423. doi:10.1148/rg.2017160175\n- Campbell SC, Cullinan JA, Rubens DJ. Slow flow or no flow? Color and power Doppler US pitfalls in the abdomen and pelvis. RadioGraphics 2004;24:497-506. doi:10.1148/rg.242035130\n- Cannella R, Pilato G, Mazzola M, Bartolotta TV. New microvascular ultrasound techniques: abdominal applications. Radiol Med 2023;128:1023-1034. doi:10.1007/s11547-023-01679-6\n- Luo H, Yin L. Diagnostic value of superb microvascular imaging and color doppler for thyroid nodules: a meta-analysis. Front Oncol 2023;13:1029936. doi:10.3389/fonc.2023.1029936\n",
+ "links": [
+  {
+   "titulo": "Baad 2017 — Artefatos",
+   "url": "https://doi.org/10.1148/rg.2017160175",
+   "nota": "RadioGraphics"
+  },
+  {
+   "titulo": "Campbell 2004 — Doppler",
+   "url": "https://doi.org/10.1148/rg.242035130",
+   "nota": "Armadilhas do Doppler"
+  },
+  {
+   "titulo": "Cannella 2023 — MVUS",
+   "url": "https://doi.org/10.1007/s11547-023-01679-6",
+   "nota": "Microvascular"
+  },
+  {
+   "titulo": "Luo 2023 — SMI",
+   "url": "https://doi.org/10.3389/fonc.2023.1029936",
+   "nota": "Metanálise"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "A velocidade de propagação do som em tecido mole assumida pelos equipamentos de ultrassom para calcular a profundidade dos ecos é:",
+   "opcoes": [
+    "1.540 m/s",
+    "330 m/s",
+    "1.450 m/s",
+    "4.080 m/s"
+   ],
+   "correta": 0,
+   "explicacao": "Os equipamentos assumem 1.540 m/s (média dos tecidos moles); 330 m/s é o ar, 1.450 m/s a gordura e cerca de 4.000 m/s o osso.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "O principal determinante da quantidade de energia refletida em uma interface entre dois tecidos é:",
+   "opcoes": [
+    "A diferença de impedância acústica entre eles",
+    "A frequência do transdutor",
+    "O ganho do equipamento",
+    "A profundidade da interface"
+   ],
+   "correta": 0,
+   "explicacao": "A reflexão depende da diferença de impedância acústica (densidade × velocidade). Por isso o ar e o osso refletem quase todo o feixe e o gel é indispensável.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Sobre a relação entre frequência do transdutor, resolução e penetração, é correto afirmar:",
+   "opcoes": [
+    "Frequências mais altas melhoram a resolução axial, mas reduzem a penetração",
+    "Frequências mais altas aumentam a penetração e a resolução",
+    "A atenuação independe da frequência",
+    "Frequências mais baixas sempre melhoram a resolução lateral"
+   ],
+   "correta": 0,
+   "explicacao": "Com frequência maior, o comprimento de onda e o pulso encurtam (melhor resolução axial), mas a atenuação, proporcional à frequência (cerca de 0,5 dB/cm/MHz), limita a penetração.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "A resolução axial de um sistema de ultrassom depende principalmente:",
+   "opcoes": [
+    "Do comprimento espacial do pulso",
+    "Da largura do feixe",
+    "Da espessura da lente acústica",
+    "Da taxa de quadros"
+   ],
+   "correta": 0,
+   "explicacao": "A resolução axial (ao longo do feixe) corresponde a cerca de metade do comprimento espacial do pulso; melhora com frequência maior e pulsos curtos (camada de retaguarda).",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "A resolução lateral é melhor:",
+   "opcoes": [
+    "Na zona focal, onde o feixe é mais estreito",
+    "No campo distante, onde o feixe diverge",
+    "Imediatamente junto à superfície do transdutor",
+    "Independentemente da profundidade"
+   ],
+   "correta": 0,
+   "explicacao": "A resolução lateral depende da largura do feixe, que é mínima na zona focal; por isso o foco deve ficar no nível da estrutura de interesse.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Ecos de baixa intensidade aparecendo no interior de um cisto simples, desaparecendo ao mudar o plano de corte, decorrem mais provavelmente de:",
+   "opcoes": [
+    "Artefato de espessura do corte (volume parcial)",
+    "Reforço acústico posterior",
+    "Aliasing",
+    "Imagem em espelho"
+   ],
+   "correta": 0,
+   "explicacao": "A resolução de elevação (espessura do corte) é a pior; ecos de tecido adjacente incluídos no corte criam pseudoecos/pseudolama no interior de estruturas císticas.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Na imagem de US da vesícula biliar com legendas da fonte, as siglas SV, SA e LS indicam, respectivamente:",
+   "opcoes": [
+    "Reforço acústico posterior, sombra acústica posterior e sombra lateral de borda",
+    "Reverberação, aliasing e lobo lateral",
+    "Sombra limpa, sombra suja e cauda de cometa",
+    "Espelho, refração e velocidade de propagação"
+   ],
+   "correta": 0,
+   "explicacao": "A fonte legenda os artefatos inerentes ao método: reforço posterior (distale Schallverstärkung), sombra acústica (Schallauslöschung) e sombra lateral (lateral shadowing).",
+   "ref": "Rumack — Física do ultrassom",
+   "img": {
+    "src": "img/us_artefatos_sombra_reforco.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Sono_Artefakte1.jpg",
+    "credito": "Kalumet · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "US da vesícula com artefatos rotulados"
+   }
+  },
+  {
+   "enunciado": "O reforço acústico posterior observado atrás de um cisto decorre de:",
+   "opcoes": [
+    "Menor atenuação do feixe no líquido, com sobrecompensação pelo TGC",
+    "Maior impedância acústica do líquido",
+    "Reverberação entre as paredes do cisto",
+    "Refração nas bordas do cisto"
+   ],
+   "correta": 0,
+   "explicacao": "O líquido atenua pouco; o TGC, ajustado para o tecido, amplifica em excesso os ecos posteriores, que ficam mais brilhantes.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "As sombras lineares que partem das margens laterais de estruturas arredondadas (como cistos ou a vesícula) são causadas por:",
+   "opcoes": [
+    "Refração e divergência do feixe nas bordas curvas",
+    "Atenuação por cálculo",
+    "Lobos de grade",
+    "Aliasing"
+   ],
+   "correta": 0,
+   "explicacao": "A sombra de borda resulta da refração do feixe ao atingir obliquamente a margem curva; não indica cálculo.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Sombra acústica posterior 'suja', com ecos de reverberação em seu interior, sugere mais provavelmente:",
+   "opcoes": [
+    "Gás",
+    "Cálculo de colesterol",
+    "Osso cortical",
+    "Calcificação densa"
+   ],
+   "correta": 0,
+   "explicacao": "Cálculos e osso produzem sombra limpa (anecoica); o gás reflete quase todo o feixe e gera reverberações dentro da sombra, deixando-a 'suja'.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Para evidenciar melhor a sombra acústica de um cálculo biliar pequeno, deve-se:",
+   "opcoes": [
+    "Usar frequência maior, posicionar o foco no nível do cálculo e desligar a composição espacial",
+    "Usar frequência menor e aumentar a composição espacial",
+    "Aumentar o ganho global ao máximo",
+    "Colocar o foco muito abaixo do cálculo"
+   ],
+   "correta": 0,
+   "explicacao": "A sombra é mais evidente quando o cálculo ocupa grande parte de um feixe estreito (alta frequência e foco) e sem composição espacial, que 'preenche' a sombra.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Na imagem, os ecos lineares paralelos e repetidos rotulados Rv, atribuídos pela fonte a acoplamento insuficiente da sonda, correspondem a:",
+   "opcoes": [
+    "Reverberação",
+    "Imagem em espelho",
+    "Anisotropia",
+    "Sombra de borda"
+   ],
+   "correta": 0,
+   "explicacao": "Reverberações são ecos múltiplos, equidistantes, gerados por reflexões repetidas entre interfaces paralelas muito refletoras (aqui, entre o transdutor e uma interface com ar).",
+   "ref": "Rumack — Física do ultrassom",
+   "img": {
+    "src": "img/us_reverberacao.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Sono_Artefakte_4.jpg",
+    "credito": "Kalumet · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "US com ecos lineares repetidos"
+   }
+  },
+  {
+   "enunciado": "As linhas A observadas no US pulmonar normal representam:",
+   "opcoes": [
+    "Reverberações da pleura, equidistantes e paralelas",
+    "Espessamento dos septos interlobulares",
+    "Aliasing do fluxo pulmonar",
+    "Lobos laterais"
+   ],
+   "correta": 0,
+   "explicacao": "A interface pleura-ar reflete quase todo o som; ecos repetidos entre a pleura e o transdutor geram linhas horizontais equidistantes, as linhas A.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "O artefato em cauda de cometa na parede da vesícula biliar é característico de:",
+   "opcoes": [
+    "Adenomiomatose (cristais de colesterol nos seios de Rokitansky-Aschoff)",
+    "Colecistite gangrenosa",
+    "Pólipo adenomatoso",
+    "Carcinoma da vesícula"
+   ],
+   "correta": 0,
+   "explicacao": "A cauda de cometa é uma reverberação de pequenos refletores muito próximos; na vesícula, indica cristais de colesterol nos seios de Rokitansky-Aschoff da adenomiomatose.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "O artefato de ring-down difere da cauda de cometa por:",
+   "opcoes": [
+    "Associar-se a gás (bolhas em ressonância) e formar faixa contínua longa",
+    "Ocorrer apenas atrás de metal",
+    "Ser causado por aliasing",
+    "Aparecer somente no Doppler"
+   ],
+   "correta": 0,
+   "explicacao": "O ring-down resulta da vibração ressonante de bolhas de gás, produzindo faixa ecogênica contínua; indica ar (pneumobilia, gás intestinal).",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Na imagem, uma lesão hepática hiperecogênica aparece também acima do diafragma. O artefato e seu mecanismo são:",
+   "opcoes": [
+    "Imagem em espelho, por reflexão no diafragma/interface pulmão-ar",
+    "Refração pelo músculo reto",
+    "Lobo lateral",
+    "Erro de velocidade de propagação"
+   ],
+   "correta": 0,
+   "explicacao": "O diafragma com o pulmão aerado atua como refletor forte; o som refletido volta pelo mesmo caminho e o equipamento posiciona a cópia além do refletor.",
+   "ref": "Rumack — Física do ultrassom",
+   "img": {
+    "src": "img/abd_hemangioma_us_espelho.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Leberhaemangiom_mit_Spiegelartefakt_56M_-_US_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "US com lesão hepática e cópia acima do diafragma"
+   }
+  },
+  {
+   "enunciado": "Um lipoma hepático causa aparente descontinuidade ('degrau') do contorno diafragmático posterior a ele porque:",
+   "opcoes": [
+    "A velocidade do som na gordura é menor que 1.540 m/s, atrasando os ecos",
+    "A gordura reflete todo o feixe",
+    "Ocorre aliasing",
+    "O feixe sofre reverberação no lipoma"
+   ],
+   "correta": 0,
+   "explicacao": "Na gordura o som é mais lento; os ecos atrasados são posicionados mais profundamente, deslocando o diafragma atrás da lesão (artefato de velocidade de propagação).",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "A duplicação aparente de um saco gestacional ou da aorta em cortes transversais da linha média é atribuída a:",
+   "opcoes": [
+    "Refração pelo músculo reto abdominal e gordura adjacente",
+    "Reverberação",
+    "Lobos de grade",
+    "Aliasing"
+   ],
+   "correta": 0,
+   "explicacao": "A refração na interface músculo-gordura da linha média desvia o feixe e cria imagens duplicadas lado a lado.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Pseudossedimento na bexiga ou na vesícula, causado por energia emitida fora do eixo principal do feixe, é o artefato de:",
+   "opcoes": [
+    "Lobo lateral/lobo de grade",
+    "Reforço posterior",
+    "Twinkling",
+    "Anisotropia"
+   ],
+   "correta": 0,
+   "explicacao": "Lobos laterais e de grade captam ecos de refletores fortes fora do eixo e os posicionam no eixo do feixe, simulando debris em estruturas anecoicas; a harmônica reduz o artefato.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Um tendão aparece hipoecogênico em um segmento e normal após inclinação do transdutor. O fenômeno é:",
+   "opcoes": [
+    "Anisotropia",
+    "Reforço acústico",
+    "Reverberação",
+    "Volume parcial"
+   ],
+   "correta": 0,
+   "explicacao": "Tendões e nervos refletem de forma especular; fora da perpendicularidade, ficam hipoecogênicos (anisotropia), simulando tendinopatia ou rotura.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Sobre a imagem harmônica tecidual, assinale a correta:",
+   "opcoes": [
+    "Usa o segundo harmônico gerado pela propagação não linear, reduzindo reverberação e lobos laterais",
+    "Aumenta a penetração em relação à fundamental",
+    "Depende obrigatoriamente de contraste por microbolhas",
+    "Aumenta o ruído de campo próximo"
+   ],
+   "correta": 0,
+   "explicacao": "A harmônica tecidual forma a imagem com o 2º harmônico gerado no tecido: feixe mais estreito, menos lobos laterais, reverberação e ruído próximo, com algum custo em penetração.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Uma desvantagem da composição espacial (compound imaging) é:",
+   "opcoes": [
+    "Reduzir sombras e reforços acústicos úteis ao diagnóstico",
+    "Aumentar o speckle",
+    "Piorar a definição das margens",
+    "Aumentar a taxa de quadros"
+   ],
+   "correta": 0,
+   "explicacao": "A composição combina quadros em ângulos diferentes, diminuindo speckle e melhorando margens, mas 'preenche' sombras e reforços e reduz a taxa de quadros.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Segundo o princípio ALARA, para clarear uma imagem escura deve-se preferencialmente:",
+   "opcoes": [
+    "Aumentar o ganho de recepção antes de aumentar a potência acústica",
+    "Aumentar a potência acústica primeiro",
+    "Reduzir a frequência ao mínimo",
+    "Aumentar o tempo de exame"
+   ],
+   "correta": 0,
+   "explicacao": "O ganho amplifica os ecos recebidos sem aumentar a exposição do paciente; a potência aumenta a energia transmitida.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Em um transdutor, a camada de acoplamento (matching layer) tem a função de:",
+   "opcoes": [
+    "Reduzir a diferença de impedância entre o cristal e a pele, com espessura de 1/4 de comprimento de onda",
+    "Amortecer a vibração do cristal",
+    "Focalizar o feixe no plano de elevação",
+    "Gerar o efeito piezoelétrico"
+   ],
+   "correta": 0,
+   "explicacao": "A matching layer melhora a transmissão do som entre o cristal (alta impedância) e a pele; o amortecimento é função da camada de retaguarda e o foco de elevação, da lente.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Na imagem, os três transdutores mostrados são, da esquerda para a direita:",
+   "opcoes": [
+    "Linear, convexo e setorial de fase",
+    "Convexo, linear e endocavitário",
+    "Setorial de fase, linear e convexo",
+    "Linear, setorial de fase e matricial"
+   ],
+   "correta": 0,
+   "explicacao": "Linear: face reta e imagem retangular; convexo: face curva e imagem setorial de base larga; setorial de fase: face pequena e feixe direcionado eletronicamente.",
+   "ref": "Rumack — Física do ultrassom",
+   "img": {
+    "src": "img/esq_transdutores.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:UltraSonicLinearArrayTransducer.png",
+    "credito": "Kalumet and Dirk Hünniger · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "Três transdutores de ultrassom"
+   }
+  },
+  {
+   "enunciado": "O transdutor setorial de fase (phased array) é especialmente útil em:",
+   "opcoes": [
+    "Janelas acústicas pequenas, como intercostal e transcraniana",
+    "Avaliação de tendões superficiais",
+    "Exame de tireoide",
+    "Mamas"
+   ],
+   "correta": 0,
+   "explicacao": "Sua face pequena com direcionamento eletrônico do feixe permite examinar através de espaços intercostais e janelas ósseas.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Na equação Doppler, o desvio de frequência é diretamente proporcional:",
+   "opcoes": [
+    "À frequência emitida, à velocidade do fluxo e ao cosseno do ângulo de insonação",
+    "Ao seno do ângulo de insonação",
+    "À profundidade do vaso",
+    "À impedância acústica do sangue"
+   ],
+   "correta": 0,
+   "explicacao": "Δf = 2·f0·v·cos θ / c: com θ = 90°, cos θ = 0 e não há desvio.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Para medir velocidades com o Doppler espectral de forma confiável, o ângulo de insonação deve ser:",
+   "opcoes": [
+    "Igual ou menor que 60°",
+    "Exatamente 90°",
+    "Maior que 70°",
+    "Irrelevante, pois o equipamento corrige automaticamente"
+   ],
+   "correta": 0,
+   "explicacao": "Acima de 60° o cosseno varia muito; pequenos erros de ângulo geram grandes erros de velocidade.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Um segmento de vaso sem sinal colorido, em trecho perpendicular ao feixe, com fluxo normal nas porções adjacentes, sugere:",
+   "opcoes": [
+    "Artefato de ângulo de 90°",
+    "Trombose segmentar",
+    "Aliasing",
+    "Estenose crítica"
+   ],
+   "correta": 0,
+   "explicacao": "A 90° o cosseno é zero e não há desvio Doppler; mudar o ângulo da sonda ou o direcionamento da caixa de cor resolve.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "O aliasing ocorre quando:",
+   "opcoes": [
+    "O desvio Doppler excede o limite de Nyquist (metade da PRF)",
+    "A velocidade do fluxo é muito baixa",
+    "O ângulo de insonação é 0°",
+    "O ganho de cor está muito baixo"
+   ],
+   "correta": 0,
+   "explicacao": "O Doppler pulsado amostra o sinal na PRF; desvios acima de PRF/2 são mal representados e 'dão a volta' na escala.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "São medidas para corrigir o aliasing, EXCETO:",
+   "opcoes": [
+    "Aumentar a frequência do transdutor",
+    "Aumentar a escala de velocidade (PRF)",
+    "Baixar a linha de base",
+    "Reduzir a profundidade da amostra"
+   ],
+   "correta": 0,
+   "explicacao": "Aumentar a frequência emitida aumenta o desvio Doppler e piora o aliasing; deve-se usar frequência menor.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "No Doppler colorido, o aliasing se distingue de inversão verdadeira de fluxo porque:",
+   "opcoes": [
+    "A transição ocorre diretamente entre tons claros de vermelho e azul, sem passar pelo preto",
+    "Há uma faixa preta entre as cores",
+    "Só ocorre no power Doppler",
+    "As cores são sempre amarelas"
+   ],
+   "correta": 0,
+   "explicacao": "No aliasing, velocidades altas de um extremo da escala passam ao outro extremo (cores claras); na inversão real, a velocidade passa por zero (faixa escura).",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Na imagem de Doppler colorido do abdome, a caixa de cor preenchida por mosaico caótico de pixels, sem estruturas vasculares definidas, corresponde a artefato de ruído/flash. A primeira medida para reduzi-lo é:",
+   "opcoes": [
+    "Diminuir o ganho de cor",
+    "Aumentar o ganho de cor",
+    "Reduzir a escala de velocidade",
+    "Desligar o modo B"
+   ],
+   "correta": 0,
+   "explicacao": "Ganho de cor excessivo, filtro de parede baixo e movimento geram ruído; reduzir o ganho até o ruído desaparecer e aumentar o filtro de parede.",
+   "ref": "Rumack — Física do ultrassom",
+   "img": {
+    "src": "img/us_doppler_ruido_cor.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Color_Doppler_ultrasound_noise_artifact_abdomen.jpg",
+    "credito": "Goleisureintl · Wikimedia Commons",
+    "licenca": "CC BY 4.0",
+    "alt": "Doppler colorido com mosaico de cores"
+   }
+  },
+  {
+   "enunciado": "O Doppler de amplitude (power Doppler), comparado ao colorido convencional:",
+   "opcoes": [
+    "É mais sensível a fluxo lento e menos dependente do ângulo, mas não informa direção",
+    "Informa a velocidade média com precisão",
+    "É menos sensível ao movimento",
+    "Mede o índice de resistividade"
+   ],
+   "correta": 0,
+   "explicacao": "O power Doppler codifica a energia do sinal: alta sensibilidade a fluxo lento, pouca dependência do ângulo, sem direção ou velocidade e muito sensível a flash.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "O artefato de cintilação (twinkling) é útil na prática para:",
+   "opcoes": [
+    "Confirmar cálculos urinários pequenos",
+    "Diagnosticar trombose venosa",
+    "Medir velocidades de pico",
+    "Avaliar a perfusão testicular"
+   ],
+   "correta": 0,
+   "explicacao": "O twinkling aparece atrás de superfícies ásperas e muito refletoras, como cálculos, ajudando a identificá-los mesmo sem sombra evidente.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "Antes de concluir ausência de fluxo em um testículo ao Doppler colorido, deve-se:",
+   "opcoes": [
+    "Reduzir a escala de velocidade e o filtro de parede, aumentar o ganho e usar power Doppler",
+    "Aumentar a escala de velocidade",
+    "Aumentar o filtro de parede",
+    "Usar o transdutor convexo de baixa frequência"
+   ],
+   "correta": 0,
+   "explicacao": "Escala e filtro altos e ganho baixo eliminam fluxos lentos; otimizar os parâmetros e comparar com o lado contralateral evita falsos diagnósticos.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "O Doppler contínuo, comparado ao pulsado:",
+   "opcoes": [
+    "Mede velocidades muito altas sem aliasing, mas não tem resolução de profundidade",
+    "Tem excelente resolução de profundidade",
+    "Usa um único cristal que emite e recebe alternadamente",
+    "É a base do Doppler colorido"
+   ],
+   "correta": 0,
+   "explicacao": "No contínuo, um cristal emite e outro recebe sem parar; não há limite de Nyquist, mas não se sabe de que profundidade vem o sinal.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "O índice de resistividade (IR) é calculado como:",
+   "opcoes": [
+    "(Velocidade sistólica de pico − diastólica final) / sistólica de pico",
+    "Sistólica de pico / diastólica final",
+    "(Sistólica − diastólica) / velocidade média",
+    "Diastólica final / sistólica de pico"
+   ],
+   "correta": 0,
+   "explicacao": "IR = (PS − DF)/PS; o índice de pulsatilidade usa a velocidade média no denominador.",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "As técnicas de ultrassom microvascular (como SMI) diferem do Doppler convencional por:",
+   "opcoes": [
+    "Separar o movimento tecidual do fluxo lento com filtros adaptativos, mostrando vasos pequenos sem contraste",
+    "Exigirem contraste por microbolhas",
+    "Medirem a rigidez tecidual",
+    "Usarem apenas o Doppler contínuo"
+   ],
+   "correta": 0,
+   "explicacao": "O MVUS detecta fluxo de baixa velocidade em vasos pequenos sem contraste intravenoso, com maior sensibilidade que o colorido e o power Doppler convencionais (Cannella et al., 2023).",
+   "ref": "Rumack — Física do ultrassom"
+  },
+  {
+   "enunciado": "A atenuação do ultrassom em tecido mole é de aproximadamente:",
+   "opcoes": [
+    "0,5 dB/cm/MHz, sendo a absorção o principal componente",
+    "5 dB/cm, independentemente da frequência",
+    "Desprezível em relação à reflexão",
+    "Maior no líquido que no tecido"
+   ],
+   "correta": 0,
+   "explicacao": "A atenuação (absorção, reflexão e espalhamento) é cerca de 0,5 dB/cm/MHz no tecido mole e muito baixa em líquidos.",
+   "ref": "Rumack — Física do ultrassom"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Velocidade no tecido mole",
+   "resposta": "1.540 m/s"
+  },
+  {
+   "enunciado": "1 cm de profundidade",
+   "resposta": "13 µs ida e volta"
+  },
+  {
+   "enunciado": "Atenuação",
+   "resposta": "≈ 0,5 dB/cm/MHz"
+  },
+  {
+   "enunciado": "Impedância",
+   "resposta": "Densidade × velocidade"
+  },
+  {
+   "enunciado": "Resolução axial",
+   "resposta": "Comprimento do pulso"
+  },
+  {
+   "enunciado": "Resolução lateral",
+   "resposta": "Largura do feixe (foco)"
+  },
+  {
+   "enunciado": "Pior resolução",
+   "resposta": "Elevação (espessura do corte)"
+  },
+  {
+   "enunciado": "Matching layer",
+   "resposta": "¼ de λ"
+  },
+  {
+   "enunciado": "Harmônica",
+   "resposta": "Menos reverberação e lobos"
+  },
+  {
+   "enunciado": "Compound",
+   "resposta": "Apaga sombra e reforço"
+  },
+  {
+   "enunciado": "Reforço posterior",
+   "resposta": "Baixa atenuação + TGC"
+  },
+  {
+   "enunciado": "Sombra suja",
+   "resposta": "Gás"
+  },
+  {
+   "enunciado": "Cauda de cometa",
+   "resposta": "Adenomiomatose"
+  },
+  {
+   "enunciado": "Espelho",
+   "resposta": "Diafragma"
+  },
+  {
+   "enunciado": "Lipoma e degrau",
+   "resposta": "Velocidade menor"
+  },
+  {
+   "enunciado": "Anisotropia",
+   "resposta": "Tendão fora de 90°"
+  },
+  {
+   "enunciado": "Ângulo Doppler",
+   "resposta": "≤ 60°"
+  },
+  {
+   "enunciado": "Aliasing",
+   "resposta": "Desvio > PRF/2"
+  },
+  {
+   "enunciado": "Power Doppler",
+   "resposta": "Sensível, sem direção"
+  },
+  {
+   "enunciado": "Twinkling",
+   "resposta": "Cálculos"
+  }
+ ]
+}
