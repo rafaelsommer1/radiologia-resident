@@ -1,0 +1,592 @@
+{
+ "visao": "#### Visão geral\nA **RM do tórax** deixou de ser um exame de exceção. A TC continua sendo o método principal para o pulmão, mas a RM tem **contraste de partes moles** superior, não usa radiação ionizante e caracteriza tecidos (líquido, gordura microscópica, sangue, fibrose, celularidade). Por isso é a ferramenta de **resolução de problemas** para massas mediastinais indeterminadas na TC, lesões tímicas, tumores do sulco superior, invasão da parede torácica e do mediastino, doença vascular e pacientes que não podem receber contraste iodado ou radiação (crianças, gestantes, exames seriados). Técnicas novas, como **eco ultracurto (UTE)** e **eco zero (ZTE)**, estão ampliando o uso da RM no próprio parênquima pulmonar.\n\n#### Por que o tórax é difícil para a RM\n- **Baixa densidade de prótons** no pulmão: o parênquima normal quase não tem sinal.\n- **Suscetibilidade magnética**: as inúmeras interfaces ar-tecido fazem o sinal do pulmão decair muito rápido (T2* curto), o que piora nas sequências gradiente-eco e em campos mais altos.\n- **Movimento respiratório e cardíaco**: borram a imagem; exigem **apneia**, **sincronização com o ECG** (gating), sincronização respiratória (navegador ou cinta) ou sequências muito rápidas e técnicas radiais menos sensíveis ao movimento.\n- **Tempo de exame** maior que o da TC e necessidade de colaboração do paciente.\n\n@img rm_localizador_coronal_torax.jpg | Localizador coronal de RM cardíaca (descrição da fonte): imagem de planejamento rápida, em que o coração, os grandes vasos, o fígado e os pulmões (escuros, pela baixa densidade de prótons) já aparecem. | Doregan | CC BY-SA 4.0 | Coronal localiser.jpg\n\n#### Sequências e o que cada uma mostra\n- **Localizadores** (rápidos, nos três planos): planejamento.\n- **T1 spin-eco ou turbo spin-eco** (\"sangue escuro\", com pulsos de pré-saturação): anatomia, gordura (brilhante), sangue subagudo (meta-hemoglobina, brilhante), conteúdo proteináceo.\n- **T2 com saturação de gordura ou STIR**: **líquido** brilhante (cistos, edema), tumores celulares com sinal intermediário; o STIR é robusto em campos heterogêneos.\n- **Single-shot turbo spin-eco (HASTE/SSFSE)**: T2 rápido, em apneia curta ou respiração livre, útil em pacientes pouco colaborativos e para o pulmão.\n- **SSFP (balanced steady-state free precession)**: \"**sangue brilhante**\", rápido; base da **cine-RM**, que mostra o movimento do coração, das valvas e a mobilidade de um tumor em relação à parede ou ao pericárdio.\n- **Gradiente-eco em fase e fora de fase (desvio químico, Dixon)**: identifica **gordura microscópica** pela queda de sinal fora de fase; principal uso: separar **timo normal e hiperplasia** de tumor tímico.\n- **Difusão (DWI) e mapa de ADC**: celularidade; restrição em tumores muito celulares (linfoma, carcinoma), ADC alto em cistos.\n- **T1 3D gradiente-eco com saturação de gordura, antes e depois do gadolínio** (VIBE/LAVA/THRIVE), em apneia ou em respiração livre com amostragem radial (\"stack-of-stars\"): realce, necrose, septos, **subtração** para confirmar ausência de realce em cistos.\n- **Perfusão dinâmica** (curvas de realce ao longo do tempo) e **angio-RM** com contraste (3D, MIP) ou sem contraste (SSFP, time-of-flight, contraste de fase).\n- **UTE e ZTE**: tempos de eco de micro ou nanossegundos captam o sinal do parênquima antes que ele desapareça; mostram nódulos, bronquiectasias e doença intersticial com aspecto parecido ao da TC.\n\n@img rm_torax_axial_coracao.jpg | Corte de RM do coração (descrição da fonte: \"MRI slice of my heart\"), feito no Charité, Berlim; note o pulmão quase sem sinal em comparação com as partes moles e o sangue. | Bionerd | CC BY-SA 3.0 | Cardiac mri slice bionerd.jpg\n\n#### Indicações principais\n- **Massas mediastinais indeterminadas na TC**: a RM separa **cisto de lesão sólida** (cisto com densidade acima de 20 UH na TC, por proteína ou hemorragia, é claramente líquido na RM: T2 muito brilhante, sem realce na subtração), detecta **gordura microscópica, hemorragia e conteúdo fibroso** e evita biópsias e cirurgias desnecessárias.\n- **Timo**: hiperplasia e timo normal perdem sinal fora de fase; **timoma, carcinoma tímico e linfoma não perdem**. Cisto tímico unilocular é líquido puro; cisto multilocular, septos espessos ou componente sólido com realce sugerem tumor.\n- **Tumor do sulco superior (Pancoast)**: a RM é o exame de escolha para avaliar o **plexo braquial**, os **vasos subclávios**, os **forames neurais**, os **corpos vertebrais** e o canal medular, porque define a ressecabilidade.\n- **Invasão da parede torácica, do diafragma, do pericárdio e do mediastino**: sinal anormal da gordura extrapleural ou do músculo, perda do plano de gordura e **imobilidade do tumor na cine** (falta de deslizamento) sugerem invasão.\n- **Tumores neurogênicos paravertebrais**: extensão pelo forame para o canal (**tumor em halter**), essencial antes da cirurgia.\n- **Vascular**: aorta (aneurisma, dissecção, coarctação, arcos anômalos, seguimento sem radiação), artérias pulmonares, **obstrução da veia cava superior** e trombose venosa, malformações e sequestro (artéria sistêmica).\n- **Pleura**: diferenciar espessamento benigno de maligno (sinal em T2, realce, invasão da parede) e estadiar mesotelioma.\n- **Crianças, gestantes e doenças que exigem exames seriados**: como na fibrose cística, em que a ausência de radiação favorece a RM.\n- **Contraindicação ao contraste iodado** (alergia grave, insuficiência renal): a RM separa vasos de linfonodos e massas no hilo e no mediastino.\n- **Coração e pericárdio**: função, viabilidade, miocardiopatias, massas cardíacas e pericardite constritiva (assuntos dos capítulos de cardiologia).\n\n@img angiorm_arteria_lusoria.jpg | Angio-RM, projeção de intensidade máxima (MIP), anotada: artéria subclávia aberrante (artéria lusória), segundo a fonte. | Hellerhoff, Mikael Häggström e Anatomography | CC BY-SA 3.0 | Arteria lusoria MRA MIP-03 - Annotated.jpg\n\n#### Caracterização tecidual: sinais que resolvem o diagnóstico\n- **Líquido simples** (cisto broncogênico, pericárdico, tímico, de duplicação esofágica): T1 baixo, **T2 muito alto**, **sem realce**, ADC alto. Cisto broncogênico com proteína pode ser **brilhante em T1**, mas continua sem realce.\n- **Gordura macroscópica** (lipoma, lipomatose, teratoma, timolipoma, hérnia de Morgagni com omento): brilhante em T1 e T2, apagada com saturação de gordura.\n- **Gordura microscópica** (timo normal, hiperplasia tímica): queda de sinal **fora de fase**.\n- **Sangue**: o sinal varia com a idade do hematoma; meta-hemoglobina brilhante em T1; hemossiderina escura.\n- **Fibrose** (mediastinite fibrosante, lesão tratada): baixo sinal em T1 e **T2**, com pouco realce; massa tratada que fica escura em T2 sugere tecido fibroso residual em vez de tumor ativo.\n- **Tumor celular** (linfoma, carcinoma, tumor de células germinativas): sinal intermediário em T2, realce, **difusão restrita**.\n- **Vasos**: fluxo rápido escuro nas sequências de sangue escuro e brilhante no SSFP e na angio-RM; separa aneurisma ou variante vascular de massa sem contraste iodado.\n\n@img rm_torax_sagital_coracao.jpg | Corte sagital de RM do coração (descrição da fonte). | Bionerd | CC BY 3.0 | Cardiac mri slice sagittal bionerd.jpg\n\n#### Segurança e preparo\n- Triagem de **dispositivos**: marca-passos e cardiodesfibriladores (muitos atuais são condicionais à RM, seguindo protocolo), clipes, neuroestimuladores, corpos estranhos metálicos e implantes cocleares.\n- **Gadolínio**: a fibrose sistêmica nefrogênica ocorreu com agentes lineares em insuficiência renal grave; os agentes macrocíclicos (grupo II) têm risco muito baixo. Na **gestação**, a RM sem contraste é preferida; o gadolínio só quando o benefício é claro.\n- **Claustrofobia** e incapacidade de apneia limitam o exame; sequências em respiração livre e radiais ajudam.\n- O exame deve ser **dirigido à pergunta clínica**: protocolos curtos, com as sequências que respondem à dúvida da TC, aumentam a adesão e o rendimento.\n\n@img rm_cine_4_camaras.jpg | Quadro de uma sequência cine de RM cardíaca em quatro câmaras (descrição da fonte: \"4 chamber cine CMR\"); na sequência SSFP, o sangue aparece brilhante. | Doregan | CC BY-SA 4.0 | 4-CH cine normal.gif\n\n#### PET-RM\n- Combina o metabolismo do FDG com a caracterização tecidual da RM e menos radiação que a PET-CT; no câncer de pulmão, tem desempenho global de estadiamento semelhante ao da PET-CT, com mais confiança para invasão da **pleura, parede e mediastino**, mas **perde nódulos pulmonares pequenos e subsólidos**, que exigem TC de cortes finos.\n\n#### Protocolos dirigidos pela pergunta\n- **Massa mediastinal indeterminada**: T1 e T2 (com e sem saturação de gordura), gradiente-eco em fase e fora de fase, difusão com mapa de ADC e T1 3D antes e depois do gadolínio, com **subtração**; a cine pode mostrar a relação da massa com o pericárdio e os grandes vasos.\n- **Timo**: o essencial é o **desvio químico**, com medida do índice de queda de sinal ou da razão de desvio químico em relação ao músculo; T2 e contraste avaliam cistos e componente sólido.\n- **Sulco superior e parede torácica**: imagens sagitais e coronais T1 e T2 com saturação de gordura cobrindo o plexo braquial, os forames e a coluna, seguidas de T1 com contraste; cine em respiração livre para avaliar o deslizamento.\n- **Vascular**: sangue escuro (T1/T2 turbo spin-eco com pré-saturação), cine SSFP e angio-RM 3D com contraste; contraste de fase quantifica fluxo e gradientes.\n- **Pulmão**: T2 single-shot e STIR para consolidação e nódulos maiores, T1 3D gradiente-eco e, quando disponível, **UTE/ZTE** para nódulos, bronquiectasias e doença intersticial.\n\n#### Artefatos que o radiologista deve reconhecer\n- **Movimento** respiratório e cardíaco: borramento e imagens \"fantasma\" repetidas na direção de codificação de fase; corrigir com apneia, gating ou sequências radiais.\n- **Fluxo**: sinal heterogêneo dentro dos vasos e artefatos pulsáteis que podem simular trombo ou lesão; confirmar em outra sequência ou em outro plano.\n- **Suscetibilidade**: perda de sinal e distorção junto a clipes, fios de esternotomia, próteses valvares e stents; maior no gradiente-eco e na difusão.\n- **Desvio químico**: linhas escuras ou brilhantes nas interfaces água-gordura e o contorno escuro (\"tinta nanquim\") nas imagens fora de fase, que não deve ser confundido com lesão.\n- **Saturação de gordura heterogênea**: comum na base do pescoço e nas axilas; o STIR ou o Dixon resolvem.\n- **Dobra (aliasing)**: estruturas fora do campo de visão projetadas do lado oposto; aumentar o campo ou usar sobreamostragem.\n\n#### Pérolas para a prova e para o laudo\n- Pulmão escuro na RM: **baixa densidade de prótons** e **suscetibilidade** (T2* curto); UTE/ZTE contornam o problema.\n- Cisto \"denso\" na TC (acima de 20 UH) que é **brilhante em T2 e não realça** é cisto, e não tumor.\n- **Queda de sinal fora de fase** no timo = gordura microscópica = timo normal ou hiperplasia.\n- **Pancoast**: RM para plexo braquial, vasos subclávios, forames e coluna.\n- **Cine-RM**: a falta de deslizamento do tumor sobre a parede ou o pericárdio sugere invasão.\n- Lesão escura em **T2** após tratamento sugere **fibrose**.\n- Sem contraste iodado, a RM separa vaso de linfonodo no hilo e no mediastino.\n\n@img esq_rm_cardiaca_nih.jpg | Figura do NIH (descrição da fonte): A, posição do coração e ângulo dos cortes; B, angio-RM, às vezes usada no lugar da angiografia convencional; C, imagens de RM de um ventrículo esquerdo normal e de um ventrículo esquerdo lesado. | National Heart, Lung, and Blood Institute (NIH) | Domínio público | Cardiac Mri.jpg\n",
+ "novidades": "#### Fleischner: RM pulmonar na prática\n- A posição da Sociedade Fleischner destaca que a RM pulmonar oferece imagens estruturais e funcionais sem radiação, ideal para **crianças, gestantes e seguimento seriado**; técnicas de **eco ultracurto e eco zero**, com aquisição paralela e aceleração, tornam a RM prática para doenças do parênquima e dos vasos pulmonares. As recomendações foram divididas em três categorias: sugerida para uso clínico atual, promissora mas dependente de validação ou aprovação, e restrita à pesquisa (Hatabu et al., 2020).\n\n#### RM na doença intersticial\n- Metanálise de 2026 (25 estudos, 959 participantes) mostrou sensibilidade de **0,91** e especificidade de **0,86** da RM pulmonar para detectar doença intersticial, tendo a TC como referência; nos protocolos UTE/ZTE de cortes finos, sensibilidade de 0,93 e especificidade de 0,92 (Paulo et al., 2026).\n\n#### Massas mediastinais e timo\n- A RM discrimina cisto de conteúdo sólido e detecta gordura microscópica, hemorragia e conteúdo fibroso, muitas vezes evitando intervenção diagnóstica desnecessária e indicando o melhor local de biópsia (Ackman, 2015).\n- Para massas císticas indeterminadas na TC, a RM traz mais precisão diagnóstica; a revisão enfatiza as sequências-chave para esses casos (Madan et al., 2018).\n- Critérios quantitativos ajudam a separar cisto de massa sólida no mediastino anterior: razão de realce relativo abaixo de 26,1%, ADC normalizado acima de 0,63 e T2 normalizado acima de 0,39; o realce relativo foi o melhor critério (Hwang et al., 2019).\n- Os Critérios de Adequação do ACR comparam radiografia, TC, PET-CT, ultrassonografia e RM na caracterização e vigilância das massas mediastinais; a escolha certa evita biópsia e cirurgia desnecessárias e permite vigiar lesões provavelmente benignas (Ackman et al., 2021).\n- Com o aumento dos achados incidentais de nódulos tímicos na TC (inclusive no rastreamento do câncer de pulmão), a RM aumenta a especificidade e deve reduzir **timectomias desnecessárias** (Lorca et al., 2026).\n\n#### PET-CT x PET-RM no câncer de pulmão\n- A PET-RM tem desempenho de estadiamento comparável ao da PET-CT e mais confiança para invasão pleural, da parede e mediastinal, mas a PET-CT continua melhor para nódulos subcentimétricos e subsólidos; a PET-CT segue como padrão, e a PET-RM fica para casos selecionados (Tomalieh et al., 2025).\n",
+ "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — RM do tórax.\n- Hatabu H, Ohno Y, Gefter WB, et al. Expanding applications of pulmonary MRI in the clinical evaluation of lung disorders: Fleischner Society position paper. Radiology. 2020;297(2):286-301. doi:10.1148/radiol.2020201138\n- Paulo TG, da Fonseca JM, Corrêa LF, et al. Pulmonary MRI in interstitial lung disease: a systematic review and meta-analysis. J Magn Reson Imaging. 2026;64(5):1424-1441. doi:10.1002/jmri.70397\n- Ackman JB. MR imaging of mediastinal masses. Magn Reson Imaging Clin N Am. 2015;23(2):141-164. doi:10.1016/j.mric.2015.01.002\n- Madan R, Ratanaprasatporn L, Ratanaprasatporn L, Carter BW, Ackman JB. Cystic mediastinal masses and the role of MRI. Clin Imaging. 2018;50:68-77. doi:10.1016/j.clinimag.2017.12.011\n- Hwang EJ, Paek M, Yoon SH, et al. Quantitative thoracic magnetic resonance criteria for the differentiation of cysts from solid masses in the anterior mediastinum. Korean J Radiol. 2019;20(5):854-861. doi:10.3348/kjr.2018.0699\n- Expert Panel on Thoracic Imaging; Ackman JB, Chung JH, Walker CM, et al. ACR Appropriateness Criteria imaging of mediastinal masses. J Am Coll Radiol. 2021;18(5S):S37-S51. doi:10.1016/j.jacr.2021.01.007\n- Lorca MCN, Lanuti M, Ackman JB. Why magnetic resonance imaging is invaluable for the evaluation of thymic masses. Semin Thorac Cardiovasc Surg. 2026;38(4):268-277. doi:10.1053/j.semtcvs.2025.11.002\n- Tomalieh BT, Torres Luna JD, Murugesan K, et al. PET/CT vs PET/MRI in lung cancer: a narrative review. Cureus. 2025;17(9):e93427. doi:10.7759/cureus.93427\n- Priola AM, Priola SM, Gned D, et al. Comparison of CT and chemical-shift MRI for differentiating thymoma from non-thymomatous conditions in myasthenia gravis. Clin Radiol. 2016;71(3):e157-169. doi:10.1016/j.crad.2015.12.009\n- Weinreb JC, Naidich DP. Thoracic magnetic resonance imaging. Clin Chest Med. 1991;12(1):33-54.\n",
+ "questoes": [
+  {
+   "enunciado": "Principais motivos do baixo sinal do parênquima pulmonar na RM:",
+   "opcoes": [
+    "Baixa densidade de prótons e suscetibilidade magnética (T2* curto)",
+    "Excesso de gordura",
+    "Alto teor de cálcio",
+    "Fluxo sanguíneo lento"
+   ],
+   "correta": 0,
+   "explicacao": "Interfaces ar-tecido.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Técnicas de RM que captam o sinal do parênquima pulmonar antes de ele desaparecer:",
+   "opcoes": [
+    "Eco ultracurto (UTE) e eco zero (ZTE)",
+    "Time-of-flight",
+    "FLAIR",
+    "Espectroscopia"
+   ],
+   "correta": 0,
+   "explicacao": "Tempos de eco muito curtos.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Imagem: localizador coronal de RM. Por que os pulmões aparecem escuros?",
+   "opcoes": [
+    "Pouca densidade de prótons e decaimento rápido do sinal",
+    "Saturação de gordura",
+    "Gadolínio",
+    "Artefato de dobra"
+   ],
+   "correta": 0,
+   "explicacao": "Parênquima quase sem sinal.",
+   "ref": "Webb & Higgins — RM do tórax",
+   "img": {
+    "src": "img/rm_localizador_coronal_torax.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Coronal_localiser.jpg",
+    "credito": "Doregan · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Localizador coronal"
+   }
+  },
+  {
+   "enunciado": "Recursos para reduzir o artefato cardíaco e respiratório na RM do tórax, EXCETO:",
+   "opcoes": [
+    "Aumentar o tempo de aquisição sem sincronização",
+    "Apneia",
+    "Sincronização com o ECG",
+    "Sequências radiais em respiração livre"
+   ],
+   "correta": 0,
+   "explicacao": "Gating, navegador, apneia, sequências rápidas.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Sequência de RM que mostra o sangue brilhante e é a base da cine:",
+   "opcoes": [
+    "SSFP (balanced steady-state free precession)",
+    "T1 spin-eco com pré-saturação",
+    "STIR",
+    "DWI"
+   ],
+   "correta": 0,
+   "explicacao": "Sangue escuro = spin-eco com pré-saturação.",
+   "ref": "Webb & Higgins — RM do tórax",
+   "img": {
+    "src": "img/rm_cine_4_camaras.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:4-CH_cine_normal.gif",
+    "credito": "Doregan · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Cine 4 câmaras"
+   }
+  },
+  {
+   "enunciado": "Sequência que identifica gordura microscópica pela queda de sinal:",
+   "opcoes": [
+    "Gradiente-eco fora de fase (desvio químico)",
+    "T2 com saturação de gordura",
+    "STIR",
+    "SSFP"
+   ],
+   "correta": 0,
+   "explicacao": "Comparar com a fase.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Timo com queda de sinal fora de fase em relação à fase sugere:",
+   "opcoes": [
+    "Timo normal ou hiperplasia",
+    "Timoma",
+    "Carcinoma tímico",
+    "Linfoma"
+   ],
+   "correta": 0,
+   "explicacao": "Tumores não perdem sinal.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Cisto mediastinal com 35 UH na TC. Achado de RM que confirma lesão cística:",
+   "opcoes": [
+    "T2 muito alto e ausência de realce na subtração",
+    "Queda de sinal fora de fase",
+    "Restrição à difusão intensa",
+    "Realce precoce intenso"
+   ],
+   "correta": 0,
+   "explicacao": "Conteúdo proteináceo/hemorrágico eleva UH na TC.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Cisto broncogênico com alto teor proteico pode aparecer na RM como:",
+   "opcoes": [
+    "Brilhante em T1, sem realce",
+    "Escuro em T2 com realce intenso",
+    "Com queda de sinal fora de fase",
+    "Com restrição e realce nodular"
+   ],
+   "correta": 0,
+   "explicacao": "Continua sem realce.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Critério quantitativo que melhor separou cisto de massa sólida no mediastino anterior (Hwang 2019):",
+   "opcoes": [
+    "Razão de realce relativo abaixo de ~26%",
+    "Diâmetro máximo",
+    "Sinal T1 normalizado",
+    "Localização"
+   ],
+   "correta": 0,
+   "explicacao": "nADC e nT2 menos específicos.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Exame de escolha para avaliar plexo braquial, vasos subclávios e coluna no tumor do sulco superior:",
+   "opcoes": [
+    "RM",
+    "Radiografia",
+    "Ultrassonografia",
+    "Cintilografia"
+   ],
+   "correta": 0,
+   "explicacao": "Define ressecabilidade do Pancoast.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Na cine-RM, sinal sugestivo de invasão da parede torácica por tumor periférico:",
+   "opcoes": [
+    "Ausência de deslizamento do tumor em relação à parede",
+    "Movimento livre do tumor com a respiração",
+    "Sinal alto em T1",
+    "Queda de sinal fora de fase"
+   ],
+   "correta": 0,
+   "explicacao": "Também perda do plano de gordura extrapleural.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Tumor neurogênico paravertebral: informação pré-operatória mais importante da RM:",
+   "opcoes": [
+    "Extensão pelo forame para o canal (tumor em halter)",
+    "Calcificação",
+    "Gordura microscópica",
+    "Captação de FDG"
+   ],
+   "correta": 0,
+   "explicacao": "Muda a abordagem cirúrgica.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Imagem: angio-RM MIP com artéria subclávia aberrante. Vantagem da angio-RM nesse cenário:",
+   "opcoes": [
+    "Avaliar arcos e variantes sem radiação ionizante",
+    "Detectar nódulos subsólidos",
+    "Medir o cálcio coronário",
+    "Substituir a broncoscopia"
+   ],
+   "correta": 0,
+   "explicacao": "Também sem contraste iodado.",
+   "ref": "Webb & Higgins — RM do tórax",
+   "img": {
+    "src": "img/angiorm_arteria_lusoria.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Arteria_lusoria_MRA_MIP-03_-_Annotated.jpg",
+    "credito": "Hellerhoff, Mikael Häggström e Anatomography · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "Artéria lusória na angio-RM"
+   }
+  },
+  {
+   "enunciado": "Paciente com alergia grave a iodo e hilo aumentado na radiografia. Melhor exame para separar vaso de linfonodo:",
+   "opcoes": [
+    "RM",
+    "TC sem contraste",
+    "Radiografia em perfil",
+    "PET-CT sem TC"
+   ],
+   "correta": 0,
+   "explicacao": "Fluxo escuro/brilhante conforme a sequência.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Lesão residual após tratamento de linfoma, com sinal baixo em T2 e pouco realce, sugere:",
+   "opcoes": [
+    "Fibrose",
+    "Tumor ativo",
+    "Cisto",
+    "Hemorragia aguda"
+   ],
+   "correta": 0,
+   "explicacao": "Fibrose é escura em T2.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Gordura macroscópica (lipoma, teratoma) na RM:",
+   "opcoes": [
+    "Brilhante em T1 e apagada com saturação de gordura",
+    "Escura em T1 e T2",
+    "Brilhante só na difusão",
+    "Queda de sinal só fora de fase"
+   ],
+   "correta": 0,
+   "explicacao": "Microscópica = queda fora de fase.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Tumores muito celulares (linfoma, carcinoma) na difusão mostram:",
+   "opcoes": [
+    "Restrição com ADC baixo",
+    "ADC muito alto",
+    "Ausência de sinal em todas as b",
+    "Queda fora de fase"
+   ],
+   "correta": 0,
+   "explicacao": "Cistos têm ADC alto.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Segundo a Fleischner (2020), a RM pulmonar é especialmente adequada para:",
+   "opcoes": [
+    "Crianças, gestantes e seguimento seriado",
+    "Rastreamento populacional de câncer de pulmão",
+    "Pacientes com marca-passo não condicional",
+    "Avaliação de calcificação coronária"
+   ],
+   "correta": 0,
+   "explicacao": "Ausência de radiação.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "A posição da Fleischner (2020) classificou as aplicações da RM pulmonar em:",
+   "opcoes": [
+    "Uso clínico atual, promissoras dependentes de validação e pesquisa",
+    "Obrigatórias e proibidas",
+    "Apenas pediátricas",
+    "Só cardíacas"
+   ],
+   "correta": 0,
+   "explicacao": "Três categorias.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Metanálise 2026 da RM na doença intersticial: sensibilidade e especificidade globais:",
+   "opcoes": [
+    "0,91 e 0,86",
+    "0,50 e 0,50",
+    "0,99 e 0,99",
+    "0,70 e 0,40"
+   ],
+   "correta": 0,
+   "explicacao": "UTE/ZTE: 0,93 e 0,92.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Em relação à PET-CT, a PET-RM no câncer de pulmão:",
+   "opcoes": [
+    "Avalia melhor invasão pleural, parietal e mediastinal, mas perde nódulos pequenos/subsólidos",
+    "É sempre superior em tudo",
+    "Não tem papel",
+    "Detecta melhor nódulos subsólidos"
+   ],
+   "correta": 0,
+   "explicacao": "PET-CT segue como padrão.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Agentes de gadolínio com menor risco de fibrose sistêmica nefrogênica:",
+   "opcoes": [
+    "Macrocíclicos (grupo II)",
+    "Lineares de alta dose",
+    "Todos têm o mesmo risco",
+    "Iodados"
+   ],
+   "correta": 0,
+   "explicacao": "FSN associada a lineares na IR grave.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Na gestante, a conduta preferencial para RM do tórax é:",
+   "opcoes": [
+    "RM sem contraste; gadolínio só com benefício claro",
+    "Sempre com gadolínio",
+    "Contraindicada em qualquer fase",
+    "Preferir TC com contraste"
+   ],
+   "correta": 0,
+   "explicacao": "Evitar gadolínio.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Vantagem principal da RM sobre a TC no mediastino:",
+   "opcoes": [
+    "Contraste de partes moles e caracterização tecidual",
+    "Resolução espacial para nódulos pequenos",
+    "Rapidez",
+    "Menor custo"
+   ],
+   "correta": 0,
+   "explicacao": "TC ainda melhor no parênquima.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Sequência T2 rápida, single-shot, útil em pacientes pouco colaborativos:",
+   "opcoes": [
+    "HASTE/SSFSE",
+    "Time-of-flight",
+    "Espectroscopia",
+    "T1 spin-eco convencional longo"
+   ],
+   "correta": 0,
+   "explicacao": "Apneia curta ou respiração livre.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Sequência T1 3D com saturação de gordura em respiração livre com amostragem radial serve para:",
+   "opcoes": [
+    "Realce com menos artefato de movimento",
+    "Medir gordura microscópica",
+    "Avaliar fluxo",
+    "Substituir a difusão"
+   ],
+   "correta": 0,
+   "explicacao": "'Stack-of-stars'.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "O STIR é útil no tórax porque:",
+   "opcoes": [
+    "Suprime gordura de modo robusto mesmo com campo heterogêneo",
+    "Mostra o sangue brilhante",
+    "Mede a perfusão",
+    "Detecta calcificações"
+   ],
+   "correta": 0,
+   "explicacao": "Líquido e edema brilhantes.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Na RM, cisto tímico multilocular com septos espessos ou componente sólido realçante sugere:",
+   "opcoes": [
+    "Tumor (por exemplo, timoma cístico)",
+    "Cisto simples",
+    "Timo normal",
+    "Hiperplasia"
+   ],
+   "correta": 0,
+   "explicacao": "Unilocular líquido puro = benigno.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Achado de RM que favorece espessamento pleural maligno:",
+   "opcoes": [
+    "Sinal alto em T2, realce e invasão da parede",
+    "Sinal baixo em T2 sem realce",
+    "Calcificação",
+    "Queda fora de fase"
+   ],
+   "correta": 0,
+   "explicacao": "Também estadiamento do mesotelioma.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Imagem (NIH): papel da angio-RM mostrado no painel B:",
+   "opcoes": [
+    "Alternativa à angiografia convencional",
+    "Rastreamento de nódulos",
+    "Biópsia guiada",
+    "Ablação"
+   ],
+   "correta": 0,
+   "explicacao": "Segundo a descrição da fonte.",
+   "ref": "Webb & Higgins — RM do tórax",
+   "img": {
+    "src": "img/esq_rm_cardiaca_nih.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Cardiac_Mri.jpg",
+    "credito": "National Heart, Lung, and Blood Institute (NIH) · Wikimedia Commons",
+    "licenca": "Domínio público",
+    "alt": "RM cardíaca NIH"
+   }
+  },
+  {
+   "enunciado": "Doença em que a RM pulmonar é usada no seguimento seriado para evitar radiação acumulada:",
+   "opcoes": [
+    "Fibrose cística",
+    "Pneumotórax espontâneo agudo",
+    "Fratura de costela",
+    "Pneumonia lobar no adulto"
+   ],
+   "correta": 0,
+   "explicacao": "Crianças, exames repetidos.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Sinal de sangue no hematoma subagudo (meta-hemoglobina) em T1:",
+   "opcoes": [
+    "Brilhante",
+    "Escuro",
+    "Ausente",
+    "Igual ao músculo sempre"
+   ],
+   "correta": 0,
+   "explicacao": "Hemossiderina = escura.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Massa tímica incidental indeterminada na TC: para reduzir timectomias desnecessárias, o próximo passo mais útil:",
+   "opcoes": [
+    "RM do tórax com desvio químico",
+    "Timectomia imediata",
+    "PET-CT obrigatória",
+    "Radiografia em 6 meses"
+   ],
+   "correta": 0,
+   "explicacao": "Lorca 2026; Priola 2016.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Na TC sem contraste, o ponto de corte ótimo de atenuação para separar timoma de hiperplasia/timo normal (Priola 2016) foi:",
+   "opcoes": [
+    "20 UH",
+    "100 UH",
+    "0 UH",
+    "-50 UH"
+   ],
+   "correta": 0,
+   "explicacao": "MRI mais acurada (96,4%).",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Fluxo sanguíneo rápido nas sequências de sangue escuro aparece:",
+   "opcoes": [
+    "Escuro (vazio de fluxo)",
+    "Brilhante",
+    "Com queda fora de fase",
+    "Com restrição"
+   ],
+   "correta": 0,
+   "explicacao": "No SSFP é brilhante.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Imagem: corte de RM do coração. Elemento de segurança obrigatório antes de qualquer RM do tórax:",
+   "opcoes": [
+    "Triagem de dispositivos e corpos estranhos metálicos",
+    "Jejum de 24 h",
+    "Dosagem de cálcio",
+    "Teste de esforço"
+   ],
+   "correta": 0,
+   "explicacao": "Marca-passos condicionais seguem protocolo.",
+   "ref": "Webb & Higgins — RM do tórax",
+   "img": {
+    "src": "img/rm_torax_axial_coracao.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Cardiac_mri_slice_bionerd.jpg",
+    "credito": "Bionerd · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "RM do coração"
+   }
+  },
+  {
+   "enunciado": "A RM pode diferenciar o tumor hilar obstrutivo central do pulmão colapsado periférico porque:",
+   "opcoes": [
+    "O contraste tecidual separa tumor de parênquima atelectásico",
+    "Mede a densidade em UH",
+    "Mostra calcificação melhor",
+    "Não sofre movimento"
+   ],
+   "correta": 0,
+   "explicacao": "Também avalia encarceramento vascular.",
+   "ref": "Webb & Higgins — RM do tórax"
+  },
+  {
+   "enunciado": "Limitação clássica da RM do tórax em relação à TC:",
+   "opcoes": [
+    "Pior detecção de nódulos pulmonares pequenos",
+    "Pior contraste de partes moles",
+    "Usa radiação",
+    "Não avalia vasos"
+   ],
+   "correta": 0,
+   "explicacao": "UTE/ZTE melhoram.",
+   "ref": "Webb & Higgins — RM do tórax"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Pulmão escuro na RM",
+   "resposta": "Poucos prótons + suscetibilidade (T2* curto)"
+  },
+  {
+   "enunciado": "UTE/ZTE",
+   "resposta": "Eco ultracurto/zero: parênquima e nódulos"
+  },
+  {
+   "enunciado": "Gating",
+   "resposta": "ECG/respiratório contra movimento"
+  },
+  {
+   "enunciado": "SSFP",
+   "resposta": "Sangue brilhante; cine"
+  },
+  {
+   "enunciado": "Sangue escuro",
+   "resposta": "Spin-eco com pré-saturação"
+  },
+  {
+   "enunciado": "Desvio químico",
+   "resposta": "Queda fora de fase = gordura microscópica"
+  },
+  {
+   "enunciado": "Timo que perde sinal",
+   "resposta": "Normal ou hiperplasia"
+  },
+  {
+   "enunciado": "Cisto 'denso' na TC",
+   "resposta": "T2 alto e sem realce na RM = cisto"
+  },
+  {
+   "enunciado": "Cisto x sólido (Hwang)",
+   "resposta": "Realce relativo < 26%"
+  },
+  {
+   "enunciado": "Pancoast",
+   "resposta": "RM: plexo, subclávios, forames, coluna"
+  },
+  {
+   "enunciado": "Cine e invasão",
+   "resposta": "Tumor sem deslizamento = invasão"
+  },
+  {
+   "enunciado": "Tumor em halter",
+   "resposta": "Neurogênico com extensão intracanal"
+  },
+  {
+   "enunciado": "Fibrose pós-tratamento",
+   "resposta": "Escura em T2"
+  },
+  {
+   "enunciado": "Tumor celular",
+   "resposta": "Restrição à difusão"
+  },
+  {
+   "enunciado": "Gordura macroscópica",
+   "resposta": "T1 alto, some com saturação"
+  },
+  {
+   "enunciado": "Fleischner 2020",
+   "resposta": "RM pulmonar: crianças, gestantes, seriado"
+  },
+  {
+   "enunciado": "RM na DPI (2026)",
+   "resposta": "Sens 0,91; esp 0,86"
+  },
+  {
+   "enunciado": "PET-RM",
+   "resposta": "Melhor invasão local; perde nódulos pequenos"
+  },
+  {
+   "enunciado": "Gadolínio seguro",
+   "resposta": "Macrocíclicos (grupo II)"
+  },
+  {
+   "enunciado": "Sem iodo",
+   "resposta": "RM separa vaso de linfonodo"
+  }
+ ]
+}
