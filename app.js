@@ -212,7 +212,7 @@ function vAreas(){
  let h='';
  if(loaded&&uid&&!offline&&!pularSenha&&!(usuario.user_metadata&&usuario.user_metadata.rev_senha))h+=telaSenha();
  const cc=concluidos();
- h+=`<div class="card"><div class="kicker">Escolha a área</div><h2>Um livro-base por área, capítulo por capítulo</h2><p class="mut">Cada capítulo tem visão geral, novidades da literatura, questões no estilo da prova de título com imagens, flashcards e casos para ver.</p><div class="areas" style="margin-top:12px">`;
+ h+=`<div class="card"><div class="kicker">Escolha a área</div><h2>Revisão Espaçada para Residentes de Radiologia, conforme FSRS (Free Spaced Repetition Scheduler)</h2><p class="mut">Cada capítulo tem visão geral, novidades da literatura, questões no estilo da prova de título com imagens, flashcards e casos para ver.</p><div class="areas" style="margin-top:12px">`;
  for(const a of AREAS){const cs=capsDaArea(a.id);const feitos=cs.filter(c=>cc[ckey(a.id,c.n)]).length;const prontos=cs.filter(c=>c.nq||c.nf).length;
   const s=resumoDe(Object.fromEntries(Object.entries(meu).filter(([id])=>id.startsWith(a.id+'.'))));const p=pct(s.a,s.e);
   h+=`<button class="area" data-area="${a.id}"><b>${esc(a.nome)}</b><span class="bk">📖 ${esc(a.livro)}${a.edicao?', '+esc(a.edicao):''}</span><span class="mut">${feitos} de ${cs.length} capítulos concluídos · ${prontos} com conteúdo${p!==null?' · '+p+'% de acerto':''}</span><span class="meter"><i style="width:${cs.length?100*feitos/cs.length:0}%"></i></span></button>`}
