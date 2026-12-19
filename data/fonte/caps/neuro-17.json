@@ -21,6 +21,77 @@
     "licenca": "CC BY-SA 3.0",
     "alt": "RM axial T1 pós-contraste com massa de realce periférico e necrose central à direita"
    }
+  },
+  {
+   "enunciado": "RM coronal com contraste mostra massa frontal com realce heterogêneo e necrose, com efeito de massa. Diagnóstico mais provável:",
+   "opcoes": [
+    "Glioma de alto grau (glioblastoma)",
+    "Meningioma",
+    "Abscesso",
+    "Cavernoma"
+   ],
+   "correta": 0,
+   "explicacao": "Realce irregular com necrose.",
+   "ref": "Osborn — Astrocitomas",
+   "img": {
+    "src": "img/neuro_glioblastoma_coronal.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Glioblastoma_-_MR_coronal_with_contrast.jpg",
+    "credito": "autor não informado na fonte · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "RM coronal com contraste: glioblastoma"
+   }
+  },
+  {
+   "enunciado": "Na perfusão, o que separa glioblastoma de metástase solitária?",
+   "opcoes": [
+    "rCBV alto no hipersinal peritumoral do glioblastoma",
+    "rCBV baixo no centro do glioblastoma",
+    "rCBV igual nos dois",
+    "Ausência de realce na metástase"
+   ],
+   "correta": 0,
+   "explicacao": "Infiltração peritumoral.",
+   "ref": "Osborn — Astrocitomas"
+  },
+  {
+   "enunciado": "Pela OMS 2021, glioblastoma no adulto é definido como glioma difuso:",
+   "opcoes": [
+    "IDH-tipo selvagem",
+    "IDH-mutado com codeleção 1p/19q",
+    "Com mutação H3 K27",
+    "Circunscrito"
+   ],
+   "correta": 0,
+   "explicacao": "IDH-mutados são astrocitomas.",
+   "ref": "Osborn — Astrocitomas"
+  },
+  {
+   "enunciado": "Abscesso difere de glioblastoma necrótico por:",
+   "opcoes": [
+    "Centro com difusão restrita e parede fina e lisa",
+    "Realce espesso irregular",
+    "rCBV alto na parede",
+    "Ausência de edema"
+   ],
+   "correta": 0,
+   "explicacao": "Pus restringe.",
+   "ref": "Osborn — Astrocitomas"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Glioblastoma: o padrão clássico\n- Massa da substância branca hemisférica com **realce periférico irregular e espesso**, **necrose central**, hemorragia e edema/infiltração ao redor; pode cruzar o corpo caloso (\"**borboleta**\").\n- O hipersinal em T2/FLAIR ao redor contém **células tumorais**, não apenas edema; a perfusão mostra **rCBV alto** também nessa região, ao contrário da metástase (edema puro).\n- Na classificação da OMS de 2021, glioblastoma é o glioma difuso **IDH-tipo selvagem** do adulto; os astrocitomas IDH-mutados formam outra entidade, mesmo quando de alto grau. Em crianças e adolescentes, gliomas de alto grau têm biologia própria (gliomas pediátricos do tipo difuso).\n- Diferencial do realce em anel: abscesso (parede fina, lisa, difusão restrita no centro), metástase, linfoma em imunodeprimido e desmielinização (anel incompleto).\n\n@img neuro_glioblastoma_coronal.jpg | Glioblastoma (astrocitoma grau 4 da OMS) em RM coronal com contraste, em menino de 15 anos (descrição da fonte). | autor não informado na fonte | CC BY-SA 3.0 | Glioblastoma - MR coronal with contrast.jpg\n"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Glioblastoma (OMS 2021)",
+   "resposta": "Glioma difuso do adulto IDH-tipo selvagem."
+  },
+  {
+   "enunciado": "Glioblastoma × metástase na perfusão",
+   "resposta": "rCBV alto no FLAIR peritumoral do glioblastoma."
   }
  ]
 }

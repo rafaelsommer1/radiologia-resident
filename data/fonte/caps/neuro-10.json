@@ -1,0 +1,82 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Moyamoya: a \"nuvem de fumaça\"\n- Estenose progressiva das **carótidas internas supraclinoides** e dos segmentos proximais das cerebrais anterior e média, com rede de **colaterais lenticuloestriadas e talamoperfurantes** dilatadas (\"fumaça de cigarro\" na angiografia).\n- Na RM, os colaterais aparecem como **múltiplos flow voids nos núcleos da base e tálamos**; o FLAIR pode mostrar o **sinal da hera** (hipersinal leptomeníngeo pelo fluxo lento colateral).\n- **Doença** de moyamoya é idiopática (mais em asiáticos, picos na infância e na idade adulta); **síndrome** de moyamoya é o mesmo padrão secundário a outra condição (anemia falciforme, NF1, síndrome de Down, radioterapia).\n- Crianças apresentam mais isquemia; adultos, mais hemorragia (por ruptura de colaterais ou aneurismas).\n\n@img neuro_moyamoya_arm.jpg | Angio-RM em MIP de menina de 11 anos com doença de moyamoya (à esquerda) e de paciente normal para comparação (à direita) (descrição da fonte). | MBq, SBarnes | CC BY-SA 3.0 | MRA Moya-moya-disease.JPG\n\n@img neuro_moyamoya_t1.jpg | RM ponderada em T1 de doença de moyamoya: flow voids nos núcleos da base (seta) (descrição da fonte). | Takuma-sa | CC BY 3.0 | Moyamoya disease-MRI T1.png\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "Angio-RM de menina de 11 anos mostra ausência das porções terminais das carótidas e dos segmentos proximais das ACM/ACA, comparada a um exame normal. Diagnóstico:",
+   "opcoes": [
+    "Doença de moyamoya",
+    "Vasoespasmo pós-HSA",
+    "Dissecção carotídea cervical",
+    "Displasia fibromuscular"
+   ],
+   "correta": 0,
+   "explicacao": "Estenose supraclinoide com colaterais.",
+   "ref": "Osborn — Vasculopatia",
+   "img": {
+    "src": "img/neuro_moyamoya_arm.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:MRA_Moya-moya-disease.JPG",
+    "credito": "MBq, SBarnes · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "Angio-RM: moyamoya"
+   }
+  },
+  {
+   "enunciado": "RM T1 mostra múltiplos flow voids puntiformes nos núcleos da base bilateralmente. Correspondem a:",
+   "opcoes": [
+    "Colaterais lenticuloestriadas dilatadas (moyamoya)",
+    "Espaços perivasculares",
+    "Calcificações",
+    "Micro-hemorragias"
+   ],
+   "correta": 0,
+   "explicacao": "Fumaça de cigarro.",
+   "ref": "Osborn — Vasculopatia",
+   "img": {
+    "src": "img/neuro_moyamoya_t1.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Moyamoya_disease-MRI_T1.png",
+    "credito": "Takuma-sa · Wikimedia Commons",
+    "licenca": "CC BY 3.0",
+    "alt": "RM T1: flow voids nos núcleos da base"
+   }
+  },
+  {
+   "enunciado": "Hipersinal leptomeníngeo no FLAIR na moyamoya (sinal da hera) reflete:",
+   "opcoes": [
+    "Fluxo lento em colaterais piais",
+    "Meningite",
+    "Hemorragia subaracnóidea",
+    "Carcinomatose"
+   ],
+   "correta": 0,
+   "explicacao": "Colaterais leptomeníngeas.",
+   "ref": "Osborn — Vasculopatia"
+  },
+  {
+   "enunciado": "Condição associada a síndrome de moyamoya:",
+   "opcoes": [
+    "Anemia falciforme",
+    "Hipotireoidismo",
+    "Gota",
+    "Diabetes insípido"
+   ],
+   "correta": 0,
+   "explicacao": "Também NF1, Down, radioterapia.",
+   "ref": "Osborn — Vasculopatia"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Moyamoya",
+   "resposta": "Estenose das carótidas supraclinoides; colaterais em fumaça; flow voids nos núcleos da base; sinal da hera."
+  },
+  {
+   "enunciado": "Doença × síndrome de moyamoya",
+   "resposta": "Idiopática × secundária (falciforme, NF1, Down, radioterapia)."
+  }
+ ]
+}
