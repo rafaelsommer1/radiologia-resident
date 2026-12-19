@@ -1,0 +1,89 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Esclerose tuberosa: as três lesões do encéfalo\n- **Túberes corticais/subcorticais**: giros alargados com hipersinal subcortical em T2/FLAIR (no lactente, o sinal pode ser invertido pela mielinização incompleta); foco epileptogênico.\n- **Nódulos subependimários**: ao longo das paredes ventriculares, frequentemente **calcificados** na TC; podem realçar.\n- **Astrocitoma subependimário de células gigantes (SEGA)**: perto do **forame de Monro**; o diagnóstico de imagem se apoia em **crescimento** no seguimento (ou tamanho acima de cerca de 1 cm) e causa **hidrocefalia**; o realce sozinho não separa de nódulo.\n- Linhas de migração radiais na substância branca, cistos e lesões extracranianas (angiomiolipomas renais, linfangioleiomiomatose, rabdomiomas cardíacos) completam o quadro.\n\n@img neuro_esclerose_tuberosa_tuberes.jpg | Esclerose tuberosa na RM: hamartomas (túberes) subcorticais (T2 axial; descrição da fonte). | Hellerhoff | CC BY-SA 3.0 | Tuberoese Sklerose 1-2J T2 axial1.png\n\n@img neuro_esclerose_tuberosa_nodulo_subependimario.jpg | Esclerose tuberosa na RM: nódulo subependimário no ventrículo lateral perto do forame de Monro, com realce nítido; a evolução para astrocitoma subependimário de células gigantes só pode ser suspeitada no seguimento (aumento ou mudança do realce) (T1 com contraste axial; descrição da fonte). | Hellerhoff | CC BY-SA 3.0 | Tuberoese Sklerose 1-2J T1km axial1.png\n\n@img neuro_sega_rm.jpg | Astrocitoma subependimário de células gigantes (esclerose tuberosa): massa volumosa com realce na região do forame de Monro, sobre a cabeça do núcleo caudado, com hidrocefalia por obstrução do forame (RM; descrição da fonte). | Armed Forces Institute of Pathology | Domínio público | MRI of brain with sub-ependymal giant cell astrocytoma.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "RM T2 de criança com epilepsia mostra lesões subcorticais com hipersinal em vários giros. Diagnóstico mais provável:",
+   "opcoes": [
+    "Túberes da esclerose tuberosa",
+    "Esclerose múltipla",
+    "Infartos embólicos",
+    "Encefalite"
+   ],
+   "correta": 0,
+   "explicacao": "Hamartomas corticais.",
+   "ref": "Osborn — Síndromes neurocutâneas",
+   "img": {
+    "src": "img/neuro_esclerose_tuberosa_tuberes.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Tuberoese_Sklerose_1-2J_T2_axial1.png",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "RM T2: túberes da esclerose tuberosa"
+   }
+  },
+  {
+   "enunciado": "Nódulo subependimário com realce perto do forame de Monro em criança com esclerose tuberosa. O que define SEGA?",
+   "opcoes": [
+    "Crescimento no seguimento",
+    "Qualquer realce",
+    "Calcificação",
+    "Localização no corno occipital"
+   ],
+   "correta": 0,
+   "explicacao": "Realce sozinho não basta.",
+   "ref": "Osborn — Síndromes neurocutâneas",
+   "img": {
+    "src": "img/neuro_esclerose_tuberosa_nodulo_subependimario.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Tuberoese_Sklerose_1-2J_T1km_axial1.png",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "RM T1 com contraste: nódulo subependimário"
+   }
+  },
+  {
+   "enunciado": "Massa volumosa com realce no forame de Monro, sobre a cabeça do caudado, com hidrocefalia, em paciente com esclerose tuberosa:",
+   "opcoes": [
+    "Astrocitoma subependimário de células gigantes",
+    "Cisto coloide",
+    "Papiloma do plexo coroide",
+    "Neurocitoma central"
+   ],
+   "correta": 0,
+   "explicacao": "Obstrução do forame.",
+   "ref": "Osborn — Síndromes neurocutâneas",
+   "img": {
+    "src": "img/neuro_sega_rm.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:MRI_of_brain_with_sub-ependymal_giant_cell_astrocytoma.jpg",
+    "credito": "Armed Forces Institute of Pathology · Wikimedia Commons",
+    "licenca": "Domínio público",
+    "alt": "RM: SEGA no forame de Monro"
+   }
+  },
+  {
+   "enunciado": "Lesão renal típica da esclerose tuberosa:",
+   "opcoes": [
+    "Angiomiolipoma",
+    "Carcinoma de células claras obrigatoriamente",
+    "Oncocitoma",
+    "Nefroma cístico"
+   ],
+   "correta": 0,
+   "explicacao": "Gordura macroscópica.",
+   "ref": "Osborn — Síndromes neurocutâneas"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Esclerose tuberosa: encéfalo",
+   "resposta": "Túberes, nódulos subependimários (calcificam), SEGA no forame de Monro."
+  },
+  {
+   "enunciado": "SEGA",
+   "resposta": "Crescimento no seguimento ou >~1 cm junto ao Monro; hidrocefalia."
+  }
+ ]
+}

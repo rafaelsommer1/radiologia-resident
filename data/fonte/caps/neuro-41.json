@@ -1,0 +1,97 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Variantes da calota que não são doença\n- **Afinamento biparietal**: adelgaçamento simétrico da tábua externa e da díploe dos parietais em idosos, possivelmente ligado à osteoporose; sem significado clínico.\n- **Granulações aracnoides**: falhas arredondadas na tábua interna e nos seios (transverso e sagital superior), com sinal de liquor; grandes granulações podem conter tecido cerebral herniado, geralmente sem importância clínica.\n- **Forames parietais**, **lagos venosos** e **hiperostose frontal interna** (espessamento da tábua interna frontal em mulheres idosas, poupando a linha média) também são variantes.\n- Lesões com **gordura** na díploe (lipoma intraósseo, hemangioma) têm sinal igual ao do subcutâneo; supressão de gordura ou TC com densidade negativa confirmam.\n\n@img neuro_afinamento_biparietal.jpg | Afinamento biparietal da calota, como possível sinal de osteoporose (TC coronal e reconstrução volumétrica; descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Biparietale Ausduennung der Schaedelkalotte 86W - CT koronar und Volumen Rendering - 001.jpg\n\n@img neuro_granulacao_aracnoide_encefalocele.jpg | Granulação aracnoide (de Pacchioni) com provável pequena \"encefalocele\": herniação do espaço subaracnóideo para o seio sagital superior; acima T2 axial e T1 com contraste, abaixo FLAIR oblíquo e T1 coronal sem e com contraste (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Pacchionische Granulation mit kleiner Enzephalozele 60M - MR - 001.jpg\n\n@img neuro_lipoma_calota.jpg | Lesão incidental da calota em mulher, isointensa à gordura subcutânea em todas as sequências: provável lipoma intraósseo (RM; descrição da fonte). | Hellerhoff | CC BY-SA 3.0 | Lipom der Kalotte 40jw - MRT - 001.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "TC de idosa mostra adelgaçamento simétrico dos ossos parietais. Interpretação:",
+   "opcoes": [
+    "Afinamento biparietal, variante sem significado clínico",
+    "Mieloma múltiplo",
+    "Hiperparatireoidismo",
+    "Fratura"
+   ],
+   "correta": 0,
+   "explicacao": "Possível osteoporose.",
+   "ref": "Osborn — Anormalidades da calota e meninges",
+   "img": {
+    "src": "img/neuro_afinamento_biparietal.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Biparietale_Ausduennung_der_Schaedelkalotte_86W_-_CT_koronar_und_Volumen_Rendering_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: afinamento biparietal"
+   }
+  },
+  {
+   "enunciado": "RM mostra herniação do espaço subaracnóideo para o seio sagital superior, com sinal de liquor. Diagnóstico:",
+   "opcoes": [
+    "Granulação aracnoide (com pequena herniação)",
+    "Trombose do seio",
+    "Meningioma intrasinusal",
+    "Metástase dural"
+   ],
+   "correta": 0,
+   "explicacao": "Variante comum.",
+   "ref": "Osborn — Anormalidades da calota e meninges",
+   "img": {
+    "src": "img/neuro_granulacao_aracnoide_encefalocele.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pacchionische_Granulation_mit_kleiner_Enzephalozele_60M_-_MR_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM: granulação aracnoide no seio sagital"
+   }
+  },
+  {
+   "enunciado": "Lesão da calota isointensa à gordura subcutânea em todas as sequências:",
+   "opcoes": [
+    "Lipoma intraósseo",
+    "Epidermoide",
+    "Metástase",
+    "Displasia fibrosa"
+   ],
+   "correta": 0,
+   "explicacao": "Confirmar com supressão de gordura.",
+   "ref": "Osborn — Anormalidades da calota e meninges",
+   "img": {
+    "src": "img/neuro_lipoma_calota.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lipom_der_Kalotte_40jw_-_MRT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "RM: lipoma da calota"
+   }
+  },
+  {
+   "enunciado": "Espessamento da tábua interna frontal em mulher idosa, poupando a linha média:",
+   "opcoes": [
+    "Hiperostose frontal interna",
+    "Doença de Paget",
+    "Meningioma em placa",
+    "Displasia fibrosa"
+   ],
+   "correta": 0,
+   "explicacao": "Variante.",
+   "ref": "Osborn — Anormalidades da calota e meninges"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Afinamento biparietal",
+   "resposta": "Idosos; variante (osteoporose?)."
+  },
+  {
+   "enunciado": "Hiperostose frontal interna",
+   "resposta": "Tábua interna frontal espessa, poupa linha média; mulheres idosas."
+  },
+  {
+   "enunciado": "Granulação aracnoide",
+   "resposta": "Falha arredondada com sinal de liquor na tábua interna/seios."
+  },
+  {
+   "enunciado": "Lipoma da calota",
+   "resposta": "Sinal de gordura subcutânea em todas as sequências."
+  }
+ ]
+}

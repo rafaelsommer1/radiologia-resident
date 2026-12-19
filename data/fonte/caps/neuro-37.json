@@ -1,0 +1,82 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Lipoma pericaloso\n- Malformação, não tumor: tecido adiposo no espaço inter-hemisférico ligado à formação anômala da comissura. **Tubulonodular** (anterior, volumoso, com calcificação e associado a disgenesia do corpo caloso) ou **curvilíneo** (fino, posterior, corpo caloso geralmente normal).\n- TC com densidade de gordura (**negativa**); RM com hipersinal em T1 que suprime com saturação de gordura; artefato de deslocamento químico.\n\n@img neuro_lipoma_corpo_caloso.jpg | Lipoma pericaloso em faixa (curvilíneo) em mulher de 20 anos, TC sagital paramediana: ao longo do corpo caloso, densidade francamente negativa (descrição da fonte). | Hellerhoff | CC BY-SA 3.0 | Balkenlipom 20jw - CT sagittal paramedian - 001.jpg\n\n#### Heterotopia de substância cinzenta\n- Neurônios que pararam no caminho da migração: **nodular periventricular** (subependimária, a mais comum), subcortical ou em **banda** (duplo córtex).\n- Os nódulos têm **sinal de substância cinzenta em todas as sequências** e **não realçam**, o que os separa dos nódulos subependimários da esclerose tuberosa (sinal diferente, calcificam e podem realçar).\n- Forma bilateral difusa é ligada ao gene **FLNA** (ligada ao X, predomina em mulheres); epilepsia é a apresentação habitual.\n\n@img neuro_heterotopia_periventricular.jpg | Heterotopias periventriculares de substância cinzenta na RM e TC: nódulos junto aos ventrículos laterais bilateralmente, com sinal e densidade idênticos aos da substância cinzenta em todas as sequências (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Paraventrikulaere Heterotopien der grauen Substanz 54W - MR und CT - 001.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "TC sagital mostra faixa de densidade negativa ao longo do corpo caloso em jovem assintomática. Diagnóstico:",
+   "opcoes": [
+    "Lipoma pericaloso curvilíneo",
+    "Hemorragia",
+    "Dermoide roto",
+    "Calcificação da foice"
+   ],
+   "correta": 0,
+   "explicacao": "Gordura; malformação.",
+   "ref": "Osborn — Malformações comissurais e corticais",
+   "img": {
+    "src": "img/neuro_lipoma_corpo_caloso.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Balkenlipom_20jw_-_CT_sagittal_paramedian_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC sagital: lipoma pericaloso"
+   }
+  },
+  {
+   "enunciado": "Nódulos junto aos ventrículos laterais com sinal idêntico ao da substância cinzenta em todas as sequências e sem realce. Diagnóstico:",
+   "opcoes": [
+    "Heterotopia nodular periventricular",
+    "Nódulos subependimários da esclerose tuberosa",
+    "Metástases ependimárias",
+    "Neurocisticercose"
+   ],
+   "correta": 0,
+   "explicacao": "Isointensos à cinzenta.",
+   "ref": "Osborn — Malformações comissurais e corticais",
+   "img": {
+    "src": "img/neuro_heterotopia_periventricular.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Paraventrikulaere_Heterotopien_der_grauen_Substanz_54W_-_MR_und_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM e TC: heterotopia periventricular"
+   }
+  },
+  {
+   "enunciado": "Lipoma pericaloso tubulonodular associa-se a:",
+   "opcoes": [
+    "Disgenesia do corpo caloso",
+    "Siringomielia",
+    "Chiari tipo 1",
+    "Esclerose mesial"
+   ],
+   "correta": 0,
+   "explicacao": "Anterior e volumoso.",
+   "ref": "Osborn — Malformações comissurais e corticais"
+  },
+  {
+   "enunciado": "Heterotopia periventricular bilateral difusa em mulher com epilepsia associa-se ao gene:",
+   "opcoes": [
+    "FLNA",
+    "TSC1",
+    "NF1",
+    "VHL"
+   ],
+   "correta": 0,
+   "explicacao": "Ligada ao X.",
+   "ref": "Osborn — Malformações comissurais e corticais"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Lipoma pericaloso",
+   "resposta": "Tubulonodular (anterior, disgenesia) × curvilíneo (posterior)."
+  },
+  {
+   "enunciado": "Heterotopia × nódulo da esclerose tuberosa",
+   "resposta": "Heterotopia: sinal de cinzenta, sem realce; ET: calcifica, pode realçar."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Avaliação da derivação liquórica\n- A **série de derivação** (radiografias de crânio, pescoço, tórax e abdome) procura **descontinuidade**, desconexão, migração ou enrolamento do cateter; a TC compara o tamanho ventricular com exames anteriores, que é o dado mais importante.\n- Falha de derivação nem sempre aumenta os ventrículos (ventrículos \"rígidos\" após longos anos de derivação); a clínica manda.\n- Complicações: obstrução (a causa mais comum), infecção, **hiperdrenagem** com coleções subdurais e ventrículos em fenda, pseudocisto liquórico abdominal e fratura do cateter.\n- Nem todo cateter intracraniano é ventricular: derivações **subduroperitoneais** tratam coleções subdurais crônicas recorrentes e cistos.\n\n@img neuro_dvp_defeitos_rx.jpg | Derivação ventriculoperitoneal com múltiplas descontinuidades longas do cateter; aparentemente o paciente não dependia mais da derivação, sem sintomas (radiografia AP; descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Ventrikuloperitonealer Shunt mit mehrfachen Defekten 14W - CR ap - 001.jpg\n\n@img neuro_derivacao_subduroperitoneal.jpg | Derivação subduroperitoneal para hematoma subdural crônico recorrente/higroma: a ponta intracraniana está no espaço subdural, não no ventrículo; a drenagem abdominal é como na derivação ventriculoperitoneal (TC; descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Subdural-peritonealer Shunt bei chronisch rezidivierendem subduralem HaematomHygrom 83M - CT - 001.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "Radiografia AP mostra derivação ventriculoperitoneal com várias descontinuidades longas do cateter. Achado:",
+   "opcoes": [
+    "Fratura/descontinuidade do cateter da derivação",
+    "Posição normal",
+    "Migração intracardíaca",
+    "Pseudocisto abdominal"
+   ],
+   "correta": 0,
+   "explicacao": "Avaliar na série de derivação.",
+   "ref": "Osborn — Hidrocefalia e doenças do LCS",
+   "img": {
+    "src": "img/neuro_dvp_defeitos_rx.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Ventrikuloperitonealer_Shunt_mit_mehrfachen_Defekten_14W_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia: derivação ventriculoperitoneal com defeitos"
+   }
+  },
+  {
+   "enunciado": "TC mostra cateter com ponta no espaço subdural, não no ventrículo, em paciente com hematoma subdural crônico recorrente. Interpretação:",
+   "opcoes": [
+    "Derivação subduroperitoneal intencional",
+    "Mau posicionamento de derivação ventricular",
+    "Corpo estranho traumático",
+    "Eletrodo de estimulação"
+   ],
+   "correta": 0,
+   "explicacao": "Trata coleções subdurais.",
+   "ref": "Osborn — Hidrocefalia e doenças do LCS",
+   "img": {
+    "src": "img/neuro_derivacao_subduroperitoneal.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Subdural-peritonealer_Shunt_bei_chronisch_rezidivierendem_subduralem_HaematomHygrom_83M_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: derivação subduroperitoneal"
+   }
+  },
+  {
+   "enunciado": "Causa mais comum de falha de derivação liquórica:",
+   "opcoes": [
+    "Obstrução",
+    "Infecção",
+    "Fratura",
+    "Hiperdrenagem"
+   ],
+   "correta": 0,
+   "explicacao": "Proximal mais frequente.",
+   "ref": "Osborn — Hidrocefalia e doenças do LCS"
+  },
+  {
+   "enunciado": "Ventrículos em fenda e coleções subdurais em paciente com derivação sugerem:",
+   "opcoes": [
+    "Hiperdrenagem",
+    "Obstrução",
+    "Infecção",
+    "Desconexão"
+   ],
+   "correta": 0,
+   "explicacao": "Excesso de drenagem.",
+   "ref": "Osborn — Hidrocefalia e doenças do LCS"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Série de derivação",
+   "resposta": "Radiografias crânio-pescoço-tórax-abdome: descontinuidade, migração."
+  },
+  {
+   "enunciado": "Hiperdrenagem",
+   "resposta": "Ventrículos em fenda e coleções subdurais."
+  }
+ ]
+}
