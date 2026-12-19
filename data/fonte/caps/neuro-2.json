@@ -21,6 +21,91 @@
     "licenca": "CC BY-SA 3.0",
     "alt": "RM axial em T1, FLAIR, difusão e T2* com lesões no corpo caloso"
    }
+  },
+  {
+   "enunciado": "Motociclista com Glasgow baixo. A TC mostra pequena hiperdensidade junto ao corpo caloso, que aumenta pouco em 6 h. Hipótese principal e próximo exame:",
+   "opcoes": [
+    "Lesão axonal difusa; RM com SWI",
+    "Contusão cortical isolada; nenhum exame",
+    "Hematoma epidural; cirurgia imediata",
+    "Hemorragia hipertensiva; angiografia"
+   ],
+   "correta": 0,
+   "explicacao": "A TC subestima a lesão axonal difusa; a SWI mostra as micro-hemorragias.",
+   "ref": "Osborn — Efeitos primários do trauma no SNC",
+   "img": {
+    "src": "img/neuro_lad_tc_6h.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Diffuse_axonal_injury-CCT_Unfallaufnahme_und_nach_6h.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC: lesão axonal difusa com hemorragia junto ao corpo caloso"
+   }
+  },
+  {
+   "enunciado": "Idosa após queda. A TC mostra faixa hiperdensa paralela à foice à esquerda, sem cruzar a linha média. Diagnóstico:",
+   "opcoes": [
+    "Hematoma subdural parafalcino",
+    "Hemorragia subaracnóidea aneurismática",
+    "Foice calcificada normal",
+    "Hematoma epidural do vértex"
+   ],
+   "correta": 0,
+   "explicacao": "Subdural pode seguir a foice e o tentório.",
+   "ref": "Osborn — Efeitos primários do trauma no SNC",
+   "img": {
+    "src": "img/neuro_hsd_parafalcino.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Links_parafalzin_subdurales_Haematom_80W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: hematoma subdural parafalcino"
+   }
+  },
+  {
+   "enunciado": "TC após trauma mostra sangue no plexo coroide esquerdo, ausente em exame semanas antes. Por que comparar com exames antigos?",
+   "opcoes": [
+    "Porque o plexo do átrio calcifica normalmente e pode simular sangue",
+    "Porque o plexo nunca sangra",
+    "Para medir a pressão intracraniana",
+    "Para excluir hidrocefalia congênita"
+   ],
+   "correta": 0,
+   "explicacao": "Calcificação fisiológica do plexo é comum.",
+   "ref": "Osborn — Efeitos primários do trauma no SNC",
+   "img": {
+    "src": "img/neuro_hemorragia_plexo_coroide_trauma.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Traumatisch_induzierte_isolierten_Einblutung_Plexus_choroideus_78M_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: hemorragia no plexo coroide após trauma"
+   }
+  },
+  {
+   "enunciado": "Na lesão axonal difusa, a sequência mais sensível para micro-hemorragias é:",
+   "opcoes": [
+    "SWI",
+    "T1 sem contraste",
+    "Difusão",
+    "FLAIR"
+   ],
+   "correta": 0,
+   "explicacao": "SWI > T2* convencional.",
+   "ref": "Osborn — Efeitos primários do trauma no SNC"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Lesão axonal difusa na TC\n- A TC inicial costuma **subestimar** a lesão axonal difusa: pode ser normal ou mostrar apenas pequenas hiperdensidades na junção córtico-subcortical, no corpo caloso ou no tronco. Coma desproporcional à TC deve levar à RM, em que a **SWI/T2\\*** mostra as micro-hemorragias e a difusão mostra as lesões não hemorrágicas.\n\n@img neuro_lad_tc_6h.jpg | Lesão axonal difusa após acidente de moto: TC logo após o trauma (esquerda) com pequena hiperdensidade (hemorragia) junto ao corpo caloso, que aumenta discretamente no controle de 6 h (descrição da fonte). | Hellerhoff | CC BY-SA 3.0 | Diffuse axonal injury-CCT Unfallaufnahme und nach 6h.jpg\n\n#### Hematoma subdural parafalcino\n- O hematoma subdural pode se estender ao longo da **foice** (parafalcino) e do **tentório**; aparece como faixa hiperdensa paralela à foice, que não cruza a linha média. Em idosos, quedas banais bastam; procure coleções associadas na convexidade e hemorragia subaracnóidea.\n\n@img neuro_hsd_parafalcino.jpg | Hematoma subdural parafalcino à esquerda (TC; descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Links parafalzin subdurales Haematom 80W - CT - 001.jpg\n\n#### Hemorragia intraventricular e do plexo coroide\n- No trauma, sangue intraventricular resulta de ruptura de veias subependimárias ou do plexo coroide; em geral acompanha outras lesões (contusões, lesão axonal difusa). Hemorragia isolada no plexo é rara; compare com exames anteriores, porque o plexo do átrio calcifica normalmente com a idade.\n\n@img neuro_hemorragia_plexo_coroide_trauma.jpg | Hemorragia isolada no plexo coroide esquerdo após trauma, sem anticoagulação; acima à esquerda, exame comparativo de semanas antes; na evolução não houve dispersão do sangue no ventrículo (TC axial, coronal e sagital; descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Traumatisch induzierte isolierten Einblutung Plexus choroideus 78M - CT - 001.jpg\n"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Lesão axonal difusa na TC",
+   "resposta": "Frequentemente subestimada; coma desproporcional → RM com SWI."
+  },
+  {
+   "enunciado": "HSD parafalcino",
+   "resposta": "Faixa hiperdensa ao longo da foice; não cruza a linha média."
   }
  ]
 }

@@ -42,6 +42,152 @@
     "licenca": "CC BY-SA 3.0",
     "alt": "RM difusão axial com hipersinal frontal direito"
    }
+  },
+  {
+   "enunciado": "RM com hipersinal na difusão e ADC baixo na face medial do lobo frontal esquerdo e TOF com amputação de um vaso. Território e déficit esperado:",
+   "opcoes": [
+    "ACA esquerda; déficit crural à direita",
+    "ACM esquerda; afasia e déficit braquiofacial",
+    "ACP esquerda; hemianopsia",
+    "PICA; Wallenberg"
+   ],
+   "correta": 0,
+   "explicacao": "Face medial frontal = ACA.",
+   "ref": "Osborn — Anatomia arterial e acidentes vasculares",
+   "img": {
+    "src": "img/neuro_infarto_aca.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Unilateraler_Anteriorinfarkt_70M_-_MR_DWI_ADC_TOF_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM difusão/ADC/TOF: infarto da ACA"
+   }
+  },
+  {
+   "enunciado": "Idosa com vertigem e ataxia. RM mostra restrição à difusão na face inferomedial do hemisfério cerebelar esquerdo. Artéria acometida:",
+   "opcoes": [
+    "Cerebelar posteroinferior (PICA)",
+    "Cerebelar superior",
+    "Cerebral média",
+    "Coroidea anterior"
+   ],
+   "correta": 0,
+   "explicacao": "Face inferior do cerebelo.",
+   "ref": "Osborn — Anatomia arterial e acidentes vasculares",
+   "img": {
+    "src": "img/neuro_infarto_pica.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Akuter_PICA-Teilinfarkt_links_83W_-_MR_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM: infarto parcial da PICA"
+   }
+  },
+  {
+   "enunciado": "TC mostra hipodensidade na face superior do hemisfério cerebelar direito. Território:",
+   "opcoes": [
+    "Artéria cerebelar superior",
+    "PICA",
+    "AICA",
+    "Artéria basilar perfurante"
+   ],
+   "correta": 0,
+   "explicacao": "Face superior do cerebelo.",
+   "ref": "Osborn — Anatomia arterial e acidentes vasculares",
+   "img": {
+    "src": "img/neuro_infarto_aca_superior_cerebelar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Infarkt_Versorgungsgebiet_A_cerebelli_superior_rechts_78M_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: infarto da artéria cerebelar superior"
+   }
+  },
+  {
+   "enunciado": "Paresia isolada aguda do III nervo à direita. RM com pequeno foco de restrição à difusão no mesencéfalo, à frente do aqueduto. Diagnóstico:",
+   "opcoes": [
+    "Infarto do núcleo do oculomotor",
+    "Aneurisma da comunicante posterior",
+    "Esclerose múltipla obrigatoriamente",
+    "Tumor da pineal"
+   ],
+   "correta": 0,
+   "explicacao": "Infartos pequenos do tronco explicam paresias isoladas.",
+   "ref": "Osborn — Anatomia arterial e acidentes vasculares",
+   "img": {
+    "src": "img/neuro_isquemia_nucleo_oculomotor.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Frische_Ischaemie_im_Nucleus_nervi_oculomotorii_rechts_-_MRT_DWI_ADC.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "RM difusão: isquemia do núcleo do oculomotor"
+   }
+  },
+  {
+   "enunciado": "Infarto cortical de alguns dias com restrição à difusão e realce giriforme em T1 com contraste. Interpretação:",
+   "opcoes": [
+    "Evolução esperada do infarto subagudo (quebra da barreira)",
+    "Tumor infiltrativo",
+    "Encefalite",
+    "Metástase"
+   ],
+   "correta": 0,
+   "explicacao": "Realce em 2 dias a 2 meses.",
+   "ref": "Osborn — Anatomia arterial e acidentes vasculares",
+   "img": {
+    "src": "img/neuro_infarto_cortical_realce.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Kortikaler_Infarkt_mit_Schrankenstoerung.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "RM: infarto cortical com realce giriforme"
+   }
+  },
+  {
+   "enunciado": "Angio-TC mostra segmento A1 da ACA esquerda duplicado em parte do trajeto. Achado:",
+   "opcoes": [
+    "Fenestração arterial (variante)",
+    "Dissecção",
+    "Vasoespasmo",
+    "Trombo"
+   ],
+   "correta": 0,
+   "explicacao": "Variante; aneurisma pode ocorrer na borda.",
+   "ref": "Osborn — Anatomia arterial e acidentes vasculares",
+   "img": {
+    "src": "img/neuro_fenestracao_a1.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fenestrierung_A1-Segment_der_A_cerebri_anterior_links_83M_-_CT_KM_arteriell_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Angio-TC: fenestração de A1"
+   }
+  },
+  {
+   "enunciado": "O ADC do infarto isquêmico pseudonormaliza aproximadamente em:",
+   "opcoes": [
+    "1 a 2 semanas",
+    "1 hora",
+    "6 meses",
+    "24 horas"
+   ],
+   "correta": 0,
+   "explicacao": "Difusão pode seguir clara por efeito T2.",
+   "ref": "Osborn — Anatomia arterial e acidentes vasculares"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Territórios arteriais em imagens\n- **ACA**: face medial dos lobos frontal e parietal (paramediana), poupando o córtex lateral; clínica de déficit crural contralateral.\n- **PICA**: bulbo lateral (síndrome de Wallenberg) e face inferior do cerebelo; infartos parciais podem ser mediais.\n- **Artéria cerebelar superior**: face superior do cerebelo e parte do mesencéfalo dorsolateral.\n- Infartos pequenos do **tronco** podem explicar paresias isoladas de nervos cranianos; a difusão fina é essencial.\n\n@img neuro_infarto_aca.jpg | Infarto no território da artéria cerebral anterior esquerda: difusão (hipersinal), ADC (hipossinal, confirmando restrição) e angio-RM TOF com amputação da ACA esquerda (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Unilateraler Anteriorinfarkt 70M - MR DWI ADC TOF - 001.jpg\n\n@img neuro_infarto_pica.jpg | Infarto agudo parcial no território da PICA esquerda, medial: acima difusão e ADC, abaixo T2 e FLAIR sagital (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Akuter PICA-Teilinfarkt links 83W - MR - 001.jpg\n\n@img neuro_infarto_aca_superior_cerebelar.jpg | Infarto no território da artéria cerebelar superior direita na TC: axial à esquerda, coronal e sagital à direita (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Infarkt Versorgungsgebiet A cerebelli superior rechts 78M - CT - 001.jpg\n\n@img neuro_isquemia_nucleo_oculomotor.jpg | RM no nível do mesencéfalo em paciente com paresia isolada nova do oculomotor direito: pequena isquemia aguda no núcleo do oculomotor à frente do aqueduto (difusão b1000 e ADC; descrição da fonte). | Hellerhoff | CC BY-SA 3.0 | Frische Ischaemie im Nucleus nervi oculomotorii rechts - MRT DWI ADC.jpg\n\n#### Evolução do sinal do infarto\n- **Difusão** positiva em minutos, com ADC baixo nos primeiros dias; o ADC \"pseudonormaliza\" em cerca de 1 a 2 semanas, enquanto a difusão pode continuar clara por efeito T2.\n- **Realce giriforme** aparece no fim da primeira semana e pode durar semanas (regra de \"2-2-2\": começa por volta de 2 dias, pico em 2 semanas, some por 2 meses); não confundir com tumor.\n- **Transformação hemorrágica** petequial cortical é comum e geralmente sem repercussão clínica.\n\n@img neuro_infarto_cortical_realce.jpg | Infarto cortical frontal alto direito de alguns dias: a difusão ainda mostra restrição e o T1 com contraste mostra realce giriforme por quebra da barreira hematoencefálica (descrição da fonte). | Hellerhoff | CC BY-SA 3.0 | Kortikaler Infarkt mit Schrankenstoerung.jpg\n\n#### Variantes do polígono de Willis\n- Fenestrações, hipoplasia de segmentos (A1, P1, comunicantes) e origem fetal da cerebral posterior são frequentes; algumas fenestrações associam-se a aneurismas na borda.\n\n@img neuro_fenestracao_a1.jpg | Fenestração do segmento A1 da artéria cerebral anterior esquerda na angio-TC: MIP vista de baixo e reconstrução volumétrica vista de cima (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Fenestrierung A1-Segment der A cerebri anterior links 83M - CT KM arteriell - 001.jpg\n"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Território da ACA",
+   "resposta": "Face medial frontal e parietal; déficit crural."
+  },
+  {
+   "enunciado": "Regra 2-2-2 do realce do infarto",
+   "resposta": "Começa ~2 dias, pico 2 semanas, some ~2 meses."
+  },
+  {
+   "enunciado": "Pseudonormalização do ADC",
+   "resposta": "~1 a 2 semanas."
   }
  ]
 }

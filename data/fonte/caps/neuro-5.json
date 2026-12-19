@@ -21,6 +21,84 @@
     "licenca": "CC BY 4.0",
     "alt": "TC sem contraste com hematoma nos núcleos da base à direita"
    }
+  },
+  {
+   "enunciado": "RM de hipertenso de 73 anos: múltiplos focos de hipossinal na SWI, predominando em tálamos e núcleos da base, pouco visíveis em T2 e FLAIR. Causa mais provável:",
+   "opcoes": [
+    "Angiopatia hipertensiva",
+    "Angiopatia amiloide cerebral",
+    "Metástases de melanoma",
+    "Esclerose múltipla"
+   ],
+   "correta": 0,
+   "explicacao": "Distribuição profunda = hipertensiva.",
+   "ref": "Osborn — Hemorragia parenquimatosa espontânea",
+   "img": {
+    "src": "img/neuro_microssangramentos_hipertensivos.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Zahlreiche_zerebrale_Mikroblutungen_vorwiegend_Thalamus_73M_-_MR_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM com SWI: micro-hemorragias profundas"
+   }
+  },
+  {
+   "enunciado": "Idoso com micro-hemorragias lobares corticais-subcorticais e siderose superficial na SWI. Diagnóstico mais provável:",
+   "opcoes": [
+    "Angiopatia amiloide cerebral",
+    "Angiopatia hipertensiva",
+    "Lesão axonal difusa antiga",
+    "Cavernomatose familiar"
+   ],
+   "correta": 0,
+   "explicacao": "Distribuição lobar.",
+   "ref": "Osborn — Hemorragia parenquimatosa espontânea",
+   "img": {
+    "src": "img/rm_swi_angiopatia_amiloide.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Cerebrale_Amyloidangiopathie_in_der_suszeptibilitaetsgewichteten_MRI_82W_-_MR_SWI_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM SWI: angiopatia amiloide cerebral"
+   }
+  },
+  {
+   "enunciado": "Local mais comum de hematoma hipertensivo:",
+   "opcoes": [
+    "Putâmen",
+    "Lobo occipital",
+    "Corpo caloso",
+    "Bulbo"
+   ],
+   "correta": 0,
+   "explicacao": "Também tálamo, ponte, cerebelo.",
+   "ref": "Osborn — Hemorragia parenquimatosa espontânea"
+  },
+  {
+   "enunciado": "Na SWI, o que ajuda a separar calcificação de micro-hemorragia?",
+   "opcoes": [
+    "O mapa de fase",
+    "A sequência T1",
+    "A difusão",
+    "O FLAIR"
+   ],
+   "correta": 0,
+   "explicacao": "Fase tem polaridade oposta.",
+   "ref": "Osborn — Hemorragia parenquimatosa espontânea"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Micro-hemorragias: a distribuição conta a causa\n- **Angiopatia hipertensiva** (arteriolosclerose): micro-hemorragias **profundas**, em núcleos da base, tálamos, ponte e cerebelo; os hematomas hipertensivos seguem a mesma distribuição (putâmen é o local mais comum).\n- **Angiopatia amiloide cerebral**: micro-hemorragias **lobares e corticais-subcorticais**, com predileção posterior, e **siderose superficial cortical**; hematomas lobares em idosos.\n- A **SWI** é muito mais sensível que T2, T1 e FLAIR para micro-hemorragias; o número e a localização entram na avaliação de risco de sangramento.\n- Diferencial de focos de hipossinal na SWI: lesão axonal difusa (trauma), cavernomas múltiplos, metástases hemorrágicas e calcificações (separadas no mapa de fase).\n\n@img neuro_microssangramentos_hipertensivos.jpg | Numerosas micro-hemorragias cerebrais, sobretudo nos tálamos e núcleos da base, mais provavelmente por angiopatia hipertensiva; acima T2 e T1, abaixo FLAIR e SWI; os achados são muito mais visíveis na SWI (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Zahlreiche zerebrale Mikroblutungen vorwiegend Thalamus 73M - MR axial - 001.jpg\n\n@img rm_swi_angiopatia_amiloide.jpg | Angiopatia amiloide cerebral em mulher de 82 anos: RM ponderada em suscetibilidade (SWI) axial, imagem de fase à esquerda e magnitude à direita (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Cerebrale Amyloidangiopathie in der suszeptibilitaetsgewichteten MRI 82W - MR SWI axial - 001.jpg\n"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Micro-hemorragias profundas",
+   "resposta": "Angiopatia hipertensiva: núcleos da base, tálamos, ponte, cerebelo."
+  },
+  {
+   "enunciado": "Micro-hemorragias lobares + siderose cortical",
+   "resposta": "Angiopatia amiloide cerebral."
   }
  ]
 }

@@ -1,0 +1,86 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Lesão hipóxico-isquêmica: o que a TC mostra\n- As regiões de maior demanda metabólica sofrem primeiro: **núcleos da base** (especialmente globos pálidos), **tálamos**, **hipocampos** e **córtex** (perirrolândico e occipital). No adulto, a hipóxia profunda apaga a diferenciação entre substância cinzenta e branca.\n- O **sinal do cerebelo branco** (cerebelo e tronco relativamente mais densos que os hemisférios edemaciados) indica lesão grave e prognóstico ruim.\n- O globo pálido também é o alvo típico da **intoxicação por monóxido de carbono**; o contexto clínico e a carboxiemoglobina separam as causas.\n\n@img neuro_hipoxia_globos_palidos.jpg | TC de crânio de paciente jovem após hipóxia generalizada: regiões metabolicamente ativas, sobretudo os globos pálidos, estão nitidamente hipodensas (descrição da fonte). | Hellerhoff | CC BY-SA 3.0 | Hypoxischer Hirnschaden - CCT axial.jpg\n\n#### Pseudo-hemorragia subaracnóidea\n- No edema cerebral difuso grave, o encéfalo hipodenso e os sulcos apagados fazem as cisternas e a foice, com vasos congestos, parecerem **hiperdensos**, simulando hemorragia subaracnóidea.\n- Pistas: densidade das cisternas mais baixa que a de sangue agudo verdadeiro (em geral abaixo de cerca de 40-45 UH), distribuição simétrica, edema difuso e contexto de parada cardíaca. A punção lombar ou a evolução não mostram sangue.\n\n@img neuro_pseudo_hsa_hipoxia.jpg | Pseudo-hemorragia subaracnóidea em lesão cerebral hipóxica (TC axial; descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Pseudo-SAB bei hypoxischem Hirnschaden 14M - CT axial - 001.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "Paciente reanimado após parada cardíaca. A TC mostra edema difuso e cisternas e foice aparentemente hiperdensas. Interpretação mais provável:",
+   "opcoes": [
+    "Pseudo-hemorragia subaracnóidea por edema difuso",
+    "Hemorragia subaracnóidea aneurismática",
+    "Meningite",
+    "Trombose venosa"
+   ],
+   "correta": 0,
+   "explicacao": "Encéfalo hipodenso faz cisternas parecerem densas.",
+   "ref": "Osborn — Efeitos secundários e sequelas do trauma",
+   "img": {
+    "src": "img/neuro_pseudo_hsa_hipoxia.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pseudo-SAB_bei_hypoxischem_Hirnschaden_14M_-_CT_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: pseudo-hemorragia subaracnóidea"
+   }
+  },
+  {
+   "enunciado": "Jovem após hipóxia generalizada. A TC mostra hipodensidade dos globos pálidos. Por que essa região é afetada?",
+   "opcoes": [
+    "Alta demanda metabólica, sensível à hipóxia",
+    "Território limítrofe arterial exclusivo",
+    "Drenagem venosa profunda deficiente",
+    "Lesão desmielinizante prévia"
+   ],
+   "correta": 0,
+   "explicacao": "Também tálamos, hipocampos e córtex.",
+   "ref": "Osborn — Efeitos secundários e sequelas do trauma",
+   "img": {
+    "src": "img/neuro_hipoxia_globos_palidos.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Hypoxischer_Hirnschaden_-_CCT_axial.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC: hipodensidade dos globos pálidos após hipóxia"
+   }
+  },
+  {
+   "enunciado": "O sinal do cerebelo branco na TC após hipóxia indica:",
+   "opcoes": [
+    "Lesão hipóxica grave e prognóstico ruim",
+    "Achado normal",
+    "Infarto cerebelar isolado",
+    "Hemorragia cerebelar"
+   ],
+   "correta": 0,
+   "explicacao": "Hemisférios edemaciados mais hipodensos.",
+   "ref": "Osborn — Efeitos secundários e sequelas do trauma"
+  },
+  {
+   "enunciado": "Além da hipóxia, causa clássica de lesão bilateral dos globos pálidos:",
+   "opcoes": [
+    "Intoxicação por monóxido de carbono",
+    "Encefalite herpética",
+    "Esclerose múltipla",
+    "Trombose do seio sagital"
+   ],
+   "correta": 0,
+   "explicacao": "Carboxiemoglobina.",
+   "ref": "Osborn — Efeitos secundários e sequelas do trauma"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Pseudo-HSA",
+   "resposta": "Edema difuso grave: cisternas parecem densas, densidade abaixo de sangue verdadeiro."
+  },
+  {
+   "enunciado": "Alvos da hipóxia",
+   "resposta": "Núcleos da base (pálidos), tálamos, hipocampos, córtex."
+  },
+  {
+   "enunciado": "Sinal do cerebelo branco",
+   "resposta": "Hipóxia grave, prognóstico ruim."
+  }
+ ]
+}

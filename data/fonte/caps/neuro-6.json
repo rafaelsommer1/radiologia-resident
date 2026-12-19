@@ -1,0 +1,82 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Aneurisma visto antes de romper\n- Aneurismas grandes podem aparecer na **TC sem contraste** como estrutura arredondada **iso ou levemente hiperdensa** junto ao polígono de Willis, às vezes com calcificação parietal; a angio-TC confirma.\n- A **comunicante anterior** é um dos locais mais comuns; assimetria ou **hipoplasia de A1** aumenta o fluxo pela comunicante e associa-se a aneurismas nessa região.\n- Locais típicos: comunicante anterior, origem da comunicante posterior na carótida interna, bifurcação da artéria cerebral média e topo da basilar.\n\n#### O padrão do sangue aponta o aneurisma\n- Sangue na **fissura inter-hemisférica** e no giro reto sugere comunicante anterior; na **fissura sylviana**, cerebral média; no quarto ventrículo e na cisterna pré-pontina, circulação posterior.\n- Hemorragia **perimesencefálica** restrita à frente do mesencéfalo e da ponte, com angiografia normal, tem prognóstico benigno (provável origem venosa).\n\n@img neuro_aneurisma_acoa_tc.jpg | Aneurisma da artéria comunicante anterior com hipoplasia do segmento A1 esquerdo; acima à esquerda, TC sem contraste em que o aneurisma aparece como estrutura arredondada isodensa (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Aneurysma im Bereich der A communicans anterior 75W - CT - 001.jpg\n\n@img tc_hsa_aneurisma_acm_angiotc.jpg | HSA extensa por aneurisma da artéria cerebral média direita em homem de 63 anos: TC sem contraste (esquerda), angio-TC em MIP (centro) e reconstrução volumétrica vista de cima (direita) (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Ausgedehnte Subarachnoidalblutung bei Aneurysma der Media 63M - CT nativ und CTA als MIP und VR - 001.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "TC sem contraste mostra estrutura arredondada isodensa junto ao polígono de Willis; a angio-TC confirma aneurisma da comunicante anterior com A1 esquerdo hipoplásico. Qual o papel da hipoplasia de A1?",
+   "opcoes": [
+    "Aumenta o fluxo pela comunicante anterior, associando-se a aneurisma",
+    "Protege contra aneurisma",
+    "Não tem relação",
+    "Causa apenas infarto lacunar"
+   ],
+   "correta": 0,
+   "explicacao": "Assimetria hemodinâmica.",
+   "ref": "Osborn — Hemorragia subaracnóidea e aneurismas",
+   "img": {
+    "src": "img/neuro_aneurisma_acoa_tc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Aneurysma_im_Bereich_der_A_communicans_anterior_75W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC e angio-TC: aneurisma da comunicante anterior"
+   }
+  },
+  {
+   "enunciado": "Hemorragia subaracnóidea extensa na fissura sylviana com aneurisma na angio-TC. Local mais provável do aneurisma:",
+   "opcoes": [
+    "Bifurcação da artéria cerebral média",
+    "Topo da basilar",
+    "Comunicante anterior",
+    "Artéria cerebelar posteroinferior"
+   ],
+   "correta": 0,
+   "explicacao": "Sangue sylviano aponta a ACM.",
+   "ref": "Osborn — Hemorragia subaracnóidea e aneurismas",
+   "img": {
+    "src": "img/tc_hsa_aneurisma_acm_angiotc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Ausgedehnte_Subarachnoidalblutung_bei_Aneurysma_der_Media_63M_-_CT_nativ_und_CTA_als_MIP_und_VR_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC e angio-TC: HSA por aneurisma da ACM"
+   }
+  },
+  {
+   "enunciado": "Hemorragia restrita à frente do mesencéfalo e da ponte, com angiografia normal:",
+   "opcoes": [
+    "Hemorragia perimesencefálica não aneurismática, de bom prognóstico",
+    "Aneurisma da comunicante anterior",
+    "Malformação arteriovenosa",
+    "Trauma grave"
+   ],
+   "correta": 0,
+   "explicacao": "Provável origem venosa.",
+   "ref": "Osborn — Hemorragia subaracnóidea e aneurismas"
+  },
+  {
+   "enunciado": "Sangue predominante na fissura inter-hemisférica e no giro reto sugere aneurisma da:",
+   "opcoes": [
+    "Comunicante anterior",
+    "Cerebral média",
+    "Basilar",
+    "Vertebral"
+   ],
+   "correta": 0,
+   "explicacao": "Padrão de distribuição.",
+   "ref": "Osborn — Hemorragia subaracnóidea e aneurismas"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Sangue inter-hemisférico/giro reto",
+   "resposta": "Aneurisma da comunicante anterior."
+  },
+  {
+   "enunciado": "HSA perimesencefálica com angiografia normal",
+   "resposta": "Não aneurismática, provável venosa, bom prognóstico."
+  }
+ ]
+}

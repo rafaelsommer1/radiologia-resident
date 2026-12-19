@@ -20,6 +20,88 @@
     "licenca": "CC BY-SA 3.0",
     "alt": "TC sem contraste e RM pós-contraste com trombose do seio transverso direito"
    }
+  },
+  {
+   "enunciado": "Jovem com cefaleia e rebaixamento. TC sem contraste mostra hiperdensidade no seio sagital superior, no seio reto e nas veias profundas. Diagnóstico e complicação a procurar:",
+   "opcoes": [
+    "Trombose venosa; infarto/edema talâmico bilateral",
+    "Hemorragia subaracnóidea; vasoespasmo",
+    "Policitemia sem trombose; nenhuma",
+    "Meningite; abscesso"
+   ],
+   "correta": 0,
+   "explicacao": "Sistema venoso profundo → tálamos.",
+   "ref": "Osborn — Anatomia e oclusões venosas",
+   "img": {
+    "src": "img/neuro_trombose_seios_tc_densa.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Ausgedehnte_Sinusthrombose_in_der_nativen_Computertomografie_24W_-_CT_nativ_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: trombose dos seios e veias profundas"
+   }
+  },
+  {
+   "enunciado": "Falha de enchimento arredondada no seio, com sinal semelhante ao liquor em todas as sequências. Interpretação mais provável:",
+   "opcoes": [
+    "Granulação aracnoide ou cisto venoso dural, não trombo",
+    "Trombose aguda",
+    "Meningioma",
+    "Metástase dural"
+   ],
+   "correta": 0,
+   "explicacao": "Sinal de liquor.",
+   "ref": "Osborn — Anatomia e oclusões venosas",
+   "img": {
+    "src": "img/neuro_cistos_seio_dural.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Durale_venoese_Sinus-Zysten_54W_-_MR_und_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM e TC: falha cística no seio dural"
+   }
+  },
+  {
+   "enunciado": "Sinal do delta vazio na TC com contraste indica:",
+   "opcoes": [
+    "Trombose do seio sagital superior",
+    "Aneurisma",
+    "Hidrocefalia",
+    "Abscesso"
+   ],
+   "correta": 0,
+   "explicacao": "Trombo cercado por parede realçada.",
+   "ref": "Osborn — Anatomia e oclusões venosas"
+  },
+  {
+   "enunciado": "Hemorragia ou edema que não respeitam território arterial, parassagitais bilaterais, sugerem:",
+   "opcoes": [
+    "Trombose venosa",
+    "Infarto da ACM",
+    "Lesão axonal difusa",
+    "Esclerose múltipla"
+   ],
+   "correta": 0,
+   "explicacao": "Venografia.",
+   "ref": "Osborn — Anatomia e oclusões venosas"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Trombose venosa na TC sem contraste\n- O trombo agudo é **hiperdenso** (sinal do seio denso ou da **veia em corda**); quando há acometimento do **seio reto e das veias cerebrais internas**, procure edema ou infarto venoso bilateral dos **tálamos**.\n- Pistas para trombose venosa: hemorragias ou edema que **não respeitam territórios arteriais**, lesões parassagitais bilaterais, hemorragia subaracnóidea na convexidade em jovem.\n- A venografia por TC ou RM confirma; na fase com contraste, o **sinal do delta vazio** é o trombo cercado por parede realçada no seio sagital superior.\n- Armadilhas: hematócrito alto e desidratação deixam os seios naturalmente densos (mas também as artérias); seios hipoplásicos e assimetria do transverso simulam falha de enchimento.\n\n@img neuro_trombose_seios_tc_densa.jpg | Trombose venosa extensa na TC sem contraste: como no sinal da artéria densa, o trombo é hiperdenso; acometidos o seio sagital superior, o seio reto e as veias profundas (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Ausgedehnte Sinusthrombose in der nativen Computertomografie 24W - CT nativ - 001.jpg\n\n#### Falhas de enchimento que não são trombo\n- **Granulações aracnoides (Pacchioni)**: arredondadas, com sinal semelhante ao do liquor, típicas no seio transverso e no sagital superior; podem ter septos ou vasos internos.\n- Cistos venosos dos seios durais são pouco frequentes; o sinal cístico em todas as sequências ajuda a classificá-los.\n\n@img neuro_cistos_seio_dural.jpg | Cistos venosos dos seios durais na RM e TC: o caráter cístico em todas as sequências permite diferenciá-los das granulações de Pacchioni nos seios (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Durale venoese Sinus-Zysten 54W - MR und CT - 001.jpg\n"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Delta vazio",
+   "resposta": "Trombo no seio sagital superior cercado por parede realçada."
+  },
+  {
+   "enunciado": "Trombose venosa profunda cerebral",
+   "resposta": "Seio reto/veias internas → tálamos bilaterais."
+  },
+  {
+   "enunciado": "Granulação aracnoide",
+   "resposta": "Falha arredondada com sinal de liquor; não é trombo."
   }
  ]
 }
