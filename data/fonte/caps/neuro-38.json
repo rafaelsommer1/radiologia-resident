@@ -2,7 +2,7 @@
  "secoes": [
   {
    "titulo": "Complemento: casos em imagem",
-   "md": "#### Espectro da holoprosencefalia: como classificar\n- **Alobar**: monoventrículo em crescente, tálamos fundidos, **ausência de foice e de fissura inter-hemisférica**; frequentemente com cisto dorsal. Malformações faciais graves (ciclopia, probóscide).\n- **Semilobar**: separação apenas posterior dos hemisférios; foice e fissura presentes só atrás.\n- **Lobar**: hemisférios quase totalmente separados, mas **cornos frontais fundidos** e **septo pelúcido ausente**; a foice está presente.\n- **Variante inter-hemisférica média (sintelencefalia)**: falta de separação das regiões **frontais posteriores e parietais**, com frontais anteriores e occipitais separados; corpo caloso presente no joelho e no esplênio.\n- Na face, o **incisivo central único** é um marcador de holoprosencefalia leve.\n\n#### Diferenciais e \"semelhantes\"\n- **Displasia septo-óptica**: ausência do septo pelúcido, **hipoplasia dos nervos ópticos** e, com frequência, disfunção hipotálamo-hipofisária (neuro-hipófise ectópica); associa-se a esquizencefalia.\n- **Hidranencefalia**: destruição dos hemisférios por oclusão das carótidas no feto; **foice presente**, tálamos e fossa posterior preservados, sem manto cortical.\n- **Hidrocefalia extrema**: ainda há um manto cortical fino em volta dos ventrículos dilatados, o que a separa da hidranencefalia.\n"
+   "md": "#### Espectro da holoprosencefalia: como classificar\n- **Alobar**: monoventrículo em crescente, tálamos fundidos, **ausência de foice e de fissura inter-hemisférica**; frequentemente com cisto dorsal. Malformações faciais graves (ciclopia, probóscide).\n- **Semilobar**: separação apenas posterior dos hemisférios; foice e fissura presentes só atrás.\n- **Lobar**: hemisférios quase totalmente separados, mas **cornos frontais fundidos** e **septo pelúcido ausente**; a foice está presente.\n- **Variante inter-hemisférica média (sintelencefalia)**: falta de separação das regiões **frontais posteriores e parietais**, com frontais anteriores e occipitais separados; corpo caloso presente no joelho e no esplênio.\n- Na face, o **incisivo central único** é um marcador de holoprosencefalia leve.\n\n#### Diferenciais e \"semelhantes\"\n- **Displasia septo-óptica**: ausência do septo pelúcido, **hipoplasia dos nervos ópticos** e, com frequência, disfunção hipotálamo-hipofisária (neuro-hipófise ectópica); associa-se a esquizencefalia.\n- **Hidranencefalia**: destruição dos hemisférios por oclusão das carótidas no feto; **foice presente**, tálamos e fossa posterior preservados, sem manto cortical.\n- **Hidrocefalia extrema**: ainda há um manto cortical fino em volta dos ventrículos dilatados, o que a separa da hidranencefalia.\n\n@img us_holoprosencefalia_lobar.jpg | Holoprosencefalia lobar: US transfontanelar em lactente de 4 meses (descrição da fonte). | Kinderradiologie Olgahospital Klinikum Stuttgart | CC BY-SA 4.0 | Holoprosenzephalie lobär.jpg\n\n@img us_fetal_holoprosencefalia_14s.jpg | Ultrassom da cabeça fetal com 14 semanas: ausência da linha média (holoprosencefalia); cariótipo normal neste caso. | Wolfgang Moroder | CC BY-SA 3.0 | Holoprosencephaly fetus 14 weeks US by Dr. W. Moroder.jpg\n"
   }
  ],
  "questoes": [
@@ -77,6 +77,44 @@
    "correta": 0,
    "explicacao": "Manto cortical.",
    "ref": "Osborn — Holoprosencefalia e doenças relacionadas"
+  },
+  {
+   "enunciado": "US transfontanelar de lactente de 4 meses com holoprosencefalia lobar. Achado que define a forma lobar:",
+   "opcoes": [
+    "Cornos frontais fundidos e septo pelúcido ausente, com foice presente",
+    "Monoventrículo com tálamos fundidos",
+    "Ausência total de foice",
+    "Hemisférios destruídos com tálamos preservados"
+   ],
+   "correta": 0,
+   "explicacao": "Forma mais leve do espectro.",
+   "ref": "Osborn — Holoprosencefalia e doenças relacionadas",
+   "img": {
+    "src": "img/us_holoprosencefalia_lobar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Holoprosenzephalie_lob%C3%A4r.jpg",
+    "credito": "Kinderradiologie Olgahospital Klinikum Stuttgart · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "US transfontanelar: holoprosencefalia lobar"
+   }
+  },
+  {
+   "enunciado": "US fetal com 14 semanas mostra ausência da linha média cerebral. Diagnóstico:",
+   "opcoes": [
+    "Holoprosencefalia",
+    "Hidranencefalia",
+    "Agenesia do corpo caloso isolada",
+    "Cisto aracnoide"
+   ],
+   "correta": 0,
+   "explicacao": "Diagnóstico pode ser feito no 1º trimestre.",
+   "ref": "Osborn — Holoprosencefalia e doenças relacionadas",
+   "img": {
+    "src": "img/us_fetal_holoprosencefalia_14s.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Holoprosencephaly_fetus_14_weeks_US_by_Dr._W._Moroder.jpg",
+    "credito": "Wolfgang Moroder · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "US fetal: holoprosencefalia"
+   }
   }
  ],
  "flash": [
