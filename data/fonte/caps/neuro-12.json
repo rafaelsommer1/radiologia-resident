@@ -1,0 +1,75 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Abscesso cerebral: do cerebrite à cápsula\n- **Cerebrite precoce**: área mal definida de hipodensidade/edema, sem realce nítido; **cerebrite tardia**: realce irregular.\n- **Cápsula precoce e tardia**: anel de realce **fino, liso e completo**, geralmente **mais fino na parede medial/ventricular** (menos vascularizada), com edema ao redor.\n- Na RM, o conteúdo purulento tem **difusão restrita** (ADC baixo) e o anel tem hipossinal em T2 e às vezes um **duplo anel** na SWI; a espectroscopia pode mostrar aminoácidos citosólicos, lactato e acetato.\n- A TC sem contraste pode mostrar apenas área hipodensa com efeito de massa; o contraste e a RM são necessários para caracterizar. Fatores de risco: sinusite/otite, endocardite, cardiopatia cianótica, trauma e procedimentos (como derivações).\n- Ruptura para o ventrículo (ventriculite: nível no corno occipital e realce ependimário) piora muito o prognóstico.\n\n@img neuro_abscesso_tc.jpg | TC de crânio sem contraste: ventrículos dilatados e área hipodensa parietal direita adjacente ao cateter ventricular, indentando discretamente o corno occipital (Jamjoom et al., Cases Journal 2009; descrição da fonte). | Aimun A. B. Jamjoom, Abrar R. Waliuddin, Abdulhakim B. Jamjoom | CC BY 2.5 | Brain abscess simple brain CT.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "TC sem contraste de paciente com derivação ventricular mostra área hipodensa parietal adjacente ao cateter, com efeito de massa no corno occipital. Próximo passo mais útil para caracterizar a lesão:",
+   "opcoes": [
+    "RM com difusão e contraste",
+    "Nenhum exame",
+    "Radiografia de crânio",
+    "Angiografia"
+   ],
+   "correta": 0,
+   "explicacao": "Abscesso tem anel fino e centro com difusão restrita.",
+   "ref": "Osborn — Infecções congênitas, piogênicas e virais",
+   "img": {
+    "src": "img/neuro_abscesso_tc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Brain_abscess_simple_brain_CT.jpg",
+    "credito": "Aimun A. B. Jamjoom, Abrar R. Waliuddin, Abdulhakim B. Jamjoom · Wikimedia Commons",
+    "licenca": "CC BY 2.5",
+    "alt": "TC: lesão hipodensa junto a cateter ventricular"
+   }
+  },
+  {
+   "enunciado": "Parede de abscesso cerebral tende a ser mais fina na face:",
+   "opcoes": [
+    "Medial/ventricular",
+    "Cortical",
+    "Superior",
+    "Lateral sempre"
+   ],
+   "correta": 0,
+   "explicacao": "Menor vascularização da substância branca profunda.",
+   "ref": "Osborn — Infecções congênitas, piogênicas e virais"
+  },
+  {
+   "enunciado": "Achado na RM que favorece abscesso sobre tumor necrótico:",
+   "opcoes": [
+    "Centro com difusão restrita",
+    "Centro com ADC alto",
+    "Realce nodular espesso",
+    "rCBV alto na parede"
+   ],
+   "correta": 0,
+   "explicacao": "Pus viscoso.",
+   "ref": "Osborn — Infecções congênitas, piogênicas e virais"
+  },
+  {
+   "enunciado": "Nível no corno occipital e realce ependimário em paciente com abscesso sugerem:",
+   "opcoes": [
+    "Ruptura intraventricular (ventriculite)",
+    "Hidrocefalia benigna",
+    "Hemorragia subaracnóidea",
+    "Achado normal"
+   ],
+   "correta": 0,
+   "explicacao": "Piora o prognóstico.",
+   "ref": "Osborn — Infecções congênitas, piogênicas e virais"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Abscesso cerebral: RM",
+   "resposta": "Anel fino liso, mais fino medialmente; centro com difusão restrita; duplo anel na SWI."
+  },
+  {
+   "enunciado": "Estágios do abscesso",
+   "resposta": "Cerebrite precoce → tardia → cápsula precoce → tardia."
+  }
+ ]
+}

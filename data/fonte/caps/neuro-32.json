@@ -1,0 +1,79 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Kernicterus (encefalopatia bilirrubínica)\n- Bilirrubina não conjugada atravessa a barreira em neonatos e se deposita em alvos típicos: **globos pálidos** (especialmente a porção posteromedial), **núcleos subtalâmicos**, hipocampos, núcleo denteado e nervos cranianos (auditivo).\n- **Fase aguda**: hipersinal em **T1** nos globos pálidos (com cautela, porque o pálido pode ser fisiologicamente brilhante em T1 no neonato pela mielinização).\n- **Fase crônica**: hipersinal em **T2** nos globos pálidos posteromediais, bilateral e simétrico.\n- Sequelas: paralisia cerebral discinética, perda auditiva e paralisia do olhar vertical.\n\n#### Globos pálidos bilaterais: diferencial\n- Hipóxia-isquemia, intoxicação por **monóxido de carbono**, **hiperalimentação/doença hepática crônica** (hipersinal em T1 por manganês), **kernicterus**, acidemias orgânicas e neurodegeneração com acúmulo de ferro (sinal do \"olho de tigre\").\n\n@img neuro_kernicterus_rm.jpg | RM de crânio: lesões hiperintensas nos núcleos da base em T2 (setas) (Cossio de Gurrola et al.; descrição da fonte; identificação do exame removida). | Gladys Cossio de Gurrola et al. | CC BY 2.0 | Kernicterus.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "RM T2 de criança com antecedente de icterícia neonatal grave mostra hipersinal bilateral e simétrico nos globos pálidos. Diagnóstico mais provável:",
+   "opcoes": [
+    "Kernicterus (fase crônica)",
+    "Doença de Wilson",
+    "Encefalite herpética",
+    "Infarto lacunar"
+   ],
+   "correta": 0,
+   "explicacao": "Globos pálidos posteromediais.",
+   "ref": "Osborn — Doenças metabólicas adquiridas e sistêmicas",
+   "img": {
+    "src": "img/neuro_kernicterus_rm.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Kernicterus.jpg",
+    "credito": "Gladys Cossio de Gurrola et al. · Wikimedia Commons",
+    "licenca": "CC BY 2.0",
+    "alt": "RM T2: kernicterus"
+   }
+  },
+  {
+   "enunciado": "Na fase aguda do kernicterus, o achado típico é:",
+   "opcoes": [
+    "Hipersinal em T1 nos globos pálidos",
+    "Hipersinal em T2 cortical",
+    "Realce meníngeo",
+    "Restrição na substância branca"
+   ],
+   "correta": 0,
+   "explicacao": "Cautela com o T1 neonatal normal.",
+   "ref": "Osborn — Doenças metabólicas adquiridas e sistêmicas"
+  },
+  {
+   "enunciado": "Hipersinal em T1 nos globos pálidos em adulto com cirrose reflete:",
+   "opcoes": [
+    "Depósito de manganês",
+    "Hemorragia",
+    "Calcificação",
+    "Gordura"
+   ],
+   "correta": 0,
+   "explicacao": "Encefalopatia hepática crônica.",
+   "ref": "Osborn — Doenças metabólicas adquiridas e sistêmicas"
+  },
+  {
+   "enunciado": "Sinal do olho de tigre nos globos pálidos sugere:",
+   "opcoes": [
+    "Neurodegeneração com acúmulo de ferro (PKAN)",
+    "Kernicterus",
+    "Intoxicação por CO",
+    "Doença de Fahr"
+   ],
+   "correta": 0,
+   "explicacao": "Hipossinal com centro alto em T2.",
+   "ref": "Osborn — Doenças metabólicas adquiridas e sistêmicas"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Kernicterus: alvos",
+   "resposta": "Globos pálidos posteromediais, subtalâmicos, hipocampos, denteado."
+  },
+  {
+   "enunciado": "Kernicterus: T1 × T2",
+   "resposta": "Aguda: T1 alto; crônica: T2 alto nos pálidos."
+  },
+  {
+   "enunciado": "T1 alto nos pálidos no adulto",
+   "resposta": "Manganês (doença hepática crônica, nutrição parenteral)."
+  }
+ ]
+}

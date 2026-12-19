@@ -1,0 +1,94 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Leucodistrofia metacromática\n- Doença lisossômica por deficiência de **arilsulfatase A**, com acúmulo de sulfatídeos e desmielinização; forma **infantil tardia** é a mais comum.\n- Hipersinal **simétrico e confluente** da substância branca periventricular, inicialmente **poupando as fibras em U**, com início frontal ou difuso; não há realce.\n- Padrão **tigroide** (ou em \"pele de leopardo\"): estrias radiais hipointensas em T2 dentro da substância branca alterada, correspondendo a mielina preservada ao redor de vasos perivenulares.\n- Espectroscopia: NAA reduzido, colina e lactato elevados (inespecífico).\n\n#### Como distinguir as leucodistrofias pelo padrão\n- **Adrenoleucodistrofia ligada ao X**: predomínio **parieto-occipital** e no esplênio, com **borda de realce** na frente de desmielinização ativa.\n- **Doença de Alexander**: predomínio **frontal**, com macrocefalia e realce periventricular.\n- **Doença de Canavan**: macrocefalia, acometimento das **fibras em U** e globos pálidos, **pico de NAA muito alto** na espectroscopia.\n- **Krabbe**: tálamos hiperdensos na TC e espessamento dos nervos ópticos.\n\n@img neuro_ldm_tigroide.jpg | Leucodistrofia metacromática infantil tardia em cinco pacientes: em T2 axial, estrias e pontos hipointensos radiais dentro da substância branca hiperintensa (aspecto de \"pele de tigre\") e pontos hipointensos semelhantes a \"pele de leopardo\" (Liaw, Lee e Chi; descrição da fonte). | HR Liaw, HF Lee, CS Chi | CC BY 4.0 | Late infantile metachromatic leukodystrophy cranial MRI.gif\n\n@img neuro_ldm_flair.jpg | Leucodistrofia metacromática: FLAIR com áreas simétricas de hipersinal na substância branca; a espectroscopia mostra aumento dos picos de colina e lactato e redução do NAA (descrição da fonte). | Gilda Belli et al. | CC BY 4.0 | Metachromatic leukostristrophy.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "RM T2 de crianças mostra hipersinal simétrico da substância branca com estrias radiais hipointensas (pele de tigre). Diagnóstico mais provável:",
+   "opcoes": [
+    "Leucodistrofia metacromática",
+    "Adrenoleucodistrofia ligada ao X",
+    "Esclerose múltipla",
+    "Encefalite viral"
+   ],
+   "correta": 0,
+   "explicacao": "Padrão tigroide.",
+   "ref": "Osborn — Doenças metabólicas hereditárias",
+   "img": {
+    "src": "img/neuro_ldm_tigroide.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Late_infantile_metachromatic_leukodystrophy_cranial_MRI.gif",
+    "credito": "HR Liaw, HF Lee, CS Chi · Wikimedia Commons",
+    "licenca": "CC BY 4.0",
+    "alt": "RM T2: padrão tigroide na leucodistrofia metacromática"
+   }
+  },
+  {
+   "enunciado": "FLAIR com hipersinal simétrico da substância branca e espectroscopia com colina e lactato altos e NAA baixo, em criança com regressão motora. Enzima deficiente na hipótese principal:",
+   "opcoes": [
+    "Arilsulfatase A",
+    "Hexosaminidase A",
+    "Galactocerebrosidase",
+    "Aspartoacilase"
+   ],
+   "correta": 0,
+   "explicacao": "Leucodistrofia metacromática.",
+   "ref": "Osborn — Doenças metabólicas hereditárias",
+   "img": {
+    "src": "img/neuro_ldm_flair.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Metachromatic_leukostristrophy.jpg",
+    "credito": "Gilda Belli et al. · Wikimedia Commons",
+    "licenca": "CC BY 4.0",
+    "alt": "RM FLAIR e espectroscopia: leucodistrofia metacromática"
+   }
+  },
+  {
+   "enunciado": "Leucodistrofia com predomínio parieto-occipital e borda de realce na frente de desmielinização:",
+   "opcoes": [
+    "Adrenoleucodistrofia ligada ao X",
+    "Doença de Alexander",
+    "Canavan",
+    "Leucodistrofia metacromática"
+   ],
+   "correta": 0,
+   "explicacao": "Esplênio primeiro.",
+   "ref": "Osborn — Doenças metabólicas hereditárias"
+  },
+  {
+   "enunciado": "Leucodistrofia com macrocefalia e pico de NAA muito alto:",
+   "opcoes": [
+    "Canavan",
+    "Krabbe",
+    "Alexander",
+    "Metacromática"
+   ],
+   "correta": 0,
+   "explicacao": "Deficiência de aspartoacilase.",
+   "ref": "Osborn — Doenças metabólicas hereditárias"
+  },
+  {
+   "enunciado": "Leucodistrofia com predomínio frontal, macrocefalia e realce periventricular:",
+   "opcoes": [
+    "Alexander",
+    "Canavan",
+    "Adrenoleucodistrofia",
+    "Krabbe"
+   ],
+   "correta": 0,
+   "explicacao": "GFAP.",
+   "ref": "Osborn — Doenças metabólicas hereditárias"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Leucodistrofia metacromática",
+   "resposta": "Arilsulfatase A; simétrica periventricular, poupa fibras em U; padrão tigroide."
+  },
+  {
+   "enunciado": "Padrões das leucodistrofias",
+   "resposta": "ALD: posterior com borda de realce; Alexander: frontal; Canavan: NAA alto; Krabbe: tálamos densos."
+  }
+ ]
+}
