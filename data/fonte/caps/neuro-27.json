@@ -1,0 +1,89 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Metástases cerebrais: padrões que caem\n- Localização típica na **junção substância cinzenta-branca** e nos territórios terminais; **edema vasogênico** desproporcional ao tamanho; múltiplas lesões sugerem metástase, mas lesão única é comum.\n- A **fossa posterior** é sítio frequente no adulto; massa cerebelar nova em adulto deve levar a pensar primeiro em **metástase**.\n- **Metástases hemorrágicas**: melanoma, carcinoma de células renais, tireoide e coriocarcinoma (e, em números absolutos, pulmão e mama, pelo maior número de casos). Hematoma com nível líquido ou heterogêneo, sem causa clara, merece RM com contraste para procurar tumor.\n- Melanoma pode ter **hipersinal em T1** por melanina ou sangue.\n- A RM com contraste é o exame de escolha; doses e sequências 3D aumentam a detecção de lesões pequenas.\n\n@img neuro_metastases_cerebelares_rim.jpg | Metástases cerebelares de carcinoma de células renais (RM T2, T1 e T1 com contraste; descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Zerebellaere Metastasen bei Nierenzellkarzinom 54M - MR - 001.jpg\n\n@img neuro_metastase_melanoma_hemorragica.jpg | Mulher de 59 anos com metástase cerebral conhecida de melanoma no lobo frontal esquerdo, com hemiplegia direita, afasia e confusão agudas: RM T2 axial com grande hematoma com nível líquido-líquido (descrição da fonte). | Laughlin Dawes | CC BY 3.0 | Melanoma met ax t2.jpg\n\n@img neuro_metastase_flair_edema.jpg | RM FLAIR de metástase cerebral com edema ao redor (descrição da fonte). | Drahreg01 | CC BY-SA 4.0 | HirnmetastaseMR001.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "RM de adulto com câncer renal mostra lesões cerebelares com realce e edema. Diagnóstico mais provável:",
+   "opcoes": [
+    "Metástases",
+    "Hemangioblastoma obrigatoriamente",
+    "Meduloblastoma",
+    "Infarto"
+   ],
+   "correta": 0,
+   "explicacao": "Massa cerebelar no adulto: metástase primeiro.",
+   "ref": "Osborn — Metástases e síndromes paraneoplásicas",
+   "img": {
+    "src": "img/neuro_metastases_cerebelares_rim.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Zerebellaere_Metastasen_bei_Nierenzellkarzinom_54M_-_MR_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM: metástases cerebelares de câncer renal"
+   }
+  },
+  {
+   "enunciado": "Paciente com metástase cerebral de melanoma piora subitamente; T2 mostra grande hematoma com nível líquido-líquido. Mecanismo:",
+   "opcoes": [
+    "Hemorragia intratumoral (metástase hemorrágica)",
+    "Infarto venoso",
+    "Abscesso",
+    "Radionecrose"
+   ],
+   "correta": 0,
+   "explicacao": "Melanoma sangra com frequência.",
+   "ref": "Osborn — Metástases e síndromes paraneoplásicas",
+   "img": {
+    "src": "img/neuro_metastase_melanoma_hemorragica.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Melanoma_met_ax_t2.jpg",
+    "credito": "Laughlin Dawes · Wikimedia Commons",
+    "licenca": "CC BY 3.0",
+    "alt": "RM T2: metástase hemorrágica de melanoma"
+   }
+  },
+  {
+   "enunciado": "FLAIR mostra lesão com edema extenso desproporcional ao tamanho na junção cinzenta-branca. Esse edema é:",
+   "opcoes": [
+    "Vasogênico",
+    "Citotóxico",
+    "Intersticial",
+    "Osmótico"
+   ],
+   "correta": 0,
+   "explicacao": "Típico de metástase.",
+   "ref": "Osborn — Metástases e síndromes paraneoplásicas",
+   "img": {
+    "src": "img/neuro_metastase_flair_edema.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:HirnmetastaseMR001.jpg",
+    "credito": "Drahreg01 · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM FLAIR: metástase com edema"
+   }
+  },
+  {
+   "enunciado": "Metástases cerebrais tipicamente hemorrágicas incluem:",
+   "opcoes": [
+    "Melanoma, renal, tireoide e coriocarcinoma",
+    "Próstata e bexiga",
+    "Cólon e estômago",
+    "Mama sempre"
+   ],
+   "correta": 0,
+   "explicacao": "Mnemônico clássico.",
+   "ref": "Osborn — Metástases e síndromes paraneoplásicas"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Metástases hemorrágicas",
+   "resposta": "Melanoma, renal, tireoide, coriocarcinoma (pulmão/mama pelo número)."
+  },
+  {
+   "enunciado": "Massa cerebelar nova no adulto",
+   "resposta": "Pensar primeiro em metástase."
+  }
+ ]
+}
