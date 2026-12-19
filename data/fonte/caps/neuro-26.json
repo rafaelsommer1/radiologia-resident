@@ -1,0 +1,90 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Lesões da calota que o laudo deve nomear\n- **Displasia fibrosa**: expansão óssea com matriz em **vidro fosco** na TC, às vezes com áreas císticas e escleróticas; na RM o sinal é variável e pode realçar muito, simulando tumor, por isso a **TC é o exame que resolve**. Acomete mais o crânio facial e a base; pode estreitar forames e o canal óptico.\n- **Hemangioma intraósseo**: lesão lítica bem definida com **trabéculas radiadas** (\"raios de sol\" ou favo de mel), expandindo a díploe; hipersinal em T1 e T2 por gordura e vasos.\n- **Doença de Paget**: osteoporose circunscrita na fase lítica e, depois, espessamento da calota com aspecto em \"flocos de algodão\".\n- Diferencial de lesão lítica da calota: epidermoide (borda esclerótica), histiocitose (bordas biseladas), metástase e mieloma (múltiplas, sem borda) e o forame parietal normal.\n\n@img neuro_displasia_fibrosa_calota.jpg | Aspecto de displasia fibrosa da calota temporal esquerda: lesão em vidro fosco com zona lítica e centro esclerosado; sem confirmação histológica, mas compatível (TC axial; descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Fibroese Dysplasie Kalotte 63M - CT axial - 001.jpg\n\n@img neuro_hemangioma_calota.jpg | Aspecto de hemangioma da calota na TC e na RM T1 coronal sem contraste: defeito lítico bem delimitado com trabéculas internas, densidade de gordura e hipersinal em T1 por componente gorduroso (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Haemangiom der Schaedelkalotte 89W - CT und MR T1 - 001.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "TC da calota temporal mostra lesão expansiva em vidro fosco com zona lítica e centro esclerótico. Diagnóstico mais provável:",
+   "opcoes": [
+    "Displasia fibrosa",
+    "Metástase lítica",
+    "Meningioma intraósseo",
+    "Mieloma"
+   ],
+   "correta": 0,
+   "explicacao": "Vidro fosco é a chave.",
+   "ref": "Osborn — Outros tumores e lesões pseudotumorais",
+   "img": {
+    "src": "img/neuro_displasia_fibrosa_calota.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fibroese_Dysplasie_Kalotte_63M_-_CT_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: displasia fibrosa da calota"
+   }
+  },
+  {
+   "enunciado": "Lesão lítica da calota com trabéculas internas, densidade de gordura e hipersinal em T1. Diagnóstico:",
+   "opcoes": [
+    "Hemangioma intraósseo",
+    "Histiocitose",
+    "Epidermoide",
+    "Metástase"
+   ],
+   "correta": 0,
+   "explicacao": "Trabéculas radiadas e gordura.",
+   "ref": "Osborn — Outros tumores e lesões pseudotumorais",
+   "img": {
+    "src": "img/neuro_hemangioma_calota.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Haemangiom_der_Schaedelkalotte_89W_-_CT_und_MR_T1_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC e RM: hemangioma da calota"
+   }
+  },
+  {
+   "enunciado": "Na displasia fibrosa craniana, o exame que melhor define a lesão é:",
+   "opcoes": [
+    "TC",
+    "RM com contraste",
+    "PET",
+    "Ultrassom"
+   ],
+   "correta": 0,
+   "explicacao": "RM pode simular tumor.",
+   "ref": "Osborn — Outros tumores e lesões pseudotumorais"
+  },
+  {
+   "enunciado": "Lesão lítica da calota com borda esclerótica bem definida, sem trabéculas, sugere:",
+   "opcoes": [
+    "Epidermoide",
+    "Mieloma",
+    "Metástase",
+    "Paget lítico"
+   ],
+   "correta": 0,
+   "explicacao": "Borda esclerótica.",
+   "ref": "Osborn — Outros tumores e lesões pseudotumorais"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Displasia fibrosa no crânio",
+   "resposta": "Vidro fosco na TC; RM engana (realce)."
+  },
+  {
+   "enunciado": "Hemangioma da calota",
+   "resposta": "Lítica com trabéculas radiadas; gordura (T1 alto)."
+  },
+  {
+   "enunciado": "Paget na calota",
+   "resposta": "Osteoporose circunscrita → flocos de algodão."
+  },
+  {
+   "enunciado": "Lítica da calota: diferencial",
+   "resposta": "Epidermoide, HCL, metástase/mieloma, hemangioma, forame parietal."
+  }
+ ]
+}

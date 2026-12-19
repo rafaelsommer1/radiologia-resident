@@ -1,0 +1,63 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Leucoencefalopatia multifocal progressiva (LEMP)\n- Infecção oportunista pelo **vírus JC** que destrói oligodendrócitos; ocorre na aids, em outras imunodeficiências e com imunobiológicos (p. ex., natalizumabe).\n- Lesões **assimétricas** da substância branca subcortical, comprometendo as **fibras em U**, com hipersinal em T2/FLAIR e hipossinal em T1; em geral **sem efeito de massa** e **sem realce** (realce periférico sugere síndrome inflamatória de reconstituição imune).\n- Na difusão, a **borda** ativa da lesão costuma ter sinal alto, com centro de difusão facilitada.\n- Diferencial com encefalite pelo HIV: esta é **simétrica**, periventricular, poupa as fibras em U e acompanha atrofia.\n\n@img neuro_lemp.jpg | Leucoencefalopatia multifocal progressiva na RM em paciente com imunodeficiência comum variável que abriu o quadro com crise convulsiva: à esquerda T2 axial, à direita difusão (descrição da fonte). | Hellerhoff | CC BY-SA 3.0 | Progressive multifokale Leukenzephalopathie - MRT T2ax DWIax - 001.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "Paciente imunodeficiente com crise convulsiva. RM: lesão assimétrica da substância branca subcortical com hipersinal em T2 e borda com sinal alto na difusão, sem efeito de massa. Diagnóstico mais provável:",
+   "opcoes": [
+    "Leucoencefalopatia multifocal progressiva",
+    "Encefalite pelo HIV",
+    "Linfoma primário do SNC",
+    "Toxoplasmose"
+   ],
+   "correta": 0,
+   "explicacao": "Vírus JC; fibras em U acometidas.",
+   "ref": "Osborn — HIV/aids",
+   "img": {
+    "src": "img/neuro_lemp.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Progressive_multifokale_Leukenzephalopathie_-_MRT_T2ax_DWIax_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "RM T2 e difusão: LEMP"
+   }
+  },
+  {
+   "enunciado": "Diferença entre LEMP e encefalite pelo HIV:",
+   "opcoes": [
+    "LEMP é assimétrica e acomete fibras em U; HIV é simétrica e periventricular",
+    "LEMP sempre realça",
+    "HIV causa massa com realce em anel",
+    "Não há diferença"
+   ],
+   "correta": 0,
+   "explicacao": "Distribuição.",
+   "ref": "Osborn — HIV/aids"
+  },
+  {
+   "enunciado": "Realce periférico numa lesão de LEMP após início de antirretroviral sugere:",
+   "opcoes": [
+    "Síndrome inflamatória de reconstituição imune",
+    "Linfoma",
+    "Abscesso piogênico",
+    "Infarto"
+   ],
+   "correta": 0,
+   "explicacao": "IRIS.",
+   "ref": "Osborn — HIV/aids"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "LEMP",
+   "resposta": "Vírus JC; substância branca subcortical assimétrica, fibras em U, sem massa nem realce."
+  },
+  {
+   "enunciado": "LEMP × encefalite pelo HIV",
+   "resposta": "Assimétrica com fibras em U × simétrica periventricular poupando fibras em U."
+  }
+ ]
+}

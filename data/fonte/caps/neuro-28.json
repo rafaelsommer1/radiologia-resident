@@ -1,0 +1,82 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Cistos intraventriculares e do plexo coroide\n- **Cisto aracnoide**: segue o **liquor em todas as sequências**, inclusive FLAIR (suprime) e difusão (sem restrição); paredes finas, sem realce. Mais comum na fossa média e retrocerebelar; intraventricular é raro e pode deslocar ou obstruir.\n- **Cisto/xantogranuloma do plexo coroide**: lesões no **glomo do átrio**, frequentemente **bilaterais**, em adultos e idosos; na RM costumam ter **sinal alto na difusão** e às vezes calcificação de borda. São incidentais.\n- **Cisto epidermoide**: também parece liquor em T1/T2, mas **não suprime totalmente no FLAIR** e **restringe na difusão**, com contornos lobulados que envolvem vasos e nervos.\n- **Cisto ependimário**: cisto de parede fina dentro do ventrículo, sem realce; diferencial com cisto aracnoide intraventricular é difícil e geralmente sem consequência.\n- **Cisto coloide**: no forame de Monro, frequentemente hiperdenso na TC; risco de hidrocefalia aguda.\n\n@img neuro_cisto_aracnoide_intraventricular.jpg | Cisto aracnoide intraventricular no ventrículo lateral esquerdo (TC sem contraste axial, coronal e sagital; descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Intraventrikulaere Arachnoidalzyste links 88M - CT - 001.jpg\n\n@img neuro_xantogranulomas_plexo.jpg | Xantogranulomas bilaterais do plexo coroide (TC axial, coronal e sagital; descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Xanthogranulome des Plexus choroideus beidseits 61M - CT - 001.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "TC mostra lesão cística de densidade liquórica dentro do ventrículo lateral esquerdo, com parede fina. Diagnóstico mais provável:",
+   "opcoes": [
+    "Cisto aracnoide intraventricular",
+    "Cisto coloide",
+    "Papiloma do plexo coroide",
+    "Neurocisticercose calcificada"
+   ],
+   "correta": 0,
+   "explicacao": "Segue o liquor.",
+   "ref": "Osborn — Cistos não neoplásicos",
+   "img": {
+    "src": "img/neuro_cisto_aracnoide_intraventricular.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Intraventrikulaere_Arachnoidalzyste_links_88M_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: cisto aracnoide intraventricular"
+   }
+  },
+  {
+   "enunciado": "Idoso com lesões nodulares bilaterais no glomo do plexo coroide dos átrios, sem efeito de massa. Diagnóstico mais provável:",
+   "opcoes": [
+    "Xantogranulomas do plexo coroide",
+    "Metástases",
+    "Papiloma bilateral",
+    "Meningiomas intraventriculares"
+   ],
+   "correta": 0,
+   "explicacao": "Incidentais, restringem na difusão.",
+   "ref": "Osborn — Cistos não neoplásicos",
+   "img": {
+    "src": "img/neuro_xantogranulomas_plexo.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Xanthogranulome_des_Plexus_choroideus_beidseits_61M_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: xantogranulomas do plexo coroide"
+   }
+  },
+  {
+   "enunciado": "Cisto que parece liquor em T1 e T2, mas não suprime no FLAIR e restringe na difusão:",
+   "opcoes": [
+    "Epidermoide",
+    "Cisto aracnoide",
+    "Cisto ependimário",
+    "Cisto porencefálico"
+   ],
+   "correta": 0,
+   "explicacao": "Difusão diferencia.",
+   "ref": "Osborn — Cistos não neoplásicos"
+  },
+  {
+   "enunciado": "Cisto no forame de Monro, hiperdenso na TC, com risco de hidrocefalia aguda:",
+   "opcoes": [
+    "Cisto coloide",
+    "Cisto aracnoide",
+    "Cisto pineal",
+    "Cisto de Rathke"
+   ],
+   "correta": 0,
+   "explicacao": "Urgência potencial.",
+   "ref": "Osborn — Cistos não neoplásicos"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Cisto aracnoide × epidermoide",
+   "resposta": "Liquor em tudo × FLAIR sem supressão e difusão alta."
+  },
+  {
+   "enunciado": "Xantogranuloma do plexo",
+   "resposta": "Glomo atrial bilateral, idoso, difusão alta; incidental."
+  }
+ ]
+}

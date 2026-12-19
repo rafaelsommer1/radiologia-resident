@@ -1,0 +1,75 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Schwannoma vestibular: formas atípicas\n- O schwannoma vestibular típico é uma massa do **ângulo pontocerebelar** que se estende ao **conduto auditivo interno** (aspecto em \"casquinha de sorvete\"), alargando o poro acústico.\n- Em tumores maiores, **degeneração cística** e **hemorragia** são frequentes; a forma cística pode crescer mais rápido e aderir aos nervos adjacentes.\n- Diferencial com meningioma do ângulo: o meningioma tem base dural larga, ângulo obtuso com o osso, cauda dural, calcificação e raramente entra no conduto; o schwannoma raramente calcifica.\n- Epidermoide: não realça e **restringe** na difusão; cisto aracnoide segue o liquor em todas as sequências.\n- **Schwannomas vestibulares bilaterais** definem a neurofibromatose tipo 2 (schwannomatose relacionada ao NF2).\n\n@img neuro_schwannoma_cistico_apc.jpg | Schwannoma cístico do ângulo pontocerebelar (confirmado na cirurgia): aspecto multicístico com realce septal; sinais de sangramento (nível em T2, SWI) após queda; acima T2, difusão e T2 sagital, abaixo SWI e T1 com contraste (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Zystisches Schwannom des Kleinhirnbrueckenwinkels 70W - MR - 001.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "RM do ângulo pontocerebelar mostra massa multicística com realce septal e nível líquido em T2. Diagnóstico mais provável:",
+   "opcoes": [
+    "Schwannoma vestibular cístico",
+    "Epidermoide",
+    "Cisto aracnoide",
+    "Meningioma calcificado"
+   ],
+   "correta": 0,
+   "explicacao": "Degeneração cística/hemorragia é comum.",
+   "ref": "Osborn — Tumores dos nervos cranianos e das bainhas",
+   "img": {
+    "src": "img/neuro_schwannoma_cistico_apc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Zystisches_Schwannom_des_Kleinhirnbrueckenwinkels_70W_-_MR_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM: schwannoma cístico do ângulo pontocerebelar"
+   }
+  },
+  {
+   "enunciado": "Lesão do ângulo pontocerebelar sem realce e com restrição à difusão:",
+   "opcoes": [
+    "Epidermoide",
+    "Schwannoma",
+    "Meningioma",
+    "Cisto aracnoide"
+   ],
+   "correta": 0,
+   "explicacao": "Difusão separa do cisto aracnoide.",
+   "ref": "Osborn — Tumores dos nervos cranianos e das bainhas"
+  },
+  {
+   "enunciado": "Schwannomas vestibulares bilaterais indicam:",
+   "opcoes": [
+    "Neurofibromatose tipo 2",
+    "Neurofibromatose tipo 1",
+    "Von Hippel-Lindau",
+    "Esclerose tuberosa"
+   ],
+   "correta": 0,
+   "explicacao": "Critério diagnóstico.",
+   "ref": "Osborn — Tumores dos nervos cranianos e das bainhas"
+  },
+  {
+   "enunciado": "Achado que favorece meningioma sobre schwannoma no ângulo pontocerebelar:",
+   "opcoes": [
+    "Base dural larga com calcificação e cauda dural",
+    "Extensão ao conduto auditivo interno",
+    "Degeneração cística",
+    "Alargamento do poro acústico"
+   ],
+   "correta": 0,
+   "explicacao": "Schwannoma entra no conduto.",
+   "ref": "Osborn — Tumores dos nervos cranianos e das bainhas"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Schwannoma × meningioma do APC",
+   "resposta": "Conduto alargado, sem calcificação × base dural larga, cauda, calcificação."
+  },
+  {
+   "enunciado": "Schwannomas vestibulares bilaterais",
+   "resposta": "NF2."
+  }
+ ]
+}

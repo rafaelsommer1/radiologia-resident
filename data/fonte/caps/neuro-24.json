@@ -1,0 +1,82 @@
+{
+ "secoes": [
+  {
+   "titulo": "Complemento: casos em imagem",
+   "md": "#### Linfoma no SNC: por que ele restringe\n- Linfomas são tumores de **alta celularidade**: hiperdensos na TC sem contraste, com sinal baixo a intermediário em T2 e **restrição à difusão** (ADC baixo). Em imunocompetentes, o realce é sólido e homogêneo; em imunodeprimidos, necrose e realce em anel são mais comuns.\n- O **linfoma primário** prefere a substância branca periventricular, o corpo caloso e os núcleos da base. O **secundário** (sistêmico) acomete mais as **leptomeninges** e a dura, mas pode ter lesões parenquimatosas.\n- Corticoide antes da biópsia pode fazer a lesão regredir e prejudicar o diagnóstico.\n- PET-FDG mostra captação alta, útil para separar de toxoplasmose em imunodeprimidos.\n\n@img neuro_linfoma_secundario_snc.jpg | Acometimento cerebral e cerebelar por linfoma até então mediastinal: acima T2, difusão, T1 sem contraste e FLAIR sagital; abaixo PET, ADC e T1 com contraste axial e sagital (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Zerebrale Mitbeteiligung bei ansonsten mediastinalem Lymphom 45M - MR und PET - 001.jpg\n\n#### Histiocitose de células de Langerhans no crânio\n- Lesão **lítica** em \"saca-bocado\" da calota, com **bordas biseladas** (destruição desigual das tábuas interna e externa), às vezes com sequestro ósseo central (\"botão\"); massa de partes moles com realce.\n- Mais comum em crianças; no eixo hipotálamo-hipofisário causa **diabetes insípido** com **haste espessada** e perda do brilho da neuro-hipófise em T1.\n\n@img neuro_granuloma_eosinofilico_calota.jpg | Granuloma eosinofílico da calota craniana: acima radiografia, RM sagital T1 e T2; abaixo ultrassom, RM coronal T1 e FLAIR sagital (descrição da fonte). | Hellerhoff | CC BY-SA 4.0 | Eosinophiles Granulom der Schaedelkalotte 5W - MR CR US - 001.jpg\n"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "Paciente com linfoma mediastinal desenvolve lesões cerebrais e cerebelares com ADC baixo e realce, e captação no PET. Por que o linfoma restringe a difusão?",
+   "opcoes": [
+    "Alta celularidade",
+    "Necrose liquefeita",
+    "Hemorragia crônica",
+    "Calcificação"
+   ],
+   "correta": 0,
+   "explicacao": "Hipercelular.",
+   "ref": "Osborn — Linfomas, tumores hematopoiéticos e histiocíticos",
+   "img": {
+    "src": "img/neuro_linfoma_secundario_snc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Zerebrale_Mitbeteiligung_bei_ansonsten_mediastinalem_Lymphom_45M_-_MR_und_PET_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "RM e PET: linfoma secundário no SNC"
+   }
+  },
+  {
+   "enunciado": "Criança com lesão lítica da calota, bordas biseladas e massa de partes moles na RM. Diagnóstico mais provável:",
+   "opcoes": [
+    "Histiocitose de células de Langerhans (granuloma eosinofílico)",
+    "Hemangioma da calota",
+    "Displasia fibrosa",
+    "Mieloma"
+   ],
+   "correta": 0,
+   "explicacao": "Bordas biseladas.",
+   "ref": "Osborn — Linfomas, tumores hematopoiéticos e histiocíticos",
+   "img": {
+    "src": "img/neuro_granuloma_eosinofilico_calota.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Eosinophiles_Granulom_der_Schaedelkalotte_5W_-_MR_CR_US_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia, US e RM: granuloma eosinofílico da calota"
+   }
+  },
+  {
+   "enunciado": "Linfoma secundário (sistêmico) do SNC acomete preferencialmente:",
+   "opcoes": [
+    "Leptomeninges e dura",
+    "Corpo caloso apenas",
+    "Córtex occipital",
+    "Hipocampo"
+   ],
+   "correta": 0,
+   "explicacao": "Primário: parênquima periventricular.",
+   "ref": "Osborn — Linfomas, tumores hematopoiéticos e histiocíticos"
+  },
+  {
+   "enunciado": "Diabetes insípido em criança com haste hipofisária espessada sugere:",
+   "opcoes": [
+    "Histiocitose de células de Langerhans",
+    "Adenoma hipofisário",
+    "Cisto de Rathke",
+    "Craniofaringioma calcificado"
+   ],
+   "correta": 0,
+   "explicacao": "Também germinoma.",
+   "ref": "Osborn — Linfomas, tumores hematopoiéticos e histiocíticos"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Linfoma: imagem",
+   "resposta": "Hiperdenso na TC, T2 baixo, ADC baixo, realce homogêneo (imunocompetente)."
+  },
+  {
+   "enunciado": "HCL na calota",
+   "resposta": "Lítica, bordas biseladas, sequestro em botão."
+  }
+ ]
+}
