@@ -35,6 +35,8 @@ neuro_partes = {}
 for c in plano['capitulos']:
     neuro_partes.setdefault(c['parte'], []).append((c['n'], c['titulo'], c.get('pagina')))
 neuro_partes.setdefault('C', []).append((101, 'Neuroanatomia e técnicas de imagem', None))
+neuro_partes['C'].append((102, 'Coluna vertebral e medula (questões do CBR)', None))
+neuro_partes['C'].append((103, 'Cabeça e pescoço (questões do CBR)', None))
 NOMES_PARTE = {'C': 'Complementar (fora do Osborn)', 'I': 'Trauma', 'II': 'Hemorragias não traumáticas e lesões vasculares', 'III': 'Infecção, inflamação e doenças desmielinizantes',
                'IV': 'Neoplasias, cistos e lesões pseudotumorais', 'V': 'Distúrbios tóxicos, metabólicos, degenerativos e do LCS',
                'VI': 'Malformações congênitas do crânio e do encéfalo'}
@@ -102,6 +104,23 @@ for f in glob.glob(os.path.join(RAIZ, 'data', 'fonte', 'caps', '*.json')):
                 q['opcoes'] = [q['opcoes'][i] for i in ordem]
             c[k].append(q)
 
+# ---------- questões oficiais das provas do CBR (texto integral, com crédito) ----------
+_cbr_provas = ler(os.path.join(RAIZ, 'data', 'fonte', 'cbr', 'provas.json'))
+for q in ler(os.path.join(RAIZ, 'data', 'fonte', 'cbr', 'questoes.json')):
+    if q['g'] == 'anulada':
+        continue
+    pr = _cbr_provas[q['p']]
+    letra = q['g']
+    origem = f"{pr['nome']}, questão {q['n']}"
+    x = {'id': f"{q['a']}.{q['cap']}.cbr-{q['p']}-{q['n']}", 'tipo': 'mc', 'cbr': {'p': q['p'], 'n': q['n'], 'url': pr['url']},
+         'tema': origem,
+         'enunciado': q['enunciado'], 'opcoes': q['opcoes'], 'correta': 'ABCDE'.index(letra),
+         'explicacao': f"Gabarito oficial do CBR: **letra {letra}**." + (f" ({pr['obs']})" if pr.get('obs') else '') + f" Tema: {q['tema']}.",
+         'ref': f"Fonte: Colégio Brasileiro de Radiologia e Diagnóstico por Imagem (CBR), {origem}. Reproduzida para fins acadêmicos."}
+    if q.get('img'):
+        x['img'] = {'src': q['img'], 'fonte': pr['url'], 'credito': 'CBR · ' + origem, 'licenca': 'reprodução para fins acadêmicos', 'alt': 'Imagens do caso: ' + origem}
+    cap(q['a'], q['cap'])['questoes'].append(x)
+
 # questões com imagem primeiro
 for c in caps.values():
     c['questoes'].sort(key=lambda q: 0 if q.get('img') else 1)
@@ -120,6 +139,7 @@ def area_de(id_, nome, livro, edicao, nota, partes):
             if c:
                 e['nq'] = len(c['questoes']); e['nf'] = len(c['flash'])
                 e['ni'] = sum(1 for q in c['questoes'] if q.get('img'))
+                e['ncbr'] = sum(1 for q in c['questoes'] if q.get('cbr'))
                 e['resumo'] = bool(c['secoes'])
                 if c['roteiro']:
                     e['de'] = min(r['data'] for r in c['roteiro']); e['ate'] = max(r['data'] for r in c['roteiro'])

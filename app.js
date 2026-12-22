@@ -169,14 +169,14 @@ function imagemHTML(q){
  <div class="cred">${esc(q.img.credito||'')}${q.img.licenca?' · '+esc(q.img.licenca):''}${f?` · <a href="${esc(f)}" target="_blank" rel="noopener">fonte</a>`:''}</div>`;
 }
 function itemHTML(q,r){
- const tag={mc:'Múltipla escolha',caso:'Caso clínico',flash:'Flashcard'}[q.tipo]||'Questão';
- let h=`<div class="qtag">${tag}${q.tema?' · '+esc(q.tema):''}${q.modalidade?' · '+esc(q.modalidade):''}</div>`+imagemHTML(q);
+ const tag=q.cbr?'🏛️ Questão oficial do CBR':({mc:'Múltipla escolha',caso:'Caso clínico',flash:'Flashcard'}[q.tipo]||'Questão');
+ let h=`<div class="qtag${q.cbr?' cbr':''}">${tag}${q.tema?' · '+esc(q.tema):''}${q.modalidade?' · '+esc(q.modalidade):''}</div>`+imagemHTML(q);
  h+=`<div style="margin:10px 0 4px;font-weight:500">${md(q.enunciado)}</div>`;
  if(q.tipo==='mc'||!q.tipo){
   const ri=r&&typeof r.i==='number'?r.i:null;
   (q.opcoes||[]).forEach((o,i)=>{let c='opt';if(ri!==null){if(i===q.correta)c+=' ok';else if(i===ri)c+=' bad'}
    h+=`<button class="${c}" data-q="${esc(q.id)}" data-i="${i}" ${ri!==null?'disabled':''}>${String.fromCharCode(65+i)}) ${esc(o)}</button>`});
-  if(ri!==null)h+=`<div class="exp"><b>${ri===q.correta?'✓ Correto.':'✗ Errado.'}</b> ${md(q.explicacao)}${q.novidade?`<div class="nov"><b>🆕 Atualização da literatura</b>${md(q.novidade)}</div>`:''}${q.ref?`<p class="mut">📖 ${esc(q.ref)}</p>`:''}</div>`;
+  if(ri!==null)h+=`<div class="exp"><b>${ri===q.correta?'✓ Correto.':'✗ Errado.'}</b> ${md(q.explicacao)}${q.novidade?`<div class="nov"><b>🆕 Atualização da literatura</b>${md(q.novidade)}</div>`:''}${q.ref?`<p class="mut">📖 ${esc(q.ref)}</p>`:''}${q.cbr&&urlSegura(q.cbr.url||'')?`<p class="mut"><a href="${esc(urlSegura(q.cbr.url))}" target="_blank" rel="noopener">Abrir a prova original no site do CBR</a></p>`:''}</div>`;
  }else{
   if(!r||!r.rev)h+=`<div class="row" style="justify-content:center;margin-top:10px"><button class="btn p" data-rev="${esc(q.id)}">Mostrar resposta</button></div>`;
   else{
@@ -228,7 +228,7 @@ function vArea(){
  for(const p of a.partes){
   h+=`<div class="parte">${/^\d+$|^[IVX]+$/.test(p.id)?'Parte '+esc(p.id)+' · ':''}${esc(p.nome)}</div>`;
   for(const c of p.caps){const k=ckey(a.id,c.n);const tem=c.nq||c.nf;const r=s.caps[k];
-   const info=tem?[c.resumo?'resumo':'',c.nq?c.nq+' questões':'',c.ni?c.ni+' com imagem':'',c.nf?c.nf+' flashcards':''].filter(Boolean).join(' · '):'em preparação';
+   const info=tem?[c.resumo?'resumo':'',c.nq?c.nq+' questões':'',c.ni?c.ni+' com imagem':'',c.nf?c.nf+' flashcards':'',c.ncbr?c.ncbr+' do CBR':''].filter(Boolean).join(' · '):'em preparação';
    const datas=c.de?` · sugerido ${fmtData(c.de)}${c.ate&&c.ate!==c.de?'–'+fmtData(c.ate):''}`:'';
    h+=`<button class="caprow${cc[k]?' done':''}${tem?'':' vazio'}" ${tem?`data-cap="${a.id}/${c.n}"`:'disabled'}>${cc[k]?'<span class="ok-dot">✓</span>':'<span class="no-dot"></span>'}<span class="num">${c.n>200?'+':c.n}</span><span class="t">${esc(c.titulo)}<small>${esc(info)}${datas}</small></span><span class="st">${r?`${r.n} feitas · ${pct(r.a,r.e)}%`:''}</span></button>`}
  }
@@ -259,18 +259,19 @@ function vCap(){
  }else h+=vPratica(k,rota.aba==='flash'?'f':'q',c);
  return h;
 }
-function montaPratica(k,tipo,c,soImg){
- let lst=tipo==='f'?c.flash:c.questoes;if(soImg)lst=lst.filter(q=>imgSrc(q.img));
+const filtraLst=(lst,soImg,soCbr)=>lst.filter(q=>(!soImg||imgSrc(q.img))&&(!soCbr||q.cbr));
+function montaPratica(k,tipo,c,soImg,soCbr){
+ let lst=filtraLst(tipo==='f'?c.flash:c.questoes,soImg,soCbr);
  const novas=lst.filter(q=>!meu[q.id]).map(q=>q.id);
  const erradas=lst.filter(q=>meu[q.id]&&meu[q.id].erros>meu[q.id].acertos).map(q=>q.id);
- return {chave:k,tipo,soImg:!!soImg,fila:novas.concat(erradas),pos:0,resp:{},certas:0,total:lst.length};
+ return {chave:k,tipo,soImg:!!soImg,soCbr:!!soCbr,fila:novas.concat(erradas),pos:0,resp:{},certas:0,total:lst.length};
 }
 function vPratica(k,tipo,c){
  if(!pratica||pratica.chave!==k||pratica.tipo!==tipo)pratica=montaPratica(k,tipo,c,false);
  const p=pratica;const nome=tipo==='f'?'flashcards':'questões';
- const temImg=tipo==='q'&&c.questoes.some(q=>imgSrc(q.img));
- let h=`<div class="row" style="justify-content:space-between;margin-bottom:10px"><span class="mut">${p.fila.length?`${Math.min(p.pos+1,p.fila.length)} de ${p.fila.length} · ${p.certas} certas`:''}</span>${temImg?`<label class="mut row"><input type="checkbox" class="chk" data-soimg="1" ${p.soImg?'checked':''}> só com imagem</label>`:''}</div>`;
- if(!p.fila.length)return h+`<div class="card"><h2>Tudo feito por aqui</h2><p class="mut">Você já respondeu todos os ${nome} deste capítulo${p.soImg?' com imagem':''} sem pendências. Eles voltam na aba Revisão, em intervalos crescentes.</p><button class="btn" data-refazer="1">Refazer todos</button></div>`;
+ const temImg=tipo==='q'&&c.questoes.some(q=>imgSrc(q.img)),temCbr=tipo==='q'&&c.questoes.some(q=>q.cbr);
+ let h=`<div class="row" style="justify-content:space-between;margin-bottom:10px"><span class="mut">${p.fila.length?`${Math.min(p.pos+1,p.fila.length)} de ${p.fila.length} · ${p.certas} certas`:''}</span><span class="row" style="gap:12px">${temImg?`<label class="mut row"><input type="checkbox" class="chk" data-soimg="1" ${p.soImg?'checked':''}> só com imagem</label>`:''}${temCbr?`<label class="mut row"><input type="checkbox" class="chk" data-socbr="1" ${p.soCbr?'checked':''}> só provas do CBR</label>`:''}</span></div>`;
+ if(!p.fila.length)return h+`<div class="card"><h2>Tudo feito por aqui</h2><p class="mut">Você já respondeu todos os ${nome} deste capítulo${p.soImg?' com imagem':''}${p.soCbr?' das provas do CBR':''} sem pendências. Eles voltam na aba Revisão, em intervalos crescentes.</p><button class="btn" data-refazer="1">Refazer todos</button></div>`;
  if(p.pos>=p.fila.length)return h+`<div class="card"><h2>${p.certas} de ${p.fila.length} certas</h2><p class="mut">As erradas voltam amanhã na Revisão; as certas, em alguns dias.</p><div class="row"><button class="btn p" data-refazer="0">Continuar</button>${concluidos()[k]?'':`<button class="btn" data-concluir="${k}">Marcar capítulo como concluído</button>`}</div></div>`;
  const q=itemPorId(p.fila[p.pos]);const r=p.resp[q.id]||null;
  h+=`<div class="card${q.tipo==='flash'?' flash':''}">${itemHTML(q,r)}`;
@@ -364,7 +365,7 @@ const filtro={b:100,c:100,inv:false};
 function aplicaFiltro(){const i=$('#qimg');if(i)i.style.filter=`brightness(${filtro.b}%) contrast(${filtro.c}%)${filtro.inv?' invert(1)':''}`}
 function resetFiltro(){filtro.b=100;filtro.c=100;filtro.inv=false}
 document.addEventListener('input',e=>{const f=e.target.dataset&&e.target.dataset.f;if(f){filtro[f]=+e.target.value;aplicaFiltro()}});
-document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.soimg){const c=caps[pratica.chave];pratica=montaPratica(pratica.chave,'q',c,e.target.checked);render()}});
+document.addEventListener('change',e=>{const d=e.target.dataset||{};if(d.soimg||d.socbr){const c=caps[pratica.chave];pratica=montaPratica(pratica.chave,'q',c,d.soimg?e.target.checked:pratica.soImg,d.socbr?e.target.checked:pratica.soCbr);render()}});
 document.addEventListener('submit',async e=>{
  if(e.target.id==='fCfg'){e.preventDefault();const f=new FormData(e.target);const num=(v,lo,hi,d)=>{v=parseInt(v,10);return isNaN(v)?d:Math.min(hi,Math.max(lo,v))};
   const c={ret:+f.get('ret')||0.9,revDia:num(f.get('revDia'),0,2000,100),sessao:num(f.get('sessao'),5,200,30),max:+f.get('max')||365};
@@ -397,7 +398,7 @@ document.addEventListener('click',e=>{
  if(d.cap){const [a,n]=d.cap.split('/');pratica=null;ir({v:'cap',area:a,n:+n,aba:'resumo'});return}
  if(d.aba){ir({...rota,aba:d.aba});return}
  if(d.concluir){marcarCap(d.concluir,!concluidos()[d.concluir]);return}
- if(d.refazer!==undefined){const c=caps[pratica.chave];if(d.refazer==='1'){const lst=pratica.tipo==='f'?c.flash:c.questoes;pratica={...montaPratica(pratica.chave,pratica.tipo,c,pratica.soImg),fila:lst.filter(q=>!pratica.soImg||imgSrc(q.img)).map(q=>q.id)}}else pratica=montaPratica(pratica.chave,pratica.tipo,c,pratica.soImg);render();return}
+ if(d.refazer!==undefined){const c=caps[pratica.chave];if(d.refazer==='1'){const lst=pratica.tipo==='f'?c.flash:c.questoes;pratica={...montaPratica(pratica.chave,pratica.tipo,c,pratica.soImg,pratica.soCbr),fila:filtraLst(lst,pratica.soImg,pratica.soCbr).map(q=>q.id)}}else pratica=montaPratica(pratica.chave,pratica.tipo,c,pratica.soImg,pratica.soCbr);render();return}
  if(d.prox){const a=alvoAtual();if(a){a.pos++;resetFiltro();render();window.scrollTo(0,0)}return}
  if(d.novarev){rev=null;render();return}
  if(d.aluno){alunoAberto=alunoAberto===d.aluno?null:d.aluno;render();return}
