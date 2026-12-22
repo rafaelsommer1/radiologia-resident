@@ -40,7 +40,7 @@ GORE = {
   ('12', 'Peritônio e retroperitônio', [(108,'Anatomia e imagem do peritônio e do retroperitônio'),(109,'Vias de disseminação abdominal e pélvica'),(110,'Ascite e coleções peritoneais'),(111,'Lesões do mesentério e do omento'),(112,'Hérnias e parede abdominal')]),
   ('13', 'Pediatria', [(113,'Embriologia aplicada do trato GI'),(114,'Radiologia GI neonatal'),(115,'Esôfago pediátrico'),(116,'Estômago e duodeno pediátricos'),(117,'Delgado pediátrico'),(118,'Cólon pediátrico'),(119,'Vias biliares pediátricas'),(120,'Fígado pediátrico'),(121,'Pâncreas pediátrico'),(122,'Baço pediátrico'),(123,'Parede abdominal, peritônio e mesentério pediátricos')]),
   ('14', 'Problemas clínicos comuns', [(124,'Abdome agudo'),(125,'Hemorragia digestiva'),(126,'Trauma abdominal'),(127,'Resposta tumoral ao tratamento')]),
-  ('C', 'Complementar (fora do Gore & Levine)', [(201,'Rins e vias urinárias'),(202,'Adrenais'),(203,'Pelve feminina e masculina')]),
+  ('C', 'Complementar (fora do Gore & Levine)', [(201,'Rins e vias urinárias'),(202,'Adrenais'),(203,'Pelve feminina e masculina'),(204,'Física das radiações, radioproteção e RM (questões do CBR)')]),
  ]}
 
 WEBB = {
