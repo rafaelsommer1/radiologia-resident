@@ -4,53 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Baço: diagnóstico diferencial.\n- Heller MT, Harisinghani M, Neitlich JD, Yeghiayan P, Berland LL. Managing incidental findings on abdominal and pelvic CT and MRI, part 3: white paper of the ACR Incidental Findings Committee II on splenic and nodal findings. J Am Coll Radiol. 2013;10(11):833-839. doi:10.1016/j.jacr.2013.05.020\n- Coccolini F, Montori G, Catena F, et al. Splenic trauma: WSES classification and guidelines for adult and pediatric patients. World J Emerg Surg. 2017;12:40. doi:10.1186/s13017-017-0151-4\n",
  "questoes": [
   {
-   "enunciado": "TC coronal (imagem): esplenomegalia acentuada em paciente com leucemia. Causas de esplenomegalia maciça incluem:",
+   "enunciado": "Observe a TC com baço muito grande em leucemia. Em paciente do interior do Nordeste com febre, anemia e baço de 24 cm, que doença infecciosa lidera?",
    "opcoes": [
-    "Mielofibrose, LMC, calazar e malária",
-    "Anemia falciforme no adulto",
-    "Hemocromatose primária",
-    "Hamartoma"
-   ],
-   "correta": 0,
-   "explicacao": "Maciça.",
-   "ref": "Gore & Levine — Baço: diagnóstico diferencial",
-   "img": {
-    "src": "img/abd_esplenomegalia_llc.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Splenomegalie_bei_CLL_%28labeled%29.jpg",
-    "credito": "Hellerhoff (rotulagem: Mikael Häggström) · Wikimedia Commons",
-    "licenca": "CC BY-SA 3.0",
-    "alt": "TC coronal com baço muito aumentado"
-   }
-  },
-  {
-   "enunciado": "Maior eixo esplênico acima do qual se considera esplenomegalia no adulto:",
-   "opcoes": [
-    "Cerca de 12-13 cm",
-    "6 cm",
-    "8 cm",
-    "20 cm"
-   ],
-   "correta": 0,
-   "explicacao": "Medida.",
-   "ref": "Gore & Levine — Baço: diagnóstico diferencial",
-   "img": {
-    "src": "img/abd_esplenomegalia_llc.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Splenomegalie_bei_CLL_%28labeled%29.jpg",
-    "credito": "Hellerhoff (rotulagem: Mikael Häggström) · Wikimedia Commons",
-    "licenca": "CC BY-SA 3.0",
-    "alt": "TC coronal com baço muito aumentado"
-   }
-  },
-  {
-   "enunciado": "Infecção com risco de ruptura esplênica por esplenomegalia:",
-   "opcoes": [
+    "Calazar",
     "Mononucleose",
-    "Histoplasmose curada",
-    "Pneumocystis",
-    "Hidatidose calcificada"
+    "Tuberculose",
+    "Hepatite A",
+    "Dengue"
    ],
    "correta": 0,
-   "explicacao": "Mononucleose.",
+   "explicacao": "Baço **maciço**: **mielofibrose**, leucemia mieloide crônica, linfoma, **calazar**, malária e Gaucher. **Mononucleose** dá aumento moderado. Hipertensão portal também, na **esquistossomose**.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/abd_esplenomegalia_llc.jpg",
@@ -61,27 +24,69 @@
    }
   },
   {
-   "enunciado": "Baço pequeno, hiperdenso e calcificado em adulto jovem:",
+   "enunciado": "Observe a TC coronal. Além do eixo acima de 13 cm, qual sinal visual sugere esplenomegalia?",
    "opcoes": [
-    "Autoesplenectomia por anemia falciforme",
-    "Linfoma",
-    "Gaucher",
-    "Hemangioma"
+    "Ponta abaixo do polo do rim",
+    "Borda superior lisa",
+    "Zebra na arterial",
+    "Hilo voltado para dentro",
+    "Contato com o diafragma"
    ],
    "correta": 0,
-   "explicacao": "Falciforme.",
+   "explicacao": "O normal vai até **12 a 13 cm**. Ponta abaixo do **terço inferior** do rim, contorno **convexo** e estômago empurrado também apontam. O **volume** é mais exato.",
+   "ref": "Gore & Levine — Baço: diagnóstico diferencial",
+   "img": {
+    "src": "img/abd_esplenomegalia_llc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Splenomegalie_bei_CLL_%28labeled%29.jpg",
+    "credito": "Hellerhoff (rotulagem: Mikael Häggström) · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC coronal com baço muito aumentado"
+   }
+  },
+  {
+   "enunciado": "Observe a TC com baço aumentado. Estudante com faringite, linfonodos e baço grande tem dor súbita à esquerda após espirro. O passo seguinte é:",
+   "opcoes": [
+    "TC com contraste",
+    "Alta com repouso",
+    "Biópsia do baço",
+    "Sorologia e esperar",
+    "US em 1 semana"
+   ],
+   "correta": 0,
+   "explicacao": "Na **mononucleose**, o baço pode **romper** sem trauma nas primeiras 3 a 4 semanas. FAST e **TC** definem. Estável: tratar como trauma, sem cirurgia quando possível.",
+   "ref": "Gore & Levine — Baço: diagnóstico diferencial",
+   "img": {
+    "src": "img/abd_esplenomegalia_llc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Splenomegalie_bei_CLL_%28labeled%29.jpg",
+    "credito": "Hellerhoff (rotulagem: Mikael Häggström) · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC coronal com baço muito aumentado"
+   }
+  },
+  {
+   "enunciado": "Radiografia de jovem com anemia: pequena opacidade densa no hipocôndrio esquerdo; ossos com infartos. Na TC, o baço mede 3 cm. O achado traduz:",
+   "opcoes": [
+    "Infartos repetidos",
+    "Hemorragia única",
+    "Infecção por fungo",
+    "Metástase calcificada",
+    "Cisto hidático"
+   ],
+   "correta": 0,
+   "explicacao": "Na **anemia falciforme**, a oclusão de pequenos vasos **encolhe** e calcifica o baço. Antes, na criança, ele é **grande** e pode sequestrar sangue. Perda de função: risco de **sepse**.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "TC (imagem): nódulo junto ao hilo com realce igual ao do baço. Diagnóstico:",
+   "enunciado": "Observe a TC do nódulo junto ao hilo. Em paciente com câncer de estômago, por que essa distinção com linfonodo é decisiva?",
    "opcoes": [
-    "Baço acessório",
-    "Linfonodo",
-    "Metástase",
-    "Adenoma adrenal"
+    "Muda o estágio e a cirurgia",
+    "Muda só o contraste",
+    "Define a dose de radiação",
+    "Indica esplenectomia sempre",
+    "Não muda nada"
    ],
    "correta": 0,
-   "explicacao": "Esplênulo.",
+   "explicacao": "O **baço acessório** segue o baço em todas as fases, com zebra na arterial. **Linfonodo** do hilo (estação 10) realça menos e muda o **N**. Dúvida: RM ou cintilografia.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/tc_baco_acessorio_coronal.jpg",
@@ -112,15 +117,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): múltiplos nódulos esplênicos após trauma antigo e esplenectomia:",
+   "enunciado": "Observe a TC com nódulos após trauma e esplenectomia. Em mulher com dor pélvica e nódulos assim no Douglas, qual doença ela imitaria?",
    "opcoes": [
-    "Esplenose",
-    "Metástases",
-    "Linfoma",
-    "Sarcoidose"
+    "Endometriose",
+    "Cisto de ovário",
+    "Hidrossalpinge",
+    "Varizes pélvicas",
+    "Mioma"
    ],
    "correta": 0,
-   "explicacao": "Implantes.",
+   "explicacao": "A **esplenose** pélvica imita **endometriose** e carcinomatose. História de **trauma** é a chave. Realce igual ao do baço e **cintilografia** confirmam. Sem tratamento se não há sintoma.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/tc_esplenose_regeneracao.jpg",
@@ -131,15 +137,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): cisto esplênico com calcificação parietal. Diagnóstico mais provável:",
+   "enunciado": "Observe a TC do cisto com casca calcificada. O paciente caiu de moto há 8 anos. A parede desse cisto, na histologia, tem:",
    "opcoes": [
-    "Pseudocisto pós-traumático",
-    "Linfoma",
-    "Hemangioma",
-    "Angiossarcoma"
+    "Só fibrose, sem epitélio",
+    "Epitélio escamoso",
+    "Endotélio",
+    "Membrana com escólex",
+    "Estroma ovariano"
    ],
    "correta": 0,
-   "explicacao": "Mais comum.",
+   "explicacao": "O **pseudocisto** pós-trauma é o mais comum e **sem epitélio**, muitas vezes calcificado. O **epidermoide** tem epitélio, em jovem. **Hidático**: vesículas, área rural.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/abd_baco_cisto_calcificado.jpg",
@@ -150,27 +157,29 @@
    }
   },
   {
-   "enunciado": "Lesão cística esplênica multiloculada subcapsular com septos finos:",
+   "enunciado": "Criança com lesão no baço: vários cistos finos encostados na cápsula, sem realce interno, com septos discretos. O diagnóstico é:",
    "opcoes": [
     "Linfangioma",
+    "Hemangioma",
     "Abscesso",
-    "Hamartoma",
-    "Infarto"
+    "Linfoma",
+    "Angiossarcoma"
    ],
    "correta": 0,
-   "explicacao": "Linfangioma.",
+   "explicacao": "O **linfangioma** é **subcapsular**, multicístico, com septos finos. Pode fazer parte de linfangiomatose, com lesões em osso e mediastino. **Hemangioma** realça. Em geral não se trata.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "TC (imagem): coleção esplênica hipodensa com realce periférico em paciente febril. Diagnóstico:",
+   "enunciado": "Observe a TC da coleção em paciente febril. Hemocultura com estafilococo. Que exame buscar a origem?",
    "opcoes": [
-    "Abscesso esplênico",
-    "Cisto epidermoide",
-    "Hemangioma",
-    "Hamartoma"
+    "Ecocardiograma",
+    "Colonoscopia",
+    "Broncoscopia",
+    "Cistoscopia",
+    "Mielograma"
    ],
    "correta": 0,
-   "explicacao": "Abscesso.",
+   "explicacao": "A **endocardite** é causa frequente de **abscesso** esplênico. Outras: infarto infectado, trauma, vizinhança. Coleção única: **dreno**; várias ou falha: **esplenectomia**. Tratar antes de trocar a valva.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/abd_baco_abscesso.jpg",
@@ -181,15 +190,16 @@
    }
   },
   {
-   "enunciado": "Múltiplas lesões em alvo no baço e fígado em imunossuprimido:",
+   "enunciado": "Observe a TC com coleção hipodensa. Já em paciente que sai de neutropenia, com febre persistente, há dezenas de focos de 5 mm no baço e no fígado. O tratamento é:",
    "opcoes": [
-    "Microabscessos fúngicos",
-    "Hemangiomas",
-    "Gamna-Gandy",
-    "Esplenose"
+    "Antifúngico prolongado",
+    "Drenar cada foco",
+    "Esplenectomia",
+    "Só observar",
+    "Metronidazol"
    ],
    "correta": 0,
-   "explicacao": "Candidíase.",
+   "explicacao": "A **candidíase** hepatoesplênica aparece quando os **neutrófilos voltam**. Focos em **alvo**, que depois calcificam. RM é mais sensível. Tratar por **meses**, com imagem de controle.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/abd_baco_abscesso.jpg",
@@ -200,15 +210,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): lesão com realce periférico nodular e enchimento progressivo. Diagnóstico:",
+   "enunciado": "Observe a TC nas duas fases, com realce que progride da borda. Se a lesão fosse hemangioma difuso, que alteração do sangue poderia surgir?",
    "opcoes": [
-    "Hemangioma",
-    "Linfoma",
-    "Angiossarcoma",
-    "Infarto"
+    "Plaquetas baixas",
+    "Policitemia",
+    "Eosinofilia",
+    "Leucocitose",
+    "Cálcio alto"
    ],
    "correta": 0,
-   "explicacao": "Tumor benigno mais comum.",
+   "explicacao": "O **hemangioma** é o tumor benigno mais comum. Grande ou difuso: consumo de **plaquetas** (Kasabach-Merritt) e ruptura. Associa-se a **Klippel-Trénaunay** e Beckwith-Wiedemann.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/abd_baco_hemangioma.jpg",
@@ -219,15 +230,16 @@
    }
   },
   {
-   "enunciado": "Tumor benigno mais comum do baço:",
+   "enunciado": "Observe a TC da lesão nas duas fases. No baço, o hemangioma difere do hepático por muitas vezes:",
    "opcoes": [
-    "Hemangioma",
-    "Hamartoma",
-    "Linfangioma",
-    "SANT"
+    "Realçar por igual",
+    "Lavar rápido",
+    "Ter gordura",
+    "Invadir a cápsula",
+    "Captar gadoxetato"
    ],
    "correta": 0,
-   "explicacao": "Hemangioma.",
+   "explicacao": "No baço, o padrão de **nódulos** na borda é menos comum: pode realçar por **igual** ou ter partes **císticas**. Mesmo assim é o tumor benigno mais comum. Crescimento: pensar em **angiossarcoma**.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/abd_baco_hemangioma.jpg",
@@ -238,27 +250,29 @@
    }
   },
   {
-   "enunciado": "Padrão em roda de carroça com cicatriz central hipointensa em T2:",
+   "enunciado": "RM: massa única no baço, escura no centro em T2, com raios de realce que vão da borda ao centro, que realça tarde. A lesão é:",
    "opcoes": [
     "SANT",
-    "Hemangioma",
     "Linfoma",
-    "Metástase"
+    "Hamartoma",
+    "Metástase",
+    "Abscesso"
    ],
    "correta": 0,
-   "explicacao": "Transformação angiomatoide nodular esclerosante.",
+   "explicacao": "A **transformação angiomatoide nodular esclerosante** é benigna, com raios de **fibrose** (roda de carroça). O centro escuro é fibra e ferro. FDG pode captar um pouco. Muitas são **retiradas** para confirmar.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "Hamartoma esplênico:",
+   "enunciado": "US mostra massa redonda no baço com muito fluxo. Na TC sem contraste, ela some; na arterial, realça desigual; na tardia, uniforme. É feita de:",
    "opcoes": [
-    "Isodenso, com realce heterogêneo precoce e homogêneo tardio",
-    "Cístico multiloculado",
-    "Com gás",
-    "Calcificação curvilínea"
+    "Polpa vermelha desorganizada",
+    "Linfócitos malignos em lençol",
+    "Vasos linfáticos dilatados",
+    "Fungos",
+    "Fibrose densa"
    ],
    "correta": 0,
-   "explicacao": "Esplenoma.",
+   "explicacao": "O **hamartoma** (esplenoma) é tecido do próprio baço: igual sem contraste, só **abaula** o contorno. Claro em T2, realce arterial forte. Liga-se a **esclerose tuberosa**. Benigno.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
@@ -282,39 +296,42 @@
    }
   },
   {
-   "enunciado": "Neoplasia maligna mais comum do baço:",
+   "enunciado": "Lesões novas no baço em paciente com suor noturno e linfonodos. O câncer mais comum do baço é:",
    "opcoes": [
     "Linfoma",
+    "Melanoma",
     "Angiossarcoma",
-    "Metástase",
-    "Hamartoma"
+    "Metástase de mama",
+    "Mieloma"
    ],
    "correta": 0,
-   "explicacao": "Linfoma.",
+   "explicacao": "O **linfoma** é a neoplasia maligna mais comum do baço, quase sempre parte de doença **sistêmica**. **PET-CT** estadia. Forma **primária** é rara. Na metástase, o tumor de origem é conhecido.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "Padrão mais comum do linfoma esplênico:",
+   "enunciado": "Linfoma difuso. A TC mostra baço de 14 cm sem lesão focal. O radiologista escreve \"baço sem infiltração\". O erro é:",
    "opcoes": [
-    "Esplenomegalia homogênea sem lesão visível",
-    "Massa cística",
-    "Calcificação",
-    "Infarto"
+    "A infiltração pode ser só difusa",
+    "O baço está pequeno",
+    "O linfoma nunca poupa o baço",
+    "A TC vê toda infiltração",
+    "O contraste apaga o linfoma"
    ],
    "correta": 0,
-   "explicacao": "Infiltração difusa.",
+   "explicacao": "O padrão mais comum é **aumento homogêneo**. Baço normal também pode ter doença, e grande pode ser reativo. Em Lugano, vale o **PET** e o eixo **> 13 cm**.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "TC (imagem): metástases esplênicas e hepáticas. Primário que mais metastatiza para o baço:",
+   "enunciado": "Observe a TC com lesões em baço e fígado. A chance de achar metástase no baço é maior em qual primário, em proporção?",
    "opcoes": [
     "Melanoma",
+    "Cólon",
     "Próstata",
     "Tireoide",
     "Rim"
    ],
    "correta": 0,
-   "explicacao": "Melanoma.",
+   "explicacao": "**Melanoma** é o que mais vai ao baço **em proporção**. Em números, mama, pulmão, ovário e cólon contam. Implante na **superfície** sugere **ovário**. Podem ser **císticas** no melanoma.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/abd_baco_metastases.jpg",
@@ -325,39 +342,42 @@
    }
   },
   {
-   "enunciado": "Tumor primário não linfoide mais comum do baço, com ruptura espontânea:",
+   "enunciado": "Mulher de 60 anos em choque, sem trauma. TC: baço com massas de realce desigual, sangue livre e lesões hepáticas hipervasculares. O diagnóstico é:",
    "opcoes": [
     "Angiossarcoma",
     "Hemangioma",
     "Hamartoma",
-    "Littoral"
+    "SANT",
+    "Linfangioma"
    ],
    "correta": 0,
-   "explicacao": "Angiossarcoma.",
+   "explicacao": "O **angiossarcoma** é o tumor primário **não linfoide** mais comum do baço. Rompe em cerca de **30%**, dá metástase cedo e tem prognóstico **ruim**. Biópsia pode sangrar.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "Pontos de hipossinal com blooming em T2* no baço de cirrótico:",
+   "enunciado": "RM de rotina em cirrótico: pontos pretos no baço em T2*. O gastro pergunta se precisa de biópsia. A resposta é:",
    "opcoes": [
-    "Corpúsculos de Gamna-Gandy",
-    "Microabscessos",
-    "Metástases",
-    "Granulomas"
+    "Não; são sinais de hipertensão portal",
+    "Sim; são metástases de melanoma",
+    "Sim; são fungos em atividade",
+    "Não; são cistos",
+    "Sim; é linfoma"
    ],
    "correta": 0,
-   "explicacao": "Hemossiderina.",
+   "explicacao": "**Gamna-Gandy**: micro-hemorragias com **hemossiderina** e cálcio. Ocorrem em cerca de 10% dos com hipertensão **portal**. Também em falciforme e hemoglobinúria. Não realçam.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "TC (imagem): área periférica em cunha sem realce. Diagnóstico:",
+   "enunciado": "Observe a TC com área em cunha no baço. Se a lesão fosse redonda e central, com o paciente em anticoagulação, ainda poderia ser:",
    "opcoes": [
-    "Infarto esplênico",
-    "Laceração",
-    "Abscesso",
-    "Hemangioma"
+    "Infarto",
+    "Cisto congênito",
+    "Esplênulo",
+    "Fenda",
+    "Hemangioma típico"
    ],
    "correta": 0,
-   "explicacao": "Cunha.",
+   "explicacao": "O **infarto** nem sempre é cunha: pode ser **redondo**, múltiplo ou de todo o baço. Fica mais **nítido** em dias e retrai em semanas. Gás ou aumento sugerem **abscesso**.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/abd_baco_infarto.jpg",
@@ -368,15 +388,16 @@
    }
   },
   {
-   "enunciado": "Causa de infarto esplênico em paciente com fibrilação atrial:",
+   "enunciado": "Observe a TC do infarto parcial. Em paciente de 74 anos, com pulso irregular e dor no flanco esquerdo, que outro órgão rever na mesma TC?",
    "opcoes": [
-    "Embolia",
-    "Trombose venosa",
-    "Linfoma",
-    "Sarcoidose"
+    "Rins",
+    "Adrenais",
+    "Próstata",
+    "Tireoide",
+    "Vértebras"
    ],
    "correta": 0,
-   "explicacao": "Cardioembólico.",
+   "explicacao": "**Fibrilação atrial** manda êmbolos para **baço**, **rins** e mesentérica. Ver também trombo no **átrio** e alças. Em jovem: doença hematológica, **endocardite** e torção.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/tc_infarto_esplenico_parcial.jpg",
@@ -387,15 +408,16 @@
    }
   },
   {
-   "enunciado": "Sinal da borda (rim sign) no infarto esplênico global:",
+   "enunciado": "Observe a área hipodensa no baço. Em outro caso, o baço inteiro não realça, exceto uma linha fina na borda. A linha é nutrida por:",
    "opcoes": [
-    "Realce capsular por colaterais",
-    "Hemorragia",
-    "Calcificação",
-    "Gás"
+    "Vasos da cápsula",
+    "Artéria esplênica",
+    "Veia porta",
+    "Artéria renal",
+    "Contraste oral"
    ],
    "correta": 0,
-   "explicacao": "Rim sign.",
+   "explicacao": "No infarto **global**, só a **cápsula** realça, por colaterais (sinal da **borda**). O mesmo ocorre no **rim**. Causas: torção, trombose da esplênica, pancreatite, embolização.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/abd_baco_infarto.jpg",
@@ -406,99 +428,107 @@
    }
   },
   {
-   "enunciado": "Aneurisma visceral mais comum:",
+   "enunciado": "Aneurisma visceral achado por acaso em mulher com hipertensão portal. A artéria mais provável é:",
    "opcoes": [
-    "Artéria esplênica",
-    "Artéria hepática",
-    "AMS",
-    "Renal"
+    "Esplênica",
+    "Hepática",
+    "Gastroduodenal",
+    "Mesentérica superior",
+    "Gástrica esquerda"
    ],
    "correta": 0,
-   "explicacao": "Esplênica.",
+   "explicacao": "A **esplênica** é a mais afetada (cerca de 60%). Em geral no terço **distal**, sacular, com **cálcio** em anel. Conduta: tamanho **> 3 cm**, sintoma, idade **fértil**.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "Risco de ruptura do aneurisma esplênico aumenta em:",
+   "enunciado": "Gestante de 34 semanas com dor súbita à esquerda e pressão que cai, melhora e cai de novo. A ruptura em dois tempos sugere:",
    "opcoes": [
-    "Gestação",
-    "Idosos homens apenas",
-    "Pós-esplenectomia",
-    "Crianças"
+    "Aneurisma da esplênica",
+    "Placenta prévia",
+    "Apendicite",
+    "Colelitíase",
+    "Pielonefrite"
    ],
    "correta": 0,
-   "explicacao": "Gestação.",
+   "explicacao": "Primeiro, o sangue enche a **bolsa omental** e tampona; depois passa ao **peritônio**: \"ruptura dupla\". Mortalidade **alta** para mãe e feto. Na gestação, tratar qualquer aneurisma.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "Varizes gástricas isoladas com veia esplênica ocluída:",
+   "enunciado": "Varizes só no fundo gástrico, fígado normal e história de pancreatite. Que vaso está ocluído?",
    "opcoes": [
-    "Hipertensão portal segmentar (sinistra)",
-    "Cirrose",
-    "Budd-Chiari",
-    "Ménétrier"
+    "Veia esplênica",
+    "Veia porta",
+    "Veia hepática",
+    "Veia gástrica esquerda",
+    "Cava inferior"
    ],
    "correta": 0,
-   "explicacao": "Trombose esplênica.",
+   "explicacao": "Na hipertensão portal **segmentar**, o sangue do baço volta pelas **gástricas curtas**. Causas: **pancreatite**, câncer do pâncreas. **Esplenectomia** cura. TIPS não ajuda.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "Realce arciforme heterogêneo do baço na fase arterial:",
+   "enunciado": "TC feita só na fase arterial mostra baço heterogêneo em paciente com queda da escada. O laudo de laceração foi emitido. Que passo corrige?",
    "opcoes": [
-    "Normal; reavaliar na fase portal",
-    "Laceração",
-    "Infarto",
-    "Linfoma"
+    "Imagem na fase portal",
+    "Arteriografia",
+    "Esplenectomia",
+    "RM em 30 dias",
+    "Punção"
    ],
    "correta": 0,
-   "explicacao": "Fisiológico.",
+   "explicacao": "Faixas de realce são **normais** até cerca de 60 s. A fase **portal** mostra o baço uniforme. **Laceração** persiste e tem líquido. Baixo débito prolonga o padrão.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "Múltiplas pequenas calcificações esplênicas:",
+   "enunciado": "Múltiplas calcificações de 2 a 4 mm no baço e no pulmão de morador de área de grutas com morcegos. A doença antiga é:",
    "opcoes": [
-    "Granulomas (histoplasmose, TB)",
-    "Linfoma",
-    "Hamartoma",
-    "Infarto agudo"
+    "Histoplasmose",
+    "Aspergilose",
+    "Candidíase",
+    "Criptococose",
+    "Mucormicose"
    ],
    "correta": 0,
-   "explicacao": "Granulomas.",
+   "explicacao": "**Granulomas** calcificados: **histoplasmose** (mais de 5 no baço é sugestivo) e **tuberculose**. Não indicam atividade. **Candidíase** tratada também calcifica.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "Ferro no fígado e baço (hipossinal T2):",
+   "enunciado": "Talassemia com muitas transfusões. A RM em T2* mostra fígado e baço muito escuros e pâncreas normal. O ferro está em:",
    "opcoes": [
-    "Hemocromatose secundária (transfusional)",
-    "Hemocromatose primária",
-    "Gaucher",
-    "Amiloidose"
+    "Macrófagos",
+    "Hepatócitos só",
+    "Ácinos",
+    "Adipócitos",
+    "Plaquetas"
    ],
    "correta": 0,
-   "explicacao": "Sistema reticuloendotelial.",
+   "explicacao": "Na sobrecarga **transfusional**, o ferro vai ao sistema **reticuloendotelial**: fígado, baço e medula. Saturada, passa a hepatócitos, **pâncreas** e coração. Tratamento: **quelante**.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "Hemocromatose primária acomete:",
+   "enunciado": "RM: fígado e pâncreas escuros em T2*, baço claro. O paciente tem diabetes e pele escura. O gene é:",
    "opcoes": [
-    "Fígado e pâncreas, poupando o baço",
-    "Baço e fígado",
-    "Só baço",
-    "Só medula"
+    "HFE",
+    "CFTR",
+    "JAK2",
+    "BRCA2",
+    "ATP7B"
    ],
    "correta": 0,
-   "explicacao": "Parênquima.",
+   "explicacao": "**Hemocromatose** hereditária (**HFE**, C282Y): ferro no **parênquima**, com baço **poupado**. Risco de cirrose e **CHC**. **ATP7B** é da doença de Wilson (cobre).",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "TC (imagem): ruptura esplênica com sangramento ativo. Achado de extravasamento ativo:",
+   "enunciado": "Observe a TC da ruptura com líquido. Que densidade, em foco dentro do sangue, separa sangramento ativo de coágulo?",
    "opcoes": [
-    "Contraste que aumenta e muda de forma na fase tardia",
-    "Área hipodensa linear estável",
-    "Realce arciforme",
-    "Calcificação"
+    "Parecida com a da aorta",
+    "Entre 45 e 70 UH",
+    "Menor que 20 UH",
+    "Negativa",
+    "Igual à do músculo"
    ],
    "correta": 0,
-   "explicacao": "Ativo.",
+   "explicacao": "**Extravasamento**: densidade de **vaso**, que cresce e se espalha na fase tardia. **Coágulo**: 45 a 70 UH, sem mudança. Na AAST, ativo no baço é **IV**; no peritônio, **V**.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/abd_trauma_baco_coronal.jpg",
@@ -509,15 +539,16 @@
    }
   },
   {
-   "enunciado": "Pseudoaneurisma esplênico pós-traumático na TC:",
+   "enunciado": "Observe a TC da ruptura com hematoma subcapsular. Um foco arterial some na fase tardia. Na AAST de 2018, isso leva o grau a:",
    "opcoes": [
-    "Acompanha a densidade arterial e se apaga na fase tardia",
-    "Aumenta na fase tardia",
-    "Hipodenso",
-    "Calcificado"
+    "IV",
+    "II",
+    "III",
+    "V",
+    "I"
    ],
    "correta": 0,
-   "explicacao": "Contido.",
+   "explicacao": "O **pseudoaneurisma** acompanha a **aorta** e não cresce: lesão vascular **contida**, grau **IV**. Sangue que chega ao peritônio é **V**. Indica **embolização** no estável.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/abd_trauma_baco_hematoma.jpg",
@@ -548,15 +579,16 @@
    }
   },
   {
-   "enunciado": "Classificação WSES do trauma esplênico considera:",
+   "enunciado": "Observe a TC da laceração. Para dar a classe WSES, que informação que não está na imagem é preciso?",
    "opcoes": [
-    "Graus anatômicos AAST e estado hemodinâmico",
-    "Só a anatomia",
-    "Só o mecanismo",
-    "Só a idade"
+    "Pressão e resposta a volume",
+    "Tipo sanguíneo",
+    "Idade",
+    "Mecanismo do trauma",
+    "Função renal"
    ],
    "correta": 0,
-   "explicacao": "Coccolini 2017.",
+   "explicacao": "A **WSES** junta o grau **AAST** à **hemodinâmica**. Estável: classes I a III. **Instável**: IV. O laudo dá o grau e as lesões vasculares; a equipe dá o resto.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/tc_ruptura_esplenica_axial.jpg",
@@ -567,15 +599,16 @@
    }
   },
   {
-   "enunciado": "Paciente instável com lesão esplênica de qualquer grau (WSES):",
+   "enunciado": "Observe a TC de ruptura do baço. O paciente segue com 70 mmHg apesar de sangue. O grau é AAST II. A conduta é:",
    "opcoes": [
-    "Classe IV; cirurgia",
-    "Classe I; observação",
-    "Classe II; embolização obrigatória",
-    "TC de controle"
+    "Cirurgia",
+    "Embolização",
+    "Observação",
+    "Nova TC",
+    "Drenagem"
    ],
    "correta": 0,
-   "explicacao": "Instabilidade.",
+   "explicacao": "**Instável** é classe **IV** da WSES em **qualquer** grau: cirurgia. Procurar outra fonte também (pelve, tórax). A **embolização** cabe a quem está estável ou responde.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/abd_trauma_baco_hematoma.jpg",
@@ -586,15 +619,16 @@
    }
   },
   {
-   "enunciado": "Imagem: lobo esquerdo do fígado envolvendo o baço. Armadilha:",
+   "enunciado": "Observe a US e a TC. O lobo do fígado envolve o baço. Que dano a leitura errada pode causar em trauma?",
    "opcoes": [
-    "Simula hematoma/laceração",
-    "Simula esplênulo",
-    "Simula abscesso",
-    "Nenhuma"
+    "Cirurgia sem necessidade",
+    "Reação ao contraste",
+    "Perda de lesão renal",
+    "Atraso do antibiótico",
+    "Radiação ao feto"
    ],
    "correta": 0,
-   "explicacao": "Pseudolesão.",
+   "explicacao": "A **pseudolesão** imita hematoma **subcapsular** na FAST. O fígado tem vasos e se move com a respiração. No estável, a **TC** esclarece antes de qualquer conduta.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/us_tc_lobo_esquerdo_simula_hematoma.jpg",
@@ -605,15 +639,16 @@
    }
   },
   {
-   "enunciado": "Pelo ACR, lesão esplênica incidental homogênea, densidade de água, sem realce e margens lisas:",
+   "enunciado": "Observe a TC do cisto com casca de cálcio, 4 cm, sem sintomas, 6 UH e sem realce. Pelo ACR, a conduta é:",
    "opcoes": [
-    "Benigna; sem seguimento",
-    "Biópsia",
-    "PET obrigatório",
-    "RM em 3 meses"
+    "Sem controle",
+    "TC em 3 meses",
+    "Punção",
+    "PET-CT",
+    "Esplenectomia"
    ],
    "correta": 0,
-   "explicacao": "Heller 2013.",
+   "explicacao": "Lesão **homogênea**, com densidade de **água** e margem lisa é **benigna** (Heller, 2013). Exceção: sorologia para **hidatidose** se há exposição. Dor ou > 5 cm: discutir cirurgia.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/abd_baco_cisto_calcificado.jpg",
@@ -624,27 +659,29 @@
    }
   },
   {
-   "enunciado": "Baço errante:",
+   "enunciado": "Baço errante descoberto por acaso em mulher de 25 anos sem sintomas. Por que se costuma indicar fixação?",
    "opcoes": [
-    "Risco de torção com infarto",
-    "Sempre assintomático",
-    "Causa Gamna-Gandy",
-    "Associa-se a Gaucher"
+    "Risco alto de torcer",
+    "Risco de linfoma",
+    "Risco de cirrose",
+    "Risco de aborto",
+    "Risco de hemofilia"
    ],
    "correta": 0,
-   "explicacao": "Ligamentos frouxos.",
+   "explicacao": "O pedículo **longo** pode torcer, com **infarto**. A fixação preserva o baço. Gravidez aumenta a **frouxidão**. Se já há infarto: retirar.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial"
   },
   {
-   "enunciado": "Poliesplenia associa-se a:",
+   "enunciado": "Observe a TC com a ázigo dilatada. Numa cirurgia de esôfago nesse paciente, ligar a ázigo causaria:",
    "opcoes": [
-    "Heterotaxia e continuação ázigos da VCI",
-    "Anemia falciforme",
-    "Trauma",
-    "Mononucleose"
+    "Bloqueio do retorno da parte baixa",
+    "Isquemia da parede do esôfago",
+    "Perda de linfa para a pleura",
+    "Embolia do baço",
+    "Nada, é seguro"
    ],
    "correta": 0,
-   "explicacao": "Heterotaxia.",
+   "explicacao": "Com cava **interrompida**, a **ázigo** é a via principal de retorno: não pode ser ligada. Associa-se a **poliesplenia** e heterotaxia. O laudo deve alertar.",
    "ref": "Gore & Levine — Baço: diagnóstico diferencial",
    "img": {
     "src": "img/tc_continuacao_azigos_situs.jpg",
