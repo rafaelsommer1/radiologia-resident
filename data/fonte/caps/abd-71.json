@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Técnicas de biópsia percutânea.\n- Patel IJ, Rahim S, Davidson JC, et al. Society of Interventional Radiology consensus guidelines for the periprocedural management of thrombotic and bleeding risk in patients undergoing percutaneous image-guided interventions — Part II: recommendations. J Vasc Interv Radiol. 2019;30(8):1168-1184.e1. doi:10.1016/j.jvir.2019.04.017\n- Sheth RA, Baerlocher MO, Connolly BL, et al. Society of Interventional Radiology quality improvement standards on percutaneous needle biopsy in adult and pediatric patients. J Vasc Interv Radiol. 2020;31(11):1840-1848. doi:10.1016/j.jvir.2020.07.012\n- Gupta S, Wallace MJ, Cardella JF, et al. Quality improvement guidelines for percutaneous needle biopsy. J Vasc Interv Radiol. 2010;21(7):969-975. doi:10.1016/j.jvir.2010.01.011\n",
  "questoes": [
   {
-   "enunciado": "TC (imagem): biópsia de nódulo pulmonar com cânula-guia e várias amostras pela mesma via. A técnica é:",
+   "enunciado": "Observe a TC com cânula-guia junto a nódulo pulmonar. O patologista pede mais fragmentos. O que essa técnica permite?",
    "opcoes": [
-    "Coaxial",
-    "Aspiração livre",
-    "Trocarte",
-    "Seldinger"
+    "Colher mais sem nova punção da pleura",
+    "Colher mais por outro trajeto da pleura",
+    "Trocar a agulha apenas por uma mais grossa",
+    "Dispensar o controle por imagem",
+    "Dispensar a anestesia local"
    ],
    "correta": 0,
-   "explicacao": "Uma punção, várias amostras.",
+   "explicacao": "Na técnica **coaxial**, a cânula fica na borda da lesão, e a agulha interna entra **várias vezes** por uma **única punção pleural**. Dá para mudar o ângulo e retirar amostras de áreas diferentes.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/tc_biopsia_coaxial_pulmao.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Vantagem da técnica coaxial:",
+   "enunciado": "Observe a biópsia com cânula-guia. Além de reduzir punções, que outra vantagem ela traz em tumor com risco de implante no trajeto?",
    "opcoes": [
-    "Uma única punção da pleura ou cápsula para várias amostras",
-    "Elimina o risco de sangramento",
-    "Dispensa anestesia",
-    "Dispensa guia por imagem"
+    "A agulha de corte sai por dentro da cânula",
+    "A cânula destrói as células do trajeto",
+    "A cânula aplica calor ao longo do trajeto",
+    "A agulha de corte pode ser mais longa",
+    "A cânula impede o movimento respiratório"
    ],
    "correta": 0,
-   "explicacao": "Menos punções.",
+   "explicacao": "O fragmento sai **protegido pela cânula**, com menos contato do tumor com o trajeto. A via também permite **tamponar** com gelfoam ou coágulo ao fim do procedimento.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/tc_biopsia_coaxial_pulmao.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Principal complicação da biópsia pulmonar percutânea:",
+   "enunciado": "Observe a biópsia de nódulo pulmonar. Qual característica do paciente ou do trajeto mais aumenta a complicação mais comum?",
    "opcoes": [
-    "Pneumotórax",
-    "Pancreatite",
-    "Fístula biliar",
-    "Crise carcinoide"
+    "Enfisema no trajeto da agulha",
+    "Nódulo encostado na pleura",
+    "Uso de agulha de calibre fino",
+    "Trajeto sem pulmão aerado",
+    "Paciente deitado sobre o lado puncionado"
    ],
    "correta": 0,
-   "explicacao": "Pneumotórax.",
+   "explicacao": "O **pneumotórax** é a complicação **mais comum**, favorecido por **enfisema**, lesão pequena e profunda e **passagem por cissura**. Contato pleural e deitar sobre a punção reduzem o risco.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/tc_biopsia_coaxial_pulmao.jpg",
@@ -61,15 +64,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): biópsia de massa do mediastino anterior. Estrutura a evitar no trajeto paraesternal:",
+   "enunciado": "Observe a TC da biópsia de massa do mediastino anterior. Se o operador lesar o vaso que corre ao lado do esterno, o que ocorre?",
    "opcoes": [
-    "Artéria torácica (mamária) interna",
-    "Ducto torácico",
-    "Nervo frênico",
-    "Veia ázigos"
+    "Hemotórax ou hematoma mediastinal",
+    "Isquemia do miocárdio anterior",
+    "Embolia pulmonar pela veia ázigo",
+    "Tamponamento por lesão da aorta",
+    "Trombose da veia jugular interna"
    ],
    "correta": 0,
-   "explicacao": "Corre lateral ao esterno.",
+   "explicacao": "A **artéria torácica interna** corre cerca de 1 cm **lateral ao esterno**. A lesão causa **hematoma ou hemotórax**. Passa-se **medial ou lateral** a ela, guiado por contraste ou Doppler.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/tc_biopsia_timoma.jpg",
@@ -120,51 +124,55 @@
    }
   },
   {
-   "enunciado": "PAAF (aspiração com agulha fina) é especialmente útil para:",
+   "enunciado": "Massa pancreática só acessível através de alça de delgado. Que agulha escolher e o que se perde?",
    "opcoes": [
-    "Citologia, lesões de difícil acesso e trajetos que atravessam alças",
-    "Arquitetura tecidual do linfoma",
-    "Doença hepática difusa",
-    "Fibrose renal"
+    "Fina, 22 G; arquitetura do tecido",
+    "Grossa, 14 G; amostra citológica",
+    "Fina, 22 G; segurança do trajeto",
+    "Grossa, 16 G; imuno-histoquímica",
+    "Fina, 25 G; possibilidade de cultura"
    ],
    "correta": 0,
-   "explicacao": "Agulha fina.",
+   "explicacao": "A **agulha fina** atravessa **estômago e delgado** com baixo risco e fornece **citologia**. Não mostra a **arquitetura**, necessária para linfoma e sarcoma.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "ROSE significa:",
+   "enunciado": "Durante a punção, o citologista avisa que há só sangue na lâmina. O que muda com essa informação?",
    "opcoes": [
-    "Avaliação citológica no local da adequação do material",
-    "Ressonância com contraste",
-    "Reconstrução 3D",
-    "Anestesia regional"
+    "Novas amostras na mesma sessão",
+    "Encerramento com laudo negativo",
+    "Diagnóstico definitivo de hemangioma",
+    "Troca imediata por cirurgia aberta",
+    "Repetição da punção após seis meses"
    ],
    "correta": 0,
-   "explicacao": "Rapid on-site evaluation.",
+   "explicacao": "O **ROSE** avalia a **adequação** do material **na hora**, reduz repetição e ajuda a separar material para cultura, citometria e testes moleculares. Não substitui o laudo final.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Vantagens do US como guia:",
+   "enunciado": "Nódulo hepático de 2 cm, visível ao US e à TC, perto de vaso. Por que o US é preferido como guia?",
    "opcoes": [
-    "Tempo real, sem radiação, Doppler para evitar vasos",
-    "Melhor para lesões retroperitoneais profundas",
-    "Mostra o pulmão aerado",
-    "Não depende de janela"
+    "Mostra a agulha e o vaso em tempo real",
+    "Mostra melhor o gás entre as alças",
+    "Alcança melhor lesões profundas",
+    "Independe do hábito do paciente",
+    "Permite medir a densidade do nódulo"
    ],
    "correta": 0,
-   "explicacao": "US.",
+   "explicacao": "O **US** guia em **tempo real**, com **Doppler**, sem radiação e com ajuste à respiração. Gás, osso e **profundidade** limitam, e então a **TC** é melhor.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Situação em que a TC é preferível ao US:",
+   "enunciado": "Qual destes alvos justifica melhor a TC em vez do US como guia?",
    "opcoes": [
-    "Massa adrenal ou retroperitoneal profunda entre alças",
-    "Linfonodo cervical superficial",
-    "Omental cake",
-    "Nódulo tireoidiano"
+    "Linfonodo retroperitoneal atrás de alças",
+    "Massa hepática superficial de 4 cm",
+    "Espessamento do omento anterior",
+    "Linfonodo cervical palpável",
+    "Coleção superficial da parede"
    ],
    "correta": 0,
-   "explicacao": "TC.",
+   "explicacao": "A **TC** mostra alvos **profundos**, junto a **osso e gás**, e permite trajeto **posterior** paravertebral. Os demais são superficiais e bem vistos no **US**.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
@@ -208,135 +216,146 @@
    }
   },
   {
-   "enunciado": "Antes de biopsiar massa adrenal indeterminada, deve-se:",
+   "enunciado": "Massa adrenal de 4 cm, 30 UH, em hipertenso com cefaleia e palpitação. Por que não biopsiar logo?",
    "opcoes": [
-    "Excluir feocromocitoma (metanefrinas)",
-    "Fazer cintilografia óssea",
-    "Colher CA-125",
-    "Nada"
+    "Pode desencadear crise hipertensiva",
+    "Pode causar insuficiência adrenal",
+    "Pode provocar pneumotórax bilateral",
+    "Pode dar resultado de adenoma",
+    "Pode disseminar tuberculose"
    ],
    "correta": 0,
-   "explicacao": "Crise hipertensiva.",
+   "explicacao": "**Feocromocitoma** deve ser excluído com **metanefrinas** antes de qualquer punção: a manipulação libera **catecolaminas**. A biópsia adrenal serve sobretudo a suspeita de **metástase**.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Estrutura que deve ser evitada no trajeto da biópsia abdominal:",
+   "enunciado": "No caminho para um linfonodo há estômago, delgado, cólon e fígado. Qual estrutura mais se deve evitar atravessar?",
    "opcoes": [
     "Cólon",
-    "Estômago com agulha fina",
-    "Delgado com agulha fina",
+    "Estômago",
+    "Delgado",
+    "Fígado",
     "Omento"
    ],
    "correta": 0,
-   "explicacao": "Contaminação.",
+   "explicacao": "O **cólon** tem alta carga **bacteriana**, com risco de **peritonite e abscesso**. **Estômago e delgado** podem ser cruzados com **agulha fina**. Fígado é via aceitável.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Técnica que injeta soro para afastar alça ou vaso do trajeto:",
+   "enunciado": "Alça de cólon está entre a pele e a lesão, sem outra janela. Que manobra cria o caminho?",
    "opcoes": [
-    "Hidrodissecção",
-    "Embolização",
-    "Escleroterapia",
-    "Seldinger"
+    "Injetar soro para afastar a alça",
+    "Injetar álcool para fixar a alça",
+    "Atravessar com agulha de 14 G",
+    "Insuflar ar dentro do cólon",
+    "Dar contraste oral para marcar a alça"
    ],
    "correta": 0,
-   "explicacao": "Abre janela.",
+   "explicacao": "Na **hidrodissecção**, **soro** (ou ar, CO₂) entre as estruturas **afasta a alça**. **Mudar o decúbito** e comprimir com o transdutor também ajudam. Em radiofrequência, usa-se glicose, que não conduz.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Lesão com grande necrose central: onde biopsiar?",
+   "enunciado": "Primeira biópsia de massa de 9 cm mostrou só necrose. Onde colher na segunda?",
    "opcoes": [
-    "Na periferia viável (com realce ou captação)",
-    "No centro necrótico",
-    "Em qualquer lugar",
-    "No tecido normal adjacente"
+    "Na borda que realça ou capta FDG",
+    "No centro de baixa densidade",
+    "No nível líquido da cavidade",
+    "Na gordura ao redor da massa",
+    "Na área de maior calcificação"
    ],
    "correta": 0,
-   "explicacao": "Rendimento.",
+   "explicacao": "O **tecido viável** está na **periferia** com **realce** ou **captação**. TC com contraste, Doppler ou PET guiam o alvo. O material do centro serve para **cultura**, se houver infecção.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Método preferido muitas vezes para biópsia de massa pancreática:",
+   "enunciado": "Massa de 2 cm na cabeça do pâncreas, candidata a quimioterapia antes da cirurgia. Por que a ecoendoscopia é preferida à via percutânea?",
    "opcoes": [
-    "Ecoendoscopia",
-    "Laparotomia",
-    "Biópsia transjugular",
-    "Broncoscopia"
+    "Trajeto curto, retirado na cirurgia",
+    "Trajeto longo, fora do campo cirúrgico",
+    "Permite colher sem uso de agulha",
+    "Permite colher sem sedação alguma",
+    "Permite ressecar a lesão no ato"
    ],
    "correta": 0,
-   "explicacao": "EUS.",
+   "explicacao": "A **ecoendoscopia** punciona pelo **duodeno**, com trajeto **curto** e dentro da peça da **duodenopancreatectomia**, com menor risco de **implante peritoneal**. Vê lesões pequenas.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Complicação específica da biópsia pancreática:",
+   "enunciado": "Quatro horas após biópsia do pâncreas, o paciente tem dor epigástrica e lipase alta. Que fator técnico favorece essa complicação?",
    "opcoes": [
-    "Pancreatite",
-    "Pneumotórax sempre",
-    "Crise hipertensiva",
-    "Retenção urinária"
+    "Atravessar pâncreas normal",
+    "Usar agulha de aspiração fina",
+    "Atravessar o estômago vazio",
+    "Usar a técnica coaxial",
+    "Colher da massa diretamente"
    ],
    "correta": 0,
-   "explicacao": "Pâncreas.",
+   "explicacao": "A **pancreatite** ocorre mais quando a agulha cruza **parênquima normal**. Escolhe-se trajeto **direto à massa**. Sangramento e fístula são outras complicações.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Biópsia renal na doença difusa:",
+   "enunciado": "Biópsia de rim nativo por proteinúria. Qual alvo reúne mais glomérulos com menos risco?",
    "opcoes": [
-    "Córtex do polo inferior, paciente em decúbito ventral",
-    "Medula do polo superior",
-    "Hilo renal",
-    "Pelve renal"
+    "Córtex do polo inferior",
+    "Medular do polo inferior",
+    "Córtex junto ao hilo renal",
+    "Seio renal do polo superior",
+    "Medular do terço médio"
    ],
    "correta": 0,
-   "explicacao": "Córtex.",
+   "explicacao": "Os **glomérulos** estão no **córtex**, e o **polo inferior** fica longe do **hilo** e da pleura. O trajeto deve ser **tangencial ao córtex**, sem atingir a medular e os grandes vasos.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Órgão com maior risco de sangramento à biópsia, exigindo cautela:",
+   "enunciado": "Lesão no baço e outra no fígado têm o mesmo aspecto suspeito. Qual biopsiar e por quê?",
    "opcoes": [
-    "Baço",
-    "Omento",
-    "Linfonodo superficial",
-    "Tireoide"
+    "Fígado; o baço sangra mais",
+    "Fígado; o baço não tem dor",
+    "Baço; o fígado sangra mais",
+    "Baço; o material é maior",
+    "As duas; o risco é igual"
    ],
    "correta": 0,
-   "explicacao": "Vascular.",
+   "explicacao": "O **baço** é muito **vascular**, com cápsula fina e risco maior de **hemorragia**. Não é proibido: com **agulha fina ou 18 G** e indicação clara, é aceitável. Prefere-se o alvo **mais seguro**.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Complicação maior mais frequente das biópsias de órgãos sólidos:",
+   "enunciado": "Uma hora após biópsia hepática, o paciente tem dor no ombro direito, taquicardia e palidez. O que pedir primeiro?",
    "opcoes": [
-    "Hemorragia",
-    "Implante tumoral",
-    "Crise carcinoide",
-    "Pneumoperitônio"
+    "Imagem para procurar hemorragia",
+    "Colangiografia para fístula biliar",
+    "Radiografia para fratura de costela",
+    "Dosagem de lipase para pancreatite",
+    "Cultura para bacteremia"
    ],
    "correta": 0,
-   "explicacao": "Sangramento.",
+   "explicacao": "A **hemorragia** é a complicação maior **mais frequente**, em geral nas **primeiras horas**. Dor no ombro indica irritação do diafragma. **US ou TC** com contraste confirmam.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Manejo de sangramento ativo com instabilidade após biópsia hepática:",
+   "enunciado": "TC após biópsia do fígado mostra extravasamento arterial, e o paciente segue hipotenso após volume. Qual a conduta?",
    "opcoes": [
-    "Angiografia com embolização",
-    "Observação domiciliar",
-    "Nova biópsia",
-    "Paracentese"
+    "Embolização arterial",
+    "Repouso com controle do hematócrito",
+    "Compressão sobre o local da punção",
+    "Drenagem do hemoperitônio por cateter",
+    "Nova biópsia com tampão"
    ],
    "correta": 0,
-   "explicacao": "Embolização.",
+   "explicacao": "**Sangramento ativo com instabilidade** pede **angiografia com embolização** seletiva; a cirurgia é resgate. Hematoma **estável**, sem extravasamento, é observado.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Pela diretriz SIR 2019, biópsia hepática é procedimento de:",
+   "enunciado": "Biópsia hepática programada em paciente sem cirrose: INR de 2,4 e plaquetas de 180 mil. O que diz a lógica da SIR (2019)?",
    "opcoes": [
-    "Alto risco de sangramento",
-    "Baixo risco",
-    "Risco nulo",
-    "Risco igual à paracentese"
+    "É de alto risco; corrigir o INR antes",
+    "É de baixo risco; seguir sem corrigir",
+    "É de alto risco; plaquetas são o problema",
+    "É de baixo risco; transfundir plaquetas",
+    "É de alto risco; proibida por via percutânea"
    ],
    "correta": 0,
-   "explicacao": "Patel 2019.",
+   "explicacao": "Biópsia de **órgão sólido profundo** é de **alto risco**: a SIR sugere **INR até cerca de 1,5 a 1,8** e **plaquetas acima de 50 mil** (Patel, 2019). Na **cirrose**, o INR reflete mal o risco, e os limites diferem.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
@@ -360,51 +379,55 @@
    }
   },
   {
-   "enunciado": "Implante tumoral no trajeto da agulha:",
+   "enunciado": "Candidato a transplante com hepatocelular típico na RM pergunta sobre biópsia. Por que evitá-la?",
    "opcoes": [
-    "Raro, reduzido por técnica coaxial e menos passagens",
-    "Frequente em todas as biópsias",
-    "Impossível",
-    "Só no US"
+    "O implante no trajeto pode mudar a cura",
+    "O implante no trajeto ocorre na maioria",
+    "A biópsia não colhe hepatócitos",
+    "A cirrose impede qualquer punção",
+    "A biópsia reduz a função do enxerto"
    ],
    "correta": 0,
-   "explicacao": "Seeding.",
+   "explicacao": "O **implante no trajeto** é **raro**, mas grave em quem pode ser **curado**, e o diagnóstico por imagem (**LR-5**) dispensa biópsia. **Coaxial e poucas passagens** reduzem o risco.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Crise carcinoide pode ocorrer na biópsia de:",
+   "enunciado": "Durante biópsia de metástase hepática, o paciente tem rubor, broncoespasmo e hipotensão. Que preparo poderia ter evitado?",
    "opcoes": [
-    "Tumor neuroendócrino",
-    "Cisto simples",
-    "Hemangioma",
-    "Lipoma"
+    "Octreotida antes do procedimento",
+    "Corticoide antes do procedimento",
+    "Betabloqueador na véspera",
+    "Antibiótico de amplo espectro",
+    "Adrenalina de forma profilática"
    ],
    "correta": 0,
-   "explicacao": "NET.",
+   "explicacao": "A **crise carcinoide** ocorre em **neuroendócrino** funcionante. **Octreotida** previne e trata. **Adrenalina** pode piorar, por liberar mais mediadores.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Ao biopsiar lesão hepática que se move com a respiração, deve-se:",
+   "enunciado": "Nódulo de 12 mm na cúpula do fígado muda de posição a cada corte da TC. Qual a orientação ao paciente?",
    "opcoes": [
-    "Pedir apneia sempre no mesmo nível de inspiração",
-    "Pedir respiração rápida",
-    "Ignorar o movimento",
-    "Usar só anestesia geral"
+    "Parar sempre no mesmo volume de ar",
+    "Parar sempre em inspiração máxima",
+    "Respirar fundo durante a punção",
+    "Respirar rápido e superficial",
+    "Tossir antes de cada imagem"
    ],
    "correta": 0,
-   "explicacao": "Reprodutibilidade.",
+   "explicacao": "O alvo volta ao lugar se a **apneia** for no **mesmo nível**, em geral ao **fim da expiração**, mais reprodutível que a inspiração máxima. O **US** segue o movimento em tempo real.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "TC (imagem): câncer de pâncreas com dor lombar intensa e refratária. Procedimento indicado para a dor:",
+   "enunciado": "Observe a TC com câncer de pâncreas e dor lombar refratária. Que estrutura o procedimento para alívio dessa dor deve atingir?",
    "opcoes": [
-    "Bloqueio/neurólise do plexo celíaco",
-    "Drenagem biliar",
-    "Biópsia hepática",
-    "Embolização esplênica"
+    "Plexo ao redor do tronco celíaco",
+    "Raízes nervosas lombares",
+    "Nervos intercostais inferiores",
+    "Plexo hipogástrico superior",
+    "Gânglio estrelado"
    ],
    "correta": 0,
-   "explicacao": "Dor visceral.",
+   "explicacao": "A dor **visceral** do pâncreas passa pelo **plexo celíaco**, à frente da **aorta**, na altura de **T12 a L1**. O **hipogástrico superior** é para dor **pélvica**.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/tc_ca_pancreas_dor.jpg",
@@ -415,15 +438,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): agulha junto ao tronco celíaco com distribuição de contraste. O agente usado na neurólise é:",
+   "enunciado": "Observe a TC com agulha junto ao tronco celíaco e contraste espalhado. Por que injetar contraste antes do álcool?",
    "opcoes": [
-    "Álcool",
-    "Lipiodol",
-    "Gadolínio",
-    "Bário"
+    "Confirma a difusão e exclui vaso",
+    "Potencializa o efeito do álcool",
+    "Reduz a dor da neurólise",
+    "Marca o tumor para a cirurgia",
+    "Protege o rim do álcool"
    ],
    "correta": 0,
-   "explicacao": "Neurólise química.",
+   "explicacao": "O contraste mostra a **distribuição à frente da aorta** e que a ponta **não está em vaso** nem no canal vertebral. **Álcool intra-arterial** pode causar **paraplegia**.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/tc_bloqueio_celiaco.jpg",
@@ -434,15 +458,16 @@
    }
   },
   {
-   "enunciado": "Efeitos esperados e transitórios do bloqueio celíaco:",
+   "enunciado": "Observe a TC do bloqueio celíaco. No dia seguinte, o paciente tem tontura ao levantar e diarreia. Qual a explicação?",
    "opcoes": [
-    "Hipotensão ortostática e diarreia",
-    "Hipertensão e constipação",
-    "Pneumotórax e hemoptise",
-    "Icterícia"
+    "Perda do tônus simpático",
+    "Lesão da artéria mesentérica",
+    "Infecção do retroperitônio",
+    "Pancreatite pelo álcool",
+    "Perfuração do estômago"
    ],
    "correta": 0,
-   "explicacao": "Bloqueio simpático.",
+   "explicacao": "O bloqueio **simpático** dilata os **vasos esplâncnicos** (**hipotensão postural**) e libera o parassimpático (**diarreia**). São **transitórios**, tratados com hidratação e repouso.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/tc_bloqueio_celiaco.jpg",
@@ -473,15 +498,16 @@
    }
   },
   {
-   "enunciado": "Técnica de drenagem com agulha, fio-guia, dilatação e cateter:",
+   "enunciado": "Observe a TC da pelve com cateter de drenagem. Por que a técnica de Seldinger é escolhida para coleção pequena e profunda?",
    "opcoes": [
-    "Seldinger",
-    "Trocarte",
-    "Coaxial",
-    "Aspiração simples"
+    "Entra com agulha fina e troca por fio",
+    "Entra com o cateter direto em uma etapa",
+    "Entra sem qualquer controle por imagem",
+    "Entra com trocarte de grosso calibre",
+    "Entra com bisturi até a coleção"
    ],
    "correta": 0,
-   "explicacao": "Seldinger.",
+   "explicacao": "Na **Seldinger**, vão **agulha, fio-guia, dilatador e cateter**, com mais **controle**. O **trocarte** é etapa única, rápido, para coleções **grandes e superficiais**.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/tc_drenagem_abscesso.jpg",
@@ -492,15 +518,16 @@
    }
   },
   {
-   "enunciado": "US (imagem): nefrostomia com pigtail no cálice do polo inferior. O pigtail serve para:",
+   "enunciado": "Observe a US com cateter de nefrostomia no cálice inferior. Qual motivo leva a entrar por um cálice posterior do polo inferior?",
    "opcoes": [
-    "Reter o cateter na cavidade",
-    "Aumentar o fluxo de urina",
-    "Bloquear o ureter",
-    "Medir pressão"
+    "Cruza a zona com menos vasos",
+    "Fica mais perto da artéria renal",
+    "Evita passar pelo parênquima",
+    "Permite drenar os dois rins",
+    "Dispensa o uso de fio-guia"
    ],
    "correta": 0,
-   "explicacao": "Trava.",
+   "explicacao": "A entrada pela **linha de Brödel**, em **cálice posterior**, cruza a área **menos vascular**, através do **parênquima**, que veda o trajeto. A alça **pigtail** prende o cateter.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/us_nefrostomia_pigtail.jpg",
@@ -511,87 +538,94 @@
    }
   },
   {
-   "enunciado": "Contraindicação relativa à biópsia percutânea:",
+   "enunciado": "Qual situação torna a biópsia percutânea do fígado inadequada, com preferência pela via transjugular?",
    "opcoes": [
-    "Coagulopatia não corrigível e ausência de janela segura",
-    "Lesão maior que 2 cm",
-    "Idade acima de 60 anos",
-    "Uso prévio de contraste"
+    "Coagulopatia grave com ascite volumosa",
+    "Lesão focal de 3 cm no segmento VI",
+    "Metástase única com INR normal",
+    "Suspeita de linfoma com massa superficial",
+    "Esteatose com plaquetas de 200 mil"
    ],
    "correta": 0,
-   "explicacao": "Relativas.",
+   "explicacao": "**Coagulopatia não corrigível** e **ascite** são contraindicações **relativas**. A via **transjugular** colhe tecido sem furar a **cápsula**. Serve a doença **difusa**, não a lesão focal.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Para lesão vista só na RM, opções de guia incluem:",
+   "enunciado": "Nódulo hepático de 11 mm é visto só na fase hepatobiliar da RM. Como biopsiar sem um aparelho de RM intervencionista?",
    "opcoes": [
-    "Biópsia guiada por RM ou fusão de imagens",
-    "Só radiografia",
-    "Só palpação",
-    "Cintilografia"
+    "US com fusão das imagens da RM",
+    "US comum guiado pela memória",
+    "TC sem contraste em cortes grossos",
+    "Radioscopia com marca na pele",
+    "Colangiografia com escova"
    ],
    "correta": 0,
-   "explicacao": "Fusão.",
+   "explicacao": "A **fusão** sobrepõe a **RM prévia** ao **US em tempo real**, com sensores de posição. US com **microbolhas** também pode revelar a lesão. A biópsia por **RM** é a alternativa.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Biópsia de omental cake:",
+   "enunciado": "Mulher com ascite, omento espesso e massa ovariana, sem condição de cirurgia inicial. Qual o alvo de biópsia mais simples?",
    "opcoes": [
-    "Alvo fácil e seguro ao US",
-    "Exige sempre TC com anestesia geral",
-    "Contraindicada",
-    "Só por laparoscopia"
+    "Omento, guiado por US",
+    "Ovário, por via transvaginal",
+    "Linfonodo, guiado por TC",
+    "Cúpula do fígado, por laparoscopia",
+    "Líquido, por paracentese isolada"
    ],
    "correta": 0,
-   "explicacao": "Superficial.",
+   "explicacao": "O **omento infiltrado** é **superficial**, grande e pouco vascular: alto rendimento ao **US**. A **citologia do líquido** define menos o tipo. Puncionar o ovário pode romper tumor restrito.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Atravessar o estômago com agulha fina para biopsiar o pâncreas é:",
+   "enunciado": "Para alcançar massa do corpo do pâncreas por via anterior, a agulha de 20 G passará pelo estômago. Qual a atitude?",
    "opcoes": [
-    "Aceitável em geral",
-    "Sempre proibido",
-    "Causa obrigatória de peritonite",
-    "Mais arriscado que atravessar o cólon"
+    "Seguir; é aceitável com agulha fina",
+    "Cancelar; o estômago nunca se atravessa",
+    "Seguir; exige antes gastrostomia",
+    "Trocar por agulha de 14 G",
+    "Passar pelo cólon, mais seguro"
    ],
    "correta": 0,
-   "explicacao": "Trajeto transgástrico.",
+   "explicacao": "O **trajeto transgástrico** com agulha **fina** é **aceito**: a parede muscular fecha o orifício, e a acidez reduz as bactérias. Evitam-se **cólon, vasos e ductos dilatados**.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Motivo crescente para biópsias com mais material (core):",
+   "enunciado": "Paciente com adenocarcinoma metastático já confirmado há dois anos volta para nova biópsia. Qual a razão mais provável?",
    "opcoes": [
-    "Testes moleculares e imuno-histoquímica",
-    "Reduzir dose de radiação",
-    "Evitar ROSE",
-    "Evitar consentimento"
+    "Pesquisa de alteração tratável",
+    "Confirmação do diagnóstico inicial",
+    "Medida do tamanho da metástase",
+    "Redução do volume do tumor",
+    "Avaliação da perfusão do tumor"
    ],
    "correta": 0,
-   "explicacao": "Medicina de precisão.",
+   "explicacao": "O **perfil molecular e imuno-histoquímico** muda com o tempo e orienta a **terapia-alvo e imunoterapia**. Requer **fragmentos** com células suficientes, colhidos da área viável.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Antes de indicar biópsia, deve-se verificar:",
+   "enunciado": "Paciente com massa pulmonar, nódulo hepático e linfonodo supraclavicular palpável. Qual o melhor alvo?",
    "opcoes": [
-    "Se o resultado muda a conduta e se há alvo mais seguro",
-    "Apenas a idade",
-    "Apenas o tamanho",
-    "Nada"
+    "Linfonodo supraclavicular",
+    "Massa pulmonar central",
+    "Nódulo hepático profundo",
+    "Os três na mesma sessão",
+    "Nenhum, pois a imagem basta"
    ],
    "correta": 0,
-   "explicacao": "Planejamento.",
+   "explicacao": "O alvo **mais seguro** que também **estadie** é o ideal: o **linfonodo supraclavicular** é superficial e, se positivo, prova **N3**. Antes, pergunta-se se o resultado **muda a conduta**.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Pneumotórax após biópsia de lesão hepática alta por via intercostal decorre de:",
+   "enunciado": "Biópsia de lesão do segmento VIII por via intercostal causou pneumotórax, sem o pulmão ter aparecido no trajeto. Como explicar?",
    "opcoes": [
-    "Transgressão do recesso pleural",
-    "Perfuração do cólon",
-    "Lesão da veia porta",
-    "Pancreatite"
+    "O recesso pleural desce além do pulmão",
+    "O diafragma foi rasgado pela agulha",
+    "O fígado tem comunicação com a pleura",
+    "O pulmão rompeu por apneia longa",
+    "O ar entrou pela via biliar"
    ],
    "correta": 0,
-   "explicacao": "Recesso.",
+   "explicacao": "O **recesso costofrênico** vai abaixo do pulmão: até a **10ª costela** na linha axilar média e a **12ª** atrás. O trajeto **subcostal angulado** ou com fusão evita a pleura.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   }
  ],
