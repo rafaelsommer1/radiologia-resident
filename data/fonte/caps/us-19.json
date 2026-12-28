@@ -40,15 +40,16 @@
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "US de tireoide em mulher de 37 anos mostra o nódulo da imagem: sólido, hipoecoico, com margens irregulares e focos ecogênicos puntiformes. A hipótese mais provável é:",
+   "enunciado": "Observe o nódulo de tireoide de mulher de 37 anos: mede 0,8 cm, com focos puntiformes. Pelo ACR TI-RADS (2017), a conduta é:",
    "opcoes": [
-    "Carcinoma papilífero",
-    "Nódulo colóide",
-    "Adenoma folicular",
-    "Tireoidite subaguda focal"
+    "TR5; seguimento anual, sem PAAF",
+    "TR5; PAAF imediata",
+    "TR4; PAAF imediata",
+    "TR4; sem seguimento",
+    "TR3; seguimento em 3 anos"
    ],
    "correta": 0,
-   "explicacao": "Nódulo **sólido, hipoecoico**, com **margens irregulares** e **focos ecogênicos puntiformes** (microcalcificações, corpos psamomatosos): padrão de **alta suspeição**, típico de **carcinoma papilífero**.",
+   "explicacao": "**TR5** (≥ 7 pontos): **PAAF ≥ 1 cm**, seguimento **≥ 0,5 cm**. Focos **puntiformes** = 3; margem irregular = 2; hipoecoico = 2; sólido = 2. **TR4**: PAAF ≥ 1,5. **TR3**: ≥ 2,5 cm.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017",
    "img": {
     "src": "img/us_tireoide_cpt.jpg",
@@ -323,15 +324,16 @@
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "A imagem mostra paciente com carcinoma papilífero persistente. Qual exame complementar à PAAF ajuda a confirmar metástase em linfonodo suspeito?",
+   "enunciado": "Observe a imagem de paciente com carcinoma papilífero persistente. Linfonodo cervical de 9 mm com área cística e microcalcificações. A citologia vem **acelular**. O próximo dado decisivo é:",
    "opcoes": [
-    "Dosagem de tireoglobulina no lavado da agulha",
-    "Calcitonina sérica",
-    "Cintilografia com MIBI",
-    "Dosagem de PTH no lavado"
+    "Tireoglobulina alta no lavado da agulha",
+    "Calcitonina alta no lavado da agulha",
+    "PTH alto no lavado da agulha",
+    "TSH sérico suprimido",
+    "Anti-TPO sérico positivo"
    ],
    "correta": 0,
-   "explicacao": "A **tireoglobulina no lavado da agulha** da PAAF confirma tecido tireoidiano no linfonodo (no carcinoma diferenciado). PTH no lavado é usado para paratireoide.",
+   "explicacao": "Componente **cístico** e **microcalcificações** são muito específicos de metástase do **papilífero**. **Tireoglobulina no lavado** (> 10 ng/mL; 1 a 10 é zona cinzenta) confirma mesmo com citologia ruim. **ATA**: biopsiar linfonodo suspeito **≥ 8 a 10 mm**.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017",
    "img": {
     "src": "img/us_tireoide_linfonodo.jpg",
@@ -426,15 +428,16 @@
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "A imagem mostra a tireoide de paciente com anti-TPO positivo. Os achados (glândula heterogênea e hipoecogênica, com fluxo ao Doppler e aumento na TC) são compatíveis com:",
+   "enunciado": "Observe a tireoide de paciente com anti-TPO positivo. A glândula cresce rapidamente em 6 semanas, com área muito hipoecoica e reforço posterior. A complicação a excluir é:",
    "opcoes": [
-    "Tireoidite de Hashimoto",
-    "Carcinoma anaplásico",
-    "Cisto do ducto tireoglosso",
-    "Bócio colóide homogêneo"
+    "Linfoma primário da tireoide",
+    "Tireoidite subaguda",
+    "Hemorragia em cisto coloide",
+    "Doença de Graves",
+    "Carcinoma medular"
    ],
    "correta": 0,
-   "explicacao": "Glândula **difusamente heterogênea e hipoecogênica** com anti-TPO positivo: **Hashimoto**.",
+   "explicacao": "**Hashimoto** aumenta muito o risco de **linfoma** (MALT ou difuso de grandes células B). **Massa** hipoecoica com **reforço**, em idosa: **biópsia por fragmento**. Anaplásico também cresce rápido, mas com calcificação e invasão.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017",
    "img": {
     "src": "img/us_hashimoto.jpg",

@@ -159,15 +159,16 @@
    }
   },
   {
-   "enunciado": "RM e TC (imagem): nódulo na cauda do pâncreas com sinal e densidade iguais aos do baço em todas as séries. Diagnóstico:",
+   "enunciado": "Homem assintomático com nódulo na cauda do pâncreas. Observe a RM e a TC, comparando o nódulo com os demais órgãos. Qual exame confirma o diagnóstico sem biópsia?",
    "opcoes": [
-    "Baço acessório intrapancreático",
-    "TNE",
-    "Metástase renal",
-    "Adenocarcinoma"
+    "Cintilografia com hemácias marcadas",
+    "PET-CT com 18F-FDG",
+    "Cintilografia com 123I-MIBG",
+    "Dosagem de cromogranina A",
+    "Colangiopancreatografia retrógrada"
    ],
    "correta": 0,
-   "explicacao": "Confirmar com cintilografia.",
+   "explicacao": "**Baço acessório intrapancreático**: sinal e realce iguais aos do **baço** em todas as fases. O **PET com DOTATATE** pode ser falso-positivo, pois o baço expressa receptores de somatostatina, e simular tumor neuroendócrino.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial",
    "img": {
     "src": "img/rm_tc_baco_acessorio_intrapancreatico.jpg",
@@ -197,15 +198,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): massa bem delimitada na cauda pancreática, tipo histológico raro de células acinares. Diagnóstico da fonte:",
+   "enunciado": "Homem de 62 anos com nódulos subcutâneos dolorosos por necrose gordurosa, poliartralgia e lipase muito alta. TC com a massa da cauda pancreática mostrada. A hipótese que une o quadro é:",
    "opcoes": [
     "Carcinoma de células acinares",
+    "Adenocarcinoma ductal",
     "Cistadenoma seroso",
-    "Pseudocisto",
-    "IPMN"
+    "Neoplasia neuroendócrina",
+    "Neoplasia sólida pseudopapilar"
    ],
    "correta": 0,
-   "explicacao": "Tumor exócrino raro.",
+   "explicacao": "O **carcinoma acinar** é raro, em geral grande, **bem delimitado** e com necrose. A secreção de **lipase** causa a **síndrome de hipersecreção** (paniculite, artralgia, eosinofilia) em cerca de 10 a 15%.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial",
    "img": {
     "src": "img/abd_ca_acinar.jpg",

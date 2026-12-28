@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Colangiorressonância.\n- Swensson J, Zaheer A, Conwell D, et al. Secretin-enhanced MRCP: how and why — AJR expert panel narrative review. AJR Am J Roentgenol. 2021;216(5):1139-1149. doi:10.2214/AJR.20.24857\n- Manfredi R, Pozzi Mucelli R. Secretin-enhanced MR imaging of the pancreas. Radiology. 2016;279(1):29-43. doi:10.1148/radiol.2015140622\n- ASGE Standards of Practice Committee; Buxbaum JL, Abbas Fehmi SM, Sultan S, et al. ASGE guideline on the role of endoscopy in the evaluation and management of choledocholithiasis. Gastrointest Endosc. 2019;89(6):1075-1105.e15. doi:10.1016/j.gie.2018.10.001\n",
  "questoes": [
   {
-   "enunciado": "CPRM (imagem) normal. O princípio do exame é:",
+   "enunciado": "Observe a CPRM. Por que os ductos aparecem brilhantes e os vasos com fluxo rápido, escuros, sem contraste?",
    "opcoes": [
-    "Sequências fortemente ponderadas em T2: líquido estático brilhante",
-    "Contraste iodado intraductal",
-    "T1 com gadolínio extracelular",
-    "Difusão com b alto"
+    "TE longo: só líquido parado mantém sinal",
+    "TR curto: só líquido parado recupera T1",
+    "TI longo: só a gordura mantém sinal",
+    "b alto: só líquido parado restringe",
+    "TE curto: só o sangue perde sinal"
    ],
    "correta": 0,
-   "explicacao": "T2 pesado.",
+   "explicacao": "Sequências **fortemente ponderadas em T2** (TE de centenas de ms) suprimem os sólidos. O **fluxo** gera vazio. **Suco de abacaxi** (manganês) ou óxido de ferro reduz o sinal do estômago e do duodeno.",
    "ref": "Gore & Levine — Colangiorressonância",
    "img": {
     "src": "img/abd_cprm_normal.jpg",
@@ -42,15 +43,16 @@
    }
   },
   {
-   "enunciado": "CPRM 3D (imagem). Por que revisar as imagens-fonte e não só a MIP?",
+   "enunciado": "Observe a CPRM 3D em MIP. Uma falha focal no ducto hepático comum, junto a vaso que o cruza, desaparece nas imagens-fonte. A causa é:",
    "opcoes": [
-    "A MIP pode esconder cálculos pequenos e criar falsas estenoses",
-    "A MIP tem mais resolução",
-    "As fontes não mostram ductos",
-    "Por norma administrativa"
+    "Compressão pela artéria hepática direita",
+    "Cálculo impactado no cístico",
+    "Colangiocarcinoma hilar",
+    "Estenose pós-colecistectomia",
+    "Pneumobilia em posição posterior"
    ],
    "correta": 0,
-   "explicacao": "Armadilha.",
+   "explicacao": "A **artéria hepática direita** cruza o ducto hepático comum e cria **pseudoestenose** sem dilatação a montante. A **MIP** também esconde cálculos **pequenos**: rever sempre as **imagens-fonte** e cortes axiais em T2.",
    "ref": "Gore & Levine — Colangiorressonância",
    "img": {
     "src": "img/rm_mrcp_3d_3t.jpg",
@@ -534,15 +536,16 @@
    "ref": "Gore & Levine — Colangiorressonância"
   },
   {
-   "enunciado": "CPRM (imagem) em fibrose cística com substituição lipomatosa do pâncreas. O ducto pancreático:",
+   "enunciado": "Observe a RM do pâncreas em paciente jovem com bronquiectasias. A ausência de hipersinal do parênquima em T1 com supressão de gordura decorre de:",
    "opcoes": [
-    "Pode ser visualizado mesmo com o parênquima substituído por gordura",
-    "Nunca é visível",
-    "Fica calcificado",
-    "É sempre dilatado acima de 1 cm"
+    "Substituição gordurosa por falha do canal CFTR",
+    "Deposição de ferro no parênquima",
+    "Fibrose por consumo de álcool",
+    "Infiltração linfoplasmocitária por IgG4",
+    "Agenesia do broto dorsal"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "O pâncreas normal **brilha em T1** com supressão. Na **fibrose cística**, há **lipomatose**, cistos (**cistose pancreática**) e fibrose. Na lipomatose, a **gordura cai** na supressão. **Agenesia dorsal**: só a cabeça existe.",
    "ref": "Gore & Levine — Colangiorressonância",
    "img": {
     "src": "img/rm_lipomatose_pancreas_fc.jpg",

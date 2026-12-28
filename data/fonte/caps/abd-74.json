@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Colangiopancreatografia retrógrada endoscópica.\n- Manes G, Paspatis G, Aabakken L, et al. Endoscopic management of common bile duct stones: European Society of Gastrointestinal Endoscopy (ESGE) guideline. Endoscopy. 2019;51(5):472-491. doi:10.1055/a-0862-0346\n- Dumonceau JM, Kapral C, Aabakken L, et al. ERCP-related adverse events: European Society of Gastrointestinal Endoscopy (ESGE) guideline. Endoscopy. 2020;52(2):127-149. doi:10.1055/a-1075-4080\n- ASGE Standards of Practice Committee; Buxbaum JL, Abbas Fehmi SM, Sultan S, et al. ASGE guideline on the role of endoscopy in the evaluation and management of choledocholithiasis. Gastrointest Endosc. 2019;89(6):1075-1105.e15. doi:10.1016/j.gie.2018.10.001\n",
  "questoes": [
   {
-   "enunciado": "Esquema (imagem) da CPRE. Papel atual da CPRE:",
+   "enunciado": "Observe o esquema do procedimento. Pela ASGE (2019), qual achado isolado basta para ir direto a ele por suspeita de coledocolitíase?",
    "opcoes": [
-    "Principalmente terapêutico",
-    "Principalmente diagnóstico de rotina",
-    "Rastreamento populacional",
-    "Estadiamento de câncer gástrico"
+    "Cálculo no colédoco visto na imagem",
+    "Colédoco de 7 mm",
+    "Idade acima de 55 anos",
+    "Bilirrubina de 2,0 mg/dL",
+    "Pancreatite biliar leve"
    ],
    "correta": 0,
-   "explicacao": "CPRM/EUS diagnosticam.",
+   "explicacao": "**Alto risco** (ASGE 2019): **cálculo visto**, **colangite** ou **bilirrubina > 4 com** colédoco dilatado. **Intermediário**: idade > 55, enzimas alteradas ou só dilatação: **CPRM ou US endoscópico**.",
    "ref": "Gore & Levine — CPRE",
    "img": {
     "src": "img/esq_cpre.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "O endoscópio usado na CPRE é:",
+   "enunciado": "Observe o esquema do procedimento. Paciente com bypass gástrico em Y de Roux tem coledocolitíase. Por que o aparelho convencional costuma falhar?",
    "opcoes": [
-    "Duodenoscópio de visão lateral",
-    "Gastroscópio de visão frontal",
-    "Colonoscópio",
-    "Broncoscópio"
+    "A alça longa impede alcançar a papila",
+    "A papila fica no estômago excluso",
+    "O contraste reflui para a bolsa",
+    "A visão lateral não funciona no jejuno",
+    "O colédoco foi seccionado na cirurgia"
    ],
    "correta": 0,
-   "explicacao": "Frente à papila.",
+   "explicacao": "O **duodenoscópio** tem visão **lateral** e comprimento insuficiente para **Roux + biliopancreática**. Opções: CPRE por **laparoscopia**, enteroscopia assistida ou acesso pelo excluso guiado por US endoscópico (**EDGE**).",
    "ref": "Gore & Levine — CPRE",
    "img": {
     "src": "img/esq_cpre.jpg",
@@ -54,15 +56,16 @@
    "ref": "Gore & Levine — CPRE"
   },
   {
-   "enunciado": "CPRE (imagem): divertículo justapapilar distendido por ar. Implicação:",
+   "enunciado": "Observe a bolsa com gás junto à papila. Na TC sem contraste oral, essa alteração cheia de líquido pode simular:",
    "opcoes": [
-    "Canulação da papila mais difícil",
-    "Contraindicação absoluta à CPRE",
-    "Diagnóstico de perfuração",
-    "Indica tumor"
+    "Lesão cística da cabeça do pâncreas",
+    "Cálculo no colédoco distal",
+    "Aneurisma da gastroduodenal",
+    "Linfonodo calcificado",
+    "Duplicação da vesícula"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "O **divertículo justapapilar** com **líquido** simula cisto ou necrose da **cabeça do pâncreas**; com restos, massa. Procurar **gás** e contraste oral. Associa-se a **coledocolitíase** e à **síndrome de Lemmel** (icterícia sem cálculo).",
    "ref": "Gore & Levine — CPRE",
    "img": {
     "src": "img/rf_cpre_diverticulo_justapapilar.jpg",

@@ -98,15 +98,16 @@
    "ref": "Rumack — Física do ultrassom"
   },
   {
-   "enunciado": "Na imagem de US da vesícula biliar com legendas da fonte, as siglas SV, SA e LS indicam, respectivamente:",
+   "enunciado": "Observe o US da vesícula com os artefatos legendados. O reforço posterior ao líquido é produzido por qual etapa do processamento?",
    "opcoes": [
-    "Reforço acústico posterior, sombra acústica posterior e sombra lateral de borda",
-    "Reverberação, aliasing e lobo lateral",
-    "Sombra limpa, sombra suja e cauda de cometa",
-    "Espelho, refração e velocidade de propagação"
+    "Compensação de ganho no tempo aplicada a feixe pouco atenuado",
+    "Compressão da escala dinâmica do sinal",
+    "Atraso eletrônico para focalizar o feixe",
+    "Persistência entre quadros sucessivos",
+    "Filtro de parede no canal do Doppler"
    ],
    "correta": 0,
-   "explicacao": "A fonte legenda os artefatos inerentes ao método: reforço posterior (distale Schallverstärkung), sombra acústica (Schallauslöschung) e sombra lateral (lateral shadowing).",
+   "explicacao": "A **TGC** supõe atenuação constante. O feixe que cruza **líquido** perde pouca energia e é amplificado em excesso. A **sombra de borda** vem de **refração** na parede curva; a sombra do cálculo, de reflexão e absorção.",
    "ref": "Rumack — Física do ultrassom",
    "img": {
     "src": "img/us_artefatos_sombra_reforco.jpg",
@@ -165,15 +166,16 @@
    "ref": "Rumack — Física do ultrassom"
   },
   {
-   "enunciado": "Na imagem, os ecos lineares paralelos e repetidos rotulados Rv, atribuídos pela fonte a acoplamento insuficiente da sonda, correspondem a:",
+   "enunciado": "Observe os ecos lineares paralelos na imagem. A 1ª linha está a 4 mm do transdutor. Onde se espera a 3ª, e qual ajuste reduz o artefato?",
    "opcoes": [
-    "Reverberação",
-    "Imagem em espelho",
-    "Anisotropia",
-    "Sombra de borda"
+    "12 mm; mais gel e mudança do ângulo",
+    "8 mm; aumento do ganho geral",
+    "16 mm; aumento da profundidade",
+    "6 mm; redução da persistência",
+    "12 mm; aumento da PRF do Doppler"
    ],
    "correta": 0,
-   "explicacao": "Reverberações são ecos múltiplos, equidistantes, gerados por reflexões repetidas entre interfaces paralelas muito refletoras (aqui, entre o transdutor e uma interface com ar).",
+   "explicacao": "**Reverberação**: ecos **equidistantes** e cada vez mais fracos, por reflexões entre interfaces paralelas. **Mudar o ângulo**, melhorar o acoplamento e usar **harmônica** ou composição espacial reduzem.",
    "ref": "Rumack — Física do ultrassom",
    "img": {
     "src": "img/us_reverberacao.jpg",
@@ -438,15 +440,16 @@
    "ref": "Rumack — Física do ultrassom"
   },
   {
-   "enunciado": "Na imagem de Doppler colorido do abdome, a caixa de cor preenchida por mosaico caótico de pixels, sem estruturas vasculares definidas, corresponde a artefato de ruído/flash. A primeira medida para reduzi-lo é:",
+   "enunciado": "Observe a caixa de cor na imagem. O ruído persiste em toda a profundidade, mesmo com o paciente em apneia. Qual a regra prática para ajustar o ganho de cor?",
    "opcoes": [
-    "Diminuir o ganho de cor",
-    "Aumentar o ganho de cor",
-    "Reduzir a escala de velocidade",
-    "Desligar o modo B"
+    "Subir até surgir ruído e reduzir até ele sumir",
+    "Manter no máximo e reduzir a PRF",
+    "Zerar e aumentar o ganho do modo B",
+    "Manter fixo e aumentar a caixa de cor",
+    "Subir até preencher o vaso e as paredes"
    ],
    "correta": 0,
-   "explicacao": "Ganho de cor excessivo, filtro de parede baixo e movimento geram ruído; reduzir o ganho até o ruído desaparecer e aumentar o filtro de parede.",
+   "explicacao": "**Ganho excessivo** cria pixels aleatórios. **PRF muito baixa** gera aliasing; **flash** vem de **movimento** e é transitório. Caixa grande **reduz** a taxa de quadros. Ganho baixo simula **oclusão**.",
    "ref": "Rumack — Física do ultrassom",
    "img": {
     "src": "img/us_doppler_ruido_cor.jpg",

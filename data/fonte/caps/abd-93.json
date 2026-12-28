@@ -97,15 +97,16 @@
    }
   },
   {
-   "enunciado": "TC trifásica (imagem): nódulo com gordura em fígado cirrótico. Diagnóstico mais provável:",
+   "enunciado": "Observe a TC trifásica do nódulo em fígado cirrótico. O conteúdo de gordura, no LI-RADS, conta como característica:",
    "opcoes": [
-    "Carcinoma hepatocelular",
-    "Hemangioma",
-    "Cisto simples",
-    "Abscesso amebiano"
+    "Auxiliar, que favorece CHC",
+    "Maior, que define LR-5",
+    "Auxiliar, que favorece benignidade",
+    "De exclusão, que define LR-M",
+    "Sem valor na classificação"
    ],
    "correta": 0,
-   "explicacao": "CHC pode conter gordura.",
+   "explicacao": "**Gordura na massa** é **auxiliar** a favor de **CHC**: pode subir até **LR-4**, nunca a LR-5. **Maiores**: hiperrealce arterial (não anelar), **tamanho**, washout, cápsula e crescimento limiar.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_chc_tc.jpg",

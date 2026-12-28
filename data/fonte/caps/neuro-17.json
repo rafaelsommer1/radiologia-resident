@@ -23,15 +23,16 @@
    }
   },
   {
-   "enunciado": "RM coronal com contraste mostra massa frontal com realce heterogêneo e necrose, com efeito de massa. Diagnóstico mais provável:",
+   "enunciado": "Observe a RM coronal com contraste. Pela OMS 2021, esse tumor, em adulto e sem mutação de IDH, pode receber o diagnóstico de glioblastoma mesmo **sem** necrose se houver:",
    "opcoes": [
-    "Glioma de alto grau (glioblastoma)",
-    "Meningioma",
-    "Abscesso",
-    "Cavernoma"
+    "Mutação do promotor de TERT",
+    "Codeleção 1p/19q",
+    "Mutação H3 K27M",
+    "Perda de ATRX isolada",
+    "Metilação de MGMT isolada"
    ],
    "correta": 0,
-   "explicacao": "Realce irregular com necrose.",
+   "explicacao": "**Glioblastoma, IDH selvagem**: necrose ou proliferação microvascular **ou** um destes: **TERT**, amplificação de **EGFR**, **+7/−10**. **Metilação de MGMT** prediz resposta à temozolomida, mas não define o diagnóstico.",
    "ref": "Osborn — Astrocitomas",
    "img": {
     "src": "img/neuro_glioblastoma_coronal.jpg",

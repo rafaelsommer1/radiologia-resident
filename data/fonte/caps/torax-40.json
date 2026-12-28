@@ -4,15 +4,16 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — TC das coronárias e da cardiopatia isquêmica.\n- Cury RC, Leipsic J, Abbara S, et al. CAD-RADS 2.0 – 2022 Coronary Artery Disease-Reporting and Data System. J Cardiovasc Comput Tomogr. 2022;16(6):536-557. doi:10.1016/j.jcct.2022.07.002\n- SCOT-HEART Investigators; Newby DE, Adamson PD, Berry C, et al. Coronary CT angiography and 5-year risk of myocardial infarction. N Engl J Med. 2018;379(10):924-933. doi:10.1056/NEJMoa1805971\n- DISCHARGE Trial Group; Maurovich-Horvat P, Bosserdt M, Kofoed KF, et al. CT or invasive coronary angiography in stable chest pain. N Engl J Med. 2022;386(17):1591-1602. doi:10.1056/NEJMoa2200963\n- Vrints C, Andreotti F, Koskinas KC, et al. 2024 ESC Guidelines for the management of chronic coronary syndromes. Eur Heart J. 2024;45(36):3415-3537. doi:10.1093/eurheartj/ehae177\n",
  "questoes": [
   {
-   "enunciado": "A figura mostra o escore de cálcio de um homem de 66 anos. O limiar de atenuação usado para definir uma lesão calcificada no método de Agatston é:",
+   "enunciado": "Observe o exame de homem de 66 anos. Lesão com área de 5 mm² e pico de 320 UH soma quantos pontos no escore de Agatston?",
    "opcoes": [
-    "130 UH",
-    "50 UH",
-    "300 UH",
-    "1000 UH"
+    "15",
+    "5",
+    "10",
+    "20",
+    "1600"
    ],
    "correta": 0,
-   "explicacao": "Área ≥ 130 UH.",
+   "explicacao": "**Agatston** = área × fator: **130 a 199 UH = 1**; 200 a 299 = 2; **300 a 399 = 3**; ≥ 400 = 4. Logo, 5 × 3 = **15**. Categorias: 0; 1 a 99; 100 a 299; ≥ 300. **Zero** não exclui placa não calcificada.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica",
    "img": {
     "src": "img/tc_escore_calcio_agatston.jpg",
@@ -385,15 +386,16 @@
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "A figura mostra coronária esquerda dilatada e tortuosa com fístula para o VD. Achado típico da artéria que alimenta a fístula:",
+   "enunciado": "Observe a TC com a coronária tortuosa e sua fístula. Fluxo pulmonar/sistêmico (Qp/Qs) de 1,8. O desvio e a sobrecarga esperados são:",
    "opcoes": [
-    "Dilatação e tortuosidade",
-    "Calcificação em anel",
-    "Ausência de fluxo",
-    "Estenose ostial"
+    "Esquerda-direita, com sobrecarga das câmaras direitas e do pulmão",
+    "Direita-esquerda, com cianose",
+    "Esquerda-esquerda, sem aumento do fluxo pulmonar",
+    "Direita-direita, sem repercussão",
+    "Bidirecional, com hipertensão pulmonar fixa"
    ],
    "correta": 0,
-   "explicacao": "Hiperfluxo.",
+   "explicacao": "Drenagem no **ventrículo direito**, átrio direito ou artéria pulmonar: shunt **E-D**. Pode haver **roubo coronariano**, endocardite e aneurisma. Drenagem em **VE**: simula insuficiência aórtica. Fístulas **grandes** ou sintomáticas: fechar.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica",
    "img": {
     "src": "img/tc_fistula_coronaria_vd.jpg",

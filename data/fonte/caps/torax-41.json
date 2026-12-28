@@ -4,15 +4,16 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — RM cardíaca para procedimentos de eletrofisiologia.\n- Marrouche NF, Wazni O, McGann C, et al. Effect of MRI-guided fibrosis ablation vs conventional catheter ablation on atrial arrhythmia recurrence in patients with persistent atrial fibrillation: the DECAAF II randomized clinical trial. JAMA. 2022;327(23):2296-2305. doi:10.1001/jama.2022.8831\n- Van Gelder IC, Rienstra M, Bunting KV, et al. 2024 ESC Guidelines for the management of atrial fibrillation developed in collaboration with EACTS. Eur Heart J. 2024;45(36):3314-3414. doi:10.1093/eurheartj/ehae176\n- Indik JH, Gimbel JR, Abe H, et al. 2017 HRS expert consensus statement on magnetic resonance imaging and radiation exposure in patients with cardiovascular implantable electronic devices. Heart Rhythm. 2017;14(7):e97-e153. doi:10.1016/j.hrthm.2017.04.025\n",
  "questoes": [
   {
-   "enunciado": "A ilustração mostra o átrio esquerdo. O padrão anatômico mais comum de drenagem venosa pulmonar é:",
+   "enunciado": "Observe a ilustração do átrio esquerdo. Paciente fará ablação por fibrilação atrial. Qual variação das veias pulmonares é a mais comum e deve constar no laudo?",
    "opcoes": [
-    "Quatro veias com óstios separados",
-    "Duas veias",
-    "Tronco comum esquerdo sempre",
-    "Uma veia única"
+    "Tronco comum à esquerda",
+    "Tronco comum à direita",
+    "Veia única à esquerda",
+    "Drenagem na veia cava superior",
+    "Veia superior direita na ázigo"
    ],
    "correta": 0,
-   "explicacao": "Superior e inferior de cada lado.",
+   "explicacao": "O padrão usual tem **4 óstios** (60 a 70%). **Tronco comum esquerdo** é a variante mais frequente; à **direita**, **veia média acessória**. O laudo deve trazer óstios, **apêndice** (trombo) e a relação com o **esôfago**.",
    "ref": "Webb & Higgins — RM cardíaca para procedimentos de eletrofisiologia",
    "img": {
     "src": "img/dg_atrio_esquerdo_3d.jpg",
@@ -380,15 +381,16 @@
    "ref": "Webb & Higgins — RM cardíaca para procedimentos de eletrofisiologia"
   },
   {
-   "enunciado": "A radiografia da figura foi descrita como defeitos de eletrodos de marcapasso. Sinal radiográfico de fratura do eletrodo:",
+   "enunciado": "Observe a radiografia do paciente com falha do marca-passo. Entre a 1ª costela e a clavícula, o condutor está afilado. A causa mais comum desse defeito é:",
    "opcoes": [
-    "Descontinuidade do condutor",
-    "Ponta no ápice do VD",
-    "Gerador subcutâneo",
-    "Bobina de choque"
+    "Compressão costoclavicular",
+    "Rotação do gerador pelo paciente",
+    "Perfuração do ventrículo direito",
+    "Desconexão no gerador",
+    "Infecção da loja"
    ],
    "correta": 0,
-   "explicacao": "Comparar com prévias.",
+   "explicacao": "**Esmagamento subclávio (subclavian crush)**: fratura do condutor no espaço **costoclavicular**, por punção medial. **Twiddler**: o paciente **gira o gerador**, e os eletrodos se enrolam e recuam.",
    "ref": "Webb & Higgins — RM cardíaca para procedimentos de eletrofisiologia",
    "img": {
     "src": "img/rx_defeito_eletrodos_marcapasso.jpg",
