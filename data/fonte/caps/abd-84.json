@@ -4,39 +4,42 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Intervenção no fígado.\n- Reig M, Forner A, Rimola J, et al. BCLC strategy for prognosis prediction and treatment recommendation: the 2022 update. J Hepatol. 2022;76(3):681-693. doi:10.1016/j.jhep.2021.11.018\n- de Franchis R, Bosch J, Garcia-Tsao G, Reiberger T, Ripoll C; Baveno VII Faculty. Baveno VII — Renewing consensus in portal hypertension. J Hepatol. 2022;76(4):959-974. doi:10.1016/j.jhep.2021.12.022\n- Lencioni R, Llovet JM. Modified RECIST (mRECIST) assessment for hepatocellular carcinoma. Semin Liver Dis. 2010;30(1):52-60. doi:10.1055/s-0030-1247132\n",
  "questoes": [
   {
-   "enunciado": "Biópsia hepática em paciente com coagulopatia grave e ascite volumosa:",
+   "enunciado": "Suspeita de hepatite fulminante, INR de 3,8 e ascite volumosa. Precisa de histologia. Por que a via transjugular é mais segura?",
    "opcoes": [
-    "Transjugular",
-    "Percutânea com agulha 14 G",
-    "Laparotomia",
-    "Não há opção"
+    "O sangue fica dentro da veia",
+    "Usa agulha mais grossa",
+    "Dispensa contraste",
+    "Corrige o INR",
+    "Colhe mais tecido"
    ],
    "correta": 0,
-   "explicacao": "Sem atravessar a cápsula.",
+   "explicacao": "A agulha entra pela **veia hepática**, sem furar a **cápsula**: o que sangra volta à circulação. Os fragmentos são **menores**. Lesão **focal** em geral não se alcança por essa via.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
-   "enunciado": "Vantagem adicional da biópsia transjugular:",
+   "enunciado": "Durante biópsia transjugular, a pressão ocluída é de 24 mmHg e a livre, de 8 mmHg. O que isso indica?",
    "opcoes": [
-    "Medir o gradiente de pressão venosa hepática",
-    "Tratar varizes",
-    "Drenar ascite",
-    "Retirar cálculos"
+    "16; hipertensão significativa",
+    "16; normal",
+    "32; trombose portal aguda",
+    "3; normal",
+    "8; sem risco"
    ],
    "correta": 0,
-   "explicacao": "GPVH.",
+   "explicacao": "**Gradiente** = ocluída menos livre. Normal até **5**; **≥ 10**, significativa; **≥ 12**, risco de **sangrar**. Na trombose **portal** pré-hepática, o gradiente pode ser **normal**.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
-   "enunciado": "Em cirrótico, nódulo com padrão LI-RADS 5:",
+   "enunciado": "Cirrótico com nódulo LR-5 de 3 cm. O oncologista pede biópsia de rotina. Em qual situação ela se justifica?",
    "opcoes": [
-    "Dispensa biópsia para diagnóstico de CHC",
-    "Exige sempre biópsia",
-    "Deve ser drenado",
-    "É benigno"
+    "Antes de estudo clínico",
+    "Sempre, para confirmar o tumor",
+    "Quando há cápsula",
+    "Quando mede mais de 2 cm",
+    "Nunca, em nenhum caso"
    ],
    "correta": 0,
-   "explicacao": "Diagnóstico por imagem.",
+   "explicacao": "O **LR-5** dispensa histologia para **tratar**. Biópsia serve a **LR-M**, LR-4 selecionado, paciente **fora** da população LI-RADS ou necessidade **molecular**. Riscos: sangramento e semeadura (cerca de 2 a 3%).",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
@@ -60,15 +63,16 @@
    }
   },
   {
-   "enunciado": "Abscesso amebiano: indicação de drenagem:",
+   "enunciado": "Abscesso amebiano em tratamento com metronidazol. Qual caso mais precisa de drenagem?",
    "opcoes": [
-    "Risco de ruptura (lobo esquerdo, grande, subcapsular) ou falha clínica",
-    "Todos os casos",
-    "Nunca",
-    "Só se calcificado"
+    "8 cm, junto ao pericárdio",
+    "4 cm no lobo direito, com melhora",
+    "3 cm profundo, sem febre",
+    "5 cm com dor menor em 48 horas",
+    "2 cm no segmento VI"
    ],
    "correta": 0,
-   "explicacao": "Metronidazol na maioria.",
+   "explicacao": "O **metronidazol** cura a maioria. Drenar se há risco de **ruptura** (lobo **esquerdo**, > 5 a 10 cm, junto à cápsula), falta de resposta em **3 a 5 dias** ou dúvida com abscesso **piogênico**.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
@@ -92,27 +96,29 @@
    }
   },
   {
-   "enunciado": "Cisto hepático simples sintomático: tratamento percutâneo que reduz recidiva:",
+   "enunciado": "Cisto hepático de 14 cm com dor. Já foi aspirado e voltou em 2 meses. Antes de injetar álcool, o que confirmar?",
    "opcoes": [
-    "Aspiração e escleroterapia com álcool",
-    "Aspiração simples repetida",
-    "Biópsia",
-    "Embolização portal"
+    "Que não há ligação biliar",
+    "Que o cisto tem sangue",
+    "Que há cálcio na parede",
+    "Que o paciente é jovem",
+    "Que há mais de um cisto"
    ],
    "correta": 0,
-   "explicacao": "Esclerose.",
+   "explicacao": "Só **aspirar** quase sempre recidiva. O **álcool** destrói o epitélio, mas causaria **colangite** esclerosante se houver ligação com ductos. Excluir **hidatidose** e cistadenoma. **Destelhar** por cirurgia é opção.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
-   "enunciado": "TC (imagem): radiofrequência de lesão hepática. Margem de segurança desejada da ablação:",
+   "enunciado": "Observe a TC durante radiofrequência. No controle, a zona sem realce cobre o tumor, mas em um lado só passa 1 mm da borda. O que isso prevê?",
    "opcoes": [
-    "Cerca de 5 a 10 mm",
-    "Zero",
-    "3 cm",
-    "Somente o tumor"
+    "Mais recidiva local",
+    "Cura certa",
+    "Abscesso",
+    "Hemorragia",
+    "Trombose portal"
    ],
    "correta": 0,
-   "explicacao": "Margem.",
+   "explicacao": "O alvo é margem de **5 a 10 mm** em toda a volta, para incluir **satélites**. Margem curta: ablação **complementar**. Anel fino que realça no início é **hiperemia** normal; **nódulo** é tumor.",
    "ref": "Gore & Levine — Intervenção no fígado",
    "img": {
     "src": "img/tc_rfa_figado.jpg",
@@ -123,15 +129,16 @@
    }
   },
   {
-   "enunciado": "Efeito dissipador de calor (heat sink) na ablação:",
+   "enunciado": "Observe a TC da ablação. Um tumor encosta em veia hepática de 6 mm. A recidiva surge justamente nesse lado. O mecanismo é:",
    "opcoes": [
-    "Vasos > ~3 mm próximos retiram calor e favorecem recidiva",
-    "Ar no tumor",
-    "Calcificação",
-    "Gordura"
+    "O sangue retirou o calor",
+    "A veia trouxe novas células",
+    "A agulha entortou",
+    "O gás protegeu o tumor",
+    "O contraste resfriou a lesão"
    ],
    "correta": 0,
-   "explicacao": "Heat sink.",
+   "explicacao": "No **heat sink**, vaso **> 3 mm** esfria a área. Soluções: **micro-ondas**, mais agulhas, clampear fluxo ou combinar com **quimioembolização**. O vaso também se **protege** de trombose por isso.",
    "ref": "Gore & Levine — Intervenção no fígado",
    "img": {
     "src": "img/tc_rfa_figado.jpg",
@@ -142,39 +149,42 @@
    }
   },
   {
-   "enunciado": "Método térmico menos afetado pelo heat sink:",
+   "enunciado": "Metástase de 2,5 cm entre dois vasos de 5 mm. Entre os métodos térmicos, qual vantagem tem o micro-ondas sobre a radiofrequência?",
    "opcoes": [
-    "Micro-ondas",
-    "Radiofrequência",
-    "Crioablação sempre",
-    "Etanol"
+    "Sofre menos com vasos próximos",
+    "Exige placa colada na coxa",
+    "Não precisa de agulha",
+    "Exige placa na coxa",
+    "Não causa dano aos ductos"
    ],
    "correta": 0,
-   "explicacao": "Micro-ondas.",
+   "explicacao": "O **micro-ondas** aquece por agitação da **água**, sem depender de corrente: atinge temperatura **maior**, sem placas. Sofre menos **heat sink**. A zona é menos previsível e pode lesar **ductos**.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
-   "enunciado": "Localização de risco para ablação por estenose biliar:",
+   "enunciado": "CHC de 2 cm a 4 mm do ducto hepático direito. Por que evitar radiofrequência, e que opção não térmica existe?",
    "opcoes": [
-    "Junto ao hilo biliar",
-    "Segmento periférico",
-    "Cúpula sem estruturas próximas",
-    "Lobo caudado sempre"
+    "Estenose biliar; eletroporação",
+    "Embolia; crioablação",
+    "Pneumotórax; micro-ondas",
+    "Pancreatite; laser",
+    "Choque; radiofrequência bipolar"
    ],
    "correta": 0,
-   "explicacao": "Hilo.",
+   "explicacao": "Calor junto ao **hilo** (< 1 cm) causa **estenose** e colangite tardia. A **eletroporação** poupa a matriz de ductos e vasos. **Álcool**, radioembolização e radioterapia também são opções.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
-   "enunciado": "Técnica para proteger alça ou diafragma na ablação:",
+   "enunciado": "Metástase no segmento VI a 3 mm do cólon. Por que usar soro glicosado e não salina para afastar a alça na radiofrequência?",
    "opcoes": [
-    "Hidrodissecção",
-    "Embolização portal",
-    "TIPS",
-    "Lipiodol"
+    "A salina conduz corrente",
+    "A salina é muito fria",
+    "O glicosado mata o tumor",
+    "A salina apaga a TC",
+    "O glicosado coagula"
    ],
    "correta": 0,
-   "explicacao": "Afastar.",
+   "explicacao": "A **hidrodissecção** afasta cólon, estômago ou diafragma. A **salina** é condutora e pode levar a queimadura. **CO₂** é outra opção. Com **micro-ondas**, a salina pode ser usada.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
@@ -218,15 +228,16 @@
    }
   },
   {
-   "enunciado": "Contraindicação relativa à TACE:",
+   "enunciado": "CHC multinodular com trombo tumoral no tronco da porta. Por que a quimioembolização convencional é arriscada?",
    "opcoes": [
-    "Trombose tumoral do tronco da veia porta",
-    "Nódulo de 4 cm",
-    "Cirrose Child A",
-    "Idade > 60"
+    "Resta só a artéria, que será fechada",
+    "O lipiodol não chega ao fígado",
+    "O trombo aumenta o fluxo portal",
+    "O rim não elimina o contraste",
+    "O trombo impede a cateterização"
    ],
    "correta": 0,
-   "explicacao": "Isquemia.",
+   "explicacao": "Sem **porta**, o fígado depende da **artéria**: embolizar pode causar **insuficiência**. É relativa: segmentar e com colaterais pode ser feita. **Sistêmico** e **radioembolização** são alternativas.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
@@ -270,257 +281,277 @@
    }
   },
   {
-   "enunciado": "Complicações da TACE:",
+   "enunciado": "Dez dias após quimioembolização, febre alta e coleção com gás e nível. O paciente tem hepaticojejunostomia. O que o tornava de risco?",
    "opcoes": [
-    "Abscesso, biloma, colecistite isquêmica e infarto hepático",
-    "Pneumotórax hipertensivo",
-    "Hérnia",
-    "Pâncreas divisum"
+    "Bile colonizada",
+    "Tumor pequeno",
+    "Porta aberta",
+    "Função hepática normal",
+    "Uso de lipiodol"
    ],
    "correta": 0,
-   "explicacao": "TACE.",
+   "explicacao": "**Abscesso** é muito mais comum com **anastomose** biliodigestiva, stent ou papilotomia. **Gás** isolado e febre baixa nos primeiros dias fazem parte da **síndrome pós-embolização**. Nível e piora indicam infecção.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
-   "enunciado": "Isótopo da radioembolização hepática:",
+   "enunciado": "Radioembolização: a dose nos tumores vem de partículas que andam poucos milímetros no tecido. Que isótopo é e que emissão usa?",
    "opcoes": [
-    "Ítrio-90",
-    "Iodo-131",
-    "Tecnécio-99m terapêutico",
-    "Flúor-18"
+    "Ítrio-90; beta",
+    "Tecnécio-99m; gama",
+    "Iodo-131; alfa",
+    "Flúor-18; pósitron",
+    "Gálio-68; gama"
    ],
    "correta": 0,
-   "explicacao": "Beta.",
+   "explicacao": "O **ítrio-90** emite **beta**, com alcance médio de **2,5 mm** e meia-vida de 64 horas. Imagem depois: PET ou SPECT de **bremsstrahlung**. O **tecnécio** é do estudo de **planejamento**.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
-   "enunciado": "Exame de planejamento da TARE com MAA-Tc-99m serve para:",
+   "enunciado": "SPECT-CT após MAA na artéria hepática mostra captação no estômago. O que fazer antes da radioembolização?",
    "opcoes": [
-    "Calcular shunt hepatopulmonar e detectar deposição extra-hepática",
-    "Medir fibrose",
-    "Avaliar função renal",
-    "Ver cálculo biliar"
+    "Fechar o ramo gástrico",
+    "Dobrar a dose de ítrio",
+    "Prosseguir sem mudança",
+    "Dar bário",
+    "Trocar para iodo-131"
    ],
    "correta": 0,
-   "explicacao": "Planejamento.",
+   "explicacao": "O **MAA** simula as microesferas: mede o **desvio** para o pulmão e mostra depósito **fora** do fígado. Ramo **gástrico** ativo causa **úlcera**. Embolizar ou posicionar **além** dele.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
-   "enunciado": "Risco de shunt hepatopulmonar alto na TARE:",
+   "enunciado": "Estudo com MAA mostra que 25% das partículas passam ao pulmão. Dois meses após tratamento sem ajuste, o paciente tem tosse e vidro fosco. Trata-se de:",
    "opcoes": [
-    "Pneumonite actínica",
-    "Pancreatite",
-    "Colecistite calculosa",
-    "Hérnia"
+    "Pneumonite por radiação",
+    "Embolia gordurosa",
+    "Metástase linfática",
+    "Edema cardíaco",
+    "Tuberculose"
    ],
    "correta": 0,
-   "explicacao": "Pulmão.",
+   "explicacao": "Tumor com **fístula** arteriovenosa deixa partículas chegarem ao **pulmão**. Limites usuais: **30 Gy** por sessão e **50 Gy** no total. Reduzir dose ou contraindicar.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
-   "enunciado": "Por que a TARE pode ser usada com trombose tumoral portal?",
+   "enunciado": "CHC com invasão do ramo portal direito e fígado Child A. Entre as terapias arteriais, por que a radioembolização é mais segura que a quimioembolização?",
    "opcoes": [
-    "Efeito embólico mínimo",
-    "Porque embolize a porta",
-    "Porque não irradia",
-    "Porque é cirúrgica"
+    "Embolização mínima",
+    "Não usa cateter",
+    "Não irradia o fígado",
+    "Dissolve o trombo com heparina",
+    "Fecha toda a artéria"
    ],
    "correta": 0,
-   "explicacao": "Microesferas pequenas.",
+   "explicacao": "As microesferas são **pequenas** (20 a 60 µm) e tratam por **radiação**, com pouco efeito embólico. O fluxo arterial **persiste**. Trombo no **tronco** e bilirrubina alta seguem de alto risco.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
-   "enunciado": "Após TARE, atrofia do lobo tratado com hipertrofia contralateral:",
+   "enunciado": "Seis meses após radioembolização do lobo direito, ele encolheu, com cápsula retraída, e o esquerdo cresceu. Não há realce arterial. Como laudar?",
    "opcoes": [
-    "Achado esperado",
-    "Sinal de progressão",
-    "Trombose",
-    "Erro técnico"
+    "Resposta esperada",
+    "Progressão",
+    "Cirrose nova",
+    "Trombose da artéria",
+    "Abscesso crônico"
    ],
    "correta": 0,
-   "explicacao": "Radiação.",
+   "explicacao": "A **lobectomia por radiação** atrofia o lado tratado e faz o outro **crescer**, o que pode permitir cirurgia. Realce em **borda** é comum no início. **Nódulo** que realça é que indica tumor.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
-   "enunciado": "BCLC 2022: radioembolização como opção para:",
+   "enunciado": "CHC único de 6 cm, Child A, sem condição de ressecção nem ablação. Qual opção entrou no BCLC 2022, com base no estudo LEGACY?",
    "opcoes": [
-    "Nódulo único até 8 cm sem possibilidade de ressecção ou ablação",
-    "Doença extra-hepática",
-    "Estágio D",
-    "Metástases ósseas"
-   ],
-   "correta": 0,
-   "explicacao": "Reig 2022.",
-   "ref": "Gore & Levine — Intervenção no fígado"
-  },
-  {
-   "enunciado": "Objetivo da embolização da veia porta:",
-   "opcoes": [
-    "Hipertrofia do futuro remanescente hepático antes de hepatectomia",
-    "Tratar varizes",
-    "Tratar ascite",
-    "Tratar CHC sozinha"
-   ],
-   "correta": 0,
-   "explicacao": "FLR.",
-   "ref": "Gore & Levine — Intervenção no fígado"
-  },
-  {
-   "enunciado": "Volumetria por TC antes e após embolização portal mede:",
-   "opcoes": [
-    "Crescimento do remanescente",
-    "Fibrose",
-    "Esteatose",
-    "Função biliar"
-   ],
-   "correta": 0,
-   "explicacao": "Volumetria.",
-   "ref": "Gore & Levine — Intervenção no fígado"
-  },
-  {
-   "enunciado": "Fluoroscopia (imagem) durante TIPS. O trajeto do TIPS liga:",
-   "opcoes": [
-    "Veia hepática a ramo da veia porta",
-    "Artéria hepática à veia porta",
-    "Veia porta à veia renal",
-    "Veia esplênica à cava"
-   ],
-   "correta": 0,
-   "explicacao": "Intra-hepático.",
-   "ref": "Gore & Levine — Intervenção no fígado",
-   "img": {
-    "src": "img/abd_tips.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Fluoroscopic_image_of_transjugular_intrahepatic_portosystemic_shunt_%28TIPS%29_in_progress.jpg",
-    "credito": "Samir · Wikimedia Commons",
-    "licenca": "CC BY 3.0",
-    "alt": "Fluoroscopia de TIPS"
-   }
-  },
-  {
-   "enunciado": "Complicação mais frequente do TIPS:",
-   "opcoes": [
-    "Encefalopatia hepática",
-    "Pneumotórax",
-    "Pancreatite",
-    "Hérnia"
-   ],
-   "correta": 0,
-   "explicacao": "Shunt.",
-   "ref": "Gore & Levine — Intervenção no fígado",
-   "img": {
-    "src": "img/abd_tips.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Fluoroscopic_image_of_transjugular_intrahepatic_portosystemic_shunt_%28TIPS%29_in_progress.jpg",
-    "credito": "Samir · Wikimedia Commons",
-    "licenca": "CC BY 3.0",
-    "alt": "Fluoroscopia de TIPS"
-   }
-  },
-  {
-   "enunciado": "Indicações do TIPS:",
-   "opcoes": [
-    "Sangramento varicoso refratário/preemptivo e ascite refratária",
-    "Cisto simples",
-    "Hemangioma",
-    "Pólipo"
-   ],
-   "correta": 0,
-   "explicacao": "Hipertensão portal.",
-   "ref": "Gore & Levine — Intervenção no fígado"
-  },
-  {
-   "enunciado": "Contraindicação ao TIPS:",
-   "opcoes": [
-    "Insuficiência cardíaca direita/hipertensão pulmonar grave",
-    "Ascite refratária",
-    "Sangramento varicoso",
-    "Hidrotórax hepático"
-   ],
-   "correta": 0,
-   "explicacao": "Sobrecarga.",
-   "ref": "Gore & Levine — Intervenção no fígado"
-  },
-  {
-   "enunciado": "Doppler de TIPS funcionante: fluxo nos ramos portais intra-hepáticos:",
-   "opcoes": [
-    "Hepatofugal (em direção ao stent), esperado",
-    "Hepatopetal obrigatório",
-    "Ausente",
-    "Arterializado"
-   ],
-   "correta": 0,
-   "explicacao": "Esperado.",
-   "ref": "Gore & Levine — Intervenção no fígado"
-  },
-  {
-   "enunciado": "Velocidades usuais no stent de TIPS funcionante:",
-   "opcoes": [
-    "Cerca de 90 a 190 cm/s",
-    "5 cm/s",
-    "Mais de 400 cm/s",
-    "Zero"
-   ],
-   "correta": 0,
-   "explicacao": "Faixa.",
-   "ref": "Gore & Levine — Intervenção no fígado"
-  },
-  {
-   "enunciado": "Sinal de disfunção do TIPS ao Doppler:",
-   "opcoes": [
-    "Retorno de fluxo hepatopetal nos ramos portais e velocidades fora da faixa",
-    "Fluxo hepatofugal nos ramos portais",
-    "Velocidade de 150 cm/s",
-    "Aerobilia"
-   ],
-   "correta": 0,
-   "explicacao": "Estenose.",
-   "ref": "Gore & Levine — Intervenção no fígado"
-  },
-  {
-   "enunciado": "TIPS preemptivo (Baveno VII) deve ser feito em até:",
-   "opcoes": [
-    "72 horas (idealmente 24 h)",
-    "2 semanas",
-    "6 meses",
-    "1 hora"
-   ],
-   "correta": 0,
-   "explicacao": "Alto risco.",
-   "ref": "Gore & Levine — Intervenção no fígado"
-  },
-  {
-   "enunciado": "Critério de alto risco para TIPS preemptivo (Baveno VII):",
-   "opcoes": [
-    "Child-Pugh C < 14 pontos",
-    "Child-Pugh A5",
-    "Ascite ausente",
-    "Varizes de fino calibre sem sangramento"
-   ],
-   "correta": 0,
-   "explicacao": "Baveno.",
-   "ref": "Gore & Levine — Intervenção no fígado"
-  },
-  {
-   "enunciado": "Trauma hepático com pseudoaneurisma e paciente que responde à reposição:",
-   "opcoes": [
-    "Embolização angiográfica seletiva",
-    "Laparotomia imediata obrigatória",
-    "Observação sem controle",
+    "Radioembolização",
+    "Quimioterapia venosa",
+    "Crioterapia",
+    "Radiofrequência isolada",
     "TIPS"
    ],
    "correta": 0,
-   "explicacao": "Angiografia.",
+   "explicacao": "O **BCLC 2022** aceita **radioembolização** em nódulo **único ≤ 8 cm** sem opção cirúrgica ou de ablação. O **LEGACY** mostrou resposta alta e duradoura. **Quimioembolização** segue como alternativa.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
-   "enunciado": "TC (imagem) em fase portal: varizes esofágicas extensas. Procedimento percutâneo que reduz a pressão portal:",
+   "enunciado": "Cinco semanas após embolizar a porta direita, o remanescente passou de 22% para 24% do volume. O que isso informa ao cirurgião?",
    "opcoes": [
-    "TIPS",
-    "TACE",
-    "Ablação",
-    "Biópsia"
+    "Baixa reserva de regeneração",
+    "Crescimento ótimo",
+    "Tumor curado",
+    "Erro de medida obrigatório",
+    "Cirurgia sem risco"
    ],
    "correta": 0,
-   "explicacao": "Descompressão.",
+   "explicacao": "A embolização busca **hipertrofia** do remanescente. Crescimento **< 5 pontos** prevê mais **insuficiência** hepática. Opções: embolizar também a veia **hepática** ou rever o plano.",
+   "ref": "Gore & Levine — Intervenção no fígado"
+  },
+  {
+   "enunciado": "Volumetria antes de hepatectomia: fígado de 1.600 mL, tumor de 400 mL e remanescente de 300 mL. A fração do remanescente é:",
+   "opcoes": [
+    "25%",
+    "19%",
+    "15%",
+    "75%",
+    "33%"
+   ],
+   "correta": 0,
+   "explicacao": "Desconta-se o **tumor**: 300 ÷ (1.600 − 400) = **25%**. Outra forma usa o volume **estimado** pela superfície corporal. Mínimo de **40%** na cirrose: esse valor só serviria em fígado **normal**.",
+   "ref": "Gore & Levine — Intervenção no fígado"
+  },
+  {
+   "enunciado": "Observe a fluoroscopia do TIPS. O fio saiu da veia hepática direita. Antes de dilatar, por que confirmar que entrou em ramo DENTRO do fígado?",
+   "opcoes": [
+    "Risco de sangrar no peritônio",
+    "Risco de o stent ficar curto",
+    "Risco de faltar bile",
+    "Risco de pressão alta na cava",
+    "Risco de não haver fluxo"
+   ],
+   "correta": 0,
+   "explicacao": "O **TIPS** liga **veia hepática** e **porta**. Punção **extra-hepática** da bifurcação, ao dilatar, causa **hemoperitônio** grave. O stent **coberto** deve chegar até a cava para não estenosar.",
+   "ref": "Gore & Levine — Intervenção no fígado",
+   "img": {
+    "src": "img/abd_tips.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fluoroscopic_image_of_transjugular_intrahepatic_portosystemic_shunt_%28TIPS%29_in_progress.jpg",
+    "credito": "Samir · Wikimedia Commons",
+    "licenca": "CC BY 3.0",
+    "alt": "Fluoroscopia de TIPS"
+   }
+  },
+  {
+   "enunciado": "Observe o TIPS. Dois meses depois, o paciente fica confuso, com asterixe. O stent está aberto. Se o tratamento clínico falhar, qual opção resta?",
+   "opcoes": [
+    "Reduzir o calibre do stent",
+    "Dilatar mais o stent",
+    "Colocar outro TIPS",
+    "Anticoagular",
+    "Fazer radioembolização"
+   ],
+   "correta": 0,
+   "explicacao": "A **encefalopatia** ocorre em 30 a 50%, pois o sangue **desvia** do fígado. Primeiro, lactulose e **rifaximina**. **Redução** ou oclusão do stent nos refratários. Idade, encefalopatia prévia e Child alto são risco.",
+   "ref": "Gore & Levine — Intervenção no fígado",
+   "img": {
+    "src": "img/abd_tips.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fluoroscopic_image_of_transjugular_intrahepatic_portosystemic_shunt_%28TIPS%29_in_progress.jpg",
+    "credito": "Samir · Wikimedia Commons",
+    "licenca": "CC BY 3.0",
+    "alt": "Fluoroscopia de TIPS"
+   }
+  },
+  {
+   "enunciado": "Cirrótico precisa de paracentese de 8 litros a cada 10 dias, apesar de diurético. Bilirrubina de 1,8 mg/dL, coração normal. Que tratamento reduz a ascite e pode aumentar a sobrevida?",
+   "opcoes": [
+    "TIPS",
+    "Ligadura de varizes",
+    "Embolização portal",
+    "Quimioembolização",
+    "Shunt peritoneal pleural"
+   ],
+   "correta": 0,
+   "explicacao": "**Ascite refratária** ou recorrente e **sangramento** por varizes são as indicações principais do **TIPS**. Em selecionados, ganha-se **sobrevida** livre de transplante. Bilirrubina **> 3** a 5 e encefalopatia pesam contra.",
+   "ref": "Gore & Levine — Intervenção no fígado"
+  },
+  {
+   "enunciado": "Candidato a TIPS com dispneia. Ecocardiograma: pressão pulmonar média de 48 mmHg. Por que é contraindicado?",
+   "opcoes": [
+    "Sobrecarrega o coração direito",
+    "O stent migra para o pulmão",
+    "O contraste causa edema",
+    "A porta fica trombosada",
+    "O fígado cresce demais"
+   ],
+   "correta": 0,
+   "explicacao": "O TIPS manda de repente mais sangue ao **coração direito**. Absolutas: **insuficiência cardíaca**, **hipertensão pulmonar** grave, sepse e obstrução biliar. Ecocardiograma é **obrigatório** antes.",
+   "ref": "Gore & Levine — Intervenção no fígado"
+  },
+  {
+   "enunciado": "Doppler de TIPS: no ramo portal esquerdo, o fluxo corre em direção ao stent, saindo do fígado. O tronco da porta corre para o fígado, a 45 cm/s. O laudo é:",
+   "opcoes": [
+    "TIPS funcionante",
+    "Estenose do stent",
+    "Trombose portal",
+    "Fístula arterial",
+    "Stent mal posicionado"
+   ],
+   "correta": 0,
+   "explicacao": "Com TIPS **aberto**, os ramos intra-hepáticos **invertem** para o stent, de menor pressão. Se voltarem a correr para a **periferia**, suspeitar de **estenose**. Tronco **> 30 cm/s** é bom sinal.",
+   "ref": "Gore & Levine — Intervenção no fígado"
+  },
+  {
+   "enunciado": "Doppler de TIPS: 60 cm/s no meio do stent e 250 cm/s na ponta da veia hepática. O achado indica:",
+   "opcoes": [
+    "Estenose na veia hepática",
+    "TIPS normal",
+    "Trombose do baço",
+    "Fluxo hiperdinâmico normal",
+    "Artefato de gás"
+   ],
+   "correta": 0,
+   "explicacao": "O usual é **90 a 190 cm/s**. Velocidade **baixa** no meio com jato na ponta indica **estenose** na veia hepática, local mais comum. Mudança **> 50 cm/s** entre exames também alerta. Stent **coberto** novo: esperar dias, pelo ar.",
+   "ref": "Gore & Levine — Intervenção no fígado"
+  },
+  {
+   "enunciado": "TIPS há 1 ano. O ramo portal direito, que ia para o stent, agora corre para a periferia, e a ascite voltou. O próximo passo é:",
+   "opcoes": [
+    "Venografia com medida da pressão",
+    "Repetir o Doppler em 1 ano",
+    "Paracentese e alta",
+    "Biópsia hepática",
+    "Retirar o stent"
+   ],
+   "correta": 0,
+   "explicacao": "A **inversão** nova do ramo portal com **sintoma** indica **disfunção**. A **venografia** confirma e trata com balão ou novo stent. Meta: gradiente **< 12 mmHg** no sangramento.",
+   "ref": "Gore & Levine — Intervenção no fígado"
+  },
+  {
+   "enunciado": "Child C de 12 pontos com sangramento de varizes controlado por ligadura há 10 horas. Pela Baveno VII, o que fazer para reduzir a mortalidade?",
+   "opcoes": [
+    "TIPS preemptivo em até 72 horas",
+    "TIPS só se sangrar de novo",
+    "Só beta-bloqueador",
+    "Balão esofágico por 5 dias",
+    "Endoscopia em 6 meses"
+   ],
+   "correta": 0,
+   "explicacao": "O TIPS **preemptivo** é feito com o sangramento **controlado**, em até **72 horas** e de preferência em **24**. O de **resgate** é para sangramento que não para. Usa-se stent **coberto**.",
+   "ref": "Gore & Levine — Intervenção no fígado"
+  },
+  {
+   "enunciado": "Sangramento por varizes controlado. Qual paciente preenche critério de TIPS preemptivo pela Baveno VII?",
+   "opcoes": [
+    "Child C de 11 pontos",
+    "Child A sem sangramento ativo",
+    "Child B de 7 pontos, sem sangramento ativo",
+    "Child C de 14 pontos",
+    "Child A com plaquetas baixas"
+   ],
+   "correta": 0,
+   "explicacao": "Critérios: **Child C < 14**; Child **B > 7** com sangramento **ativo** na endoscopia; ou gradiente **> 20 mmHg** ao sangrar. Child ≥ 14 tem prognóstico ruim, com decisão individual.",
+   "ref": "Gore & Levine — Intervenção no fígado"
+  },
+  {
+   "enunciado": "Trauma hepático grau IV. A pressão se mantém com soro, e a TC arterial mostra foco de 1 cm com densidade da aorta. O tratamento é:",
+   "opcoes": [
+    "Embolização seletiva",
+    "Laparotomia imediata",
+    "Transplante",
+    "Drenagem percutânea",
+    "Alta com repouso"
+   ],
+   "correta": 0,
+   "explicacao": "**Pseudoaneurisma** hepático pode **romper** no fígado, no peritônio ou nos ductos. A **embolização** seletiva é segura, pela irrigação portal. Depois, vigiar **necrose**, abscesso e biloma.",
+   "ref": "Gore & Levine — Intervenção no fígado"
+  },
+  {
+   "enunciado": "Observe a TC com varizes esofágicas. O paciente já usa beta-bloqueador e faz ligaduras, mas sangrou de novo. O que o TIPS faz que a ligadura não faz?",
+   "opcoes": [
+    "Reduz a pressão portal",
+    "Fecha só a variz",
+    "Cura a cirrose",
+    "Aumenta o fluxo hepático",
+    "Evita encefalopatia"
+   ],
+   "correta": 0,
+   "explicacao": "A **ligadura** trata a variz; o **TIPS** baixa a **pressão** e o ressangramento, à custa de mais **encefalopatia**. Em varizes **gástricas** com shunt esplenorrenal, a obliteração retrógrada é opção.",
    "ref": "Gore & Levine — Intervenção no fígado",
    "img": {
     "src": "img/abd_varizes_esofago.jpg",
@@ -531,39 +562,42 @@
    }
   },
   {
-   "enunciado": "Ablação de CHC: tamanho em que costuma ter melhor resultado:",
+   "enunciado": "Três CHC únicos em Child A, longe de vasos: 1,8 cm, 3,8 cm e 6 cm. Em qual a ablação térmica isolada tem resultado parecido com a cirurgia?",
    "opcoes": [
-    "Até cerca de 3 cm",
-    "Acima de 10 cm",
-    "Qualquer tamanho igual",
-    "Só acima de 5 cm"
+    "1,8 cm",
+    "3,8 cm",
+    "6 cm",
+    "Nos três",
+    "Em nenhum"
    ],
    "correta": 0,
-   "explicacao": "Pequeno.",
+   "explicacao": "Até **2 a 3 cm**, a **ablação** controla de forma parecida com a ressecção. Entre **3 e 5 cm**, combinar com **quimioembolização** ou usar micro-ondas. Acima, a recidiva **local** é alta.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
-   "enunciado": "Microesferas carregadas com quimioterápico (DEB-TACE) são alternativa ao:",
+   "enunciado": "Na quimioembolização com microesferas carregadas, o que se ganha em relação à técnica com lipiodol?",
    "opcoes": [
-    "Lipiodol na TACE convencional",
-    "Ítrio-90",
-    "TIPS",
-    "Etanol"
+    "Menos droga no sangue",
+    "Mais sobrevida comprovada",
+    "Alvo visível na TC por meses",
+    "Uso sem cateter",
+    "Nenhum risco biliar"
    ],
    "correta": 0,
-   "explicacao": "DEB.",
+   "explicacao": "As esferas **liberam** a doxorrubicina aos poucos: menos efeito **sistêmico**. Os ensaios não mostraram ganho claro de **sobrevida**. O **lipiodol** é denso na TC e marca o tumor.",
    "ref": "Gore & Levine — Intervenção no fígado"
   },
   {
-   "enunciado": "Embolização profilática da artéria gastroduodenal antes da TARE previne:",
+   "enunciado": "Vai receber ítrio-90 na artéria hepática comum. O mapeamento mostra gastroduodenal calibrosa logo antes do ponto de injeção, com refluxo. Embolizá-la evita:",
    "opcoes": [
-    "Deposição não alvo no estômago/duodeno (úlcera)",
+    "Úlcera do duodeno e do estômago",
     "Pneumonite",
     "Encefalopatia",
-    "Trombose portal"
+    "Trombose portal",
+    "Colecistite por cálculo"
    ],
    "correta": 0,
-   "explicacao": "Não alvo.",
+   "explicacao": "Partículas na **gastroduodenal** ou **gástrica direita** causam **úlcera** por radiação, que cicatriza mal. Hoje prefere-se cateter mais **distal**, sem embolizar de rotina. **Cística** próxima: risco de colecistite.",
    "ref": "Gore & Levine — Intervenção no fígado"
   }
  ],
