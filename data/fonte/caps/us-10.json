@@ -16,63 +16,68 @@
  ],
  "questoes": [
   {
-   "enunciado": "No jovem, a zona prostática de maior volume glandular e origem da maioria dos carcinomas é:",
+   "enunciado": "Homem de 35 anos e homem de 72 anos fazem US da próstata. Qual zona encolhe em proporção no segundo, mas segue sendo a origem da maioria dos tumores?",
    "opcoes": [
-    "Zona periférica",
-    "Zona de transição",
-    "Zona central",
-    "Estroma fibromuscular anterior"
+    "Periférica",
+    "Central",
+    "De transição",
+    "Fibromuscular anterior",
+    "Periuretral"
    ],
    "correta": 0,
-   "explicacao": "ZP ~70% do tecido glandular e ~70% dos cânceres.",
+   "explicacao": "A **periférica** tem cerca de **70%** do tecido glandular no jovem e origina cerca de **70% dos cânceres**. No idoso, a **transição** cresce pela **hiperplasia** e comprime a periférica.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "A hiperplasia prostática benigna origina-se principalmente na:",
+   "enunciado": "Homem de 68 anos com jato fraco tem próstata de 80 mL, com nódulos de ecogenicidade mista no centro. Que zona cresceu?",
    "opcoes": [
-    "Zona de transição",
-    "Zona periférica",
-    "Zona central",
+    "De transição",
+    "Periférica",
+    "Central",
+    "Fibromuscular anterior",
     "Vesícula seminal"
    ],
    "correta": 0,
-   "explicacao": "HPB = ZT (e glândulas periuretrais).",
+   "explicacao": "A **hiperplasia benigna** nasce na **transição** e nas glândulas **periuretrais**. Obstrui a uretra. O **câncer** predomina na periférica, por isso demora a causar sintomas urinários.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "A zona que circunda os ductos ejaculatórios na base prostática é a:",
+   "enunciado": "Na RM, região simétrica de baixo sinal na base, em torno dos ductos ejaculatórios, preocupa o médico. Que estrutura normal pode ser?",
    "opcoes": [
     "Zona central",
     "Zona de transição",
     "Zona periférica",
-    "Estroma anterior"
+    "Veru montanum",
+    "Esfíncter externo"
    ],
    "correta": 0,
-   "explicacao": "ZC.",
+   "explicacao": "A **zona central** envolve os **ductos ejaculatórios** na base, com baixo sinal **simétrico** em T2 e na difusão. **Assimetria ou realce precoce** levantam câncer.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Fórmula usada no US para estimar o volume prostático:",
+   "enunciado": "Próstata de 5 × 4 × 4 cm ao US. Qual o volume aproximado?",
    "opcoes": [
-    "Comprimento × largura × altura × 0,52",
-    "Comprimento × largura × 0,25",
-    "π × raio²",
-    "Altura × 2"
+    "42 mL",
+    "80 mL",
+    "13 mL",
+    "21 mL",
+    "60 mL"
    ],
    "correta": 0,
-   "explicacao": "Elipsoide.",
+   "explicacao": "Volume do elipsoide: **5 × 4 × 4 × 0,52 = 41,6 mL**. Oitenta esquece o fator **0,52**. O volume serve ao cálculo da **densidade do PSA** e ao planejamento da cirurgia.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Homem com PSA de 6 ng/mL e próstata de 30 mL ao USTR. A densidade do PSA é:",
+   "enunciado": "Dois homens têm PSA de 6: um com próstata de 30 mL e outro de 80 mL. Qual preocupa mais e por quê?",
    "opcoes": [
-    "0,20 ng/mL/mL, acima do limiar habitual de 0,15",
-    "0,05, normal",
-    "5,0, muito elevada",
-    "Não calculável sem RM"
+    "O primeiro; densidade de 0,20",
+    "O segundo; densidade de 0,08",
+    "O primeiro; densidade de 0,08",
+    "O segundo; densidade de 0,20",
+    "Os dois; o PSA é o mesmo"
    ],
    "correta": 0,
-   "explicacao": "6/30 = 0,20.",
+   "explicacao": "6 ÷ 30 = **0,20** e 6 ÷ 80 = **0,075**. Densidade **acima de 0,15** aumenta a suspeita. A hiperplasia explica parte do PSA na próstata grande.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
@@ -96,27 +101,29 @@
    }
   },
   {
-   "enunciado": "Calcificações alinhadas entre a zona de transição aumentada e a zona periférica correspondem à:",
+   "enunciado": "US transretal mostra fileira de focos ecogênicos em arco, separando o centro aumentado da periferia. O que marca esse arco?",
    "opcoes": [
     "Pseudocápsula cirúrgica",
-    "Cápsula verdadeira",
-    "Uretra",
-    "Vesícula seminal"
+    "Cápsula externa da próstata",
+    "Trajeto da uretra",
+    "Parede das vesículas",
+    "Borda de um tumor"
    ],
    "correta": 0,
-   "explicacao": "Corpos amiláceos calcificados na pseudocápsula.",
+   "explicacao": "Os **corpos amiláceos** calcificados se acumulam na **pseudocápsula**, limite entre **transição e periférica**. É o plano da **enucleação** cirúrgica. Achado sem gravidade.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Foco cálcico prostático na TC, assintomático, em idoso (imagem). Conduta:",
+   "enunciado": "Observe a TC da pelve com foco cálcico na próstata de idoso sem sintomas. Qual a conduta?",
    "opcoes": [
-    "Achado comum, geralmente sem significado clínico",
-    "Biópsia imediata",
-    "PET-PSMA",
-    "Prostatectomia"
+    "Nenhuma específica",
+    "Biópsia dirigida",
+    "Antibiótico por seis semanas",
+    "Retirada endoscópica",
+    "PET com PSMA"
    ],
    "correta": 0,
-   "explicacao": "Cálculos prostáticos são frequentes e geralmente incidentais.",
+   "explicacao": "**Calcificações prostáticas** são **comuns** e em geral **incidentais**, ligadas a idade e inflamação antiga. Não indicam câncer. A avaliação de rastreio segue idade, PSA e risco.",
    "ref": "Rumack — Próstata e ultrassom transretal",
    "img": {
     "src": "img/abd_calculo_prostatico_tc.jpg",
@@ -127,63 +134,68 @@
    }
   },
   {
-   "enunciado": "Lesão arredondada que se projeta na base da bexiga, contínua com a próstata no corte sagital, em idoso:",
+   "enunciado": "US mostra massa lisa projetada na base da bexiga. Que manobra evita indicar cistoscopia por suposto tumor vesical?",
    "opcoes": [
-    "Lobo mediano da HPB",
-    "Carcinoma urotelial obrigatoriamente",
-    "Ureterocele",
-    "Divertículo"
+    "Ver a continuidade com a próstata",
+    "Ver o reforço acústico posterior",
+    "Medir a parede da bexiga vazia",
+    "Procurar jato ureteral ao Doppler",
+    "Repetir com a bexiga vazia"
    ],
    "correta": 0,
-   "explicacao": "Lobo mediano simula massa vesical.",
+   "explicacao": "O **lobo mediano** da hiperplasia é **contínuo com a próstata** no corte **sagital**. O **carcinoma urotelial** nasce da parede, com superfície irregular. Hematúria ainda exige investigação.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Sobre HPB, é correto:",
+   "enunciado": "Homem com próstata de 90 mL urina bem; outro, com 28 mL, tem jato fraco intenso. Que conceito isso ilustra?",
    "opcoes": [
-    "O volume prostático não se correlaciona bem com a intensidade dos sintomas",
-    "Volume grande sempre causa retenção",
-    "HPB nasce na ZP",
-    "HPB é pré-maligna"
+    "O volume não prediz os sintomas",
+    "O volume é medido com muito erro",
+    "O segundo só pode ter câncer",
+    "O primeiro tem bexiga sem força",
+    "O volume define a cirurgia"
    ],
    "correta": 0,
-   "explicacao": "Sintomas ≠ volume.",
+   "explicacao": "Sintomas dependem também de **tônus do músculo liso, lobo mediano e bexiga**. O laudo traz **volume, protrusão e resíduo**, mas a decisão é pelo **quadro clínico**.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Aspecto clássico do câncer de próstata ao USTR em escala cinza:",
+   "enunciado": "Homem com PSA alto: nódulo escuro na zona periférica. Que diagnóstico benigno tem o mesmo aspecto?",
    "opcoes": [
-    "Nódulo hipoecoico na zona periférica",
-    "Cisto anecoico na linha média",
-    "Calcificação grosseira na ZT",
-    "Vesícula seminal hiperecoica"
+    "Prostatite focal",
+    "Lobo mediano",
+    "Cisto do utrículo",
+    "Corpos amiláceos",
+    "Hiperplasia estromal do centro"
    ],
    "correta": 0,
-   "explicacao": "Clássico, porém inespecífico.",
+   "explicacao": "O câncer **clássico** é **hipoecoico na periférica**, mas **prostatite, atrofia, infarto e hemorragia** imitam. Por isso se associa a **RM e biópsia dirigida**.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Limitação principal do USTR em escala cinza no câncer de próstata:",
+   "enunciado": "Homem com toque suspeito faz US transretal em escala de cinza, sem nódulos. Por que o exame não tranquiliza?",
    "opcoes": [
-    "Muitos tumores são isoecoicos e o nódulo hipoecoico é inespecífico",
-    "Não mostra a zona periférica",
-    "Não mede volume",
-    "Não guia biópsia"
+    "Muitos tumores têm a ecogenicidade normal",
+    "A próstata não é vista por via transretal",
+    "Tumores só aparecem após biópsia prévia",
+    "O gás do reto cobre toda a zona periférica",
+    "Tumores são sempre menores que 2 mm"
    ],
    "correta": 0,
-   "explicacao": "Por isso não serve para rastreamento.",
+   "explicacao": "Boa parte dos cânceres é **isoecoica**. A escala de cinza tem **baixa sensibilidade e especificidade**. Serve para **volume e guia de biópsia**; a **RM** localiza melhor.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "USTR com lesão confinada à próstata ocupando mais da metade de um lobo (imagem). Estádio T:",
+   "enunciado": "Observe a US transretal com a lesão marcada. Ela ocupa mais da metade de um lobo e está dentro da próstata. Se atingisse os dois lobos, qual seria o T?",
    "opcoes": [
+    "T2c",
     "T2b",
-    "T2a",
     "T3a",
+    "T3b",
     "T4"
    ],
    "correta": 0,
-   "explicacao": "T2b: > metade de um lobo, sem atingir ambos.",
+   "explicacao": "**T2a** é até metade de um lobo; **T2b**, mais da metade de **um** lobo; **T2c**, **dois** lobos. **T3a** já é extensão além da cápsula.",
    "ref": "Rumack — Próstata e ultrassom transretal",
    "img": {
     "src": "img/us_prostata_ca_t2b.jpg",
@@ -194,51 +206,55 @@
    }
   },
   {
-   "enunciado": "Invasão das vesículas seminais no câncer de próstata corresponde ao estádio:",
+   "enunciado": "RM mostra tumor na base com baixo sinal que entra na vesícula seminal esquerda. Qual o estádio T?",
    "opcoes": [
     "T3b",
-    "T2c",
     "T3a",
-    "T1c"
-   ],
-   "correta": 0,
-   "explicacao": "T3b.",
-   "ref": "Rumack — Próstata e ultrassom transretal"
-  },
-  {
-   "enunciado": "Câncer de próstata invadindo bexiga ou reto:",
-   "opcoes": [
+    "T2c",
     "T4",
-    "T3a",
-    "T2c",
-    "T3b"
+    "T2b"
    ],
    "correta": 0,
-   "explicacao": "T4.",
+   "explicacao": "**Vesícula seminal** é **T3b**. **T3a** é extensão **extraprostática**, inclusive colo da bexiga microscópico. **T4** invade estruturas vizinhas, como reto e parede pélvica.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Sinal ultrassonográfico de invasão das vesículas seminais:",
+   "enunciado": "Tumor de próstata rompe a cápsula e invade a parede do reto. Por que não é T3a?",
    "opcoes": [
-    "Obliteração do ângulo seminal",
-    "Aumento da ZT",
-    "Calcificação periuretral",
-    "Cisto do utrículo"
+    "Há invasão de órgão vizinho",
+    "Há invasão da vesícula",
+    "Há linfonodo regional",
+    "Há tumor nos dois lobos",
+    "Há metástase óssea"
    ],
    "correta": 0,
-   "explicacao": "Ângulo entre base e vesícula.",
+   "explicacao": "**T3a** fica na gordura ao redor. **T4** é invasão ou fixação a **bexiga, reto, esfíncter externo, elevador ou parede pélvica**. Linfonodo é **N** e osso é **M**.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Padrão típico das metástases ósseas do adenocarcinoma de próstata:",
+   "enunciado": "No US transretal, some o ângulo de gordura entre a base da próstata e a vesícula seminal, ao lado de um tumor. O que suspeitar?",
    "opcoes": [
-    "Osteoblásticas (escleróticas) no esqueleto axial",
-    "Líticas expansivas nas extremidades",
-    "Insuflantes com nível líquido",
-    "Permeativas nas falanges"
+    "Invasão da vesícula",
+    "Obstrução do ducto",
+    "Agenesia da vesícula",
+    "Prostatite aguda",
+    "Cisto de Müller"
    ],
    "correta": 0,
-   "explicacao": "Blásticas.",
+   "explicacao": "A **perda do ângulo seminal** sugere **invasão (T3b)**, junto com vesícula **sólida e assimétrica**. A **RM** define melhor. Na agenesia, falta a vesícula.",
+   "ref": "Rumack — Próstata e ultrassom transretal"
+  },
+  {
+   "enunciado": "Homem com PSA de 80 e dor lombar tem vértebras densas à radiografia. Que doença também aumenta a densidade, mas engrossa a cortical e expande o osso?",
+   "opcoes": [
+    "Doença de Paget",
+    "Mieloma múltiplo",
+    "Metástase de rim",
+    "Osteoporose",
+    "Hemangioma vertebral"
+   ],
+   "correta": 0,
+   "explicacao": "As metástases de **próstata** são **blásticas**, no **esqueleto axial**. **Paget** dá **expansão, trabéculas grossas** e vértebra em moldura. **Rim e mieloma** são líticos.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
@@ -262,135 +278,146 @@
    }
   },
   {
-   "enunciado": "Exame com maior sensibilidade para localizar recidiva com PSA baixo após prostatectomia:",
+   "enunciado": "PSA de 0,4 ng/mL dois anos após prostatectomia. Cintilografia óssea e TC são normais. Qual exame tem mais chance de achar a recidiva?",
    "opcoes": [
-    "PET com ligante de PSMA",
-    "Cintilografia óssea",
-    "USTR",
-    "Radiografia de bacia"
+    "PET com PSMA",
+    "PET com FDG",
+    "Repetir a cintilografia",
+    "US transretal",
+    "Radiografia da pelve"
    ],
    "correta": 0,
-   "explicacao": "PSMA.",
+   "explicacao": "O **PET com PSMA** detecta doença com **PSA baixo**, e a chance cresce com o PSA. **FDG** é pouco captado em tumores bem diferenciados. **Gânglios** e costelas podem dar falsos positivos.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Esquema padrão de biópsia sistemática guiada por USTR:",
+   "enunciado": "Homem com PSA alto e sem lesão na RM fará biópsia sistemática. Qual o esquema habitual?",
    "opcoes": [
     "12 fragmentos",
     "4 fragmentos",
-    "6 fragmentos apenas na ZT",
-    "1 fragmento por lobo"
+    "2 fragmentos",
+    "60 fragmentos",
+    "1 fragmento"
    ],
    "correta": 0,
-   "explicacao": "Sextante estendido = 12.",
+   "explicacao": "O **sextante estendido** colhe **12 fragmentos**, com ênfase na **periférica lateral**. Quando há **lesão na RM**, somam-se fragmentos **dirigidos**.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Via de biópsia prostática associada a menor risco de complicações infecciosas:",
+   "enunciado": "Homem com diabetes e infecção grave após biópsia transretal precisa repetir. Que mudança reduz mais o risco?",
    "opcoes": [
-    "Transperineal",
-    "Transretal",
-    "Transuretral",
-    "Transvesical"
+    "Via transperineal",
+    "Usar mais fragmentos",
+    "Usar agulha mais grossa",
+    "Trocar por via transvesical",
+    "Biópsia sem guia de imagem"
    ],
    "correta": 0,
-   "explicacao": "Pele antisséptica, sem atravessar o reto.",
+   "explicacao": "A via **transperineal** entra por **pele** antisséptica e evita a **flora retal**. O acesso à zona **anterior** também é bom. A detecção de câncer é semelhante.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Técnica em que a RM é registrada em software sobre o US em tempo real para biópsia:",
+   "enunciado": "A RM mostra lesão de 9 mm que não aparece no US. Que técnica permite biópsia no consultório com US em tempo real?",
    "opcoes": [
-    "Fusão RM-US",
-    "Biópsia cognitiva",
-    "Biópsia in-bore",
-    "Biópsia de saturação"
+    "Fusão de RM e US por programa",
+    "Biópsia por palpação digital",
+    "Doze fragmentos ao acaso",
+    "TC com contraste e agulha",
+    "Elastografia sem RM"
    ],
    "correta": 0,
-   "explicacao": "Fusão.",
+   "explicacao": "Na **fusão**, o contorno da RM é **registrado** sobre o US. Alternativas são a **cognitiva** e a biópsia **dentro da RM**. O erro de registro é a principal limitação.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Pelo PI-RADS v2.1, a sequência dominante na zona periférica é:",
+   "enunciado": "Lesão periférica: T2 com escore 3 e difusão com escore 4. Pelo PI-RADS v2.1, qual a categoria?",
    "opcoes": [
-    "Difusão (DWI/ADC)",
-    "T2",
-    "DCE",
-    "T1"
+    "4",
+    "3",
+    "2",
+    "5",
+    "7"
    ],
    "correta": 0,
-   "explicacao": "DWI.",
+   "explicacao": "Na **zona periférica**, a **difusão** define a categoria: **4**. O **5** exigiria **1,5 cm ou mais** ou extensão extraprostática. Escores não se somam.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Pelo PI-RADS v2.1, a sequência dominante na zona de transição é:",
+   "enunciado": "Lesão na zona de transição: T2 com escore 4 e difusão com escore 3. Pelo PI-RADS v2.1, qual a categoria?",
    "opcoes": [
-    "T2",
-    "Difusão",
-    "DCE",
-    "T1 com saturação de gordura"
+    "4",
+    "3",
+    "2",
+    "5",
+    "1"
    ],
    "correta": 0,
-   "explicacao": "T2.",
+   "explicacao": "Na **transição**, o **T2** é dominante: **4**. A **difusão** só muda T2 **2** (para 3, se difusão 4 ou 5) e T2 **3** (para 4, se difusão 5).",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "No PI-RADS v2.1, a perfusão (DCE) positiva serve para:",
+   "enunciado": "Lesão periférica com difusão 3 e realce precoce focal; outra, na transição, com T2 3, difusão 3 e realce precoce. Quais as categorias?",
    "opcoes": [
-    "Elevar lesão da zona periférica de categoria 3 para 4",
-    "Rebaixar lesão 5 para 4",
-    "Classificar a ZT",
-    "Substituir a difusão"
+    "4 e 3",
+    "3 e 4",
+    "4 e 4",
+    "3 e 3",
+    "5 e 3"
    ],
    "correta": 0,
-   "explicacao": "Único papel da DCE.",
+   "explicacao": "O **realce dinâmico** só tem um papel: elevar a **periférica** de **3 para 4**. Na **transição**, não muda nada. Exames **sem contraste** dependem disso.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Diferença entre PI-RADS 4 e 5:",
+   "enunciado": "Lesão periférica de 11 mm, com difusão muito restrita e contato com a cápsula que está abaulada e irregular, com invasão da gordura. Qual a categoria PI-RADS?",
    "opcoes": [
-    "Tamanho ≥ 1,5 cm ou extensão extraprostática na categoria 5",
-    "Presença de calcificação",
-    "Localização na ZT",
-    "Volume prostático"
+    "5",
+    "4",
+    "3",
+    "2",
+    "Não classificável"
    ],
    "correta": 0,
-   "explicacao": "Categoria 5.",
+   "explicacao": "**5** é escore 4 com **1,5 cm ou mais OU extensão extraprostática** definida. Aqui, o tamanho é pequeno, mas há **invasão da gordura**.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Lesão da ZT lenticular, homogênea, moderadamente hipointensa em T2 e mal delimitada ('borrão de carvão') sugere:",
+   "enunciado": "Zona de transição com área em lente, homogênea e borrada em T2, sem cápsula. O que a diferencia do nódulo da hiperplasia?",
    "opcoes": [
-    "Câncer da zona de transição",
-    "Nódulo típico de HPB",
-    "Cisto de retenção",
-    "Calcificação"
+    "Falta de cápsula e limites",
+    "Presença de cisto interno",
+    "Sinal heterogêneo em redemoinho",
+    "Realce nas fases tardias",
+    "Forma redonda e simétrica"
    ],
    "correta": 0,
-   "explicacao": "Erased charcoal.",
+   "explicacao": "O **câncer da transição** é **lenticular, homogêneo e borrado** (carvão apagado). A **hiperplasia** é **redonda, encapsulada e heterogênea**. Hiperplasia estromal pode confundir.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "No estudo PRECISION, a RM com biópsia dirigida, comparada à biópsia sistemática por USTR:",
+   "enunciado": "Pelo estudo PRECISION (2018), qual a vantagem de fazer RM antes da biópsia?",
    "opcoes": [
-    "Detectou mais câncer clinicamente significativo e menos insignificante",
-    "Detectou menos câncer significativo",
-    "Teve resultados iguais",
-    "Aumentou o diagnóstico de câncer ISUP 1"
+    "Achar mais câncer significativo e menos indolente",
+    "Achar mais câncer indolente e menos significativo",
+    "Eliminar toda necessidade de biópsia",
+    "Reduzir a mortalidade em dez anos",
+    "Achar o mesmo câncer com menor custo"
    ],
    "correta": 0,
-   "explicacao": "38% vs 26%.",
+   "explicacao": "O câncer **significativo** foi achado em **38% versus 26%**, com menos câncer **insignificante**, e cerca de **um quarto** evitou a biópsia (Kasivisvanathan, 2018). Mortalidade não foi avaliada.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Câncer de próstata clinicamente significativo corresponde, em geral, a:",
+   "enunciado": "Biópsias: A tem Gleason 3+3; B, 3+4; C, 4+3. Quais são clinicamente significativos pela definição mais usada?",
    "opcoes": [
-    "Grupo de grau ISUP ≥ 2",
-    "ISUP 1",
-    "Qualquer Gleason 6",
-    "PSA > 4"
+    "B e C",
+    "Só C",
+    "A, B e C",
+    "Só A",
+    "A e B"
    ],
    "correta": 0,
-   "explicacao": "ISUP ≥ 2.",
+   "explicacao": "**ISUP 2 ou mais** é significativo. **3+3 é ISUP 1**, **3+4 é 2** e **4+3 é 3**. O ISUP 1 costuma ir para **vigilância ativa**.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
@@ -414,51 +441,55 @@
    }
   },
   {
-   "enunciado": "Na prostatite bacteriana aguda, é contraindicado:",
+   "enunciado": "Homem com febre, disúria e próstata muito dolorosa. Que manobra deve ser evitada pelo risco de sepse?",
    "opcoes": [
-    "Massagem prostática",
-    "Antibiótico",
-    "US transabdominal",
-    "Hemocultura"
+    "Massagem da próstata",
+    "Coleta de urina",
+    "US por via suprapúbica",
+    "Hemocultura",
+    "Antibiótico venoso"
    ],
    "correta": 0,
-   "explicacao": "Risco de bacteremia.",
+   "explicacao": "Na **prostatite aguda**, a **massagem** pode causar **bacteremia**. O diagnóstico é clínico, com urina. A imagem é para suspeita de **abscesso** em falha após 48 a 72 h.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Aspecto do abscesso prostático ao USTR:",
+   "enunciado": "Prostatite sem melhora após 72 h de antibiótico. US transretal mostra área hipoecoica de 2 cm, sem fluxo central e com borda hiperemiada. O que fazer?",
    "opcoes": [
-    "Coleção hipo/anecoica de paredes espessas, sem fluxo central e com hiperemia periférica",
-    "Nódulo hiperecoico calcificado",
-    "Glândula atrófica",
-    "Vesícula seminal hiperecoica"
+    "Drenagem guiada",
+    "Biópsia de 12 fragmentos",
+    "Prostatectomia radical",
+    "Massagem da próstata",
+    "Quimioterapia"
    ],
    "correta": 0,
-   "explicacao": "Coleção.",
+   "explicacao": "O **abscesso** tem **centro sem fluxo** e **hiperemia periférica**. **Diabetes, sonda e imunossupressão** são riscos. Drena-se por via **transretal, transperineal ou transuretral**.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Prostatite granulomatosa que simula câncer é classicamente associada a:",
+   "enunciado": "Homem tratado com BCG na bexiga tem nódulo suspeito na RM da próstata, com PI-RADS 5. O que a biópsia pode mostrar além de câncer?",
    "opcoes": [
-    "BCG intravesical",
-    "Uso de finasterida",
-    "Vasectomia",
-    "Litotripsia"
+    "Granulomas",
+    "Amiloide",
+    "Gordura madura",
+    "Osso metaplásico",
+    "Células de músculo estriado"
    ],
    "correta": 0,
-   "explicacao": "BCG.",
+   "explicacao": "A **prostatite granulomatosa** por **BCG** imita câncer na RM, com difusão restrita, e no toque. O **histórico** alerta, mas a **biópsia** é o que define.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Cisto mediano pequeno, que não ultrapassa a base prostática, comunica-se com a uretra e se associa a hipospádia:",
+   "enunciado": "Menino com hipospádia tem cisto mediano de 8 mm atrás da uretra, que não passa da base da próstata. Que sintoma o cisto pode causar, por se ligar à uretra?",
    "opcoes": [
-    "Cisto do utrículo prostático",
-    "Cisto mülleriano",
-    "Cisto da vesícula seminal",
-    "Cisto do ducto ejaculatório"
+    "Gotejamento após urinar",
+    "Dor testicular aguda",
+    "Sangue nas fezes",
+    "Cólica renal",
+    "Aumento da mama"
    ],
    "correta": 0,
-   "explicacao": "Utrículo.",
+   "explicacao": "O **cisto do utrículo** é **mediano, pequeno** e **comunica-se com a uretra**: dá **gotejamento** e infecções. Associa-se a **hipospádia**. O **mülleriano** é maior e não comunica.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
@@ -482,63 +513,68 @@
    }
   },
   {
-   "enunciado": "Cisto mediano grande, em gota, que se estende acima da base e não se comunica com a uretra:",
+   "enunciado": "Homem de 32 anos com cisto mediano em gota de 4 cm, que sobe acima da próstata. Que achado confirma que não é cisto do utrículo?",
    "opcoes": [
-    "Cisto do ducto de Müller",
-    "Utrículo",
-    "Cisto de retenção",
-    "Cisto do deferente"
+    "Não se comunica com a uretra",
+    "Contém espermatozoides",
+    "Fica fora da linha média",
+    "Tem a parede calcificada",
+    "Está dentro da vesícula seminal"
    ],
    "correta": 0,
-   "explicacao": "Mülleriano.",
+   "explicacao": "O **cisto do ducto de Müller** é **mediano**, em **gota**, **acima da base** e **sem comunicação** uretral. **Espermatozoides** e posição **paramediana** sugerem cisto do **ducto ejaculatório**.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Cisto da vesícula seminal associa-se a:",
+   "enunciado": "Homem de 25 anos com cisto na vesícula seminal direita e dor ao ejacular. Que órgão pode faltar do mesmo lado?",
    "opcoes": [
-    "Agenesia renal ipsilateral (síndrome de Zinner)",
-    "Hipospádia",
-    "Fibrose cística obrigatória",
-    "Rim em ferradura"
+    "Rim",
+    "Testículo",
+    "Adrenal",
+    "Baço",
+    "Pulmão"
    ],
    "correta": 0,
-   "explicacao": "Ducto mesonéfrico.",
+   "explicacao": "Na **síndrome de Zinner**, o **ducto mesonéfrico** falha: **cisto de vesícula, agenesia renal ipsilateral** e obstrução do ducto ejaculatório. Examinar a **loja renal** é obrigatório.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Azoospermia com baixo volume de ejaculado, pH ácido e frutose baixa sugere:",
+   "enunciado": "Homem infértil sem espermatozoides, com ejaculado de 0,8 mL, ácido e com frutose baixa. O que isso localiza?",
    "opcoes": [
-    "Obstrução dos ductos ejaculatórios ou agenesia das vesículas/deferentes",
-    "Varicocele",
-    "Hipogonadismo hipogonadotrófico",
-    "Torção testicular prévia"
+    "Obstrução distal",
+    "Falência do testículo",
+    "Obstrução do epidídimo",
+    "Falência da hipófise",
+    "Ejaculação retrógrada"
    ],
    "correta": 0,
-   "explicacao": "Obstrução distal.",
+   "explicacao": "**Volume baixo, pH ácido e frutose baixa** indicam falta do líquido das **vesículas**: **ductos ejaculatórios obstruídos** ou agenesia. No **epidídimo**, volume e frutose são normais.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Achado de obstrução dos ductos ejaculatórios ao USTR:",
+   "enunciado": "Infertilidade com ejaculado escasso. US transretal mostra vesículas de 2 cm de largura e ductos ejaculatórios de 4 mm. Qual tratamento pode restaurar a passagem?",
    "opcoes": [
-    "Vesículas seminais dilatadas (> 1,5 cm) e ductos ejaculatórios > 2 mm",
-    "Próstata pequena",
-    "Calcificação da ZT",
-    "Cisto renal"
+    "Ressecção transuretral do ducto",
+    "Reposição de testosterona",
+    "Embolização da varicocele",
+    "Prostatectomia radical",
+    "Antibiótico por seis meses"
    ],
    "correta": 0,
-   "explicacao": "Dilatação a montante.",
+   "explicacao": "**Vesículas acima de 1,5 cm e ductos acima de 2 mm** sugerem **obstrução**. A **ressecção transuretral** abre os ductos. A causa pode ser **cisto mediano, cálculo ou fibrose**.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   },
   {
-   "enunciado": "Agenesia bilateral congênita dos ductos deferentes associa-se a mutações do gene:",
+   "enunciado": "Homem infértil sem deferentes palpáveis, com rins normais. O casal deseja fertilização. Que teste deve ser oferecido aos dois?",
    "opcoes": [
-    "CFTR",
-    "BRCA2",
-    "VHL",
-    "PKD1"
+    "Mutações do CFTR",
+    "Mutações do BRCA2",
+    "Microdeleção do Y",
+    "Mutações do VHL",
+    "Cariótipo do feto"
    ],
    "correta": 0,
-   "explicacao": "Fibrose cística.",
+   "explicacao": "A **agenesia bilateral dos deferentes** liga-se a mutações do **CFTR**, com risco de **fibrose cística** no filho. Na forma com **agenesia renal**, a causa costuma ser mesonéfrica.",
    "ref": "Rumack — Próstata e ultrassom transretal"
   }
  ],
