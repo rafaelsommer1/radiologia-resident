@@ -4,63 +4,68 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Estudos baritados do delgado.\n- Maaser C, Sturm A, Vavricka SR, et al. ECCO-ESGAR guideline for diagnostic assessment in IBD part 1: initial diagnosis, monitoring of known IBD, detection of complications. J Crohns Colitis. 2019;13(2):144-164. doi:10.1093/ecco-jcc/jjy113\n- Lee SS, Kim AY, Yang SK, et al. Crohn disease of the small bowel: comparison of CT enterography, MR enterography, and small-bowel follow-through as diagnostic techniques. Radiology. 2009;251(3):751-761. doi:10.1148/radiol.2513081184\n- Solem CA, Loftus EV, Fletcher JG, et al. Small-bowel imaging in Crohn's disease: a prospective, blinded, 4-way comparison trial. Gastrointest Endosc. 2008;68(2):255-266. doi:10.1016/j.gie.2008.02.017\n- Hara AK, Leighton JA, Heigh RI, et al. Crohn disease of the small bowel: preliminary comparison among CT enterography, capsule endoscopy, small-bowel follow-through, and ileoscopy. Radiology. 2006;238(1):128-134. doi:10.1148/radiol.2381050296\n- Jaffe TA, Gaca AM, Delaney S, et al. Radiation doses from small-bowel follow-through and abdominopelvic MDCT in Crohn's disease. AJR Am J Roentgenol. 2007;189(5):1015-1022. doi:10.2214/AJR.07.2427\n- Barlow JM, Goss BC, Hansel SL, et al. CT enterography: technical and interpretive pitfalls. Abdom Imaging. 2015;40(5):1081-1096. doi:10.1007/s00261-015-0364-5\n- Von-Diemen V, Volkweis BS, Martins EF, et al. The water-soluble contrast for adhesive small bowel obstruction: are there advantages? Arq Bras Cir Dig. 2023;36:e1777. doi:10.1590/0102-672020230059e1777\n- Gowell M, Baker DM, McLachlan G, et al. Water-soluble contrast agents in adhesional small bowel obstruction: meta-analysis and PRECIS-2 assessment of trials. BJS Open. 2025;9(3):zraf049. doi:10.1093/bjsopen/zraf049\n",
  "questoes": [
   {
-   "enunciado": "Passo essencial do trânsito intestinal para avaliar o íleo terminal:",
+   "enunciado": "No trânsito intestinal, as alças ileais pélvicas estão sobrepostas e o íleo terminal não é visto por inteiro. Qual manobra resolve na maioria dos casos?",
    "opcoes": [
-    "Fluoroscopia com compressão dosada",
-    "Insuflação gástrica",
-    "Glucagon obrigatório",
-    "Decúbito ventral apenas"
+    "Compressão dosada sob fluoroscopia",
+    "Radiografia única em pé, em apneia",
+    "Nova dose de bário mais concentrado",
+    "Aguardar 24 horas e radiografar",
+    "Contraste venoso em fase entérica"
    ],
    "correta": 0,
-   "explicacao": "Compressão.",
+   "explicacao": "A **compressão com fluoroscopia** separa alças, mostra pregas, úlceras e fístulas e testa se a alça é flexível. Um trânsito feito só com radiografias seriadas perde as lesões do íleo terminal.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Enteróclise: posição da sonda:",
+   "enunciado": "Antes de iniciar a infusão da enteróclise, qual posição da ponta da sonda deve ser confirmada na fluoroscopia, e para quê?",
    "opcoes": [
-    "Além do ângulo de Treitz",
-    "No estômago",
-    "No reto",
-    "No esôfago"
+    "Além do ângulo de Treitz, para evitar refluxo",
+    "No antro gástrico, para evitar distensão",
+    "No bulbo duodenal, para avaliar a papila",
+    "Na segunda porção, para avaliar o pâncreas",
+    "No íleo terminal, para evitar aspiração"
    ],
    "correta": 0,
-   "explicacao": "Nasojejunal.",
+   "explicacao": "A sonda **nasojejunal** fica **além do Treitz**, o que reduz refluxo para o estômago, vômitos e aspiração, e permite infundir em ritmo que distende todo o delgado.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Na enteróclise de duplo contraste, o agente que distende após o bário é:",
+   "enunciado": "Durante enteróclise de duplo contraste, a coluna de bário já reveste o jejuno, mas as alças seguem opacas e sobrepostas. O que infundir agora?",
    "opcoes": [
     "Metilcelulose",
-    "Ar ambiente",
-    "Água com gás",
-    "Iodo"
+    "Iodo hidrossolúvel",
+    "Bário mais denso",
+    "Soro glicosado",
+    "Ar pela sonda"
    ],
    "correta": 0,
-   "explicacao": "Metilcelulose.",
+   "explicacao": "A **metilcelulose** distende as alças e as deixa translúcidas, com o bário aderido à mucosa. Mais bário aumentaria a opacidade, e o iodo dilui e desfaz o revestimento.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Principal vantagem da enteróclise sobre o trânsito:",
+   "enunciado": "Dois pacientes têm suspeita de lesão pequena do jejuno: um fez trânsito, outro, enteróclise. Por que o segundo exame tem mais chance de mostrá-la?",
    "opcoes": [
-    "Distensão uniforme, melhor para obstrução parcial e lesões pequenas",
-    "Menor dose",
-    "Mais confortável",
-    "Mostra o mesentério"
+    "Distende as alças de forma uniforme",
+    "Usa menor volume de contraste",
+    "Dispensa a compressão das alças",
+    "Avalia também a gordura mesentérica",
+    "Reduz o desconforto do paciente"
    ],
    "correta": 0,
-   "explicacao": "Distensão.",
+   "explicacao": "A **distensão uniforme** desfaz pregas e destaca **lesões pequenas** e estenoses parciais. A enteróclise é mais desconfortável, usa mais volume e, como todo exame baritado, não mostra o mesentério.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Ressonância (imagem) de Crohn: enteróclise por RM. Esse método herdou da enteróclise convencional:",
+   "enunciado": "Observe a imagem de enteróclise por RM em Crohn. O que a separa da enterografia por RM?",
    "opcoes": [
-    "A distensão por sonda",
-    "O bário",
-    "A compressão manual",
-    "O pneumocólon"
+    "Contraste infundido por sonda jejunal",
+    "Contraste venoso à base de gadolínio",
+    "Aquisição em plano coronal rápido",
+    "Uso de espasmolítico endovenoso",
+    "Contraste com hipersinal em T2"
    ],
    "correta": 0,
-   "explicacao": "Evolução.",
+   "explicacao": "A **enteróclise por RM** herda a **infusão por sonda** do método baritado, com distensão ativa do jejuno. Gadolínio, espasmolítico, plano coronal e contraste bifásico são comuns aos dois métodos.",
    "ref": "Gore & Levine — Estudos baritados do delgado",
    "img": {
     "src": "img/abd_crohn_ere.jpg",
@@ -71,123 +76,133 @@
    }
   },
   {
-   "enunciado": "Trânsito com pneumocólon peroral:",
+   "enunciado": "O íleo terminal está cheio de bário, mas detalhes da mucosa não aparecem. Que manobra gera duplo contraste no local sem sondar o jejuno?",
    "opcoes": [
-    "Insuflação de ar pelo reto após o bário chegar ao ceco",
-    "Ar pela sonda nasojejunal",
-    "Efervescente oral",
-    "CO2 no estômago"
+    "Ar pelo reto com bário já no ceco",
+    "Ar pela boca com bário no estômago",
+    "Metilcelulose pela boca em grande dose",
+    "Água pelo reto antes de dar o bário",
+    "Efervescente com bário no duodeno"
    ],
    "correta": 0,
-   "explicacao": "Duplo contraste do íleo terminal.",
+   "explicacao": "No **pneumocólon peroral**, insufla-se **ar pelo reto** quando o bário chega ao ceco; o ar reflui pela válvula e cria **duplo contraste do íleo terminal**, útil para aftas no Crohn.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Aspecto 'plumoso' com pregas numerosas no quadrante superior esquerdo:",
-   "opcoes": [
-    "Jejuno",
-    "Íleo",
-    "Cólon",
-    "Duodeno"
-   ],
-   "correta": 0,
-   "explicacao": "Jejuno.",
-   "ref": "Gore & Levine — Estudos baritados do delgado"
-  },
-  {
-   "enunciado": "Pregas retas, regulares e espessadas ('pilha de moedas'):",
-   "opcoes": [
-    "Hematoma intramural, isquemia ou vasculite",
-    "Linfoma",
-    "Whipple",
-    "Celíaca"
-   ],
-   "correta": 0,
-   "explicacao": "Edema/hemorragia.",
-   "ref": "Gore & Levine — Estudos baritados do delgado"
-  },
-  {
-   "enunciado": "Pregas espessadas, nodulares e irregulares:",
-   "opcoes": [
-    "Linfoma, Whipple ou amiloidose",
-    "Hipoalbuminemia",
-    "Hematoma",
-    "Normal"
-   ],
-   "correta": 0,
-   "explicacao": "Infiltração.",
-   "ref": "Gore & Levine — Estudos baritados do delgado"
-  },
-  {
-   "enunciado": "Micronódulos difusos tipo 'areia molhada':",
-   "opcoes": [
-    "Whipple, linfangiectasia, mastocitose",
-    "Crohn estenosante",
-    "Adenocarcinoma",
-    "Meckel"
-   ],
-   "correta": 0,
-   "explicacao": "Micronódulos.",
-   "ref": "Gore & Levine — Estudos baritados do delgado"
-  },
-  {
-   "enunciado": "Hiperplasia linfoide nodular difusa associa-se a:",
-   "opcoes": [
-    "Imunodeficiência comum variável",
-    "Celíaca refratária apenas",
-    "Esclerodermia",
-    "Diverticulose"
-   ],
-   "correta": 0,
-   "explicacao": "HLN.",
-   "ref": "Gore & Levine — Estudos baritados do delgado"
-  },
-  {
-   "enunciado": "Inversão do padrão jejuno-ileal:",
+   "enunciado": "No trânsito, um grupo de alças no quadrante superior esquerdo tem pregas altas e numerosas, de aspecto plumoso. Se esse padrão aparecesse no quadrante inferior direito, que doença viria à mente?",
    "opcoes": [
     "Doença celíaca",
-    "Crohn",
-    "Linfoma",
-    "Isquemia"
+    "Doença de Crohn",
+    "Tuberculose ileocecal",
+    "Linfoma de Burkitt",
+    "Esclerose sistêmica"
    ],
    "correta": 0,
-   "explicacao": "Celíaca.",
+   "explicacao": "O aspecto **plumoso** é do **jejuno** normal. Pregas numerosas no íleo, com jejuno empobrecido, são a **inversão jejunoileal** da **doença celíaca**. Crohn e tuberculose ulceram e estreitam o íleo.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Achados adicionais da celíaca no trânsito:",
+   "enunciado": "Paciente anticoagulado tem dor e um segmento de jejuno com pregas grossas, retas e paralelas, em pilha de moedas. O que preenche a submucosa?",
    "opcoes": [
-    "Floculação do bário e intussuscepções transitórias",
-    "Pedras de calçamento",
-    "Sinal do cordão",
-    "Fístulas"
+    "Sangue",
+    "Linfócitos",
+    "Amiloide",
+    "Macrófagos PAS-positivos",
+    "Gordura"
    ],
    "correta": 0,
-   "explicacao": "Celíaca.",
+   "explicacao": "Pregas **espessadas, regulares e retas** indicam edema ou **hemorragia** na submucosa: hematoma por anticoagulante, isquemia ou vasculite. Infiltração por células ou depósito tende a pregas **irregulares e nodulares**.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Lesão mais precoce do Crohn no estudo baritado:",
+   "enunciado": "Pregas do delgado estão espessas, tortuosas e nodulares, em extensão longa. Qual grupo de doenças explica melhor essa irregularidade?",
    "opcoes": [
-    "Úlcera aftoide",
-    "Estenose",
-    "Fístula",
-    "Pseudossaculação"
+    "Linfoma, Whipple e amiloidose",
+    "Isquemia, vasculite e hematoma",
+    "Hipoproteinemia, cirrose e nefrose",
+    "Celíaca, esclerodermia e íleo",
+    "Bridas, hérnia e volvo parcial"
    ],
    "correta": 0,
-   "explicacao": "Aftas.",
+   "explicacao": "Pregas **irregulares e nodulares** refletem **infiltração**. Isquemia, vasculite, hemorragia e edema por hipoproteinemia espessam de forma **regular**. Celíaca e esclerodermia alteram número e espaçamento das pregas.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Trânsito (imagem): estenose com dilatação a montante no Crohn. Sinal do cordão representa:",
+   "enunciado": "Homem com artralgia, diarreia e perda de peso tem mucosa do delgado com micronódulos difusos de 1 a 2 mm. Que coloração na biópsia confirmaria a hipótese sugerida pelo quadro?",
    "opcoes": [
-    "Estreitamento do íleo terminal por espasmo ou fibrose",
-    "Pólipo pedunculado",
-    "Divertículo",
-    "Intussuscepção"
+    "PAS positivo em macrófagos",
+    "Vermelho congo com birrefringência",
+    "Ziehl-Neelsen com granuloma caseoso",
+    "Prata positiva em fungos de brotamento",
+    "Cromogranina positiva em ninhos"
    ],
    "correta": 0,
-   "explicacao": "Cordão.",
+   "explicacao": "**Micronódulos** em areia molhada ocorrem em **Whipple, linfangiectasia, mastocitose** e infecção por micobactéria. Artralgia e perda de peso favorecem **Whipple**, com **macrófagos PAS-positivos**. Vermelho congo é de amiloide.",
+   "ref": "Gore & Levine — Estudos baritados do delgado"
+  },
+  {
+   "enunciado": "Jovem com pneumonias de repetição e giardíase tem inúmeros nódulos uniformes de 2 a 3 mm no delgado. Qual exame de sangue é o mais esclarecedor?",
+   "opcoes": [
+    "Dosagem de imunoglobulinas",
+    "Gastrina sérica em jejum",
+    "Anticorpo antiendomísio",
+    "Ferritina com transferrina",
+    "Serotonina e cromogranina"
+   ],
+   "correta": 0,
+   "explicacao": "A **hiperplasia linfoide nodular** difusa liga-se à **imunodeficiência comum variável**, com IgG baixa, infecções respiratórias e **giardíase**. Há risco maior de linfoma. No íleo terminal de crianças, poucos folículos são normais.",
+   "ref": "Gore & Levine — Estudos baritados do delgado"
+  },
+  {
+   "enunciado": "Trânsito de mulher com anemia ferropriva mostra três pregas por polegada no jejuno e pregas aumentadas no íleo. Que alteração histológica corresponde?",
+   "opcoes": [
+    "Atrofia das vilosidades jejunais",
+    "Granulomas transmurais ileais",
+    "Infiltração linfomatosa ileal",
+    "Fibrose da camada muscular",
+    "Dilatação dos vasos linfáticos"
+   ],
+   "correta": 0,
+   "explicacao": "A **celíaca** destrói vilosidades do **jejuno**, que perde pregas, e o **íleo** ganha pregas por compensação: a **inversão jejunoileal**. Fibrose muscular é da esclerodermia, com pregas próximas em alça dilatada.",
+   "ref": "Gore & Levine — Estudos baritados do delgado"
+  },
+  {
+   "enunciado": "Em paciente com celíaca, o trânsito mostra bário fragmentado em flocos e invaginações que somem em segundos. Qual a causa da floculação?",
+   "opcoes": [
+    "Excesso de líquido na luz",
+    "Excesso de gás na luz",
+    "Úlceras cobertas por fibrina",
+    "Estenose com estase a montante",
+    "Trânsito rápido por fístula"
+   ],
+   "correta": 0,
+   "explicacao": "A má absorção gera **excesso de líquido** e muco, que diluem e **floculam** o bário. As **intussuscepções transitórias** resultam da dismotilidade, sem lesão guia, e não requerem cirurgia.",
+   "ref": "Gore & Levine — Estudos baritados do delgado"
+  },
+  {
+   "enunciado": "Duplo contraste do íleo mostra pontos de bário com halo claro em mucosa normal ao redor. No Crohn, para onde essas lesões evoluem?",
+   "opcoes": [
+    "Úlceras lineares e transversais",
+    "Pólipos adenomatosos múltiplos",
+    "Divertículos na borda mesentérica",
+    "Micronódulos em areia molhada",
+    "Dilatação aneurismática da luz"
+   ],
+   "correta": 0,
+   "explicacao": "As **úlceras aftoides** são a lesão **mais precoce**; crescem e se unem em úlceras **longitudinais e transversais**, que desenham o aspecto em **pedra de calçamento**. Depois surgem estenoses e fístulas.",
+   "ref": "Gore & Levine — Estudos baritados do delgado"
+  },
+  {
+   "enunciado": "Observe o trânsito com estenose e dilatação a montante em Crohn. No sinal do cordão, o íleo terminal parece um fio. Que dado do próprio exame sugere espasmo em vez de fibrose?",
+   "opcoes": [
+    "Calibre varia durante a fluoroscopia",
+    "Calibre fixo em todas as imagens",
+    "Dilatação acentuada a montante",
+    "Retenção prolongada do contraste",
+    "Ausência de úlceras no segmento"
+   ],
+   "correta": 0,
+   "explicacao": "O **sinal do cordão** pode ser por **espasmo e edema** ou por **fibrose**. **Variação do calibre** na fluoroscopia e pouca dilatação proximal favorecem o componente reversível. Estreitamento fixo com dilatação favorece fibrose.",
    "ref": "Gore & Levine — Estudos baritados do delgado",
    "img": {
     "src": "img/abd_crohn_transito.jpg",
@@ -198,99 +213,107 @@
    }
   },
   {
-   "enunciado": "Pseudossaculações no Crohn ocorrem na:",
+   "enunciado": "No Crohn crônico, surgem saculações no íleo em uma só borda. Em qual borda aparecem e por quê?",
    "opcoes": [
-    "Borda antimesentérica",
-    "Borda mesentérica",
-    "Válvula ileocecal",
-    "Mucosa gástrica"
+    "Antimesentérica, pois a mesentérica retrai",
+    "Mesentérica, pois a antimesentérica retrai",
+    "Antimesentérica, por falha congênita da parede",
+    "Mesentérica, pela entrada dos vasa recta",
+    "Em ambas, pela inflamação simétrica"
    ],
    "correta": 0,
-   "explicacao": "Fibrose maior na borda mesentérica.",
+   "explicacao": "A inflamação e a **fibrose** são maiores na **borda mesentérica**, que encurta, e a borda oposta forma **pseudossaculações**. Saculações na borda mesentérica por entrada de vasos são divertículos jejunais.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Separação de alças no Crohn deve-se a:",
+   "enunciado": "Trânsito de paciente com Crohn mostra alça ileal afastada das vizinhas por 3 cm. Quais causas o exame seccional deve separar?",
    "opcoes": [
-    "Espessamento da parede e proliferação fibrogordurosa",
-    "Ascite sempre",
-    "Gás",
-    "Bário"
+    "Gordura proliferada, parede espessa e abscesso",
+    "Gás livre, pneumatose e gás no sistema porta",
+    "Hérnia interna, volvo e aderências densas",
+    "Divertículo, duplicação e cisto mesentérico",
+    "Esteatose, esplenomegalia e ascite discreta"
    ],
    "correta": 0,
-   "explicacao": "Separação.",
+   "explicacao": "A **separação de alças** reflete **parede espessa e proliferação fibrogordurosa**, mas pode ser abscesso ou flegmão. O trânsito não distingue; TC ou RM mostram gordura, coleção e linfonodos.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Tumor do delgado com retração e angulação mesentérica:",
+   "enunciado": "Trânsito mostra alças ileais anguladas e puxadas para um ponto do mesentério, com pregas espessas. Qual mecanismo e tumor explicam?",
    "opcoes": [
-    "Tumor neuroendócrino",
-    "Lipoma",
-    "Adenoma",
-    "Hamartoma"
+    "Desmoplasia por tumor neuroendócrino",
+    "Desmoplasia por linfoma folicular",
+    "Necrose por GIST do mesentério",
+    "Invasão luminal por adenocarcinoma",
+    "Invaginação por lipoma do íleo"
    ],
    "correta": 0,
-   "explicacao": "Desmoplasia.",
+   "explicacao": "O **TNE** libera mediadores que geram **desmoplasia** mesentérica, com **retração e angulação** das alças e, às vezes, isquemia. Linfoma cresce sem retrair, e GIST desloca as alças.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Adenocarcinoma do delgado predomina em:",
+   "enunciado": "Lesão estenosante curta e irregular do delgado é vista em paciente sem Crohn. Qual localização torna adenocarcinoma mais provável que TNE?",
    "opcoes": [
-    "Duodeno e jejuno proximal",
-    "Íleo terminal",
-    "Meckel",
-    "Apêndice"
+    "Duodeno ou jejuno proximal",
+    "Íleo distal, junto à válvula",
+    "Íleo médio, na borda livre",
+    "Jejuno distal, no mesentério",
+    "Apêndice, junto à sua base"
    ],
    "correta": 0,
-   "explicacao": "Adenocarcinoma.",
+   "explicacao": "O **adenocarcinoma** do delgado predomina no **duodeno e jejuno proximal**. O **TNE** predomina no **íleo distal**. No Crohn, o adenocarcinoma ocorre no íleo, em segmento doente.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Dilatação 'aneurismática' de segmento infiltrado:",
+   "enunciado": "Segmento ileal de 12 cm tem parede muito espessa, mas a luz é maior que a das alças vizinhas. O que explica a luz alargada?",
    "opcoes": [
-    "Linfoma",
-    "Adenocarcinoma",
-    "Crohn",
-    "Celíaca"
+    "Destruição do plexo e da muscular",
+    "Obstrução por brida a jusante",
+    "Atrofia da mucosa e das pregas",
+    "Contraste hiperosmolar em excesso",
+    "Pressão do gás produzido por germes"
    ],
    "correta": 0,
-   "explicacao": "Linfoma.",
+   "explicacao": "A **dilatação aneurismática** do **linfoma** vem da infiltração da **muscular própria e do plexo**, sem desmoplasia. Adenocarcinoma estreita. GIST escavado e melanoma são os diferenciais que podem imitar.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Divertículo de Meckel localiza-se:",
+   "enunciado": "Bolsa de base larga é vista a 60 cm da válvula ileocecal. Qual característica define divertículo de Meckel em relação à diverticulose do delgado?",
    "opcoes": [
-    "Borda antimesentérica do íleo distal",
-    "Borda mesentérica do jejuno",
-    "Duodeno",
-    "Cólon"
+    "Fica na borda antimesentérica",
+    "Fica na borda mesentérica",
+    "É múltiplo e de colo estreito",
+    "Contém só mucosa e submucosa",
+    "Fica no jejuno proximal"
    ],
    "correta": 0,
-   "explicacao": "Meckel.",
+   "explicacao": "O **Meckel** é verdadeiro, único e **antimesentérico**, no íleo distal, resto do ducto onfalomesentérico. Os divertículos adquiridos ficam na **borda mesentérica**, são múltiplos, falsos e mais jejunais.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Diverticulose jejunal localiza-se na:",
+   "enunciado": "Idoso com anemia megaloblástica tem várias bolsas no jejuno proximal. Por que surgem na borda mesentérica e qual o elo com a anemia?",
    "opcoes": [
-    "Borda mesentérica",
-    "Borda antimesentérica",
-    "Válvula ileocecal",
-    "Ceco"
+    "Entrada dos vasa recta; bactérias consomem B12",
+    "Resto embrionário; bactérias produzem ácido",
+    "Fibrose mesentérica; falta fator intrínseco",
+    "Tração por linfonodos; falta ácido fólico",
+    "Pressão do cólon; perda de sangue crônica"
    ],
    "correta": 0,
-   "explicacao": "Jejunal.",
+   "explicacao": "Os divertículos jejunais surgem na **borda mesentérica**, onde os **vasa recta** penetram e enfraquecem a parede. A estase gera **supercrescimento bacteriano**, com má absorção e consumo de **B12**.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Trânsito (imagem): linhas escuras alongadas no contraste ao longo das alças. Diagnóstico:",
+   "enunciado": "Observe o trânsito com falhas alongadas ao longo das alças. Em criança de área endêmica com obstrução, que aspecto o agrupamento dessas falhas costuma ter?",
    "opcoes": [
-    "Ascaridíase",
-    "Crohn",
-    "Linfoma",
-    "Celíaca"
+    "Novelo na luz do íleo",
+    "Colar de contas no ceco",
+    "Anel calcificado no íleo",
+    "Fenda única no duodeno",
+    "Placa aderida ao jejuno"
    ],
    "correta": 0,
-   "explicacao": "Ascaris.",
+   "explicacao": "São vermes de ***Ascaris***, que podem formar **novelo** e obstruir, sobretudo no **íleo** terminal, mais estreito. No ultrassom, aparecem como tubos com linhas ecogênicas paralelas. A migração para a via biliar é outra complicação.",
    "ref": "Gore & Levine — Estudos baritados do delgado",
    "img": {
     "src": "img/rx_ascaris_delgado.jpg",
@@ -301,15 +324,16 @@
    }
   },
   {
-   "enunciado": "Radiografia (imagem): alças centrais com válvulas coniventes e níveis. Exame de escolha seguinte:",
+   "enunciado": "Observe a radiografia com alças centrais dilatadas e níveis. O paciente tem dor contínua e lactato alto. Qual exame e por que não o trânsito baritado?",
    "opcoes": [
-    "TC com contraste",
-    "Trânsito com bário",
-    "Enema baritado",
-    "Enteróclise"
+    "TC com contraste, que mostra isquemia",
+    "TC sem contraste, que mostra pregas",
+    "Trânsito, que mostra a causa da dor",
+    "Ultrassom, que mostra a transição",
+    "Colonoscopia, que mostra a válvula"
    ],
    "correta": 0,
-   "explicacao": "TC.",
+   "explicacao": "A **TC com contraste venoso** localiza a transição, mostra a causa e avalia o **realce da parede**. O bário atrasa a cirurgia, não mostra isquemia e prejudica a TC e o arteriograma posteriores.",
    "ref": "Gore & Levine — Estudos baritados do delgado",
    "img": {
     "src": "img/abd_obstr_delgado_rx.jpg",
@@ -320,147 +344,159 @@
    }
   },
   {
-   "enunciado": "Contraindicação ao bário oral:",
+   "enunciado": "Em qual dos cenários o bário oral não deve ser usado?",
    "opcoes": [
-    "Suspeita de obstrução completa ou perfuração",
-    "Dispepsia",
-    "Crohn sem complicação",
-    "Anemia"
+    "Suspeita de perfuração do delgado",
+    "Suspeita de Crohn sem estenose",
+    "Diarreia crônica com perda de peso",
+    "Pesquisa de úlceras aftoides",
+    "Suspeita de doença celíaca"
    ],
    "correta": 0,
-   "explicacao": "Bário.",
+   "explicacao": "**Perfuração** suspeita contraindica **bário**, que causa peritonite grave; **obstrução completa** também. Usa-se hidrossolúvel ou TC. Nos demais cenários, o bário é seguro, embora hoje menos usado.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Teste do hidrossolúvel na obstrução aderencial: sinal de resolução sem cirurgia:",
+   "enunciado": "Paciente com obstrução aderencial em conduta conservadora recebeu 100 mL de contraste hidrossolúvel. Como ler a radiografia de 24 horas?",
    "opcoes": [
-    "Contraste no cólon em até 24 h",
-    "Contraste parado no estômago",
-    "Pneumoperitônio",
-    "Contraste no esôfago"
+    "Contraste no cólon prediz resolução",
+    "Contraste no estômago prediz resolução",
+    "Contraste na bexiga prediz isquemia",
+    "Contraste diluído no jejuno prediz alta",
+    "Contraste no íleo prediz perfuração"
    ],
    "correta": 0,
-   "explicacao": "Contraste no cólon.",
+   "explicacao": "A chegada ao **cólon em até 24 horas** prediz **resolução sem cirurgia**. Contraste parado no delgado indica maior chance de falha. O teste não se aplica se houver peritonite ou estrangulamento.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Von-Diemen 2023 (protocolo brasileiro): especificidade do teste do hidrossolúvel:",
+   "enunciado": "Em série de Porto Alegre com 126 pacientes (Von-Diemen, 2023), o teste do hidrossolúvel em até 12 horas teve especificidade de 100%. O que isso significa na prática?",
    "opcoes": [
-    "100%",
-    "50%",
-    "75%",
-    "30%"
+    "Teste positivo confirmou resolução clínica",
+    "Teste negativo confirmou necessidade de operar",
+    "Teste negativo excluiu isquemia da alça",
+    "Teste positivo reduziu a mortalidade",
+    "Teste positivo dispensou a TC inicial"
    ],
    "correta": 0,
-   "explicacao": "Von-Diemen 2023.",
+   "explicacao": "Especificidade de **100%** para prever resolução quer dizer que **nenhum paciente que precisou de cirurgia teve teste positivo**. A sensibilidade foi de 91,9%, logo parte dos que resolveram tinha teste negativo.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Gowell 2025: efeito terapêutico do hidrossolúvel na obstrução aderencial:",
+   "enunciado": "Metanálise de 11 ensaios (Gowell, 2025) avaliou o hidrossolúvel como tratamento da obstrução aderencial. A OR para cirurgia foi 0,63, com IC 95% de 0,39 a 1,01. Como concluir?",
    "opcoes": [
     "Sem redução significativa de cirurgia",
-    "Reduz mortalidade",
-    "Reduz ressecção",
-    "Elimina a necessidade de TC"
+    "Redução significativa de cirurgia",
+    "Aumento significativo de cirurgia",
+    "Redução significativa de mortalidade",
+    "Aumento significativo de isquemia"
    ],
    "correta": 0,
-   "explicacao": "Gowell 2025.",
+   "explicacao": "O intervalo **inclui 1**, logo **não há redução significativa**, embora a tendência seja favorável. Também não houve efeito em isquemia, ressecção ou mortalidade. O valor **prognóstico** do teste é outra questão.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Lee 2009: sensibilidade do trânsito para complicações extraentéricas do Crohn:",
+   "enunciado": "Paciente com Crohn e massa palpável no quadrante inferior direito já tem trânsito com ileíte. Segundo Lee et al. (2009), qual a chance de o trânsito detectar abscesso ou fístula existente?",
    "opcoes": [
-    "32 a 37%",
-    "100%",
-    "90%",
-    "70%"
+    "Cerca de um terço dos casos",
+    "Cerca de metade dos casos",
+    "Cerca de dois terços dos casos",
+    "Cerca de nove em dez casos",
+    "Praticamente todos os casos"
    ],
    "correta": 0,
-   "explicacao": "Lee 2009.",
+   "explicacao": "A sensibilidade do trânsito para complicações extraentéricas foi de **32 a 37%**, contra **100%** da TC e da RM. Massa palpável em Crohn pede exame **seccional**.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Lee 2009: acurácia para ileíte terminal ativa entre TC, RM e trânsito:",
+   "enunciado": "Serviço sem RM quer saber se o trânsito bem feito ainda serve para ileíte terminal ativa. O que Lee et al. (2009) mostraram?",
    "opcoes": [
-    "Semelhante",
-    "Trânsito muito superior",
-    "Trânsito muito inferior",
-    "RM inútil"
+    "Acurácia semelhante à da TC e da RM",
+    "Acurácia muito menor que a da TC",
+    "Acurácia maior que a da TC e da RM",
+    "Acurácia igual só quando há fístula",
+    "Acurácia próxima do acaso no íleo"
    ],
    "correta": 0,
-   "explicacao": "Lee 2009.",
+   "explicacao": "Para **ileíte terminal ativa**, as áreas sob a curva foram de **0,88 a 0,95** nos três métodos. A diferença apareceu nas **complicações extraentéricas**, em que o trânsito falhou.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Solem 2008: especificidade da cápsula para Crohn ativo do delgado:",
+   "enunciado": "Cápsula mostra três erosões ileais em paciente com dor e calprotectina normal. Por que Solem et al. (2008) recomendam cautela antes de chamar de Crohn?",
    "opcoes": [
-    "53%, menor que os outros métodos",
-    "100%",
-    "Igual à TC",
-    "95%"
+    "A especificidade da cápsula foi de 53%",
+    "A sensibilidade da cápsula foi de 53%",
+    "A cápsula reteve em 53% dos casos",
+    "A cápsula não vê erosões do íleo",
+    "A cápsula perde o íleo em 17%"
    ],
    "correta": 0,
-   "explicacao": "Solem 2008.",
+   "explicacao": "A **especificidade de 53%** traduz muitos falso-positivos: erosões ocorrem com **AINE** e em pessoas sadias. A sensibilidade foi de 83%, igual à da TC. A retenção é outro problema.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Solem 2008: obstrução parcial assintomática na enterografia por TC:",
+   "enunciado": "Em Solem et al. (2008), 17% dos pacientes com Crohn conhecido ou suspeito tinham um achado silencioso na enterografia por TC. Qual achado e que mudança de fluxo ele justificou?",
    "opcoes": [
-    "17% dos pacientes",
-    "0%",
-    "50%",
-    "90%"
+    "Obstrução parcial; imagem antes da cápsula",
+    "Obstrução parcial; cápsula antes da imagem",
+    "Abscesso; cirurgia antes do biológico",
+    "Trombose portal; Doppler antes da TC",
+    "Carcinoma; colonoscopia antes da RM"
    ],
    "correta": 0,
-   "explicacao": "Solem 2008.",
+   "explicacao": "**Obstrução parcial assintomática** em 17% significa risco de **retenção da cápsula**. Por isso, a imagem seccional (ou a cápsula de patência) vem antes no Crohn.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Hara 2006: falha do trânsito que levou à retirada cirúrgica da cápsula:",
+   "enunciado": "No estudo de Hara et al. (2006), uma cápsula teve de ser retirada por cirurgia. Que falha anterior levou a isso?",
    "opcoes": [
-    "Não mostrou uma estenose",
-    "Mostrou perfuração",
-    "Mostrou fístula",
-    "Mostrou tumor"
+    "O trânsito não mostrou uma estenose",
+    "A TC mostrou estenose inexistente",
+    "A colonoscopia perfurou o íleo terminal",
+    "A cápsula de patência foi expelida íntegra",
+    "A RM não mostrou a válvula ileocecal"
    ],
    "correta": 0,
-   "explicacao": "Hara 2006.",
+   "explicacao": "O **trânsito não mostrou a estenose** e a cápsula ficou **retida**. O exemplo mostra que trânsito normal não garante passagem segura. A cápsula de patência íntegra indicaria passagem livre.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Jaffe 2007: dose do trânsito comparada à TC de abdome e pelve:",
+   "enunciado": "Jovem com Crohn questiona a radiação dos exames. No estudo com simulador de Jaffe et al. (2007), como se comparam o trânsito e a TC de abdome e pelve?",
    "opcoes": [
-    "Até cinco vezes menor",
-    "Igual",
-    "Dez vezes maior",
-    "Duas vezes maior"
+    "Trânsito até cinco vezes menor que a TC",
+    "Trânsito até cinco vezes maior que a TC",
+    "Doses iguais, em torno de 16 mSv",
+    "Trânsito dez vezes menor que a TC",
+    "Trânsito sem dose mensurável"
    ],
    "correta": 0,
-   "explicacao": "Jaffe 2007.",
+   "explicacao": "O trânsito variou de **1,4 a 3,8 mSv**, contra **16,1 mSv** da TC, até **cinco vezes menor**. A recomendação foi limitar TCs repetidas ou preferir a **RM**. Protocolos atuais de TC têm doses menores.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Limitação da enterografia por TC (Barlow 2015):",
+   "enunciado": "Enterografia por TC normal em paciente com forte suspeita de Crohn inicial. O que ela pode ter perdido, segundo Barlow et al. (2015)?",
    "opcoes": [
-    "Não mostra úlceras aftoides isoladas",
-    "Não mostra fístulas",
-    "Não mostra abscessos",
-    "Não mostra o mesentério"
+    "Úlceras aftoides isoladas",
+    "Abscesso interalças de 3 cm",
+    "Estenose com alça dilatada",
+    "Fístula ileossigmoide ampla",
+    "Massa mesentérica calcificada"
    ],
    "correta": 0,
-   "explicacao": "Barlow 2015.",
+   "explicacao": "A TC **não mostra aftas isoladas**, restritas à mucosa. Ileoscopia, cápsula ou duplo contraste as demonstram. Abscessos, fístulas e estenoses são pontos fortes da TC.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "TC e RM (imagem): ileíte terminal com espessamento e realce. Vantagem dos métodos seccionais sobre o trânsito:",
+   "enunciado": "Observe a TC e a RM com ileíte terminal. Que informação dessas imagens um trânsito baritado não daria?",
    "opcoes": [
-    "Mostram parede, mesentério e complicações extraentéricas",
-    "Mostram aftas melhor",
-    "Não usam contraste",
-    "Avaliam peristalse em tempo real melhor"
+    "Estado do mesentério ao redor da alça",
+    "Calibre da luz do íleo terminal",
+    "Presença de úlceras profundas na mucosa",
+    "Tempo de chegada do contraste ao ceco",
+    "Flexibilidade da alça à compressão"
    ],
    "correta": 0,
-   "explicacao": "Seccionais.",
+   "explicacao": "TC e RM mostram **parede, mesentério e complicações extraentéricas**. O trânsito mostra calibre, úlceras, tempo e flexibilidade, dados da luz e da mucosa.",
    "ref": "Gore & Levine — Estudos baritados do delgado",
    "img": {
     "src": "img/abd_crohn_ileite.jpg",
@@ -471,51 +507,55 @@
    }
   },
   {
-   "enunciado": "ECCO-ESGAR 2019: métodos de imagem de escolha para o delgado no Crohn:",
+   "enunciado": "Paciente com Crohn recém-diagnosticado pergunta qual exame avaliará o delgado. Pela diretriz ECCO-ESGAR de 2019, qual opção não está entre os métodos de imagem de escolha?",
    "opcoes": [
-    "Enterografia por RM ou TC e ultrassom intestinal",
-    "Trânsito baritado",
-    "Enema opaco",
-    "Radiografia simples"
+    "Trânsito intestinal",
+    "Enterografia por RM",
+    "Ultrassom intestinal",
+    "Enterografia por TC",
+    "RM pélvica na doença perianal"
    ],
    "correta": 0,
-   "explicacao": "Maaser 2019.",
+   "explicacao": "A diretriz (Maaser et al.) indica **RM, ultrassom intestinal** e, sobretudo na urgência, **TC**. O trânsito ficou para quando esses não estão disponíveis ou como complemento.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Espessura normal das pregas do delgado no estudo baritado:",
+   "enunciado": "No trânsito, pregas jejunais medem 5 mm em alça bem distendida. Como classificar e qual o próximo raciocínio?",
    "opcoes": [
-    "Até cerca de 2 a 3 mm",
-    "Até 10 mm",
-    "Até 1 cm",
-    "Mais de 5 mm"
+    "Espessadas; ver se são regulares ou nodulares",
+    "Normais; o limite no jejuno é de 6 a 8 mm",
+    "Finas; ver se há atrofia por doença celíaca",
+    "Normais; só o número de pregas importa",
+    "Espessadas; indicar biópsia por laparotomia"
    ],
    "correta": 0,
-   "explicacao": "Pregas.",
+   "explicacao": "O normal é até cerca de **2 a 3 mm**. Espessadas, separa-se **regulares** (edema, sangue, isquemia) de **irregulares** (infiltração), além da extensão focal ou difusa.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Lesão em alvo no delgado (metástase) sugere sobretudo:",
+   "enunciado": "Trânsito mostra nódulos ileais com úlcera central em paciente com nevo retirado há seis anos. Qual a hipótese e a complicação mecânica clássica?",
    "opcoes": [
-    "Melanoma",
-    "Adenocarcinoma de cólon",
-    "Lipoma",
-    "Meckel"
+    "Metástase de melanoma; intussuscepção",
+    "Metástase de melanoma; fístula perianal",
+    "Linfoma do manto; volvo do sigmoide",
+    "Pólipos juvenis; retenção de cápsula",
+    "TNE múltiplo; hérnia inguinal"
    ],
    "correta": 0,
-   "explicacao": "Melanoma.",
+   "explicacao": "O **melanoma** é o tumor que mais dá metástase para o delgado, com lesões em **alvo** que servem de guia para **intussuscepção** e sangram. O intervalo desde o primário pode ser de anos.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   },
   {
-   "enunciado": "Fístulas, acometimento salteado e assimétrico do íleo terminal:",
+   "enunciado": "Íleo terminal ulcerado, com lesão mais grave na borda mesentérica, trechos normais de permeio e trajeto até o sigmoide. O que afasta tuberculose nesse conjunto?",
    "opcoes": [
-    "Crohn",
-    "Celíaca",
-    "Whipple",
-    "Linfangiectasia"
+    "Lesões salteadas e predomínio mesentérico",
+    "Acometimento do íleo terminal e do ceco",
+    "Espessamento da parede com úlceras",
+    "Presença de fístula para outra alça",
+    "Perda de peso e diarreia crônica"
    ],
    "correta": 0,
-   "explicacao": "Crohn.",
+   "explicacao": "**Salteado, assimétrico, com fístulas** é o padrão de **Crohn**. A **tuberculose** prefere ceco retraído, válvula aberta, úlceras transversais e linfonodos necróticos. Íleo terminal, úlceras e perda de peso são comuns às duas.",
    "ref": "Gore & Levine — Estudos baritados do delgado"
   }
  ],

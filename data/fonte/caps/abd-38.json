@@ -4,111 +4,120 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Enterografia por TC.\n- Bruining DH, Zimmermann EM, Loftus EV, et al. Consensus recommendations for evaluation, interpretation, and utilization of CT and MR enterography in patients with small bowel Crohn's disease. Radiology. 2018;286(3):776-799. doi:10.1148/radiol.2018171737\n- Dane B, Dillman JR, Fidler J, et al. SAR consensus recommendations for defining small bowel Crohn disease strictures at CT and MR enterography. Radiology. 2025;316(1):e243123. doi:10.1148/radiol.243123\n- Bettenworth D, Baker ME, Fletcher JG, et al. A global consensus on the definitions, diagnosis and management of fibrostenosing small bowel Crohn's disease in clinical practice. Nat Rev Gastroenterol Hepatol. 2024;21(8):572-584. doi:10.1038/s41575-024-00935-y\n- Hoodeshenas S, Dillman JR, Taylor SA, et al. Crohn disease strictures: multimodality imaging to identify imaging biomarkers. Radiographics. 2025;45(11):e240226. doi:10.1148/rg.240226\n- Montevechi-Luz F, Pansani AHC, Mello JDC, et al. Prognostic value of enterography findings in Crohn's disease: a systematic review and meta-analysis. J Imaging. 2025;11(11):392. doi:10.3390/jimaging11110392\n- Koetzier LR, Mastrodicasa D, Szczykutowicz TP, et al. Deep learning image reconstruction for CT: technical principles and clinical prospects. Radiology. 2023;306(3):e221257. doi:10.1148/radiol.221257\n- Barlow JM, Goss BC, Hansel SL, et al. CT enterography: technical and interpretive pitfalls. Abdom Imaging. 2015;40(5):1081-1096. doi:10.1007/s00261-015-0364-5\n- Jaffe TA, Gaca AM, Delaney S, et al. Radiation doses from small-bowel follow-through and abdominopelvic MDCT in Crohn's disease. AJR Am J Roentgenol. 2007;189(5):1015-1022. doi:10.2214/AJR.07.2427\n- Lee SS, Kim AY, Yang SK, et al. Crohn disease of the small bowel: comparison of CT enterography, MR enterography, and small-bowel follow-through as diagnostic techniques. Radiology. 2009;251(3):751-761. doi:10.1148/radiol.2513081184\n- Maaser C, Sturm A, Vavricka SR, et al. ECCO-ESGAR guideline for diagnostic assessment in IBD part 1. J Crohns Colitis. 2019;13(2):144-164. doi:10.1093/ecco-jcc/jjy113\n",
  "questoes": [
   {
-   "enunciado": "Contraste oral padrão da enterografia por TC para Crohn:",
+   "enunciado": "TC pedida para avaliar atividade do Crohn. O técnico pergunta qual contraste oral preparar. Qual resposta e justificativa?",
    "opcoes": [
-    "Neutro (densidade de água)",
-    "Iodado positivo concentrado",
-    "Bário de alta densidade",
-    "Ar"
+    "Neutro, para ver o realce da mucosa",
+    "Iodado denso, para ver o realce da mucosa",
+    "Bário denso, para ver úlceras aftoides",
+    "Nenhum, para evitar distensão das alças",
+    "Iodado diluído, para dispensar o venoso"
    ],
    "correta": 0,
-   "explicacao": "O neutro permite ver o realce mucoso.",
+   "explicacao": "O contraste **neutro** distende sem brilho, e a mucosa inflamada se destaca após o iodo venoso. O contraste **positivo** esconde o realce, mas ainda pode ajudar na busca de fístula ou vazamento.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Por que a água pura é contraste oral pouco eficaz na TCE?",
+   "enunciado": "Paciente bebeu 1,5 L de água pura para a enterografia, e o íleo saiu colabado. Por quê?",
    "opcoes": [
-    "É absorvida rápido e distende mal o íleo",
-    "Causa alergia",
-    "É hiperdensa",
-    "Impede a fase entérica"
+    "A água foi absorvida antes do íleo",
+    "A água acelerou o trânsito do íleo",
+    "A água ficou retida no estômago",
+    "A água causou espasmo da válvula",
+    "A água é densa demais para o íleo"
    ],
    "correta": 0,
-   "explicacao": "Agentes osmóticos retêm água na luz.",
+   "explicacao": "A **água** é **absorvida rapidamente** no jejuno e chega pouco ao íleo. Agentes **osmóticos** (PEG, manitol, sorbitol) retêm líquido na luz e mantêm a distensão até o íleo terminal.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Agente oral osmótico usado na TCE:",
+   "enunciado": "Para enterografia por TC, qual preparo oral mantém líquido na luz por efeito osmótico?",
    "opcoes": [
-    "Polietilenoglicol ou manitol",
-    "Gadolínio",
-    "Sulfato de bário a 250%",
-    "Lipiodol"
+    "Polietilenoglicol",
+    "Água filtrada",
+    "Bário concentrado",
+    "Iodo não iônico",
+    "Leite integral"
    ],
    "correta": 0,
-   "explicacao": "PEG, manitol, sorbitol ou bário de baixa densidade.",
+   "explicacao": "**PEG, manitol e sorbitol** retêm água na luz por **osmose**, e o bário de baixa densidade contém sorbitol. Água pura é absorvida, e os contrastes densos escondem a mucosa. Diarreia leve é efeito esperado.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Tempo típico de ingestão do contraste oral na TCE:",
+   "enunciado": "O paciente tomou todo o contraste oral em 10 minutos e foi levado direto à TC. Qual falha é esperada nas imagens?",
    "opcoes": [
-    "45 a 60 minutos",
-    "5 minutos",
-    "3 horas",
-    "12 horas"
+    "Íleo mal distendido",
+    "Jejuno mal realçado",
+    "Cólon com ar em excesso",
+    "Fígado em fase tardia",
+    "Estômago já vazio"
    ],
    "correta": 0,
-   "explicacao": "Distende jejuno e íleo juntos.",
+   "explicacao": "A ingestão é fracionada em **45 a 60 minutos** para distender jejuno e **íleo** ao mesmo tempo. Se feita em 10 minutos, o líquido ainda está no estômago e no jejuno. O último copo é tomado já perto do exame.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Fase de aquisição característica da TCE:",
+   "enunciado": "Em enterografia por TC adquirida aos 70 segundos, o realce mural ficou menos evidente que o esperado. Qual tempo favoreceria a avaliação da mucosa?",
    "opcoes": [
-    "Entérica, cerca de 45–50 s",
-    "Arterial de 15 s",
-    "Tardia de 5 min",
-    "Sem contraste apenas"
+    "45 a 50 segundos",
+    "15 a 20 segundos",
+    "100 a 120 segundos",
+    "3 a 5 minutos",
+    "8 a 10 minutos"
    ],
    "correta": 0,
-   "explicacao": "Pico do realce mural do delgado.",
+   "explicacao": "O **pico de realce do delgado** ocorre na **fase entérica**, em cerca de **45 a 50 s**. Aos 70 s (portal), o fígado realça melhor e a parede já perde contraste, embora o exame ainda seja útil no Crohn.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Na TCE multifásica para sangramento, a fase sem contraste serve para:",
+   "enunciado": "TC multifásica por sangramento mostra foco denso no jejuno em todas as fases, igual ao da fase sem contraste. Como interpretar?",
    "opcoes": [
-    "Identificar material hiperdenso preexistente",
-    "Ver a mucosa",
-    "Reduzir dose",
-    "Medir a parede"
+    "Material denso já presente na luz",
+    "Extravasamento arterial ativo",
+    "Angiectasia de enchimento precoce",
+    "Tumor hipervascular do jejuno",
+    "Extravasamento venoso tardio"
    ],
    "correta": 0,
-   "explicacao": "Evita confundir com extravasamento.",
+   "explicacao": "A fase **sem contraste** identifica **material hiperdenso preexistente** (comprimido, contraste antigo, clipe). Se já estava lá e não muda, não é sangramento. O extravasamento surge após o contraste e cresce.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Sinal de sangramento ativo na TCE multifásica:",
+   "enunciado": "Na TC multifásica do delgado, um foco denso surge na fase arterial. O que esperar nas fases seguintes se houver sangramento ativo?",
    "opcoes": [
-    "Extravasamento que cresce e muda de forma entre as fases",
-    "Parede espessada simétrica",
-    "Gordura mesentérica aumentada",
-    "Alça colapsada"
+    "Aumentar e mudar de forma",
+    "Manter forma e densidade",
+    "Sumir com lavagem rápida",
+    "Migrar para a veia porta",
+    "Acompanhar o realce da aorta"
    ],
    "correta": 0,
-   "explicacao": "Extravasamento que aumenta nas fases tardias.",
+   "explicacao": "O **extravasamento** se acumula na luz, **cresce e muda de forma**. Lesão vascular segue a densidade dos vasos, e pólipo hipervascular mantém forma. Quando o foco só surge na fase tardia, o sangramento é lento.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Falso-positivo clássico da TCE:",
+   "enunciado": "Laudo prévio cita ileíte com parede espessa e hiper-realce, mas o segmento está vazio e a gordura vizinha é normal. Qual a crítica mais provável?",
    "opcoes": [
-    "Alça colapsada simulando espessamento e hiper-realce",
-    "Contraste neutro",
-    "Fase entérica",
-    "Reconstrução coronal"
+    "Alça colabada simula espessamento e realce",
+    "Alça distendida simula espessamento e realce",
+    "Gordura normal comprova que há inflamação",
+    "Fase entérica impede avaliar a parede",
+    "Contraste neutro produz realce falso"
    ],
    "correta": 0,
-   "explicacao": "Barlow 2015.",
+   "explicacao": "**Alça colabada** parece **espessa e mais realçada** (Barlow, 2015). Sem edema, sinal do pente ou gordura alterada, a leitura deve ser contida, comparando com outra fase, RM ou ultrassom.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Na imagem abaixo (TC e RM), o achado no íleo terminal é:",
+   "enunciado": "Observe a TC e a RM do íleo terminal. Se o mesmo aspecto surgisse há três dias, com febre e diarreia em jovem sem história prévia, qual diagnóstico alternativo considerar?",
    "opcoes": [
-    "Espessamento parietal com realce (ileíte de Crohn)",
-    "Divertículo de Meckel",
-    "Apendicite",
-    "Íleo biliar"
+    "Ileíte infecciosa aguda",
+    "Linfoma do íleo terminal",
+    "Tumor neuroendócrino",
+    "Isquemia crônica ileal",
+    "Enterite por radiação"
    ],
    "correta": 0,
-   "explicacao": "Ileíte terminal.",
+   "explicacao": "O exame mostra **espessamento com realce** do íleo terminal, por Crohn. Em quadro **agudo**, *Yersinia*, *Campylobacter* e *Salmonella* produzem ileíte parecida, com linfonodos, e o controle após tratamento distingue.",
    "ref": "Gore & Levine — Enterografia por TC",
    "img": {
     "src": "img/abd_crohn_ileite.jpg",
@@ -119,183 +128,198 @@
    }
   },
   {
-   "enunciado": "Padrão de hiper-realce típico do Crohn ativo:",
+   "enunciado": "Íleo com realce aumentado em trechos alternados e mais intenso na borda mesentérica. Por que essa assimetria aponta Crohn?",
    "opcoes": [
-    "Segmentar e assimétrico, mais na borda mesentérica",
-    "Difuso e simétrico em todo o delgado",
-    "Apenas na serosa",
-    "Ausente"
+    "A inflamação começa junto ao mesentério",
+    "A isquemia começa junto ao mesentério",
+    "A gravidade acumula líquido nessa borda",
+    "A borda oposta não tem vasos próprios",
+    "O linfoma preserva a borda mesentérica"
    ],
    "correta": 0,
-   "explicacao": "A borda mesentérica é mais acometida.",
+   "explicacao": "O realce **segmentar, assimétrico e de predomínio mesentérico** é o mais específico de **Crohn**. Isquemia, infecção e angioedema tendem a acometer **toda a circunferência**.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Estratificação mural na TCE (mucosa realçada e submucosa hipodensa) indica:",
+   "enunciado": "TC de Crohn mostra parede com três camadas: mucosa brilhante, faixa hipodensa de 15 UH e camada externa. Em outro paciente, a faixa mede -60 UH. Como distinguir?",
    "opcoes": [
-    "Inflamação ativa com edema",
-    "Fibrose pura",
-    "Lipoma",
-    "Artefato de movimento"
+    "Edema no primeiro, gordura no segundo",
+    "Gordura no primeiro, edema no segundo",
+    "Fibrose nos dois, em graus diferentes",
+    "Gás no primeiro, edema no segundo",
+    "Hemorragia no primeiro, pus no segundo"
    ],
    "correta": 0,
-   "explicacao": "Edema submucoso na fase ativa.",
+   "explicacao": "Faixa de densidade próxima à da **água** é **edema**, sinal de **atividade**. Densidade **negativa** é **gordura submucosa**, que indica inflamação crônica ou passada, e também ocorre em obesos.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "O sinal do pente corresponde a:",
+   "enunciado": "Qual achado mesentérico na enterografia por TC sugere que a alça doente está em atividade?",
    "opcoes": [
-    "Vasa recta ingurgitados",
-    "Fístulas múltiplas",
-    "Pólipos",
-    "Proliferação fibrogordurosa"
+    "Vasa recta dilatados junto à alça",
+    "Calcificação dos ramos ileais",
+    "Gordura mesentérica escassa",
+    "Linfonodos calcificados na raiz",
+    "Veia mesentérica de calibre fino"
    ],
    "correta": 0,
-   "explicacao": "Hiperemia mesentérica.",
+   "explicacao": "O **sinal do pente** (vasa recta **ingurgitados**) traduz hiperemia no segmento **ativo**. Linfonodos calcificados apontam doença granulomatosa antiga. A gordura costuma estar aumentada, não escassa.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Pseudossaculações na borda antimesentérica indicam:",
+   "enunciado": "Enterografia mostra íleo com borda mesentérica encurtada e bolsas na borda oposta, sem edema nem hiper-realce. Como descrever?",
    "opcoes": [
-    "Doença crônica com encurtamento fibrótico da borda mesentérica",
-    "Divertículos verdadeiros",
-    "Isquemia aguda",
-    "Linfoma"
+    "Sequela crônica de Crohn",
+    "Crohn em atividade intensa",
+    "Diverticulose do íleo distal",
+    "Divertículo de Meckel gigante",
+    "Linfoma com luz dilatada"
    ],
    "correta": 0,
-   "explicacao": "Sinal de cronicidade no Crohn.",
+   "explicacao": "As **pseudossaculações antimesentéricas** resultam da **fibrose** da borda mesentérica e indicam **cronicidade**. Sem edema ou hiper-realce, não há sinal de atividade. Divertículos adquiridos ficam na borda mesentérica.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Proliferação fibrogordurosa no Crohn:",
+   "enunciado": "Gordura mesentérica aumentada envolve o íleo doente e afasta as alças vizinhas. Como se chama e que lesão deve ser excluída no mesmo local?",
    "opcoes": [
-    "Gordura mesentérica aumentada afastando as alças",
-    "Gordura na luz",
-    "Lipoma submucoso",
-    "Ascite"
+    "Proliferação fibrogordurosa; abscesso",
+    "Paniculite mesentérica; volvo do íleo",
+    "Lipomatose pélvica; hidronefrose",
+    "Proliferação fibrogordurosa; lipossarcoma",
+    "Apendagite epiploica; trombose da veia"
    ],
    "correta": 0,
-   "explicacao": "Creeping fat.",
+   "explicacao": "O ***creeping fat*** é a **proliferação fibrogordurosa** ao longo da borda mesentérica no **Crohn**, que separa alças. **Abscesso e flegmão** também separam e mudam a conduta, daí a busca de coleção.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Achado penetrante do Crohn:",
+   "enunciado": "Pela terminologia padronizada do Crohn, qual achado muda a classificação da doença para penetrante?",
    "opcoes": [
     "Fístula enteroentérica",
+    "Estenose com dilatação",
+    "Sinal do pente",
     "Hiper-realce mucoso",
-    "Sinal do pente",
-    "Linfonodo reativo"
+    "Pseudossaculações"
    ],
    "correta": 0,
-   "explicacao": "Fístulas e tratos sinusais são penetrantes.",
+   "explicacao": "**Fístula, trato sinusal, massa inflamatória e abscesso** formam o grupo **penetrante**. Estenose com dilatação é **estenosante**; pente e hiper-realce são inflamatórios. Doença penetrante costuma vir junto de estenose.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Aspecto estrelado de alças convergentes na TCE sugere:",
+   "enunciado": "Três alças ileais convergem para um ponto central, com trajetos realçados, em forma de estrela. Qual a interpretação?",
    "opcoes": [
-    "Fístulas entre alças",
-    "Volvo",
-    "Carcinomatose",
-    "Hérnia interna"
+    "Fístulas complexas entre as alças",
+    "Volvo do intestino médio",
+    "Hérnia interna paraduodenal",
+    "Metástase mesentérica de TNE",
+    "Aderência simples pós-operatória"
    ],
    "correta": 0,
-   "explicacao": "Fístulas complexas no Crohn.",
+   "explicacao": "O aspecto **estrelado** com trajetos realçados indica **fístulas enteroentéricas complexas**. O TNE também atrai alças, mas com **massa** espiculada e calcificada. No volvo, os vasos rodam.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Achado que deve ser drenado antes de iniciar imunobiológico:",
+   "enunciado": "Paciente com Crohn grave vai iniciar anti-TNF, e a enterografia mostra coleção de 4 cm com parede realçada ao lado do íleo. Qual a ordem correta?",
    "opcoes": [
-    "Abscesso",
-    "Sinal do pente",
-    "Estratificação",
-    "Pseudossaculação"
+    "Drenar e tratar, depois imunossuprimir",
+    "Imunossuprimir, depois avaliar drenagem",
+    "Operar todos, sem tentativa de drenagem",
+    "Repetir a TC em três meses, sem tratar",
+    "Dobrar o corticoide, depois drenar"
    ],
    "correta": 0,
-   "explicacao": "Abscesso muda a conduta.",
+   "explicacao": "O **abscesso** deve ser **drenado e tratado com antibiótico antes** do imunobiológico, pelo risco de sepse. A drenagem percutânea pode adiar ou evitar a cirurgia. O achado precisa ser comunicado logo.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Pelo consenso da SAR de 2025, o limiar de dilatação a montante para definir estenose é:",
+   "enunciado": "Íleo estreitado com parede espessa e alça a montante de 2,7 cm. Como o consenso da SAR de 2025 muda a classificação em relação ao de 2018?",
    "opcoes": [
-    "2,5 cm",
-    "1,5 cm",
-    "3,5 cm",
-    "5 cm"
+    "Passa a ser estenose; o corte é 2,5 cm",
+    "Deixa de ser estenose; o corte é 3,5 cm",
+    "Continua não estenose; o corte é 3 cm",
+    "Passa a ser estenose; o corte é 2 cm",
+    "Fica indefinida; exige-se endoscopia"
    ],
    "correta": 0,
-   "explicacao": "Dane et al. 2025: 2,5 cm (antes 3 cm).",
+   "explicacao": "O consenso de 2025 (Dane) reduziu o corte de **3,0 para 2,5 cm**. Com 2,7 cm, o segmento é **estenose** pelo critério novo e não o era pelo de 2018.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "O consenso da SAR de 2025 também aceita como estenose:",
+   "enunciado": "Colonoscópio não ultrapassa íleo terminal estreito e espesso, mas a TC não mostra dilatação a montante. Pelo consenso da SAR de 2025, como classificar?",
    "opcoes": [
-    "Falha de passagem do endoscópio, mesmo sem dilatação",
-    "Qualquer espessamento",
-    "Alça colapsada",
-    "Hiper-realce isolado"
+    "Estenose, pela falha de passagem",
+    "Inflamação, pela falta de dilatação",
+    "Doença penetrante, pela rigidez",
+    "Espasmo, pela falta de dilatação",
+    "Indeterminado, até a cirurgia"
    ],
    "correta": 0,
-   "explicacao": "Dane et al. 2025.",
+   "explicacao": "A **falha de passagem do endoscópio** passou a contar como **estenose, mesmo sem dilatação** (Dane, 2025). Falta de dilatação ocorre quando o paciente reduz a ingestão ou há fístula que descomprime.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Antes de 2025, o limiar clássico de dilatação a montante para estenose era:",
+   "enunciado": "Laudo de 2019 descreve estreitamento ileal com dilatação de 2,8 cm como \"sem critério de estenose\". Isso estava correto para a época?",
    "opcoes": [
-    "3 cm",
-    "1 cm",
-    "2 cm",
-    "6 cm"
+    "Sim, o limiar então era 3 cm",
+    "Sim, o limiar então era 4 cm",
+    "Não, o limiar já era 2,5 cm",
+    "Não, o limiar então era 2 cm",
+    "Não, não havia limiar definido"
    ],
    "correta": 0,
-   "explicacao": "Bruining 2018 usava 3 cm.",
+   "explicacao": "Pelo consenso de **2018** (Bruining), o limiar era **3 cm**. O mesmo achado seria estenose pelo critério de 2025. Ao comparar exames, convém registrar o valor em centímetros.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Estenose com realce intenso e estratificação tende a:",
+   "enunciado": "Duas estenoses ileais: a primeira tem edema em camadas e realce intenso, a segunda, parede homogênea sem edema. Qual responde melhor ao anti-inflamatório?",
    "opcoes": [
-    "Responder ao tratamento anti-inflamatório",
-    "Exigir cirurgia sempre",
-    "Ser maligna",
-    "Ser artefato"
+    "A primeira, com inflamação predominante",
+    "A segunda, com fibrose predominante",
+    "As duas, em proporção semelhante",
+    "Nenhuma, pois estenose é sempre cirúrgica",
+    "A segunda, por ter menos espessamento"
    ],
    "correta": 0,
-   "explicacao": "Componente inflamatório predominante.",
+   "explicacao": "**Edema, estratificação e hiper-realce** indicam componente **inflamatório**, com mais chance de resposta. Fibrose predominante tende a **dilatação ou cirurgia**. Na prática, os dois componentes coexistem.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Segundo o consenso global de 2024, antes de decidir o tratamento da estenose no Crohn é necessário:",
+   "enunciado": "Gastroenterologista quer dilatar por endoscopia uma estenose de Crohn vista só na ileoscopia. O que o consenso global de 2024 (Bettenworth) exige antes?",
    "opcoes": [
-    "Imagem seccional",
-    "Trânsito baritado",
-    "Cintilografia",
-    "Angiografia"
+    "TC, RM ou ultrassom do segmento",
+    "Cápsula para medir a estenose",
+    "PET-CT para excluir carcinoma",
+    "Repetição da ileoscopia em 30 dias",
+    "Trânsito com bário por 24 horas"
    ],
    "correta": 0,
-   "explicacao": "Bettenworth et al. 2024.",
+   "explicacao": "A **imagem seccional** é necessária para o diagnóstico e **antes de decidir o tratamento**: mede extensão, dilatação e inflamação, e exclui fístula e abscesso, que contraindicam a dilatação.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Na metanálise de 2025, a cicatrização transmural na enterografia associou-se a:",
+   "enunciado": "Após um ano de tratamento, a enterografia mostra parede normal, sem edema nem hiper-realce. O que a metanálise de Montevechi-Luz (2025) associa a esse resultado?",
    "opcoes": [
-    "Menos cirurgia e internação",
-    "Mais cirurgia",
-    "Nenhuma diferença",
-    "Maior risco de câncer"
+    "Menos cirurgia e menos internação",
+    "Mais cirurgia por estenose tardia",
+    "Igual risco de quem segue inflamado",
+    "Menos câncer de cólon em um ano",
+    "Mais fístulas após suspender fármaco"
    ],
    "correta": 0,
-   "explicacao": "Montevechi-Luz et al. 2025.",
+   "explicacao": "A **cicatrização transmural** se associou a **menos cirurgia e internação** (11 estudos, mais de 1.500 pacientes). Estenose e inflamação persistente marcaram maior risco.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Na imagem abaixo (TC), a transição abrupta para espessamento parietal longo e homogêneo sugere:",
+   "enunciado": "Observe a TC com transição abrupta para segmento longo de parede espessa e homogênea. Qual dado clínico-laboratorial combina melhor com o diagnóstico sugerido?",
    "opcoes": [
-    "Linfoma do delgado",
-    "Crohn",
-    "Adenocarcinoma anular",
-    "Hemorragia intramural"
+    "Desidrogenase láctica elevada",
+    "Calprotectina com anti-Saccharomyces",
+    "Serotonina urinária elevada",
+    "Eosinófilos no líquido ascítico",
+    "Lactato alto com fibrilação atrial"
    ],
    "correta": 0,
-   "explicacao": "Linfoma não Hodgkin do delgado.",
+   "explicacao": "Espessamento **longo, homogêneo**, de limites abruptos sugere **linfoma**, em que a **LDH** pode subir. Anti-Saccharomyces lembra Crohn, serotonina, TNE, eosinófilos, enterite eosinofílica, e fibrilação, isquemia.",
    "ref": "Gore & Levine — Enterografia por TC",
    "img": {
     "src": "img/abd_linfoma_delgado.jpg",
@@ -306,39 +330,42 @@
    }
   },
   {
-   "enunciado": "Dilatação aneurismática da luz com espessamento parietal homogêneo é típica de:",
+   "enunciado": "Segmento ileal tem parede de 25 mm e luz de 5 cm, sem obstrução. Qual outra neoplasia pode criar cavidade parecida e deve ser separada do linfoma?",
    "opcoes": [
-    "Linfoma",
-    "Adenocarcinoma",
-    "Lipoma",
-    "Crohn"
+    "GIST escavado",
+    "Adenocarcinoma anular",
+    "TNE com desmoplasia",
+    "Lipoma pediculado",
+    "Hemangioma cavernoso"
    ],
    "correta": 0,
-   "explicacao": "Linfoma do delgado.",
+   "explicacao": "A **dilatação aneurismática** é típica de **linfoma**, mas **GIST escavado** e melanoma também formam cavidade que se comunica com a luz. No GIST, a massa é excêntrica e exofítica; no linfoma, circunferencial, com linfonodos.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Estenose anular curta com bordas abruptas no jejuno proximal sugere:",
+   "enunciado": "Jejuno proximal com estreitamento de 3 cm, bordas em ombro e dilatação a montante. Qual tumor e como difere do linfoma na TC?",
    "opcoes": [
-    "Adenocarcinoma",
-    "Linfoma",
-    "GIST",
-    "Tumor carcinoide"
+    "Adenocarcinoma; curto e obstrutivo",
+    "Adenocarcinoma; longo e sem obstrução",
+    "GIST; curto e obstrutivo na mucosa",
+    "TNE; longo e com luz aneurismática",
+    "Lipoma; curto e com densidade alta"
    ],
    "correta": 0,
-   "explicacao": "Lesão em anel de guardanapo.",
+   "explicacao": "O **adenocarcinoma** forma **anel de guardanapo**: curto, com bordas abruptas e **obstrução**. O **linfoma** é longo, com parede muito grossa e luz preservada ou ampla.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Na imagem abaixo (TC), a massa mesentérica com reação desmoplásica espiculada associada a lesão ileal sugere:",
+   "enunciado": "Observe a TC com massa mesentérica espiculada e lesão ileal. Que sintoma sugere que já existem metástases hepáticas funcionantes?",
    "opcoes": [
-    "Tumor neuroendócrino do íleo",
-    "Linfoma",
-    "Mesenterite esclerosante isolada",
-    "GIST"
+    "Rubor facial com diarreia",
+    "Hipoglicemia de jejum",
+    "Úlceras jejunais múltiplas",
+    "Crises de hipertensão",
+    "Eritema necrolítico"
    ],
    "correta": 0,
-   "explicacao": "Metástase mesentérica de TNE.",
+   "explicacao": "O **TNE ileal** com metástase mesentérica **desmoplásica** só costuma dar **síndrome carcinoide** quando há metástases hepáticas, pois o fígado inativa a serotonina portal. Hipoglicemia é de insulinoma, e úlceras, de gastrinoma.",
    "ref": "Gore & Levine — Enterografia por TC",
    "img": {
     "src": "img/abd_net_ileo_mesenterio.jpg",
@@ -349,39 +376,42 @@
    }
   },
   {
-   "enunciado": "Massa exofítica hipervascular do delgado, com necrose quando grande:",
+   "enunciado": "TC em paciente com melena mostra massa jejunal de 6 cm, exofítica, com realce intenso e centro sem realce. Qual o diagnóstico e a origem celular?",
    "opcoes": [
-    "GIST",
-    "Adenocarcinoma",
-    "Linfoma",
-    "Lipoma"
+    "GIST; células intersticiais de Cajal",
+    "GIST; células enterocromafins",
+    "TNE; células intersticiais de Cajal",
+    "Linfoma; linfócitos das placas de Peyer",
+    "Leiomioma; células da mucosa jejunal"
    ],
    "correta": 0,
-   "explicacao": "GIST.",
+   "explicacao": "**GIST**: massa **exofítica hipervascular** com **necrose** quando grande, a partir das **células de Cajal**. TNE costuma ser pequeno na alça, com massa mesentérica, e linfoma é pouco vascular.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Inversão do padrão jejunoileal das pregas na TC sugere:",
+   "enunciado": "TC em mulher com diarreia crônica mostra jejuno liso com líquido e íleo com muitas pregas. Que outro achado abdominal reforça a hipótese?",
    "opcoes": [
-    "Doença celíaca",
-    "Crohn",
-    "Isquemia",
-    "Linfangiectasia"
+    "Baço pequeno",
+    "Baço muito aumentado",
+    "Rins com cistos múltiplos",
+    "Fígado com contorno nodular",
+    "Pâncreas com calcificações"
    ],
    "correta": 0,
-   "explicacao": "Jejuno com poucas pregas e íleo com mais pregas.",
+   "explicacao": "A **inversão jejunoileal** sugere **celíaca**, que pode ter **hipoesplenismo**, linfonodos mesentéricos (às vezes cavitados) e intussuscepções transitórias. Calcificação pancreática levaria à insuficiência exócrina.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Na imagem abaixo, o espessamento longo do jejuno em paciente com excesso de anticoagulante corresponde a:",
+   "enunciado": "Observe a TC com espessamento longo do jejuno em paciente com excesso de anticoagulante. Que achado da fase sem contraste confirma a natureza do espessamento?",
    "opcoes": [
-    "Hemorragia intramural",
-    "Crohn",
-    "Linfoma",
-    "Adenocarcinoma"
+    "Parede com densidade elevada",
+    "Parede com densidade de gordura",
+    "Parede com bolhas de gás finas",
+    "Parede com calcificação linear",
+    "Parede com densidade de água"
    ],
    "correta": 0,
-   "explicacao": "Hemorragia intramural por cumarínico.",
+   "explicacao": "A **hemorragia intramural** é **hiperdensa sem contraste** nos primeiros dias, em segmento longo e circunferencial. A conduta é reverter a anticoagulação, e a resolução ocorre em semanas. Gás indicaria necrose.",
    "ref": "Gore & Levine — Enterografia por TC",
    "img": {
     "src": "img/tc_hemorragia_intramural_anticoagulante.jpg",
@@ -392,27 +422,29 @@
    }
   },
   {
-   "enunciado": "Espessamento parietal simétrico e homogêneo, sem hiper-realce mucoso segmentar, favorece:",
+   "enunciado": "TC mostra espessamento circunferencial, homogêneo e longo do delgado, sem predomínio mesentérico. Por que Crohn perde força?",
    "opcoes": [
-    "Causas não Crohn (isquemia, hemorragia, edema)",
-    "Crohn ativo",
-    "Doença penetrante",
-    "Estenose fibrótica"
+    "Crohn costuma ser segmentar e assimétrico",
+    "Crohn costuma poupar o íleo terminal",
+    "Crohn nunca espessa toda a parede",
+    "Crohn só afeta a mucosa superficial",
+    "Crohn não provoca realce da parede"
    ],
    "correta": 0,
-   "explicacao": "Crohn costuma ser segmentar e assimétrico.",
+   "explicacao": "**Simetria e homogeneidade** favorecem **isquemia, hemorragia, edema** e angioedema. **Crohn** é **segmentar, assimétrico**, com predomínio mesentérico e hiper-realce mucoso.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Na imagem abaixo (TC), os espessamentos parietais múltiplos com infiltração reticular do mesentério correspondem a:",
+   "enunciado": "Observe a TC com espessamentos múltiplos do delgado e infiltração reticular do mesentério. Qual tríade laboratorial acompanha essa doença?",
    "opcoes": [
-    "Linfangiectasia intestinal primária",
-    "Crohn",
-    "Carcinomatose",
-    "Isquemia"
+    "Albumina baixa, linfopenia e IgG baixa",
+    "Albumina alta, linfocitose e IgG alta",
+    "Eosinofilia, IgE alta e albumina normal",
+    "Cálcio alto, fósforo baixo e PTH alto",
+    "Plaquetas baixas, bilirrubina e LDH altas"
    ],
    "correta": 0,
-   "explicacao": "Linfangiectasia intestinal.",
+   "explicacao": "Na **linfangiectasia intestinal**, linfáticos dilatados perdem linfa na luz: **hipoalbuminemia, linfopenia e hipogamaglobulinemia**, com edema e ascite. A primária aparece em jovens; a secundária, por obstrução linfática ou pressão venosa alta.",
    "ref": "Gore & Levine — Enterografia por TC",
    "img": {
     "src": "img/tc_linfangiectasia_intestinal.jpg",
@@ -423,99 +455,107 @@
    }
   },
   {
-   "enunciado": "Por que preferir RM ou ultrassom no seguimento de jovens com Crohn?",
+   "enunciado": "Paciente de 20 anos com Crohn já fez sete TCs em três anos. Qual orientação para os próximos controles eletivos?",
    "opcoes": [
-    "Evitar radiação cumulativa",
-    "Maior resolução que a TC",
-    "Menor custo da RM",
-    "A TCE não mostra fístulas"
+    "Passar para RM ou ultrassom",
+    "Manter TC em dose habitual",
+    "Passar para trânsito mensal",
+    "Suspender toda a imagem",
+    "Manter TC em três fases"
    ],
    "correta": 0,
-   "explicacao": "Dose cumulativa (Jaffe 2007).",
+   "explicacao": "A **dose cumulativa** é maior preocupação em **jovens** com doença crônica. **RM e ultrassom** cobrem o seguimento eletivo, e a **TC** fica para a urgência.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Recurso que reduz dose mantendo qualidade de imagem na TC:",
+   "enunciado": "Serviço quer baixar a dose da enterografia por TC sem aumentar o ruído. Qual recurso é descrito por Koetzier et al. (2023)?",
    "opcoes": [
     "Reconstrução por aprendizado profundo",
-    "Aumentar kV fixo",
-    "Retirar modulação de corrente",
-    "Cortes mais grossos sem reconstrução"
+    "Aumento do pitch com filtro de osso",
+    "Aquisição em quatro fases sem contraste",
+    "Retroprojeção filtrada com cortes finos",
+    "Aumento de kV para todos os pacientes"
    ],
    "correta": 0,
-   "explicacao": "Koetzier 2023.",
+   "explicacao": "A **reconstrução por aprendizado profundo** gera imagens de boa qualidade com **dose menor** e é mais rápida que a iterativa baseada em modelo. O desempenho depende dos **dados de treinamento**.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Plano de reconstrução que melhor acompanha as alças e o mesentério:",
+   "enunciado": "Fístula entre íleo e sigmoide não fica clara nos cortes axiais. Qual reconstrução costuma ajudar mais a seguir alças e mesentério?",
    "opcoes": [
-    "Coronal",
-    "Axial apenas",
-    "Oblíquo cardíaco",
-    "Sagital curvo do cólon"
+    "Coronal fina",
+    "Axial de 10 mm",
+    "MIP da aorta",
+    "Curva do ureter",
+    "3D da pele"
    ],
    "correta": 0,
-   "explicacao": "Coronal fino.",
+   "explicacao": "O plano **coronal** acompanha o trajeto do **delgado e do mesentério**, e mostra íleo terminal, pente e fístulas em poucas imagens. O sagital completa em fístulas pélvicas. MIP serve a vasos.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Na TCE, o jejuno normal comparado ao íleo:",
+   "enunciado": "Enterografia por TC normal: por que o jejuno pode parecer doente ao lado do íleo?",
    "opcoes": [
     "Realça mais e tem mais pregas",
-    "Realça menos",
-    "Não tem pregas",
-    "É sempre espessado"
+    "Realça menos e tem menos pregas",
+    "Tem parede com gordura habitual",
+    "Tem calibre menor que o do íleo",
+    "Tem gás na parede de rotina"
    ],
    "correta": 0,
-   "explicacao": "Não confundir com inflamação.",
+   "explicacao": "O **jejuno** normal **realça mais** e tem **mais pregas** que o íleo, e mal distendido simula jejunite. Comparar com outras alças jejunais, e não com o íleo, evita o erro.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Intussuscepção curta e transitória, sem cabeça de invaginação, na TCE de adulto:",
+   "enunciado": "TC por cólica renal mostra invaginação jejunal de 2,5 cm, sem dilatação e sem lesão guia. O que fazer?",
    "opcoes": [
-    "Geralmente fisiológica",
-    "Sempre tumoral",
-    "Indica cirurgia urgente",
-    "Indica Crohn"
+    "Descrever como transitória, sem tratar",
+    "Indicar cirurgia em caráter de urgência",
+    "Indicar cápsula e enteroscopia em seguida",
+    "Indicar enema com ar para reduzir a alça",
+    "Repetir a TC com contraste a cada mês"
    ],
    "correta": 0,
-   "explicacao": "Intussuscepções transitórias são comuns.",
+   "explicacao": "**Intussuscepção curta** (menos de cerca de 3,5 cm), jejunal, **sem massa nem obstrução**, é em geral **fisiológica**. Segmento longo, lesão guia ou dilatação a montante mudam a conduta.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Item essencial no laudo de estenose do Crohn:",
+   "enunciado": "Residente descreve estenose ileal de Crohn, com extensão e espessura. Qual medida falta para aplicar o consenso da SAR (2025)?",
    "opcoes": [
-    "Diâmetro da dilatação a montante",
-    "Volume do baço",
-    "Densidade óssea",
-    "Calibre da aorta"
+    "Diâmetro da alça a montante",
+    "Diâmetro da artéria ileocólica",
+    "Distância até o ligamento de Treitz",
+    "Volume da gordura mesentérica",
+    "Densidade do conteúdo da alça"
    ],
    "correta": 0,
-   "explicacao": "Define estenose pelo consenso.",
+   "explicacao": "A **dilatação a montante** (corte de **2,5 cm**) define estenose junto da falha de passagem do endoscópio. Extensão, espessura, número de estenoses, inflamação e fístulas completam o laudo.",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Achado extraintestinal relevante no laudo de Crohn:",
+   "enunciado": "Paciente com Crohn e lombalgia matinal faz enterografia por TC. Qual estrutura fora do intestino deve ser examinada com janela própria?",
    "opcoes": [
-    "Sacroileíte ou colangite esclerosante",
-    "Bócio",
-    "Cardiomegalia",
-    "Osteoma"
+    "Articulações sacroilíacas",
+    "Articulações do quadril",
+    "Corpos vertebrais torácicos",
+    "Costelas inferiores",
+    "Sínfise púbica"
    ],
    "correta": 0,
-   "explicacao": "Manifestações extraintestinais.",
+   "explicacao": "A **sacroileíte** é manifestação extraintestinal frequente e visível na **janela óssea**. Ver também vias biliares (**colangite esclerosante**), rins (cálculos de oxalato) e veias mesentéricas (trombose).",
    "ref": "Gore & Levine — Enterografia por TC"
   },
   {
-   "enunciado": "Na comparação de Lee et al. (2009), a sensibilidade da TCE para complicações extraentéricas foi:",
+   "enunciado": "Paciente com Crohn e febre: escolhe-se TC por ser urgência. O que Lee et al. (2009) permitem dizer à equipe sobre fístulas e abscessos?",
    "opcoes": [
-    "100%",
-    "32%",
-    "50%",
-    "Não avaliada"
+    "TC e RM tiveram sensibilidade de 100%",
+    "TC teve 100% e RM teve 37% nesse ponto",
+    "TC teve 37% e RM teve 100% nesse ponto",
+    "Trânsito e TC tiveram valores semelhantes",
+    "TC só foi sensível com contraste positivo"
    ],
    "correta": 0,
-   "explicacao": "Trânsito 32–37%; TC e RM 100%.",
+   "explicacao": "**TC e RM** tiveram **100%** para complicações extraentéricas, contra **32 a 37%** do trânsito. Na urgência, a TC ganha por rapidez e acesso, sem perda de sensibilidade.",
    "ref": "Gore & Levine — Enterografia por TC"
   }
  ],

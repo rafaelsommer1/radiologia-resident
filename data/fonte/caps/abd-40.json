@@ -4,111 +4,120 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Enterografia por RM.\n- Rimola J, Rodriguez S, García-Bosch O, et al. Magnetic resonance for assessment of disease activity and severity in ileocolonic Crohn's disease. Gut. 2009;58(8):1113-1120. doi:10.1136/gut.2008.167957\n- Ordás I, Rimola J, Alfaro I, et al. Development and validation of a simplified magnetic resonance index of activity for Crohn's disease. Gastroenterology. 2019;157(2):432-439.e1. doi:10.1053/j.gastro.2019.03.051\n- Na JE, Kim HS, Hong SN, et al. Comparison of an endoscopic scoring system and the simplified magnetic resonance index of activity in patients with small bowel Crohn's disease. Gut Liver. 2024;18(1):97-105. doi:10.5009/gnl220422\n- Lee WE, Weng MT, Wei SC, Shih IL. Comparison of the magnetic resonance scoring systems for Crohn's disease activity: MaRIA, simplified MaRIA, and Nancy scores. Abdom Radiol (NY). 2023;48(7):2228-2236. doi:10.1007/s00261-023-03926-w\n- Kucharzik T, Taylor S, Allocca M, et al. ECCO-ESGAR-ESP-IBUS Guideline on Diagnostics and Monitoring of Patients with Inflammatory Bowel Disease: Part 1. J Crohns Colitis. 2025;19(7). doi:10.1093/ecco-jcc/jjaf106\n- Dane B, Dillman JR, Fidler J, et al. SAR consensus recommendations for defining small bowel Crohn disease strictures at CT and MR enterography. Radiology. 2025;316(1):e243123. doi:10.1148/radiol.243123\n- Hoodeshenas S, Dillman JR, Taylor SA, et al. Crohn disease strictures: multimodality imaging to identify imaging biomarkers. Radiographics. 2025;45(11):e240226. doi:10.1148/rg.240226\n- Montevechi-Luz F, Pansani AHC, Mello JDC, et al. Prognostic value of enterography findings in Crohn's disease: a systematic review and meta-analysis. J Imaging. 2025;11(11):392. doi:10.3390/jimaging11110392\n- Maaser C, Sturm A, Vavricka SR, et al. ECCO-ESGAR guideline for diagnostic assessment in IBD part 1. J Crohns Colitis. 2019;13(2):144-164. doi:10.1093/ecco-jcc/jjy113\n- Bruining DH, Zimmermann EM, Loftus EV, et al. Consensus recommendations for evaluation, interpretation, and utilization of CT and MR enterography in patients with small bowel Crohn's disease. Radiology. 2018;286(3):776-799. doi:10.1148/radiol.2018171737\n- Lee SS, Kim AY, Yang SK, et al. Crohn disease of the small bowel: comparison of CT enterography, MR enterography, and small-bowel follow-through as diagnostic techniques. Radiology. 2009;251(3):751-761. doi:10.1148/radiol.2513081184\n- Lepus CA, Moote DJ, Bao S, et al. Simplified magnetic resonance index of activity is useful for terminal ileal but not colonic disease in pediatric Crohn disease. J Pediatr Gastroenterol Nutr. 2022;74(5):610-616. doi:10.1097/MPG.0000000000003412\n",
  "questoes": [
   {
-   "enunciado": "Principal vantagem da enterografia por RM no Crohn:",
+   "enunciado": "Jovem de 17 anos com Crohn terá exames repetidos por toda a vida. Qual característica da enterografia por RM pesa mais na escolha?",
    "opcoes": [
     "Ausência de radiação ionizante",
-    "Menor tempo de exame",
-    "Menor custo",
-    "Maior resolução espacial que a TC"
+    "Menor custo para o serviço",
+    "Menor tempo de aquisição",
+    "Maior resolução espacial",
+    "Dispensa do contraste oral"
    ],
    "correta": 0,
-   "explicacao": "Pacientes jovens com exames repetidos.",
+   "explicacao": "O Crohn costuma começar entre 15 e 35 anos, e a **ausência de radiação** evita dose cumulativa. A RM ainda mostra edema, difusão e motilidade. Custo, tempo e resolução espacial favorecem a TC.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Exames de primeira linha para o delgado no Crohn pela ECCO-ESGAR:",
+   "enunciado": "Hospital tem RM, TC e ultrassom com equipe treinada. Para mapear o delgado em Crohn recém-diagnosticado, sem urgência, o que a ECCO-ESGAR (2019) prioriza?",
    "opcoes": [
-    "ERM ou ultrassom intestinal",
-    "TC multifásica",
-    "Trânsito baritado",
-    "Cintilografia"
+    "RM ou ultrassom intestinal",
+    "TC com contraste positivo",
+    "Trânsito com compressão",
+    "Cápsula sem imagem prévia",
+    "PET-CT com contraste neutro"
    ],
    "correta": 0,
-   "explicacao": "Maaser 2019.",
+   "explicacao": "**RM ou ultrassom intestinal** são a primeira linha (Maaser), por não irradiar. A **TC** entra na urgência ou quando a RM não é possível, e a cápsula exige excluir estenose.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Contraste oral bifásico na ERM significa:",
+   "enunciado": "Na enterografia por RM com manitol, a luz aparece escura em T1 e brilhante em T2. Que vantagem traz a luz escura no T1 pós-contraste?",
    "opcoes": [
-    "Escuro em T1 e brilhante em T2",
-    "Brilhante em T1 e escuro em T2",
-    "Escuro em todas",
-    "Brilhante em todas"
+    "A mucosa que realça se destaca",
+    "O edema da parede se destaca",
+    "A gordura da submucosa some",
+    "O gás da luz deixa de existir",
+    "O peristaltismo é reduzido"
    ],
    "correta": 0,
-   "explicacao": "PEG, manitol, sorbitol.",
+   "explicacao": "O contraste **bifásico** é **escuro em T1**, o que destaca o **realce** da parede, e **claro em T2**, o que delineia pregas e úlceras. O edema é visto em T2 com supressão de gordura.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Função do espasmolítico na ERM:",
+   "enunciado": "As imagens T1 pós-contraste da enterografia por RM saíram borradas nas alças, com respiração suspensa correta. Qual medida evitaria o problema?",
    "opcoes": [
-    "Reduzir o peristaltismo e os artefatos de movimento",
-    "Aumentar o realce",
-    "Distender o cólon",
-    "Reduzir a dose de gadolínio"
+    "Dar espasmolítico antes do T1",
+    "Dar mais contraste oral antes",
+    "Aumentar a dose de gadolínio",
+    "Usar cortes mais espessos",
+    "Trocar para decúbito lateral"
    ],
    "correta": 0,
-   "explicacao": "Escopolamina ou glucagon.",
+   "explicacao": "**Escopolamina ou glucagon** reduzem o **peristaltismo**, causa do borramento. O cine deve ser feito **antes** do espasmolítico. Contraindicações incluem glaucoma de ângulo fechado (escopolamina) e feocromocitoma (glucagon).",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Sequência que melhor mostra o edema mural:",
+   "enunciado": "Qual sequência separa melhor o edema da gordura submucosa, ambos claros em T2 sem supressão?",
    "opcoes": [
     "T2 com supressão de gordura",
-    "T1 sem contraste",
-    "SSFP sem supressão",
-    "Cine"
+    "T2 sem supressão de gordura",
+    "T1 em fase sem contraste",
+    "Cine em SSFP balanceado",
+    "T1 com gadolínio tardio"
    ],
    "correta": 0,
-   "explicacao": "Hipersinal da parede = edema/atividade.",
+   "explicacao": "Com **supressão de gordura**, o **edema continua claro** (atividade) e a **gordura escurece** (cronicidade). Sem supressão, os dois são claros e podem ser confundidos.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Sequência que avalia peristaltismo:",
+   "enunciado": "Segmento ileal parece rígido. Qual sequência confirma motilidade reduzida e o que essa alteração sugere no Crohn?",
    "opcoes": [
+    "Cine-RM; doença ativa ou fibrose",
+    "Cine-RM; alça normal em repouso",
+    "Difusão; doença ativa ou fibrose",
+    "T2 fast; alça normal em repouso",
+    "T1 tardio; motilidade aumentada"
+   ],
+   "correta": 0,
+   "explicacao": "O **cine-RM** registra o peristaltismo. **Segmento hipomóvel** sugere **inflamação ou fibrose**, e a melhora da motilidade acompanha a resposta. Alça normal contrai e relaxa durante a série.",
+   "ref": "Gore & Levine — Enterografia por RM"
+  },
+  {
+   "enunciado": "No SSFP balanceado, uma linha preta contorna a parede do íleo na interface com a gordura, e a alça parece espessa. Como proceder?",
+   "opcoes": [
+    "Conferir em outra sequência",
+    "Laudar como inflamação ativa",
+    "Laudar como pneumatose da parede",
+    "Laudar como hemossiderina crônica",
+    "Repetir com gadolínio em dose dupla"
+   ],
+   "correta": 0,
+   "explicacao": "É **artefato de desvio químico** (linha preta), que pode **simular espessamento**. A medida deve ser feita em **T2 rápido** ou T1 pós-contraste. O SSFP serve para visão geral, mesentério e motilidade.",
+   "ref": "Gore & Levine — Enterografia por RM"
+  },
+  {
+   "enunciado": "Gestante com Crohn e febre fará enterografia por RM sem gadolínio. Qual sequência compensa parte da falta do contraste venoso?",
+   "opcoes": [
+    "Difusão",
+    "T1 em fase",
     "Cine-RM",
-    "DWI",
-    "T1 3D pós-contraste",
-    "T2 com supressão"
+    "Localizador",
+    "SSFP coronal"
    ],
    "correta": 0,
-   "explicacao": "Segmentos rígidos sugerem doença.",
+   "explicacao": "A **difusão** destaca **inflamação e abscessos** sem gadolínio, útil na **gestação** e na **insuficiência renal**. Alça colabada e linfonodos normais também restringem, por isso correlacionar com T2.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Artefato típico do SSFP balanceado na interface parede-gordura:",
+   "enunciado": "Observe a RM em T2 com supressão de gordura: segmento ileal espessado e estreito, com alças distendidas antes dele. O sinal alto da parede nessa sequência informa o quê sobre a estenose?",
    "opcoes": [
-    "Deslocamento químico",
-    "Suscetibilidade magnética",
-    "Aliasing",
-    "Zíper"
+    "Que há componente inflamatório",
+    "Que há apenas fibrose madura",
+    "Que há gordura na submucosa",
+    "Que há hemorragia na parede",
+    "Que há calcificação na parede"
    ],
    "correta": 0,
-   "explicacao": "Pode simular espessamento.",
-   "ref": "Gore & Levine — Enterografia por RM"
-  },
-  {
-   "enunciado": "Utilidade da difusão na ERM:",
-   "opcoes": [
-    "Detectar inflamação e abscessos, sobretudo sem gadolínio",
-    "Medir peristaltismo",
-    "Substituir o contraste oral",
-    "Avaliar o pâncreas"
-   ],
-   "correta": 0,
-   "explicacao": "Gestação, insuficiência renal.",
-   "ref": "Gore & Levine — Enterografia por RM"
-  },
-  {
-   "enunciado": "Na imagem abaixo (ERM, T2 com supressão de gordura), o segmento ileal espessado e estreitado com alças a montante distendidas sugere:",
-   "opcoes": [
-    "Crohn com estenose",
-    "Divertículo de Meckel",
-    "Íleo paralítico",
-    "Linfoma difuso"
-   ],
-   "correta": 0,
-   "explicacao": "Estenose ileal.",
+   "explicacao": "**Hipersinal em T2 com supressão** é **edema**, sinal de inflamação que pode responder a fármacos. Fibrose pura tem sinal baixo, e a gordura seria suprimida. A dilatação a montante indica estenose com repercussão.",
    "ref": "Gore & Levine — Enterografia por RM",
    "img": {
     "src": "img/abd_crohn_t2.jpg",
@@ -139,123 +148,133 @@
    }
   },
   {
-   "enunciado": "Espessura parietal considerada anormal na ERM:",
+   "enunciado": "Parede ileal mede 4 mm em alça bem distendida, sem edema. No MaRIA simplificado, essa medida conta?",
    "opcoes": [
-    "Acima de 3 mm",
-    "Acima de 1 mm",
-    "Acima de 10 mm",
-    "Acima de 15 mm"
+    "Sim, pois passa de 3 mm",
+    "Não, pois o corte é 5 mm",
+    "Não, pois o corte é 7 mm",
+    "Sim, pois passa de 1 mm",
+    "Não, pois exige edema"
    ],
    "correta": 0,
-   "explicacao": "Corte de 3 mm (também no MaRIAs).",
+   "explicacao": "**Acima de 3 mm** a parede é **espessada** e vale **1 ponto** no **MaRIAs**, de forma independente do edema. Medir em alça colabada geraria falso ponto.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Fórmula do MaRIA inclui:",
+   "enunciado": "Qual dado do MaRIA original exige medir sinal antes e depois do gadolínio e foi retirado da versão simplificada?",
    "opcoes": [
-    "Espessura, realce relativo, edema e úlceras",
-    "Apenas difusão",
-    "Apenas linfonodos",
-    "Calibre da aorta"
+    "Realce relativo",
+    "Espessura da parede",
+    "Edema mural",
+    "Úlceras",
+    "Dilatação a montante"
    ],
    "correta": 0,
-   "explicacao": "1,5×esp + 0,02×RCE + 5×edema + 10×úlcera.",
+   "explicacao": "O **MaRIA** soma 1,5 × espessura + 0,02 × **realce relativo** + 5 × edema + 10 × úlceras. O realce relativo pede medidas de sinal, trabalhosas. Dilatação a montante não faz parte do escore.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "MaRIA que indica doença ativa:",
+   "enunciado": "Segmento ileal com 4 mm de espessura, realce relativo de 100, sem edema ou úlceras. Pelo MaRIA (1,5 × espessura + 0,02 × realce + 5 × edema + 10 × úlcera), há atividade?",
    "opcoes": [
-    "≥ 7",
-    "≥ 2",
-    "≥ 20",
-    "≥ 50"
+    "Sim; 8 pontos, acima de 7",
+    "Sim; 13 pontos, acima de 11",
+    "Não; 6 pontos, abaixo de 7",
+    "Não; 8 pontos, abaixo de 11",
+    "Sim; 11 pontos, no limiar"
    ],
    "correta": 0,
-   "explicacao": "Rimola 2009.",
+   "explicacao": "1,5 × 4 = 6 e 0,02 × 100 = 2, total **8**. **MaRIA de 7 ou mais** indica doença **ativa**, e 11 ou mais, **grave** (Rimola, 2009). O segmento é ativo, mas não grave.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "MaRIA que indica doença grave:",
+   "enunciado": "Segmento com MaRIA de 9 passa a 18 em um ano. O que a mudança indica, com base nos limiares originais?",
    "opcoes": [
-    "≥ 11",
-    "≥ 3",
-    "≥ 30",
-    "≥ 7"
+    "De ativa para grave, com úlceras prováveis",
+    "De inativa para ativa, sem úlceras",
+    "De grave para ativa, com melhora",
+    "De ativa para fibrose, sem inflamação",
+    "De inativa para grave, sem atividade prévia"
    ],
    "correta": 0,
-   "explicacao": "Rimola 2009.",
+   "explicacao": "Valores de **7 ou mais** são doença **ativa** e de **11 ou mais**, **grave**, com lesões ulceradas. O salto de 9 para 18 sugere surgimento de **úlceras**, que valem 10 pontos.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Componentes do MaRIA simplificado:",
+   "enunciado": "Residente vai calcular o MaRIA simplificado. Qual item da lista abaixo não entra na conta?",
    "opcoes": [
-    "Espessura > 3 mm, edema, borramento perientérico e úlceras",
-    "Realce relativo e ADC",
-    "Linfonodos e ascite",
-    "Comprimento do segmento"
+    "Linfonodos aumentados",
+    "Espessura acima de 3 mm",
+    "Edema da parede",
+    "Gordura perientérica borrada",
+    "Úlceras da mucosa"
    ],
    "correta": 0,
-   "explicacao": "Ordás 2019.",
+   "explicacao": "O **MaRIAs** soma **espessura > 3 mm, edema, borramento da gordura** (1 ponto cada) e **úlceras** (2 pontos). **Linfonodos** são descritos no laudo, mas não pontuam.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Peso das úlceras no MaRIAs:",
+   "enunciado": "Segmento ileal tem parede de 6 mm, edema em T2, gordura normal e úlceras visíveis. Quanto soma no MaRIA simplificado?",
    "opcoes": [
-    "2 pontos",
-    "1 ponto",
-    "5 pontos",
-    "10 pontos"
+    "4",
+    "3",
+    "2",
+    "5",
+    "13"
    ],
    "correta": 0,
-   "explicacao": "Demais itens valem 1.",
+   "explicacao": "Espessura (1) + edema (1) + **úlceras (2)** = **4**. O borramento da gordura levaria a 5, a pontuação máxima. O peso dobrado das úlceras reflete a associação com doença grave.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "MaRIAs que identifica segmento ativo:",
+   "enunciado": "Qual a leitura correta de MaRIAs igual a 1 no íleo terminal, segundo a validação de Ordás et al. (2019)?",
    "opcoes": [
-    "≥ 1",
-    "≥ 7",
-    "≥ 11",
-    "≥ 5"
+    "Segmento ativo; sensibilidade de 90%",
+    "Segmento inativo; sensibilidade de 90%",
+    "Lesão grave; especificidade de 92%",
+    "Segmento fibrótico; sensibilidade de 81%",
+    "Exame indeterminado; repetir em um mês"
    ],
    "correta": 0,
-   "explicacao": "Sens. 90%, espec. 81%.",
+   "explicacao": "**MaRIAs de 1 ou mais** identificou **atividade** com sensibilidade de **90%** e especificidade de **81%**. O corte de 2 ou mais detecta **lesões graves** (85% e 92%).",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "MaRIAs que detecta lesões graves (úlceras):",
+   "enunciado": "Para detectar úlceras no Crohn com o MaRIAs, qual corte foi validado por Ordás et al. (2019)?",
    "opcoes": [
-    "≥ 2",
-    "≥ 1",
-    "≥ 11",
-    "≥ 7"
+    "2 ou mais",
+    "1 ou mais",
+    "4 ou mais",
+    "7 ou mais",
+    "11 ou mais"
    ],
    "correta": 0,
-   "explicacao": "Sens. 85%, espec. 92%.",
+   "explicacao": "**MaRIAs de 2 ou mais** detectou **lesões graves** com sensibilidade de 85% e especificidade de 92%. Os valores 7 e 11 são do **MaRIA original**, outra escala.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Vantagem do MaRIAs sobre o MaRIA:",
+   "enunciado": "Serviço com grande volume quer escore de RM para seguir Crohn. Por que o MaRIA simplificado foi adotado no lugar do original?",
    "opcoes": [
-    "Não exige medir o realce relativo; mais rápido",
-    "Mais sensível para fístulas",
-    "Usa só difusão",
-    "Dispensa contraste oral"
+    "Dispensa medir realce e é mais rápido",
+    "Dispensa medir espessura e é mais rápido",
+    "Dispensa contraste oral e distensão",
+    "Inclui a dilatação e o cólon inteiro",
+    "Inclui a elastografia da parede"
    ],
    "correta": 0,
-   "explicacao": "Avaliação qualitativa.",
+   "explicacao": "O **MaRIAs** é **qualitativo**, sem **realce relativo**, e teve correlação de 0,93 com o original. Pode ser feito sem gadolínio. A distensão adequada continua necessária.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Na imagem abaixo (enteróclise por RM), observa-se:",
+   "enunciado": "Observe a enteróclise por RM com segmentos espessados entre alças normais. Ao aplicar um escore de atividade, como tratar os segmentos?",
    "opcoes": [
-    "Segmentos acometidos espessados e com realce entre alças normais",
-    "Pneumatose",
-    "Volvo",
-    "Hérnia interna"
+    "Pontuar cada segmento em separado",
+    "Pontuar só o segmento mais proximal",
+    "Pontuar a média das alças normais",
+    "Pontuar o delgado como um bloco único",
+    "Pontuar só o segmento mais longo"
    ],
    "correta": 0,
-   "explicacao": "Skip lesions no Crohn.",
+   "explicacao": "O **Crohn** é **salteado**, e o **MaRIA** é calculado **por segmento**, o que permite comparar cada um ao longo do tratamento. Relatar também o número e a extensão dos segmentos.",
    "ref": "Gore & Levine — Enterografia por RM",
    "img": {
     "src": "img/abd_crohn_ere.jpg",
@@ -266,51 +285,55 @@
    }
   },
   {
-   "enunciado": "Abscesso na ERM:",
+   "enunciado": "Coleção junto ao íleo tem T2 alto, parede que realça e sinal muito alto no b800 com ADC baixo. O que o sinal na difusão acrescenta?",
    "opcoes": [
-    "T2 alto, parede realçada e restrição acentuada",
-    "T1 alto sem realce",
-    "Sinal ausente em todas",
-    "Somente realce tardio"
+    "Indica pus no interior",
+    "Indica gás no interior",
+    "Indica gordura no interior",
+    "Indica sangue antigo no interior",
+    "Indica líquido simples no interior"
    ],
    "correta": 0,
-   "explicacao": "Coleção com restrição.",
+   "explicacao": "**Restrição acentuada** (b alto claro, ADC baixo) reflete o **pus** viscoso do **abscesso**. Líquido simples tem ADC alto. Alça com conteúdo pode confundir, e o cine ou o seguimento da alça resolvem.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Padrão que favorece estenose fibrótica:",
+   "enunciado": "Estenose ileal sem edema em T2, com realce homogêneo que aumenta até a fase tardia. Que componente predomina e o que isso sugere para o tratamento?",
    "opcoes": [
-    "Sem edema em T2 e realce homogêneo progressivo tardio",
-    "Edema intenso e realce estratificado precoce",
-    "Restrição acentuada",
-    "Úlceras profundas"
+    "Fibrose; dilatação ou cirurgia",
+    "Fibrose; aumento do corticoide",
+    "Inflamação; dilatação ou cirurgia",
+    "Inflamação; início de biológico",
+    "Tumor; quimioterapia sistêmica"
    ],
    "correta": 0,
-   "explicacao": "Fibrose.",
+   "explicacao": "**Ausência de edema** e **realce progressivo e homogêneo** favorecem **fibrose**, que não responde a anti-inflamatório. Os componentes coexistem, e a imagem ainda não os quantifica com precisão (Hoodeshenas, 2025).",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Pelo consenso da SAR de 2025, a dilatação a montante que define estenose é:",
+   "enunciado": "Na RM de paciente com Crohn, a alça antes do estreitamento mede 2,6 cm. O laudo anterior, com a mesma medida, negou estenose. Por que agora a conclusão pode mudar?",
    "opcoes": [
-    "2,5 cm",
-    "3,5 cm",
-    "1,5 cm",
-    "5 cm"
+    "O consenso de 2025 baixou o corte a 2,5 cm",
+    "O consenso de 2025 elevou o corte a 3,5 cm",
+    "O consenso de 2025 aboliu a dilatação",
+    "O consenso de 2025 exige fibrose na biópsia",
+    "O consenso de 2025 só vale para a TC"
    ],
    "correta": 0,
-   "explicacao": "Dane 2025.",
+   "explicacao": "A SAR (Dane, 2025) reduziu o limiar de **3,0 para 2,5 cm**, na TC e na RM, e incluiu a falha de passagem do endoscópio. O laudo deve explicar que mudou o **critério**, não necessariamente a doença.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Na imagem abaixo (TC e RM), o achado é:",
+   "enunciado": "Observe a TC e a RM do íleo terminal. Qual informação a RM oferece sobre a parede que a TC só sugere de forma indireta?",
    "opcoes": [
-    "Ileíte terminal com espessamento e realce (Crohn)",
-    "Apendicite",
-    "Divertículo de Meckel",
-    "Íleo biliar"
+    "Edema, pelo sinal em T2",
+    "Espessura, em milímetros",
+    "Realce, após o contraste",
+    "Extensão, em centímetros",
+    "Dilatação da alça a montante"
    ],
    "correta": 0,
-   "explicacao": "Ileíte terminal.",
+   "explicacao": "As duas mostram **ileíte terminal** com espessamento e realce. A RM caracteriza **edema em T2**, difusão e motilidade. Espessura, extensão e dilatação são medidas igualmente nos dois métodos.",
    "ref": "Gore & Levine — Enterografia por RM",
    "img": {
     "src": "img/abd_crohn_ileite.jpg",
@@ -321,75 +344,81 @@
    }
   },
   {
-   "enunciado": "Para fístulas e abscessos, Lee et al. (2009) mostraram sensibilidade de:",
+   "enunciado": "Paciente com Crohn e suspeita de fístula enterovesical já fez trânsito normal. Pelo estudo de Lee et al. (2009), o que esperar da RM?",
    "opcoes": [
-    "100% na TC e na RM; 32–37% no trânsito",
-    "50% na RM",
-    "Superioridade do trânsito",
-    "100% no trânsito"
+    "Sensibilidade de 100% para fístula",
+    "Sensibilidade de 37% para fístula",
+    "Sensibilidade menor que a da TC",
+    "Resultado igual ao do trânsito",
+    "Utilidade apenas para ileíte"
    ],
    "correta": 0,
-   "explicacao": "Lee 2009.",
+   "explicacao": "**TC e RM** tiveram **100%** de sensibilidade para fístulas e abscessos, contra **32 a 37%** do trânsito. Trânsito normal, portanto, não exclui a suspeita. Gás na bexiga é pista adicional.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Avaliação da doença perianal do Crohn:",
+   "enunciado": "Paciente com Crohn tem dor e secreção perianal. A enterografia por RM já foi feita. Por que ainda é preciso outro exame?",
    "opcoes": [
-    "RM pélvica de alta resolução dedicada",
-    "Trânsito",
-    "Enterografia por TC",
-    "Cápsula"
+    "Falta alta resolução no canal anal",
+    "Falta contraste venoso no abdome",
+    "Falta imagem do íleo terminal",
+    "Falta medida do realce relativo",
+    "Falta radiografia do trajeto"
    ],
    "correta": 0,
-   "explicacao": "Protocolo separado.",
+   "explicacao": "A **RM pélvica dedicada**, com campo pequeno e planos alinhados ao **canal anal**, mostra o trajeto em relação aos esfíncteres e abscessos. O campo amplo da enterografia não tem resolução para isso.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "ERM em gestante, quando necessária:",
+   "enunciado": "Gestante de 24 semanas com Crohn e piora clínica. Qual protocolo de enterografia por RM é adequado?",
    "opcoes": [
-    "Sem gadolínio (T2, SSFP, DWI)",
-    "Com gadolínio sempre",
-    "Contraindicada",
-    "Só com contraste oral positivo"
+    "T2, SSFP e difusão, sem gadolínio",
+    "T1 dinâmico, com gadolínio em dose menor",
+    "T1 dinâmico, com gadolínio em dose plena",
+    "Troca por TC, com contraste venoso",
+    "Troca por trânsito, com bário diluído"
    ],
    "correta": 0,
-   "explicacao": "Evitar gadolínio.",
+   "explicacao": "A RM **sem gadolínio** responde às perguntas principais, com T2, **SSFP e difusão**. O gadolínio atravessa a placenta e é evitado. O **ultrassom intestinal** é alternativa.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Falso-positivo de espessamento, realce e restrição na ERM:",
+   "enunciado": "Segmento jejunal tem parede espessa, realce e restrição, mas está vazio nas três sequências. No cine, abre normalmente. Qual a conclusão?",
    "opcoes": [
-    "Alça colapsada",
-    "Alça bem distendida",
-    "Contraste bifásico",
-    "Espasmolítico"
+    "Alça colabada, sem doença",
+    "Crohn jejunal em atividade",
+    "Linfoma do jejuno proximal",
+    "Isquemia segmentar aguda",
+    "Estenose fibrótica do jejuno"
    ],
    "correta": 0,
-   "explicacao": "Distensão é essencial.",
+   "explicacao": "**Alça colabada** imita **espessamento, realce e restrição**. Abrir no **cine** e a falta de edema ou de alteração mesentérica resolvem. O jejuno é a sede mais comum dessa armadilha.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Espasmo transitório simulando estenose é diferenciado por:",
+   "enunciado": "Estreitamento ileal aparece no T2 coronal, mas não no T1 pós-contraste feito dez minutos depois. Como interpretar?",
    "opcoes": [
-    "Cine e outras sequências",
-    "Só T1 pré-contraste",
-    "Ignorar",
-    "Tomografia"
+    "Contração transitória",
+    "Estenose fibrótica fixa",
+    "Estenose inflamatória",
+    "Aderência pós-operatória",
+    "Artefato de gás na luz"
    ],
    "correta": 0,
-   "explicacao": "A estenose real é persistente.",
+   "explicacao": "A **estenose real persiste** em todas as sequências. O que **some** é contração ou espasmo. O **cine** documenta a abertura. Dilatação a montante e parede doente reforçariam estenose.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Na imagem abaixo (difusão), a lesão com restrição corresponde a:",
+   "enunciado": "Observe a imagem de difusão com lesão no duodeno que mantém sinal alto. Que mapa deve ser conferido para afastar efeito T2 e apoiar tumor?",
    "opcoes": [
-    "Adenocarcinoma do duodeno",
-    "Lipoma",
-    "Cisto simples",
-    "Artefato"
+    "ADC, com valor baixo na lesão",
+    "ADC, com valor alto na lesão",
+    "T1 em fase, com sinal alto",
+    "T2*, com ausência de sinal",
+    "Perfusão, com tempo prolongado"
    ],
    "correta": 0,
-   "explicacao": "DWI detecta tumores.",
+   "explicacao": "A lesão é **adenocarcinoma do duodeno**, e a **restrição verdadeira** tem **ADC baixo**, por alta celularidade. Sinal alto no b alto com ADC alto é efeito T2, comum em líquido.",
    "ref": "Gore & Levine — Enterografia por RM",
    "img": {
     "src": "img/rm_dwi_adenocarcinoma_duodeno.jpg",
@@ -400,123 +429,133 @@
    }
   },
   {
-   "enunciado": "Seguimento de pólipos do delgado em jovens com Peutz-Jeghers:",
+   "enunciado": "Adolescente com Peutz-Jeghers precisa de controle periódico do delgado. Quais exames cobrem a vigilância sem radiação, e que complicação se quer evitar?",
    "opcoes": [
-    "Enterografia por RM ou cápsula",
-    "TC multifásica anual",
-    "Trânsito semestral",
-    "Arteriografia"
+    "RM ou cápsula; intussuscepção",
+    "RM ou cápsula; perfuração por úlcera",
+    "TC ou trânsito; intussuscepção",
+    "TC ou trânsito; fístula interna",
+    "Ultrassom ou PET; estenose fibrosa"
    ],
    "correta": 0,
-   "explicacao": "Sem radiação.",
+   "explicacao": "**Enterografia por RM ou cápsula** detectam pólipos antes que cresçam. Pólipos grandes causam **intussuscepção** e sangramento e são retirados por enteroscopia. A exposição repetida à TC deve ser evitada.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Fases de aquisição do T1 pós-gadolínio na ERM:",
+   "enunciado": "Técnico pergunta em que tempos adquirir o T1 após o gadolínio na enterografia por RM. Qual resposta está correta?",
    "opcoes": [
-    "Entérica (~45 s) e portal (~70 s), às vezes tardia",
-    "Só arterial de 15 s",
-    "Só tardia de 20 min",
-    "Sem contraste"
+    "45 s e 70 s, com tardia opcional",
+    "15 s e 30 s, com tardia opcional",
+    "45 s apenas, sem outra fase útil",
+    "3 min e 5 min, sem fase precoce",
+    "20 min apenas, na fase hepatobiliar"
    ],
    "correta": 0,
-   "explicacao": "Realce em fases.",
+   "explicacao": "As fases **entérica (cerca de 45 s)** e **portal (cerca de 70 s)** mostram o realce em camadas e o mesentério. A **tardia** ajuda a ver o realce progressivo da **fibrose**.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Na validação de Na et al. (2024) contra enteroscopia com balão, o corte de MaRIAs para doença ativa/grave foi:",
+   "enunciado": "Um centro usa enteroscopia com balão como referência para o Crohn do delgado. No estudo de Na et al. (2024), qual corte do MaRIAs indicou doença ativa ou grave?",
    "opcoes": [
-    "3",
-    "1",
-    "7",
-    "11"
+    "3 ou mais",
+    "1 ou mais",
+    "7 ou mais",
+    "10 ou mais",
+    "11 ou mais"
    ],
    "correta": 0,
-   "explicacao": "Sens. 85–87%, espec. 86–87%.",
+   "explicacao": "O corte de **3 ou mais** teve sensibilidade de 85 a 87% e especificidade de 86 a 87%. Na validação original (Ordás, 2019), os cortes eram 1 e 2. A **referência** usada explica parte da diferença.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Comparação MaRIA × MaRIAs × Nancy (Lee 2023):",
+   "enunciado": "Lee et al. (2023) compararam MaRIA, MaRIAs e Nancy em 67 pacientes. Que conclusão ajuda a escolher o escore de rotina?",
    "opcoes": [
-    "Acurácia semelhante; MaRIAs mais adequado para monitoramento",
-    "MaRIA muito superior",
-    "Nancy muito superior",
-    "Nenhum útil"
+    "Acurácia semelhante; MaRIAs mais prático",
+    "MaRIA superior; Nancy com pior acurácia",
+    "Nancy superior; MaRIAs com pior acurácia",
+    "Nenhum útil; endoscopia é insubstituível",
+    "MaRIAs superior; MaRIA deve ser abolido"
    ],
    "correta": 0,
-   "explicacao": "Lee et al. 2023.",
+   "explicacao": "Os três tiveram **acurácia semelhante**, e o **MaRIAs** pareceu mais adequado ao **monitoramento** na prática. Usar sempre o mesmo escore no paciente permite comparar exames.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Cicatrização transmural na enterografia está associada a:",
+   "enunciado": "RM de controle mostra parede de 2 mm, sem edema nem úlceras, em segmento antes doente. Como chamar esse resultado e o que ele prediz?",
    "opcoes": [
-    "Menos cirurgia e internação",
-    "Mais cirurgia",
-    "Mais câncer",
-    "Nada"
+    "Cicatrização transmural; menos cirurgia",
+    "Cicatrização mucosa; mais recidiva",
+    "Fibrose queimada; mais cirurgia",
+    "Resposta parcial; igual evolução",
+    "Falso-negativo; repetir com TC"
    ],
    "correta": 0,
-   "explicacao": "Montevechi-Luz 2025.",
+   "explicacao": "A **cicatrização transmural** é a normalização da parede na imagem e se associou a **menos cirurgia e internação** (Montevechi-Luz, 2025). Cicatrização mucosa é achado endoscópico.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Enteróclise por RM comparada à enterografia por RM:",
+   "enunciado": "Suspeita-se de estenose curta do jejuno proximal, mal distendido na enterografia por RM. Qual variante resolve e qual o custo?",
    "opcoes": [
-    "Distende melhor o jejuno, mas exige sonda",
-    "Usa radiação",
-    "Dispensa espasmolítico",
-    "Não usa contraste"
+    "Enteróclise por RM; exige sonda jejunal",
+    "Enteróclise por RM; exige mais radiação",
+    "Enterografia por TC; exige sonda jejunal",
+    "RM com cápsula; exige sedação profunda",
+    "RM em ventral; exige contraste retal"
    ],
    "correta": 0,
-   "explicacao": "Distensão ativa.",
+   "explicacao": "A **enteróclise por RM** distende melhor o **jejuno**, à custa de **sonda** e desconforto. A fluoroscopia para posicionar a sonda usa pouca radiação, e as imagens não usam nenhuma.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Decúbito ventral na ERM:",
+   "enunciado": "Paciente é posicionado de bruços para a enterografia por RM. Qual ganho técnico se espera?",
    "opcoes": [
-    "Afasta as alças e reduz o volume a cobrir",
-    "Aumenta artefatos",
-    "Impede o cine",
-    "É contraindicado"
+    "Alças mais separadas e volume menor",
+    "Alças mais agrupadas e volume maior",
+    "Esvaziamento gástrico interrompido",
+    "Eliminação do artefato de gás",
+    "Contraste venoso mais rápido"
    ],
    "correta": 0,
-   "explicacao": "Opção de posicionamento.",
+   "explicacao": "O **decúbito ventral** comprime o abdome, **afasta alças** e **reduz a espessura** a cobrir no plano coronal. Pode não ser tolerado com dor, ostomia ou gestação avançada.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Artefato de suscetibilidade na ERM é causado por:",
+   "enunciado": "Perda de sinal com distorção aparece no SSFP junto ao cólon e a clipes cirúrgicos. Qual fenômeno explica e onde ele será menor?",
    "opcoes": [
-    "Gás ou clipes metálicos",
-    "Água",
-    "Gordura",
-    "Gadolínio diluído"
+    "Suscetibilidade; menor no T2 spin-eco",
+    "Suscetibilidade; menor no gradiente-eco",
+    "Desvio químico; menor no SSFP",
+    "Peristaltismo; menor na difusão",
+    "Truncamento; menor no T1 dinâmico"
    ],
    "correta": 0,
-   "explicacao": "Suscetibilidade magnética.",
+   "explicacao": "**Gás e metal** alteram o campo local (**suscetibilidade**). O **spin-eco rápido** refoca e sofre menos; **gradiente-eco, SSFP e difusão** sofrem mais. Gás no cólon prejudica a difusão do íleo terminal.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Item do laudo que permite avaliar resposta ao tratamento:",
+   "enunciado": "Paciente em biológico faz RM de controle. O que torna o laudo útil para decidir se o fármaco funciona?",
    "opcoes": [
-    "Comparação com exames anteriores e escore por segmento",
-    "Volume vesical",
-    "Densidade óssea",
-    "Calibre da veia cava"
+    "Comparar escore por segmento com o anterior",
+    "Informar apenas se há ou não ileíte residual",
+    "Descrever só o segmento mais espessado",
+    "Repetir a descrição do exame anterior",
+    "Relatar apenas a alteração dos linfonodos"
    ],
    "correta": 0,
-   "explicacao": "MaRIA/MaRIAs e evolução.",
+   "explicacao": "A decisão depende de **mudança**: escore (**MaRIA ou MaRIAs**) **por segmento**, extensão, estenose e complicações, comparados ao exame prévio. \"Ileíte residual\" sem grau não orienta troca de fármaco.",
    "ref": "Gore & Levine — Enterografia por RM"
   },
   {
-   "enunciado": "Doença extraintestinal do Crohn visível na ERM:",
+   "enunciado": "Na enterografia por RM de paciente com Crohn, o T2 com supressão mostra edema ósseo junto às sacroilíacas. O que comunicar?",
    "opcoes": [
-    "Sacroileíte",
-    "Tireoidite",
-    "Miocardite",
-    "Glaucoma"
+    "Sacroileíte associada à doença",
+    "Fratura por insuficiência do sacro",
+    "Metástase óssea de adenocarcinoma",
+    "Abscesso do músculo ilíaco direito",
+    "Medula hematopoética normal"
    ],
    "correta": 0,
-   "explicacao": "Também colangite esclerosante.",
+   "explicacao": "A **sacroileíte** é manifestação **extraintestinal** do Crohn, visível no campo da enterografia, e requer avaliação reumatológica. A **colangite esclerosante** é outra a procurar nas imagens do fígado.",
    "ref": "Gore & Levine — Enterografia por RM"
   }
  ],
