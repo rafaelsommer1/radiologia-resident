@@ -31,15 +31,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Lactente de 5 semanas com vômitos em jato não biliosos. US do piloro (imagem). Diagnóstico:",
+   "enunciado": "Observe a US do piloro. O bebê tem 5 semanas e a gasometria mostra pH de 7,55. O que vem antes da cirurgia?",
    "opcoes": [
-    "Estenose hipertrófica do piloro",
-    "Má rotação com volvo",
-    "Atresia duodenal",
-    "Refluxo fisiológico"
+    "Corrigir sais e volume",
+    "Operar em 1 hora",
+    "Dar leite",
+    "Seriografia",
+    "Endoscopia"
    ],
    "correta": 0,
-   "explicacao": "Músculo espessado e canal alongado.",
+   "explicacao": "A estenose é urgência **clínica**, não cirúrgica. A **alcalose** com cloro e potássio baixos aumenta risco de **apneia** na anestesia. Soro com cloreto; operar após corrigir.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos",
    "img": {
     "src": "img/us_estenose_piloro2.jpg",
@@ -50,135 +51,146 @@
    }
   },
   {
-   "enunciado": "Critério de espessura muscular para EHP ao US:",
+   "enunciado": "US de lactente que vomita: camada muscular de 3,6 mm, medida em corte transversal. Que erro de técnica pode aumentar essa medida falsamente?",
    "opcoes": [
-    "≥ 3 mm",
-    "≥ 1 mm",
-    "≥ 8 mm",
-    "≥ 10 mm"
+    "Corte oblíquo",
+    "Estômago com água",
+    "Uso de sonda linear",
+    "Bebê de lado direito",
+    "Medida na linha média"
    ],
    "correta": 0,
-   "explicacao": "Comprimento do canal ≥ 15-17 mm.",
+   "explicacao": "**Corte oblíquo** ou no antro contraído **engrossa** o músculo. Medir só a camada **escura**, com o canal reto. Corte: **≥ 3 mm**, canal **≥ 15 mm**. Lado direito traz líquido ao antro.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Achado funcional mais importante na US da EHP:",
+   "enunciado": "US: músculo de 2,9 mm em lactente de 3 semanas. Qual observação em tempo real mais pesa a favor da estenose?",
    "opcoes": [
-    "Canal pilórico que não abre, sem passagem de líquido",
-    "Peristalse duodenal aumentada",
-    "Vesícula distendida",
-    "Gás portal"
+    "Canal fechado o tempo todo",
+    "Estômago vazio",
+    "Vesícula cheia",
+    "Peristalse fraca",
+    "Líquido no duodeno"
    ],
    "correta": 0,
-   "explicacao": "Diferencia de pilorospasmo.",
+   "explicacao": "Canal **fixo**, sem passar líquido por **5 a 10 minutos**, com peristalse forte do estômago, favorece estenose. Se **abre**: **pilorospasmo**. Prematuro tem músculo **menor**.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Pilorospasmo diferencia-se da EHP por:",
+   "enunciado": "US: piloro com 3 mm no início. Oito minutos depois, 1,8 mm, e a água passa. O diagnóstico é:",
    "opcoes": [
-    "Espessamento transitório que varia e canal que acaba abrindo",
-    "Músculo sempre > 5 mm",
-    "Vômitos biliosos",
-    "Dupla bolha"
+    "Pilorospasmo",
+    "Estenose hipertrófica",
+    "Atresia",
+    "Bezoar",
+    "Duplicação"
    ],
    "correta": 0,
-   "explicacao": "Reavaliar ao longo do exame.",
+   "explicacao": "No **pilorospasmo**, medida e forma **variam**. Pode acompanhar gastrite e alergia ao **leite**. Se os sintomas seguem, repetir a US em dias. Não operar.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Distúrbio metabólico típico da EHP:",
+   "enunciado": "Lactente com estenose do piloro, desidratado: a urina, antes alcalina, ficou ácida. O que explica essa acidúria paradoxal?",
    "opcoes": [
-    "Alcalose metabólica hipoclorêmica e hipocalêmica",
-    "Acidose metabólica hiperclorêmica",
-    "Hipercalemia",
-    "Hiponatremia isolada com acidose"
+    "Rim poupa sódio e perde H+",
+    "Rim perde bicarbonato",
+    "Infecção urinária",
+    "Acidose pelo jejum",
+    "Erro da fita"
    ],
    "correta": 0,
-   "explicacao": "Perda de ácido gástrico.",
+   "explicacao": "Perde-se **HCl** no vômito. Com pouco volume e potássio, o rim troca sódio por **H+**: urina **ácida** em **alcalose**. É sinal de perda **grave**. Repor cloro, sódio e potássio.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Sinal da EHP na seriografia:",
+   "enunciado": "US não disponível. Na seriografia, um fio de contraste passa pelo piloro longo e curvo. Após o exame, qual cuidado?",
    "opcoes": [
-    "Sinal da corda (string sign)",
+    "Esvaziar o estômago",
+    "Dar mamadeira",
+    "Dar laxante",
+    "Deitar de costas",
+    "Repetir em 1 hora"
+   ],
+   "correta": 0,
+   "explicacao": "O sinal da **corda** e o duplo trilho mostram estenose. O estômago cheio de contraste traz risco de **aspiração** na anestesia. US é preferida: sem **radiação**.",
+   "ref": "Gore & Levine — Estômago e duodeno pediátricos"
+  },
+  {
+   "enunciado": "US longitudinal: o músculo do piloro se projeta para dentro do antro cheio, como um colo de útero. No corte transversal, o mesmo piloro aparece como:",
+   "opcoes": [
+    "Alvo",
+    "Pente",
+    "Redemoinho",
     "Saca-rolhas",
-    "Dupla bolha",
-    "Microcólon"
+    "Biruta"
    ],
    "correta": 0,
-   "explicacao": "Também duplo trilho, ombro e cogumelo.",
+   "explicacao": "**Alvo**: mucosa clara no centro e músculo escuro em volta. **Redemoinho**: volvo. **Pente**: Crohn. **Biruta**: membrana. Mucosa que faz **duas linhas** no canal também ajuda.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Sinal ultrassonográfico longitudinal da EHP:",
+   "enunciado": "Qual paciente tem o perfil mais típico de estenose do piloro?",
    "opcoes": [
-    "Sinal do colo uterino (cervix sign)",
-    "Sinal do redemoinho",
-    "Sinal do pseudorrim exclusivo do cólon",
-    "Sinal da dupla bolha"
+    "Menino, primogênito, 4 semanas",
+    "Menina, segunda filha, 2 dias",
+    "Menino, primogênito, 9 meses",
+    "Menina, 2 anos",
+    "Prematuro no 1º dia"
    ],
    "correta": 0,
-   "explicacao": "No transversal: alvo/rosquinha.",
+   "explicacao": "Pico de **3 a 6 semanas**, **4 meninos** para 1 menina, primogênito, pai ou mãe afetado. **Macrolídeo** nas primeiras semanas aumenta o risco. Prematuro: mais **tarde**.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Faixa etária típica da EHP:",
+   "enunciado": "US feita 5 dias após piloromiotomia, por vômito leve. O músculo segue com 4 mm. Isso significa:",
    "opcoes": [
-    "2-12 semanas",
-    "Primeiras 24 horas",
-    "6-12 meses",
-    "Idade escolar"
+    "Achado esperado",
+    "Cirurgia incompleta",
+    "Recidiva",
+    "Hematoma",
+    "Tumor"
    ],
    "correta": 0,
-   "explicacao": "Pico 3-6 semanas, meninos.",
+   "explicacao": "O músculo leva **semanas a meses** para afinar. O que importa é a **passagem** do líquido. Vômito nos primeiros dias é **comum**. Persistente por mais de 1 a 2 semanas: rever.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Tratamento da EHP:",
-   "opcoes": [
-    "Piloromiotomia",
-    "Gastrectomia",
-    "Dilatação com balão de rotina",
-    "Ladd"
-   ],
-   "correta": 0,
-   "explicacao": "Ramstedt, aberta ou laparoscópica.",
-   "ref": "Gore & Levine — Estômago e duodeno pediátricos"
-  },
-  {
-   "enunciado": "Medicamento no neonato que pode simular EHP por espessamento antral:",
+   "enunciado": "Neonato com cardiopatia, em infusão há 10 dias para manter o canal aberto, passa a vomitar. US: mucosa do antro grossa, músculo normal. A causa é:",
    "opcoes": [
     "Prostaglandina",
-    "Paracetamol",
-    "Surfactante",
-    "Cafeína"
+    "Dopamina",
+    "Furosemida",
+    "Cafeína",
+    "Heparina"
    ],
    "correta": 0,
-   "explicacao": "Hiperplasia foveolar.",
+   "explicacao": "A **prostaglandina E1** causa hiperplasia da **mucosa** (foveolar), por dose e tempo. O **músculo** é normal. Regride ao parar. Outra obstrução do antro: **membrana**.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Recém-nascido com 'bolha única' (só estômago com gás). Pensar em:",
+   "enunciado": "Recém-nascido com bolhas na pele e uma só bolha de gás no abdome. A lesão digestiva associada é:",
    "opcoes": [
-    "Atresia pilórica",
-    "Atresia duodenal",
-    "Hirschsprung",
+    "Atresia do piloro",
+    "Atresia do esôfago",
+    "Atresia do jejuno",
+    "Ânus imperfurado",
     "Íleo meconial"
    ],
    "correta": 0,
-   "explicacao": "Associação com epidermólise bolhosa.",
+   "explicacao": "**Bolha única**: atresia **pilórica**, rara. Liga-se à **epidermólise bolhosa** juncional, que piora o prognóstico. Vômito **sem bile** desde o nascimento. Diferencial: membrana do **antro**.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Radiografia de recém-nascido com dupla bolha. Associação mais clássica da atresia duodenal:",
+   "enunciado": "Observe a radiografia com dupla bolha. Qual exame complementar deve ser feito antes da cirurgia em quase todos?",
    "opcoes": [
-    "Síndrome de Down",
-    "Fibrose cística",
-    "Epidermólise bolhosa",
-    "Síndrome de Turner"
+    "Ecocardiograma",
+    "TC de abdome",
+    "Enterografia",
+    "Cintilografia",
+    "RM da coluna"
    ],
    "correta": 0,
-   "explicacao": "Cerca de um terço.",
+   "explicacao": "Cerca de um terço tem **Down**, e a **cardiopatia** é frequente. US renal e da coluna conforme o quadro. **Pâncreas anular** e má rotação são vistos na **cirurgia**.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos",
    "img": {
     "src": "img/rx_atresia_duodenal_rn.jpg",
@@ -189,171 +201,185 @@
    }
   },
   {
-   "enunciado": "Duplicação gástrica é mais comum na:",
+   "enunciado": "Cisto na grande curvatura do estômago com parede em camadas, em lactente. Além de obstruir, pode:",
    "opcoes": [
-    "Grande curvatura",
-    "Pequena curvatura",
-    "Cárdia",
-    "Fundo posterior apenas"
+    "Sangrar e ulcerar",
+    "Virar hérnia",
+    "Causar volvo do ceco",
+    "Causar varizes",
+    "Dar icterícia sempre"
    ],
    "correta": 0,
-   "explicacao": "Cisto com assinatura intestinal.",
+   "explicacao": "A **duplicação gástrica** pode ter mucosa ácida ou **pancreática**: úlcera, sangramento, pancreatite. Fica na **grande curvatura** e em geral não se **comunica**. Ressecar.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Assinatura intestinal de cisto de duplicação ao US:",
+   "enunciado": "US: cisto junto à cabeça do pâncreas, com parede de linha clara por dentro e escura por fora, que se contrai. Isso exclui:",
    "opcoes": [
-    "Mucosa ecogênica interna e muscular hipoecoica externa",
-    "Parede única fina anecoica",
-    "Calcificação periférica grosseira",
-    "Septos múltiplos"
+    "Cisto de colédoco",
+    "Duplicação do duodeno",
+    "Duplicação do antro",
+    "Lesão intestinal",
+    "Duplicação do jejuno"
    ],
    "correta": 0,
-   "explicacao": "Diferencia de cisto de colédoco, ovariano ou mesentérico.",
+   "explicacao": "A **assinatura** do intestino e a **peristalse** indicam **duplicação**. O cisto de **colédoco** tem parede fina e se liga à via biliar: conferir por **colangio-RM**.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Volvo gástrico organoaxial ocorre em torno do:",
+   "enunciado": "Seriografia: grande curvatura acima da pequena, com o estômago deitado e o piloro para baixo. O giro foi no eixo que liga:",
    "opcoes": [
-    "Eixo longo (cárdia-piloro)",
-    "Eixo curto entre as curvaturas",
-    "Eixo da AMS",
-    "Eixo do duodeno"
+    "Cárdia e piloro",
+    "Pequena e grande curvatura",
+    "Fundo e baço",
+    "Antro e fígado",
+    "Corpo e cólon"
    ],
    "correta": 0,
-   "explicacao": "Grande curvatura acima da pequena.",
+   "explicacao": "Eixo **longo**: **organoaxial**. Pode ser crônico no bebê e melhorar com postura. No eixo **curto** (pequena à grande curvatura): **mesenteroaxial**, com antro acima da cárdia.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Volvo gástrico associado a apresentação aguda e isquemia:",
+   "enunciado": "Criança com dor e ânsias. Radiografia: estômago redondo com dois níveis. O antro está acima da junção com o esôfago. Trata-se de volvo:",
    "opcoes": [
     "Mesenteroaxial",
     "Organoaxial",
-    "Misto sempre crônico",
-    "Volvo do sigmoide"
+    "Cecal",
+    "Do delgado",
+    "Do baço"
    ],
    "correta": 0,
-   "explicacao": "Antro acima da junção esofagogástrica.",
+   "explicacao": "Gira no eixo **curto**. Na criança, é o mais ligado a quadro **agudo** e isquemia. Obstrui nas **duas pontas**. Descomprimir e fixar já.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Tríade de Borchardt:",
+   "enunciado": "Criança com dor alta, faz força mas não vomita, e a sonda não passa. Por que ela não consegue vomitar?",
    "opcoes": [
-    "Dor epigástrica, ânsia sem vômito e impossibilidade de passar sonda",
-    "Febre, icterícia e dor",
-    "Vômito bilioso, distensão e sangue nas fezes",
-    "Hematêmese, melena e choque"
+    "A cárdia está torcida",
+    "O piloro está aberto",
+    "O estômago está vazio",
+    "O esôfago é curto",
+    "Há paralisia"
    ],
    "correta": 0,
-   "explicacao": "Volvo gástrico agudo.",
+   "explicacao": "A tríade de **Borchardt** é do volvo **gástrico** agudo: a junção com o esôfago está **ocluída**. Radiografia: estômago enorme. Risco de **necrose**.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Fator predisponente de volvo gástrico na criança:",
+   "enunciado": "Volvo gástrico em menina de 6 anos. A TC mostra o baço na pelve. O que liga os dois achados?",
    "opcoes": [
-    "Baço errante / frouxidão ligamentar ou defeito diafragmático",
-    "Fibrose cística",
-    "Síndrome de Down obrigatória",
-    "Pâncreas divisum"
+    "Ligamentos frouxos",
+    "Pancreatite",
+    "Infecção viral",
+    "Trauma",
+    "Linfoma"
    ],
    "correta": 0,
-   "explicacao": "Também asplenia.",
+   "explicacao": "O **gastroesplênico** e outros ligamentos fixam estômago e baço. Se faltam: baço **errante** e volvo. **Asplenia** e hérnia **diafragmática** também. Fixar os dois.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Moeda no esôfago na radiografia frontal aparece:",
+   "enunciado": "Frontal: disco denso, de face, no tórax superior, com borda única e lisa. A criança não tem sintomas. O prazo para retirar é:",
    "opcoes": [
-    "De face (circular)",
-    "De perfil (linear)",
-    "Sempre na traqueia",
-    "Invisível"
+    "Até 24 horas",
+    "Até 2 horas",
+    "Uma semana",
+    "Um mês",
+    "Não retirar"
    ],
    "correta": 0,
-   "explicacao": "Esôfago achatado no sentido anteroposterior.",
+   "explicacao": "**Moeda** no esôfago sem sintoma pode esperar até **24 h**; muitas passam: repetir a imagem **antes**. Saliva escorrendo ou falta de ar: já. Sempre excluir o **halo** de bateria.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Sinal que diferencia bateria em botão de moeda:",
+   "enunciado": "Radiografia de criança: disco com anel interno mais claro na borda. O residente laudou moeda. Qual incidência corrige o erro?",
    "opcoes": [
-    "Duplo anel (halo) na frontal e degrau no perfil",
-    "Forma circular",
-    "Densidade metálica",
-    "Localização no estômago"
+    "Perfil",
+    "Expiração",
+    "Decúbito",
+    "Oblíqua do abdome",
+    "Panorâmica"
    ],
    "correta": 0,
-   "explicacao": "Bateria impactada no esôfago é emergência.",
+   "explicacao": "No **perfil**, a bateria tem **degrau** entre os dois polos. Na frontal, o **halo** exige ampliar a imagem. Trocar bateria por moeda atrasa e pode **matar**.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Bateria em botão impactada no esôfago:",
+   "enunciado": "Bateria de 20 mm de lítio no esôfago. Por que esse modelo é o mais perigoso?",
    "opcoes": [
-    "Retirada endoscópica imediata (idealmente < 2 h)",
-    "Observação por 2 semanas",
-    "Laxante",
-    "Repetir radiografia em 7 dias"
+    "É largo e tem voltagem alta",
+    "Libera chumbo",
+    "É magnético",
+    "Explode",
+    "É invisível no raio X"
    ],
    "correta": 0,
-   "explicacao": "Lesão em poucas horas.",
+   "explicacao": "**20 mm** prende no esôfago, e **3 V** gera mais **hidróxido**. Risco maior em **menores de 5 anos**. Mesmo \"gasta\" ainda lesa. Retirar em **< 2 h**.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Complicação vascular temida da bateria no esôfago:",
+   "enunciado": "Bateria retirada há 9 dias. A criança vomita um pouco de sangue vivo e melhora. A conduta é:",
    "opcoes": [
-    "Fístula aortoesofágica",
-    "Trombose portal",
-    "Aneurisma esplênico",
-    "Dissecção carotídea"
+    "Angio-TC e cirurgia de prontidão",
+    "Antiácido em dose alta e retorno",
+    "Seriografia de controle em 1 mês",
+    "Broncoscopia",
+    "Colonoscopia"
    ],
    "correta": 0,
-   "explicacao": "No diagnóstico tardio, TC antes da retirada.",
+   "explicacao": "Sangramento **sentinela** de fístula **aortoesofágica**, que ocorre até **semanas** depois. O lado da aorta atingido depende do polo **negativo**. Mortalidade muito alta.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Polo da bateria em botão que mais lesa a mucosa:",
+   "enunciado": "Bateria no esôfago: no perfil, o lado do degrau, mais estreito, aponta para a frente. A estrutura em maior risco é:",
    "opcoes": [
-    "Negativo (lado mais estreito)",
-    "Positivo (lado mais largo)",
-    "Ambos igualmente",
-    "Nenhum"
+    "Traqueia",
+    "Aorta descendente",
+    "Coluna",
+    "Medula",
+    "Ducto torácico"
    ],
    "correta": 0,
-   "explicacao": "Geração de hidróxido.",
+   "explicacao": "O polo **negativo** (lado **estreito**) lesa mais. Para a **frente**: **traqueia** e fístula. Para **trás**: coluna e, no nível adequado, **aorta**. O laudo deve dizer a direção.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Ingestão de múltiplos ímãs:",
+   "enunciado": "Criança engoliu dois ímãs. Ambos estão no estômago. A conduta é:",
    "opcoes": [
-    "Risco de perfuração e fístula por atração entre alças",
-    "Sempre benigna",
-    "Só preocupa no esôfago",
-    "Indica bário"
+    "Endoscopia já",
+    "Esperar sair",
+    "Laxante em casa",
+    "Radiografia em 2 semanas",
+    "TC em 1 mês"
    ],
    "correta": 0,
-   "explicacao": "Necrose por pressão.",
+   "explicacao": "**Vários ímãs** ao alcance da endoscopia: **retirar**, antes que passem. No delgado sem sintoma: radiografias **seriadas**; se param ou há dor, cirurgia. RM **proibida**.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Segundo a ESPGHAN 2021, bateria além do esôfago em assintomático com diagnóstico precoce:",
+   "enunciado": "Bateria além do esôfago, em criança de 3 anos, percebida só 18 horas depois. Por que não basta esperar 7 a 14 dias?",
    "opcoes": [
-    "Radiografia de controle em 7-14 dias",
-    "Cirurgia imediata",
-    "TC obrigatória",
-    "Endoscopia imediata sempre"
+    "Ela pode ter lesado o esôfago",
+    "Ela já perdeu a carga",
+    "Ela não sai sozinha",
+    "Ela dissolveu",
+    "Ela virou ímã"
    ],
    "correta": 0,
-   "explicacao": "Se não eliminada antes.",
+   "explicacao": "O prazo longo vale para diagnóstico **precoce** (até **12 h**). No **tardio**, a passagem pode ter causado queimadura: considerar **endoscopia** e TC (ESPGHAN, 2021).",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Adolescente com tricotilomania e massa gástrica (imagens contrastadas e US). Diagnóstico:",
+   "enunciado": "Observe as imagens da massa gástrica em adolescente que arranca cabelo. Se a massa for grande, o tratamento usual é:",
    "opcoes": [
-    "Tricobezoar",
-    "Duplicação gástrica",
-    "Linfoma",
-    "Leiomioma"
+    "Cirurgia",
+    "Coca-Cola por sonda",
+    "Corticoide",
+    "Quimioterapia",
+    "Litotripsia"
    ],
    "correta": 0,
-   "explicacao": "Massa intraluminal com contraste nos interstícios.",
+   "explicacao": "O **tricobezoar** não se dissolve, e a retirada por endoscopia costuma **falhar**. **Gastrotomia**. **Fitobezoar** pode responder a refrigerante de cola. Apoio **psiquiátrico** evita recidiva.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos",
    "img": {
     "src": "img/rf_us_tricobezoar.jpg",
@@ -364,111 +390,120 @@
    }
   },
   {
-   "enunciado": "Aspecto ultrassonográfico do bezoar:",
+   "enunciado": "US do epigástrio: arco claro largo com sombra que esconde tudo atrás. O estômago vazio com gás também faz isso. O que favorece bezoar?",
    "opcoes": [
-    "Arco ecogênico superficial com sombra acústica densa",
-    "Massa anecoica com reforço",
-    "Alvo com halo hipoecoico",
-    "Massa vascular ao Doppler"
+    "Sombra limpa e fixa",
+    "Reverberação",
+    "Mudança com a posição",
+    "Fluxo ao Doppler",
+    "Camadas da parede"
    ],
    "correta": 0,
-   "explicacao": "Impede ver a massa inteira.",
+   "explicacao": "Cabelo e ar dão sombra **densa e limpa**. **Gás** solto dá sombra \"suja\" e muda. **TC**: massa **mosqueada** com ar preso, separada da parede. Procurar outro no delgado.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Síndrome de Rapunzel:",
+   "enunciado": "Tricobezoar com cauda que chega ao íleo. Por que revisar todo o delgado na cirurgia?",
    "opcoes": [
-    "Tricobezoar que se estende do estômago ao delgado",
-    "Volvo gástrico com cabelo",
-    "Duplicação duodenal",
-    "Lactobezoar no prematuro"
+    "Podem existir outros fragmentos",
+    "A cauda costuma ser tumor",
+    "Há sempre divertículo de Meckel",
+    "Há má rotação",
+    "Há linfoma"
    ],
    "correta": 0,
-   "explicacao": "Pode causar obstrução e perfuração.",
+   "explicacao": "Na síndrome de **Rapunzel**, a cauda pode **soltar** pedaços e obstruir. Puxá-la causa **perfuração** na borda do mesentério. Também **intussuscepção** e anemia.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Lactobezoar ocorre tipicamente em:",
+   "enunciado": "Prematuro em fórmula calórica, distendido. US: massa clara no estômago, com ar. O tratamento inicial é:",
    "opcoes": [
-    "Lactentes/prematuros com fórmula concentrada",
-    "Adolescentes com tricotilomania",
-    "Idosos gastrectomizados",
-    "Diabéticos com gastroparesia"
+    "Pausar a dieta e hidratar",
+    "Endoscopia de urgência",
+    "Cirurgia no mesmo dia",
+    "Enema",
+    "Quimioterapia"
    ],
    "correta": 0,
-   "explicacao": "Fitobezoar: fibras vegetais.",
+   "explicacao": "**Lactobezoar**: leite coagulado. Resolve com **jejum**, soro e lavagem suave. Fatores: fórmula **densa**, pouca água, esvaziamento **lento**. Diferencial: tumor não se desfaz.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Papel da seriografia na suspeita de refluxo gastroesofágico em lactente:",
+   "enunciado": "Seriografia em bebê com golfadas: cinco episódios de refluxo em 5 minutos e anatomia normal. O laudo deve concluir:",
    "opcoes": [
-    "Avaliar anatomia (má rotação, hérnia, estenose), não diagnosticar refluxo",
-    "Diagnosticar e quantificar refluxo",
-    "Substituir a pH-impedanciometria",
-    "Avaliar esvaziamento gástrico com precisão"
+    "Anatomia normal",
+    "Doença do refluxo grave",
+    "Esofagite",
+    "Indicação de cirurgia",
+    "Alergia ao leite"
    ],
    "correta": 0,
-   "explicacao": "Pouco sensível e específica para refluxo.",
+   "explicacao": "O exame não **quantifica** refluxo: depende de **sorte**, choro e volume. Serve para excluir **má rotação**, estenose e hérnia. Doença: clínica e **pH-impedância**.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Doença de Ménétrier na criança:",
+   "enunciado": "Menino de 4 anos com inchaço, albumina de 1,8 e pregas gástricas gigantes. PCR para CMV positiva. A evolução esperada é:",
    "opcoes": [
-    "Pregas gigantes, hipoalbuminemia, autolimitada, associada ao CMV",
-    "Maligna e progressiva",
-    "Causa de EHP",
-    "Associada a H. pylori obrigatoriamente"
+    "Cura em semanas",
+    "Gastrectomia",
+    "Câncer",
+    "Diálise",
+    "Doença por toda a vida"
    ],
    "correta": 0,
-   "explicacao": "Diferente da forma do adulto.",
+   "explicacao": "A **Ménétrier** infantil segue infecção por **CMV** (ou *H. pylori*) e **regride**. A do **adulto** é crônica e pode precisar de cetuximabe ou cirurgia. Perde proteína no **estômago**.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Doença que causa estreitamento antral em criança com infecções de repetição:",
+   "enunciado": "Menino com abscessos de repetição e antro estreito em toda a volta. A biópsia tem granulomas. O defeito está em:",
    "opcoes": [
-    "Doença granulomatosa crônica",
-    "Fibrose cística",
-    "Doença celíaca",
-    "Hirschsprung"
+    "Neutrófilos",
+    "Plaquetas",
+    "Linfócitos B",
+    "Hemácias",
+    "Complemento C1"
    ],
    "correta": 0,
-   "explicacao": "Diferencial: Crohn e gastrite eosinofílica.",
+   "explicacao": "Na **granulomatosa crônica**, o neutrófilo não gera **oxidantes**. O **antro** estreita e pode responder a **corticoide**. Imita **Crohn**. Outros: abscesso no **fígado** e pulmão.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Criança de 2 anos com vômitos e massa intramural na 2ª-3ª porção do duodeno, sem história de trauma. Pensar em:",
+   "enunciado": "Menino de 2 anos: hematoma na parede do duodeno. A família conta que caiu do sofá. O que o radiologista deve fazer?",
    "opcoes": [
-    "Hematoma duodenal por maus-tratos",
-    "Linfoma de Burkitt",
-    "Duplicação",
-    "Úlcera péptica"
+    "Alertar para maus-tratos",
+    "Aceitar a história",
+    "Pedir só coagulograma",
+    "Laudar tumor",
+    "Marcar retorno"
    ],
    "correta": 0,
-   "explicacao": "Duodeno comprimido contra a coluna.",
+   "explicacao": "Queda baixa não explica. Sugerir **inventário ósseo** e busca de lesão em pâncreas, **fígado** e cabeça. Causas aceitas: **guidão**, cinto, distúrbio da **coagulação**, biópsia.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Aspecto do hematoma duodenal na seriografia:",
+   "enunciado": "Três dias após golpe de guidão, a criança vomita verde. Seriografia: pregas da 2ª porção em mola enrolada. Sem gás livre, o tratamento é:",
    "opcoes": [
-    "Mola enrolada (coiled spring)",
-    "Sinal da corda",
-    "Saca-rolhas",
-    "Dupla bolha com microcólon"
+    "Sonda e nutrição",
+    "Cirurgia já",
+    "Radioterapia",
+    "Stent",
+    "Anticoagulação"
    ],
    "correta": 0,
-   "explicacao": "Massa intramural obstrutiva.",
+   "explicacao": "O **hematoma** da parede regride em **1 a 3 semanas**. Excluir **perfuração** (gás ou contraste fora) por TC. Mola também ocorre na **intussuscepção**.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Lesão associada a pesquisar no hematoma duodenal:",
+   "enunciado": "TC após trauma de guidão: hematoma do duodeno. Amilase subindo. O que examinar com atenção?",
    "opcoes": [
-    "Lesão pancreática",
-    "Lesão esplênica obrigatória",
-    "Fratura de fêmur",
-    "Hérnia inguinal"
+    "Pâncreas no colo",
+    "Cauda do baço",
+    "Adrenal",
+    "Bexiga",
+    "Reto"
    ],
    "correta": 0,
-   "explicacao": "Mesmo mecanismo de compressão.",
+   "explicacao": "A compressão contra a **coluna** lesa o **colo** do pâncreas. O **ducto** decide a conduta: **colangio-RM**. Ver também fratura de **Chance** em L1 a L3.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
@@ -492,27 +527,29 @@
    }
   },
   {
-   "enunciado": "Critérios de TC da síndrome da AMS:",
+   "enunciado": "TC de adolescente magra: ângulo entre aorta e mesentérica de 18° e distância de 6 mm. Ela não tem sintomas. O laudo deve dizer:",
    "opcoes": [
-    "Ângulo aortomesentérico ≤ 22-25° e distância ≤ 8 mm",
-    "Ângulo > 60° e distância > 20 mm",
-    "Dilatação do cólon",
-    "VMS à esquerda da AMS"
+    "Medida sem obstrução",
+    "Síndrome confirmada",
+    "Cirurgia indicada",
+    "Trombose",
+    "Aneurisma"
    ],
    "correta": 0,
-   "explicacao": "Com estômago e duodeno proximal distendidos.",
+   "explicacao": "A **síndrome** exige **sintomas** e estômago e duodeno **dilatados** até o cruzamento. Medidas (**≤ 22 a 25°** e **≤ 8 mm**) ocorrem em **magros** normais.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
-   "enunciado": "Situação clássica de síndrome da AMS em adolescente:",
+   "enunciado": "Adolescente operada de escoliose há 10 dias, vomita bile. Além da perda de peso, o que a cirurgia fez?",
    "opcoes": [
-    "Perda rápida de peso após cirurgia de escoliose",
-    "Obesidade",
-    "Gestação",
-    "Apendicite"
+    "Alongou o tronco e fechou o ângulo",
+    "Cortou os vasos do duodeno",
+    "Lesou a parede da aorta",
+    "Causou volvo",
+    "Gerou infecção"
    ],
    "correta": 0,
-   "explicacao": "Também gesso (síndrome do gesso), queimados, anorexia.",
+   "explicacao": "A correção **alonga** a coluna e **estreita** o ângulo **aortomesentérico**, que já perdeu gordura. Vômito cerca de 1 a 2 semanas depois. Melhora de **bruços** ou sobre o lado **esquerdo**.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   },
   {
@@ -536,15 +573,16 @@
    }
   },
   {
-   "enunciado": "Tratamento inicial da síndrome da AMS:",
+   "enunciado": "Síndrome da mesentérica superior em anorexia. Sonda passada além do bloqueio. O objetivo da dieta é repor:",
    "opcoes": [
-    "Conservador: nutrição para recuperar a gordura mesentérica",
-    "Duodenojejunostomia imediata",
-    "Gastrectomia",
-    "Embolização da AMS"
+    "Gordura do mesentério",
+    "Massa do músculo",
+    "Ferro",
+    "Água",
+    "Cálcio"
    ],
    "correta": 0,
-   "explicacao": "Cirurgia nos refratários.",
+   "explicacao": "Ganhar peso reabre o **ângulo**. Se a sonda não passa, nutrição pela **veia**. Falha após semanas: **duodenojejunostomia**. Cuidar de **realimentação** e da causa.",
    "ref": "Gore & Levine — Estômago e duodeno pediátricos"
   }
  ],
