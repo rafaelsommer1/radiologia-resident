@@ -16,39 +16,42 @@
  ],
  "questoes": [
   {
-   "enunciado": "O tumor hepático sólido benigno mais comum é o:",
+   "enunciado": "Mulher de 45 anos sem doença hepática nem câncer tem nódulo sólido incidental de 2 cm no US, descrito como hiperecogênico e homogêneo. Antes de ver outras imagens, qual é a hipótese mais provável?",
    "opcoes": [
     "Hemangioma",
-    "Adenoma",
+    "Adenoma hepatocelular",
     "Hiperplasia nodular focal",
-    "Angiomiolipoma"
+    "Metástase de cólon",
+    "Carcinoma hepatocelular"
    ],
    "correta": 0,
-   "explicacao": "**Hemangioma** é o mais comum.",
+   "explicacao": "O **hemangioma** é o tumor sólido benigno mais comum do fígado, mais frequente em **mulheres**. A **hiperplasia nodular focal** vem em segundo. A probabilidade muda com **cirrose** ou **câncer** conhecido, casos em que o US não basta.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "Achados de cisto hepático simples no US:",
+   "enunciado": "US do fígado: lesão anecoica de 3 cm com ecos fracos junto à parede anterior, que somem com a imagem harmônica. Há reforço posterior. O que são esses ecos?",
    "opcoes": [
-    "Anecoico, paredes finas, reforço acústico posterior, sem fluxo",
-    "Hiperecogênico com sombra",
-    "Hipoecogênico com halo",
-    "Septos espessos vascularizados"
+    "Artefato de reverberação",
+    "Hemorragia recente no cisto",
+    "Nódulo mural sólido",
+    "Septo espesso vascularizado",
+    "Gás no interior do cisto"
    ],
    "correta": 0,
-   "explicacao": "Cisto simples: **anecoico**, parede fina, **reforço posterior**.",
+   "explicacao": "A **reverberação** cria ecos falsos na parede **próxima** do cisto. A imagem **harmônica** e a mudança de ângulo os reduzem. O cisto simples é **anecoico**, de parede imperceptível, com **reforço posterior** e sem fluxo.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "A imagem mostra lesão anecoica com paredes finas e reforço acústico posterior no fígado. A conduta habitual é:",
+   "enunciado": "Mulher de 60 anos com achado incidental no fígado. Observe o US. A lesão mede 4 cm e não causa sintomas. Qual seria motivo para outro exame de imagem?",
    "opcoes": [
-    "Nenhum seguimento (cisto simples)",
-    "Biópsia",
-    "RM a cada 3 meses",
-    "Ressecção"
+    "Septo espesso ou nódulo na parede",
+    "Crescimento de 2 mm em 3 anos",
+    "Presença de outro cisto igual",
+    "Idade acima de 50 anos",
+    "Reforço acústico posterior"
    ],
    "correta": 0,
-   "explicacao": "**Cisto simples** típico não precisa de seguimento.",
+   "explicacao": "O **cisto simples** típico não precisa de **seguimento**, mesmo grande, se não há sintomas. **Septos espessos**, **nódulo**, calcificação grosseira ou debris pedem **RM com contraste**. Hemorragia pode simular septos, mas eles **não realçam**.",
    "ref": "Gore & Levine — Tumores hepáticos benignos",
    "img": {
     "src": "img/abd_cisto_hepatico_us.jpg",
@@ -59,87 +62,94 @@
    }
   },
   {
-   "enunciado": "Lesão cística hepática com septos espessos e nódulos murais que realçam sugere:",
+   "enunciado": "Mulher de 48 anos com cisto hepático de 9 cm no segmento IV. A RM mostra septos espessos que nascem de recuo da parede e nódulo que realça. A conduta é:",
    "opcoes": [
-    "Neoplasia cística mucinosa",
-    "Cisto simples",
-    "Hamartoma biliar",
-    "Hemangioma"
+    "Ressecção completa da lesão",
+    "Aspiração com esclerose por álcool",
+    "Destelhamento laparoscópico",
+    "RM de controle em 12 meses",
+    "Antiparasitário por três meses"
    ],
    "correta": 0,
-   "explicacao": "Septos/nódulos com realce: **neoplasia cística mucinosa**.",
+   "explicacao": "A **neoplasia cística mucinosa** ocorre quase só em **mulheres**, muitas vezes no **segmento IV**, e tem **estroma ovariano**. Aspirar ou **destelhar** leva a **recidiva**. **Nódulo** com realce sugere componente invasivo.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "Múltiplas lesões < 1,5 cm muito hiperintensas em T2, sem comunicação com ductos (céu estrelado), sugerem:",
+   "enunciado": "RM de mulher com câncer de mama: dezenas de lesões < 1 cm, com sinal muito alto em T2, irregulares, sem realce central e fora dos ductos. O que mais ajuda a afastar metástases?",
    "opcoes": [
-    "Hamartomas biliares (von Meyenburg)",
-    "Doença de Caroli",
-    "Metástases",
-    "Abscessos"
+    "Estabilidade e sinal de líquido em T2",
+    "Distribuição nos dois lobos do fígado",
+    "Número maior que vinte lesões",
+    "Sinal baixo na fase hepatobiliar",
+    "Tamanho menor que 1 cm"
    ],
    "correta": 0,
-   "explicacao": "**Von Meyenburg**: pequenas, T2 brilhante, sem comunicação.",
+   "explicacao": "Os **hamartomas biliares** (von Meyenburg) têm sinal de **líquido**, são pequenos, **uniformes** e **não se comunicam** com os ductos. Podem ter realce fino na borda. Tanto eles quanto metástases são **escuros na fase hepatobiliar**, que não os separa.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "O sinal do ponto central em ductos dilatados é característico de:",
+   "enunciado": "Homem de 23 anos com colangites repetidas. TC portal: cavidades císticas intra-hepáticas com ponto que realça no centro. Colangio-RM: comunicação com os ductos. O que é o ponto central?",
    "opcoes": [
-    "Doença de Caroli",
-    "Hamartomas biliares",
-    "Cisto hidático",
-    "Colangiocarcinoma"
+    "Ramo portal envolvido pelo ducto dilatado",
+    "Cálculo pigmentado aderido à parede",
+    "Pólipo do epitélio biliar com realce",
+    "Êmbolo séptico no interior do ducto",
+    "Artéria central nutridora da lesão"
    ],
    "correta": 0,
-   "explicacao": "**Caroli**: radícula portal no interior do ducto dilatado.",
+   "explicacao": "O **ponto central** é a **radícula portal** cercada pelo ducto ectásico, na **doença de Caroli**. Com **fibrose hepática congênita**, fala-se em **síndrome** de Caroli. Riscos: cálculos, colangite, abscesso e **colangiocarcinoma**.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "Aspecto típico do hemangioma no US:",
+   "enunciado": "US em paciente sem fatores de risco: nódulo hepático de 2,5 cm, hiperecogênico, homogêneo, com reforço posterior discreto. O Doppler colorido não mostra fluxo. Por que o fluxo não aparece?",
    "opcoes": [
-    "Hiperecogênico, homogêneo, bem delimitado",
-    "Anecoico com septos",
-    "Hipoecogênico com halo",
-    "Calcificado com sombra"
+    "O sangue corre devagar demais nos lagos vasculares",
+    "O nódulo é formado por gordura sem vasos",
+    "O nódulo é um cisto de conteúdo espesso",
+    "O nódulo está trombosado por completo",
+    "O nódulo recebe sangue só da veia porta"
    ],
    "correta": 0,
-   "explicacao": "Hemangioma: **hiperecogênico** homogêneo, leve reforço posterior.",
+   "explicacao": "O **hemangioma** é formado por **lagos vasculares** de fluxo muito **lento**, abaixo do limite do Doppler. A **ecogenicidade** vem das várias interfaces entre os espaços. O US com **microbolhas** mostra o enchimento.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "Em fígado esteatótico, o hemangioma pode parecer:",
+   "enunciado": "Homem com esteatose acentuada tem nódulo hipoecogênico de 2 cm no US, com reforço posterior. A RM mostra sinal muito alto em T2 e realce globular periférico. Por que o nódulo é escuro no US?",
    "opcoes": [
-    "Hipoecogênico",
-    "Anecoico",
-    "Com sombra acústica",
-    "Isoecogênico sempre"
+    "O fígado ao redor ficou mais ecogênico",
+    "O nódulo perdeu os lagos vasculares",
+    "O nódulo sofreu transformação maligna",
+    "O nódulo contém grande quantidade de ferro",
+    "A frequência do transdutor era baixa demais"
    ],
    "correta": 0,
-   "explicacao": "Contra fundo **esteatótico** (hiperecogênico), parece **hipoecogênico**.",
+   "explicacao": "A ecogenicidade é **relativa** ao fundo. Na **esteatose**, o fígado claro faz o **hemangioma** parecer **hipoecogênico**. O **reforço posterior** se mantém. Nesse cenário o US não é específico, e a **RM** resolve.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "O padrão de realce típico do hemangioma na TC/RM dinâmica é:",
+   "enunciado": "TC dinâmica: lesão de 5 cm com nódulos periféricos descontínuos de realce, que se unem em direção ao centro aos 5 minutos. Qual detalhe separa este padrão do realce de uma metástase?",
    "opcoes": [
-    "Periférico nodular descontínuo com preenchimento centrípeto",
-    "Hiper-realce arterial com washout",
-    "Realce em anel contínuo com centro necrótico",
-    "Sem realce"
+    "Descontinuidade do realce na periferia",
+    "Realce mais intenso na fase arterial",
+    "Presença de centro hipodenso",
+    "Diâmetro maior que 4 cm",
+    "Localização junto à cápsula"
    ],
    "correta": 0,
-   "explicacao": "**Periférico nodular descontínuo**, **centrípeto**, acompanhando o pool sanguíneo.",
+   "explicacao": "No **hemangioma**, o realce periférico é **nodular e descontínuo**, com enchimento **centrípeto**. Na **metástase**, forma um **anel contínuo**, que pode clarear na periferia. O **centro** pode não preencher nos dois casos.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "A imagem mostra TC em fases arterial e portal com lesões hepáticas com realce periférico e preenchimento progressivo. O realce nodular periférico deve ter atenuação:",
+   "enunciado": "Observe a TC das lesões hepáticas nas fases arterial e portal. Ao medir a densidade dos nódulos de realce em cada fase, com qual estrutura devem ser comparados?",
    "opcoes": [
-    "Igual à da aorta (pool sanguíneo) em cada fase",
-    "Maior que a da aorta",
-    "Igual à da gordura",
-    "Igual à do baço sempre"
+    "Aorta",
+    "Baço",
+    "Rim",
+    "Parênquima hepático",
+    "Músculo"
    ],
    "correta": 0,
-   "explicacao": "Hemangioma **segue o pool sanguíneo** em todas as fases.",
+   "explicacao": "O hemangioma segue o **pool sanguíneo**: na arterial, a densidade se aproxima da **aorta**; na portal, da **veia porta**. Realce periférico **menos** denso que o sangue levanta suspeita de **metástase** ou angiossarcoma.",
    "ref": "Gore & Levine — Tumores hepáticos benignos",
    "img": {
     "src": "img/abd_hemangioma_tc.jpg",
@@ -150,39 +160,42 @@
    }
   },
   {
-   "enunciado": "Hemangioma pequeno que realça homogeneamente na fase arterial (flash-filling) diferencia-se do CHC por:",
+   "enunciado": "RM de cirrótico: lesão de 1,2 cm com realce homogêneo na fase arterial, igual ao dos vasos nas fases seguintes e com sinal de líquido em T2. A conclusão é:",
    "opcoes": [
-    "Seguir o pool sanguíneo nas fases seguintes e ser muito hiperintenso em T2, sem washout",
-    "Apresentar washout e cápsula",
-    "Ter restrição verdadeira à difusão",
-    "Ter gordura intracelular"
+    "Hemangioma de enchimento rápido",
+    "Carcinoma hepatocelular pequeno",
+    "Metástase hipervascular",
+    "Nódulo displásico de alto grau",
+    "Pseudoaneurisma da artéria hepática"
    ],
    "correta": 0,
-   "explicacao": "**Flash-filling**: segue o sangue, T2 muito alto, **sem washout**.",
+   "explicacao": "O hemangioma de **enchimento rápido** mantém-se **igual ao sangue** e é **muito claro em T2**. O **CHC** clareia (**washout**) e tem T2 apenas moderado. Em **cirrose avançada**, hemangiomas podem fibrosar e perder o aspecto típico.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "Na RM, o hemangioma é tipicamente:",
+   "enunciado": "RM de paciente com tumor neuroendócrino: lesão hepática de 2 cm com sinal muito alto em T2, inclusive com TE de 180 ms. Por que o T2 isolado não confirma hemangioma?",
    "opcoes": [
-    "Muito hiperintenso em T2",
-    "Hipointenso em T2",
-    "Hiperintenso em T1",
-    "Com queda de sinal fora de fase"
+    "Metástases císticas ou vasculares também brilham",
+    "Hemangiomas perdem o sinal com TE longo",
+    "Hemangiomas são escuros em T2 com saturação",
+    "Metástases nunca têm sinal alto em T2",
+    "O gadolínio altera o sinal em T2 tardio"
    ],
    "correta": 0,
-   "explicacao": "T2 **muito hiperintenso** (lâmpada acesa).",
+   "explicacao": "O hemangioma mantém sinal alto com **TE longo**, mas metástases **neuroendócrinas**, císticas ou necróticas também. O **padrão de realce** decide: **globular descontínuo**, seguindo o sangue. A **difusão** pode mostrar T2 residual.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "A imagem mostra RM de lesão hiperintensa em T2, com realce na borda na fase arterial e preenchimento completo na fase tardia. O diagnóstico é:",
+   "enunciado": "Observe a RM da lesão hepática. Qual aspecto na fase tardia seria incompatível com o diagnóstico sugerido?",
    "opcoes": [
-    "Hemangioma",
-    "HNF",
-    "Adenoma",
-    "Metástase hipervascular"
+    "Lavagem com sinal menor que o do fígado",
+    "Preenchimento completo da lesão",
+    "Área central sem preenchimento",
+    "Sinal igual ao da veia porta",
+    "Realce persistente por 10 minutos"
    ],
    "correta": 0,
-   "explicacao": "Padrão clássico de **hemangioma**.",
+   "explicacao": "O conjunto de **T2 muito alto** e enchimento da periferia para o centro indica **hemangioma**. Ele **retém** contraste extracelular na fase tardia. **Lavagem** indica outra lesão. O **gadoxetato** cria pseudolavagem na fase de transição; usar só a fase **portal**.",
    "ref": "Gore & Levine — Tumores hepáticos benignos",
    "img": {
     "src": "img/abd_hemangioma_rm.jpg",
@@ -193,27 +206,29 @@
    }
   },
   {
-   "enunciado": "Na fase hepatobiliar com gadoxetato, o hemangioma é:",
+   "enunciado": "RM com gadoxetato em mulher com câncer de cólon: lesão de 2 cm com realce globular na arterial e sinal baixo aos 3 minutos e aos 20 minutos. Por que o sinal baixo aos 3 minutos não prova malignidade?",
    "opcoes": [
-    "Hipointenso",
-    "Hiperintenso",
-    "Isointenso sempre",
-    "Com realce em anel"
+    "O parênquima já capta o contraste e fica claro",
+    "O gadoxetato é eliminado apenas pelos rins",
+    "O contraste se deposita nas células de Kupffer",
+    "A lesão contém hepatócitos funcionantes",
+    "O fígado perde sinal pela presença de ferro"
    ],
    "correta": 0,
-   "explicacao": "Sem hepatócitos: **hipointenso** na fase hepatobiliar.",
+   "explicacao": "Aos 3 minutos (**fase de transição**), o **fígado** já capta gadoxetato, e lesões sem hepatócitos parecem lavar. É a **pseudolavagem** do hemangioma. Avaliar lavagem só na fase **portal** e somar o **T2**.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "A imagem mostra hemangioma volumoso com realce periférico nodular. Área central que não realça em hemangioma gigante corresponde a:",
+   "enunciado": "Homem de 50 anos com lesão hepática de 12 cm. Observe a TC. A área central não realça mesmo na fase tardia. A melhor conduta, sem sintomas, é:",
    "opcoes": [
-    "Fibrose, trombose ou degeneração cística",
-    "Tumor viável",
-    "Gordura",
-    "Calcificação obrigatória"
+    "Acompanhar, sem tratamento",
+    "Ressecar, pelo tamanho",
+    "Biopsiar a área central",
+    "Embolizar antes de romper",
+    "Drenar o centro liquefeito"
    ],
    "correta": 0,
-   "explicacao": "Centro do gigante: **fibrose/trombose/degeneração** sem realce.",
+   "explicacao": "No **hemangioma gigante**, o centro pode ter **fibrose, trombose ou degeneração cística** e nunca encher. **Tamanho** isolado não indica cirurgia, e a ruptura espontânea é rara. Trata-se por **sintomas** ou coagulopatia de consumo.",
    "ref": "Gore & Levine — Tumores hepáticos benignos",
    "img": {
     "src": "img/abd_hemangioma_gigante.jpg",
@@ -224,27 +239,29 @@
    }
   },
   {
-   "enunciado": "Hemangioma gigante com trombocitopenia e coagulopatia de consumo caracteriza a síndrome de:",
+   "enunciado": "Paciente com hemangioma hepático de 18 cm apresenta plaquetas de 40.000, fibrinogênio baixo e D-dímero alto. O que explica os exames?",
    "opcoes": [
-    "Kasabach-Merritt",
-    "Budd-Chiari",
-    "Klippel-Trénaunay obrigatoriamente",
-    "Osler-Weber-Rendu"
+    "Consumo de plaquetas e fatores dentro da lesão",
+    "Produção de heparina pelas células tumorais",
+    "Hiperesplenismo por hipertensão portal",
+    "Insuficiência hepática por invasão tumoral",
+    "Infiltração da medula óssea pelo tumor"
    ],
    "correta": 0,
-   "explicacao": "**Kasabach-Merritt**.",
+   "explicacao": "É a **coagulopatia de Kasabach-Merritt**: coagulação localizada nos lagos vasculares **consome** plaquetas e fibrinogênio. É **rara** no adulto e indica tratar a lesão (cirurgia ou embolização). Na infância, liga-se ao **hemangioendotelioma kaposiforme**.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "No US, a imagem mostra lesão hepática hiperecogênica e sua reprodução acima do diafragma. Esse fenômeno é o artefato de:",
+   "enunciado": "Observe o US: há uma lesão hiperecogênica no fígado e outra igual acima do diafragma. Como demonstrar que a segunda não é real?",
    "opcoes": [
-    "Imagem em espelho",
-    "Reverberação em cauda de cometa",
-    "Sombra acústica",
-    "Lobo lateral"
+    "Mudar o ângulo ou a janela do exame",
+    "Aumentar o ganho total da imagem",
+    "Repetir o exame com bexiga cheia",
+    "Aumentar a frequência do Doppler",
+    "Pedir TC de tórax com contraste"
    ],
    "correta": 0,
-   "explicacao": "O diafragma atua como refletor forte: **artefato em espelho**.",
+   "explicacao": "O **diafragma** com pulmão aerado reflete o feixe, e o aparelho coloca uma **cópia** mais profunda. A **imagem em espelho** some ou muda com o **ângulo**. O **derrame pleural** elimina o espelho, porque a interface com o ar desaparece.",
    "ref": "Gore & Levine — Tumores hepáticos benignos",
    "img": {
     "src": "img/abd_hemangioma_us_espelho.jpg",
@@ -255,27 +272,29 @@
    }
   },
   {
-   "enunciado": "A hiperplasia nodular focal é composta por:",
+   "enunciado": "Biópsia de lesão hepática em mulher de 30 anos: hepatócitos normais, septos fibrosos, artérias de parede espessa e proliferação de dúctulos. Qual característica de imagem decorre da presença dos dúctulos malformados e de hepatócitos ativos?",
    "opcoes": [
-    "Hepatócitos normais e ductos biliares malformados, com cicatriz central",
-    "Hepatócitos sem ductos biliares",
-    "Espaços vasculares cavernosos",
-    "Células de músculo liso e gordura"
+    "Retenção de gadoxetato na fase tardia",
+    "Queda de sinal na sequência fora de fase",
+    "Lavagem na fase portal da TC",
+    "Ausência de realce arterial",
+    "Calcificação da cicatriz central"
    ],
    "correta": 0,
-   "explicacao": "HNF: hepatócitos + **ductos** malformados + **cicatriz** central.",
+   "explicacao": "A **hiperplasia nodular focal** tem hepatócitos que captam o contraste e **dúctulos** sem drenagem normal: o gadoxetato fica **retido**. O **adenoma** não tem ductos. É resposta a **malformação arterial**, não neoplasia.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "Na TC, a HNF típica é:",
+   "enunciado": "TC de mulher de 28 anos: lesão de 4 cm com realce intenso e homogêneo na arterial, invisível na portal, exceto por centro fino hipodenso. Na fase tardia, esse centro realça. O que ele representa?",
    "opcoes": [
-    "Hiper-realçante homogênea na fase arterial e iso nas demais fases",
-    "Hipoatenuante em todas as fases",
-    "Com washout e cápsula",
-    "Com realce periférico nodular"
+    "Tecido fibroso com vasos, de realce lento",
+    "Necrose por crescimento rápido do tumor",
+    "Gordura madura em meio aos hepatócitos",
+    "Calcificação grosseira de lesão antiga",
+    "Trombo no interior da veia central"
    ],
    "correta": 0,
-   "explicacao": "HNF: lesão \"furtiva\", **hiper-realce arterial** homogêneo e iso nas demais.",
+   "explicacao": "A **cicatriz central** da hiperplasia nodular focal tem tecido **mixoide** e vasos: é clara em **T2** e realça **tarde**. No **fibrolamelar**, a cicatriz é **escura em T2**, muitas vezes **calcificada**, e a lesão é maior e heterogênea.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
@@ -299,15 +318,16 @@
    }
   },
   {
-   "enunciado": "Na fase hepatobiliar com gadoxetato, a HNF é tipicamente:",
+   "enunciado": "RM com gadoxetato: lesão de 3 cm clara na fase hepatobiliar, em mulher de 40 anos. Qual subtipo de adenoma pode ter o mesmo aspecto e merece ser excluído?",
    "opcoes": [
-    "Iso ou hiperintensa ao parênquima",
-    "Hipointensa",
-    "Sem sinal",
-    "Com washout"
+    "Com ativação da betacatenina",
+    "Inativado para HNF1α",
+    "Sonic hedgehog",
+    "Com hemorragia antiga",
+    "Esteatótico difuso"
    ],
    "correta": 0,
-   "explicacao": "HNF tem hepatócitos e ductos: **iso/hiperintensa** na fase hepatobiliar.",
+   "explicacao": "A maioria dos adenomas é **escura** na fase hepatobiliar. Os de **betacatenina** (e parte dos inflamatórios) expressam **OATP1B3** e podem ser claros. Como têm risco de **CHC**, a dúvida pede **biópsia**. Cicatriz e lobulação favorecem hiperplasia nodular.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
@@ -331,39 +351,42 @@
    }
   },
   {
-   "enunciado": "Massa hepática grande em adolescente, com cicatriz central hipointensa em T2 e calcificada, sem cirrose, sugere:",
+   "enunciado": "Jovem de 19 anos sem cirrose, com alfafetoproteína normal, tem massa hepática de 13 cm, heterogênea, com cicatriz central calcificada e escura em T2 e linfonodos no hilo. A conduta é:",
    "opcoes": [
-    "CHC fibrolamelar",
-    "HNF",
-    "Hemangioma",
-    "Adenoma"
+    "Ressecção com retirada dos linfonodos",
+    "Observação, por ser lesão benigna",
+    "Embolização isolada da artéria central",
+    "Suspender hormônio e repetir a RM",
+    "Antiparasitário e drenagem"
    ],
    "correta": 0,
-   "explicacao": "**Fibrolamelar**: cicatriz **T2 baixo** e **calcificada**.",
+   "explicacao": "O **carcinoma fibrolamelar** surge em **jovens sem cirrose**, com **AFP normal**. Linfonodos são comuns. A **cicatriz calcificada** e escura em T2 o separa da hiperplasia nodular focal. A **ressecção** é o melhor tratamento.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "Uma mulher jovem com HNF típica em uso de anticoncepcional deve:",
+   "enunciado": "Mulher de 29 anos usa anticoncepcional e tem hiperplasia nodular focal típica de 5 cm na RM. Ela planeja engravidar. A orientação correta é:",
    "opcoes": [
-    "Ser tranquilizada, sem necessidade de suspender o anticoncepcional ou de seguimento",
-    "Suspender o anticoncepcional e ressecar",
-    "Fazer biópsia",
-    "Fazer embolização"
+    "Manter o hormônio se quiser; gravidez liberada",
+    "Suspender o hormônio e ressecar antes da gravidez",
+    "Fazer embolização antes da gravidez",
+    "Evitar a gravidez pelo risco de ruptura",
+    "Repetir a biópsia a cada trimestre"
    ],
    "correta": 0,
-   "explicacao": "HNF não tem potencial maligno; não é preciso suspender o anticoncepcional.",
+   "explicacao": "A hiperplasia nodular focal **não maligniza** e quase nunca sangra. Com aspecto **típico**, não precisa de seguimento, de suspender o **anticoncepcional** nem de evitar **gravidez**. O cuidado com hormônio e gravidez vale para o **adenoma**.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "O adenoma hepatocelular difere da HNF por:",
+   "enunciado": "Duas lesões hepáticas com realce arterial homogêneo em mulher de 35 anos. A lesão A é clara e a B é escura na fase hepatobiliar. Qual diferença do tecido explica o comportamento de B?",
    "opcoes": [
-    "Não ter ductos biliares, sendo geralmente hipointenso na fase hepatobiliar",
-    "Ter cicatriz central",
-    "Ter ductos biliares abundantes",
-    "Nunca sangrar"
+    "Falta de ductos e captação reduzida",
+    "Excesso de células de Kupffer",
+    "Presença de lagos vasculares",
+    "Presença de estroma ovariano",
+    "Depósito de amiloide"
    ],
    "correta": 0,
-   "explicacao": "Adenoma **sem ductos**: hipointenso na fase hepatobiliar (exceto parte dos β-catenina).",
+   "explicacao": "O **adenoma** (B) não tem **ductos** e em geral expressa pouco **OATP1B3**: fica **escuro**. A **hiperplasia nodular focal** (A) retém contraste. Metástase e CHC também são escuros, e por isso o achado se lê com a **clínica**.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
@@ -387,111 +410,120 @@
    }
   },
   {
-   "enunciado": "Adenoma com queda homogênea do sinal na sequência fora de fase corresponde ao subtipo:",
+   "enunciado": "RM de adenoma de 4 cm em mulher: queda homogênea e acentuada do sinal fora de fase, realce arterial moderado e sem retenção tardia. O que esse subtipo indica sobre o risco?",
    "opcoes": [
-    "Inativado para HNF1α",
-    "Inflamatório",
-    "β-catenina",
-    "Sonic hedgehog"
+    "Baixo risco de malignização",
+    "Alto risco de malignização",
+    "Risco certo de sangramento",
+    "Risco de trombose portal",
+    "Risco igual ao da metástase"
    ],
    "correta": 0,
-   "explicacao": "**HNF1α**: **gordura intracelular** difusa.",
+   "explicacao": "O adenoma **inativado para HNF1α** tem **gordura** difusa nos hepatócitos. É o de **menor risco** entre os subtipos principais, sobretudo abaixo de 5 cm. **Adenomatose** familiar e diabetes MODY3 associam-se a mutação germinativa.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "Adenoma com hiperintensidade em T2 em faixa periférica (sinal do atol) e realce persistente sugere o subtipo:",
+   "enunciado": "Mulher de 38 anos, obesa, com febre baixa e PCR elevada. RM: lesão de 6 cm com faixa periférica muito clara em T2 e realce arterial intenso que persiste. Qual é a complicação mais ligada a esse subtipo?",
    "opcoes": [
-    "Inflamatório",
-    "HNF1α",
-    "β-catenina",
-    "Não classificado"
-   ],
-   "correta": 0,
-   "explicacao": "**Inflamatório**: T2 alto, **sinal do atol**, realce persistente.",
-   "ref": "Gore & Levine — Tumores hepáticos benignos"
-  },
-  {
-   "enunciado": "O subtipo de adenoma com maior risco de transformação maligna é o:",
-   "opcoes": [
-    "β-catenina ativado",
-    "HNF1α inativado",
-    "Inflamatório",
-    "Sonic hedgehog"
-   ],
-   "correta": 0,
-   "explicacao": "**β-catenina**: maior risco de CHC.",
-   "ref": "Gore & Levine — Tumores hepáticos benignos"
-  },
-  {
-   "enunciado": "Fator associado ao adenoma hepatocelular:",
-   "opcoes": [
-    "Anticoncepcional oral e esteroides anabolizantes",
-    "Hepatite B obrigatória",
-    "Cirrose",
-    "Esquistossomose"
-   ],
-   "correta": 0,
-   "explicacao": "**Estrogênios**, **anabolizantes**, obesidade, glicogenoses.",
-   "ref": "Gore & Levine — Tumores hepáticos benignos"
-  },
-  {
-   "enunciado": "Indicação habitual de ressecção de adenoma hepatocelular:",
-   "opcoes": [
-    "Qualquer adenoma em homem ou ≥ 5 cm persistente em mulher",
-    "Qualquer adenoma < 2 cm em mulher",
-    "Adenoma com gordura",
-    "Nunca"
-   ],
-   "correta": 0,
-   "explicacao": "Ressecar: **homens** (qualquer tamanho) e **≥ 5 cm** persistente.",
-   "ref": "Gore & Levine — Tumores hepáticos benignos"
-  },
-  {
-   "enunciado": "A complicação aguda mais temida do adenoma é:",
-   "opcoes": [
-    "Hemorragia intratumoral ou subcapsular",
+    "Hemorragia",
     "Colangite",
     "Trombose portal",
-    "Abscesso"
+    "Abscesso",
+    "Fístula arteriovenosa"
    ],
    "correta": 0,
-   "explicacao": "**Hemorragia**, sobretudo > 5 cm e na gestação.",
+   "explicacao": "O **adenoma inflamatório** associa-se a **obesidade** e álcool, com **sinal do atol** em T2 e realce persistente. É o subtipo que **mais sangra**. Cerca de 10% também têm mutação da **betacatenina**, com risco de malignização.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "Lesão hepática com gordura macroscópica em paciente com esclerose tuberosa sugere:",
+   "enunciado": "Homem de 32 anos usa anabolizante e tem adenoma de 3 cm com mutação da betacatenina no éxon 3. A conduta é:",
+   "opcoes": [
+    "Ressecção, apesar do tamanho",
+    "Suspender o anabolizante e dar alta",
+    "RM em 12 meses, sem outra medida",
+    "Embolização só se houver sangramento",
+    "Biópsia repetida a cada 6 meses"
+   ],
+   "correta": 0,
+   "explicacao": "**Sexo masculino**, **anabolizante** e **betacatenina no éxon 3** elevam o risco de **CHC**. Nesses casos, resseca-se **em qualquer tamanho**. A mutação dos éxons **7 e 8** tem risco menor de malignizar, mas pode sangrar.",
+   "ref": "Gore & Levine — Tumores hepáticos benignos"
+  },
+  {
+   "enunciado": "Mulher de 27 anos tem três adenomas hepáticos de até 3 cm, uso de anticoncepcional há 9 anos e IMC de 36. Quais medidas têm mais chance de reduzir as lesões?",
+   "opcoes": [
+    "Suspender o hormônio e perder peso",
+    "Manter o hormônio e tomar ferro",
+    "Trocar o hormônio por outro com mais estrogênio",
+    "Iniciar corticoide e repetir a RM",
+    "Fazer antiviral e vigilância semestral"
+   ],
+   "correta": 0,
+   "explicacao": "O **estrogênio** e a **obesidade** estimulam os adenomas. **Suspender** o hormônio e **emagrecer** podem reduzi-los. Outros fatores: **anabolizantes** e **glicogenoses**. **Hepatite B** e cirrose se ligam ao **CHC**.",
+   "ref": "Gore & Levine — Tumores hepáticos benignos"
+  },
+  {
+   "enunciado": "Quatro pacientes têm adenoma confirmado. Em qual a ressecção é indicada já no diagnóstico?",
+   "opcoes": [
+    "Homem com lesão de 3 cm",
+    "Mulher com lesão de 4 cm",
+    "Mulher com lesão HNF1α de 2 cm",
+    "Mulher com lesão de 6 cm, ainda usando hormônio",
+    "Mulher com cinco lesões de 1 cm"
+   ],
+   "correta": 0,
+   "explicacao": "Em **homens**, resseca-se em **qualquer tamanho** (EASL 2016). Em **mulheres**, suspende-se o hormônio e reavalia-se em **6 meses**; opera-se se persistir **≥ 5 cm** ou crescer. O **número** de lesões não muda a regra, que vale para a maior.",
+   "ref": "Gore & Levine — Tumores hepáticos benignos"
+  },
+  {
+   "enunciado": "Mulher de 34 anos com dor súbita e queda da pressão. TC sem contraste: massa hepática de 8 cm com áreas de 65 UH e líquido denso no peritônio. Após a reposição de volume, o tratamento inicial preferido é:",
+   "opcoes": [
+    "Embolização arterial",
+    "Hepatectomia de urgência",
+    "Transplante hepático",
+    "Drenagem percutânea",
+    "Observação sem intervenção"
+   ],
+   "correta": 0,
+   "explicacao": "**Adenoma** roto é a principal hipótese em mulher **jovem**. A **embolização** controla o sangramento e adia a cirurgia, com menor mortalidade que a hepatectomia de **urgência**. Risco maior: **> 5 cm**, subtipo inflamatório, gestação. Em cirrótico, pensar em **CHC** roto.",
+   "ref": "Gore & Levine — Tumores hepáticos benignos"
+  },
+  {
+   "enunciado": "Mulher de 30 anos com angiofibromas na face e tumores gordurosos nos dois rins. O fígado tem nódulo de 3 cm com áreas de −40 UH e vasos centrais calibrosos. O diagnóstico do nódulo hepático é:",
    "opcoes": [
     "Angiomiolipoma",
-    "Adenoma HNF1α",
+    "Adenoma esteatótico",
+    "Metástase de lipossarcoma",
     "Hemangioma",
-    "HNF"
+    "Esteatose focal"
    ],
    "correta": 0,
-   "explicacao": "**Angiomiolipoma**: gordura macroscópica, esclerose tuberosa.",
+   "explicacao": "O **angiomiolipoma** hepático tem **gordura macroscópica** (UH negativa) e **vasos** calibrosos. A minoria se associa a **esclerose tuberosa**, ao contrário dos renais múltiplos. O **CHC** também pode conter gordura; pesar cirrose e lavagem.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "Área hipoecogênica geográfica junto à fossa da vesícula em fígado esteatótico, sem efeito de massa, corresponde mais provavelmente a:",
+   "enunciado": "US de homem com esteatose: área hipoecogênica geográfica junto à vesícula. Na RM, ela mantém o sinal fora de fase, enquanto o fígado ao redor perde. A interpretação é:",
    "opcoes": [
-    "Preservação focal de gordura",
-    "Metástase",
-    "Adenoma",
-    "Abscesso"
+    "Parênquima poupado da gordura",
+    "Metástase de tumor hipovascular",
+    "Adenoma com gordura intracelular",
+    "Infiltração de câncer da vesícula",
+    "Fibrose por radiação antiga"
    ],
    "correta": 0,
-   "explicacao": "**Preservação focal** em locais típicos, sem efeito de massa.",
+   "explicacao": "A área **poupada** mantém o sinal porque tem **menos gordura** que o fígado ao redor. A drenagem pelas **veias císticas** explica o local. A lesão com gordura faria o **contrário**: perderia sinal. Vasos sem desvio confirmam.",
    "ref": "Gore & Levine — Tumores hepáticos benignos"
   },
   {
-   "enunciado": "A imagem mostra TC em fase portal com lesão hepática de realce periférico nodular. Para lesão hiperecogênica típica no US em paciente de baixo risco, sem cirrose e sem câncer, a conduta segundo as diretrizes é:",
+   "enunciado": "Mulher de 42 anos sem câncer nem hepatopatia tem lesão achada em US de rotina e estudada por TC. Observe a imagem. Ela pergunta sobre o próximo exame. A resposta é:",
    "opcoes": [
-    "Considerar hemangioma, sem necessidade de seguimento",
-    "Biópsia",
-    "PET/TC",
-    "Ressecção"
+    "Não é preciso controle por imagem",
+    "RM semestral por 5 anos",
+    "Biópsia para confirmar",
+    "PET-CT com FDG em 3 meses",
+    "Arteriografia hepática"
    ],
    "correta": 0,
-   "explicacao": "Hemangioma típico em baixo risco: **sem seguimento** (ACG 2024).",
+   "explicacao": "O realce **nodular periférico descontínuo** é típico de **hemangioma**. Em paciente de **baixo risco**, não há necessidade de seguimento. Em **cirrose** ou **câncer** conhecido, um nódulo hiperecogênico no US pede **TC ou RM** dinâmica.",
    "ref": "Gore & Levine — Tumores hepáticos benignos",
    "img": {
     "src": "img/abd_hemangioma_tc_pv.jpg",

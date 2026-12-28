@@ -11,63 +11,68 @@
  ],
  "questoes": [
   {
-   "enunciado": "A via de infecção mais comum do abscesso hepático piogênico atualmente é:",
+   "enunciado": "Homem de 70 anos com cálculo no colédoco, febre e múltiplas lesões hepáticas de até 2 cm nos dois lobos, com realce em anel. Além do antibiótico, o que é indispensável?",
    "opcoes": [
-    "Biliar (colangite ascendente)",
-    "Portal",
-    "Hematogênica arterial",
-    "Trauma"
+    "Desobstruir a via biliar",
+    "Embolizar a artéria hepática",
+    "Drenar cada uma das lesões",
+    "Ressecar o lobo direito",
+    "Iniciar metronidazol isolado"
    ],
    "correta": 0,
-   "explicacao": "**Biliar**.",
+   "explicacao": "A via **biliar** é a origem mais comum do abscesso piogênico. **Colangite ascendente** dá abscessos **múltiplos e pequenos**, que não se drenam um a um. A **drenagem biliar** (CPRE ou percutânea) controla o foco.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "Abscesso hepático associado a apendicite ou diverticulite chega ao fígado pela via:",
+   "enunciado": "Homem de 45 anos com diverticulite tem febre e abscesso no lobo direito do fígado. A TC mostra gás e falha de enchimento na veia mesentérica inferior. Qual é a ligação entre os achados?",
    "opcoes": [
-    "Portal (pileflebite)",
-    "Biliar",
-    "Arterial",
-    "Linfática"
+    "Pileflebite com embolização portal",
+    "Colangite ascendente por cálculo",
+    "Endocardite com êmbolo arterial",
+    "Fístula entre o cólon e o fígado",
+    "Extensão direta pelo ligamento redondo"
    ],
    "correta": 0,
-   "explicacao": "Via **portal**.",
+   "explicacao": "Diverticulite e apendicite podem causar **tromboflebite séptica** das mesentéricas e da **porta** (**pileflebite**). Os êmbolos chegam ao fígado, mais no lobo **direito**. Tratam-se foco, abscesso e infecção; a anticoagulação é discutida.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "O sinal do 'cluster' na TC de abscesso piogênico corresponde a:",
+   "enunciado": "TC de paciente com febre: grupo de pequenas lesões hipodensas próximas, algumas já unidas, no segmento VIII. O que esse arranjo sugere e o que implica para a drenagem?",
    "opcoes": [
-    "Pequenos abscessos agrupados que coalescem numa cavidade",
-    "Lesão única subcapsular",
-    "Calcificação em casca de ovo",
-    "Vesículas-filhas"
+    "Abscesso piogênico em fusão; pode exigir mais de um cateter",
+    "Abscesso amebiano; drenagem é sempre obrigatória",
+    "Metástases agrupadas; biópsia de cada lesão",
+    "Cisto hidático com vesículas; punção proibida",
+    "Doença de Caroli; drenagem por via endoscópica"
    ],
    "correta": 0,
-   "explicacao": "**Cluster**: coalescência (biliar/portal).",
+   "explicacao": "O **sinal do agrupamento** mostra abscessos **piogênicos** que se unem em cavidade **septada**. Um cateter pode não esvaziar todos os espaços. O **amebiano** tende a ser **único** e sem septos.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "O sinal do duplo alvo do abscesso piogênico na TC é formado por:",
+   "enunciado": "TC portal de lesão hepática: centro hipodenso, anel interno que realça e faixa externa hipodensa, que na fase tardia iguala o fígado. O que representa a faixa externa?",
    "opcoes": [
-    "Centro hipodenso, anel interno que realça e halo externo hipodenso de edema",
-    "Dois cistos concêntricos calcificados",
-    "Duas lesões satélites",
-    "Vaso central e cápsula"
+    "Edema do parênquima vizinho",
+    "Cápsula fibrosa do tumor",
+    "Pericisto calcificado",
+    "Sangue na borda da lesão",
+    "Gordura poupada ao redor"
    ],
    "correta": 0,
-   "explicacao": "Pus, parede realçante, **edema**.",
+   "explicacao": "No **duplo alvo**, o centro é **pus**, o anel interno é a **parede** inflamada e o externo é **edema**. É mais visto no abscesso piogênico, mas o amebiano pode ter halo semelhante. **Metástase necrótica** é o principal imitador.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "A imagem mostra abscesso hepático com pequena bolha de gás. Gás em abscesso hepático sugere principalmente:",
+   "enunciado": "Homem de 58 anos com febre e glicemia de 380 mg/dL. Observe a TC. Ele se queixa também de visão turva há um dia. Qual avaliação é urgente?",
    "opcoes": [
-    "Klebsiella ou anaeróbios (ou fístula intestinal)",
-    "Amebíase",
-    "Hidatidose",
-    "Candidíase"
+    "Exame oftalmológico",
+    "Colonoscopia",
+    "Cintilografia óssea",
+    "Endoscopia digestiva",
+    "Punção lombar"
    ],
    "correta": 0,
-   "explicacao": "Gás: **Klebsiella**, anaeróbios.",
+   "explicacao": "O **gás** em diabético sugere ***Klebsiella pneumoniae***, cujas cepas hipervirulentas causam **endoftalmite**, meningite e êmbolos pulmonares. A perda visual pode ser **rápida e definitiva**. Gás também surge por anaeróbios e **fístula** intestinal.",
    "ref": "Gore & Levine — Infecções hepáticas focais",
    "img": {
     "src": "img/abd_abscesso_hepatico_klebsiella.jpg",
@@ -78,15 +83,16 @@
    }
   },
   {
-   "enunciado": "Abscesso hepático monomicrobiano, criptogênico, em diabético asiático, com endoftalmite, sugere:",
+   "enunciado": "Abscesso hepático único por *Klebsiella* em homem sem doença biliar. Após o tratamento, qual exame é sugerido para investigar a porta de entrada?",
    "opcoes": [
-    "Klebsiella pneumoniae hipervirulenta",
-    "Entamoeba histolytica",
-    "Echinococcus granulosus",
-    "Candida albicans"
+    "Colonoscopia",
+    "Broncoscopia",
+    "Cistoscopia",
+    "Ecocardiograma transesofágico",
+    "Punção de medula óssea"
    ],
    "correta": 0,
-   "explicacao": "**Klebsiella** K1/K2: metástases sépticas.",
+   "explicacao": "O abscesso **criptogênico** por ***Klebsiella*** associa-se a **câncer colorretal** oculto em estudos, sobretudo asiáticos. Sugere-se **colonoscopia** na recuperação. **Diabetes** é o principal fator de risco. Cepas **K1 e K2** são as mais invasivas.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
@@ -110,15 +116,16 @@
    }
   },
   {
-   "enunciado": "Gás numa lesão hepática dois dias após quimioembolização, sem sinais clínicos de infecção, é:",
+   "enunciado": "Dois dias após quimioembolização de CHC, o paciente tem 37,8 °C, dor leve e bolhas de gás na lesão tratada. Leucócitos normais. A conduta é:",
    "opcoes": [
-    "Esperado e geralmente estéril",
-    "Diagnóstico de abscesso",
-    "Sinal de fístula aortoentérica",
-    "Indicação de cirurgia"
+    "Observar; o gás é esperado",
+    "Drenar a lesão tratada",
+    "Operar para retirar a necrose",
+    "Repetir a embolização",
+    "Iniciar antifúngico"
    ],
    "correta": 0,
-   "explicacao": "Gás pós-**TACE/ablação** é esperado.",
+   "explicacao": "Pequenas **bolhas** surgem na necrose **estéril** após quimioembolização ou ablação, com a **síndrome pós-embolização**. Suspeitar de abscesso se houver **febre persistente**, gás que **aumenta**, nível líquido ou **esfincterotomia/anastomose biliar** prévia.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
@@ -142,15 +149,16 @@
    }
   },
   {
-   "enunciado": "A imagem mostra CEUS de lesão hepática. O achado do abscesso no CEUS é:",
+   "enunciado": "Lesão hepática de 6 cm, sólida no US comum, em paciente com febre. Observe o estudo com microbolhas. Como o exame muda a decisão sobre drenar?",
    "opcoes": [
-    "Realce da parede e dos septos com centro sem realce",
-    "Realce globular periférico centrípeto",
-    "Lavagem precoce de todo o conteúdo",
-    "Realce homogêneo do centro"
+    "Mostra quanto do conteúdo é líquido",
+    "Identifica a bactéria responsável",
+    "Exclui comunicação com a via biliar",
+    "Define a sensibilidade ao antibiótico",
+    "Mede a pressão no interior da cavidade"
    ],
    "correta": 0,
-   "explicacao": "Centro de **pus sem realce**.",
+   "explicacao": "O abscesso imaturo parece **sólido** no US. Nas microbolhas, **parede e septos** realçam, e as áreas **sem realce** são pus ou necrose. Muito tecido que realça indica **esperar** e manter antibiótico. O contraste também confirma a **posição do cateter**.",
    "ref": "Gore & Levine — Infecções hepáticas focais",
    "img": {
     "src": "img/abd_abscesso_ceus.jpg",
@@ -161,51 +169,55 @@
    }
   },
   {
-   "enunciado": "Tratamento usual de abscesso piogênico hepático unilocular de 7 cm:",
+   "enunciado": "Abscesso hepático piogênico único de 7 cm, unilocular, em paciente estável. Qual tratamento tem maior chance de sucesso?",
    "opcoes": [
-    "Antibiótico e drenagem percutânea guiada por imagem",
-    "Ressecção hepática imediata",
-    "Apenas observação",
-    "Quimioembolização"
+    "Antibiótico e cateter percutâneo",
+    "Antibiótico sem drenagem",
+    "Antibiótico e aspiração única de 5 mL",
+    "Hepatectomia sem antibiótico",
+    "Metronidazol em dose única"
    ],
    "correta": 0,
-   "explicacao": "**Drenagem percutânea** + antibiótico.",
+   "explicacao": "Abscessos **> 5 cm** drenam-se com **cateter**; os menores podem ser tratados com **antibiótico**, com ou sem **aspiração**. A cirurgia fica para falha, ruptura ou doença biliar que exija operação. Colher **cultura** antes de ajustar o antibiótico.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "O agente do abscesso amebiano chega ao fígado pela:",
+   "enunciado": "Por que o abscesso amebiano predomina no lobo direito do fígado?",
    "opcoes": [
-    "Veia porta",
-    "Artéria hepática",
-    "Via biliar",
-    "Via linfática"
+    "Recebe mais do sangue da mesentérica superior",
+    "Tem mais ductos ligados ao duodeno",
+    "É o único lobo sem células de Kupffer",
+    "É alcançado direto pelo diafragma",
+    "Recebe mais sangue da artéria esplênica"
    ],
    "correta": 0,
-   "explicacao": "*E. histolytica*: **portal**.",
+   "explicacao": "A ***Entamoeba histolytica*** invade o **ceco** e o cólon direito e segue pela **mesentérica superior**. Esse sangue vai de preferência ao lobo **direito**. Menos da metade dos pacientes tem **diarreia** na hora do diagnóstico.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "Achado típico do abscesso amebiano:",
+   "enunciado": "Homem de 34 anos, morador de área sem saneamento, com febre e dor no ombro direito. US: lesão única de 8 cm, junto à cápsula do segmento VII, com ecos finos e homogêneos. Qual resposta ao tratamento reforça a hipótese?",
    "opcoes": [
-    "Lesão única, arredondada, subcapsular no lobo direito, parede lisa e sem septos",
-    "Múltiplos microabscessos em alvo",
-    "Cisto com vesículas-filhas",
-    "Massa infiltrativa calcificada"
+    "Melhora em 3 dias com metronidazol",
+    "Melhora em 3 dias com albendazol",
+    "Melhora só após drenagem ampla",
+    "Desaparecimento da lesão em 1 semana",
+    "Melhora com corticoide"
    ],
    "correta": 0,
-   "explicacao": "**Único, periférico, lobo direito**.",
+   "explicacao": "O abscesso **amebiano** é **único**, redondo, **subcapsular**, no lobo direito, com ecos **finos** e parede pouco visível. Melhora em **72 horas** com **metronidazol**. Falta de resposta sugere infecção bacteriana ou outro diagnóstico.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "A imagem mostra abscesso hepático amebiano. O diagnóstico costuma ser confirmado por:",
+   "enunciado": "Homem de 40 anos com febre após viagem a área endêmica. Observe a TC. A sorologia para ameba é positiva em título alto e as hemoculturas são negativas. Precisa de aspiração diagnóstica?",
    "opcoes": [
-    "Sorologia (ou antígeno) para Entamoeba",
-    "Aspiração de rotina com cultura",
-    "Biópsia hepática",
-    "PET-CT"
+    "Não; tratar e reavaliar em 3 a 5 dias",
+    "Sim; todo caso exige cultura do pus",
+    "Sim; a sorologia não tem valor na fase aguda",
+    "Não; a lesão exige ressecção",
+    "Sim; só o pus mostra cistos do parasita"
    ],
    "correta": 0,
-   "explicacao": "**Sorologia**; pus em pasta de anchova raramente tem trofozoítos.",
+   "explicacao": "A **sorologia** é positiva em mais de 90% e, com quadro típico, dispensa punção. O pus em **pasta de anchova** raramente tem trofozoítos. Aspira-se por **dúvida**, falta de resposta, lesão muito grande ou risco de **ruptura**.",
    "ref": "Gore & Levine — Infecções hepáticas focais",
    "img": {
     "src": "img/abd_abscesso_amebiano.jpg",
@@ -216,63 +228,68 @@
    }
   },
   {
-   "enunciado": "A complicação mais grave do abscesso amebiano do lobo esquerdo é a ruptura para o:",
+   "enunciado": "Abscesso amebiano de 6 cm no segmento II, com 3 mm de parênquima até a cápsula superior. Qual complicação justifica drenagem precoce?",
    "opcoes": [
-    "Pericárdio",
-    "Peritônio",
-    "Rim",
-    "Estômago"
+    "Tamponamento cardíaco",
+    "Fístula com o rim esquerdo",
+    "Trombose da veia esplênica",
+    "Obstrução do duodeno",
+    "Isquemia do cólon"
    ],
    "correta": 0,
-   "explicacao": "Lobo esquerdo: **pericárdio**.",
+   "explicacao": "O lobo **esquerdo** está sob o **pericárdio**: a ruptura causa **tamponamento** e alta mortalidade. Por isso se drena mais cedo nesse lobo. No lobo direito, a ruptura vai para **pleura**, pulmão ou peritônio.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "Tratamento de primeira linha do abscesso amebiano não complicado:",
+   "enunciado": "Abscesso amebiano não complicado de 5 cm, em melhora após 10 dias de metronidazol. O que falta para completar o tratamento?",
    "opcoes": [
-    "Metronidazol",
-    "Drenagem cirúrgica",
-    "Albendazol",
-    "Anfotericina"
+    "Amebicida de ação na luz do intestino",
+    "Drenagem para evitar recidiva",
+    "Albendazol por três ciclos",
+    "Vacinação contra pneumococo",
+    "Ressecção do segmento acometido"
    ],
    "correta": 0,
-   "explicacao": "**Metronidazol**; drenagem só em casos selecionados.",
+   "explicacao": "O **metronidazol** (ou tinidazol) trata a doença **invasiva**, mas não elimina os **cistos** do cólon. Segue-se um agente **luminal**, como paromomicina ou teclozana. A **drenagem** não é rotina.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "Abscesso amebiano tratado com melhora clínica, mas com lesão residual na US após 2 meses:",
+   "enunciado": "Dois meses após tratar abscesso amebiano, o paciente está bem, com exames normais. O US mostra cavidade hipoecoica de 3 cm, que antes media 7 cm. A conduta é:",
    "opcoes": [
-    "Esperado: a resolução na imagem é lenta",
-    "Indica falha e exige cirurgia",
-    "Indica hidatidose",
-    "Indica malignidade"
+    "Observar; a imagem demora a normalizar",
+    "Repetir metronidazol por 30 dias",
+    "Drenar a cavidade residual",
+    "Biopsiar a parede da lesão",
+    "Trocar o tratamento por albendazol"
    ],
    "correta": 0,
-   "explicacao": "Resolução **lenta** (meses).",
+   "explicacao": "A resolução na imagem leva **meses**, às vezes mais de um ano, e pode restar cavidade **cística**. O controle é **clínico**. Nova febre, crescimento ou gás é que indicam reavaliar.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "Paciente neutropênico em recuperação, com febre, e múltiplas lesões hepáticas e esplênicas em 'roda dentro de roda' na US:",
+   "enunciado": "Menino com leucemia volta a ter febre quando os neutrófilos sobem. US: pequenas lesões em alvo no fígado e no baço. Por que as lesões ficaram visíveis só agora?",
    "opcoes": [
-    "Candidíase hepatoesplênica",
-    "Abscesso amebiano",
-    "Metástases de melanoma",
-    "Hemangiomatose"
+    "A resposta inflamatória depende dos neutrófilos",
+    "O antifúngico causa necrose do parênquima",
+    "A leucemia infiltrou o fígado e o baço",
+    "O US não mostra lesões durante a neutropenia",
+    "O contraste se acumula nos neutrófilos"
    ],
    "correta": 0,
-   "explicacao": "**Candidíase**.",
+   "explicacao": "Na **candidíase hepatoesplênica**, as lesões se formam com a **recuperação** dos neutrófilos. O US mostra **roda dentro da roda**, alvo ou nódulos hipoecoicos; a **RM** é mais sensível. As hemoculturas são muitas vezes **negativas**.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "A imagem mostra múltiplas pequenas lesões hepáticas hipodensas em colangiossepse, regredindo após tratamento. São:",
+   "enunciado": "Paciente com colangite por prótese biliar obstruída. Observe a TC antes e depois do tratamento. Qual é o dado que melhor sustenta a natureza infecciosa das lesões?",
    "opcoes": [
-    "Microabscessos bacterianos",
-    "Metástases",
-    "Hamartomas biliares",
-    "Cistos simples"
+    "Regressão após antibiótico e desobstrução",
+    "Tamanho menor que 1 cm de cada lesão",
+    "Localização nos dois lobos do fígado",
+    "Baixa densidade em relação ao fígado",
+    "Número maior que dez lesões"
    ],
    "correta": 0,
-   "explicacao": "**Microabscessos** com resposta ao antibiótico.",
+   "explicacao": "**Microabscessos** de origem biliar podem ser iguais a **metástases** em tamanho, número e densidade. A **clínica** e a **regressão** em semanas definem. Em paciente com câncer e prótese, a dúvida é comum; a **difusão** não resolve sozinha.",
    "ref": "Gore & Levine — Infecções hepáticas focais",
    "img": {
     "src": "img/abd_microabscessos_colangite.jpg",
@@ -283,87 +300,94 @@
    }
   },
   {
-   "enunciado": "No Brasil, a hidatidose cística é endêmica principalmente no:",
+   "enunciado": "Homem de 50 anos, criador de ovelhas na fronteira do Rio Grande do Sul, tem cisto hepático com membrana interna solta. Como ele se infectou?",
    "opcoes": [
-    "Rio Grande do Sul",
-    "Amazonas",
-    "Ceará",
-    "Distrito Federal"
+    "Ingestão de ovos eliminados por cães",
+    "Ingestão de carne de ovelha malpassada",
+    "Picada de carrapato do rebanho",
+    "Contato da pele com água de açude",
+    "Inalação de esporos do estábulo"
    ],
    "correta": 0,
-   "explicacao": "**RS** (região de pecuária ovina).",
+   "explicacao": "O ***Echinococcus granulosus*** vive no intestino do **cão**. A pessoa ingere **ovos** das fezes do cão. A ovelha é hospedeiro **intermediário**: sua carne não infecta a pessoa, mas suas vísceras infectam o cão. No Brasil, predomina no **RS**.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "Pela classificação da OMS, cisto unilocular anecoico com parede dupla visível e 'flocos de neve' que se movem é:",
+   "enunciado": "US de cisto hepático de 6 cm: anecoico, com duas linhas na parede e ecos finos que se movem quando o paciente muda de posição. O que são esses ecos?",
    "opcoes": [
-    "CE1",
-    "CE2",
-    "CE3a",
-    "CE5"
+    "Areia hidática com protoescóleces",
+    "Sangue por ruptura recente",
+    "Bolhas de gás por infecção",
+    "Vesículas-filhas calcificadas",
+    "Cristais de colesterol"
    ],
    "correta": 0,
-   "explicacao": "**CE1** (ativo).",
+   "explicacao": "A **parede dupla** e a **areia hidática** (flocos de neve) definem **CE1**, cisto **ativo**. A parede dupla o separa do **cisto simples** (CL, se não houver sinal específico). O conteúdo é **fértil**, e a punção exige proteção contra anafilaxia.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "Cisto multivesicular com vesículas-filhas e septos em favo de mel é, pela OMS:",
+   "enunciado": "Cisto hidático de 9 cm com muitas vesículas-filhas que ocupam todo o interior. Por que a punção com aspiração (PAIR) é má escolha?",
    "opcoes": [
-    "CE2",
-    "CE1",
-    "CE4",
-    "CL"
+    "Cada vesícula teria de ser esvaziada",
+    "O cisto já está inativo",
+    "O conteúdo é todo calcificado",
+    "O cisto sempre se liga ao colédoco",
+    "O albendazol já cura todos os casos"
    ],
    "correta": 0,
-   "explicacao": "**CE2** (ativo).",
+   "explicacao": "O **CE2** é **ativo** e multivesicular, em **favo de mel** ou roda. A aspiração não alcança todas as **vesículas**, e a recidiva é alta. Indica-se **cirurgia** ou cateter calibroso, com albendazol.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "O sinal do lírio d'água (endocisto descolado flutuando) corresponde ao estágio:",
+   "enunciado": "US de cisto hidático mostra membrana ondulada solta no interior do líquido. O que esse achado significa na evolução do cisto?",
    "opcoes": [
-    "CE3a",
-    "CE2",
-    "CE4",
-    "CE5"
+    "Fase de transição, com queda da pressão",
+    "Fase inicial, com pressão alta",
+    "Fase inativa, com conteúdo sólido",
+    "Ruptura para o peritônio",
+    "Infecção bacteriana associada"
    ],
    "correta": 0,
-   "explicacao": "**CE3a** (transicional).",
+   "explicacao": "A membrana solta (**lírio d'água**) indica **CE3a**: o endocisto se descola quando a **pressão cai**, por degeneração ou tratamento. **CE3b** tem vesículas-filhas em matriz **sólida**. Os dois são de **transição**, mas o CE3b se comporta como ativo.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "Conteúdo sólido heterogêneo em 'novelo de lã' sem vesículas-filhas corresponde a:",
+   "enunciado": "Cisto hepático com conteúdo sólido e linhas curvas, em novelo, sem vesículas nem calcificação. A lesão não realça. Qual é o estágio e o principal erro a evitar?",
    "opcoes": [
-    "CE4 (inativo)",
-    "CE1",
-    "CE2",
-    "CE3a"
+    "CE4; confundir com tumor sólido",
+    "CE1; confundir com cisto simples",
+    "CE2; confundir com doença policística",
+    "CE3a; confundir com hematoma",
+    "CE5; confundir com granuloma"
    ],
    "correta": 0,
-   "explicacao": "**CE4**.",
+   "explicacao": "No **CE4**, as membranas degeneradas formam o **novelo**, com aspecto **sólido**. É **inativo**. A **ausência de realce**, as linhas hipoecoicas e a epidemiologia evitam uma cirurgia por suposto **tumor**.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "Cisto hidático com parede totalmente calcificada é:",
+   "enunciado": "Homem de 72 anos, sem sintomas, tem cisto hidático de 4 cm com calcificação espessa em toda a parede e sombra acústica. Calcificação parcial da parede permitiria a mesma conclusão?",
    "opcoes": [
-    "CE5 (inativo)",
-    "CE1",
-    "CE3b",
-    "CL"
+    "Não; ela pode ocorrer em cistos ativos",
+    "Sim; qualquer cálcio indica inatividade",
+    "Sim; o cálcio sempre começa no estágio final",
+    "Não; ela indica infecção bacteriana",
+    "Não; ela indica transformação maligna"
    ],
    "correta": 0,
-   "explicacao": "**CE5**.",
+   "explicacao": "**CE5** é calcificação **espessa** em arco, com **sombra**, quase sempre **inativo**. Calcificação **parcial** pode surgir em **qualquer** estágio e não garante inatividade. Os sinais do **conteúdo** definem a atividade.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "A imagem mostra US de cisto hidático com conteúdo heterogêneo e septos. Na RM, o achado característico do cisto hidático é:",
+   "enunciado": "Observe o US de lesão hepática em morador de área rural. Na RM, há anel escuro em T2 ao redor do cisto. A que corresponde esse anel?",
    "opcoes": [
-    "Anel hipointenso em T2 (pericisto)",
-    "Anel hiperintenso em T1 de gordura",
-    "Restrição central acentuada",
-    "Realce arterial nodular"
+    "Pericisto fibroso do hospedeiro",
+    "Camada germinativa do parasita",
+    "Edema do parênquima vizinho",
+    "Gordura ao redor do cisto",
+    "Vasos dilatados na periferia"
    ],
    "correta": 0,
-   "explicacao": "**Anel hipointenso em T2**.",
+   "explicacao": "O **pericisto** é tecido **fibroso** do hospedeiro, com sinal **baixo em T2**. Ajuda a separar o cisto **hidático** do simples, que não tem anel. A **membrana** laminada solta também é escura. A RM mostra bem a relação com os **ductos**.",
    "ref": "Gore & Levine — Infecções hepáticas focais",
    "img": {
     "src": "img/abd_hidatide_us.jpg",
@@ -374,63 +398,68 @@
    }
   },
   {
-   "enunciado": "Cisto hidático com dilatação biliar, membranas no colédoco e icterícia indica ruptura:",
+   "enunciado": "Mulher com cisto hidático tem icterícia, cólica e febre. A TC mostra o cisto murcho e material denso no colédoco dilatado. A conduta inicial é:",
    "opcoes": [
-    "Comunicante para as vias biliares",
-    "Contida",
-    "Direta para o peritônio",
-    "Para o pericárdio"
+    "CPRE para retirar as membranas",
+    "PAIR com álcool no cisto",
+    "Albendazol isolado e alta",
+    "Embolização da artéria hepática",
+    "Drenagem do cisto pela pleura"
    ],
    "correta": 0,
-   "explicacao": "**Comunicante** (biliar).",
+   "explicacao": "É ruptura **comunicante** para a via **biliar**, a mais comum das complicações. A **CPRE** retira membranas e trata a colangite. Com comunicação biliar, **não** se injetam escolicidas, pelo risco de **colangite esclerosante** química.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "Risco grave da ruptura direta do cisto hidático para o peritônio:",
+   "enunciado": "Durante punção acidental de cisto hepático em criador de ovelhas, surgem urticária e queda da pressão. Além da adrenalina, qual risco tardio deve ser informado?",
    "opcoes": [
-    "Anafilaxia e disseminação",
-    "Hemobilia",
-    "Trombose portal",
-    "Calcificação"
+    "Implantes hidáticos no peritônio",
+    "Trombose da veia porta",
+    "Cirrose hepática",
+    "Hemocromatose",
+    "Calcificação do pâncreas"
    ],
    "correta": 0,
-   "explicacao": "**Anafilaxia** e implantes.",
+   "explicacao": "O extravasamento do líquido causa **anafilaxia** e semeia **protoescóleces** no peritônio, com **hidatidose secundária** meses ou anos depois. Usa-se **albendazol**. Diante de cisto suspeito, pedir **sorologia** e US antes de puncionar.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "Pelo consenso da OMS, a conduta usual para cisto hidático inativo CE5 assintomático é:",
+   "enunciado": "Mulher de 66 anos com cisto CE5 de 5 cm, sem sintomas, achado em exame de rotina. O que o consenso da OMS sugere?",
    "opcoes": [
-    "Observação (watch and wait)",
-    "PAIR imediato",
-    "Cirurgia de urgência",
-    "Quimioterapia"
+    "Vigiar com US, sem tratar",
+    "Fazer PAIR com álcool",
+    "Operar para evitar ruptura",
+    "Dar albendazol por 2 anos",
+    "Drenar com cateter calibroso"
    ],
    "correta": 0,
-   "explicacao": "Inativos: **observação**.",
+   "explicacao": "Cistos **inativos** (**CE4 e CE5**) não complicados podem ser apenas **observados**. O US periódico verifica a estabilidade. Tratar **CE4** por engano é comum. Cistos em **transição** ou ativos têm conduta por estágio e tamanho.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "PAIR é uma técnica percutânea indicada, por exemplo, para:",
+   "enunciado": "Quatro cistos hidáticos hepáticos: em qual a PAIR, com albendazol, é boa opção?",
    "opcoes": [
-    "Cistos CE1 e CE3a selecionados",
-    "Cistos CE4 calcificados",
-    "Equinococose alveolar disseminada",
-    "Cisto com comunicação biliar franca"
+    "CE1 de 7 cm sem comunicação biliar",
+    "CE2 de 8 cm com muitas vesículas",
+    "CE5 de 4 cm com parede calcificada",
+    "CE3a de 6 cm ligado ao ducto direito",
+    "CE4 de 5 cm sem sintomas"
    ],
    "correta": 0,
-   "explicacao": "PAIR: **CE1/CE3a**.",
+   "explicacao": "A **PAIR** (punção, aspiração, injeção, reaspiração) serve para **CE1** e **CE3a**, sobretudo **> 5 cm**. É contraindicada com **comunicação biliar**, cisto inativo ou superficial de risco. Usa-se **albendazol** antes e depois, com suporte para **anafilaxia**.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "A imagem mostra TC sem e com contraste de lesão hepática heterogênea, mal definida, com calcificações e sem realce. O diagnóstico mais provável é:",
+   "enunciado": "Homem de 60 anos que viveu na Europa Central tem massa hepática. Observe a TC em três fases. Qual característica explica o comportamento semelhante ao de um tumor maligno?",
    "opcoes": [
-    "Equinococose alveolar (E. multilocularis)",
-    "Abscesso amebiano",
-    "Hemangioma",
-    "Cisto simples"
+    "Crescimento infiltrativo, sem cápsula",
+    "Cápsula espessa com pressão alta",
+    "Realce arterial com lavagem rápida",
+    "Produção de alfafetoproteína",
+    "Gordura em seu interior"
    ],
    "correta": 0,
-   "explicacao": "**Alveolar**: infiltrativa, calcificada, simula tumor.",
+   "explicacao": "O ***E. multilocularis*** cresce por **brotamento externo**, **sem membrana** que o contenha. Invade vasos e ductos e pode dar metástases. A lesão é mal definida, com **calcificações** e quase **sem realce**. Trata-se com **ressecção** e albendazol prolongado.",
    "ref": "Gore & Levine — Infecções hepáticas focais",
    "img": {
     "src": "img/abd_equinococose_alveolar.jpg",
@@ -461,51 +490,55 @@
    }
   },
   {
-   "enunciado": "Na esquistossomose mansônica, a US mostra tipicamente:",
+   "enunciado": "Homem de 38 anos do norte de Minas Gerais com hematêmese. US: faixas ecogênicas ao redor da porta, do hilo à periferia, baço de 20 cm e fígado de contorno liso. Qual agente e qual achado da vesícula completa o quadro?",
    "opcoes": [
-    "Espessamento ecogênico periportal irradiando do hilo (fibrose de Symmers)",
-    "Múltiplos cistos com vesículas-filhas",
-    "Massa infiltrativa calcificada",
-    "Microabscessos em alvo"
+    "*S. mansoni*; parede ecogênica e espessada",
+    "*E. granulosus*; vesículas-filhas na luz",
+    "*E. histolytica*; perfuração do fundo",
+    "*F. hepatica*; vesícula ausente",
+    "*S. haematobium*; cálculos de cálcio"
    ],
    "correta": 0,
-   "explicacao": "**Fibrose periportal**.",
+   "explicacao": "A **fibrose periportal** (Symmers) é típica da forma **hepatoesplênica** por ***S. mansoni***. A fibrose também espessa a parede da **vesícula**, pelo lado de fora. O fígado esquerdo cresce e o direito diminui.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "A hipertensão portal da esquistossomose mansônica é:",
+   "enunciado": "Homem com esquistossomose hepatoesplênica e varizes. Albumina, bilirrubina e INR normais. Por que a função hepática se mantém?",
    "opcoes": [
-    "Pré-sinusoidal, com função hepática preservada",
-    "Pós-sinusoidal com insuficiência hepática precoce",
-    "Sinusoidal por cirrose macronodular",
-    "Supra-hepática"
+    "O bloqueio fica antes dos sinusoides",
+    "O bloqueio fica nas veias hepáticas",
+    "A artéria hepática está ocluída",
+    "O baço assume a função do fígado",
+    "A veia porta está invertida desde o início"
    ],
    "correta": 0,
-   "explicacao": "**Pré-sinusoidal**.",
+   "explicacao": "Os **ovos** param nas vênulas portais e causam fibrose **pré-sinusoidal**. Os **hepatócitos** são preservados, e a **pressão ocluída** da veia hepática pode ser normal. Associação com vírus **B ou C** muda o prognóstico.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "Calcificações septais em 'casco de tartaruga' no fígado sugerem:",
+   "enunciado": "TC de imigrante das Filipinas: linhas de calcificação que dividem o fígado em blocos, como casco de tartaruga. Que complicação tumoral deve ser vigiada?",
    "opcoes": [
-    "Schistosoma japonicum",
-    "Schistosoma mansoni",
-    "Echinococcus granulosus",
-    "Entamoeba"
+    "Carcinoma hepatocelular",
+    "Angiomiolipoma",
+    "Linfoma da zona marginal",
+    "Hemangioma gigante",
+    "Cistoadenoma mucinoso"
    ],
    "correta": 0,
-   "explicacao": "***S. japonicum***.",
+   "explicacao": "Calcificação **septal** e capsular em **casco de tartaruga** é típica de ***S. japonicum***, cujos ovos calcificam no espaço porta. A relação com **CHC** é descrita, sobretudo com hepatite B. O ***S. mansoni*** raramente calcifica assim.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   },
   {
-   "enunciado": "Trajetos tortuosos com microabscessos subcapsulares agrupados migrando para o hilo, com eosinofilia, sugerem:",
+   "enunciado": "Criadora de gado que come agrião silvestre tem febre e eosinofilia de 40%. TC: lesões subcapsulares agrupadas, em trajeto que aponta para o hilo e muda de lugar em 3 semanas. O tratamento de escolha é:",
    "opcoes": [
-    "Fasciolíase",
-    "Candidíase",
-    "Amebíase",
-    "Tuberculose miliar"
+    "Triclabendazol",
+    "Praziquantel",
+    "Metronidazol",
+    "Anfotericina B",
+    "Ivermectina"
    ],
    "correta": 0,
-   "explicacao": "***Fasciola hepatica***.",
+   "explicacao": "A ***Fasciola hepatica*** penetra pela **cápsula** e migra até os **ductos**, deixando **túneis** que mudam de posição. **Agrião** e eosinofilia são pistas. Trata-se com **triclabendazol**; o praziquantel falha. Na fase biliar, pode haver parasitas **móveis** no US.",
    "ref": "Gore & Levine — Infecções hepáticas focais"
   }
  ],
