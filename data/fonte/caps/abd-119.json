@@ -4,243 +4,263 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Vias biliares pediátricas.\n- Zhou L, Shan Q, Tian W, et al. Ultrasound for the diagnosis of biliary atresia: a meta-analysis. AJR Am J Roentgenol. 2016;206(5):W73-W82. doi:10.2214/AJR.15.15336\n- Yoon HM, Suh CH, Kim JR, et al. Diagnostic performance of sonographic features in patients with biliary atresia: a systematic review and meta-analysis. J Ultrasound Med. 2017;36(10):2027-2038. doi:10.1002/jum.14234\n- Yang Q, Zhang Y, Meng Y, et al. The diagnostic performance of ultrasound features for biliary atresia: a systematic review and updated meta-analysis. Pediatr Surg Int. 2025;41(1):251. doi:10.1007/s00383-025-06118-3\n- Dong B, Weng Z, Lyu G, et al. The diagnostic performance of ultrasound elastography for biliary atresia: a meta-analysis. Front Public Health. 2022;10:973125. doi:10.3389/fpubh.2022.973125\n- Wagner ES, Abdelgawad HAH, Landry M, et al. Use of shear wave elastography for the diagnosis and follow-up of biliary atresia: a meta-analysis. World J Gastroenterol. 2022;28(32):4726-4740. doi:10.3748/wjg.v28.i32.4726\n- Aboughalia H, Kobeisy A, Shalaby-Rana E, Shet NS. Pediatric hepatobiliary scintigraphy: biliary atresia and beyond. Pediatr Radiol. 2025;55(6):1054-1070. doi:10.1007/s00247-025-06212-7\n- Aboughalia H, Kim HH, Dick AAS, et al. Pediatric biliary disorders: multimodality imaging evaluation with clinicopathologic correlation. Clin Imaging. 2021;75:34-45. doi:10.1016/j.clinimag.2021.01.006\n- Eiamkulbutr S, Tubjareon C, Sanpavat A, et al. Diseases of bile duct in children. World J Gastroenterol. 2024;30(9):1043-1072. doi:10.3748/wjg.v30.i9.1043\n",
  "questoes": [
   {
-   "enunciado": "Primeiro exame de imagem na colestase neonatal:",
+   "enunciado": "Lactente de 5 semanas com icterícia, fezes claras e bilirrubina direta alta. Qual sequência de exames é a mais adequada?",
    "opcoes": [
-    "Ultrassom em jejum",
-    "TC com contraste",
-    "CPRE",
-    "Radiografia simples"
+    "US em jejum; depois, os demais",
+    "TC; depois, US",
+    "Cintilografia já no 1º dia",
+    "Biópsia sem imagem",
+    "Colangiografia já no 1º dia"
    ],
    "correta": 0,
-   "explicacao": "Ultrassom.",
+   "explicacao": "A **US** exclui cisto e dilatação e busca sinais de **atresia**. Biópsia e **colangiografia** na cirurgia fecham. Icterícia após **2 semanas**: dosar a bilirrubina **direta**. O tempo pesa no resultado.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Por que o jejum de cerca de 4 horas antes do ultrassom do lactente colestático?",
+   "enunciado": "US de lactente ictérico feita logo após a mamada: vesícula de 8 mm, de contorno mal visto. O laudo deve recomendar:",
    "opcoes": [
-    "Vesícula contraída após mamada simula vesícula anômala",
-    "Para reduzir gases apenas",
-    "Para a cintilografia",
-    "Não há motivo"
-   ],
-   "correta": 0,
-   "explicacao": "Técnica.",
-   "ref": "Gore & Levine — Vias biliares pediátricas"
-  },
-  {
-   "enunciado": "Sinal do cordão triangular corresponde a:",
-   "opcoes": [
-    "Remanescente fibroso ductal anterior à bifurcação portal",
-    "Artéria hepática dilatada",
-    "Linfonodo portal",
-    "Vesícula contraída"
-   ],
-   "correta": 0,
-   "explicacao": "Atresia biliar.",
-   "ref": "Gore & Levine — Vias biliares pediátricas"
-  },
-  {
-   "enunciado": "Yoon 2017: especificidade do cordão triangular para atresia biliar:",
-   "opcoes": [
-    "97%",
-    "50%",
-    "70%",
-    "85%"
-   ],
-   "correta": 0,
-   "explicacao": "Sensibilidade de 85%.",
-   "ref": "Gore & Levine — Vias biliares pediátricas"
-  },
-  {
-   "enunciado": "Zhou 2016: combinação cordão triangular + vesícula anormal:",
-   "opcoes": [
-    "Sensibilidade de 95% e especificidade de 89%",
-    "Sensibilidade de 20%",
-    "Especificidade de 50%",
-    "Não foi estudada"
-   ],
-   "correta": 0,
-   "explicacao": "Metanálise.",
-   "ref": "Gore & Levine — Vias biliares pediátricas"
-  },
-  {
-   "enunciado": "Zhou 2016: especificidade da vesícula ausente para atresia:",
-   "opcoes": [
-    "99%",
-    "60%",
-    "75%",
-    "40%"
-   ],
-   "correta": 0,
-   "explicacao": "Vesícula ausente.",
-   "ref": "Gore & Levine — Vias biliares pediátricas"
-  },
-  {
-   "enunciado": "Cintilografia hepatobiliar: achado que praticamente exclui atresia biliar:",
-   "opcoes": [
-    "Atividade no intestino",
-    "Captação hepática boa",
-    "Rim visível",
-    "Ausência de excreção em 24 h"
-   ],
-   "correta": 0,
-   "explicacao": "Excreção intestinal exclui.",
-   "ref": "Gore & Levine — Vias biliares pediátricas"
-  },
-  {
-   "enunciado": "Padrão cintilográfico típico da atresia biliar:",
-   "opcoes": [
-    "Captação hepática boa sem excreção intestinal",
-    "Captação ruim com excreção",
-    "Excreção precoce",
-    "Extravasamento peritoneal"
-   ],
-   "correta": 0,
-   "explicacao": "Atresia.",
-   "ref": "Gore & Levine — Vias biliares pediátricas"
-  },
-  {
-   "enunciado": "Por que a ausência de excreção na cintilografia é pouco específica?",
-   "opcoes": [
-    "Hepatite neonatal grave, Alagille e nutrição parenteral também não excretam",
-    "Porque a atresia sempre excreta",
-    "Porque o fenobarbital bloqueia a excreção",
-    "Por artefato renal"
-   ],
-   "correta": 0,
-   "explicacao": "Especificidade baixa.",
-   "ref": "Gore & Levine — Vias biliares pediátricas"
-  },
-  {
-   "enunciado": "Pré-tratamento usado na cintilografia da colestase neonatal:",
-   "opcoes": [
-    "Fenobarbital",
-    "Morfina",
-    "Colecistocinina",
-    "Furosemida"
-   ],
-   "correta": 0,
-   "explicacao": "Estimula excreção.",
-   "ref": "Gore & Levine — Vias biliares pediátricas"
-  },
-  {
-   "enunciado": "Tipo mais frequente de atresia biliar:",
-   "opcoes": [
-    "Obliteração até o hilo hepático (tipo III)",
-    "Só o colédoco (tipo I)",
-    "Só o hepático comum (tipo II)",
-    "Só intra-hepático"
-   ],
-   "correta": 0,
-   "explicacao": "Tipo III.",
-   "ref": "Gore & Levine — Vias biliares pediátricas"
-  },
-  {
-   "enunciado": "Anomalias da forma sindrômica da atresia biliar:",
-   "opcoes": [
-    "Poliesplenia, porta pré-duodenal e continuação ázigos",
-    "Asplenia e anel vascular",
-    "VACTERL",
-    "Onfalocele"
-   ],
-   "correta": 0,
-   "explicacao": "Lateralidade.",
-   "ref": "Gore & Levine — Vias biliares pediátricas"
-  },
-  {
-   "enunciado": "Tratamento cirúrgico inicial da atresia biliar:",
-   "opcoes": [
-    "Portoenterostomia de Kasai",
+    "Repetir em jejum",
+    "Kasai",
     "Colecistectomia",
-    "Derivação portossistêmica",
-    "Papilotomia"
+    "TC",
+    "Antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Kasai precoce.",
+   "explicacao": "A mamada **contrai** a vesícula. Jejum de cerca de **4 horas** evita falso alarme. Na atresia, mesmo em jejum, ela é **pequena** (< 15 a 19 mm), sem linha mucosa e irregular.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Principal indicação de transplante hepático na criança:",
+   "enunciado": "US com sonda de alta frequência: faixa clara de 5 mm logo à frente da bifurcação da veia porta. Que tecido forma a faixa?",
    "opcoes": [
-    "Atresia biliar",
-    "Hepatoblastoma",
-    "Cisto de colédoco",
-    "Litíase"
+    "Ducto fibrosado",
+    "Gordura normal",
+    "Linfonodo",
+    "Artéria aneurismática",
+    "Cisto"
    ],
    "correta": 0,
-   "explicacao": "Atresia.",
+   "explicacao": "O **cordão triangular** é o resto **fibroso** dos ductos no hilo. Corte usual: **> 4 mm**. Edema em volta da porta pode imitar. A artéria hepática costuma estar **larga**.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Achado ao seguimento pós-Kasai:",
+   "enunciado": "O cordão triangular tem sensibilidade de 85% e especificidade de 97% (Yoon, 2017). Sem o sinal, a atresia está:",
    "opcoes": [
-    "Lagos biliares, colangite e hipertensão portal",
-    "Atresia de esôfago",
-    "Coledococele",
-    "Hidropisia da vesícula"
+    "Possível",
+    "Excluída",
+    "Confirmada",
+    "Restrita ao tipo I",
+    "Restrita ao prematuro"
    ],
    "correta": 0,
-   "explicacao": "Pós-Kasai.",
+   "explicacao": "Especificidade **alta**: presente, quase **confirma**. Sensibilidade de 85%: cerca de **15%** passam. Somar **vesícula**, artéria e evolução. US pode ser repetida em dias.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Dong 2022: desempenho da elastografia na atresia biliar:",
+   "enunciado": "Juntar cordão triangular e vesícula anormal elevou a sensibilidade para 95%, com especificidade de 89% (Zhou, 2016). O que se perdeu ao combinar?",
    "opcoes": [
-    "Sensibilidade de 85% e especificidade de 82%",
-    "Sensibilidade de 100%",
-    "Especificidade de 30%",
-    "Sem utilidade"
+    "Alguma especificidade",
+    "Alguma sensibilidade",
+    "As duas",
+    "Nenhuma",
+    "Só o valor preditivo"
    ],
    "correta": 0,
-   "explicacao": "AUC 0,90.",
+   "explicacao": "Aceitar **um ou outro** sinal acha mais doentes e inclui mais **falsos-positivos**. Na atresia, vale a pena: atrasar o **Kasai** custa mais que uma colangiografia.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Wagner 2022: após Kasai, maior rigidez hepática associou-se a:",
+   "enunciado": "Lactente em jejum de 5 horas. A vesícula não é vista por dois examinadores. Segundo Zhou (2016), esse achado é:",
+   "opcoes": [
+    "Raro, mas muito específico",
+    "Comum e inespecífico",
+    "Normal na idade",
+    "Prova de Alagille",
+    "Prova de hepatite"
+   ],
+   "correta": 0,
+   "explicacao": "Vesícula **ausente**: especificidade de cerca de **99%**, com sensibilidade baixa. A maioria dos casos tem vesícula **pequena**. Vesícula **normal** não exclui atresia.",
+   "ref": "Gore & Levine — Vias biliares pediátricas"
+  },
+  {
+   "enunciado": "Cintilografia de lactente ictérico: aos 60 minutos, não há traçador no intestino. Às 24 horas, há. Qual conclusão?",
+   "opcoes": [
+    "Atresia muito improvável",
+    "Atresia confirmada",
+    "Cisto roto",
+    "Exame perdido",
+    "Alagille confirmado"
+   ],
+   "correta": 0,
+   "explicacao": "Traçador no **intestino** prova via **aberta**. Por isso há imagens **tardias**. O contrário não vale: sem excreção, pode ser atresia ou doença do **hepatócito**.",
+   "ref": "Gore & Levine — Vias biliares pediátricas"
+  },
+  {
+   "enunciado": "Dois lactentes sem excreção na cintilografia. A capta bem no fígado e limpa o sangue rápido. B capta mal. Qual padrão sugere atresia?",
+   "opcoes": [
+    "A",
+    "B",
+    "Os dois igualmente",
+    "Nenhum",
+    "Só se houver bexiga"
+   ],
+   "correta": 0,
+   "explicacao": "Na **atresia** precoce, o hepatócito funciona: captação **boa**, sem saída. Na **hepatite**, captação **ruim**. Após 3 meses, a atresia já com **cirrose** também capta mal.",
+   "ref": "Gore & Levine — Vias biliares pediátricas"
+  },
+  {
+   "enunciado": "Cintilografia sem excreção em prematuro com nutrição pela veia há 6 semanas. Por que não indicar Kasai só com isso?",
+   "opcoes": [
+    "A colestase por nutrição faz igual",
+    "A nutrição acelera a excreção",
+    "O prematuro não tem vesícula",
+    "O traçador não chega ao fígado",
+    "O Kasai é proibido no prematuro"
+   ],
+   "correta": 0,
+   "explicacao": "Colestase **grave** de qualquer causa (nutrição, **hepatite**, **Alagille**) pode não excretar. A **especificidade** é baixa. Juntar US e **biópsia**.",
+   "ref": "Gore & Levine — Vias biliares pediátricas"
+  },
+  {
+   "enunciado": "Cinco dias antes da cintilografia hepatobiliar, o lactente recebe fenobarbital. O objetivo é:",
+   "opcoes": [
+    "Aumentar a excreção da bile",
+    "Sedar para o exame",
+    "Evitar convulsão",
+    "Bloquear a tireoide",
+    "Reduzir a dose"
+   ],
+   "correta": 0,
+   "explicacao": "Induz enzimas e fluxo: reduz **falso-positivo** de atresia. Dose de 5 mg/kg/dia por **3 a 5 dias**. Ácido **ursodesoxicólico** é alternativa. Não atrasar se a suspeita é alta.",
+   "ref": "Gore & Levine — Vias biliares pediátricas"
+  },
+  {
+   "enunciado": "Colangiografia na cirurgia: vesícula fina que enche o colédoco até o duodeno, mas nada sobe ao fígado. A obstrução está no hilo. O tipo é:",
+   "opcoes": [
+    "III",
+    "I",
+    "IIa",
+    "V",
+    "IVa"
+   ],
+   "correta": 0,
+   "explicacao": "No **III** (cerca de 90%), o fechamento chega à **porta hepatis**, mesmo com colédoco distal aberto em alguns. **I**: colédoco. **II**: hepático comum. V e IVa são de **Todani**.",
+   "ref": "Gore & Levine — Vias biliares pediátricas"
+  },
+  {
+   "enunciado": "Lactente com atresia biliar. A US mostra vários baços pequenos. Que vaso avaliar antes do Kasai, pelo risco de lesão no hilo?",
+   "opcoes": [
+    "Veia porta à frente do duodeno",
+    "Veia cava superior dupla",
+    "Artéria renal acessória",
+    "Veia femoral",
+    "Aorta torácica"
+   ],
+   "correta": 0,
+   "explicacao": "Na forma **sindrômica** (cerca de 10%): **poliesplenia**, porta **pré-duodenal**, cava interrompida, má rotação e **cardiopatia**. Pior prognóstico.",
+   "ref": "Gore & Levine — Vias biliares pediátricas"
+  },
+  {
+   "enunciado": "Atresia biliar confirmada aos 45 dias. Por que operar nesta semana, e não aos 4 meses?",
+   "opcoes": [
+    "A drenagem da bile cai com a idade",
+    "A vesícula cresce",
+    "O bebê pesa menos",
+    "O fígado regride",
+    "A anestesia fica mais difícil"
+   ],
+   "correta": 0,
+   "explicacao": "O **Kasai** antes de **60 dias** (melhor antes de 30 a 45) drena mais e adia o **transplante**. Liga-se uma alça em **Y de Roux** ao hilo raspado. A cirrose avança.",
+   "ref": "Gore & Levine — Vias biliares pediátricas"
+  },
+  {
+   "enunciado": "Criança operada pelo Kasai aos 50 dias. A bilirrubina caiu ao normal. O que dizer à família sobre transplante?",
+   "opcoes": [
+    "Muitas ainda precisarão",
+    "Está afastado",
+    "Será feito no 1º mês",
+    "Só se tiver tumor",
+    "Só se perder o baço"
+   ],
+   "correta": 0,
+   "explicacao": "**Atresia** é a principal indicação na criança. Mesmo com boa drenagem, a **fibrose** segue: a maioria transplanta até a vida **adulta**. Seguir com US e **elastografia**.",
+   "ref": "Gore & Levine — Vias biliares pediátricas"
+  },
+  {
+   "enunciado": "Após Kasai, criança tem febre e fezes claras. A US mostra lagos com ecos dentro do fígado. O diagnóstico é:",
+   "opcoes": [
+    "Colangite em lagos biliares",
+    "Metástase",
+    "Hemangioma",
+    "Cisto hidático",
+    "Fígado normal pós-cirurgia"
+   ],
+   "correta": 0,
+   "explicacao": "**Colangite** é a complicação mais comum após **Kasai**; os **lagos** infectam e podem precisar de **dreno**. Outras: varizes, síndrome hepatopulmonar, nódulos (inclusive **CHC**).",
+   "ref": "Gore & Levine — Vias biliares pediátricas"
+  },
+  {
+   "enunciado": "Elastografia para separar atresia de outras colestases: sensibilidade de 85% e especificidade de 82% (Dong, 2022). Qual uso é adequado?",
+   "opcoes": [
+    "Somar aos sinais da US",
+    "Substituir a colangiografia",
+    "Excluir atresia sozinha",
+    "Decidir o transplante",
+    "Trocar pela dosagem de bilirrubina"
+   ],
+   "correta": 0,
+   "explicacao": "Desempenho **bom**, mas não definitivo. A rigidez sobe com a **idade** e em hepatites. Corte varia por **aparelho**. O diagnóstico final é a **colangiografia**.",
+   "ref": "Gore & Levine — Vias biliares pediátricas"
+  },
+  {
+   "enunciado": "Criança pós-Kasai com rigidez do fígado subindo a cada ano. Segundo Wagner (2022), isso se liga a:",
    "opcoes": [
     "Varizes",
-    "Melhor prognóstico",
-    "Cisto de colédoco",
-    "Colelitíase"
+    "Cálculos",
+    "Asma",
+    "Puberdade precoce",
+    "Hepatite A"
    ],
    "correta": 0,
-   "explicacao": "Pós-Kasai.",
+   "explicacao": "**Rigidez** maior associou-se a hipertensão **portal** e **varizes**. Somar **baço**, plaquetas e Doppler. **Colangite** e colestase aumentam a medida sem fibrose nova.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Síndrome de Alagille: achado radiográfico associado:",
+   "enunciado": "Lactente com colestase, sopro cardíaco e testa larga. Que achado na radiografia da coluna ajuda?",
    "opcoes": [
     "Vértebras em borboleta",
-    "Costelas em fita",
-    "Sinal do degrau",
-    "Osteopenia em faixa"
+    "Vértebra em H",
+    "Vértebra plana",
+    "Costela bífida",
+    "Sacro ausente"
    ],
    "correta": 0,
-   "explicacao": "Alagille.",
+   "explicacao": "**Alagille** (*JAG1*): poucos **ductos**, estenose **pulmonar** periférica, vértebras em **borboleta**, embriotoxon e rosto típico. Rins também. **H**: falciforme.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Alagille pode simular atresia biliar porque:",
+   "enunciado": "Bebê com Alagille, vesícula pequena e cintilografia sem excreção. Por que fazer o Kasai seria um erro?",
    "opcoes": [
-    "A cintilografia pode não mostrar excreção",
-    "Tem cordão triangular",
-    "Tem cisto no hilo",
-    "Não tem vesícula nunca"
+    "Não ajuda e pode piorar",
+    "Cura e é cara",
+    "Leva a tumor",
+    "O hilo é grande demais",
+    "O bebê não tem porta"
    ],
    "correta": 0,
-   "explicacao": "Rarefação ductal.",
+   "explicacao": "Em **Alagille** faltam ductos **dentro** do fígado; o Kasai associa-se a pior evolução. **Biópsia**, coração, olho e **gene** antes. A colangiografia pode enganar: ductos **finos**.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Esquema (imagem): classificação dos cistos de colédoco. Tipo mais comum:",
+   "enunciado": "Observe o esquema dos cistos do colédoco. Menina com dor e icterícia tem dilatação do colédoco e também de ductos dentro do fígado. O tipo é:",
    "opcoes": [
-    "Tipo I, dilatação do colédoco extra-hepático",
-    "Tipo II, divertículo",
-    "Tipo III, coledococele",
-    "Tipo V, Caroli"
+    "IVa",
+    "I",
+    "II",
+    "III",
+    "V"
    ],
    "correta": 0,
-   "explicacao": "Todani I.",
+   "explicacao": "**I**: só extra-hepático, 80% ou mais. **II**: divertículo. **III**: coledococele. **IVa**: **dentro e fora**. **IVb**: vários fora. **V**: Caroli. No IVa, a recidiva de estenose é maior.",
    "ref": "Gore & Levine — Vias biliares pediátricas",
    "img": {
     "src": "img/esq_cistos_coledoco.jpg",
@@ -251,87 +271,94 @@
    }
   },
   {
-   "enunciado": "Todani III corresponde a:",
+   "enunciado": "Criança com pancreatite. A colangio-RM mostra bolsa do colédoco que entra no duodeno, junto à papila. O tratamento usual é:",
    "opcoes": [
-    "Coledococele",
-    "Divertículo",
-    "Caroli",
-    "Cistos múltiplos"
+    "Abertura por endoscopia",
+    "Hepatectomia",
+    "Transplante",
+    "Kasai",
+    "Retirada do cisto e Y de Roux"
    ],
    "correta": 0,
-   "explicacao": "Intramural.",
+   "explicacao": "**Coledococele** (Todani **III**): risco de câncer menor. **Esfincterotomia** costuma bastar. Imita duplicação do **duodeno**, que tem camadas e pode não ter bile.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Todani V corresponde a:",
+   "enunciado": "Menino com dilatações em saco só nos ductos do lobo esquerdo, com cálculos e febre repetida. O tratamento que pode curar é:",
    "opcoes": [
-    "Doença de Caroli (só intra-hepática)",
-    "Coledococele",
-    "Dilatação fusiforme extra-hepática",
-    "Divertículo"
+    "Hepatectomia esquerda",
+    "Esfincterotomia",
+    "Kasai",
+    "Colecistectomia",
+    "Só antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Caroli.",
+   "explicacao": "**Caroli** (Todani **V**) localizada: **ressecar**. Difusa ou com fibrose e colangite: **transplante**. Risco de **colangiocarcinoma** e abscesso.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Anomalia associada aos cistos de colédoco:",
+   "enunciado": "Colangio-RM em criança com cisto do colédoco: o ducto do pâncreas entra no colédoco 18 mm antes do duodeno. A teoria é que isso causa o cisto por:",
    "opcoes": [
-    "Junção biliopancreática anômala com canal comum longo",
-    "Pâncreas anular obrigatório",
-    "Má rotação",
-    "Atresia duodenal"
+    "Suco pancreático na bile",
+    "Bile no pâncreas só",
+    "Isquemia",
+    "Vírus",
+    "Falta de gordura"
    ],
    "correta": 0,
-   "explicacao": "Refluxo pancreático.",
+   "explicacao": "**Canal comum longo**: a junção fica fora do **esfíncter**. O suco **reflui**, inflama e enfraquece a parede. Amilase **alta** na bile. Há risco de câncer da **vesícula** mesmo sem cisto.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Por que ressecar o cisto de colédoco?",
+   "enunciado": "Cisto do colédoco drenado para o jejuno há 30 anos, sem retirada. A paciente tem agora massa no cisto. O que faltou na cirurgia?",
    "opcoes": [
-    "Risco de colangiocarcinoma, colangite e pancreatite",
-    "Por estética",
-    "Porque sempre rompe",
-    "Por causar Alagille"
+    "Retirar o cisto",
+    "Dar antibiótico",
+    "Fazer papilotomia",
+    "Tirar o baço",
+    "Colocar stent"
    ],
    "correta": 0,
-   "explicacao": "Ressecção com hepaticojejunostomia.",
+   "explicacao": "Mucosa deixada segue com risco de **câncer**. Hoje: **ressecção** completa com vesícula e **hepaticojejunostomia**. O risco diminui, mas não some: **vigiar**.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Cisto no hilo com vesícula anormal, cisto pequeno e sem dilatação intra-hepática sugere:",
+   "enunciado": "Recém-nascido ictérico: cisto de 8 mm no hilo, vesícula alongada e irregular, ductos do fígado finos. Tratar como cisto do colédoco levaria a:",
    "opcoes": [
-    "Atresia biliar cística",
-    "Cisto de colédoco tipo I clássico",
-    "Coledococele",
-    "Caroli"
+    "Atrasar o Kasai",
+    "Curar a doença",
+    "Evitar transplante",
+    "Perda do baço",
+    "Volvo"
    ],
    "correta": 0,
-   "explicacao": "Diferencial.",
+   "explicacao": "**Atresia cística**: cisto **pequeno**, **sem** dilatação dentro do fígado, vesícula anormal. No cisto do colédoco, ductos **dilatam** e o cisto cresce. **Colangiografia** cedo.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Yang 2025: sinal com maior especificidade para atresia biliar:",
+   "enunciado": "Na metanálise de Yang (2025), o sinal da US mais específico para atresia biliar foi o cisto no hilo. Um feto com cisto no hilo hepático deve:",
    "opcoes": [
-    "Cisto no hilo hepático",
-    "Colédoco visível",
-    "Vesícula normal",
-    "Esplenomegalia"
+    "Ser reavaliado ao nascer",
+    "Nascer antes do tempo",
+    "Ser puncionado",
+    "Ter alta sem retorno",
+    "Fazer cirurgia intrauterina"
    ],
    "correta": 0,
-   "explicacao": "Metanálise.",
+   "explicacao": "O cisto no **hilo** pode ser atresia **cística** ou cisto do colédoco; **pequeno** favorece atresia. Após o parto: US, bilirrubina **direta** e cor das **fezes**. Se há colestase, colangiografia sem demora.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "CPRM (imagem): múltiplas lesões císticas intra-hepáticas comunicantes. O sinal do ponto central corresponde a:",
+   "enunciado": "Observe a colangio-RM de Caroli. Na TC com contraste, um ponto que realça dentro do ducto largo é:",
    "opcoes": [
-    "Ramo portal dentro do ducto dilatado",
-    "Cálculo central",
-    "Septo",
-    "Artéria hepática periférica"
+    "Ramo da veia porta",
+    "Cálculo",
+    "Tumor",
+    "Bolha de gás",
+    "Verme"
    ],
    "correta": 0,
-   "explicacao": "Caroli.",
+   "explicacao": "O **ponto central** é o ramo **portal** (com artéria) envolvido pelo ducto. Prova que a lesão é o **ducto**. **Doença policística** e hamartomas não se **comunicam** com os ductos.",
    "ref": "Gore & Levine — Vias biliares pediátricas",
    "img": {
     "src": "img/cprm_caroli.jpg",
@@ -342,51 +369,55 @@
    }
   },
   {
-   "enunciado": "Síndrome de Caroli difere da doença de Caroli por:",
+   "enunciado": "Adolescente com dilatação dos ductos em saco, baço grande e varizes, função do fígado boa. O que explica as varizes?",
    "opcoes": [
-    "Associar fibrose hepática congênita",
-    "Ser extra-hepática",
-    "Não ter cistos",
-    "Ser tumoral"
+    "Fibrose hepática congênita",
+    "Trombose da esplênica",
+    "Cirrose por álcool",
+    "Budd-Chiari",
+    "Fístula arterial"
    ],
    "correta": 0,
-   "explicacao": "Fibrose hepática congênita.",
+   "explicacao": "A **síndrome** de Caroli soma **fibrose congênita**, com hipertensão **portal**. A **doença** de Caroli isolada só tem ductos dilatados. As duas são da **placa ductal**.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Doença renal associada à síndrome de Caroli:",
+   "enunciado": "US de criança com síndrome de Caroli: rins grandes e claros, com cistos minúsculos. O gene é:",
    "opcoes": [
-    "Doença renal policística autossômica recessiva",
-    "Rim em ferradura",
-    "Nefroblastoma",
-    "Displasia multicística"
+    "PKHD1",
+    "PKD1",
+    "HNF1B",
+    "VHL",
+    "TSC1"
    ],
    "correta": 0,
-   "explicacao": "Associação.",
+   "explicacao": "**Recessiva** (*PKHD1*): **fibrocistina** nos ductos do rim e do fígado. Quanto mais leve o **rim**, mais aparece o **fígado**. Transplante de um ou dos **dois** órgãos.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Perfuração espontânea do colédoco ocorre tipicamente:",
+   "enunciado": "Lactente de 6 semanas, antes bem, com ascite amarelo-esverdeada e bilirrubina pouco alta. Há coleção junto ao hilo. O furo costuma ficar:",
    "opcoes": [
-    "Na junção do cístico com o colédoco, no lactente",
-    "No colédoco distal do adulto",
-    "No hilo do adolescente",
-    "Na papila"
+    "No encontro do cístico com o colédoco",
+    "No fundo da vesícula, à frente",
+    "No ducto hepático esquerdo",
+    "Na papila",
+    "No duodeno"
    ],
    "correta": 0,
-   "explicacao": "Ascite biliar.",
+   "explicacao": "**Perfuração espontânea** do ducto biliar, por fraqueza ou **canal comum**. Tratamento: **drenagem** e colangiografia. Diferencial: atresia, que **não** dá ascite cedo.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Cintilografia na perfuração espontânea do colédoco:",
+   "enunciado": "Ascite em lactente. Cintilografia: o traçador se espalha entre as alças e no flanco. O líquido puncionado deve ter:",
    "opcoes": [
-    "Extravasamento do traçador para o peritônio",
-    "Sem captação hepática",
-    "Excreção normal sem alteração",
-    "Captação óssea"
+    "Bilirrubina mais alta que o sangue",
+    "Triglicérides acima de 200",
+    "Creatinina maior que a do sangue",
+    "Amilase de 50",
+    "Células malignas"
    ],
    "correta": 0,
-   "explicacao": "Vazamento.",
+   "explicacao": "Traçador **fora** da via é **vazamento** de bile. **Creatinina** alta: urina. **Triglicérides**: quilo. A US só mostra líquido e coleção junto ao **hilo**.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
@@ -410,15 +441,16 @@
    }
   },
   {
-   "enunciado": "US (imagem) de vesícula aparentemente normal que era uma de duas vesículas. Exame que mostra melhor os dois ductos císticos:",
+   "enunciado": "Observe a US da vesícula de paciente que tinha duas. Antes de retirá-las, o que a colangio-RM precisa responder?",
    "opcoes": [
-    "Colangiorressonância",
-    "Radiografia simples",
-    "Seriografia",
-    "Enema"
+    "Um ou dois ductos císticos",
+    "Volume de cada uma",
+    "Espessura da parede",
+    "Cor da bile",
+    "Pressão do ducto"
    ],
    "correta": 0,
-   "explicacao": "CPRM.",
+   "explicacao": "Na **duplicação**, o cístico pode ser **único** (Y) ou **duplo**, um deles ligado ao ducto direito. Diferencial: **dobra**, divertículo, cisto. Só operar com **sintomas**.",
    "ref": "Gore & Levine — Vias biliares pediátricas",
    "img": {
     "src": "img/us_vesicula_normal_duplicacao.jpg",
@@ -429,51 +461,55 @@
    }
   },
   {
-   "enunciado": "Cálculos pigmentares na criança associam-se a:",
+   "enunciado": "Menina de 8 anos com cálculos na vesícula e baço grande. O exame de sangue mais útil para achar a causa é:",
    "opcoes": [
-    "Doenças hemolíticas",
-    "Hipotireoidismo",
-    "Asma",
-    "Rinite"
+    "Hemograma com reticulócitos",
+    "Alfafetoproteína e CEA",
+    "Colesterol e frações",
+    "Amilase e lipase",
+    "TSH e T4 livre"
    ],
    "correta": 0,
-   "explicacao": "Falciforme, esferocitose.",
+   "explicacao": "**Hemólise** (falciforme, **esferocitose**) dá cálculo **pigmentar**. Na adolescente obesa, **colesterol**. Outras: nutrição pela veia, ressecção do **íleo**, fibrose cística.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Pseudolitíase biliar reversível na criança associa-se a:",
+   "enunciado": "Menino com pneumonia, no 7º dia de antibiótico na veia, tem lama e focos com sombra na vesícula, sem dor. A conduta é:",
    "opcoes": [
-    "Ceftriaxona",
-    "Amoxicilina",
-    "Paracetamol",
-    "Ibuprofeno"
+    "Repetir US após parar o remédio",
+    "Colecistectomia por vídeo",
+    "CPRE com esfincterotomia",
+    "Litotripsia",
+    "Jejum por 7 dias"
    ],
    "correta": 0,
-   "explicacao": "Precipitado.",
+   "explicacao": "A **ceftriaxona** se liga ao **cálcio** e precipita. Some em **semanas** após parar. US basal **normal** ajuda. Operar seria erro. Só parar antes se há dor.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Hidropisia da vesícula na criança associa-se classicamente a:",
+   "enunciado": "Menino de 3 anos com febre há 6 dias, olhos vermelhos e língua em morango. US: vesícula de 8 cm, parede fina, sem cálculo. O exame de imagem que não pode faltar é:",
    "opcoes": [
-    "Doença de Kawasaki",
-    "Alagille",
-    "Atresia biliar",
-    "Caroli"
+    "Ecocardiograma",
+    "Colangio-RM",
+    "Cintilografia",
+    "TC de crânio",
+    "Enema"
    ],
    "correta": 0,
-   "explicacao": "Hidropisia.",
+   "explicacao": "**Kawasaki** causa **hidropisia**, que regride. O perigo é o **aneurisma coronário**. Outras causas: leptospirose, sepse, jejum. A vesícula não se **opera**.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
-   "enunciado": "Colangiografia (imagem): estenoses multifocais. Na criança, essa doença associa-se a:",
+   "enunciado": "Observe a colangiografia com estenoses múltiplas. O adolescente não tem queixa intestinal. O que solicitar mesmo assim?",
    "opcoes": [
-    "Doença inflamatória intestinal e hepatite autoimune",
-    "Atresia de esôfago",
-    "Fibrose cística obrigatória",
-    "Kawasaki"
+    "Colonoscopia",
+    "Broncoscopia",
+    "Mamografia",
+    "Mielograma",
+    "Cistoscopia"
    ],
    "correta": 0,
-   "explicacao": "Colangite esclerosante.",
+   "explicacao": "**Colangite esclerosante** em criança: doença **inflamatória intestinal** em até 80%, muitas vezes **silenciosa**, e sobreposição com hepatite **autoimune**. Excluir **histiocitose** e imunodeficiência.",
    "ref": "Gore & Levine — Vias biliares pediátricas",
    "img": {
     "src": "img/abd_cep_colangio.jpg",
@@ -484,15 +520,16 @@
    }
   },
   {
-   "enunciado": "Tumor maligno mais comum das vias biliares na criança:",
+   "enunciado": "Menino de 3 anos ictérico. RM: massa em cachos dentro do colédoco dilatado, com realce. Diferente de um cisto de colédoco, a lesão:",
    "opcoes": [
-    "Rabdomiossarcoma embrionário botrioide",
-    "Colangiocarcinoma",
-    "Hepatocarcinoma",
-    "Linfoma"
+    "Tem partes sólidas que realçam",
+    "É cheia de bile, sem parede",
+    "Não dilata os ductos acima",
+    "É cheia de gás",
+    "Some em jejum"
    ],
    "correta": 0,
-   "explicacao": "Botrioide.",
+   "explicacao": "O **rabdomiossarcoma** botrioide cresce **dentro** do ducto. É o tumor maligno mais comum da via biliar na criança. Quimioterapia, com cirurgia e radioterapia.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   },
   {
@@ -516,15 +553,16 @@
    }
   },
   {
-   "enunciado": "Síndrome da bile espessa associa-se a:",
+   "enunciado": "Prematuro com hemólise, em nutrição pela veia, com icterícia direta. US: ductos dilatados com material claro sem sombra. O primeiro tratamento é:",
    "opcoes": [
-    "Prematuridade, hemólise, nutrição parenteral e diuréticos",
-    "Doença de Kawasaki",
-    "Alagille",
-    "Situs inversus"
+    "Ácido ursodesoxicólico",
+    "Kasai",
+    "Transplante",
+    "Colecistectomia",
+    "Quimioterapia"
    ],
    "correta": 0,
-   "explicacao": "Bile espessa.",
+   "explicacao": "**Bile espessa**: tampão de lama. Ductos **dilatam**, o que não ocorre na **atresia**. Se não resolve: lavagem por **colangiografia** percutânea. **Furosemida** e fibrose cística contribuem.",
    "ref": "Gore & Levine — Vias biliares pediátricas"
   }
  ],

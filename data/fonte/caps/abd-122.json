@@ -4,39 +4,42 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Baço pediátrico.\n- Megremis SD, Vlachonikolis IG, Tsilimigaki AM. Spleen length in childhood with US: normal values based on age, sex, and somatometric parameters. Radiology. 2004;231(1):129-134. doi:10.1148/radiol.2311020963\n- Di Serafino M, Verde F, Ferro F, et al. Ultrasonography of the pediatric spleen: a pictorial essay. J Ultrasound. 2019;22(4):503-512. doi:10.1007/s40477-018-0341-2\n- Ozkale Yavuz O, Ozcan HN, Oguz B, et al. Imaging findings of benign and malignant pediatric splenic lesions. Abdom Radiol (NY). 2021;46(7):3245-3252. doi:10.1007/s00261-021-03004-z\n- Ganarin A, Fascetti Leon F, La Pergola E, Gamba P. Surgical approach of wandering spleen in infants and children: a systematic review. J Laparoendosc Adv Surg Tech A. 2021;31(4):468-477. doi:10.1089/lap.2020.0759\n- Barabino M, Luigiano C, Pellicano R, et al. \"Wandering spleen\" as a rare cause of recurrent abdominal pain: a systematic review. Minerva Chir. 2019;74(4):359-363. doi:10.23736/S0026-4733.18.07841-0\n- Williams RF, Grewal H, Jamshidi R, et al. Updated APSA guidelines for the management of blunt liver and spleen injuries. J Pediatr Surg. 2023;58(8):1411-1418. doi:10.1016/j.jpedsurg.2023.03.012\n- Milickovic M, Rasic P, Cvejic S, et al. Splenic hamartomas in children. World J Clin Cases. 2024;12(11):1909-1917. doi:10.12998/wjcc.v12.i11.1909\n- Almushayqih M, Chami R, Malik A, Chavhan GB. Imaging features of pediatric angiosarcomas: clinical, pathologic, and radiological review. Pediatr Radiol. 2024;54(11):1873-1883. doi:10.1007/s00247-024-06041-0\n- Soofi M, Alpert MA, Barbadora J, et al. Human laterality disorders: pathogenesis, clinical manifestations, diagnosis, and management. Am J Med Sci. 2021. doi:10.1016/j.amjms.2021.05.020\n",
  "questoes": [
   {
-   "enunciado": "Primeiro exame de imagem do baço na criança:",
+   "enunciado": "Menino de 6 anos com baço palpável e bom estado. A US mostra 10,5 cm. Para saber se é grande, é preciso:",
    "opcoes": [
-    "Ultrassom",
-    "TC",
-    "RM",
+    "Tabela por idade ou altura",
+    "Medir de novo em 6 meses",
+    "TC com volume do baço",
+    "Peso do pai",
     "Cintilografia"
    ],
    "correta": 0,
-   "explicacao": "US.",
+   "explicacao": "O limite de **adulto** não serve. Regra prática: cerca de **6 cm** aos 3 meses, **9,5** aos 4 anos, **11,5** aos 10. Baço e rim **esquerdo**: razão > 1,25 sugere aumento.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Megremis 2004: o comprimento normal do baço na criança correlaciona-se com:",
+   "enunciado": "Duas crianças de 8 anos, uma 25 cm mais alta. O baço da mais alta é 1 cm maior. Segundo Megremis (2004), isso é:",
    "opcoes": [
-    "Idade, altura, peso e superfície corporal, sem diferença entre sexos",
-    "Apenas o sexo",
-    "Nada",
-    "Só o peso ao nascer"
+    "Esperado",
+    "Doença da mais alta",
+    "Doença da mais baixa",
+    "Diferença de sexo",
+    "Erro de medida"
    ],
    "correta": 0,
-   "explicacao": "Tabelas por idade/altura.",
+   "explicacao": "O comprimento acompanha **altura**, idade, peso e **superfície**. **Sexo** não mudou. Em criança muito alta ou baixa, usar tabela por **altura**.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "TC (imagem) na fase arterial: realce em faixas do baço. Interpretação:",
+   "enunciado": "Observe a TC com baço em faixas. A criança caiu do beliche. Antes de chamar de laceração, o que fazer?",
    "opcoes": [
-    "Padrão normal da fase arterial (baço tigroide)",
-    "Infarto múltiplo",
-    "Laceração",
-    "Linfoma"
+    "Ver a fase portal",
+    "Operar",
+    "Transfundir",
+    "Arteriografia",
+    "Punção"
    ],
    "correta": 0,
-   "explicacao": "Some na fase portal.",
+   "explicacao": "**Faixas** arteriais são normais e mais fortes com **injeção rápida** e na criança. Na **portal**, o baço fica uniforme. Protocolo de trauma infantil: em geral **uma fase portal**.",
    "ref": "Gore & Levine — Baço pediátrico",
    "img": {
     "src": "img/tc_baco_tigroide_arterial.jpg",
@@ -47,15 +50,16 @@
    }
   },
   {
-   "enunciado": "O realce heterogêneo do baço na fase arterial deve-se a:",
+   "enunciado": "Baço em faixas na fase arterial. Em qual situação o padrão fica mais marcado e dura mais?",
    "opcoes": [
-    "Diferença de fluxo entre polpa vermelha e branca",
-    "Infartos",
-    "Hemossiderose",
-    "Artefato de movimento"
+    "Baixo débito cardíaco",
+    "Febre",
+    "Jejum",
+    "Exercício",
+    "Hipertireoidismo"
    ],
    "correta": 0,
-   "explicacao": "Fisiológico.",
+   "explicacao": "A polpa **vermelha** tem fluxo **lento**, e a branca, rápido. Débito baixo e hipertensão **portal** prolongam. Falta do padrão também pode indicar **infiltração** difusa.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
@@ -79,63 +83,68 @@
    }
   },
   {
-   "enunciado": "Localização mais comum do baço acessório:",
+   "enunciado": "US em criança: nódulo redondo de 1 cm no hilo do baço, mesma ecogenicidade, com vaso que sai da esplênica. O laudo deve dizer:",
    "opcoes": [
-    "Junto ao hilo esplênico ou à cauda do pâncreas",
-    "Pelve",
-    "Fígado",
-    "Mediastino"
+    "Baço acessório; sem controle",
+    "Linfonodo; biópsia por agulha",
+    "Tumor sólido; TC com contraste",
+    "Varizes; endoscopia",
+    "Metástase; PET"
    ],
    "correta": 0,
-   "explicacao": "Hilo.",
+   "explicacao": "O **vaso** próprio da **esplênica** e a textura igual definem. Comum em 10 a 30%. Sonda **linear** ajuda. Só importa antes de **esplenectomia** por doença do sangue.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Baço acessório intrapancreático pode simular:",
+   "enunciado": "Adolescente com VHL tem nódulo de 1,2 cm na cauda do pâncreas, realce igual ao do baço em três fases. O exame que evita cirurgia é:",
    "opcoes": [
-    "Tumor neuroendócrino da cauda do pâncreas",
-    "Pseudocisto",
-    "Lipoma",
-    "Divisum"
+    "Cintilografia com hemácias",
+    "TC sem contraste venoso",
+    "CPRE com escovado",
+    "PET com FDG",
+    "Colonoscopia"
    ],
    "correta": 0,
-   "explicacao": "Confirmar com cintilografia de hemácias desnaturadas.",
+   "explicacao": "No **VHL**, pensa-se logo em **neuroendócrino**. **Baço acessório** capta hemácias **desnaturadas**. **DOTATATE** é positivo nos dois. Difusão igual à do baço também ajuda.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Importância do baço acessório após esplenectomia por PTI:",
+   "enunciado": "Esferocitose operada há 6 anos. A anemia voltou. Na US, nódulo de 3 cm na loja do baço. A causa é:",
    "opcoes": [
-    "Pode crescer e causar recidiva",
-    "Nenhuma",
-    "Causa pancreatite",
-    "Causa trombose portal"
+    "Baço acessório que cresceu",
+    "Aneurisma da artéria esplênica",
+    "Hematoma antigo da cirurgia",
+    "Abscesso na loja",
+    "Linfoma do baço"
    ],
    "correta": 0,
-   "explicacao": "Recidiva.",
+   "explicacao": "O tecido deixado **hipertrofia** e volta a destruir **hemácias** ou plaquetas. Procurar **antes** da cirurgia. **Cintilografia** confirma; retirar por vídeo.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Esplenose é:",
+   "enunciado": "Menina teve ruptura do baço aos 7 anos. Aos 15, nódulos no peritônio. Além do diagnóstico, que efeito útil eles podem ter?",
    "opcoes": [
-    "Implantes de tecido esplênico após ruptura traumática ou esplenectomia",
-    "Baço errante",
-    "Poliesplenia congênita",
-    "Calcificação esplênica"
+    "Alguma função imune",
+    "Produzir plaquetas",
+    "Evitar apendicite",
+    "Produzir insulina",
+    "Evitar anemia"
    ],
    "correta": 0,
-   "explicacao": "Autotransplante.",
+   "explicacao": "**Esplenose**: implantes após ruptura. Podem dar função **parcial**, mas não protegem de **sepse** de forma segura: manter vacinas. Retirar só se causam sintomas.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "TC (imagem): nódulos de tecido esplênico após esplenectomia. Termo:",
+   "enunciado": "Observe a TC após esplenectomia. Como diferenciar os nódulos de recidiva de linfoma em adolescente?",
    "opcoes": [
-    "Baços regenerados/esplenose",
-    "Metástases",
-    "Poliesplenia",
-    "Hemangiomas"
+    "Cintilografia com hemácias",
+    "Biópsia a céu aberto",
+    "Colonoscopia",
+    "US sem Doppler",
+    "Radiografia"
    ],
    "correta": 0,
-   "explicacao": "Esplenose.",
+   "explicacao": "**Esplenose** capta hemácias **desnaturadas** e realça como baço. **Linfoma** capta **FDG** forte. Sem história de **trauma** ou cirurgia, repensar.",
    "ref": "Gore & Levine — Baço pediátrico",
    "img": {
     "src": "img/tc_esplenose_regeneracao.jpg",
@@ -146,39 +155,42 @@
    }
   },
   {
-   "enunciado": "Asplenia corresponde a:",
+   "enunciado": "Recém-nascido cianótico, fígado na linha média e os dois brônquios principais curtos. No esfregaço, corpúsculos de Howell-Jolly. O lado duplicado é:",
    "opcoes": [
-    "Isomerismo direito com cardiopatias graves",
+    "Direito",
+    "Esquerdo",
+    "Nenhum",
+    "Os dois",
+    "Depende do coração"
+   ],
+   "correta": 0,
+   "explicacao": "Isomerismo **direito**: **asplenia**, três lobos em cada pulmão, cardiopatia **cianótica**, drenagem pulmonar **anômala**. Howell-Jolly = sem função do **baço**.",
+   "ref": "Gore & Levine — Baço pediátrico"
+  },
+  {
+   "enunciado": "Radiografia de tórax: os brônquios principais são simétricos, longos, e passam abaixo das artérias pulmonares. O padrão é de:",
+   "opcoes": [
     "Isomerismo esquerdo",
+    "Isomerismo direito",
+    "Situs inversus",
     "Situs solitus",
-    "Situs inversus totalis"
+    "Agenesia pulmonar"
    ],
    "correta": 0,
-   "explicacao": "Isomerismo direito.",
+   "explicacao": "Brônquio **hiparterial**, longo: **esquerdo**, com pulmões de **dois** lobos. No **direito**: **epiarterial**, curto, **três** lobos. A TC mostra melhor.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Pulmões na asplenia:",
+   "enunciado": "Observe a TC com a ázigo larga. Criança com essa variante fará cirurgia de Glenn. Por que isso preocupa?",
    "opcoes": [
-    "Dois pulmões trilobados com brônquios epiarteriais",
-    "Dois pulmões bilobados",
-    "Pulmão único",
-    "Normais"
+    "Quase todo sangue venoso irá ao pulmão",
+    "O arco da aorta é duplo nesses casos",
+    "Não existe veia cava superior",
+    "A aorta é dupla",
+    "O rim não drena"
    ],
    "correta": 0,
-   "explicacao": "Simetria direita.",
-   "ref": "Gore & Levine — Baço pediátrico"
-  },
-  {
-   "enunciado": "TC (imagem): veia ázigos dilatada ao lado da aorta. Na heterotaxia, isso sugere:",
-   "opcoes": [
-    "Poliesplenia com interrupção da cava inferior",
-    "Asplenia",
-    "Situs solitus",
-    "Baço errante"
-   ],
-   "correta": 0,
-   "explicacao": "Continuação ázigos.",
+   "explicacao": "Com cava **interrompida**, o sangue de baixo sobe pela **ázigo** à cava superior: a cirurgia (**Kawashima**) leva quase tudo ao pulmão. Achado de **poliesplenia**.",
    "ref": "Gore & Levine — Baço pediátrico",
    "img": {
     "src": "img/tc_continuacao_azigos_situs.jpg",
@@ -189,111 +201,120 @@
    }
   },
   {
-   "enunciado": "Achados associados à poliesplenia:",
+   "enunciado": "Criança com poliesplenia e pancreatite. A colangio-RM mostra pâncreas só com cabeça. Essa associação se explica por:",
    "opcoes": [
-    "Continuação ázigos, porta pré-duodenal, agenesia do pâncreas dorsal e atresia biliar",
-    "Pulmões trilobados e ausência de baço",
-    "Atresia de esôfago",
-    "Hirschsprung"
+    "Defeito precoce de lateralidade",
+    "Infecção no 3º trimestre",
+    "Isquemia tardia do pâncreas",
+    "Trauma no parto",
+    "Remédio na gestação"
    ],
    "correta": 0,
-   "explicacao": "Isomerismo esquerdo.",
+   "explicacao": "A **lateralidade** se define nas primeiras **semanas**: baço, **broto dorsal** do pâncreas, porta **pré-duodenal**, cava e via biliar (**atresia**) se afetam juntos.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Anomalia intestinal frequente nas síndromes de heterotaxia:",
+   "enunciado": "Bebê com heterotaxia vomita verde. A seriografia mostra a junção duodenojejunal à direita. A conduta é:",
    "opcoes": [
-    "Má rotação",
-    "Atresia anal",
-    "Duplicação gástrica",
-    "Meckel"
+    "Cirurgia de Ladd",
+    "Observar",
+    "Antirrefluxo",
+    "Dilatação",
+    "Enema"
    ],
    "correta": 0,
-   "explicacao": "Má rotação.",
+   "explicacao": "**Má rotação** é muito comum na heterotaxia. **Com sintoma**, operar. **Sem sintoma**: discutir, pois a **cardiopatia** aumenta o risco da cirurgia.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Risco infeccioso principal na asplenia:",
+   "enunciado": "Menina de 3 anos sem baço chega com febre de 39 °C e bom aspecto. O que fazer antes dos exames voltarem?",
    "opcoes": [
-    "Germes encapsulados",
-    "Fungos exclusivamente",
-    "Vírus exclusivamente",
-    "Nenhum"
+    "Ceftriaxona",
+    "Antitérmico só",
+    "Sulfa por boca",
+    "Alta com retorno",
+    "Corticoide"
    ],
    "correta": 0,
-   "explicacao": "Profilaxia e vacinas.",
+   "explicacao": "**Sepse** por **pneumococo** mata em horas. Colher cultura e **tratar já**. Prevenção: **vacinas** (pneumo, meningo, hemófilo) e **penicilina** diária na infância.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Causa do baço errante:",
+   "enunciado": "Baço errante na criança. A causa mais aceita é falha de fixação do mesentério:",
    "opcoes": [
-    "Frouxidão ou ausência dos ligamentos de fixação",
-    "Excesso de ligamentos",
-    "Trauma",
-    "Hipertensão portal"
+    "Dorsal",
+    "Ventral",
+    "Do cólon direito",
+    "Do reto",
+    "Do úraco"
    ],
    "correta": 0,
-   "explicacao": "Pedículo longo.",
+   "explicacao": "O mesogástrio **dorsal** não se funde: faltam **gastroesplênico** e **esplenorrenal**. Liga-se a **prune belly** e volvo **gástrico**. Na mulher adulta, frouxidão pela **gravidez**.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Complicação aguda do baço errante:",
+   "enunciado": "Menina de 7 anos com dor súbita. US: baço no centro do abdome, grande e escuro, sem Doppler. A complicação e a conduta são:",
    "opcoes": [
-    "Torção do pedículo com infarto",
-    "Ruptura sempre",
-    "Calcificação",
-    "Abscesso"
+    "Torção; cirurgia já",
+    "Mononucleose; repouso",
+    "Abscesso; dreno",
+    "Linfoma; biópsia",
+    "Leucemia; mielograma"
    ],
    "correta": 0,
-   "explicacao": "Torção.",
+   "explicacao": "**Torção** com **infarto**. Se há fluxo ao **destorcer**: fixar. Se necrosou: **retirar** e vacinar. Pancreatite da **cauda** pode vir junto.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Sinal de torção do baço errante na TC:",
+   "enunciado": "TC de criança com dor: massa em vírgula sem realce na fossa ilíaca. O que confirma o diagnóstico no mesmo exame?",
    "opcoes": [
-    "Redemoinho dos vasos e da gordura no pedículo",
-    "Sinal do alvo",
-    "Duplo halo",
-    "Sinal da cauda"
+    "Pedículo torcido e loja vazia",
+    "Líquido na pleura esquerda",
+    "Cálcio em anel na massa",
+    "Gordura no centro",
+    "Gás dentro da massa"
    ],
    "correta": 0,
-   "explicacao": "Whirl.",
+   "explicacao": "**Redemoinho** do pedículo e falta do baço no **hipocôndrio**. Cauda do **pâncreas** pode estar no giro. Diferencial: ovário torcido, apendicite, intussuscepção.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Ganarin 2021: frequência de torção no baço errante pediátrico:",
+   "enunciado": "Baço errante achado por acaso em menino. A mãe pede para só observar. Que dado de Ganarin (2021) ajuda na conversa?",
    "opcoes": [
-    "56,3%",
-    "5%",
-    "100%",
-    "20%"
+    "Mais da metade torceu",
+    "1% torceu",
+    "Nenhum torceu",
+    "Todos tinham linfoma",
+    "Todos eram adultos"
    ],
    "correta": 0,
-   "explicacao": "197 casos.",
+   "explicacao": "Entre 197 casos pediátricos, **56,3%** tiveram **torção**. Casos publicados superestimam, mas o risco é real: **fixar** de forma programada.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Tratamento de escolha no baço errante viável (Ganarin 2021):",
+   "enunciado": "Baço errante torcido uma volta. Após destorcer, ele fica rosado. A melhor opção é:",
    "opcoes": [
-    "Esplenopexia, de preferência minimamente invasiva",
-    "Observação",
-    "Esplenectomia sempre",
-    "Embolização"
+    "Fixar por vídeo",
+    "Retirar",
+    "Fechar sem fixar",
+    "Embolizar",
+    "Drenar"
    ],
    "correta": 0,
-   "explicacao": "Esplenopexia.",
+   "explicacao": "**Esplenopexia** (tela ou bolsa no retroperitônio) preserva a **função**. Fechar sem fixar permite nova torção. Retirar só se **não** há vida.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "TC (imagem): hematoma subcapsular esplênico e hemoperitônio em criança estável. Conduta mais provável:",
+   "enunciado": "Observe a TC com hematoma e sangue livre em criança estável. O maior preditor de falha do tratamento sem cirurgia é:",
    "opcoes": [
-    "Tratamento não cirúrgico com observação",
-    "Esplenectomia imediata",
-    "Embolização profilática obrigatória",
-    "Alta imediata sem observação"
+    "Instabilidade",
+    "Grau IV",
+    "Idade de 5 anos",
+    "Líquido na pelve",
+    "Dor"
    ],
    "correta": 0,
-   "explicacao": "APSA.",
+   "explicacao": "A **resposta clínica** pesa mais que grau e que **extravasamento**. Mais de **95%** das crianças se recuperam sem operar. Ver lesão **associada**.",
    "ref": "Gore & Levine — Baço pediátrico",
    "img": {
     "src": "img/abd_trauma_baco_hematoma.jpg",
@@ -304,75 +325,81 @@
    }
   },
   {
-   "enunciado": "APSA 2023: critério para UTI no trauma esplênico infantil:",
+   "enunciado": "Menino com laceração do baço grau IV, pulso e pressão normais após um volume de soro. Pela APSA (2023), ele vai para:",
    "opcoes": [
-    "Sinais vitais anormais após reanimação",
-    "Grau IV na TC",
-    "Idade < 5 anos",
-    "Hemoperitônio"
+    "Enfermaria",
+    "UTI pelo grau",
+    "Cirurgia",
+    "Arteriografia",
+    "Casa"
    ],
    "correta": 0,
-   "explicacao": "Fisiologia.",
+   "explicacao": "A **UTI** é para sinais vitais **anormais após** reanimar. O **grau** não define mais internação. Alta quando come, anda e tem dor **controlada**.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "APSA 2023: limiar de hemoglobina para transfusão:",
+   "enunciado": "Criança com trauma do baço, estável, hemoglobina de 7,8 e sem sangrar. Pela APSA (2023):",
    "opcoes": [
-    "Abaixo de 7 g/dL ou sinais de sangramento contínuo",
-    "Abaixo de 12 g/dL",
-    "Abaixo de 10 g/dL sempre",
-    "Não se transfunde"
+    "Não transfundir ainda",
+    "Transfundir já",
+    "Operar",
+    "Embolizar",
+    "Repetir a TC"
    ],
    "correta": 0,
-   "explicacao": "Williams 2023.",
+   "explicacao": "Limiar de **7 g/dL** ou sinais de **sangramento** em curso. No **choque**: sangue já, de preferência total ou em proporção igual. Hemoglobina **seriada**.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "APSA 2023: indicação de angioembolização ou cirurgia:",
+   "enunciado": "Trauma do baço em menina de 10 anos. A TC mostra foco de extravasamento de 6 mm. Pulso e pressão normais. Pela APSA (2023), embolizar:",
    "opcoes": [
-    "Sinais clínicos de sangramento persistente após reanimação",
-    "Qualquer extravasamento na TC",
-    "Grau III ou mais",
-    "Sempre"
+    "Só se houver sangramento clínico",
+    "Sempre que há extravasamento",
+    "Pelo grau",
+    "Após 24 h em todos",
+    "Nunca na criança"
    ],
    "correta": 0,
-   "explicacao": "Fisiologia.",
+   "explicacao": "O extravasamento **isolado** não basta. Falha após **reanimar**, transfusão repetida: embolizar ou operar. Muitos focos param **sozinhos**.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Por que preservar o baço na criança?",
+   "enunciado": "Menino de 4 anos perdeu o baço. O risco de sepse grave é maior em qual período?",
    "opcoes": [
-    "Evitar infecção fulminante pós-esplenectomia",
-    "Por estética",
-    "Para evitar pancreatite",
-    "Para evitar hérnia"
+    "Primeiros 2 a 3 anos",
+    "Só após 20 anos",
+    "Só no 1º dia",
+    "Só na puberdade",
+    "Igual para sempre, sem pico"
    ],
    "correta": 0,
-   "explicacao": "OPSI.",
+   "explicacao": "A **sepse** fulminante tem pico nos **primeiros anos**, maior em **pequenos** e em doença do sangue, mas dura a vida toda. Por isso se **preserva** o baço.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Sensibilidade do FAST na criança:",
+   "enunciado": "FAST negativo em menino atropelado, com dor à esquerda e hematúria. A conduta é:",
    "opcoes": [
-    "Limitada; não exclui lesão de órgão sólido",
-    "Perfeita",
-    "Maior que a da TC",
-    "Irrelevante"
+    "TC com contraste",
+    "Alta",
+    "Repetir o FAST em 7 dias",
+    "Radiografia só",
+    "RM em 1 mês"
    ],
    "correta": 0,
-   "explicacao": "FAST.",
+   "explicacao": "Até **um terço** das lesões de órgão sólido na criança não têm **líquido livre**. FAST negativo não **exclui**. Exame alterado, enzimas ou **hematúria**: TC.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "TC (imagem): área periférica hipodensa cuneiforme sem realce no baço. Doença pediátrica com infartos de repetição:",
+   "enunciado": "Observe a TC com a cunha sem realce. Menino de 5 anos com falciforme, crises repetidas e baço que encolhe. Em que idade a função do baço costuma já ter caído?",
    "opcoes": [
-    "Anemia falciforme",
-    "Esferocitose",
-    "Hepatite A",
-    "Asma"
+    "No 1º ano",
+    "Aos 10 anos",
+    "Aos 18 anos",
+    "Aos 30 anos",
+    "Nunca cai"
    ],
    "correta": 0,
-   "explicacao": "Autoesplenectomia.",
+   "explicacao": "Na **SS**, a função cai a partir de **5 a 6 meses**, antes do baço **encolher**. Daí a **penicilina** desde os 2 a 3 meses. Na **SC**, o baço persiste grande.",
    "ref": "Gore & Levine — Baço pediátrico",
    "img": {
     "src": "img/abd_baco_infarto.jpg",
@@ -383,39 +410,42 @@
    }
   },
   {
-   "enunciado": "Sequestro esplênico agudo na anemia falciforme:",
+   "enunciado": "Menina de 2 anos com falciforme: palidez súbita, baço que desceu 6 cm e hemoglobina de 3,5. O sangue está:",
    "opcoes": [
-    "Aumento rápido do baço com queda da hemoglobina e choque",
-    "Baço pequeno calcificado assintomático",
-    "Abscesso por Candida",
-    "Baço errante"
+    "Preso no baço",
+    "No peritônio",
+    "No intestino",
+    "No pulmão",
+    "Na urina"
    ],
    "correta": 0,
-   "explicacao": "Emergência.",
+   "explicacao": "**Sequestro**: queda **≥ 2 g/dL** com baço aumentado. Transfundir em **pequenos** volumes, pois o sangue **volta**. Repete em metade: discutir retirada.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Autoesplenectomia na anemia falciforme resulta em:",
+   "enunciado": "Radiografia de adolescente com SS: baço de 3 cm, denso. Se fosse um paciente SC da mesma idade, o esperado seria:",
    "opcoes": [
-    "Baço pequeno, fibrótico e calcificado",
-    "Esplenomegalia maciça",
-    "Baços múltiplos",
-    "Cisto epidermoide"
+    "Baço ainda grande",
+    "Baço ausente ao nascer",
+    "Baço na pelve",
+    "Vários baços",
+    "Baço com gás"
    ],
    "correta": 0,
-   "explicacao": "Infartos de repetição.",
+   "explicacao": "Na **SS**, infartos levam a **autoesplenectomia** até cerca de 5 anos. Na **SC** e na S-talassemia, o baço segue e pode **infartar** ou sequestrar no adulto.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "TC (imagem): abscesso esplênico por Salmonella. Doença pediátrica predisponente clássica:",
+   "enunciado": "Observe a TC do abscesso por Salmonella. O mesmo germe, na falciforme, causa em especial:",
    "opcoes": [
-    "Anemia falciforme",
-    "Fibrose cística",
-    "Doença celíaca",
-    "Asma"
+    "Osteomielite",
+    "Meningite",
+    "Endocardite",
+    "Pielonefrite",
+    "Otite"
    ],
    "correta": 0,
-   "explicacao": "Asplenia funcional.",
+   "explicacao": "Na **falciforme**, infarto do **intestino** e do osso facilita **Salmonella**. **Abscesso** do baço: dreno e antibiótico, ou retirada. Diferenciar de **infarto** liquefeito.",
    "ref": "Gore & Levine — Baço pediátrico",
    "img": {
     "src": "img/abd_baco_abscesso.jpg",
@@ -426,63 +456,68 @@
    }
   },
   {
-   "enunciado": "Mononucleose com esplenomegalia exige orientar:",
+   "enunciado": "Adolescente com mononucleose há 2 semanas e baço de 15 cm quer voltar ao judô. A orientação é:",
    "opcoes": [
-    "Evitar esportes de contato pelo risco de ruptura",
-    "Repouso absoluto por 1 ano",
+    "Esperar ao menos 3 a 4 semanas",
+    "Voltar já, usando cinta",
+    "Retirar o baço antes de lutar",
+    "Nunca mais lutar",
+    "Voltar se sem febre"
+   ],
+   "correta": 0,
+   "explicacao": "A **ruptura** ocorre sobretudo nas primeiras **3 semanas**. O tamanho isolado na US não prevê bem. Dor à esquerda ou no **ombro**: TC.",
+   "ref": "Gore & Levine — Baço pediátrico"
+  },
+  {
+   "enunciado": "Menino do interior do Maranhão com febre há 1 mês, palidez e baço até a pelve. Qual teste rápido pedir?",
+   "opcoes": [
+    "rK39 para leishmania",
+    "VDRL",
+    "Teste do suor",
+    "Antitransglutaminase",
+    "Dímero D"
+   ],
+   "correta": 0,
+   "explicacao": "**Calazar**: febre longa, **pancitopenia**, baço **enorme**. Diferencial: **malária**, leucemia, esquistossomose. Imagem mostra nódulos em poucos. Medula confirma.",
+   "ref": "Gore & Levine — Baço pediátrico"
+  },
+  {
+   "enunciado": "Menina com baço enorme, dor óssea e fêmur distal em frasco. A US mostra nódulos no baço. A enzima em falta é:",
+   "opcoes": [
+    "Glicocerebrosidase",
+    "Esfingomielinase",
+    "Alfa-galactosidase",
+    "Hexosaminidase",
+    "Glicose-6-fosfatase"
+   ],
+   "correta": 0,
+   "explicacao": "**Gaucher**: baço e fígado, nódulos, **frasco de Erlenmeyer**, necrose óssea. Reposição da **enzima** reduz o baço: RM mede o **volume**. **Niemann-Pick**: esfingomielinase.",
+   "ref": "Gore & Levine — Baço pediátrico"
+  },
+  {
+   "enunciado": "US em criança sem sintomas: lesão de 1,5 cm no baço, sem ecos nem fluxo, parede fina. Em Ozkale Yavuz (2021), o tipo mais comum foi esse. A conduta é:",
+   "opcoes": [
+    "US de controle",
     "Esplenectomia",
-    "Nada"
+    "Biópsia",
+    "PET-CT",
+    "Antifúngico"
    ],
    "correta": 0,
-   "explicacao": "Ruptura espontânea.",
+   "explicacao": "O **cisto** foi a lesão focal mais comum; seguem **hemangioma** e malformação **linfática**. Benignas em sua maioria. Febre, câncer ou várias lesões mudam a busca.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Esplenomegalia maciça na criança em área endêmica:",
+   "enunciado": "Observe a TC do cisto calcificado. Se for congênito com epitélio, qual marcador no sangue pode subir e assustar?",
    "opcoes": [
-    "Leishmaniose visceral ou malária",
-    "Asma",
-    "Apendicite",
-    "Hérnia"
+    "CA 19-9",
+    "PSA",
+    "Calcitonina",
+    "Beta-hCG",
+    "Troponina"
    ],
    "correta": 0,
-   "explicacao": "Infecções.",
-   "ref": "Gore & Levine — Baço pediátrico"
-  },
-  {
-   "enunciado": "Doença de depósito com esplenomegalia volumosa e nódulos:",
-   "opcoes": [
-    "Doença de Gaucher",
-    "Fibrose cística",
-    "Doença de Wilson",
-    "Hemocromatose neonatal"
-   ],
-   "correta": 0,
-   "explicacao": "Gaucher.",
-   "ref": "Gore & Levine — Baço pediátrico"
-  },
-  {
-   "enunciado": "Lesão focal esplênica mais comum na criança (Ozkale Yavuz 2021):",
-   "opcoes": [
-    "Cisto",
-    "Linfoma primário",
-    "Angiossarcoma",
-    "Metástase de carcinoma"
-   ],
-   "correta": 0,
-   "explicacao": "Seguido de hemangioma e malformação linfática.",
-   "ref": "Gore & Levine — Baço pediátrico"
-  },
-  {
-   "enunciado": "TC (imagem): cisto esplênico com calcificação parietal. Cisto verdadeiro congênito comum em crianças:",
-   "opcoes": [
-    "Cisto epidermoide",
-    "Pseudocisto pós-traumático",
-    "Abscesso",
-    "Hemangioma"
-   ],
-   "correta": 0,
-   "explicacao": "Revestimento epitelial.",
+   "explicacao": "O **epidermoide** produz **CA 19-9** e CEA, sem câncer. **> 5 cm** ou sintomas: cirurgia que **poupa** o baço. Pseudocisto: sem **epitélio**.",
    "ref": "Gore & Levine — Baço pediátrico",
    "img": {
     "src": "img/abd_baco_cisto_calcificado.jpg",
@@ -493,51 +528,55 @@
    }
   },
   {
-   "enunciado": "Pseudocisto esplênico difere do epidermoide por:",
+   "enunciado": "Dois cistos do baço em crianças: um após trauma, outro sem história. A imagem é igual. O que os separa?",
    "opcoes": [
-    "Não ter revestimento epitelial e ser secundário a trauma ou infarto",
-    "Ser sempre congênito",
-    "Ser tumoral",
-    "Captar contraste"
+    "Histologia da parede",
+    "Cálcio na parede",
+    "Tamanho do cisto",
+    "Sexo",
+    "Lado"
    ],
    "correta": 0,
-   "explicacao": "Pseudocisto.",
+   "explicacao": "Imagem **não separa** com segurança. **Epidermoide**: epitélio, parede com **trabéculas**. **Pseudocisto**: fibrose, mais **cálcio** e restos. Área rural: sorologia de **hidatidose**.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Malignidade esplênica mais comum na criança:",
+   "enunciado": "Menino com baço grande sem nódulo, anemia e manchas roxas. Antes de biópsia do baço, o exame que define é:",
    "opcoes": [
-    "Linfoma ou leucemia",
-    "Angiossarcoma primário",
-    "Metástase de adenocarcinoma",
-    "Hamartoma"
+    "Mielograma",
+    "PET-CT",
+    "Arteriografia",
+    "Colonoscopia",
+    "Cintilografia"
    ],
    "correta": 0,
-   "explicacao": "Secundária.",
+   "explicacao": "**Leucemia** e **linfoma** são as malignidades mais comuns do baço na criança, em geral com infiltração **difusa**. **Medula** e sangue são mais seguros que puncionar.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "Milickovic 2024: no hamartoma esplênico pediátrico, hiperesplenismo ocorre sobretudo:",
+   "enunciado": "Massa sólida de 6 cm no baço de menina, igual ao baço em T1, com plaquetas baixas. Segundo Milickovic (2024), o hamartoma causa isso sobretudo quando:",
    "opcoes": [
-    "Em lesões únicas > 4,5 cm ou múltiplas",
-    "Em lesões < 1 cm",
-    "Nunca",
-    "Só em adultos"
+    "É maior que 4,5 cm ou múltiplo",
+    "É único e menor que 1 cm",
+    "Tem cálcio no centro da massa",
+    "É na borda",
+    "É no menino"
    ],
    "correta": 0,
-   "explicacao": "Hamartoma.",
+   "explicacao": "**Hamartoma**: polpa vermelha. **Hiperesplenismo** nas grandes ou **múltiplas**; melhora com ressecção **parcial**. Associação com **esclerose tuberosa**.",
    "ref": "Gore & Levine — Baço pediátrico"
   },
   {
-   "enunciado": "TC (imagem): esplenomegalia acentuada. Na criança, causas incluem:",
+   "enunciado": "Observe a TC do baço muito grande. Fígado normal, porta trocada por vasos finos e plaquetas de 70 mil. A causa é:",
    "opcoes": [
-    "Hipertensão portal, hemoglobinopatias, infecções, depósito e neoplasias hematológicas",
-    "Apenas asma",
-    "Apenas trauma",
-    "Apenas apendicite"
+    "Cavernoma da porta",
+    "Leucemia",
+    "Calazar",
+    "Gaucher",
+    "Esferocitose"
    ],
    "correta": 0,
-   "explicacao": "Diferencial.",
+   "explicacao": "Hipertensão **portal** pré-hepática: baço grande com **hiperesplenismo**. O **Doppler** da porta deve entrar em toda investigação de baço grande. Shunt **meso-Rex** pode corrigir.",
    "ref": "Gore & Levine — Baço pediátrico",
    "img": {
     "src": "img/abd_esplenomegalia_llc.jpg",
