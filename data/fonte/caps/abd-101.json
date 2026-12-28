@@ -26,15 +26,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "TC (imagem): dilatação das vias biliares por obstrução distal em idosa com icterícia indolor. Causa mais provável:",
+   "enunciado": "Observe a TC com vias biliares dilatadas e tumor na cabeça do pâncreas. A veia mesentérica superior tem contato de 200 graus, reconstruível, e as artérias estão livres. O tumor é:",
    "opcoes": [
-    "Adenocarcinoma da cabeça do pâncreas",
-    "Pancreatite aguda",
-    "Cistadenoma seroso",
-    "Pâncreas divisum"
+    "Limítrofe",
+    "Ressecável",
+    "Localmente avançado",
+    "Metastático",
+    "Irressecável sempre"
    ],
    "correta": 0,
-   "explicacao": "Sinal do duplo ducto.",
+   "explicacao": "**Veia** com contato **> 180°** ou deformada, mas **reconstruível**, é **limítrofe**: quimioterapia antes. Avançado: artéria **> 180°** ou veia sem reconstrução. Sem metástase na TC, ver **CA 19-9**.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial",
    "img": {
     "src": "img/abd_pdac_cabeca.jpg",
@@ -45,15 +46,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): tecido entre a cabeça do pâncreas e o duodeno em etilista. Diagnóstico:",
+   "enunciado": "Observe a TC de etilista com tecido entre a cabeça do pâncreas e o duodeno. Qual achado na RM mais apoia pancreatite do sulco e não câncer?",
    "opcoes": [
-    "Pancreatite do sulco (groove)",
-    "Adenocarcinoma de cabeça obrigatoriamente",
-    "Pâncreas anular",
-    "Linfoma"
+    "Cistos na parede do duodeno",
+    "Parada abrupta do ducto",
+    "Artéria gastroduodenal envolvida",
+    "Metástase no fígado",
+    "CA 19-9 muito alto"
    ],
    "correta": 0,
-   "explicacao": "Cistos na parede duodenal.",
+   "explicacao": "Na pancreatite do **sulco**, há **cistos** na parede espessa do duodeno, realce **tardio** e gastroduodenal deslocada, sem invasão. Homem **etilista** de 40 a 50 anos. O câncer ainda deve ser afastado.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial",
    "img": {
     "src": "img/abd_pancrcronica.jpg",
@@ -64,15 +66,16 @@
    }
   },
   {
-   "enunciado": "RM e colangio-RM (imagem): pancreatite com colangite em dois momentos da evolução. Diagnóstico:",
+   "enunciado": "Observe a RM e a colangio-RM em dois momentos. Se o paciente recebeu corticoide entre os exames, a melhora apoia qual doença?",
    "opcoes": [
-    "Pancreatite autoimune (doença IgG4)",
+    "Relacionada à IgG4",
     "Adenocarcinoma",
-    "Pancreatite aguda biliar",
-    "Cistadenoma seroso"
+    "Linfoma",
+    "Pancreatite por álcool",
+    "Tumor neuroendócrino"
    ],
    "correta": 0,
-   "explicacao": "Responde a corticoide.",
+   "explicacao": "A pancreatite **autoimune** tipo 1 dá pâncreas em **salsicha**, ducto fino e **colangite**. Responde a **corticoide** em 2 a 4 semanas. **Linfoma** também melhora: exigir quadro completo e histologia na dúvida.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial",
    "img": {
     "src": "img/abd_paia.jpg",
@@ -83,15 +86,16 @@
    }
   },
   {
-   "enunciado": "TC portal (imagem): pequeno tumor realçante no corpo do pâncreas. Diagnóstico mais provável:",
+   "enunciado": "Observe a TC portal com pequeno tumor que realça no corpo do pâncreas. Paciente operou carcinoma renal há 9 anos. O que muda na lista?",
    "opcoes": [
-    "Tumor neuroendócrino",
-    "Adenocarcinoma ductal",
-    "Pseudocisto",
-    "Cistadenoma mucinoso"
+    "Metástase renal passa à frente",
+    "Fica mais provável adenocarcinoma",
+    "Fica mais provável cisto seroso",
+    "Exclui neuroendócrino",
+    "Nada muda"
    ],
    "correta": 0,
-   "explicacao": "Hipervascular.",
+   "explicacao": "**Metástase renal** aparece **anos** depois, realça como **neuroendócrino** e pode ser múltipla. PET com **DOTATATE** e biópsia separam. **Baço acessório** só na cauda.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial",
    "img": {
     "src": "img/abd_tne_pancreas.jpg",
@@ -102,15 +106,16 @@
    }
   },
   {
-   "enunciado": "RM T2 (imagem): lesão cística lobulada pancreática em idosa. Para confirmar IPMN de ramo lateral, busca-se:",
+   "enunciado": "Observe a RM T2 com lesão cística lobulada em idosa. O ducto principal mede 11 mm em toda a extensão. Pelas diretrizes atuais, isso é:",
    "opcoes": [
-    "Comunicação com o ducto pancreático",
-    "Calcificação em casca de ovo",
-    "Cicatriz central",
-    "Hemorragia"
+    "Estigma de alto risco",
+    "Achado sem risco",
+    "Motivo para repetir em 2 anos",
+    "Cistadenoma seroso",
+    "Pseudocisto"
    ],
    "correta": 0,
-   "explicacao": "Cacho de uvas.",
+   "explicacao": "Ducto principal **≥ 10 mm** é **estigma de alto risco**: indica cirurgia em paciente apto. A ligação do cisto com o ducto confirma **IPMN**; aqui é **mista**. De 5 a 9 mm, é preocupação.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial",
    "img": {
     "src": "img/abd_ipmn_ramo_lateral_rm.jpg",
@@ -121,15 +126,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): calcificações grosseiras e atrofia pancreática. Diagnóstico:",
+   "enunciado": "Observe a TC com calcificações e atrofia. Qual mudança em exame seguinte faria suspeitar de câncer sobre a doença antiga?",
    "opcoes": [
-    "Pancreatite crônica",
-    "Adenocarcinoma",
-    "Pancreatite autoimune aguda",
-    "TNE"
+    "Calcificações deslocadas por área nova",
+    "Mais cálculos no ducto",
+    "Mais atrofia",
+    "Ducto em contas",
+    "Veia esplênica fina"
    ],
    "correta": 0,
-   "explicacao": "Calcificações intraductais.",
+   "explicacao": "Câncer em **pancreatite crônica** é difícil: massa que **afasta** os cálcios, ducto com novo **corte**, perda de peso e CA 19-9 em alta. Risco maior na forma **hereditária**.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial",
    "img": {
     "src": "img/abd_pc_calcif.jpg",
@@ -140,15 +146,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): coleção homogênea encapsulada junto ao estômago mais de 4 semanas após pancreatite. Diagnóstico:",
+   "enunciado": "Observe a TC com coleção encapsulada junto ao estômago. Paciente nunca teve pancreatite. Qual exame do líquido ajuda a afastar neoplasia mucinosa?",
    "opcoes": [
-    "Pseudocisto",
-    "Cistadenoma seroso",
-    "IPMN",
-    "Neoplasia sólida pseudopapilar"
+    "CEA e glicose",
+    "Sódio e potássio",
+    "Bilirrubina",
+    "Colesterol",
+    "Creatinina"
    ],
    "correta": 0,
-   "explicacao": "Atlanta revisada.",
+   "explicacao": "**CEA** alto (> 192 ng/mL) e **glicose** baixa (< 50 mg/dL) indicam **mucinosa**. **Pseudocisto**: amilase **alta**, CEA baixo. Muito ligado à história de pancreatite.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial",
    "img": {
     "src": "img/abd_pseudocisto.jpg",
@@ -179,15 +186,16 @@
    }
   },
   {
-   "enunciado": "RM (imagem): substituição gordurosa completa do pâncreas em adulto de 45 anos. Doença de base:",
+   "enunciado": "Observe a RM com pâncreas todo trocado por gordura aos 45 anos. Que achado no tórax reforça a doença de base?",
    "opcoes": [
-    "Fibrose cística",
-    "Pancreatite autoimune",
-    "Hemocromatose",
-    "Diabetes tipo 1 isolado"
+    "Bronquiectasias nos lobos superiores",
+    "Nódulos calcificados na base",
+    "Linfonodos em casca de ovo",
+    "Placas pleurais",
+    "Fibrose basal em favo"
    ],
    "correta": 0,
-   "explicacao": "Lipomatose.",
+   "explicacao": "A **fibrose cística** pode ser descoberta no **adulto**. Pâncreas em **gordura**, bronquiectasias **altas**, infertilidade masculina. Confirmar por **suor** e gene CFTR.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial",
    "img": {
     "src": "img/rm_lipomatose_pancreas_fc.jpg",
@@ -218,363 +226,393 @@
    }
   },
   {
-   "enunciado": "Proporção das neoplasias malignas pancreáticas que são adenocarcinoma ductal:",
+   "enunciado": "Paciente com massa sólida maligna do pâncreas, sem mais dados. Por que tratar como adenocarcinoma ductal até prova em contrário?",
    "opcoes": [
-    "Cerca de 90%",
-    "Cerca de 10%",
-    "Cerca de 50%",
-    "Cerca de 30%"
+    "É cerca de 9 em cada 10 casos",
+    "É o único que dá icterícia",
+    "É o de melhor prognóstico",
+    "É o que mais realça",
+    "É o único em idosos"
    ],
    "correta": 0,
-   "explicacao": "Prognóstico ruim.",
+   "explicacao": "O **adenocarcinoma ductal** é cerca de **90%** dos malignos. **Realce** forte, cálcio, ausência de ducto dilatado ou tamanho enorme sem invasão indicam **outros** tumores, de melhor prognóstico.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
   },
   {
-   "enunciado": "Fase da TC em que o adenocarcinoma fica mais conspícuo:",
+   "enunciado": "TC em fase portal: ducto pancreático dilatado que termina na cabeça, sem massa. Antes de outro exame, qual falha do protocolo rever?",
    "opcoes": [
-    "Fase pancreática (~40–45 s)",
-    "Sem contraste",
-    "Fase tardia de 10 min",
-    "Fase excretora"
+    "Faltou a fase de 40 a 45 s",
+    "Faltou contraste oral de bário",
+    "Faltou expiração",
+    "Sobrou contraste venoso",
+    "Faltou fase de 10 min"
    ],
    "correta": 0,
-   "explicacao": "Máximo realce do parênquima.",
+   "explicacao": "O **contraste** entre tumor e pâncreas é máximo na fase **pancreática**. Na portal, o tumor pode **igualar**. Cerca de **10%** são iguais em todas: usar **RM** ou ecoendoscopia.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
   },
   {
-   "enunciado": "Proporção aproximada de adenocarcinomas isoatenuantes:",
+   "enunciado": "Adenocarcinoma confirmado, mas invisível na TC nas duas fases. Isso ocorre em cerca de 10%. Qual achado costuma denunciá-lo?",
    "opcoes": [
-    "Cerca de 10%",
-    "Cerca de 90%",
-    "Nenhum",
-    "50%"
+    "Corte abrupto do ducto",
+    "Cálcio em pipoca",
+    "Gás no tumor",
+    "Gordura no tumor",
+    "Realce arterial forte"
    ],
    "correta": 0,
-   "explicacao": "Procurar sinais secundários.",
+   "explicacao": "Tumores **isoatenuantes** são menores e mais bem diferenciados. Pistas: ducto que **para**, atrofia a montante, contorno abaulado. **RM** e ecoendoscopia mostram a maioria.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
   },
   {
-   "enunciado": "Sinal secundário mais comum de adenocarcinoma pancreático em estudo de casos não detectados:",
+   "enunciado": "Ao rever TC antigas de pacientes com câncer de pâncreas não visto no laudo, qual sinal secundário foi o mais comum?",
    "opcoes": [
-    "Dilatação do ducto pancreático",
-    "Calcificação",
+    "Ducto pancreático dilatado",
     "Ascite",
-    "Pneumobilia"
+    "Derrame pleural",
+    "Trombose da cava",
+    "Cálculo biliar"
    ],
    "correta": 0,
-   "explicacao": "Envolvimento vascular é o mais negligenciado.",
+   "explicacao": "O **ducto dilatado** foi o sinal mais comum em casos perdidos; o envolvimento de **vasos** foi o mais ignorado. Ducto dilatado **sem causa** sempre exige explicação no laudo.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
   },
   {
-   "enunciado": "Sensibilidade da TC para adenocarcinoma ≤ 2 cm em estudo populacional:",
+   "enunciado": "TC normal em paciente com CA 19-9 alto e diabetes novo. Em estudo populacional, a TC detectou só cerca de 45% dos adenocarcinomas de até 2 cm. O próximo passo é:",
    "opcoes": [
-    "Cerca de 45%",
-    "Cerca de 95%",
-    "100%",
-    "10%"
-   ],
-   "correta": 0,
-   "explicacao": "Protocolo bifásico melhora.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Critério de irressecabilidade local (localmente avançado):",
-   "opcoes": [
-    "Contato > 180° com a AMS ou tronco celíaco",
-    "Contato venoso < 180°",
-    "Tumor de 2 cm",
-    "Dilatação ductal"
-   ],
-   "correta": 0,
-   "explicacao": "NCCN.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Sinal do ducto penetrante favorece:",
-   "opcoes": [
-    "Massa inflamatória (pancreatite crônica/autoimune)",
-    "Adenocarcinoma",
-    "TNE",
-    "Metástase renal"
-   ],
-   "correta": 0,
-   "explicacao": "Ducto atravessa a lesão.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Pâncreas em salsicha com halo hipoatenuante:",
-   "opcoes": [
-    "Pancreatite autoimune",
-    "Pancreatite aguda biliar",
-    "Adenocarcinoma",
-    "Lipomatose"
-   ],
-   "correta": 0,
-   "explicacao": "Perda das lobulações.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Pancreatite autoimune tipo 2 associa-se a:",
-   "opcoes": [
-    "Doença inflamatória intestinal",
-    "IgG4 elevada",
-    "Fibrose retroperitoneal",
-    "Sialoadenite"
-   ],
-   "correta": 0,
-   "explicacao": "Tipo 1 é IgG4.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Massa pancreática volumosa homogênea, sem dilatação ductal proporcional, envolvendo vasos sem estreitá-los:",
-   "opcoes": [
-    "Linfoma",
-    "Adenocarcinoma",
-    "Cistadenoma seroso",
-    "Pseudocisto"
-   ],
-   "correta": 0,
-   "explicacao": "Linfonodos abaixo das veias renais.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Metástase pancreática hipervascular anos após nefrectomia:",
-   "opcoes": [
-    "Carcinoma de células renais",
-    "Adenocarcinoma de cólon",
-    "Melanoma obrigatoriamente",
-    "Carcinoma de pulmão de pequenas células"
-   ],
-   "correta": 0,
-   "explicacao": "Pode ser múltipla.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Síndrome associada a TNE pancreáticos múltiplos:",
-   "opcoes": [
-    "NEM1",
-    "Lynch",
-    "PAF",
-    "Peutz-Jeghers"
-   ],
-   "correta": 0,
-   "explicacao": "Também VHL.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Cisto pancreático microcístico em favo de mel com cicatriz central calcificada em idosa:",
-   "opcoes": [
-    "Cistadenoma seroso",
-    "Neoplasia cística mucinosa",
-    "IPMN de ducto principal",
-    "Pseudocisto"
-   ],
-   "correta": 0,
-   "explicacao": "Raio de sol.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Cisto unilocular no corpo/cauda em mulher de meia-idade, sem comunicação ductal, com calcificação periférica:",
-   "opcoes": [
-    "Neoplasia cística mucinosa",
-    "Cistadenoma seroso",
-    "IPMN",
-    "Pseudocisto"
-   ],
-   "correta": 0,
-   "explicacao": "Estroma ovariano.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Massa sólido-cística encapsulada e hemorrágica em mulher jovem:",
-   "opcoes": [
-    "Neoplasia sólida pseudopapilar",
-    "Adenocarcinoma",
-    "Cistadenoma seroso",
-    "IPMN"
-   ],
-   "correta": 0,
-   "explicacao": "Baixo grau.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Dilatação difusa do Wirsung com papila abaulada e muco:",
-   "opcoes": [
-    "IPMN de ducto principal",
-    "Pancreatite aguda",
-    "Pâncreas divisum",
-    "Lipomatose"
-   ],
-   "correta": 0,
-   "explicacao": "Maior risco.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Diretriz europeia: indicação absoluta de cirurgia na IPMN:",
-   "opcoes": [
-    "Nódulo mural realçante > 5 mm",
-    "Cisto de 2 cm estável",
-    "Ducto de 3 mm",
-    "Idade > 70"
-   ],
-   "correta": 0,
-   "explicacao": "Também icterícia e ducto > 10 mm.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Diretriz europeia: conduta para IPMN assintomática < 40 mm sem nódulo:",
-   "opcoes": [
-    "Conservadora com vigilância",
-    "Pancreatectomia total",
+    "Ecoendoscopia ou RM",
+    "Alta, com TC normal",
+    "Nova TC igual em 1 ano",
     "Quimioterapia",
-    "Alta sem seguimento"
+    "Laparotomia"
    ],
    "correta": 0,
-   "explicacao": "Vigilância por toda a vida se apto à cirurgia.",
+   "explicacao": "Tumores **≤ 2 cm** escapam à TC em cerca de **metade**. Protocolo **bifásico** melhora. **Diabetes** novo com perda de peso após os 50 anos é alerta. Ecoendoscopia é a mais sensível.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
   },
   {
-   "enunciado": "Kyoto 2024: IPMN de ramo lateral pequena e estável após 5 anos:",
+   "enunciado": "Câncer do pâncreas com contato de 270 graus com o tronco celíaco, sem metástase. O estágio local e o tratamento inicial são:",
    "opcoes": [
-    "Pode interromper ou manter a vigilância",
-    "Cirurgia obrigatória",
-    "Biópsia obrigatória",
-    "Radioterapia"
+    "Avançado; quimioterapia",
+    "Limítrofe; cirurgia",
+    "Ressecável; cirurgia",
+    "Avançado; só paliativo",
+    "Limítrofe; radioterapia isolada"
    ],
    "correta": 0,
-   "explicacao": "Duas opções.",
+   "explicacao": "Contato **> 180°** com mesentérica superior ou **celíaco** é **localmente avançado**. Quimioterapia pode permitir cirurgia em poucos. Após o tratamento, a TC **subestima** a resposta: tecido em volta pode ser fibrose.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
   },
   {
-   "enunciado": "Pseudocisto × necrose encapsulada:",
+   "enunciado": "Massa na cabeça do pâncreas em etilista. Na colangio-RM, o ducto cruza a massa sem parar, fino e liso. O sinal favorece:",
    "opcoes": [
-    "Necrose encapsulada tem conteúdo heterogêneo com detritos",
-    "Pseudocisto tem gordura",
-    "Ambos são idênticos",
-    "Necrose surge em 1 semana"
-   ],
-   "correta": 0,
-   "explicacao": "Atlanta revisada.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Adenocarcinoma ductal e calcificação:",
-   "opcoes": [
-    "Raramente calcifica",
-    "Calcifica sempre",
-    "Calcificação em raio de sol",
-    "Casca de ovo típica"
-   ],
-   "correta": 0,
-   "explicacao": "Calcificação sugere outro diagnóstico.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Infiltração gordurosa irregular que simula massa poupa tipicamente:",
-   "opcoes": [
-    "Cabeça posterior/processo uncinado",
-    "Cauda",
-    "Corpo",
-    "Colo"
-   ],
-   "correta": 0,
-   "explicacao": "Sem efeito de massa.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Variante anatômica mais comum do pâncreas:",
-   "opcoes": [
-    "Pâncreas divisum",
-    "Pâncreas anular",
-    "Agenesia dorsal",
-    "Pâncreas ectópico"
-   ],
-   "correta": 0,
-   "explicacao": "Drena pela papila menor.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Pâncreas anular no recém-nascido manifesta-se como:",
-   "opcoes": [
-    "Sinal da dupla bolha",
-    "Pneumatose",
-    "Football sign",
-    "Calcificações peritoneais"
-   ],
-   "correta": 0,
-   "explicacao": "Obstrução duodenal.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Agenesia pancreática dorsal associa-se a:",
-   "opcoes": [
-    "Diabetes e poliesplenia",
-    "Fibrose cística",
-    "Pâncreas divisum",
-    "IPMN"
-   ],
-   "correta": 0,
-   "explicacao": "Ausência de corpo e cauda.",
-   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Ducto em cadeia de lagos com cálculos:",
-   "opcoes": [
-    "Pancreatite crônica",
-    "IPMN de ramo lateral",
+    "Massa inflamatória",
     "Adenocarcinoma",
-    "TNE"
+    "Linfoma",
+    "Metástase",
+    "Ampuloma"
    ],
    "correta": 0,
-   "explicacao": "Cambridge.",
+   "explicacao": "O **ducto penetrante** favorece pancreatite focal ou **autoimune**: o câncer **corta** o ducto. Sinal útil, mas não absoluto: **histologia** se a dúvida segue.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
   },
   {
-   "enunciado": "Tumor pancreático 'da avó' × 'da filha':",
+   "enunciado": "TC: pâncreas aumentado por inteiro, sem lóbulos, com faixa escura em volta e ducto fino. Antes do corticoide, o que é preciso afastar?",
    "opcoes": [
-    "Cistadenoma seroso × sólido pseudopapilar",
-    "IPMN × mucinoso",
-    "TNE × adenocarcinoma",
-    "Linfoma × metástase"
+    "Câncer",
+    "Cálculo renal",
+    "Hérnia",
+    "Apendicite",
+    "Úlcera"
    ],
    "correta": 0,
-   "explicacao": "Mnemônico.",
+   "explicacao": "É o aspecto de pancreatite **autoimune**. O halo é **fibrose**. IgG4 alta em cerca de 2/3 do tipo 1. **Câncer** também pode elevar IgG4: ver ducto dilatado e fazer biópsia se atípico.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
   },
   {
-   "enunciado": "Cisto linfoepitelial do pâncreas ocorre mais em:",
+   "enunciado": "Jovem de 26 anos com retocolite, pancreatite, pâncreas em salsicha e IgG4 normal. O tipo de pancreatite autoimune e a chance de recidiva são:",
    "opcoes": [
-    "Homens",
-    "Mulheres jovens",
-    "Crianças",
-    "Gestantes"
+    "2; baixa",
+    "1; alta",
+    "1; baixa",
+    "2; alta",
+    "3; indefinida"
    ],
    "correta": 0,
-   "explicacao": "Diferencial de cisto.",
+   "explicacao": "Tipo **2**: jovem, **doença inflamatória intestinal**, IgG4 normal, só no pâncreas, recidiva **rara**. Tipo **1**: homem mais velho, IgG4 alta, outros órgãos, recidiva **frequente**.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
   },
   {
-   "enunciado": "Pseudoaneurisma em pancreatite na TC:",
+   "enunciado": "Massa de 9 cm na cabeça do pâncreas envolve a mesentérica sem estreitá-la. Há linfonodos abaixo das veias renais; ducto de 3 mm. Antes de operar, fazer:",
    "opcoes": [
-    "Realce igual ao da artéria na fase arterial",
-    "Hipodenso sem realce",
-    "Calcificado sempre",
-    "Gordura"
+    "Biópsia",
+    "Duodenopancreatectomia",
+    "Prótese metálica",
+    "Dosagem de insulina",
+    "Colecistectomia"
    ],
    "correta": 0,
-   "explicacao": "Risco de sangramento.",
+   "explicacao": "O **linfoma** é grande, homogêneo, com pouco efeito no **ducto** e vasos abertos. Trata-se com **quimioterapia**, não cirurgia. Linfonodos **abaixo** das veias renais não são típicos de adenocarcinoma.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
   },
   {
-   "enunciado": "Pancreatite do sulco: o colédoco costuma ser:",
+   "enunciado": "Três nódulos hipervasculares no pâncreas de homem sem um rim. Ele não tem sintomas hormonais. A causa mais provável é:",
    "opcoes": [
-    "Afilado de forma lisa, com artérias preservadas",
-    "Cortado abruptamente com envolvimento arterial",
-    "Normal sempre",
-    "Dilatado por cálculo"
+    "Metástases de carcinoma renal",
+    "Insulinomas",
+    "Adenocarcinomas",
+    "Linfoma",
+    "Cistadenomas serosos"
    ],
    "correta": 0,
-   "explicacao": "Diferencial com carcinoma.",
+   "explicacao": "O **carcinoma renal** é a causa clássica de metástase no pâncreas, com média de **10 anos** após a nefrectomia. Ressecção ou terapia sistêmica têm bom resultado. Diferencial: **NEM1**.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "Mulher de 35 anos com hipercalcemia, prolactina alta e três nódulos hipervasculares no pâncreas. Que tumor funcionante é o mais comum nessa síndrome?",
+   "opcoes": [
+    "Gastrinoma",
+    "Glucagonoma",
+    "VIPoma",
+    "Somatostatinoma",
+    "Feocromocitoma"
+   ],
+   "correta": 0,
+   "explicacao": "**NEM1**: paratireoide, **hipófise** e **pâncreas** ou duodeno. O **gastrinoma** é o funcionante mais comum, muitas vezes no **duodeno**, pequeno e múltiplo. **VHL** tem cistos e rim.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "Mulher de 72 anos: lesão de 4 cm em favo, com cicatriz central calcificada, sem ligação com o ducto. A punção daria:",
+   "opcoes": [
+    "CEA baixo",
+    "CEA muito alto",
+    "Amilase muito alta",
+    "Células malignas",
+    "Pus"
+   ],
+   "correta": 0,
+   "explicacao": "O **cistadenoma seroso** é **benigno**, rico em glicogênio, com CEA **baixo**. Não precisa de cirurgia sem **sintomas**. Em **von Hippel-Lindau**, pode ser múltiplo. Forma macrocística imita mucinoso.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "Mulher de 46 anos, cisto único de 5 cm na cauda, parede com cálcio na borda. Ducto normal. Por que se indica cirurgia?",
+   "opcoes": [
+    "Pode virar câncer",
+    "Costuma infectar",
+    "Causa diabetes",
+    "Rompe com facilidade",
+    "Causa icterícia"
+   ],
+   "correta": 0,
+   "explicacao": "A **neoplasia cística mucinosa** tem estroma **ovariano**, fica em **corpo e cauda** e não se liga ao ducto. **≥ 4 cm**, nódulo ou sintoma: operar. Ressecada sem invasão, **não** precisa de controle.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "Moça de 22 anos com massa de 8 cm na cauda, com cápsula, partes sólidas e sangue claro em T1. O prognóstico após ressecção é:",
+   "opcoes": [
+    "Excelente na maioria",
+    "Ruim, meses de vida",
+    "Igual ao do adenocarcinoma",
+    "Indefinido",
+    "Bom só com quimioterapia"
+   ],
+   "correta": 0,
+   "explicacao": "A **sólida pseudopapilar** é de **baixo grau**, em mulheres jovens. Ressecção cura mais de **90%**. Metástase é rara e também se resseca. **Beta-catenina** no núcleo.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "TC: ducto pancreático de 14 mm em toda a extensão, sem cálculo, com papila saliente que solta muco. A diferença para pancreatite crônica obstrutiva é:",
+   "opcoes": [
+    "Papila aberta com muco",
+    "Atrofia da glândula",
+    "Ducto dilatado",
+    "Diabetes",
+    "Idade maior que 50"
+   ],
+   "correta": 0,
+   "explicacao": "A **IPMN** de ducto **principal** produz **mucina**, que abre a papila (**olho de peixe**). Risco de câncer de 40 a 60%: cirurgia. **Cálculos** e estenose favorecem pancreatite.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "IPMN de 25 mm. A RM mostra nódulo na parede de 7 mm, que realça na subtração. Pela diretriz europeia, a conduta no paciente apto é:",
+   "opcoes": [
+    "Cirurgia",
+    "RM em 6 meses",
+    "RM em 1 ano",
+    "Punção e observar",
+    "Parar o controle"
+   ],
+   "correta": 0,
+   "explicacao": "Indicações **absolutas** europeias: **icterícia**, nódulo que realça **≥ 5 mm**, ducto **≥ 10 mm**, citologia positiva ou massa sólida. **Muco** não realça: usar **subtração**.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "IPMN de ramo lateral de 28 mm, sem nódulo, ducto de 3 mm e CA 19-9 normal, em paciente apto a cirurgia. Pela diretriz europeia:",
+   "opcoes": [
+    "Vigiar enquanto for operável",
+    "Operar já",
+    "Parar após 1 ano",
+    "Quimioterapia",
+    "Punção mensal"
+   ],
+   "correta": 0,
+   "explicacao": "Sem fatores de risco e **< 40 mm**: vigilância em 6 meses no 1º ano e depois **anual**, **por toda a vida** enquanto apto. As diretrizes de **Kyoto** permitem parar em pequenos após 5 anos.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "Cisto de ramo lateral de 9 mm, igual há 5 anos, em homem de 80 anos com cardiopatia grave. O argumento mais forte para parar o controle é:",
+   "opcoes": [
+    "Não faria cirurgia se mudasse",
+    "O cisto vai sumir",
+    "O cisto é seroso",
+    "A RM faz mal ao coração",
+    "O CA 19-9 substitui a RM"
+   ],
+   "correta": 0,
+   "explicacao": "**Kyoto 2024** aceita **parar** ou seguir nos **< 20 mm** estáveis por 5 anos. Quem não é candidato a **tratamento** não ganha com controle. Decisão **conjunta** e registrada.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "Coleção com cápsula 6 semanas após pancreatite. O que pesquisar para escolher entre dreno simples e necrosectomia?",
+   "opcoes": [
+    "Detritos sólidos",
+    "Amilase no sangue",
+    "Tamanho do baço",
+    "Densidade da parede",
+    "Número de cálculos"
+   ],
+   "correta": 0,
+   "explicacao": "**Pseudocisto**: só líquido. **Necrose encapsulada**: líquido com **sólido** e gordura. A TC subestima; **RM** ou ecoendoscopia mostram. Dreno simples falha no segundo.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "Massa sólida do pâncreas com calcificação grosseira no centro, realce arterial e ducto normal. O diagnóstico mais provável é:",
+   "opcoes": [
+    "Tumor neuroendócrino",
+    "Adenocarcinoma ductal",
+    "Linfoma",
+    "Pancreatite autoimune",
+    "Metástase de pulmão"
+   ],
+   "correta": 0,
+   "explicacao": "O **adenocarcinoma** quase nunca calcifica (cerca de 2%). **Neuroendócrino** calcifica em 20%, com pior prognóstico. Também: **seroso** (centro), pseudopapilar (borda) e pancreatite crônica.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "\"Massa\" na cabeça posterior de pâncreas gorduroso. Ducto e colédoco normais. O laudo do colega indica biópsia. O melhor argumento contra é:",
+   "opcoes": [
+    "A área é o broto ventral poupado",
+    "A área está na cauda",
+    "A área calcificou",
+    "O paciente é jovem",
+    "A área realça como artéria"
+   ],
+   "correta": 0,
+   "explicacao": "A gordura costuma **poupar** a cabeça **posterior** e o uncinado. Não há **efeito de massa** e os ductos são normais. RM **fora de fase** confirma sem agulha.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "Na RM de paciente com dor, o radiologista descreve pâncreas divisum. Qual frase cabe na conclusão?",
+   "opcoes": [
+    "Variante comum, relação incerta com a dor",
+    "Causa certa da dor",
+    "Indicação de prótese",
+    "Lesão pré-maligna",
+    "Sinal de pancreatite crônica"
+   ],
+   "correta": 0,
+   "explicacao": "O **divisum** está em **5 a 10%** das pessoas. O laudo deve descrever **ducto dorsal dilatado**, santorinicele e sinais de pancreatite, que mudam o peso do achado.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "Recém-nascido com dupla bolha e gás no intestino distal. A presença desse gás favorece:",
+   "opcoes": [
+    "Estenose ou pâncreas anular",
+    "Atresia completa",
+    "Atresia do jejuno",
+    "Doença de Hirschsprung",
+    "Atresia do esôfago isolada"
+   ],
+   "correta": 0,
+   "explicacao": "Gás **distal** indica obstrução **parcial**: estenose, membrana furada, **anular** ou **má rotação**. Vômito **bilioso**: excluir **volvo** antes de tudo. Atresia **completa** não tem gás distal.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "TC de diabético de 30 anos: só cabeça do pâncreas, e vários baços pequenos. Qual achado venoso procurar?",
+   "opcoes": [
+    "Cava inferior interrompida",
+    "Trombose da porta",
+    "Veia renal retroaórtica",
+    "Varizes gástricas",
+    "Veia ilíaca comprimida"
+   ],
+   "correta": 0,
+   "explicacao": "**Agenesia dorsal** e **poliesplenia** andam juntas na heterotaxia: **cava interrompida** com ázigo larga, porta **pré-duodenal** e má rotação. Diabetes por falta de **ilhotas**.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "Ducto pancreático com trechos largos e estreitos em sequência, cálculos e ramos dilatados. Se a dor é forte e o ducto mede 8 mm, uma opção é:",
+   "opcoes": [
+    "Descomprimir o ducto",
+    "Dar corticoide",
+    "Quimioterapia",
+    "Só dieta",
+    "Transplante de fígado"
+   ],
+   "correta": 0,
+   "explicacao": "É a **cadeia de lagos** da **pancreatite crônica** grave (Cambridge 4). **Litotripsia** com prótese ou cirurgia (**Puestow**). O ensaio **ESCAPE** mostrou menos dor com cirurgia **precoce**.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "Duas lesões císticas do pâncreas: mulher de 75 anos, com microcistos; mulher de 24 anos, com sangue e cápsula. Qual das duas deve ser operada mesmo sem sintomas?",
+   "opcoes": [
+    "A de 24 anos",
+    "A de 75 anos",
+    "As duas",
+    "Nenhuma",
+    "A maior delas"
+   ],
+   "correta": 0,
+   "explicacao": "**Seroso** (\"da avó\"): benigno, observar. **Mucinoso** (\"da mãe\"): operar conforme tamanho. **Sólido pseudopapilar** (\"da filha\"): **baixo grau** de malignidade, sempre **ressecar**.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "Homem de 58 anos: cisto de 5 cm que sai da borda do pâncreas, com CEA alto no líquido e material de queratina. RM com áreas claras em T1. O diagnóstico é:",
+   "opcoes": [
+    "Cisto linfoepitelial",
+    "Neoplasia mucinosa",
+    "IPMN",
+    "Pseudocisto",
+    "Cistadenoma seroso"
+   ],
+   "correta": 0,
+   "explicacao": "O **linfoepitelial** é benigno, quase sempre em **homens**, exofítico, com **queratina**. CEA e CA 19-9 **altos** enganam. A **citologia** com células escamosas evita cirurgia.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "Pancreatite com foco redondo na cabeça: 260 UH na arterial e 130 UH na portal, igual à aorta. O residente laudou tumor neuroendócrino. O erro é importante porque:",
+   "opcoes": [
+    "A biópsia sangraria",
+    "O tumor seria benigno",
+    "O foco sumiria",
+    "O contraste foi pouco",
+    "A lesão é cística"
+   ],
+   "correta": 0,
+   "explicacao": "Foco que segue a **aorta** em todas as fases é **pseudoaneurisma**. Neuroendócrino realça **menos** que a artéria. **Doppler** ajuda. Tratar por **embolização**.",
+   "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "Etilista com massa no sulco entre duodeno e pâncreas. O colédoco afina de forma lisa, e a gastroduodenal está deslocada para a esquerda. Qual dado mais afasta câncer?",
+   "opcoes": [
+    "Artéria deslocada, sem invasão",
+    "Vômitos",
+    "Icterícia",
+    "Perda de peso",
+    "Idade de 50 anos"
+   ],
+   "correta": 0,
+   "explicacao": "Na pancreatite do **sulco**, a **gastroduodenal** é empurrada, e o colédoco afina **liso**. O câncer **envolve** a artéria e corta o ducto. Clínica é igual nas duas: vômito, dor e perda de peso.",
    "ref": "Gore & Levine — Pâncreas: diagnóstico diferencial"
   }
  ],
