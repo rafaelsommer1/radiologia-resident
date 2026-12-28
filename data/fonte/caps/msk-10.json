@@ -56,15 +56,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Idosa de 94 anos com perda de força no ombro há anos. Radiografia em AP. O achado indica:",
+   "enunciado": "Idosa de 94 anos com perda de força no ombro. Observe a radiografia em AP. Qual distância e qual valor sustentam rotura crônica extensa do manguito?",
    "opcoes": [
-    "Artropatia do manguito rotador (rotura maciça crônica)",
-    "Luxação posterior",
-    "Capsulite adesiva",
-    "Tendinopatia calcária"
+    "Acromioumeral abaixo de 7 mm",
+    "Acromioclavicular abaixo de 7 mm",
+    "Coracoumeral acima de 11 mm",
+    "Glenoumeral acima de 6 mm",
+    "Coracoclavicular acima de 13 mm"
    ],
    "correta": 0,
-   "explicacao": "Cabeça umeral **migrada superiormente** articulando com o acrômio (intervalo acromioumeral muito reduzido, neoarticulação): **artropatia do manguito** por rotura maciça crônica.",
+   "explicacao": "A cabeça está **migrada para cima**, articulando com o acrômio (acetabularização). Intervalo **acromioumeral < 7 mm** sugere rotura extensa. É a **artropatia do manguito** (Hamada).",
    "ref": "Helms — RM do ombro",
    "img": {
     "src": "img/msk_artropatia_manguito.jpg",
@@ -75,15 +76,16 @@
    }
   },
   {
-   "enunciado": "Homem de 56 anos com dor aguda no ombro. Radiografias em AP e perfil escapular. O diagnóstico mais provável é:",
+   "enunciado": "Homem de 56 anos com dor aguda intensa no ombro. Observe as radiografias. A densidade amorfa e de contorno mal definido sugere qual fase da doença?",
    "opcoes": [
-    "Tendinopatia calcária do supraespinal",
-    "Fratura da grande tuberosidade",
-    "Corpo livre intra-articular",
-    "Condrossarcoma"
+    "Reabsorção, a fase mais dolorosa",
+    "Formação, a fase mais dolorosa",
+    "Pré-calcificação, sem expressão na radiografia",
+    "Cicatrização, com ossificação do tendão",
+    "Repouso, geralmente assintomática"
    ],
    "correta": 0,
-   "explicacao": "Calcificação **amorfa** projetada **acima da grande tuberosidade**, no trajeto do supraespinal: **tendinopatia calcária** por hidroxiapatita. Na RM o cálcio é escuro e pode passar despercebido.",
+   "explicacao": "Na **reabsorção**, o depósito de **hidroxiapatita** fica nebuloso, com pouca sombra ao US, e pode migrar para a bursa ou o osso. Na fase formativa/repouso é denso e bem delimitado.",
    "ref": "Helms — RM do ombro",
    "img": {
     "src": "img/msk_tendinite_calcarea.jpg",
@@ -94,15 +96,16 @@
    }
   },
   {
-   "enunciado": "Mulher de 66 anos após luxação do ombro. Radiografias, TC axial e reconstrução 3D. A lesão é:",
+   "enunciado": "Mulher de 66 anos após luxação do ombro. Observe as imagens. Qual medida na TC orienta a escolha entre reparo de partes moles e procedimento ósseo?",
    "opcoes": [
-    "Bankart ósseo (fratura da borda ântero-inferior da glenoide)",
-    "Hill-Sachs reversa",
-    "Fratura do colo cirúrgico",
-    "Lesão HAGL"
+    "Percentual de perda óssea da glenoide",
+    "Versão da glenoide em graus",
+    "Distância coracoumeral",
+    "Ângulo crítico do ombro",
+    "Índice acromial"
    ],
    "correta": 0,
-   "explicacao": "Fragmento ósseo da **borda ântero-inferior da glenoide** após luxação anterior: **Bankart ósseo**. A perda óssea da glenoide deve ser medida (glenoid track).",
+   "explicacao": "Fratura da borda **anteroinferior** da glenoide (**Bankart ósseo**). Perda a partir de cerca de **20 a 25%** (limiares menores, de 13,5%, já pioram o resultado) favorece enxerto ósseo ou Latarjet.",
    "ref": "Helms — RM do ombro",
    "img": {
     "src": "img/msk_bankart_osseo.jpg",
@@ -113,195 +116,211 @@
    }
   },
   {
-   "enunciado": "Na RM do ombro, sinal de líquido que atravessa toda a espessura do supraespinal, com líquido na bursa subacromial-subdeltoídea, indica:",
+   "enunciado": "Na RM do ombro sem contraste, qual achado confirma que uma rotura do supraespinal é de **espessura total**, e não apenas parcial articular profunda?",
    "opcoes": [
-    "Rotura completa (transfixante)",
-    "Rotura parcial da face articular",
-    "Tendinopatia",
-    "Efeito de ângulo mágico"
+    "Líquido da superfície articular à bursal em um mesmo plano",
+    "Líquido restrito à inserção na tuberosidade",
+    "Espessamento com sinal intermediário em T2",
+    "Líquido na bursa com tendão contínuo",
+    "Cistos na tuberosidade maior"
    ],
    "correta": 0,
-   "explicacao": "Líquido em **toda a espessura**, comunicando articulação e bursa, define rotura **completa**. Descrever dimensões, retração e atrofia/infiltração gordurosa (Goutallier).",
+   "explicacao": "**Espessura total** = comunicação entre as duas superfícies; **completa** costuma designar toda a largura do tendão. Medir dimensão anteroposterior, **retração** e estado muscular.",
    "ref": "Helms — RM do ombro"
   },
   {
-   "enunciado": "Sinal intermediário no supraespinal em DP com TE curto, que desaparece no T2, com fibras a cerca de 55° do campo, corresponde a:",
+   "enunciado": "RM do ombro: sinal aumentado no supraespinal em DP, a 1 cm da inserção, que desaparece em T2 com TE longo. Paciente sem dor. Como evitar o erro?",
    "opcoes": [
-    "Efeito de ângulo mágico",
-    "Rotura parcial intrassubstancial",
-    "Tendinopatia calcária",
-    "Rotura completa"
+    "Comparar com sequência de TE longo, pois o ângulo de 55° só afeta TE curto",
+    "Repetir com contraste, pois o ângulo de 55° aumenta o realce",
+    "Comparar com T1, que não sofre efeito do ângulo",
+    "Aumentar o campo para 3T, que elimina o efeito",
+    "Ampliar o campo de visão, que elimina o efeito"
    ],
    "correta": 0,
-   "explicacao": "O **ângulo mágico** aumenta o sinal de estruturas com colágeno orientado a cerca de 55° em sequências de TE curto e some com TE longo (T2).",
+   "explicacao": "O **ângulo mágico** prolonga o T2 do colágeno a **~55°** do campo e aparece com **TE curto** (T1, DP, GRE). Se persiste em T2 com TE longo, pense em lesão verdadeira.",
    "ref": "Helms — RM do ombro"
   },
   {
-   "enunciado": "Na luxação anterior do ombro, a lesão de Hill-Sachs localiza-se em:",
+   "enunciado": "Na RM axial após luxação anterior, onde a impactação de Hill-Sachs é diferenciada do sulco normal da cabeça umeral?",
    "opcoes": [
-    "Face póstero-lateral da cabeça umeral, nos cortes axiais superiores",
-    "Face ântero-medial da cabeça umeral",
-    "Borda posterior da glenoide",
-    "Colo anatômico inferior"
+    "Acima do nível do coracoide; o sulco normal fica mais abaixo",
+    "Abaixo do nível do coracoide; o sulco normal fica mais acima",
+    "No terço inferior da glenoide; o sulco normal é anterior",
+    "Na face anteromedial; o sulco normal é posterior",
+    "No tubérculo menor; o sulco normal é medial"
    ],
    "correta": 0,
-   "explicacao": "A **Hill-Sachs** é a impacção da face **póstero-lateral** da cabeça contra a borda anterior da glenoide, vista nos cortes axiais **acima do coracoide**. A **ântero-medial** é a Hill-Sachs **reversa** (luxação posterior).",
+   "explicacao": "A **Hill-Sachs** está nos **primeiros cortes** (2 cm superiores, no nível do coracoide ou acima), posterolateral. O achatamento **normal** posterolateral aparece mais **caudal**.",
    "ref": "Helms — RM do ombro"
   },
   {
-   "enunciado": "Lesão labral ântero-inferior com o complexo lábio-ligamentar e o periósteo escapular íntegros, mas desviados medial e inferiormente ao longo do colo da glenoide, é:",
+   "enunciado": "Artro-RM após luxação anterior: lábio anteroinferior destacado, com periósteo escapular **íntegro e descolado, sem desvio medial**. O diagnóstico é:",
    "opcoes": [
-    "ALPSA",
-    "Perthes",
-    "GLAD",
-    "HAGL"
+    "Lesão de Perthes",
+    "Lesão ALPSA",
+    "Bankart de partes moles",
+    "Lesão GLAD",
+    "Lesão HAGL"
    ],
    "correta": 0,
-   "explicacao": "**ALPSA** = avulsão do manguito periosteal lábio-ligamentar anterior, com o complexo **medializado**. Na **Perthes**, o periósteo está íntegro mas o lábio fica quase no lugar; **GLAD** tem defeito de cartilagem; **HAGL** é a avulsão **umeral** do LGUI.",
+   "explicacao": "**Perthes**: periósteo íntegro, lábio quase na posição (melhor em **ABER**). **ALPSA**: medializado. **Bankart**: periósteo roto. **GLAD**: lesão condral com ombro estável. **HAGL**: avulsão umeral.",
    "ref": "Helms — RM do ombro"
   },
   {
-   "enunciado": "Ausência do lábio ântero-superior com ligamento glenoumeral médio espesso em cordão corresponde a:",
+   "enunciado": "Artro-RM do ombro: ausência de lábio entre 1 e 3 horas, com ligamento glenoumeral médio em cordão. Qual achado seria **contra** variante anatômica?",
    "opcoes": [
-    "Complexo de Buford (variante normal)",
-    "Lesão SLAP tipo II",
-    "Rotura do subescapular",
+    "Extensão da falha labral abaixo do equador da glenoide",
+    "Continuidade do ligamento médio com o lábio superior",
+    "Margem labral lisa na transição",
+    "Cartilagem glenoidal normal",
+    "Ausência de cisto paralabral"
+   ],
+   "correta": 0,
+   "explicacao": "O **complexo de Buford** e o **forame sublabral** ficam no quadrante **anterossuperior** (1 a 3 h). Abaixo do **equador** (3 h), a falha deve ser considerada **rotura**.",
+   "ref": "Helms — RM do ombro"
+  },
+  {
+   "enunciado": "Jogador de vôlei com fraqueza de rotação externa. RM: atrofia do infraespinal com supraespinal normal. O nível da compressão nervosa é:",
+   "opcoes": [
+    "Incisura espinoglenoidal",
+    "Incisura supraescapular",
+    "Espaço quadrilátero",
+    "Triângulo interescalênico",
+    "Intervalo dos rotadores"
+   ],
+   "correta": 0,
+   "explicacao": "O **nervo supraescapular** inerva o supraespinal antes de contornar a espinha. Lesão na incisura **espinoglenoidal** atinge só o **infraespinal**. Procurar **cisto paralabral** com lesão labral posterossuperior.",
+   "ref": "Helms — RM do ombro"
+  },
+  {
+   "enunciado": "Paciente com luxação recidivante. Glenoide com diâmetro inferior de 30 mm e perda anterior de 5 mm. O intervalo de Hill-Sachs mede 22 mm. Usando glenoid track = 0,83 × D − d, a lesão é:",
+   "opcoes": [
+    "Off-track, pois o intervalo é maior que o trilho de 19,9 mm",
+    "On-track, pois o intervalo é menor que o trilho de 24,9 mm",
+    "On-track, pois a perda da glenoide é menor que 25%",
+    "Off-track, pois toda perda da glenoide gera engate",
+    "Indeterminada, pois falta a profundidade da lesão"
+   ],
+   "correta": 0,
+   "explicacao": "0,83 × 30 = 24,9; 24,9 − 5 = **19,9 mm**. Intervalo de 22 mm **> 19,9**: **off-track**, com risco de engate. Isso favorece remplissage ou procedimento ósseo.",
+   "ref": "Helms — RM do ombro"
+  },
+  {
+   "enunciado": "Mulher diabética de 52 anos com perda de rotação externa passiva. Qual conjunto na RM é mais característico?",
+   "opcoes": [
+    "Espessamento do ligamento coracoumeral e da cápsula no recesso axilar",
+    "Derrame volumoso com corpos livres no recesso axilar",
+    "Rotura do subescapular com bíceps medializado",
+    "Edema do supraespinal e do infraespinal sem rotura",
+    "Cisto na incisura supraescapular"
+   ],
+   "correta": 0,
+   "explicacao": "**Capsulite adesiva**: coracoumeral espesso, **obliteração da gordura subcoracoide** e cápsula axilar espessa/edemaciada. Edema muscular em território nervoso sugere **Parsonage-Turner**.",
+   "ref": "Helms — RM do ombro"
+  },
+  {
+   "enunciado": "Sobre roturas do supraespinal, assinale a alternativa correta.",
+   "opcoes": [
+    "A rotura parcial articular é mais comum que a bursal",
+    "A rotura parcial bursal enche de contraste na artro-RM",
+    "A rotura intrassubstancial é vista na artroscopia pela face bursal",
+    "O local mais comum é a junção miotendínea",
+    "A rotura parcial articular é vista por bursoscopia"
+   ],
+   "correta": 0,
+   "explicacao": "A **face articular** é a mais acometida, perto da inserção. A artro-RM intra-articular opacifica a parcial **articular**; a **bursal** e a **intrassubstancial** não enchem.",
+   "ref": "Helms — RM do ombro"
+  },
+  {
+   "enunciado": "RM axial: sulco bicipital vazio e tendão da cabeça longa sobre o tubérculo menor, **profundo** ao subescapular. Quais estruturas estão lesadas?",
+   "opcoes": [
+    "Subescapular e polia do bíceps",
+    "Supraespinal e ligamento coracoacromial",
+    "Infraespinal e lábio posterior",
+    "Redondo menor e nervo axilar",
+    "Peitoral maior e ligamento umeral transverso apenas"
+   ],
+   "correta": 0,
+   "explicacao": "A luxação **medial** para dentro da articulação exige rotura do **subescapular** (fibras profundas/inserção) e da **polia** (coracoumeral e glenoumeral superior).",
+   "ref": "Helms — RM do ombro"
+  },
+  {
+   "enunciado": "Arremessador com dor. Artro-RM: contraste entra no lábio superior com trajeto **lateral**, irregular, estendendo-se **posterior** à inserção do bíceps. O diagnóstico é:",
+   "opcoes": [
+    "Lesão SLAP",
+    "Recesso sublabral normal",
+    "Forame sublabral",
+    "Complexo de Buford",
     "Lesão de Bankart"
    ],
    "correta": 0,
-   "explicacao": "O **complexo de Buford** é uma **variante normal**. Não deve ser confundido com rotura labral, assim como o recesso sublabral e o forame sublabral.",
+   "explicacao": "O **recesso sublabral** é liso, fino e **medial**, seguindo o contorno da glenoide, sem passar para trás do bíceps. Trajeto **lateral**, irregular e **posterior** indica **SLAP**.",
    "ref": "Helms — RM do ombro"
   },
   {
-   "enunciado": "Atrofia isolada do músculo infraespinal com cisto na incisura espinoglenoidal sugere:",
+   "enunciado": "RM com atrofia e edema de supraespinal **e** infraespinal, tendões íntegros, dor súbita intensa há 3 semanas, sem cisto. O diagnóstico mais provável é:",
    "opcoes": [
-    "Compressão do nervo supraescapular por cisto paralabral (associado a lesão labral)",
-    "Síndrome do espaço quadrilateral",
     "Neurite braquial (Parsonage-Turner)",
-    "Rotura do redondo menor"
+    "Compressão na incisura espinoglenoidal",
+    "Síndrome do espaço quadrilátero",
+    "Rotura crônica do manguito",
+    "Miosite por esforço"
    ],
    "correta": 0,
-   "explicacao": "Cisto na **incisura espinoglenoidal** comprime o nervo supraescapular **após** a inervação do supraespinal, poupando-o: atrofia **só do infraespinal**. Procurar a lesão labral (SLAP) que originou o cisto.",
+   "explicacao": "Dor aguda seguida de fraqueza, com **edema de denervação** no território supraescapular, sem causa compressiva: **Parsonage-Turner**. O edema surge antes da **atrofia gordurosa**.",
    "ref": "Helms — RM do ombro"
   },
   {
-   "enunciado": "Pelo conceito de glenoid track, uma lesão de Hill-Sachs é \"off-track\" quando:",
+   "enunciado": "RM de arremessador: atrofia isolada do redondo menor. Quais estruturas passam no espaço acometido?",
    "opcoes": [
-    "O intervalo de Hill-Sachs é maior que o glenoid track (0,83 × D − d)",
-    "A perda da glenoide é menor que 10%",
-    "A Hill-Sachs é menor que 1 cm",
-    "Não há perda óssea na glenoide"
+    "Nervo axilar e artéria circunflexa posterior do úmero",
+    "Nervo radial e artéria braquial profunda",
+    "Nervo supraescapular e artéria supraescapular",
+    "Nervo musculocutâneo e artéria circunflexa anterior",
+    "Nervo torácico longo e artéria torácica lateral"
    ],
    "correta": 0,
-   "explicacao": "**HSI > GT** = off-track (a lesão engata na borda anterior da glenoide). GT = 0,83 × diâmetro da glenoide − largura da perda óssea anterior (Di Giacomo et al., 2014).",
+   "explicacao": "**Espaço quadrilátero**: redondo menor, redondo maior, cabeça longa do tríceps e úmero. Contém **nervo axilar** e **circunflexa posterior**. Nervo radial: intervalo triangular.",
    "ref": "Helms — RM do ombro"
   },
   {
-   "enunciado": "Espessamento do ligamento coracoumeral e da cápsula no intervalo dos rotadores, com obliteração da gordura subcoracoide, sugere:",
+   "enunciado": "Qual variante labral ocorre no quadrante anterossuperior e pode **coexistir** com ligamento glenoumeral médio de espessura normal?",
    "opcoes": [
-    "Capsulite adesiva",
-    "Rotura do subescapular",
-    "Luxação do bíceps",
-    "Lesão SLAP"
-   ],
-   "correta": 0,
-   "explicacao": "Achados típicos da **capsulite adesiva** (ombro congelado): espessamento do ligamento coracoumeral, da cápsula no intervalo dos rotadores e da bolsa axilar.",
-   "ref": "Helms — RM do ombro"
-  },
-  {
-   "enunciado": "O tendão mais acometido nas roturas do manguito rotador é o:",
-   "opcoes": [
-    "Supraespinal",
-    "Infraespinal",
-    "Subescapular",
-    "Redondo menor"
-   ],
-   "correta": 0,
-   "explicacao": "O **supraespinal**, junto à inserção (zona crítica), é o mais acometido.",
-   "ref": "Helms — RM do ombro"
-  },
-  {
-   "enunciado": "Rotura do subescapular associa-se frequentemente a:",
-   "opcoes": [
-    "Luxação medial do tendão da cabeça longa do bíceps",
-    "Lesão de Bankart",
-    "Cisto espinoglenoidal",
-    "Lesão de Hill-Sachs"
-   ],
-   "correta": 0,
-   "explicacao": "O subescapular estabiliza o bíceps no sulco; sua rotura permite **luxação medial** do bíceps.",
-   "ref": "Helms — RM do ombro"
-  },
-  {
-   "enunciado": "Lesão SLAP envolve:",
-   "opcoes": [
-    "Lábio superior, de anterior a posterior, junto à âncora do bíceps",
-    "Lábio anteroinferior com periósteo",
-    "Ligamento coracoumeral",
-    "Tendão do subescapular"
-   ],
-   "correta": 0,
-   "explicacao": "**SLAP**: lábio **superior** na âncora do bíceps; comum em arremessadores.",
-   "ref": "Helms — RM do ombro"
-  },
-  {
-   "enunciado": "Cisto paralabral na incisura espinoglenoidal comprime o nervo supraescapular e causa atrofia de:",
-   "opcoes": [
-    "Infraespinal isolado",
-    "Supraespinal e infraespinal",
-    "Deltoide",
-    "Redondo menor"
-   ],
-   "correta": 0,
-   "explicacao": "Na **espinoglenoidal**: só o **infraespinal**. Na incisura supraescapular: supra e infraespinal.",
-   "ref": "Helms — RM do ombro"
-  },
-  {
-   "enunciado": "Atrofia isolada do redondo menor com edema sugere compressão do nervo axilar no:",
-   "opcoes": [
-    "Espaço quadrilátero",
-    "Desfiladeiro torácico",
-    "Incisura supraescapular",
-    "Sulco bicipital"
-   ],
-   "correta": 0,
-   "explicacao": "**Síndrome do espaço quadrilátero**: nervo axilar; atrofia do **redondo menor** (± deltoide).",
-   "ref": "Helms — RM do ombro"
-  },
-  {
-   "enunciado": "Variante de Buford corresponde a:",
-   "opcoes": [
-    "Ausência do lábio anterossuperior com ligamento glenoumeral médio espesso em cordão",
     "Forame sublabral",
-    "Lesão de Bankart",
-    "SLAP tipo II"
+    "Complexo de Buford",
+    "Lesão de Perthes",
+    "Lesão SLAP tipo IV",
+    "Recesso axilar"
    ],
    "correta": 0,
-   "explicacao": "**Buford**: variante normal; não confundir com rotura labral.",
+   "explicacao": "No **forame sublabral**, o lábio anterossuperior existe, mas está **destacado** da glenoide. No **Buford**, o lábio está **ausente** e o ligamento médio é em cordão.",
    "ref": "Helms — RM do ombro"
   },
   {
-   "enunciado": "Lesão de Bankart ósseo corresponde a:",
+   "enunciado": "Jovem após primeira luxação anterior. RM: ligamento glenoumeral inferior avulsionado do **úmero**, com extravasamento e recesso axilar em \"J\". O nome da lesão e sua importância são:",
    "opcoes": [
-    "Fratura da borda anteroinferior da glenoide",
-    "Impactação posterolateral da cabeça umeral",
-    "Avulsão do tubérculo maior",
-    "Fratura do coracoide"
+    "HAGL; pode ser causa de recidiva se não for reconhecida",
+    "GLAD; ombro estável, com lesão condral",
+    "ALPSA; medialização labral com sinovialização",
+    "SLAP; instabilidade do bíceps",
+    "Bennett; ossificação posterior extra-articular"
    ],
    "correta": 0,
-   "explicacao": "**Bankart ósseo**: borda **anteroinferior** da glenoide; Hill-Sachs é na cabeça umeral.",
+   "explicacao": "**HAGL** = avulsão **umeral** do glenoumeral inferior. O recesso em \"U\" vira \"**J**\". Exige reparo próprio, diferente do Bankart.",
    "ref": "Helms — RM do ombro"
   },
   {
-   "enunciado": "Tendinopatia calcária do manguito rotador ocorre por depósito de:",
+   "enunciado": "Paciente com depósito calcário no supraespinal e erosão cortical com edema intenso na tuberosidade maior, sem febre. A melhor interpretação é:",
    "opcoes": [
-    "Hidroxiapatita de cálcio",
-    "Pirofosfato de cálcio",
-    "Urato monossódico",
-    "Oxalato"
+    "Migração intraóssea do depósito de hidroxiapatita",
+    "Condrossarcoma justacortical",
+    "Osteomielite da tuberosidade",
+    "Metástase osteolítica",
+    "Fratura por avulsão antiga"
    ],
    "correta": 0,
-   "explicacao": "**Hidroxiapatita** (doença por deposição de cálcio básico).",
+   "explicacao": "Na fase de **reabsorção**, o depósito pode **migrar** para osso, bursa ou músculo e simular tumor ou infecção. A **TC/radiografia** com a calcificação contígua resolve a dúvida.",
    "ref": "Helms — RM do ombro"
   },
   {
@@ -317,15 +336,16 @@
    "ref": "Helms — RM do ombro"
   },
   {
-   "enunciado": "A artro-RM sagital mostra defeito transmural amplo do supraespinal. Diagnóstico:",
+   "enunciado": "Observe a artro-RM sagital (T2 com saturação de gordura). A medida de 2,41 cm representa a dimensão anteroposterior do defeito. Pela classificação de Cofield, a rotura é:",
    "opcoes": [
-    "Rotura completa (transfixante) do supraespinal",
-    "Tendinopatia sem rotura",
-    "Rotura parcial articular pequena",
-    "Artefato do ângulo mágico"
+    "Média (1 a 3 cm)",
+    "Pequena (menos de 1 cm)",
+    "Grande (3 a 5 cm)",
+    "Maciça (mais de 5 cm)",
+    "Parcial, sem classificação por tamanho"
    ],
    "correta": 0,
-   "explicacao": "Defeito de 2,4 cm.",
+   "explicacao": "**Cofield**: pequena < 1, **média 1 a 3**, grande 3 a 5, maciça > 5 cm. O plano **sagital** mede a dimensão anteroposterior; o **coronal**, a retração.",
    "ref": "Helms — RM do ombro",
    "img": {
     "src": "img/msk_rotura_supraespinal_rm.jpg",
@@ -336,15 +356,16 @@
    }
   },
   {
-   "enunciado": "Na classificação de Patte ilustrada, o coto do supraespinal sobre a glenoide corresponde ao estádio:",
+   "enunciado": "A imagem ilustra a retração do coto do supraespinal no plano coronal. Paciente com o grau representado em vermelho será avaliado para reparo. Qual parâmetro adicional, não contemplado por essa classificação, mais pesa na decisão?",
    "opcoes": [
-    "3",
-    "1",
-    "2",
-    "0"
+    "Infiltração gordurosa do ventre muscular, no sagital T1 em Y",
+    "Espessura da bursa subacromial, no coronal T2",
+    "Forma do acrômio, no sagital oblíquo",
+    "Quantidade de líquido na bainha do bíceps, no axial",
+    "Edema da tuberosidade maior, no coronal com supressão de gordura"
    ],
    "correta": 0,
-   "explicacao": "1: perto da inserção; 2: sobre a cabeça.",
+   "explicacao": "A classificação de **Patte** mede só a **retração**: 1, coto junto à inserção; 2, na cabeça umeral; 3, na glenoide. Retração 3 com **Goutallier ≥ 3** e migração superior da cabeça prediz reparo com baixa chance de cicatrizar.",
    "ref": "Helms — RM do ombro",
    "img": {
     "src": "img/dg_patte_retracao_manguito.jpg",
@@ -355,15 +376,16 @@
    }
   },
   {
-   "enunciado": "A radiografia do ombro mostra nível horizontal acima da cabeça umeral rebaixada. Significado:",
+   "enunciado": "Paciente com trauma do ombro. Observe a radiografia em ortostase e a RM. O nível horizontal só é formado se houver:",
    "opcoes": [
-    "Lipo-hemartrose por fratura intra-articular",
-    "Luxação anterior",
-    "Bursite calcária",
-    "Pneumartrose normal"
+    "Fratura intra-articular, com saída de gordura medular",
+    "Rotura do manguito, com entrada de líquido da bursa",
+    "Luxação reduzida, com gás intra-articular",
+    "Bursite calcária, com leite de cálcio",
+    "Hemofilia, com sangue de idades diferentes"
    ],
    "correta": 0,
-   "explicacao": "Gordura da medula na articulação.",
+   "explicacao": "A **lipo-hemartrose** mostra gordura sobre sangue com raio **horizontal** e implica **fratura intra-articular**, mesmo oculta. O derrame volumoso empurra a cabeça para baixo (pseudossubluxação).",
    "ref": "Helms — RM do ombro",
    "img": {
     "src": "img/msk_lipohemartrose_ombro.jpg",
@@ -374,63 +396,68 @@
    }
   },
   {
-   "enunciado": "A classificação de Patte gradua:",
+   "enunciado": "Na avaliação pré-operatória do manguito, qual associação entre parâmetro e plano está correta?",
    "opcoes": [
-    "Retração do tendão do manguito no plano coronal",
-    "Infiltração gordurosa",
-    "Lesão SLAP",
-    "Instabilidade"
+    "Infiltração gordurosa: sagital em T1, no nível do Y escapular",
+    "Retração do coto: axial em T2, no nível do coracoide",
+    "Infiltração gordurosa: coronal em T2 com saturação de gordura",
+    "Dimensão anteroposterior: coronal em DP",
+    "Retração do coto: sagital em T1, no nível da tuberosidade"
    ],
    "correta": 0,
-   "explicacao": "Coronal.",
+   "explicacao": "**Patte** (retração): **coronal**. **Goutallier/Fuchs** (gordura) e sinal da tangente: **sagital T1** no corte em **Y**. Dimensão anteroposterior: sagital.",
    "ref": "Helms — RM do ombro"
   },
   {
-   "enunciado": "Infiltração gordurosa e atrofia do supraespinal são avaliadas melhor no plano:",
+   "enunciado": "No sagital T1 em Y, o supraespinal ocupa menos da metade da fossa e fica abaixo da linha que une o coracoide à espinha. Há mais músculo que gordura. A descrição correta é:",
    "opcoes": [
-    "Sagital",
-    "Axial",
-    "Coronal oblíquo apenas",
-    "Não são avaliadas na RM"
+    "Sinal da tangente positivo e Goutallier grau 2",
+    "Sinal da tangente negativo e Goutallier grau 2",
+    "Sinal da tangente positivo e Goutallier grau 4",
+    "Sinal da tangente negativo e Goutallier grau 1",
+    "Sinal da tangente positivo e Goutallier grau 0"
    ],
    "correta": 0,
-   "explicacao": "Goutallier adaptado, sinal da tangente.",
+   "explicacao": "**Tangente positiva**: o músculo não cruza a linha (atrofia). **Goutallier**: 0 normal; 1 estrias; **2 gordura < músculo**; 3 igual; 4 gordura > músculo.",
    "ref": "Helms — RM do ombro"
   },
   {
-   "enunciado": "Achados que sugerem rotura maciça possivelmente irreparável:",
+   "enunciado": "Qual combinação pré-operatória prediz pior chance de cicatrização do reparo do supraespinal?",
    "opcoes": [
-    "Retração grave, atrofia acentuada e migração superior da cabeça",
-    "Tendinopatia leve",
-    "Bursite isolada",
-    "Calcificação pequena"
+    "Patte 3, Goutallier 3 e distância acromioumeral de 5 mm",
+    "Patte 1, Goutallier 1 e distância acromioumeral de 10 mm",
+    "Patte 2, Goutallier 1 e distância acromioumeral de 9 mm",
+    "Patte 1, Goutallier 2 e bursite associada",
+    "Patte 1, Goutallier 0 e acrômio curvo"
    ],
    "correta": 0,
-   "explicacao": "Planejamento cirúrgico.",
+   "explicacao": "**Retração até a glenoide, infiltração ≥ 3** e **migração superior** apontam rotura possivelmente irreparável, em que se consideram transferências ou prótese **reversa**.",
    "ref": "Helms — RM do ombro"
   },
   {
-   "enunciado": "Cabeça umeral rebaixada sem luxação após trauma pode indicar:",
+   "enunciado": "Radiografia após trauma: cabeça umeral deslocada para baixo, ainda alinhada com a glenoide no perfil escapular. O próximo passo é:",
    "opcoes": [
-    "Hemartrose volumosa (pseudosubluxação inferior)",
-    "Luxação posterior",
-    "Rotura do subescapular",
-    "Capsulite"
+    "Procurar fratura e derrame, pois é pseudossubluxação",
+    "Reduzir a luxação inferior sob sedação",
+    "Investigar lesão do plexo com angiografia",
+    "Diagnosticar luxação posterior pelo sinal da lâmpada",
+    "Dar alta, por se tratar de frouxidão constitucional"
    ],
    "correta": 0,
-   "explicacao": "Fratura associada.",
+   "explicacao": "A **hemartrose** ou a atonia do deltoide rebaixam a cabeça **sem luxação**. Na luxação inferior verdadeira (**erecta**), o braço fica em abdução fixa.",
    "ref": "Helms — RM do ombro"
   },
   {
-   "enunciado": "Artefato do ângulo mágico em tendões ocorre em sequências com:",
+   "enunciado": "Qual mudança de protocolo reduz mais o risco de confundir ângulo mágico com tendinopatia do supraespinal?",
    "opcoes": [
-    "TE curto, com tendão a cerca de 55° do campo magnético",
-    "TE longo",
-    "Supressão de gordura apenas",
-    "Contraste"
+    "Acrescentar T2 com TE acima do limiar em que o efeito desaparece",
+    "Reduzir o TE da densidade de prótons",
+    "Trocar spin eco por gradiente eco",
+    "Usar T1 com saturação de gordura",
+    "Aumentar o número de aquisições"
    ],
    "correta": 0,
-   "explicacao": "Simula tendinopatia.",
+   "explicacao": "O artefato depende de **TE curto**. **TE longo** (T2) o elimina. Áreas típicas: supraespinal a 1 cm da inserção, bíceps intra-articular, fibulares no maléolo e poplíteo.",
    "ref": "Helms — RM do ombro"
   }
  ],

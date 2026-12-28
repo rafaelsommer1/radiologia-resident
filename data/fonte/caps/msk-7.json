@@ -51,15 +51,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Criança de 2 anos com atraso do crescimento e arqueamento das pernas. Radiografia das mãos e punhos. O diagnóstico mais provável é:",
+   "enunciado": "Criança de 2 anos com atraso do crescimento e arqueamento das pernas. Observe a radiografia das mãos e punhos. Qual exame laboratorial costuma estar elevado, em todas as formas da doença com atividade?",
    "opcoes": [
-    "Raquitismo",
-    "Escorbuto",
-    "Intoxicação por chumbo",
-    "Acondroplasia"
+    "Fosfatase alcalina",
+    "Calcitonina",
+    "Chumbo sérico",
+    "Vitamina C",
+    "Ácido úrico"
    ],
    "correta": 0,
-   "explicacao": "Metáfises distais do rádio e da ulna **alargadas, em taça e desfiadas**, com fise alargada: raquitismo (defeito de mineralização na zona de calcificação provisória). O escorbuto tem linha densa de Frankel e zona lucente sob ela; o chumbo dá faixas metafisárias **densas**.",
+   "explicacao": "Metáfises **alargadas, em taça e desfiadas**: **raquitismo**. A **fosfatase alcalina** sobe nas formas carencial e hipofosfatêmica. Escorbuto e intoxicação por chumbo dão linhas metafisárias densas.",
    "img": {
     "src": "img/msk_raquitismo.jpg",
     "fonte": "https://commons.wikimedia.org/wiki/File:RicketsXray.jpg",
@@ -69,15 +70,16 @@
    }
   },
   {
-   "enunciado": "Mulher de 37 anos, pós-parto recente, com dor no quadril esquerdo sem trauma. RM coronal STIR. Qual o diagnóstico mais provável?",
+   "enunciado": "Mulher de 37 anos, no pós-parto, com dor no quadril esquerdo sem trauma. Observe a RM coronal STIR. Qual achado adicional, se presente, mudaria o diagnóstico para osteonecrose?",
    "opcoes": [
-    "Osteoporose transitória do quadril",
-    "Osteonecrose da cabeça femoral",
-    "Artrite séptica",
-    "Metástase"
+    "Linha hipointensa em T1 delimitando segmento subcondral anterossuperior",
+    "Derrame articular de pequeno volume",
+    "Edema que se estende ao colo do fêmur",
+    "Queda difusa do sinal em T1 na cabeça",
+    "Realce difuso da medula após contraste"
    ],
    "correta": 0,
-   "explicacao": "**Edema medular difuso** da cabeça e do colo femorais, **sem linha subcondral** (que marcaria osteonecrose), no contexto de gestação/pós-parto: osteoporose transitória do quadril, autolimitada em meses.",
+   "explicacao": "O **edema difuso** sem segmento demarcado favorece **osteoporose transitória**, autolimitada. A **linha em banda** em T1 (ou dupla linha em T2) define osteonecrose.",
    "img": {
     "src": "img/msk_osteoporose_transitoria.jpg",
     "fonte": "https://commons.wikimedia.org/wiki/File:Transiente_Osteoporose_linke_Huefte_postpartal_37W_-_MR_STIR_coronar_-_001.jpg",
@@ -87,15 +89,16 @@
    }
   },
   {
-   "enunciado": "Idosa de 85 anos. TC da coluna torácica (axial e sagital). O aspecto dos corpos vertebrais indica:",
+   "enunciado": "Idosa de 85 anos. Observe a TC da coluna torácica. Por que o aspecto pontilhado dos corpos **não** indica hemangiomas múltiplos?",
    "opcoes": [
-    "Osteoporose com acentuação das trabéculas verticais",
-    "Hemangiomas múltiplos",
-    "Metástases blásticas",
-    "Doença de Paget"
+    "Porque é difuso, com cortical fina e perda das trabéculas horizontais",
+    "Porque os pontos correspondem a metástases blásticas",
+    "Porque o hemangioma não altera as trabéculas verticais",
+    "Porque o hemangioma só é visto na RM",
+    "Porque os pontos correspondem a cristais de pirofosfato"
    ],
    "correta": 0,
-   "explicacao": "Rarefação trabecular difusa com **trabéculas verticais acentuadas** (pontos densos no axial) e corticais finas em **vários níveis**: osteoporose. O hemangioma é focal; Paget aumenta o volume do osso e espessa a cortical.",
+   "explicacao": "Na **osteoporose**, perdem-se primeiro as trabéculas **horizontais** e as verticais ficam proeminentes em **todas** as vértebras. O hemangioma é focal, com gordura entre trabéculas espessadas.",
    "img": {
     "src": "img/msk_osteoporose_tc.jpg",
     "fonte": "https://commons.wikimedia.org/wiki/File:Ausgepraegte_Osteoporose_mit_betonten_vertikalen_Spongiosatrabekeln_der_BWK_85W_-_CT_-_001.jpg",
@@ -105,212 +108,230 @@
    }
   },
   {
-   "enunciado": "O sinal radiográfico mais específico de hiperparatireoidismo é:",
+   "enunciado": "Paciente com cálcio e PTH altos. Além da face radial das falanges médias, qual local de reabsorção subperiosteal na **tíbia** é clássico em crianças e adultos com doença intensa?",
    "opcoes": [
-    "Reabsorção subperiosteal na face radial das falanges médias do 2º e 3º dedos",
-    "Osteopenia difusa",
+    "Face medial da metáfise proximal",
+    "Face lateral da diáfise distal",
+    "Tuberosidade anterior",
+    "Maléolo medial",
+    "Face posterior do platô lateral"
+   ],
+   "correta": 0,
+   "explicacao": "A reabsorção subperiosteal é mais específica na **face radial das falanges médias do 2º e 3º dedos**, mas também aparece na **tíbia proximal medial**, no úmero e no fêmur."
+  },
+  {
+   "enunciado": "Mulher de 45 anos com fraqueza proximal, dor óssea e fosfatase alcalina alta após cirurgia bariátrica. Radiografia: faixas lucentes na face **medial** dos dois colos femorais. Como diferenciá-las da fratura atípica por bisfosfonato?",
+   "opcoes": [
+    "A fratura atípica ocorre na cortical lateral da região subtrocantérica ou diafisária",
+    "A fratura atípica ocorre na cortical medial do colo e é sempre bilateral",
+    "A fratura atípica poupa a cortical e acomete a medular",
+    "A fratura atípica só ocorre após trauma de alta energia",
+    "A fratura atípica cursa com fosfatase alcalina muito alta"
+   ],
+   "correta": 0,
+   "explicacao": "As **zonas de Looser** da **osteomalacia** são **mediais** no fêmur, simétricas, com osteoide não mineralizado. A **atípica** começa na cortical **lateral**, com espessamento em bico."
+  },
+  {
+   "enunciado": "Paciente em diálise com faixas escleróticas de limites **imprecisos** sob as placas terminais. Na osteopetrose, o padrão correspondente é:",
+   "opcoes": [
+    "Vértebra em sanduíche, com faixas densas e limites nítidos",
+    "Vértebra em moldura, com aumento do corpo",
+    "Vértebra em marfim, com esclerose homogênea",
+    "Vértebra em H, com degrau central",
+    "Vértebra em bambu, com pontes marginais"
+   ],
+   "correta": 0,
+   "explicacao": "**Rugger jersey** (hiperparatireoidismo secundário) tem bordas **borradas**. Na **osteopetrose**, a **vértebra em sanduíche** tem faixas mais densas e **bem definidas**, com esclerose difusa do esqueleto."
+  },
+  {
+   "enunciado": "Mulher em uso de bisfosfonato há 8 anos com dor na coxa. Radiografia com espessamento focal da cortical lateral do fêmur e fina linha lucente transversal. Conduta mais adequada:",
+   "opcoes": [
+    "Comunicar o achado, avaliar o fêmur contralateral e discutir fixação profilática",
+    "Repetir a radiografia em 1 ano, com manutenção do fármaco",
+    "Biopsiar a cortical, para afastar osteoma osteoide",
+    "Prescrever fisioterapia com carga progressiva",
+    "Solicitar densitometria antes de qualquer decisão"
+   ],
+   "correta": 0,
+   "explicacao": "A **linha lucente** no espessamento cortical lateral é fratura **atípica incompleta** (ASBMR), com risco de completar. É **bilateral** com frequência; o fármaco deve ser revisto."
+  },
+  {
+   "enunciado": "TC de abdome por outro motivo em mulher de 68 anos: atenuação trabecular de L1 de 90 UH. Qual condição técnica mais interfere nessa medida?",
+   "opcoes": [
+    "Contraste venoso e quilovoltagem diferente de 120 kVp",
+    "Uso de contraste oral neutro",
+    "Reconstrução em espessura de 5 mm",
+    "Posição dos braços acima da cabeça",
+    "Medida feita em janela óssea"
+   ],
+   "correta": 0,
+   "explicacao": "**L1 ≤ 110 UH** tem especificidade acima de 90% para osteoporose (Pickhardt). O limiar vale para **120 kVp**; kVp baixo e **contraste** aumentam os valores. A ROI deve ficar na esponjosa, sem a cortical."
+  },
+  {
+   "enunciado": "Mulher de 40 anos com ciclos regulares faz densitometria: T-score -2,6 e Z-score -2,2 na coluna. O laudo correto é:",
+   "opcoes": [
+    "Densidade abaixo da esperada para a idade",
+    "Osteoporose",
+    "Osteopenia",
+    "Densidade normal para a idade",
+    "Osteoporose grave estabelecida"
+   ],
+   "correta": 0,
+   "explicacao": "Antes da menopausa usa-se o **Z-score**: **≤ -2,0** = abaixo do esperado para a idade. O termo osteoporose não deve ser dado só pela densitometria nesse grupo."
+  },
+  {
+   "enunciado": "Idosa com fratura vertebral recente em L1. Qual achado na RM favorece fratura **osteoporótica**?",
+   "opcoes": [
+    "Fenda com líquido junto à placa fraturada",
+    "Abaulamento convexo da parede posterior",
+    "Substituição completa da medula do corpo e dos pedículos",
+    "Massa epidural bilobada",
+    "Outras vértebras com focos hipointensos em T1"
+   ],
+   "correta": 0,
+   "explicacao": "O **sinal do líquido** na fenda, gordura medular parcialmente preservada e **retropulsão angular** favorecem benignidade. Parede **convexa**, pedículos e massa epidural sugerem metástase."
+  },
+  {
+   "enunciado": "Lactente com raquitismo tratado. Qual é o primeiro sinal radiográfico de resposta ao tratamento?",
+   "opcoes": [
+    "Linha densa na zona de calcificação provisória, separada da metáfise",
+    "Desaparecimento do arqueamento da tíbia",
+    "Fechamento precoce das fises",
+    "Fusão dos núcleos epifisários",
+    "Reabsorção do rosário costal"
+   ],
+   "correta": 0,
+   "explicacao": "Em 2 a 3 semanas, a **zona de calcificação provisória** volta a mineralizar e surge como linha densa. O arqueamento corrige devagar, ao longo de meses ou anos.",
+   "ref": "Helms — Doenças ósseas metabólicas"
+  },
+  {
+   "enunciado": "Homem com hiperparatireoidismo primário. Qual achado radiográfico é mais frequente na forma **primária** que na secundária?",
+   "opcoes": [
     "Condrocalcinose",
-    "Fraturas vertebrais em cunha"
+    "Esclerose em faixas nas placas terminais",
+    "Calcificação vascular extensa",
+    "Calcificação periarticular tumoral",
+    "Osteosclerose difusa"
    ],
    "correta": 0,
-   "explicacao": "A **reabsorção subperiosteal** na face radial das falanges médias (2º e 3º dedos) é praticamente patognomônica. Os demais achados são inespecíficos."
-  },
-  {
-   "enunciado": "Faixas lucentes perpendiculares à cortical, bilaterais e simétricas, na face medial dos colos femorais e nos ramos púbicos sugerem:",
-   "opcoes": [
-    "Osteomalacia (zonas de Looser)",
-    "Fraturas por estresse de atleta",
-    "Metástases",
-    "Osteoporose transitória"
-   ],
-   "correta": 0,
-   "explicacao": "As **zonas de Looser** (pseudofraturas) são marca da **osteomalacia**: faixas de osteoide não mineralizado, perpendiculares à cortical, frequentemente **simétricas**."
-  },
-  {
-   "enunciado": "Faixas escleróticas sob as placas terminais de vários corpos vertebrais, alternando com faixa central menos densa (\"camisa de rúgbi\"), em paciente em diálise, indicam:",
-   "opcoes": [
-    "Osteodistrofia renal (hiperparatireoidismo secundário)",
-    "Osteopetrose",
-    "Metástases blásticas",
-    "Doença de Paget"
-   ],
-   "correta": 0,
-   "explicacao": "A coluna em **rugger jersey** é típica do **hiperparatireoidismo secundário** da osteodistrofia renal. A osteopetrose dá vértebras \"em sanduíche\" com bordas mais nítidas; Paget dá vértebra \"em moldura\" e aumentada."
-  },
-  {
-   "enunciado": "Paciente em uso de bisfosfonato há 8 anos com dor na coxa. Radiografia mostra espessamento focal \"em bico\" da cortical lateral da diáfise femoral. A conduta mais adequada é:",
-   "opcoes": [
-    "Reconhecer possível fratura atípica incompleta, comunicar e avaliar o fêmur contralateral",
-    "Considerar achado normal de remodelação",
-    "Indicar biópsia para afastar osteossarcoma",
-    "Repetir a radiografia em 1 ano"
-   ],
-   "correta": 0,
-   "explicacao": "Pela ASBMR, a **reação periosteal/endosteal localizada da cortical lateral** é critério maior de fratura atípica e costuma preceder a fratura completa. Deve ser comunicada (suspensão do bisfosfonato, avaliação ortopédica) e o **fêmur contralateral** deve ser examinado."
-  },
-  {
-   "enunciado": "Em TC de abdome feita por outro motivo, a atenuação trabecular de L1 é de 90 UH. Segundo o rastreamento oportunístico, isso:",
-   "opcoes": [
-    "Sugere fortemente osteoporose, e vale citar no laudo e sugerir DXA",
-    "Exclui osteoporose",
-    "Só tem valor sem contraste venoso",
-    "Indica doença blástica"
-   ],
-   "correta": 0,
-   "explicacao": "No estudo de Pickhardt, **≤ 110 UH** em L1 teve mais de 90% de especificidade para osteoporose, e valores abaixo de 100 UH tiveram VPP ≥ 68%. O contraste venoso não alterou o desempenho."
-  },
-  {
-   "enunciado": "Na densitometria de mulher de 40 anos na pré-menopausa, qual índice deve ser usado?",
-   "opcoes": [
-    "Z-score",
-    "T-score",
-    "Escore de Genant",
-    "FRAX sem densitometria"
-   ],
-   "correta": 0,
-   "explicacao": "Em mulheres na **pré-menopausa** e homens com **menos de 50 anos**, usa-se o **Z-score** (comparação com a mesma idade); Z ≤ −2,0 é \"abaixo do esperado para a idade\". O T-score (comparação com adulto jovem) é para pós-menopausa e homens ≥ 50 anos."
-  },
-  {
-   "enunciado": "Na RM de fratura vertebral, qual achado favorece fratura patológica por metástase em vez de osteoporótica?",
-   "opcoes": [
-    "Convexidade posterior da cortical com acometimento do pedículo",
-    "Linha de fratura com \"fluid sign\"",
-    "Medula gordurosa preservada em parte do corpo",
-    "Fragmento ósseo retropulsado"
-   ],
-   "correta": 0,
-   "explicacao": "Convexidade posterior, acometimento de **pedículo/elementos posteriores**, massa epidural ou paravertebral e substituição total da medula favorecem **metástase**. Os demais favorecem fratura osteoporótica benigna."
-  },
-  {
-   "enunciado": "No raquitismo, o achado clássico nas metáfises é:",
-   "opcoes": [
-    "Alargamento, desfiamento e escavação (em taça) da metáfise",
-    "Esclerose metafisária densa",
-    "Fise fechada precoce",
-    "Periostite em casca de cebola"
-   ],
-   "correta": 0,
-   "explicacao": "**Raquitismo**: metáfises **alargadas, desfiadas e em taça**, alargamento da fise, rosário raquítico.",
+   "explicacao": "Condrocalcinose e tumor marrom são classicamente ligados à forma **primária**. **Osteosclerose**, rugger jersey e calcificações vasculares e periarticulares favorecem a **secundária**.",
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "Reabsorção subperiosteal na face radial das falanges médias do 2º e 3º dedos é o sinal mais específico de:",
+   "enunciado": "Paciente renal crônico com massas calcificadas periarticulares, com níveis de cálcio na TC, no quadril. O diagnóstico mais provável é:",
    "opcoes": [
-    "Hiperparatireoidismo",
-    "Osteoporose",
-    "Osteomalácia",
-    "Doença de Paget"
+    "Calcinose tumoral urêmica",
+    "Osteossarcoma extraesquelético",
+    "Miosite ossificante",
+    "Osteocondromatose sinovial",
+    "Artropatia amiloide"
    ],
    "correta": 0,
-   "explicacao": "**Reabsorção subperiosteal radial** das falanges médias é patognomônica de hiperparatireoidismo.",
+   "explicacao": "Produto **cálcio-fósforo** alto leva a massas periarticulares lobuladas com **sedimentação** de cálcio. A **amiloidose** de diálise causa cistos subcondrais e espessamento de tendões, sem calcificação.",
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "Coluna em 'camisa de rúgbi' (faixas escleróticas nas placas terminais) é típica de:",
+   "enunciado": "Homem de 50 anos com várias lesões líticas e biópsia mostrando células gigantes. Qual exame deve preceder o diagnóstico de tumor de células gigantes?",
    "opcoes": [
-    "Osteodistrofia renal (hiperparatireoidismo secundário)",
-    "Osteopetrose",
-    "Doença de Paget",
-    "Osteoporose"
+    "Dosagem de cálcio e PTH",
+    "Eletroforese de proteínas",
+    "Cintilografia com MIBG",
+    "PSA e fosfatase ácida",
+    "Teste tuberculínico"
    ],
    "correta": 0,
-   "explicacao": "**Rugger jersey**: faixas densas sob as placas terminais na osteodistrofia renal; na osteopetrose, o padrão é 'vértebra em sanduíche'.",
+   "explicacao": "O **tumor marrom** é indistinguível do TCG na histologia. Lesões **múltiplas** ou idade atípica obrigam a excluir **hiperparatireoidismo**.",
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "Tumor marrom é uma lesão:",
+   "enunciado": "Homem de 48 anos com zonas de Looser, fósforo muito baixo, cálcio e PTH normais, e adoecimento recente. Que causa deve ser pesquisada por imagem de corpo inteiro?",
    "opcoes": [
-    "Lítica, por osteoclastos, no hiperparatireoidismo",
-    "Blástica na doença de Paget",
-    "Calcificada na gota",
-    "Infecciosa"
+    "Tumor mesenquimal fosfatúrico produtor de FGF23",
+    "Adenoma de paratireoide ectópico",
+    "Linfoma produtor de calcitriol",
+    "Carcinoma medular produtor de calcitonina",
+    "Feocromocitoma produtor de PTHrP"
    ],
    "correta": 0,
-   "explicacao": "**Tumor marrom**: lesão lítica expansiva do hiperparatireoidismo; pode simular neoplasia.",
+   "explicacao": "A **osteomalacia induzida por tumor** vem de tumor pequeno, de osso ou partes moles, que secreta **FGF23**. **PET-CT com 68Ga-DOTATATE** é muito útil para localizá-lo.",
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "Zonas de Looser (pseudofraturas) bilaterais e simétricas, perpendiculares à cortical, no colo femoral e nos ramos púbicos, indicam:",
+   "enunciado": "Mulher de 70 anos: T-score de -1,8 na coluna e -2,6 no colo do fêmur; coluna com osteófitos volumosos. O diagnóstico densitométrico é:",
    "opcoes": [
-    "Osteomalácia",
-    "Osteoporose",
-    "Doença de Paget",
-    "Mieloma"
+    "Osteoporose, pelo menor T-score válido",
+    "Osteopenia, pela média dos dois locais",
+    "Osteopenia, pois a coluna prevalece",
+    "Exame inválido, pela artrose lombar",
+    "Baixa massa óssea para a idade, pelo Z-score"
    ],
    "correta": 0,
-   "explicacao": "**Looser**: faixas lucentes de osteoide não mineralizado, típicas de **osteomalácia**.",
+   "explicacao": "Usa-se o **menor T-score** entre coluna, colo e fêmur total. **≤ -2,5** = osteoporose. Osteófitos **elevam** falsamente a densidade lombar.",
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "A densitometria classifica osteoporose em mulher pós-menopausa pelo:",
+   "enunciado": "Na densitometria da coluna, qual situação **reduz** falsamente a densidade medida?",
    "opcoes": [
-    "T-score ≤ -2,5",
-    "Z-score ≤ -2,0",
-    "T-score ≤ -1,0",
-    "Z-score ≤ -1,0"
+    "Laminectomia prévia no nível analisado",
+    "Fratura por compressão de L2",
+    "Calcificação da aorta abdominal",
+    "Osteófitos e esclerose facetária",
+    "Vertebroplastia em L3"
    ],
    "correta": 0,
-   "explicacao": "**T-score ≤ -2,5** = osteoporose; entre -1,0 e -2,5 = osteopenia (baixa massa).",
+   "explicacao": "A **laminectomia** retira osso do trajeto do feixe. Fratura, osteófitos, calcificação aórtica e cimento **aumentam** o valor. Excluir vértebras alteradas e manter ao menos **duas**.",
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "Em mulher na pré-menopausa, a densitometria deve ser interpretada pelo:",
+   "enunciado": "Qual das fraturas abaixo preenche critério da ASBMR para fratura atípica do fêmur?",
    "opcoes": [
-    "Z-score (≤ -2,0 = abaixo do esperado para a idade)",
-    "T-score",
-    "Índice de massa corporal",
-    "Valor absoluto em g/cm² apenas"
+    "Transversal, diafisária, não cominutiva, iniciada na cortical lateral, após trauma mínimo",
+    "Espiral, diafisária, com fragmento em asa de borboleta, após acidente de moto",
+    "Transtrocantérica cominutiva após queda",
+    "Transversal através de metástase lítica",
+    "Transversal junto à ponta da haste de prótese"
    ],
    "correta": 0,
-   "explicacao": "Na **pré-menopausa** e em homens < 50 anos, usa-se o **Z-score**.",
+   "explicacao": "Critérios maiores: trauma mínimo, origem na cortical **lateral** com orientação **transversa**, pouca cominuição, espícula medial se completa e reação cortical local. Excluem-se fraturas patológicas e periprotéticas.",
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "Fratura atípica do fêmur relacionada a bisfosfonato tem aspecto:",
+   "enunciado": "Criança com dieta restrita, gengivas sangrantes e recusa em andar. Qual alteração na RM é típica, embora não específica, e costuma ser confundida com leucemia?",
    "opcoes": [
-    "Transversa na cortical lateral subtrocantérica/diafisária, com espessamento focal ('bico')",
-    "Espiral no colo femoral",
-    "Cominutiva intertrocantérica",
-    "Fratura por avulsão do trocânter menor"
+    "Hipersinal metafisário em STIR, com reação periosteal e hematoma subperiosteal",
+    "Hipossinal difuso em STIR, com epífises aumentadas",
+    "Erosões marginais com sinovite",
+    "Nidus cortical com edema",
+    "Níveis líquido-líquido metafisários"
    ],
    "correta": 0,
-   "explicacao": "**Atípica**: transversa, **cortical lateral**, com 'bico' de espessamento; muitas vezes **bilateral** e com pródromo de dor.",
+   "explicacao": "No **escorbuto**, a RM mostra edema metafisário multifocal e **hemorragia subperiosteal**. Na radiografia: linha de Frankel, zona de Trümmerfeld, esporão de Pelkan e anel de Wimberger.",
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "Escorbuto em criança mostra:",
+   "enunciado": "Em mulher de 72 anos, a TC de tórax sem contraste (120 kVp) mostra L1 com 185 UH e fratura antiga de T8 com 30% de perda de altura. Sobre o risco de osteoporose:",
    "opcoes": [
-    "Linha densa metafisária (Frankel) com faixa lucente abaixo e esporões (Pelkan)",
-    "Metáfises em taça",
-    "Esclerose difusa",
-    "Periostite em raios de sol"
+    "A fratura por fragilidade sustenta o diagnóstico, apesar da atenuação alta",
+    "A atenuação alta exclui osteoporose",
+    "A fratura só tem valor se houver edema na RM",
+    "A atenuação só é útil se for menor que 50 UH",
+    "A densitometria normal cancelaria o significado da fratura"
    ],
    "correta": 0,
-   "explicacao": "**Escorbuto**: linha de Frankel, zona de Trümmerfeld, esporões de Pelkan, anel de Wimberger nas epífises.",
+   "explicacao": "Atenuação > 160 UH torna osteoporose densitométrica improvável, mas **fratura vertebral por fragilidade** define osteoporose clínica. Deve ser relatada e graduada (**Genant**).",
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "Na tomografia, atenuação trabecular de L1 abaixo de cerca de 100-110 UH sugere:",
+   "enunciado": "Mulher com nefrolitíase e dor nas mãos. Observe a radiografia. Qual sinal, se encontrado nas falanges, tornaria o diagnóstico de tumor marrom mais seguro que o de encondroma?",
    "opcoes": [
-    "Baixa densidade óssea (osteoporose provável)",
-    "Densidade normal",
-    "Metástase blástica",
-    "Doença de Paget"
+    "Reabsorção subperiosteal na borda radial",
+    "Calcificação em anéis e arcos",
+    "Deformidade em Madelung",
+    "Osteófitos nas interfalângicas distais",
+    "Flebólitos em partes moles"
    ],
    "correta": 0,
-   "explicacao": "Valores baixos de **UH em L1** são um rastreamento oportunístico útil para osteoporose.",
-   "ref": "Helms — Doenças ósseas metabólicas"
-  },
-  {
-   "enunciado": "A radiografia das mãos mostra lesões líticas expansivas em paciente com hiperparatireoidismo. Diagnóstico:",
-   "opcoes": [
-    "Tumores marrons (osteoclastomas)",
-    "Encondromas múltiplos",
-    "Metástases de mama",
-    "Gota tofácea"
-   ],
-   "correta": 0,
-   "explicacao": "Podem regredir após tratamento.",
+   "explicacao": "Lesões líticas no metacarpo e em falanges com **reabsorção subperiosteal** e tufos afilados indicam **hiperparatireoidismo**. Flebólitos sugeririam Maffucci.",
    "ref": "Helms — Doenças ósseas metabólicas",
    "img": {
     "src": "img/msk_tumor_marrom_maos.jpg",
@@ -321,15 +342,16 @@
    }
   },
   {
-   "enunciado": "A radiografia mostra lesões líticas na tíbia (osteíte fibrosa cística). Doença de base:",
+   "enunciado": "Observe a radiografia das tíbias (setas) de paciente com hipercalcemia. O substrato dessas lesões é:",
    "opcoes": [
-    "Hiperparatireoidismo grave",
-    "Osteoporose senil",
-    "Escorbuto",
-    "Raquitismo"
+    "Substituição por tecido fibroso, osteoclastos e hemorragia",
+    "Infarto medular com calcificação distrófica",
+    "Infiltração por plasmócitos",
+    "Matriz cartilaginosa lobulada",
+    "Osteoide não mineralizado"
    ],
    "correta": 0,
-   "explicacao": "Forma esquelética grave clássica.",
+   "explicacao": "É a **osteíte fibrosa cística** (tumores marrons) do hiperparatireoidismo grave: reabsorção **osteoclástica**, fibrose e hemorragia. Osteoide não mineralizado define osteomalacia.",
    "ref": "Helms — Doenças ósseas metabólicas",
    "img": {
     "src": "img/msk_osteite_fibrosa_cistica_tibia.jpg",
@@ -340,15 +362,16 @@
    }
   },
   {
-   "enunciado": "A radiografia lateral mostra faixas escleróticas junto às placas terminais vertebrais. Esse padrão é chamado:",
+   "enunciado": "Paciente renal crônico. Observe o padrão das vértebras na radiografia em perfil. A esclerose dessa região decorre de:",
    "opcoes": [
-    "Coluna em camisa de rúgbi (rugger jersey)",
-    "Vértebra em marfim",
-    "Vértebra em moldura (Paget)",
-    "Coluna em bambu"
+    "Acúmulo de osteoide pouco mineralizado nas placas, por ação do PTH",
+    "Infarto da porção central das placas",
+    "Compressão repetida com calo ósseo",
+    "Falha de reabsorção pelos osteoclastos",
+    "Metástases junto às placas"
    ],
    "correta": 0,
-   "explicacao": "Osteodistrofia renal/hiperparatireoidismo.",
+   "explicacao": "A **coluna em camisa de rúgbi** resulta de excesso de osteoide nas placas, estimulado pelo **PTH**. Falha osteoclástica define osteopetrose; infarto central, a vértebra em H.",
    "ref": "Helms — Doenças ósseas metabólicas",
    "img": {
     "src": "img/msk_rugger_jersey.jpg",
@@ -371,75 +394,81 @@
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "Crânio em sal e pimenta corresponde a:",
+   "enunciado": "Radiografia de crânio com aspecto granular difuso, com perda da nitidez das tábuas, em paciente com cálculos renais de repetição. O achado se diferencia de mieloma porque no mieloma:",
    "opcoes": [
-    "Reabsorção trabecular no hiperparatireoidismo",
-    "Metástases blásticas",
-    "Mieloma",
-    "Paget"
+    "As lesões são líticas, nítidas e de tamanhos semelhantes",
+    "As lesões são granulares e poupam a díploe",
+    "As lesões são escleróticas com halo lítico",
+    "A lesão é única e geográfica, em mapa",
+    "Há espessamento da díploe com perda da tábua externa"
    ],
    "correta": 0,
-   "explicacao": "Granular.",
+   "explicacao": "**Sal e pimenta**: reabsorção trabecular difusa do **hiperparatireoidismo**. **Mieloma**: saca-bocados bem definidos. Lesão geográfica: histiocitose ou osteoporose circunscrita.",
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "Osteodistrofia renal combina:",
+   "enunciado": "Qual associação entre a doença óssea do paciente renal crônico e seu achado está correta?",
    "opcoes": [
-    "Hiperparatireoidismo secundário, osteomalacia e às vezes osteosclerose",
-    "Apenas osteoporose",
-    "Apenas raquitismo",
-    "Paget e osteopetrose"
+    "Doença adinâmica: baixo remanejamento, com PTH baixo e risco de fratura",
+    "Hiperparatireoidismo secundário: PTH baixo, com reabsorção subperiosteal",
+    "Osteomalacia: PTH alto, com vértebra em moldura",
+    "Amiloidose: calcificações periarticulares volumosas",
+    "Osteosclerose: fraturas de Looser nas costelas"
    ],
    "correta": 0,
-   "explicacao": "Doença renal crônica.",
+   "explicacao": "O distúrbio mineral e ósseo da DRC varia de **alto remanejamento** (hiperparatireoidismo) a **baixo** (adinâmica, osteomalacia). A amiloidose gera **cistos subcondrais** e artropatia destrutiva.",
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "Reabsorção subcondral no hiperparatireoidismo ocorre tipicamente em:",
+   "enunciado": "Paciente em diálise com dor glútea. Radiografia com espaços sacroilíacos alargados, bilaterais, de bordas irregulares. Como diferenciar de espondiloartrite?",
    "opcoes": [
-    "Sacroilíacas, acromioclavicular e sínfise",
-    "Joelhos apenas",
-    "Coluna cervical",
-    "Calcâneo"
+    "Reabsorção predominante no lado ilíaco, sem anquilose e com reabsorção em outros locais",
+    "Reabsorção predominante no lado sacral, com anquilose precoce",
+    "Presença de sindesmófitos marginais",
+    "Acometimento unilateral com abscesso",
+    "Redução do espaço com osteófitos anteriores"
    ],
    "correta": 0,
-   "explicacao": "Alarga a articulação.",
+   "explicacao": "O **hiperparatireoidismo** causa reabsorção **subcondral** (sacroilíacas, sínfise, acromioclavicular), que **alarga** a articulação e não anquilosa.",
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "Amiloidose relacionada à diálise causa:",
+   "enunciado": "Paciente em hemodiálise há 15 anos com dor nos ombros. RM: tendões espessados, cistos justarticulares e tecido de **baixo sinal em T1 e em T2**. O diagnóstico mais provável é:",
    "opcoes": [
-    "Lesões líticas subcondrais e espessamento de tendões",
-    "Osteopetrose",
-    "Coluna em bambu",
-    "Linhas de Looser"
+    "Amiloidose por beta-2-microglobulina",
+    "Tumor marrom multifocal",
+    "Artrite séptica crônica",
+    "Gota tofácea",
+    "Sinovite reumatoide"
    ],
    "correta": 0,
-   "explicacao": "Diálise prolongada.",
+   "explicacao": "O depósito **amiloide** tem sinal baixo a intermediário em T2. Associa-se a **síndrome do túnel do carpo** e espondiloartropatia destrutiva, sobretudo cervical.",
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "Após tratamento do hiperparatireoidismo, tumores marrons podem:",
+   "enunciado": "Paciente com tumor marrom do fêmur submetido a paratireoidectomia. Seis meses depois a lesão está densa na radiografia e capta mais na cintilografia. Isso indica:",
    "opcoes": [
-    "Regredir e se esclerosar",
-    "Malignizar",
-    "Multiplicar-se",
-    "Calcificar como condroide"
+    "Cicatrização, com mineralização da lesão",
+    "Transformação em osteossarcoma",
+    "Falha do tratamento cirúrgico",
+    "Infecção da lesão residual",
+    "Recidiva do hiperparatireoidismo"
    ],
    "correta": 0,
-   "explicacao": "Resposta ao tratamento.",
+   "explicacao": "Após corrigir o PTH, o **tumor marrom** se **mineraliza** e pode captar por atividade osteoblástica. Correlacionar com o PTH normalizado.",
    "ref": "Helms — Doenças ósseas metabólicas"
   },
   {
-   "enunciado": "Acro-osteólise no hiperparatireoidismo refere-se a:",
+   "enunciado": "Radiografia das mãos com acro-osteólise **em faixa** (transversal) na porção média da falange distal. O diagnóstico menos provável é:",
    "opcoes": [
-    "Reabsorção dos tufos distais",
-    "Fusão das falanges",
-    "Esclerose das falanges",
-    "Periostite"
+    "Esclerodermia",
+    "Síndrome de Hajdu-Cheney",
+    "Exposição a cloreto de vinila",
+    "Hiperparatireoidismo",
+    "Acro-osteólise familiar"
    ],
    "correta": 0,
-   "explicacao": "Também esclerodermia e outras.",
+   "explicacao": "O padrão **em faixa** aparece em Hajdu-Cheney, **cloreto de vinila** e no hiperparatireoidismo. Na **esclerodermia**, a reabsorção é do **tufo**, com calcinose e perda de partes moles.",
    "ref": "Helms — Doenças ósseas metabólicas"
   }
  ],

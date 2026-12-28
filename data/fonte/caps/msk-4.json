@@ -41,15 +41,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Achado incidental em RM de coluna torácica (sagitais T1, T2 e STIR, da esquerda para a direita). A lesão do corpo vertebral é mais compatível com:",
+   "enunciado": "Achado incidental em RM da coluna (sagitais T1, T2 e STIR). Qual combinação de sinais nesta imagem dispensa investigação adicional?",
    "opcoes": [
-    "Hemangioma vertebral típico, sem necessidade de seguimento",
-    "Metástase, indicar biópsia",
-    "Mieloma, indicar eletroforese de proteínas",
-    "Espondilodiscite, indicar punção"
+    "Hipersinal em T1 e em T2, com queda no STIR",
+    "Hipossinal em T1 e hipersinal em T2 e no STIR",
+    "Hipossinal em T1, em T2 e no STIR",
+    "Isossinal em T1 e hipersinal apenas no STIR",
+    "Hipersinal em T1 que se mantém no STIR"
    ],
    "correta": 0,
-   "explicacao": "Lesão com **sinal alto em T1 e T2 que cai no STIR** indica conteúdo de **gordura**: é o hemangioma vertebral típico, lesão \"não toque\". Metástases e mieloma costumam ter **sinal baixo em T1** (substituem a medula gordurosa) e alto no STIR. Hemangiomas atípicos (pouca gordura, sinal baixo em T1) podem exigir TC (pontos escleróticos) para confirmação.",
+   "explicacao": "T1 e T2 altos com **queda no STIR** indicam **gordura**: hemangioma típico. O **atípico** tem pouca gordura (T1 baixo, STIR alto) e pode simular metástase; TC com trabéculas grosseiras ajuda.",
    "img": {
     "src": "img/msk_hemangioma_vert.jpg",
     "fonte": "https://commons.wikimedia.org/wiki/File:Wirbelkoerperhaemangiom_-_MRT_sagittal_T1_T2_STIR.jpg",
@@ -59,244 +60,264 @@
    }
   },
   {
-   "enunciado": "Adolescente com lucência e irregularidade cortical na face posteromedial da metáfise distal do fêmur, sem massa de partes moles. A conduta adequada é:",
+   "enunciado": "Adolescente de 14 anos, achado incidental de irregularidade cortical posteromedial na metáfise distal do fêmur. RM: lesão de 1 cm na inserção do gastrocnêmio medial, com edema discreto e realce. Conduta:",
    "opcoes": [
-    "Não biopsiar: é irregularidade cortical de inserção (desmoide cortical)",
-    "Biópsia percutânea para afastar osteossarcoma",
-    "RM com contraste e biópsia se houver realce",
-    "Cintilografia óssea trifásica"
+    "Não biopsiar, pois a localização e o aspecto são típicos",
+    "Biopsiar, porque o realce indica neoplasia",
+    "Biopsiar, porque há edema medular",
+    "Realizar PET-CT para decidir a biópsia",
+    "Ressecar, pelo risco de osteossarcoma periosteal"
    ],
    "correta": 0,
-   "explicacao": "A irregularidade cortical na inserção do **gastrocnêmio medial/adutor magno** na metáfise posteromedial do fêmur distal é uma lesão \"não toque\" do adolescente. Biopsiar pode levar a diagnóstico histológico equivocado de tumor.",
+   "explicacao": "A **irregularidade cortical distal do fêmur** (desmoide cortical) pode ter edema e realce por tração. A **localização posteromedial** é a chave; a biópsia pode ser lida como sarcoma.",
    "ref": "Helms — lesões não toque"
   },
   {
-   "enunciado": "Massa de partes moles na coxa 5 semanas após trauma, com ossificação mais densa na periferia e centro menos denso na TC. O diagnóstico é:",
+   "enunciado": "Jovem com massa dolorosa na coxa 2 semanas após trauma. A RM mostra edema extenso e massa heterogênea sem ossificação. Qual exame, repetido em 2 a 4 semanas, é o melhor para confirmar miosite ossificante e evitar biópsia?",
    "opcoes": [
-    "Miosite ossificante",
-    "Osteossarcoma extraesquelético",
-    "Sarcoma sinovial",
-    "Lipossarcoma"
+    "TC, para demonstrar ossificação periférica",
+    "RM com contraste, para demonstrar realce central",
+    "Cintilografia, para demonstrar ausência de captação",
+    "US com elastografia, para medir a rigidez",
+    "Radiografia do fêmur contralateral"
    ],
    "correta": 0,
-   "explicacao": "O **padrão zonal**, com maturação de **fora para dentro**, é típico da miosite ossificante. Tumores ossificantes costumam ser mais densos no centro.",
+   "explicacao": "Na fase inicial, a RM pode sugerir sarcoma. A **TC** detecta cedo o anel ossificado **periférico (zonal)**, em geral a partir de 3 a 6 semanas.",
    "ref": "Helms — lesões não toque"
   },
   {
-   "enunciado": "Lucência arredondada com borda esclerótica no polo superolateral da patela de um jovem, com cartilagem íntegra na RM. Trata-se de:",
+   "enunciado": "Jovem de 17 anos com lucência de 8 mm no polo superolateral da patela. Qual achado na RM separa defeito dorsal da patela de lesão osteocondral?",
    "opcoes": [
-    "Defeito dorsal da patela",
-    "Osteocondrite dissecante",
-    "Tumor marrom",
-    "Abscesso de Brodie"
+    "Cartilagem articular íntegra, preenchendo o defeito",
+    "Fragmento ósseo destacado com líquido ao redor",
+    "Localização na faceta medial inferior",
+    "Edema medular intenso em toda a patela",
+    "Realce sinovial adjacente ao defeito"
    ],
    "correta": 0,
-   "explicacao": "O **defeito dorsal da patela** ocorre no polo superolateral, em jovens, com cartilagem sobrejacente preservada. É lesão \"não toque\".",
+   "explicacao": "O **defeito dorsal** é variante no polo **superolateral**, com cartilagem íntegra. A osteocondrite da patela costuma ficar na **metade inferior** e altera a cartilagem.",
    "ref": "Helms — lesões não toque"
   },
   {
-   "enunciado": "Lesão vertebral com trabéculas verticais grosseiras na radiografia, pontos escleróticos na TC axial e hipersinal em T1 e T2. O diagnóstico é:",
+   "enunciado": "Lesão vertebral com hipossinal em T1, hipersinal em T2/STIR, componente epidural e trabéculas verticais grosseiras na TC, em mulher com mielopatia progressiva. O diagnóstico mais provável é:",
    "opcoes": [
+    "Hemangioma vertebral agressivo",
     "Hemangioma vertebral típico",
     "Metástase blástica",
-    "Doença de Paget",
-    "Linfoma"
+    "Doença de Paget em fase mista",
+    "Espondilodiscite piogênica"
    ],
    "correta": 0,
-   "explicacao": "Trabéculas verticais (veludo cotelê), pontos na TC (polka dot) e **hipersinal em T1** pela gordura caracterizam o hemangioma típico. Metástase é hipointensa em T1.",
+   "explicacao": "O **hemangioma agressivo** tem menos gordura (T1 baixo), pode expandir a cortical e formar **componente epidural**. O padrão trabecular na **TC** (polka dot) revela o diagnóstico.",
    "ref": "Helms — lesões não toque"
   },
   {
-   "enunciado": "Foco esclerótico de 1,2 cm no ilíaco, com bordas espiculadas que se fundem às trabéculas, achado incidental na TC; atenuação média de 1.250 UH. A melhor interpretação é:",
+   "enunciado": "TC de abdome de homem de 60 anos com câncer de próstata: foco esclerótico de 1,2 cm no ilíaco, espiculado, com atenuação média de 1.250 UH. A interpretação mais adequada é:",
    "opcoes": [
-    "Ilhota óssea; não precisa de seguimento",
-    "Metástase blástica; fazer PET-CT",
-    "Osteoma osteoide; fazer RM",
-    "Osteossarcoma de baixo grau; biopsiar"
+    "Provável ilhota óssea, pela margem espiculada e pela atenuação muito alta",
+    "Provável metástase, pois toda esclerose nesse contexto é metastática",
+    "Provável metástase, pois metástases blásticas têm atenuação maior que a ilhota óssea",
+    "Provável osteoma osteoide, pela atenuação alta",
+    "Lesão indeterminada, pois a TC não fornece critérios úteis"
    ],
    "correta": 0,
-   "explicacao": "Bordas **espiculadas** e atenuação muito alta (acima de 885 UH na média) favorecem **enostose**. Em lesões não tratadas, valores abaixo do limiar favorecem metástase.",
+   "explicacao": "Atenuação média **> 885 UH** e máxima **> 1.060 UH** favorecem **enostose** em lesões não tratadas. A medida perde valor após terapia, porque metástases tratadas ficam mais densas.",
    "novidade": "Ulano et al. (AJR 2016): média < 885 UH ou máxima < 1.060 UH favorece metástase blástica não tratada.",
    "ref": "Ulano et al., AJR 2016"
   },
   {
-   "enunciado": "Na RM, lesão medular com borda serpiginosa em 'duplo halo' e gordura no centro, no fêmur distal de paciente em corticoterapia. Trata-se de:",
+   "enunciado": "Mulher com lúpus em corticoterapia. RM: lesões medulares na metáfise do fêmur e da tíbia, com borda serpiginosa e centro com sinal de gordura. Qual mudança no controle sugeriria a complicação maligna, rara, dessa lesão?",
    "opcoes": [
-    "Infarto ósseo",
-    "Encondroma",
-    "Condrossarcoma",
-    "Metástase"
+    "Perda do sinal de gordura com destruição cortical e massa",
+    "Esclerose progressiva da borda serpiginosa",
+    "Persistência da dupla linha em T2",
+    "Calcificação distrófica central",
+    "Aparecimento de novas lesões iguais no outro joelho"
    ],
    "correta": 0,
-   "explicacao": "A borda serpiginosa com o **sinal da linha dupla** e o centro gorduroso caracterizam o infarto ósseo (corticoide, anemia falciforme, doença de Gaucher, entre outros). O encondroma tem matriz em anéis e arcos e lóbulos de alto sinal em T2.",
+   "explicacao": "**Infartos ósseos** raramente originam sarcoma (sobretudo pleomórfico indiferenciado). **Perda da gordura central**, destruição cortical e massa são os sinais de alerta.",
    "ref": "Helms — lesões não toque"
   },
   {
-   "enunciado": "Por que a biópsia de uma avulsão em fase de reparo pode ser prejudicial?",
+   "enunciado": "Adolescente velocista com dor na tuberosidade isquiática há 5 semanas. Radiografia: contorno irregular e ossificação exuberante. Por que a biópsia é um erro?",
    "opcoes": [
-    "Porque a histologia do tecido em reparo pode simular sarcoma",
-    "Porque a avulsão sempre sangra muito",
-    "Porque a agulha dissemina infecção",
-    "Porque o fragmento ósseo é pequeno demais"
+    "O tecido de reparo tem mitoses e osteoide imaturo e pode ser lido como osteossarcoma",
+    "A agulha pode converter a avulsão em pseudartrose",
+    "O nervo ciático torna a via inacessível",
+    "A lesão sangra por ser hipervascular",
+    "O material costuma vir acelular e inconclusivo"
    ],
    "correta": 0,
-   "explicacao": "Osteoblastos ativos e tecido de reparo podem ser interpretados como **osteossarcoma** pelo patologista, levando a cirurgias desnecessárias. Daí o conceito de lesão \"não toque\".",
+   "explicacao": "É **avulsão da origem dos isquiotibiais** em reparo. A história e o **local de inserção** tendínea dão o diagnóstico; a histologia do calo exuberante confunde.",
    "ref": "Helms — lesões não toque"
   },
   {
-   "enunciado": "Qual é o objetivo do conceito de lesões 'não toque' do Helms?",
+   "enunciado": "Qual das situações abaixo deve ser **retirada** da categoria \"não toque\" e investigada?",
    "opcoes": [
-    "Evitar biópsias desnecessárias de lesões com aspecto característico de benignidade",
-    "Indicar biópsia de toda lesão óssea",
-    "Tratar com radioterapia",
-    "Indicar cirurgia profilática"
+    "Massa em partes moles com calcificação central densa e periferia mal definida",
+    "Lucência bem delimitada no triângulo de Ward com trabéculas residuais",
+    "Foco esclerótico espiculado de 8 mm no fêmur proximal",
+    "Lesão cortical metafisária lobulada, com halo esclerótico, em menino de 12 anos",
+    "Irregularidade cortical na inserção do adutor magno"
    ],
    "correta": 0,
-   "explicacao": "Lesões com aspecto **típico** benigno não devem ser biopsiadas: a histologia pode ser **enganosa** (ex.: miosite ossificante e avulsões parecem sarcoma).",
+   "explicacao": "**Mineralização central** com periferia imatura é o **inverso** do padrão zonal da miosite e sugere osteossarcoma extraesquelético ou parosteal. As demais são pseudocisto do calcâneo, enostose, FNO e irregularidade cortical.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Ilha óssea (enostose) típica:",
+   "enunciado": "Qual achado histológico e de imagem define a ilhota óssea?",
    "opcoes": [
-    "Foco esclerótico denso com bordas em escova (espículas) que se mesclam às trabéculas",
-    "Lesão lítica com borda esclerótica",
-    "Lesão com periostite",
-    "Lesão expansiva"
+    "Osso compacto maduro intramedular, com espículas que se fundem às trabéculas",
+    "Osteoide imaturo com nidus vascular e halo esclerótico",
+    "Osso trançado em matriz fibrosa, com vidro fosco",
+    "Cartilagem hialina lobulada, com anéis e arcos",
+    "Osso cortical na superfície do crânio, com base larga"
    ],
    "correta": 0,
-   "explicacao": "**Enostose**: osso compacto intramedular com margens **espiculadas** ('em escova'); lesão 'não toque'.",
+   "explicacao": "A **enostose** é **osso compacto** dentro da esponjosa, com sinal baixo em todas as sequências. As outras descrições são osteoma osteoide, displasia fibrosa, encondroma e osteoma.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Ilha óssea grande, maior que 2 cm, ou com crescimento rápido:",
+   "enunciado": "Ilhota óssea de 1 cm cresce em exame de controle. Pela recomendação clássica, a biópsia deve ser considerada quando o diâmetro aumenta mais de:",
    "opcoes": [
-    "Pode ser acompanhada; captação discreta na cintilografia não exclui benignidade",
-    "Deve sempre ser ressecada",
-    "É sempre metástase",
-    "Exige radioterapia"
+    "25% em 6 meses",
+    "5% em 12 meses",
+    "10% em 24 meses",
+    "100% em 5 anos",
+    "Qualquer valor mensurável"
    ],
    "correta": 0,
-   "explicacao": "Enostoses podem ser grandes e captar levemente; crescimento lento é aceito. Diferencial com metástase blástica pela morfologia.",
+   "explicacao": "Enostoses podem crescer lentamente e captar na cintilografia. Aumento **> 25% em 6 meses** (ou > 50% em 1 ano) é o critério clássico para considerar biópsia.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Defeito cortical fibroso na face posteromedial da metáfise femoral distal, em adolescente, com irregularidade cortical (avulsão do gastrocnêmio medial/adutor magno):",
+   "enunciado": "A irregularidade cortical distal do fêmur (\"desmoide cortical\") relaciona-se à tração de qual estrutura?",
    "opcoes": [
-    "É lesão 'não toque' (irregularidade cortical do desmoide periosteal)",
-    "Indica osteossarcoma",
-    "Exige biópsia",
-    "Indica osteomielite"
+    "Cabeça medial do gastrocnêmio ou aponeurose do adutor magno",
+    "Cabeça lateral do gastrocnêmio ou tendão poplíteo",
+    "Vasto medial oblíquo ou ligamento patelofemoral medial",
+    "Cabeça curta do bíceps femoral ou trato iliotibial",
+    "Tendão do semimembranoso ou ligamento oblíquo posterior"
    ],
    "correta": 0,
-   "explicacao": "**Desmoide cortical / irregularidade cortical** na inserção do gastrocnêmio medial: não biopsiar, pode imitar sarcoma.",
+   "explicacao": "A lesão fica na crista **posteromedial** da metáfise femoral distal, inserção do **gastrocnêmio medial** e da aponeurose do **adutor magno**.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Miosite ossificante madura tem padrão de ossificação:",
+   "enunciado": "Massa ossificada junto à cortical do fêmur, 8 semanas após trauma. Qual combinação confirma miosite ossificante?",
    "opcoes": [
-    "Zonal: periferia mais madura que o centro",
-    "Central densa com periferia imatura",
-    "Amorfa sem padrão",
-    "Em raios de sol"
+    "Periferia madura, centro lucente e plano de clivagem com a cortical",
+    "Periferia imatura, centro denso e base larga aderida à cortical",
+    "Matriz em anéis e arcos e continuidade com a medular",
+    "Osteoide em nuvem e triângulo de Codman",
+    "Calcificações puntiformes e realce sólido central"
    ],
    "correta": 0,
-   "explicacao": "Ossificação **periférica** (zonal) é típica da miosite ossificante; o osteossarcoma tende a ser mais denso no **centro**.",
+   "explicacao": "O padrão **zonal** (casca madura, centro imaturo) e a **fenda** entre a massa e o osso favorecem miosite ossificante sobre osteossarcoma de superfície.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Pseudocisto do úmero (área radiolucente no tubérculo maior):",
+   "enunciado": "Radiografia do ombro mostra área lucente no tubérculo maior, sem margem definida nem destruição. RM: medula com sinal de gordura normal. O diagnóstico é:",
    "opcoes": [
-    "É variante normal pelo osso esponjoso menos denso",
-    "É condroblastoma",
-    "É metástase",
-    "É osteomielite"
+    "Pseudocisto do úmero",
+    "Condroblastoma",
+    "Metástase lítica",
+    "Cisto por impacto interno",
+    "Osteomielite subaguda"
    ],
    "correta": 0,
-   "explicacao": "Área relativamente lucente no **tubérculo maior**, normal; não confundir com lesão lítica.",
+   "explicacao": "O **pseudocisto do úmero** é rarefação normal da esponjosa no **tubérculo maior**, acentuada por hiperemia ou desuso. Medula normal na RM encerra a investigação.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Hemangioma vertebral típico na TC mostra:",
+   "enunciado": "No diagnóstico de hemangioma vertebral pela TC, o sinal do \"polka dot\" no axial corresponde a:",
    "opcoes": [
-    "Pontos densos no corte axial (sinal das bolinhas/'polka dot') e trabéculas verticais",
-    "Destruição cortical com massa",
-    "Esclerose difusa marfim",
-    "Colapso vertebral"
+    "Trabéculas verticais espessadas vistas em corte transversal",
+    "Calcificações condroides puntiformes",
+    "Focos de gás intraósseo",
+    "Fragmentos corticais no canal",
+    "Flebólitos no plexo basivertebral"
    ],
    "correta": 0,
-   "explicacao": "Trabéculas verticais grosseiras ('veludo cotelê') e **'polka dot'** no axial; T1 e T2 hiperintensos na RM (gordura).",
+   "explicacao": "As trabéculas verticais remanescentes, **espessadas**, aparecem como pontos densos no axial e como **veludo cotelê** no sagital e na radiografia, com estroma gorduroso entre elas.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Lesão óssea com captação intensa na cintilografia não é, por si só, critério de malignidade porque:",
+   "enunciado": "Mulher de 40 anos, lesão em vidro fosco na costela com captação intensa na cintilografia e no FDG-PET, sem destruição cortical. A melhor conclusão é:",
    "opcoes": [
-    "Várias lesões benignas captam (fraturas, osteoma osteoide, displasia fibrosa)",
-    "A cintilografia só capta malignidade",
-    "Captação significa sempre infecção",
-    "A cintilografia não capta lesões benignas"
+    "Displasia fibrosa pode captar intensamente; a TC define o diagnóstico",
+    "Captação no FDG-PET confirma malignidade",
+    "Captação na cintilografia afasta displasia fibrosa",
+    "Metástase é a única lesão costal que capta nos dois exames",
+    "A captação indica fratura patológica obrigatória"
    ],
    "correta": 0,
-   "explicacao": "Captação reflete **atividade osteoblástica**, comum em lesões benignas e em reparo.",
+   "explicacao": "**Displasia fibrosa**, FNO, TCG e outras lesões benignas captam nos dois métodos. A morfologia na **TC** (vidro fosco, cortical íntegra) prevalece sobre o SUV.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Na tuberosidade do calcâneo, área triangular radiolucente entre as trabéculas de tração e compressão corresponde a:",
+   "enunciado": "Lucência triangular no calcâneo entre os feixes trabeculares. Qual achado na TC ou na RM transforma o diagnóstico de pseudocisto em lipoma intraósseo?",
    "opcoes": [
-    "Pseudocisto do calcâneo (variante normal)",
-    "Lipoma intraósseo sempre",
-    "Cisto ósseo simples sempre",
-    "Metástase"
+    "Margem definida com ausência de trabéculas e calcificação central",
+    "Trabéculas esparsas atravessando a lucência",
+    "Limite anterior impreciso",
+    "Sinal de gordura com trabéculas residuais",
+    "Bilateralidade e simetria"
    ],
    "correta": 0,
-   "explicacao": "O **pseudocisto do calcâneo** é normal; lipoma e cisto simples ocorrem no mesmo local, mas o pseudocisto não tem borda nem conteúdo.",
+   "explicacao": "O **pseudocisto** é apenas área com **trabéculas rarefeitas**, sem margem verdadeira e frequentemente bilateral. O **lipoma** substitui as trabéculas e pode ter **calcificação central**.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Fragmentação irregular da apófise de crescimento em adolescente atleta, assintomática, deve ser interpretada como:",
+   "enunciado": "Adolescente ginasta com dor crônica no ísquio. Qual associação entre avulsão apofisária e músculo está correta?",
    "opcoes": [
-    "Variante de ossificação/avulsão crônica, sem biópsia",
-    "Osteossarcoma",
-    "Osteomielite",
-    "Sarcoma de Ewing"
+    "Espinha ilíaca anteroinferior: reto femoral",
+    "Espinha ilíaca anterossuperior: reto femoral",
+    "Tuberosidade isquiática: adutor longo",
+    "Trocânter menor: glúteo médio",
+    "Crista ilíaca: iliopsoas"
    ],
    "correta": 0,
-   "explicacao": "Apófises fragmentadas e avulsões em reparo podem parecer agressivas; correlacionar com o local de inserção tendínea.",
+   "explicacao": "**EIAI: reto femoral**. EIAS: sartório e tensor da fáscia lata. Ísquio: isquiotibiais. Trocânter menor: iliopsoas. Crista ilíaca: musculatura abdominal.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Infarto ósseo medular típico na radiografia aparece como:",
+   "enunciado": "Avulsão isolada do **trocânter menor** em paciente de 60 anos, sem trauma relevante, deve ser interpretada como:",
    "opcoes": [
-    "Calcificação serpiginosa periférica na metáfise/diáfise",
-    "Lesão lítica expansiva",
-    "Periostite lamelar",
-    "Lesão subcondral em crescente"
+    "Fratura patológica até prova em contrário, com busca de metástase",
+    "Avulsão típica do iliopsoas, sem necessidade de investigação",
+    "Fratura por fragilidade, investigada só com densitometria",
+    "Variante de ossificação do trocânter",
+    "Entesopatia por espondiloartrite"
    ],
    "correta": 0,
-   "explicacao": "**Infarto medular**: calcificação **serpiginosa** com borda bem definida; na RM, duplo halo.",
+   "explicacao": "No adolescente é avulsão atlética. No **adulto**, avulsão isolada do trocânter menor sem trauma sugere **metástase** e exige investigação.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Qual destas é lesão 'não toque' quando típica?",
+   "enunciado": "Qual das lesões abaixo, de aspecto típico, **exige** tratamento ou acompanhamento, e não apenas o laudo \"não toque\"?",
    "opcoes": [
-    "Fibroma não ossificante",
-    "Lesão permeativa em idoso",
-    "Massa de partes moles com destruição cortical",
-    "Lesão lítica com periostite em raios de sol"
+    "Cisto ósseo simples volumoso no colo do fêmur",
+    "Fibroma não ossificante de 1 cm na tíbia",
+    "Enostose de 7 mm no acetábulo",
+    "Defeito dorsal da patela assintomático",
+    "Pseudocisto do calcâneo"
    ],
    "correta": 0,
-   "explicacao": "O **FNO** típico é 'não toque'; lesões agressivas exigem investigação.",
+   "explicacao": "O cisto simples dispensa biópsia, mas no **colo femoral** tem risco alto de fratura e pode precisar de tratamento. As demais não requerem conduta.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "A radiografia seriada mostra lesão cortical metafisária que se mineraliza progressivamente entre 19 e 24 anos. Diagnóstico e conduta:",
+   "enunciado": "Compare as radiografias do mesmo paciente aos 19 e aos 24 anos. O que a evolução demonstra?",
    "opcoes": [
-    "Defeito cortical fibroso em regressão; não biopsiar",
-    "Osteossarcoma; biópsia",
-    "Metástase; cintilografia",
-    "Osteomielite; drenagem"
+    "Preenchimento ósseo progressivo de defeito cortical fibroso",
+    "Transformação esclerótica de osteossarcoma",
+    "Crescimento de osteoma osteoide",
+    "Sequestro em osteomielite crônica",
+    "Resposta de metástase ao tratamento"
    ],
    "correta": 0,
-   "explicacao": "Lesão 'não toque'.",
+   "explicacao": "A lesão cortical metafisária da tíbia **mineraliza e regride** com a maturidade, história natural do **defeito cortical fibroso/FNO**. Nessa fase pode captar na cintilografia.",
    "ref": "Helms — Lesões 'não toque'",
    "img": {
     "src": "img/msk_defeito_cortical_fibroso_evolucao.jpg",
@@ -307,15 +328,16 @@
    }
   },
   {
-   "enunciado": "A RM mostra bordas serpiginosas nas metáfises do joelho com centro de sinal de gordura, em paciente que usou corticoide. Diagnóstico:",
+   "enunciado": "Paciente em corticoterapia. Observe a RM (STIR e T1) e a TC dos joelhos. Qual característica diferencia essas lesões de encondromas?",
    "opcoes": [
-    "Infartos ósseos",
-    "Encondromas",
-    "Metástases",
-    "Osteomielite"
+    "Borda serpiginosa com centro de gordura medular",
+    "Lóbulos com hipersinal homogêneo em T2",
+    "Matriz em anéis e arcos central",
+    "Escavação endosteal multifocal",
+    "Septos com realce em arcos"
    ],
    "correta": 0,
-   "explicacao": "Lesão 'não toque'.",
+   "explicacao": "**Infartos medulares**: contorno **serpiginoso** e centro com **sinal de gordura**. O encondroma é lobulado, hiperintenso em T2, com calcificação **central** em anéis e arcos.",
    "ref": "Helms — Lesões 'não toque'",
    "img": {
     "src": "img/msk_infartos_osseos.jpg",
@@ -326,75 +348,81 @@
    }
   },
   {
-   "enunciado": "O defeito cortical fibroso e o fibroma não ossificante, com a maturidade esquelética:",
+   "enunciado": "Sobre a relação entre defeito cortical fibroso e fibroma não ossificante, é correto afirmar:",
    "opcoes": [
-    "Tendem a regredir e preencher-se de osso",
-    "Tendem a malignizar",
-    "Crescem indefinidamente",
-    "Viram encondromas"
+    "Têm a mesma histologia e diferem pelo tamanho e pela extensão à medular",
+    "Têm histologias diferentes e a mesma aparência na radiografia",
+    "O primeiro é maligno em 5% dos casos, e o segundo nunca",
+    "O primeiro ocorre na epífise, e o segundo na diáfise",
+    "O primeiro surge em adultos, e o segundo em crianças"
    ],
    "correta": 0,
-   "explicacao": "Evolução natural.",
+   "explicacao": "São a mesma lesão: **defeito cortical** quando pequeno e restrito à cortical; **FNO** quando maior e com extensão medular. Regridem na idade adulta.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Captação na cintilografia por um fibroma não ossificante em cicatrização indica:",
+   "enunciado": "Paciente jovem com múltiplos fibromas não ossificantes e manchas café com leite. Além de neurofibromatose tipo 1, qual síndrome deve ser lembrada?",
    "opcoes": [
-    "Atividade osteoblástica de reparo, não agressividade",
-    "Malignidade",
-    "Infecção",
-    "Fratura obrigatória"
+    "Jaffe-Campanacci",
+    "Mazabraud",
+    "Maffucci",
+    "Gardner",
+    "Li-Fraumeni"
    ],
    "correta": 0,
-   "explicacao": "Não biopsiar.",
+   "explicacao": "**Jaffe-Campanacci**: múltiplos FNO com manchas café com leite, hoje reconhecida em sobreposição com a **NF1**. Mazabraud: displasia fibrosa e mixomas; Maffucci: encondromas e hemangiomas.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Sinal da dupla linha em T2 é típico de:",
+   "enunciado": "O sinal da dupla linha em T2 no infarto ósseo e na osteonecrose resulta de:",
    "opcoes": [
-    "Osteonecrose/infarto ósseo",
-    "Encondroma",
-    "Metástase",
-    "Cisto ósseo simples"
+    "Tecido de granulação hiperintenso ao lado de osso esclerótico hipointenso",
+    "Líquido articular ao lado de cartilagem desnudada",
+    "Gordura ao lado de água, sem artefato",
+    "Hemossiderina ao lado de metemoglobina",
+    "Periósteo elevado ao lado da cortical"
    ],
    "correta": 0,
-   "explicacao": "Borda serpiginosa.",
+   "explicacao": "Na interface reativa, a linha **interna brilhante** é **granulação** e a **externa escura** é **esclerose**. Parte do efeito pode ser desvio químico, mas o sinal mantém alto valor diagnóstico.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Causa clássica de infartos ósseos:",
+   "enunciado": "Criança com esplenomegalia, fêmures distais alargados em \"frasco de Erlenmeyer\" e infartos medulares. A doença de base mais provável é:",
    "opcoes": [
-    "Corticoterapia",
-    "Hipotireoidismo",
-    "Gota",
-    "Artrite reumatoide"
+    "Doença de Gaucher",
+    "Anemia ferropriva",
+    "Hipotireoidismo congênito",
+    "Escorbuto",
+    "Osteogênese imperfeita"
    ],
    "correta": 0,
-   "explicacao": "Também falciforme, Gaucher.",
+   "explicacao": "**Gaucher**: infiltração medular, falha de modelagem (**Erlenmeyer**), osteonecrose e infartos. Outras causas de infarto: corticoide, falciforme, álcool, disbarismo.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Diferença radiográfica entre infarto ósseo e encondroma:",
+   "enunciado": "Radiografia do joelho com calcificação intramedular metafisária. Qual descrição corresponde a **infarto**, e não a encondroma?",
    "opcoes": [
-    "Infarto: calcificação serpiginosa periférica; encondroma: matriz em anéis e arcos",
-    "Infarto: matriz em anéis; encondroma: borda serpiginosa",
-    "Ambos idênticos",
-    "Infarto sempre lítico puro"
+    "Calcificação periférica, serpiginosa, como fumaça em espiral",
+    "Calcificação central, puntiforme, em anéis e arcos",
+    "Calcificação amorfa com escavação endosteal",
+    "Calcificação em nuvem com destruição cortical",
+    "Calcificação linear dentro do espaço articular"
    ],
    "correta": 0,
-   "explicacao": "Forma da calcificação.",
+   "explicacao": "No **infarto**, a mineralização desenha a **borda** da lesão. No **encondroma**, ocupa o **centro**, em anéis e arcos, e pode haver escavação endosteal.",
    "ref": "Helms — Lesões 'não toque'"
   },
   {
-   "enunciado": "Fibroma não ossificante grande pode complicar com:",
+   "enunciado": "Menino de 13 anos com fibroma não ossificante sofre fratura sem desvio através da lesão. Qual a melhor conduta de imagem?",
    "opcoes": [
-    "Fratura patológica",
-    "Transformação em osteossarcoma comum",
-    "Metástases",
-    "Artrite séptica"
+    "Reconhecer a lesão na radiografia e acompanhar a consolidação",
+    "Biopsiar antes de imobilizar, para afastar sarcoma",
+    "Realizar PET-CT pelo risco de malignidade",
+    "Realizar cintilografia para buscar metástases",
+    "Realizar arteriografia para avaliar vascularização"
    ],
    "correta": 0,
-   "explicacao": "Aspecto continua benigno.",
+   "explicacao": "Fratura não muda a natureza benigna. Com aspecto **típico** na radiografia (ou TC em caso de dúvida), trata-se a fratura; a biópsia do calo pode confundir.",
    "ref": "Helms — Lesões 'não toque'"
   }
  ],

@@ -41,15 +41,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Paciente de 70 anos com dor óssea, anemia e insuficiência renal. A radiografia do antebraço é mostrada. O diagnóstico mais provável é:",
+   "enunciado": "Paciente de 70 anos com dor óssea, anemia e creatinina elevada. Observe a radiografia do antebraço. Qual exame de imagem é recomendado para avaliar a extensão da doença mais provável?",
    "opcoes": [
-    "Mieloma múltiplo",
-    "Hiperparatireoidismo",
-    "Osteoporose senil",
-    "Metástases blásticas de próstata"
+    "TC de corpo inteiro de baixa dose",
+    "Cintilografia óssea com MDP",
+    "Série radiográfica apenas do crânio",
+    "Cintilografia com MIBG",
+    "Ultrassonografia do esqueleto apendicular"
    ],
    "correta": 0,
-   "explicacao": "Múltiplas lesões líticas em **saca-bocado**, sem halo esclerótico, em idoso com anemia e insuficiência renal (eventos CRAB): **mieloma múltiplo**.",
+   "explicacao": "Múltiplas lesões em **saca-bocado** sem halo esclerótico em idoso com anemia e insuficiência renal: **mieloma múltiplo**. A TC de corpo inteiro de baixa dose (ou PET-CT/RM) substituiu a série esquelética; a cintilografia subestima lesões líticas puras.",
    "ref": "Helms — tumores malignos",
    "img": {
     "src": "img/msk_mieloma.jpg",
@@ -60,15 +61,16 @@
    }
   },
   {
-   "enunciado": "Adolescente de 13 anos com dor na perna há 2 meses. Radiografia em perfil mostrada. A principal hipótese é:",
+   "enunciado": "Adolescente de 13 anos com dor progressiva na perna. Observe a radiografia. Qual sequência de investigação é a mais adequada antes do tratamento?",
    "opcoes": [
-    "Osteossarcoma",
-    "Osteocondroma",
-    "Miosite ossificante",
-    "Ilhota óssea gigante"
+    "RM do osso inteiro e TC de tórax, seguidas de biópsia no centro que fará a cirurgia",
+    "Biópsia imediata no serviço de origem, seguida de RM e TC de tórax",
+    "TC da perna e US de abdome, seguidos de ressecção marginal",
+    "Cintilografia óssea e, se captante, amputação sem biópsia",
+    "Acompanhamento radiográfico em 3 meses, por provável miosite ossificante"
    ],
    "correta": 0,
-   "explicacao": "Lesão **metadiafisária** da tíbia proximal com **osteoide tumoral** denso e massa de partes moles ossificada em adolescente: osteossarcoma. O osteocondroma tem continuidade corticomedular e a miosite ossifica da periferia para o centro.",
+   "explicacao": "Lesão formadora de **osteoide** com massa ossificada: **osteossarcoma**. A **RM do osso inteiro** define extensão e skip metastases e deve vir **antes da biópsia**, cujo trajeto será ressecado; a TC de tórax pesquisa metástases.",
    "ref": "Helms — tumores malignos",
    "img": {
     "src": "img/msk_osteossarcoma.jpg",
@@ -79,232 +81,251 @@
    }
   },
   {
-   "enunciado": "Adolescente de 14 anos com dor e aumento de volume no joelho. Radiografia: lesão mista na metáfise distal do fêmur, com osteoide em nuvem, reação periosteal em raios de sol e triângulo de Codman. O diagnóstico mais provável é:",
+   "enunciado": "No estadiamento de osteossarcoma do fêmur distal, qual achado na RM muda o estágio por representar doença óssea descontínua no mesmo osso?",
    "opcoes": [
-    "Osteossarcoma convencional",
-    "Sarcoma de Ewing",
-    "Condrossarcoma",
-    "Tumor de células gigantes"
+    "Lesão salteada (skip metastasis) na medula proximal",
+    "Edema peritumoral na medula adjacente",
+    "Derrame articular reacional do joelho",
+    "Reação periosteal em triângulo de Codman",
+    "Extensão do tumor à epífise através da fise"
    ],
    "correta": 0,
-   "explicacao": "Metáfise do fêmur distal na segunda década, **osteoide tumoral** e reação periosteal agressiva (raios de sol, Codman): osteossarcoma convencional. O Ewing é mais diafisário, permeativo e com grande massa de partes moles.",
+   "explicacao": "A **skip metastasis** é foco tumoral separado por medula normal, no mesmo osso ou através da articulação. Exige T1 (ou STIR) do **osso inteiro** e tem prognóstico semelhante ao da metástase.",
    "ref": "Helms — tumores malignos"
   },
   {
-   "enunciado": "Massa ossificada na face posterior do fêmur distal de adulto jovem, aderida à cortical, mais densa no centro que na periferia. Qual o principal diagnóstico?",
+   "enunciado": "Mulher de 32 anos com massa ossificada na face posterior do fêmur distal. Qual achado separa osteossarcoma parosteal de miosite ossificante justacortical?",
    "opcoes": [
-    "Osteossarcoma parosteal",
-    "Miosite ossificante",
-    "Osteocondroma",
-    "Osteossarcoma telangiectásico"
+    "Ossificação mais densa na base e no centro, com linha lucente incompleta junto à cortical",
+    "Ossificação mais densa na periferia, com linha lucente completa junto à cortical",
+    "Continuidade da medular do osso com a medular da massa",
+    "Regressão espontânea do volume em 8 semanas",
+    "Edema muscular difuso com realce periférico"
    ],
    "correta": 0,
-   "explicacao": "O **osteossarcoma parosteal** é mais ossificado no centro e na base. A **miosite ossificante** amadurece de fora para dentro: borda periférica ossificada e centro menos denso, geralmente separada do osso.",
+   "explicacao": "O **parosteal** amadurece do centro/base para a periferia e adere à cortical, com fenda lucente incompleta. A **miosite** tem padrão **zonal** inverso. Continuidade cortical e medular caracteriza osteocondroma.",
    "ref": "Helms — tumores malignos"
   },
   {
-   "enunciado": "Criança de 10 anos com febre baixa e dor na coxa. Radiografia: lesão permeativa na diáfise do fêmur, reação periosteal lamelada em casca de cebola e grande massa de partes moles. O diagnóstico mais provável é:",
+   "enunciado": "Menino de 10 anos com febre, dor na coxa e VHS elevada. Lesão permeativa diafisária com periostite lamelada. Qual achado mais favorece sarcoma de Ewing em relação a osteomielite?",
    "opcoes": [
-    "Sarcoma de Ewing",
-    "Osteossarcoma parosteal",
-    "Encondroma",
-    "Displasia fibrosa"
+    "Grande massa de partes moles sólida, com cortical relativamente preservada",
+    "Abscesso subperiosteal com realce periférico",
+    "Sequestro ósseo com cloaca",
+    "Trajeto fistuloso até a pele",
+    "Penumbra com hipersinal em T1"
    ],
    "correta": 0,
-   "explicacao": "Lesão **permeativa diafisária** com **casca de cebola** e **massa de partes moles** desproporcional na criança: sarcoma de Ewing. Clínica de febre e VHS alta pode simular osteomielite.",
+   "explicacao": "O **Ewing** passa pelos canais haversianos e forma **massa extraóssea volumosa** com pouca destruição cortical. Clínica e VHS se confundem com infecção; abscesso, sequestro e fístula indicam osteomielite.",
    "ref": "Helms — tumores malignos"
   },
   {
-   "enunciado": "Na suspeita de mieloma múltiplo, por que a cintilografia óssea é pouco útil?",
+   "enunciado": "Sobre a imagem no mieloma múltiplo, assinale a alternativa correta.",
    "opcoes": [
-    "Porque as lesões têm pouca atividade osteoblástica e podem não captar",
-    "Porque o radiofármaco é nefrotóxico no mieloma",
-    "Porque todas as lesões do mieloma são escleróticas",
-    "Porque só detecta lesões do crânio"
+    "A cintilografia óssea pode ser normal, por predomínio de atividade osteoclástica",
+    "A cintilografia óssea é o exame de escolha para o estadiamento inicial",
+    "A TC de baixa dose tem sensibilidade menor que a série radiográfica",
+    "A RM só é útil se houver fratura vertebral",
+    "A doença poupa os pedículos e a medula vertebral até a fase final"
    ],
    "correta": 0,
-   "explicacao": "As lesões líticas do mieloma têm pouca reação osteoblástica, e a cintilografia pode ser **normal ou subestimar** a doença. O IMWG recomenda a **TC de corpo inteiro de baixa dose** como exame inicial.",
+   "explicacao": "As lesões têm pouca reação **osteoblástica**, por isso a cintilografia subestima. TC de baixa dose, RM e PET-CT são mais sensíveis que as radiografias. Mais de uma lesão focal ≥ 5 mm na **RM** é evento definidor de mieloma.",
    "novidade": "IMWG 2019: TC de corpo inteiro de baixa dose substitui a radiografia do esqueleto; mais de uma lesão focal ≥ 5 mm na RM define mieloma ativo (IMWG 2014).",
    "ref": "Hillengass et al., Lancet Oncol 2019"
   },
   {
-   "enunciado": "Lesão lítica expansiva, em 'bolha', numa costela de homem de 60 anos. Quais primários são os mais associados a metástases desse tipo?",
+   "enunciado": "Homem de 60 anos com lesão lítica expansiva única em costela, hipervascular na TC. Antes de biópsia ou cirurgia, qual implicação prática é mais relevante?",
    "opcoes": [
-    "Rim e tireoide",
-    "Próstata e mama",
-    "Estômago e pâncreas",
-    "Bexiga e colo uterino"
+    "Risco de sangramento, pois rim e tireoide são os primários mais prováveis",
+    "Risco de carcinoide, pois o primário mais provável é brônquico",
+    "Risco de infecção, pois a lesão costuma ser um abscesso",
+    "Risco de crise hipertensiva, pois o primário é adrenal",
+    "Risco nulo, pois a lesão expansiva única é benigna"
    ],
    "correta": 0,
-   "explicacao": "Metástases **líticas expansivas** são típicas de **carcinoma de células renais** e **tireoide**. Próstata e mama dão tipicamente lesões blásticas (a mama também mista).",
+   "explicacao": "Metástases **líticas insuflativas** são típicas de **carcinoma de células renais e tireoide**, muito vascularizadas. Considerar **embolização pré-operatória**; o plasmocitoma também entra no diferencial.",
    "ref": "Helms — tumores malignos"
   },
   {
-   "enunciado": "Metástase óssea distal ao cotovelo ou ao joelho (acral) tem como primário mais comum:",
+   "enunciado": "Fumante de 64 anos com dor e aumento de volume na falange distal do polegar. Radiografia com destruição lítica e articulação preservada. O diagnóstico a investigar primeiro é:",
    "opcoes": [
-    "Pulmão",
-    "Próstata",
+    "Metástase acral de carcinoma de pulmão",
+    "Metástase acral de carcinoma de próstata",
+    "Osteomielite tuberculosa da falange",
+    "Encondroma com fratura",
+    "Gota tofácea intraóssea"
+   ],
+   "correta": 0,
+   "explicacao": "Metástases distais ao cotovelo e ao joelho são raras; quando ocorrem na mão, o **pulmão** é o primário mais frequente. A **preservação da articulação** ajuda a afastar infecção.",
+   "ref": "Helms — tumores malignos"
+  },
+  {
+   "enunciado": "Homem de 55 anos com massa sacral. Qual conjunto favorece cordoma em relação a tumor de células gigantes do sacro?",
+   "opcoes": [
+    "Linha média, segmentos sacrais baixos e hipersinal acentuado em T2",
+    "Excêntrica, segmentos altos e hipossinal em T2 por hemossiderina",
+    "Excêntrica junto à sacroilíaca, com matriz condroide",
+    "Forames alargados, com origem em raiz nervosa",
+    "Linha média, com gordura e calcificação dentária"
+   ],
+   "correta": 0,
+   "explicacao": "O **cordoma** é mediano, em S3-S5, muito hiperintenso em T2, com septos. O **TCG** sacral costuma ser alto, excêntrico, em adulto jovem e com áreas de baixo sinal em T2.",
+   "ref": "Helms — tumores malignos"
+  },
+  {
+   "enunciado": "Paciente de 38 anos com osteocondroma do ilíaco, sem dor. RM com capa cartilaginosa de 8 mm. A conduta mais coerente é:",
+   "opcoes": [
+    "Considerar capa abaixo do limiar de suspeita e correlacionar com a clínica e exames prévios",
+    "Considerar capa diagnóstica de condrossarcoma e indicar ressecção ampla",
+    "Considerar capa irrelevante, pois a espessura não tem relação com malignidade",
+    "Indicar PET-CT, porque a RM não mede cartilagem",
+    "Indicar biópsia do pedículo, onde começa a malignização"
+   ],
+   "correta": 0,
+   "explicacao": "No adulto, a preocupação aumenta com capa **> 1,5 a 2 cm**, dor ou crescimento após a maturidade. No adolescente, capas mais espessas podem ser normais.",
+   "ref": "Helms — tumores malignos"
+  },
+  {
+   "enunciado": "O triângulo de Codman, isoladamente:",
+   "opcoes": [
+    "Indica elevação rápida do periósteo e ocorre em tumor agressivo, infecção e hematoma subperiosteal",
+    "É patognomônico de osteossarcoma",
+    "Indica processo de crescimento lento, como osteoma osteoide",
+    "Corresponde a osteoide tumoral mineralizado",
+    "Só ocorre em lesões da diáfise"
+   ],
+   "correta": 0,
+   "explicacao": "O **triângulo de Codman** é osso reativo na margem do periósteo elevado. Mostra **agressividade**, mas não é específico: aparece em osteossarcoma, Ewing, osteomielite e hematoma.",
+   "ref": "Helms — Tumores malignos"
+  },
+  {
+   "enunciado": "Adolescente com lesão permeativa no ilíaco e grande massa de partes moles sem mineralização. A pesquisa molecular mais útil para o diagnóstico mais provável é:",
+   "opcoes": [
+    "Rearranjo de EWSR1",
+    "Mutação de H3F3A",
+    "Mutação de IDH1/IDH2",
+    "Rearranjo de USP6",
+    "Mutação de GNAS"
+   ],
+   "correta": 0,
+   "explicacao": "O **Ewing** acomete ossos longos e **ossos chatos** (pelve). A fusão mais comum é **EWSR1-FLI1**, t(11;22). A ausência de matriz mineralizada na massa ajuda a afastar osteossarcoma.",
+   "ref": "Helms — Tumores malignos"
+  },
+  {
+   "enunciado": "Sobre os osteossarcomas de superfície, qual associação está correta?",
+   "opcoes": [
+    "Parosteal: baixo grau, face posterior do fêmur distal, adultos jovens",
+    "Periosteal: baixo grau, matriz óssea densa, face posterior do fêmur",
+    "Parosteal: alto grau, diáfise da tíbia, crianças",
+    "Alto grau de superfície: predomínio de matriz condroide e bom prognóstico",
+    "Periosteal: lesão intramedular com níveis líquido-líquido"
+   ],
+   "correta": 0,
+   "explicacao": "O **parosteal** é de **baixo grau** e tem o melhor prognóstico. O **periosteal** é de grau intermediário, com matriz **condroide** na diáfise de fêmur ou tíbia. Níveis líquidos sugerem o telangiectásico.",
+   "ref": "Helms — Tumores malignos"
+  },
+  {
+   "enunciado": "Homem de 58 anos com lesão lítica única em corpo vertebral, biópsia com plasmócitos clonais e medula sem infiltração. Qual exame é mais importante para confirmar que se trata de plasmocitoma solitário?",
+   "opcoes": [
+    "RM ou PET-CT de corpo inteiro, para excluir outras lesões",
+    "Cintilografia óssea, para confirmar lesão única",
+    "TC de tórax, para pesquisar o primário pulmonar",
+    "Radiografia de crânio, para excluir saca-bocados",
+    "Densitometria, para excluir osteoporose associada"
+   ],
+   "correta": 0,
+   "explicacao": "O **plasmocitoma solitário** exige ausência de outras lesões em exame sensível (**RM/PET-CT**). Uma parte desses pacientes evolui para mieloma.",
+   "ref": "Helms — Tumores malignos"
+  },
+  {
+   "enunciado": "Mulher de 62 anos com dor no quadril, lesão lítica com calcificações em anéis e arcos no fêmur proximal, escavação endosteal profunda e espessamento cortical. Em relação à biópsia dessa lesão:",
+   "opcoes": [
+    "Pode subestimar o grau; o alvo deve ser a área mais agressiva na imagem",
+    "É dispensável, pois a radiografia define o grau",
+    "Deve visar a área com maior calcificação",
+    "É contraindicada pelo risco de sangramento maciço",
+    "Deve ser feita por via intra-articular para poupar músculos"
+   ],
+   "correta": 0,
+   "explicacao": "O **condrossarcoma** é heterogêneo. A amostra deve incluir áreas não mineralizadas, com realce ou massa de partes moles, para não perder **desdiferenciação**.",
+   "ref": "Helms — Tumores malignos"
+  },
+  {
+   "enunciado": "Homem de 72 anos com PSA de 45 ng/mL e múltiplos focos escleróticos na bacia. Após início do tratamento, a cintilografia em 3 meses mostra maior captação das lesões, com queda do PSA. A interpretação mais provável é:",
+   "opcoes": [
+    "Fenômeno flare, por reparo osteoblástico",
+    "Progressão óssea, com troca imediata da terapia",
+    "Transformação em osteossarcoma",
+    "Doença de Paget sobreposta",
+    "Mielofibrose secundária"
+   ],
+   "correta": 0,
+   "explicacao": "O **flare** ocorre nos primeiros meses de terapia eficaz: aumento de captação ou de esclerose por **cicatrização**. Correlacionar com PSA e clínica e confirmar em exame posterior.",
+   "ref": "Helms — Tumores malignos"
+  },
+  {
+   "enunciado": "Qual primário costuma causar metástases ósseas **mistas**, líticas e blásticas, no mesmo paciente?",
+   "opcoes": [
+    "Mama",
+    "Células renais",
     "Tireoide",
+    "Próstata",
     "Melanoma"
    ],
    "correta": 0,
-   "explicacao": "Metástases acrais são raras; quando ocorrem, o **carcinoma de pulmão** é o primário mais frequente.",
-   "ref": "Helms — tumores malignos"
-  },
-  {
-   "enunciado": "Lesão lítica destrutiva na linha média do sacro, com componente de partes moles muito hiperintenso em T2, em homem de 55 anos. A principal hipótese é:",
-   "opcoes": [
-    "Cordoma",
-    "Sarcoma de Ewing",
-    "Tumor de células gigantes",
-    "Plasmocitoma"
-   ],
-   "correta": 0,
-   "explicacao": "**Cordoma**: remanescente da notocorda, na **linha média** do sacro e do clivo, lítico, destrutivo e com sinal muito alto em T2. O tumor de células gigantes do sacro é excêntrico e o Ewing ocorre em jovens.",
-   "ref": "Helms — tumores malignos"
-  },
-  {
-   "enunciado": "No osteocondroma de adulto, qual achado na RM sugere transformação em condrossarcoma?",
-   "opcoes": [
-    "Capa cartilaginosa espessa, acima de 1,5 a 2 cm",
-    "Continuidade da cortical e da medular com o osso",
-    "Pedículo orientado para longe da articulação",
-    "Ausência de edema medular"
-   ],
-   "correta": 0,
-   "explicacao": "Capa cartilaginosa **espessa** (acima de 1,5 a 2 cm no adulto), crescimento após o fim do crescimento esquelético e dor sugerem condrossarcoma secundário. Continuidade corticomedular é a marca do osteocondroma.",
-   "ref": "Helms — tumores malignos"
-  },
-  {
-   "enunciado": "Reação periosteal em 'raios de sol' e triângulo de Codman em lesão metafisária do fêmur distal de adolescente sugerem:",
-   "opcoes": [
-    "Osteossarcoma",
-    "Osteomielite crônica",
-    "Displasia fibrosa",
-    "Fibroma não ossificante"
-   ],
-   "correta": 0,
-   "explicacao": "Periostite **agressiva** (raios de sol, Codman) com matriz osteoide na metáfise de adolescente: **osteossarcoma**.",
+   "explicacao": "**Mama** dá lesões líticas, blásticas ou mistas. **Rim e tireoide**: líticas, muitas vezes insuflativas. **Próstata**: predominantemente blásticas.",
    "ref": "Helms — Tumores malignos"
   },
   {
-   "enunciado": "Lesão permeativa diafisária com periostite em 'casca de cebola' em criança de 10 anos sugere:",
+   "enunciado": "Paciente com gamopatia e TC de corpo inteiro de baixa dose sem lesões líticas. Segundo os critérios do IMWG, qual achado na RM define mieloma múltiplo ativo?",
    "opcoes": [
-    "Sarcoma de Ewing",
-    "Osteossarcoma parosteal",
-    "Encondroma",
-    "Cisto ósseo aneurismático"
+    "Mais de uma lesão focal de pelo menos 5 mm",
+    "Uma lesão focal de 3 mm",
+    "Reconversão difusa da medula vermelha",
+    "Hemangioma atípico em dois corpos vertebrais",
+    "Edema Modic tipo 1 em dois níveis"
    ],
    "correta": 0,
-   "explicacao": "**Ewing**: diafisário, permeativo, casca de cebola e grande massa de partes moles, em crianças.",
+   "explicacao": "**> 1 lesão focal ≥ 5 mm** na RM é biomarcador de malignidade (critério SLiM do IMWG). Lesão única ou duvidosa deve ser repetida em 3 a 6 meses.",
    "ref": "Helms — Tumores malignos"
   },
   {
-   "enunciado": "Osteossarcoma parosteal tipicamente:",
-   "opcoes": [
-    "Surge na face posterior do fêmur distal, em adultos jovens, com massa ossificada 'colada' à cortical",
-    "Ocorre em crianças de 5 anos na diáfise",
-    "É lítico puro",
-    "Ocorre na epífise"
-   ],
-   "correta": 0,
-   "explicacao": "**Parosteal**: posterior do fêmur distal, adultos, massa densa aderida à cortical, com linha lucente (cleft) parcial.",
-   "ref": "Helms — Tumores malignos"
-  },
-  {
-   "enunciado": "Qual é o tumor ósseo maligno primário mais comum em adultos acima de 40 anos?",
-   "opcoes": [
-    "Mieloma múltiplo",
-    "Osteossarcoma",
-    "Sarcoma de Ewing",
-    "Condrossarcoma"
-   ],
-   "correta": 0,
-   "explicacao": "Em adultos mais velhos, **mieloma** (e metástases, que não são primárias).",
-   "ref": "Helms — Tumores malignos"
-  },
-  {
-   "enunciado": "Condrossarcoma central de osso longo tipicamente mostra:",
-   "opcoes": [
-    "Matriz condroide com endosteal scalloping profundo (> 2/3 da cortical) e dor",
-    "Lesão epifisária com fise aberta",
-    "Periostite em casca de cebola",
-    "Lesão lítica sem matriz em criança"
-   ],
-   "correta": 0,
-   "explicacao": "Escavação endosteal **> 2/3** da cortical, dor, destruição cortical e massa favorecem **condrossarcoma** sobre encondroma.",
-   "ref": "Helms — Tumores malignos"
-  },
-  {
-   "enunciado": "Metástases ósseas blásticas em homem idoso sugerem principalmente:",
-   "opcoes": [
-    "Próstata",
-    "Rim",
-    "Tireoide",
-    "Melanoma"
-   ],
-   "correta": 0,
-   "explicacao": "Blásticas: **próstata** (homem) e **mama** (mulher, mistas). Rim e tireoide são líticas e expansivas.",
-   "ref": "Helms — Tumores malignos"
-  },
-  {
-   "enunciado": "Metástase óssea lítica, expansiva, 'em bolha', sugere:",
-   "opcoes": [
-    "Carcinoma de células renais ou tireoide",
-    "Próstata",
-    "Carcinoide",
-    "Meduloblastoma"
-   ],
-   "correta": 0,
-   "explicacao": "**Rim e tireoide** dão metástases líticas **expansivas** e hipervasculares.",
-   "ref": "Helms — Tumores malignos"
-  },
-  {
-   "enunciado": "No mieloma, o exame recomendado para avaliar a extensão óssea é:",
-   "opcoes": [
-    "TC de corpo inteiro de baixa dose (ou RM/PET-CT)",
-    "Cintilografia óssea",
-    "Radiografia apenas do crânio",
-    "US"
-   ],
-   "correta": 0,
-   "explicacao": "A **cintilografia** pode ser falsamente negativa (lesões líticas puras); usa-se **TC de baixa dose** de corpo inteiro, RM ou PET-CT.",
-   "ref": "Helms — Tumores malignos"
-  },
-  {
-   "enunciado": "Massa destrutiva na linha média do sacro ou do clivo, com componente de partes moles e calcificações, sugere:",
-   "opcoes": [
-    "Cordoma",
-    "Tumor de células gigantes",
-    "Metástase de próstata",
-    "Plasmocitoma"
-   ],
-   "correta": 0,
-   "explicacao": "**Cordoma**: remanescente notocordal, **sacro e clivo**, linha média, T2 muito hiperintenso.",
-   "ref": "Helms — Tumores malignos"
-  },
-  {
-   "enunciado": "Transformação maligna de osteocondroma é sugerida por:",
-   "opcoes": [
-    "Capa cartilaginosa > 1,5-2 cm em adulto",
-    "Capa fina de 2 mm",
-    "Continuidade cortical e medular",
-    "Crescimento durante a puberdade"
-   ],
-   "correta": 0,
-   "explicacao": "Capa cartilaginosa **espessa** (> 1,5-2 cm no adulto), dor e crescimento após a maturidade sugerem **condrossarcoma secundário**.",
-   "ref": "Helms — Tumores malignos"
-  },
-  {
-   "enunciado": "Radiografia e TC do fêmur proximal de idosa mostram lesão lítica com calcificações irregulares da matriz e fratura patológica. Diagnóstico mais provável:",
+   "enunciado": "Paciente com massa lítica do clivo na linha média, hiperintensa em T2, com calcificações. Qual o principal diagnóstico diferencial, cujo epicentro costuma ser **paramediano**, na sincondrose petro-occipital?",
    "opcoes": [
     "Condrossarcoma",
-    "Encondroma",
-    "Cisto ósseo simples",
+    "Macroadenoma hipofisário",
+    "Meningioma petroclival",
+    "Metástase de próstata",
     "Displasia fibrosa"
    ],
    "correta": 0,
-   "explicacao": "Matriz condroide + destruição + fratura no adulto idoso.",
+   "explicacao": "O **cordoma** nasce na **linha média**; o **condrossarcoma** da base do crânio é tipicamente **paramediano**, com matriz em anéis e arcos e ADC mais alto.",
+   "ref": "Helms — Tumores malignos"
+  },
+  {
+   "enunciado": "Menina de 12 anos com osteocondroma do fêmur distal que cresceu no último ano, com capa cartilaginosa de 1 cm. Assinale a alternativa correta.",
+   "opcoes": [
+    "O crescimento é esperado até a maturidade esquelética, e a capa pode ser mais espessa nessa idade",
+    "O crescimento em qualquer idade indica condrossarcoma",
+    "A capa de 1 cm indica ressecção oncológica imediata",
+    "O osteocondroma cresce em direção à articulação",
+    "A ausência de continuidade medular é típica"
+   ],
+   "correta": 0,
+   "explicacao": "O osteocondroma cresce **com a fise** e para na maturidade. A lesão tem **continuidade cortical e medular** com o osso e aponta para **longe da articulação**.",
+   "ref": "Helms — Tumores malignos"
+  },
+  {
+   "enunciado": "Idosa com dor no quadril. Observe a radiografia e a TC. Qual achado da imagem é decisivo para classificar a lesão como maligna?",
+   "opcoes": [
+    "Destruição cortical com fratura em lesão de matriz condroide",
+    "Calcificação puntiforme no centro da lesão",
+    "Localização metafisária proximal",
+    "Osteopenia difusa do esqueleto",
+    "Esclerose do teto acetabular"
+   ],
+   "correta": 0,
+   "explicacao": "Matriz **condroide** isolada não separa encondroma de condrossarcoma. **Destruição cortical, fratura patológica** e dor em idosa definem o aspecto agressivo: **condrossarcoma**.",
    "ref": "Helms — tumores malignos",
    "img": {
     "src": "img/msk_condrossarcoma_femur.jpg",
@@ -315,15 +336,16 @@
    }
   },
   {
-   "enunciado": "Mulher com carcinoma de mama apresenta lesão lítica diafisária no fêmur que evolui com fratura. Diagnóstico:",
+   "enunciado": "Mulher com carcinoma de mama. Observe a evolução das radiografias do fêmur. Antes da última imagem, qual medida teria evitado o desfecho?",
    "opcoes": [
-    "Metástase lítica com fratura patológica",
-    "Osteossarcoma",
-    "Infarto ósseo",
-    "Fratura de estresse"
+    "Estratificar o risco de fratura e considerar fixação profilática",
+    "Repetir a cintilografia a cada 3 meses",
+    "Biopsiar a lesão a cada mudança de tamanho",
+    "Suspender a terapia sistêmica",
+    "Indicar carga total para estimular a consolidação"
    ],
    "correta": 0,
-   "explicacao": "Fêmur é sítio de alto risco.",
+   "explicacao": "A lesão lítica diafisária cresceu e fraturou. O escore de **Mirels ≥ 9** indica **fixação profilática**; com 8, a decisão é individualizada.",
    "ref": "Helms — tumores malignos",
    "img": {
     "src": "img/msk_metastase_femur_mama.jpg",
@@ -334,75 +356,81 @@
    }
   },
   {
-   "enunciado": "O escore de Mirels avalia:",
+   "enunciado": "Lesão lítica do úmero proximal, ocupando metade do diâmetro, com dor moderada. Pelo escore de Mirels (local, dor, tipo e tamanho), a pontuação é:",
    "opcoes": [
-    "Risco de fratura patológica por metástase em osso longo",
-    "Estadiamento do osteossarcoma",
-    "Grau do condrossarcoma",
-    "Resposta à quimioterapia"
+    "8",
+    "5",
+    "6",
+    "7",
+    "10"
    ],
    "correta": 0,
-   "explicacao": "Local, dor, tipo e tamanho.",
+   "explicacao": "Membro superior = 1; dor moderada = 2; lítica = 3; tamanho de 1/3 a 2/3 = 2. Total **8**.",
    "ref": "Helms — tumores malignos"
   },
   {
-   "enunciado": "No escore de Mirels, qual combinação dá mais pontos?",
+   "enunciado": "Pelo escore de Mirels, qual lesão tem indicação mais clara de fixação profilática?",
    "opcoes": [
-    "Lesão lítica peritrocantérica ocupando mais de 2/3 da cortical com dor funcional",
-    "Lesão blástica no úmero menor que 1/3",
-    "Lesão mista no rádio com dor leve",
-    "Lesão blástica na tíbia sem dor"
+    "Lítica, peritrocantérica, acima de 2/3 da cortical, com dor à carga",
+    "Blástica, umeral, abaixo de 1/3 da cortical, sem dor",
+    "Mista, tibial, de 1/3 a 2/3 da cortical, com dor leve",
+    "Lítica, umeral, abaixo de 1/3 da cortical, com dor leve",
+    "Blástica, femoral diafisária, de 1/3 a 2/3, com dor leve"
    ],
    "correta": 0,
-   "explicacao": "Lítica, peritrocantérica, >2/3, funcional.",
+   "explicacao": "**Peritrocantérica (3) + dor funcional (3) + lítica (3) + > 2/3 (3) = 12**, o máximo. Pontuação ≥ 9 indica fixação antes da radioterapia.",
    "ref": "Helms — tumores malignos"
   },
   {
-   "enunciado": "Condrossarcoma com componente lítico agressivo ao lado de matriz condroide de baixo grau:",
+   "enunciado": "Lesão condroide antiga do fêmur em homem de 65 anos. A RM mostra, ao lado da área lobulada hiperintensa em T2, uma massa sólida com sinal intermediário e realce intenso, separada por limite abrupto. A hipótese é:",
    "opcoes": [
-    "Desdiferenciado",
-    "De células claras",
-    "Mesenquimal",
-    "Periférico"
+    "Condrossarcoma desdiferenciado",
+    "Condrossarcoma mixoide",
+    "Encondroma com fratura",
+    "Condroblastoma recidivado",
+    "Osteocondroma com bursite"
    ],
    "correta": 0,
-   "explicacao": "Pior prognóstico.",
+   "explicacao": "O aspecto **bimórfico**, com transição abrupta entre área condroide de baixo grau e componente **não condroide** agressivo, caracteriza o **desdiferenciado**, de prognóstico ruim.",
    "ref": "Helms — tumores malignos"
   },
   {
-   "enunciado": "Lesão epifisária em adulto que simula condroblastoma:",
+   "enunciado": "Homem de 45 anos com lesão lítica na cabeça femoral, limites definidos e calcificações discretas. Qual tumor maligno simula condroblastoma nessa localização e idade?",
    "opcoes": [
     "Condrossarcoma de células claras",
+    "Condrossarcoma mesenquimal",
     "Osteossarcoma parosteal",
-    "Ewing",
-    "Mieloma"
+    "Sarcoma de Ewing",
+    "Cordoma periférico"
    ],
    "correta": 0,
-   "explicacao": "Epifisário.",
+   "explicacao": "O **condrossarcoma de células claras** acomete **epífises**, sobretudo do fêmur e do úmero proximais, em adultos de 30 a 50 anos, e pode ter aspecto pouco agressivo.",
    "ref": "Helms — tumores malignos"
   },
   {
-   "enunciado": "Metástases ósseas hipervasculares, nas quais se considera embolização pré-operatória:",
+   "enunciado": "Paciente com metástase vertebral de carcinoma renal e compressão medular será operado. Qual procedimento reduz o sangramento operatório?",
    "opcoes": [
-    "Rim e tireoide",
-    "Próstata e mama",
-    "Pulmão e cólon",
-    "Estômago e pâncreas"
+    "Embolização arterial pré-operatória",
+    "Radioterapia na véspera da cirurgia",
+    "Vertebroplastia do nível acometido",
+    "Colocação de filtro de veia cava",
+    "Infusão de ácido zoledrônico"
    ],
    "correta": 0,
-   "explicacao": "Reduz sangramento.",
+   "explicacao": "Metástases de **rim e tireoide** são **hipervasculares**. A embolização 24 a 72 h antes reduz o sangramento; é obrigatório identificar a artéria de **Adamkiewicz**.",
    "ref": "Helms — tumores malignos"
   },
   {
-   "enunciado": "No estadiamento do osteossarcoma, a RM do osso inteiro serve para:",
+   "enunciado": "Na RM de osteossarcoma do fêmur após quimioterapia neoadjuvante, qual achado sugere **boa** resposta?",
    "opcoes": [
-    "Procurar lesões salteadas (skip metastases)",
-    "Avaliar metástase pulmonar",
-    "Medir a fosfatase alcalina",
-    "Diferenciar de Ewing pela genética"
+    "Redução do realce precoce no estudo dinâmico, com aumento do ADC",
+    "Aumento do realce precoce no estudo dinâmico, com queda do ADC",
+    "Aparecimento de skip metastasis",
+    "Aumento da massa de partes moles com realce sólido",
+    "Manutenção do volume, com ADC baixo"
    ],
    "correta": 0,
-   "explicacao": "TC de tórax para pulmão.",
+   "explicacao": "Necrose tumoral ≥ 90% define boa resposta histológica. Na RM, a necrose cursa com **menor perfusão** e **ADC mais alto**. O volume pode não diminuir, pois o osteoide permanece.",
    "ref": "Helms — tumores malignos"
   }
  ],

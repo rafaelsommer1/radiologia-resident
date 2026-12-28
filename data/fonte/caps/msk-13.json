@@ -51,15 +51,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Homem de 36 anos sentiu estalo no cotovelo ao levantar peso, com equimose e perda de força de supinação. RM com saturação de gordura. O diagnóstico é:",
+   "enunciado": "Homem de 36 anos sentiu estalo no cotovelo ao levantar peso. Observe a RM. Qual posição do paciente melhora a visualização dessa estrutura em um único plano?",
    "opcoes": [
-    "Rotura do tendão do bíceps distal",
-    "Epicondilite lateral",
-    "Rotura do ligamento colateral ulnar",
-    "Fratura da cabeça do rádio"
+    "Cotovelo fletido, ombro abduzido e antebraço supinado (FABS)",
+    "Cotovelo estendido, ombro aduzido e antebraço pronado",
+    "Cotovelo fletido a 30°, com estresse em valgo",
+    "Ombro em abdução e rotação externa (ABER)",
+    "Cotovelo estendido, com punho em flexão"
    ],
    "correta": 0,
-   "explicacao": "O tendão do **bíceps distal** não chega à **tuberosidade do radial**, com líquido no trajeto. A perda de **supinação** é a pista clínica. A posição FABS ajuda a ver o tendão inteiro.",
+   "explicacao": "**Rotura do bíceps distal**: tendão ausente na **tuberosidade radial**, com líquido no trajeto. A posição **FABS** mostra o tendão ao longo do eixo. A **aponeurose bicipital** íntegra pode limitar a retração.",
    "ref": "Helms — RM: outros temas",
    "img": {
     "src": "img/msk_biceps_distal.jpg",
@@ -70,15 +71,16 @@
    }
   },
   {
-   "enunciado": "Mulher de 49 anos com dor na face lateral do cotovelo ao segurar objetos. RM coronal DP com saturação de gordura. O tendão mais provavelmente acometido é:",
+   "enunciado": "Mulher de 49 anos com dor lateral no cotovelo. Observe a RM coronal. Qual estrutura ligamentar, vizinha ao tendão acometido, deve ser avaliada por mudar a conduta?",
    "opcoes": [
-    "Extensor radial curto do carpo (origem dos extensores)",
-    "Tríceps",
-    "Flexor ulnar do carpo",
-    "Bíceps distal"
+    "Colateral ulnar lateral",
+    "Colateral ulnar medial, feixe anterior",
+    "Ligamento anular, isoladamente",
+    "Ligamento quadrado",
+    "Ligamento de Osborne"
    ],
    "correta": 0,
-   "explicacao": "A **epicondilite lateral** é tendinopatia da origem comum dos extensores, sobretudo do **extensor radial curto do carpo**. Avaliar também o ligamento colateral ulnar lateral.",
+   "explicacao": "A **epicondilite lateral** atinge o **extensor radial curto do carpo**. Lesão associada do **colateral ulnar lateral** causa instabilidade rotatória posterolateral e pode explicar falha do tratamento.",
    "ref": "Helms — RM: outros temas",
    "img": {
     "src": "img/msk_epicondilite.jpg",
@@ -89,15 +91,16 @@
    }
   },
   {
-   "enunciado": "Homem idoso com fratura antiga do escafoide não tratada. Radiografia AP. O padrão de artrose é chamado de:",
+   "enunciado": "Idoso com dor no punho. Observe a radiografia em AP. Que dado da imagem separa este padrão do SLAC?",
    "opcoes": [
-    "SNAC (scaphoid non-union advanced collapse)",
-    "SLAC (scapholunate advanced collapse)",
-    "Doença de Kienböck",
-    "Doença de deposição de pirofosfato de cálcio"
+    "Pseudartrose do escafoide",
+    "Artrose radioescafoide",
+    "Redução do espaço capitossemilunar",
+    "Esclerose do estiloide radial",
+    "Preservação da articulação radiossemilunar"
    ],
    "correta": 0,
-   "explicacao": "Pseudartrose do escafoide com artrose que começa entre o **estiloide radial e o escafoide**: **SNAC**. O SLAC tem padrão parecido, mas decorre de rotura do ligamento escafossemilunar.",
+   "explicacao": "**SNAC** decorre de **pseudartrose do escafoide**; **SLAC**, de lesão escafossemilunar. Ambos começam no estiloide radial e poupam a **radiossemilunar** até tarde.",
    "ref": "Helms — RM: outros temas",
    "img": {
     "src": "img/msk_snac.jpg",
@@ -108,219 +111,237 @@
    }
   },
   {
-   "enunciado": "Gestante no 3º trimestre com dor no quadril. RM com edema difuso na cabeça e no colo femoral, sem linha subcondral. A hipótese mais provável é:",
+   "enunciado": "Gestante no 3º trimestre com dor no quadril. RM: edema difuso na cabeça e no colo do fêmur, sem linha subcondral. Seis semanas depois, dor no quadril contralateral com o mesmo padrão. O diagnóstico é:",
    "opcoes": [
-    "Osteoporose transitória do quadril",
-    "Osteonecrose com sinal da dupla linha",
-    "Metástase",
-    "Artrite séptica"
+    "Osteoporose migratória regional",
+    "Osteonecrose bilateral",
+    "Artrite reumatoide",
+    "Metástases de coriocarcinoma",
+    "Sinovite por pirofosfato"
    ],
    "correta": 0,
-   "explicacao": "Edema difuso **sem** linha subcondral delimitada, em gestante no 3º trimestre: **osteoporose transitória** (edema medular transitório), autolimitada. Uma linha subcondral sugere fratura por insuficiência ou osteonecrose.",
+   "explicacao": "A **osteoporose transitória** é autolimitada em 6 a 9 meses. Quando muda de articulação, chama-se **migratória**. Há risco de fratura por insuficiência; reduzir a carga.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Na fratura por estresse do colo femoral, qual localização tem maior risco de desvio?",
+   "enunciado": "Corredora com dor na virilha. RM: linha hipointensa na face **superolateral** do colo do fêmur, com edema. Qual a conduta mais adequada?",
    "opcoes": [
-    "Lado tensional (cortical lateral/superior)",
-    "Lado compressivo (cortical medial/inferior)",
-    "Base do trocânter menor",
-    "Ambas têm o mesmo risco"
+    "Comunicar com urgência e avaliar fixação, por risco de desvio",
+    "Liberar corrida leve, por ser fratura do lado compressivo",
+    "Repetir a RM em 6 meses, mantendo o treino",
+    "Infiltrar o quadril, por provável lesão labral",
+    "Indicar biópsia, por suspeita de osteoma osteoide"
    ],
    "correta": 0,
-   "explicacao": "Fraturas do **lado tensional** (superior/lateral) tendem a progredir e desviar, e geralmente exigem fixação; as do lado compressivo costumam evoluir bem com repouso.",
+   "explicacao": "O lado **tensional** (superior/lateral) tende a **progredir e desviar**, com risco de osteonecrose. O **compressivo** (inferomedial) costuma responder à retirada de carga, se < 50% da largura.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Segundo o Acordo de Warwick (2016), o diagnóstico de síndrome do impacto femoroacetabular exige:",
+   "enunciado": "Radiografia de homem **assintomático** mostra ângulo alfa de 65° bilateral. Segundo o Acordo de Warwick (2016), a melhor conclusão é:",
    "opcoes": [
-    "Sintomas, sinais clínicos e achados de imagem",
-    "Apenas ângulo alfa aumentado na radiografia",
-    "Rotura do labrum na RM",
-    "Morfologia cam bilateral"
+    "Morfologia cam, sem síndrome do impacto",
+    "Síndrome do impacto femoroacetabular bilateral",
+    "Morfologia pincer, com indicação cirúrgica",
+    "Displasia do quadril compensada",
+    "Artrose incipiente, com indicação de RM"
    ],
    "correta": 0,
-   "explicacao": "A **síndrome** exige a tríade **sintomas + sinais clínicos + imagem**. Morfologia cam ou pincer em assintomático não é síndrome.",
+   "explicacao": "A **síndrome** exige **sintomas, sinais clínicos e imagem**. Morfologia **cam** isolada é comum em assintomáticos e não deve ser laudada como doença.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Pelo Acordo de Lisboa (2020), qual exame é considerado padrão-ouro de imagem no impacto femoroacetabular?",
+   "enunciado": "Na avaliação por imagem do impacto femoroacetabular, qual associação entre incidência/plano e informação está correta?",
    "opcoes": [
-    "RM com protocolo dedicado",
-    "Ultrassom dinâmico",
-    "TC com reconstrução 3D",
-    "Cintilografia óssea"
+    "Dunn a 45°: porção anterossuperior da junção cabeça-colo",
+    "AP da bacia: porção anterossuperior da junção cabeça-colo",
+    "Falso perfil de Lequesne: versão femoral",
+    "RM radial: cobertura acetabular posterior",
+    "Rã: sinal do cruzamento"
    ],
    "correta": 0,
-   "explicacao": "Radiografia AP da bacia e Dunn 45° na avaliação inicial; **RM com protocolo dedicado** é o padrão-ouro. Não houve acordo sobre o papel do ultrassom.",
+   "explicacao": "A deformidade cam é **anterossuperior** (1 a 2 h), melhor na **Dunn 45°** e na **RM radial**. O **AP** avalia cobertura e sinal do cruzamento; o falso perfil, a cobertura **anterior**.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "A doença de Kienböck associa-se classicamente a:",
+   "enunciado": "Homem de 30 anos com dor no dorso do punho. RM com semilunar hipointenso em T1. Qual achado favorece impacção ulnocarpal em relação à doença de Kienböck?",
    "opcoes": [
-    "Variância ulnar negativa",
-    "Variância ulnar positiva",
-    "Rotura do ligamento escafossemilunar",
-    "Fratura do polo distal do escafoide"
+    "Alteração restrita ao canto ulnar proximal, com variância ulnar positiva",
+    "Alteração difusa do osso, com variância ulnar negativa",
+    "Colapso do semilunar, com migração do capitato",
+    "Esclerose difusa na radiografia, com fragmentação",
+    "Alteração restrita ao polo distal, com cisto gangliônico"
    ],
    "correta": 0,
-   "explicacao": "**Kienböck** (osteonecrose do semilunar) associa-se a **variância ulnar negativa**. A variância **positiva** associa-se ao **impacto ulnocárpico**.",
+   "explicacao": "**Kienböck**: acometimento mais **difuso**, a partir da face **radial**, e variância **negativa**. **Impacção**: foco **ulnar proximal**, também no piramidal e na ulna, com lesão da fibrocartilagem.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Na RM de adulto, a medula óssea vertebral com sinal em T1 mais baixo que o dos discos e músculos sugere:",
+   "enunciado": "Homem de 60 anos com lombalgia. RM: medula vertebral difusamente mais escura que os discos em T1. Na sequência em fase e fora de fase, qual resultado sustenta **infiltração**?",
    "opcoes": [
-    "Infiltração medular (tumor, mieloma, leucemia)",
-    "Medula amarela normal",
-    "Reconversão benigna de medula vermelha",
-    "Artefato de suscetibilidade"
+    "Queda de sinal menor que 20% fora de fase",
+    "Queda de sinal maior que 50% fora de fase",
+    "Aumento de sinal em T1 fora de fase com gordura preservada",
+    "Queda de sinal apenas nas placas terminais",
+    "Ausência de sinal nas duas fases"
    ],
    "correta": 0,
-   "explicacao": "Medula normal no adulto é **mais brilhante que músculo e disco em T1**. Sinal mais baixo que esses indica **substituição** da gordura, como em infiltração neoplásica.",
+   "explicacao": "Medula normal ou reconvertida tem **gordura e água** e **perde sinal** fora de fase. Queda **< 20%** sugere substituição tumoral. T1 mais escuro que o **disco** já é sinal de alerta.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Fratura do escafoide com maior risco de necrose avascular e pseudartrose localiza-se no:",
+   "enunciado": "Radiografia do punho em PA: fratura do escafoide com alinhamento alterado. No perfil, ângulo escafossemilunar de 80° e semilunar inclinado para **dorsal**. O padrão de instabilidade é:",
    "opcoes": [
-    "Polo proximal",
-    "Polo distal",
-    "Tubérculo",
-    "Cintura, sem desvio, em criança"
+    "DISI",
+    "VISI",
+    "Translocação ulnar do carpo",
+    "Instabilidade mediocarpal palmar",
+    "Luxação perilunar"
    ],
    "correta": 0,
-   "explicacao": "A irrigação do escafoide entra distalmente e flui de forma **retrógrada**, por isso o **polo proximal** tem maior risco de necrose e pseudartrose.",
+   "explicacao": "**DISI**: semilunar dorsal e ângulo escafossemilunar **> 60°** (normal 30 a 60°), por lesão escafossemilunar ou fratura do escafoide. **VISI**: semilunar volar e ângulo < 30°.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Epicondilite lateral do cotovelo envolve principalmente o tendão:",
+   "enunciado": "Golfista com dor **medial** no cotovelo. RM com alteração na origem dos tendões. Quais tendões e qual nervo podem estar envolvidos?",
    "opcoes": [
-    "Extensor radial curto do carpo (origem comum dos extensores)",
-    "Flexor ulnar do carpo",
-    "Bíceps distal",
-    "Tríceps"
+    "Pronador redondo e flexor radial do carpo; nervo ulnar",
+    "Extensor radial curto e extensor dos dedos; nervo interósseo posterior",
+    "Bíceps e braquial; nervo musculocutâneo",
+    "Tríceps e ancôneo; nervo radial",
+    "Supinador e braquiorradial; nervo mediano"
    ],
    "correta": 0,
-   "explicacao": "**Epicondilite lateral**: origem dos **extensores**, sobretudo o extensor radial curto do carpo.",
+   "explicacao": "**Epicondilite medial**: massa flexopronadora (**pronador redondo, flexor radial do carpo**). A neuropatia **ulnar** no túnel cubital coexiste com frequência. A lateral é 5 a 10 vezes mais comum.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Lesão do ligamento colateral ulnar do cotovelo é típica de:",
+   "enunciado": "Arremessador com dor medial no cotovelo. Artro-RM: contraste se insinua entre o ligamento colateral ulnar e o tubérculo sublime, sem extravasar. O achado indica:",
    "opcoes": [
-    "Arremessadores (estresse em valgo)",
-    "Corredores",
-    "Ciclistas",
-    "Nadadores de peito"
+    "Rotura parcial profunda (sinal do T)",
+    "Rotura completa do ligamento",
+    "Recesso normal do ligamento anular",
+    "Avulsão do epicôndilo medial",
+    "Rotura da massa flexopronadora"
    ],
    "correta": 0,
-   "explicacao": "Estresse em **valgo** repetido: arremessadores; procurar o 'sinal do T' na rotura parcial.",
+   "explicacao": "O **sinal do T** aponta desinserção **parcial** distal do feixe **anterior**. Estresse em **valgo** repetido também gera osteocondrite do capítulo e impacto posteromedial.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Na síndrome do túnel do carpo, a RM ou US pode mostrar:",
+   "enunciado": "Mulher com parestesia nos três primeiros dedos. No US, qual medida corrige melhor a variação individual do nervo mediano?",
    "opcoes": [
-    "Aumento da área do nervo mediano proximal ao túnel e achatamento distal",
-    "Atrofia do infraespinal",
-    "Lesão de Kienböck",
-    "Cisto ganglionar dorsal sempre"
+    "Diferença de área entre o túnel e o antebraço (pronador quadrado) de 2 mm² ou mais",
+    "Área absoluta no antebraço maior que 6 mm²",
+    "Diâmetro anteroposterior no pisiforme maior que 2 mm",
+    "Espessura do retináculo dos flexores maior que 1 mm",
+    "Índice de resistência da artéria do nervo mediano"
    ],
    "correta": 0,
-   "explicacao": "Nervo **mediano** edemaciado proximalmente e achatado no túnel; abaulamento do retináculo.",
+   "explicacao": "Área no túnel **≥ 10 a 12 mm²** sugere síndrome do túnel do carpo. A **diferença ≥ 2 mm²** em relação ao pronador quadrado aumenta a acurácia. Atenção ao nervo **bífido**.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Lesão da fibrocartilagem triangular causa dor:",
+   "enunciado": "Paciente com dor ulnar no punho após queda. RM: lesão na inserção **foveal** da fibrocartilagem triangular. A importância dessa localização é:",
    "opcoes": [
-    "No lado ulnar do punho",
-    "No lado radial do punho",
-    "Na base do polegar",
-    "Nas MCF"
+    "Instabilidade da radioulnar distal, em zona vascularizada e reparável",
+    "Lesão degenerativa central, avascular e estável",
+    "Associação obrigatória com doença de Kienböck",
+    "Instabilidade escafossemilunar com DISI",
+    "Artrose pisopiramidal"
    ],
    "correta": 0,
-   "explicacao": "**FCT**: dor ulnar; associa-se à variância ulnar positiva (impacção ulnocarpal).",
+   "explicacao": "Palmer **1B** é a avulsão **ulnar** (periférica); a inserção na **fóvea** é o principal estabilizador da **radioulnar distal**. Roturas **centrais** são avasculares e muitas vezes degenerativas.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Variância ulnar positiva associa-se a:",
+   "enunciado": "Radiografia de punho com variância ulnar **positiva** de 4 mm. Por que ela deve ser medida em PA com rotação neutra?",
    "opcoes": [
-    "Síndrome de impacção ulnocarpal",
-    "Doença de Kienböck",
-    "Fratura do escafoide",
-    "Tenossinovite de De Quervain"
+    "Porque a pronação e a preensão aumentam a variância",
+    "Porque a supinação aumenta a variância",
+    "Porque a flexão do punho esconde o estiloide",
+    "Porque o desvio radial reduz o rádio",
+    "Porque a carga axial fecha a radioulnar distal"
    ],
    "correta": 0,
-   "explicacao": "**Positiva** → impacção ulnocarpal; **negativa** → Kienböck.",
+   "explicacao": "**Pronação** e **preensão** aumentam a variância ulnar; a **supinação** reduz. Uma incidência em preensão ajuda a demonstrar **impacção ulnocarpal** dinâmica.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Dissociação escafossemilunar mostra na radiografia:",
+   "enunciado": "Homem com dor no punho após queda. PA com espaço escafossemilunar de 5 mm e escafoide em anel. Qual porção do ligamento é a mais importante para a estabilidade?",
    "opcoes": [
-    "Alargamento do espaço escafossemilunar (sinal de Terry Thomas)",
-    "Fratura do hâmulo do hamato",
-    "Fratura de Bennett",
-    "Lunatomalácia"
+    "Dorsal",
+    "Volar",
+    "Proximal membranosa",
+    "Distal",
+    "Central fibrocartilaginosa"
    ],
    "correta": 0,
-   "explicacao": "Espaço **> 3-4 mm** (Terry Thomas), escafoide em anel cortical; evolui para **SLAC**.",
+   "explicacao": "A porção **dorsal** do escafossemilunar é a mais forte. A **proximal** é membranosa e pode ter perfuração degenerativa sem instabilidade. No **semilunopiramidal**, a volar é a mais importante.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Na síndrome do impacto femoroacetabular tipo CAM, a alteração está:",
+   "enunciado": "Mulher de 40 anos com dor no quadril. AP da bacia com cruzamento das paredes acetabulares e ângulo de cobertura lateral de 44°. O tipo de morfologia e a lesão labral típica são:",
    "opcoes": [
-    "Na junção cabeça-colo femoral (deformidade em cabo de pistola)",
-    "No acetábulo (sobrecobertura)",
-    "No trocânter maior",
-    "No ísquio"
+    "Pincer; compressão do lábio, com lesão condral em contragolpe posteroinferior",
+    "Cam; delaminação condral anterossuperior",
+    "Displasia; hipertrofia labral",
+    "Cam; rotura do ligamento redondo",
+    "Pincer; delaminação condral extensa anterossuperior"
    ],
    "correta": 0,
-   "explicacao": "**CAM**: proeminência na junção cabeça-colo; **pincer**: sobrecobertura acetabular.",
+   "explicacao": "**Pincer**: sobrecobertura (Wiberg > 40°) ou **retroversão** (sinal do cruzamento). O **cam** causa cisalhamento e **delaminação** da cartilagem anterossuperior.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Ângulo alfa aumentado na RM/radiografia do quadril sugere:",
+   "enunciado": "Adolescente com dor no quadril. AP com ângulo centro-borda de Wiberg de 16° e índice acetabular de 15°. Essas medidas indicam:",
    "opcoes": [
-    "Deformidade tipo CAM",
-    "Displasia do desenvolvimento",
-    "Osteonecrose",
-    "Fratura por estresse"
+    "Displasia, com subcobertura lateral",
+    "Morfologia pincer, com sobrecobertura",
+    "Quadril normal, para a idade",
+    "Morfologia cam, com cobertura normal",
+    "Retroversão acetabular"
    ],
    "correta": 0,
-   "explicacao": "**Ângulo alfa** aumentado (> ~55°) indica CAM.",
+   "explicacao": "**Wiberg < 20°** = displasia (20 a 25°, limítrofe); > 40°, sobrecobertura. **Índice acetabular (Tönnis) > 10°** também indica displasia. O **ângulo alfa** avalia cam.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Bursite trocantérica e tendinopatia do glúteo médio causam:",
+   "enunciado": "Mulher de 58 anos com dor lateral no quadril e fraqueza de abdução. RM: descontinuidade do tendão na faceta **lateral** do trocânter maior. O tendão roto é:",
    "opcoes": [
-    "Dor lateral do quadril (síndrome dolorosa do grande trocânter)",
-    "Dor inguinal por lesão labral",
-    "Dor glútea por piriforme",
-    "Dor na sínfise"
+    "Glúteo médio",
+    "Glúteo mínimo",
+    "Glúteo máximo",
+    "Piriforme",
+    "Tensor da fáscia lata"
    ],
    "correta": 0,
-   "explicacao": "**Síndrome dolorosa do grande trocânter**: tendinopatia/rotura de glúteo médio e mínimo, bursite.",
+   "explicacao": "**Glúteo mínimo**: faceta **anterior**. **Glúteo médio**: facetas **lateral e superoposterior**. A **síndrome dolorosa do grande trocânter** é, na maioria das vezes, tendinopatia glútea, e não bursite isolada.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Medula óssea vermelha × infiltração neoplásica na RM do adulto: qual achado favorece medula normal?",
+   "enunciado": "RM do joelho de mulher de 35 anos, fumante e obesa: áreas metafisárias com sinal intermediário em T1, **mais alto que o músculo**, poupando as epífises. A conclusão é:",
    "opcoes": [
-    "Sinal em T1 maior que o do músculo ou do disco",
-    "Sinal em T1 menor que o do músculo",
-    "Ausência de queda de sinal fora de fase",
-    "Realce intenso focal"
+    "Reconversão de medula vermelha",
+    "Infiltração leucêmica",
+    "Metástases ósseas",
+    "Osteomielite multifocal",
+    "Infartos medulares"
    ],
    "correta": 0,
-   "explicacao": "Medula hematopoiética normal tem T1 **mais alto que músculo/disco** e **cai** no fora de fase (gordura); infiltração é T1 baixo.",
+   "explicacao": "A **reconversão** ocorre em fumantes, obesos, atletas e anêmicos: simétrica, metafisária e com T1 **maior que o músculo**. Envolvimento **epifisário** ou T1 menor que o músculo pede investigação.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "A radiografia mostra calcificações bilaterais do lábio acetabular. Condição frequentemente associada:",
+   "enunciado": "Observe as radiografias da bacia. A calcificação junto à borda acetabular deve ser diferenciada de os acetabuli. O que favorece calcificação labral?",
    "opcoes": [
-    "Impacto femoroacetabular crônico ou degeneração",
-    "Osteoporose transitória",
-    "Doença de Perthes",
-    "Fratura do colo"
+    "Densidade amorfa, sem cortical nem trabéculas",
+    "Densidade com cortical e medular definidas",
+    "Posição medial à fossa acetabular",
+    "Continuidade com a cabeça do fêmur",
+    "Mobilidade entre as incidências"
    ],
    "correta": 0,
-   "explicacao": "Lábio acetabular.",
+   "explicacao": "O **os acetabuli** é osso, com **cortical e trabéculas**. A **calcificação do lábio** é amorfa, por degeneração, impacto ou depósito de pirofosfato/hidroxiapatita.",
    "ref": "Helms — RM: outros temas",
    "img": {
     "src": "img/msk_calcificacao_labrum_acetabular.jpg",
@@ -331,15 +352,16 @@
    }
   },
   {
-   "enunciado": "A radiografia mostra esclerose, fragmentação e colapso da cabeça femoral após corticoterapia. Diagnóstico:",
+   "enunciado": "Homem jovem após corticoterapia. Observe a radiografia. Neste estágio, em relação ao tratamento, assinale a alternativa correta.",
    "opcoes": [
-    "Osteonecrose avançada",
-    "Osteoporose transitória",
-    "Artrite séptica",
-    "Condrólise"
+    "A artroplastia é a principal opção, pois a cabeça já colapsou",
+    "A descompressão isolada restaura a esfericidade",
+    "O repouso sem carga reverte o colapso em 6 meses",
+    "A biópsia é necessária para excluir condrossarcoma",
+    "A radioterapia previne a artrose"
    ],
    "correta": 0,
-   "explicacao": "Procurar o lado contralateral.",
+   "explicacao": "**Osteonecrose** com colapso e alteração articular (ARCO IV). A **descompressão** beneficia lesões **pré-colapso**. A RM do lado oposto pode achar doença tratável.",
    "ref": "Helms — RM: outros temas",
    "img": {
     "src": "img/msk_necrose_cabeca.jpg",
@@ -350,15 +372,16 @@
    }
   },
   {
-   "enunciado": "A TC mostra lesão lítica no planalto tibial com conteúdo de gordura. Diagnóstico:",
+   "enunciado": "Observe a TC do joelho. A lesão da tíbia proximal tem densidade negativa em UH. Pelos estágios de Milgram, o estágio 3 dessa lesão corresponde a:",
    "opcoes": [
-    "Lipoma intraósseo",
-    "Tumor de células gigantes",
-    "Condroblastoma",
-    "Metástase"
+    "Necrose, com formação cística e calcificação extensa",
+    "Gordura viável, com reabsorção trabecular",
+    "Gordura em parte necrótica, em parte viável",
+    "Transformação em lipossarcoma",
+    "Hemorragia recente com nível líquido"
    ],
    "correta": 0,
-   "explicacao": "Benigno; não biopsiar se típico.",
+   "explicacao": "**Lipoma intraósseo**. **Milgram 1**: gordura viável; **2**: necrose parcial com calcificação focal; **3**: necrose extensa, **cistos**, calcificação e osso reativo, fase que pode simular infarto ou tumor condral.",
    "ref": "Helms — RM: outros temas",
    "img": {
     "src": "img/msk_lipoma_intraosseo_tibia.jpg",
@@ -369,63 +392,68 @@
    }
   },
   {
-   "enunciado": "Local clássico de lipoma intraósseo:",
+   "enunciado": "Jovem com dor noturna no quadril que melhora com anti-inflamatório. RM: edema extenso no colo do fêmur e derrame. Qual exame confirma a principal hipótese?",
    "opcoes": [
-    "Calcâneo (triângulo de Ward)",
-    "Patela",
-    "Vértebra cervical",
-    "Escápula"
+    "TC de cortes finos, para mostrar o nidus",
+    "Radiografia com carga, para mostrar o colapso",
+    "Cintilografia com gálio, para mostrar infecção",
+    "US, para mostrar sinovite",
+    "RM em fase e fora de fase, para mostrar gordura"
    ],
    "correta": 0,
-   "explicacao": "Também metáfises.",
+   "explicacao": "**Osteoma osteoide** intra-articular: pouca esclerose e muita sinovite, o que atrasa o diagnóstico. A **TC** mostra o **nidus**; o tratamento usual é **ablação** por radiofrequência.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Sinal da RM típico de osteonecrose da cabeça femoral:",
+   "enunciado": "Na RM da cabeça do fêmur com osteonecrose, qual parâmetro melhor prediz colapso futuro?",
    "opcoes": [
-    "Linha de baixo sinal em T1 e dupla linha em T2",
-    "Edema difuso sem linha",
-    "Hipersinal T1 difuso",
-    "Realce sinovial isolado"
+    "Extensão do segmento necrótico na área de carga",
+    "Volume do derrame articular",
+    "Presença da dupla linha em T2",
+    "Idade do paciente",
+    "Sinal de gordura no segmento necrótico"
    ],
    "correta": 0,
-   "explicacao": "Segmento necrótico.",
+   "explicacao": "Lesões **grandes** (> 30% da cabeça ou ângulo de Kerboul modificado alto) e na área **anterossuperior de carga** colapsam mais. **Edema** novo e dor podem anunciar fratura subcondral.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Sinal do crescente na radiografia do quadril indica:",
+   "enunciado": "Criança de 6 anos com claudicação há 2 meses. Radiografia em rã: crescente subcondral e epífise femoral menor e densa. O diagnóstico é:",
    "opcoes": [
-    "Colapso subcondral na osteonecrose",
-    "Fratura de estresse",
-    "Artrite reumatoide",
-    "Displasia"
+    "Doença de Legg-Calvé-Perthes",
+    "Epifisiólise proximal do fêmur",
+    "Sinovite transitória",
+    "Displasia do desenvolvimento do quadril",
+    "Artrite séptica"
    ],
    "correta": 0,
-   "explicacao": "Estádio avançado.",
+   "explicacao": "**Perthes**: osteonecrose idiopática entre **4 e 8 anos**. **Epifisiólise**: adolescente, em geral obeso, com desvio (linha de Klein). O pilar **lateral** (Herring) orienta o prognóstico.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Osteonecrose da cabeça femoral é frequentemente:",
+   "enunciado": "Adolescente obeso com dor no **joelho** e claudicação; joelho normal ao exame. Qual a melhor conduta de imagem?",
    "opcoes": [
-    "Bilateral",
-    "Sempre unilateral",
-    "Congênita",
-    "Infecciosa"
+    "Radiografias da bacia em AP e em rã",
+    "RM do joelho sem contraste",
+    "Radiografia do joelho com carga",
+    "US do joelho",
+    "Escanometria dos membros inferiores"
    ],
    "correta": 0,
-   "explicacao": "Avaliar o contralateral.",
+   "explicacao": "Dor **referida** no joelho pode vir do quadril. Na **epifisiólise**, a incidência em **rã** é mais sensível, e a **linha de Klein** não corta a epífise. Avaliar os dois lados.",
    "ref": "Helms — RM: outros temas"
   },
   {
-   "enunciado": "Rotura do lábio acetabular associa-se a:",
+   "enunciado": "Artro-RM do quadril: contraste entre o lábio **anterossuperior** e a cartilagem acetabular, de contorno irregular. Qual achado favorece **sulco sublabral** normal?",
    "opcoes": [
-    "Impacto femoroacetabular e displasia",
-    "Osteoporose",
-    "Gota",
-    "Mieloma"
+    "Margem lisa, posição posteroinferior e profundidade parcial",
+    "Margem irregular, posição anterossuperior e toda a espessura",
+    "Associação com cisto paralabral",
+    "Associação com delaminação condral",
+    "Extensão para o interior do lábio"
    ],
    "correta": 0,
-   "explicacao": "Artro-RM.",
+   "explicacao": "O **sulco sublabral** é **liso**, raso, sem alterar o sinal do lábio. Rotura: **anterossuperior**, irregular, com **cisto paralabral** ou lesão condral. Associa-se a impacto e displasia.",
    "ref": "Helms — RM: outros temas"
   }
  ],

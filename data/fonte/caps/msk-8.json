@@ -51,15 +51,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Mulher de 77 anos, fosfatase alcalina elevada. Radiografia da pelve. O diagnóstico mais provável é:",
+   "enunciado": "Mulher de 77 anos, fosfatase alcalina elevada. Observe a hemipelve direita na radiografia. Qual achado permite diferenciar essa doença de metástases blásticas?",
    "opcoes": [
-    "Doença de Paget",
-    "Metástases blásticas de mama",
-    "Linfoma",
-    "Displasia fibrosa"
+    "Aumento do volume ósseo com espessamento cortical e trabecular",
+    "Esclerose homogênea com cortical normal",
+    "Múltiplos focos nodulares densos bilaterais",
+    "Massa de partes moles adjacente",
+    "Captação aumentada na cintilografia"
    ],
    "correta": 0,
-   "explicacao": "Hemipelve com **espessamento cortical**, **trabéculas grosseiras**, espessamento da **linha iliopectínea** e **aumento de volume** do osso: doença de Paget. O aumento de volume é o que separa Paget de metástase blástica e linfoma.",
+   "explicacao": "**Doença de Paget**: osso **aumentado**, cortical e trabéculas espessas e linha iliopectínea grossa. Captação ocorre nas duas. Metástases não expandem nem engrossam as trabéculas dessa forma.",
    "ref": "Helms — condições diversas",
    "img": {
     "src": "img/msk_paget_pelve.jpg",
@@ -70,15 +71,16 @@
    }
   },
   {
-   "enunciado": "Homem de 28 anos com dor no quadril após corticoterapia prolongada. Radiografia da pelve. O achado na cabeça femoral direita é:",
+   "enunciado": "Homem de 28 anos com dor no quadril após corticoterapia. Observe a radiografia. Por que a RM ainda é útil neste caso?",
    "opcoes": [
-    "Osteonecrose avançada com colapso",
-    "Artrite séptica",
-    "Condrossarcoma",
-    "Displasia do desenvolvimento do quadril"
+    "Para avaliar o quadril contralateral, por doença frequentemente bilateral",
+    "Para confirmar o colapso, que a radiografia não demonstra",
+    "Para medir a densidade óssea do colo femoral",
+    "Para excluir osteoartrite secundária",
+    "Para definir o fator de risco"
    ],
    "correta": 0,
-   "explicacao": "Esclerose, fragmentação e **colapso** da cabeça femoral em jovem com uso de **corticoide**: osteonecrose em fase avançada (fratura subcondral com colapso, ARCO III/IV).",
+   "explicacao": "Há **osteonecrose com colapso** à direita. A doença atópica é **bilateral** em grande parte dos casos; no lado oposto, a RM detecta fase **pré-colapso**, com mais opções de tratamento.",
    "ref": "Helms — condições diversas",
    "img": {
     "src": "img/msk_necrose_cabeca.jpg",
@@ -89,15 +91,16 @@
    }
   },
   {
-   "enunciado": "Idosa em corticoterapia. RM (STIR e T1) e TC dos joelhos. As lesões metafisárias são mais compatíveis com:",
+   "enunciado": "Idosa em corticoterapia. Observe a RM (STIR e T1) e a TC dos joelhos. Qual é a conduta para as lesões metafisárias?",
    "opcoes": [
-    "Infartos ósseos",
-    "Encondromas",
-    "Metástases",
-    "Osteomielite"
+    "Reconhecer infartos medulares e dispensar biópsia",
+    "Biopsiar a maior lesão, por suspeita de condrossarcoma",
+    "Estadiar com PET-CT, por suspeita de metástases",
+    "Tratar com antibiótico, por osteomielite multifocal",
+    "Ressecar, pelo alto risco de sarcoma"
    ],
    "correta": 0,
-   "explicacao": "Lesões com **borda serpiginosa** bem definida e **centro com sinal de gordura** (igual à medula), múltiplas e bilaterais, em uso de corticoide: **infartos ósseos**. O encondroma tem matriz condroide em anéis e arcos e sinal alto em T2 lobulado.",
+   "explicacao": "**Infartos ósseos**: múltiplos, simétricos, borda **serpiginosa** e centro de gordura. Só investigar se surgirem destruição cortical ou massa.",
    "ref": "Helms — condições diversas",
    "img": {
     "src": "img/msk_infartos_osseos.jpg",
@@ -108,219 +111,237 @@
    }
   },
   {
-   "enunciado": "Na RM da cabeça femoral, o \"sinal da dupla linha\" em T2 é característico de:",
+   "enunciado": "Mulher com dor no quadril. RM: linha hipointensa **subcondral, convexa em relação à superfície articular e descontínua**, dentro de edema extenso. O achado favorece:",
    "opcoes": [
-    "Osteonecrose",
-    "Osteoporose transitória",
-    "Fratura de estresse",
-    "Metástase"
+    "Fratura subcondral por insuficiência",
+    "Osteonecrose em fase inicial",
+    "Osteoporose transitória sem fratura",
+    "Condroblastoma",
+    "Artrite séptica"
    ],
    "correta": 0,
-   "explicacao": "O sinal da dupla linha (linha interna de alto sinal de granulação e externa de baixo sinal de esclerose) é praticamente diagnóstico de **osteonecrose**.",
+   "explicacao": "Na **fratura por insuficiência**, a linha é irregular e paralela/convexa à superfície. Na **osteonecrose**, a banda é lisa, **côncava** e circunscreve o segmento necrótico, com dupla linha.",
    "ref": "Helms — condições diversas"
   },
   {
-   "enunciado": "Pelo estadiamento ARCO 2019, osteonecrose da cabeça femoral com fratura subcondral e depressão de 3 mm, sem osteoartrite, é estágio:",
+   "enunciado": "Osteonecrose da cabeça femoral: RM com banda típica e radiografia normal, sem fratura subcondral. Pelo ARCO 2019, o estágio é:",
    "opcoes": [
-    "IIIB",
-    "IIIA",
+    "I",
     "II",
+    "IIIA",
+    "IIIB",
     "IV"
    ],
    "correta": 0,
-   "explicacao": "Estágio III = fratura subcondral; **IIIA** se a depressão é **≤ 2 mm** e **IIIB** se **> 2 mm**. O estágio IV exige osteoartrite.",
+   "explicacao": "**I**: radiografia normal, RM alterada. **II**: radiografia alterada, sem fratura. **III**: fratura subcondral, com depressão **≤ 2 mm (A)** ou **> 2 mm (B)**. **IV**: osteoartrite.",
    "ref": "Helms — condições diversas"
   },
   {
-   "enunciado": "Ossificação ântero-lateral fluente de cinco corpos vertebrais torácicos contíguos, com discos preservados e sacroilíacas normais, indica:",
+   "enunciado": "TC de tórax de homem de 68 anos: ossificação anterolateral fluente de T5 a T10 à **direita**. A ausência de ossificação à esquerda é explicada por:",
    "opcoes": [
-    "DISH",
-    "Espondilite anquilosante",
-    "Osteoartrite degenerativa",
-    "Artrite psoriásica"
+    "Pulsação da aorta descendente",
+    "Mobilidade menor à esquerda",
+    "Pressão do esôfago",
+    "Drenagem da veia ázigo",
+    "Inserção do diafragma"
    ],
    "correta": 0,
-   "explicacao": "Critérios do **DISH**: ossificação de ≥ 4 corpos contíguos, discos relativamente preservados e **sacroilíacas sem erosão/anquilose**. Na espondilite anquilosante há sacroiliíte e sindesmófitos finos.",
+   "explicacao": "Na **DISH**, a pulsação **aórtica** parece inibir a ossificação à esquerda. Critérios: **≥ 4 corpos** contíguos, discos preservados e sacroilíacas sem erosão.",
    "ref": "Helms — condições diversas"
   },
   {
-   "enunciado": "Paciente diabético com úlcera plantar sob a cabeça do 1º metatarso. A radiografia é normal. O próximo exame mais adequado é:",
+   "enunciado": "Diabético com úlcera plantar que chega ao osso à sondagem. Radiografia normal. Segundo os critérios do ACR, qual o próximo exame e por quê?",
    "opcoes": [
-    "RM do pé",
-    "Cintilografia com leucócitos marcados como primeira escolha",
-    "TC sem contraste",
-    "Nenhum, pois a radiografia normal exclui osteomielite"
+    "RM, por mostrar a medula e a extensão de partes moles",
+    "Cintilografia trifásica, por ser específica no pé diabético",
+    "TC sem contraste, por detectar edema medular precoce",
+    "Radiografia em 48 horas, por mostrar periostite",
+    "US, por avaliar a medular do metatarsal"
    ],
    "correta": 0,
-   "explicacao": "Pelo ACR (atualização 2025), após radiografia negativa ou indeterminada, o próximo exame na maioria dos cenários é a **RM**. A radiografia leva 10 a 14 dias para mostrar alterações, então normal não exclui.",
+   "explicacao": "A radiografia pode demorar **10 a 14 dias** para se alterar. A **RM** (com ou sem contraste) detecta osteomielite, abscesso e trajeto fistuloso e orienta o nível de ressecção.",
    "ref": "Helms — condições diversas"
   },
   {
-   "enunciado": "Na RM do pé diabético, qual achado mais favorece osteomielite em vez de artropatia neuropática?",
+   "enunciado": "Diabético com pé de Charcot e úlcera plantar nova. Qual achado na RM mais sugere infecção sobreposta?",
    "opcoes": [
-    "Baixo sinal confluente em T1 na medula sob uma úlcera",
-    "Acometimento de várias articulações do mediopé",
-    "Edema subcondral em ambos os lados da articulação de Lisfranc",
-    "Ausência de úlcera ou trajeto fistuloso"
+    "Desaparecimento de cistos subcondrais vistos em exame anterior",
+    "Surgimento de corpos intra-articulares",
+    "Edema subcondral periarticular no mediopé",
+    "Subluxação tarsometatarsal",
+    "Derrame articular sem sinovite espessa"
    ],
    "correta": 0,
-   "explicacao": "Osteomielite costuma ser **focal**, **contígua à úlcera**, nos pontos de pressão, com **T1 baixo confluente** na medula. A neuropática acomete o **mediopé**, várias articulações, sem úlcera adjacente.",
+   "explicacao": "O sinal do osso **fantasma**, o **desaparecimento de cistos** e corpos livres, coleções e o trajeto da úlcera até o osso com **T1 confluente** indicam osteomielite sobre Charcot.",
    "ref": "Helms — condições diversas"
   },
   {
-   "enunciado": "Periostite bilateral e simétrica nas diáfises do rádio, ulna, tíbia e fíbula em fumante de 60 anos com baqueteamento digital sugere:",
+   "enunciado": "Fumante de 60 anos com baqueteamento digital e periostite simétrica de tíbias, fíbulas e antebraços. Após o tratamento eficaz da causa, espera-se que a periostite:",
    "opcoes": [
-    "Osteoartropatia hipertrófica (investigar câncer de pulmão)",
-    "Insuficiência venosa",
-    "Doença de Caffey",
-    "Osteomielite multifocal"
+    "Regrida",
+    "Progrida para fusão articular",
+    "Permaneça sem mudança por toda a vida",
+    "Transforme-se em osteossarcoma",
+    "Migre para as epífises"
    ],
    "correta": 0,
-   "explicacao": "A **osteoartropatia hipertrófica** dá periostite diafisária bilateral e simétrica, com dor e baqueteamento; a principal causa é o **câncer de pulmão**. A periostite da insuficiência venosa é mais ondulada e predomina nas pernas.",
+   "explicacao": "**Osteoartropatia hipertrófica**, em geral por **câncer de pulmão**. Dor e periostite podem regredir após ressecção ou tratamento. Na insuficiência venosa, a periostite se limita às pernas.",
    "ref": "Helms — condições diversas"
   },
   {
-   "enunciado": "Vértebras com depressão central \"em degrau\" das placas terminais (vértebras em \"H\") sugerem:",
+   "enunciado": "Adolescente com dores ósseas recorrentes e vértebras com depressão central em degrau. Qual germe é classicamente associado à osteomielite nessa doença, além do Staphylococcus aureus?",
    "opcoes": [
-    "Anemia falciforme",
-    "Doença de Paget",
+    "Salmonella",
+    "Pseudomonas",
+    "Kingella kingae",
+    "Mycobacterium tuberculosis",
+    "Brucella"
+   ],
+   "correta": 0,
+   "explicacao": "Vértebras em **H** por infarto central da placa: **anemia falciforme**. **Salmonella** é agente clássico nesses pacientes. Diferenciar infarto de osteomielite é difícil; coleção subperiosteal grande favorece infecção.",
+   "ref": "Helms — condições diversas"
+  },
+  {
+   "enunciado": "TC de crânio de idoso com perda auditiva: área lítica extensa e bem delimitada no osso frontal e no occipital, cruzando suturas, sem esclerose. Essa é qual fase e qual doença?",
+   "opcoes": [
+    "Fase lítica da doença de Paget",
+    "Fase blástica da doença de Paget",
+    "Fase ativa da displasia fibrosa",
+    "Fase inicial do hiperparatireoidismo",
+    "Fase difusa do mieloma"
+   ],
+   "correta": 0,
+   "explicacao": "**Osteoporose circunscrita** = Paget **lítico** no crânio. Evolui para a fase mista (\"flocos de algodão\"). A perda auditiva decorre do acometimento do osso temporal.",
+   "ref": "Helms — Condições diversas"
+  },
+  {
+   "enunciado": "Sobre a distribuição da doença de Paget em ossos longos, assinale a alternativa correta.",
+   "opcoes": [
+    "Começa em uma extremidade do osso e avança para a diáfise, com frente em chama",
+    "Começa na diáfise e avança simetricamente para as extremidades",
+    "Começa no periósteo e avança para a medular",
+    "Acomete só a metáfise e poupa a epífise",
+    "Acomete todos os ossos de modo simultâneo e simétrico"
+   ],
+   "correta": 0,
+   "explicacao": "A doença atinge a **região subarticular** e progride pela diáfise, com frente lítica em **chama ou folha de grama**. A exceção clássica é a **tíbia**, que pode começar na diáfise.",
+   "ref": "Helms — Condições diversas"
+  },
+  {
+   "enunciado": "Homem com Paget da pelve há anos com dor nova. RM: a medula pagética mantém sinal de **gordura** em T1. O significado é:",
+   "opcoes": [
+    "Improvável transformação sarcomatosa na área",
+    "Transformação sarcomatosa confirmada",
+    "Infecção sobreposta",
+    "Fase lítica recente",
+    "Metástase de próstata"
+   ],
+   "correta": 0,
+   "explicacao": "A **preservação da gordura medular** é forte argumento contra **sarcoma**. A suspeita cresce com massa de partes moles, destruição cortical e substituição da gordura.",
+   "ref": "Helms — Condições diversas"
+  },
+  {
+   "enunciado": "Mulher de 70 anos com vértebra L3 densa. Qual conjunto favorece Paget em relação a metástase blástica e linfoma?",
+   "opcoes": [
+    "Corpo aumentado, com cortical espessa em moldura",
+    "Corpo de tamanho normal, com esclerose homogênea",
+    "Corpo colapsado, com pedículo destruído",
+    "Corpo com escavação anterior e linfonodos",
+    "Corpo com faixas densas junto às placas"
+   ],
+   "correta": 0,
+   "explicacao": "A **expansão** do corpo e a cortical espessa (**moldura**) apontam **Paget**. Vértebra em marfim sem aumento: metástase ou linfoma (este com escavação anterior). Faixas nas placas: osteodistrofia renal.",
+   "ref": "Helms — Condições diversas"
+  },
+  {
+   "enunciado": "Radiografia em perfil de rã mostra linha lucente subcondral na cabeça femoral, com contorno ainda esférico. O significado para o estadiamento é:",
+   "opcoes": [
+    "Fratura subcondral, estágio III do ARCO",
+    "Fase inicial, estágio I do ARCO",
+    "Alteração sem fratura, estágio II do ARCO",
+    "Osteoartrite secundária, estágio IV do ARCO",
+    "Vácuo articular fisiológico, sem estágio"
+   ],
+   "correta": 0,
+   "explicacao": "O **sinal do crescente** é a **fratura subcondral** sob a placa, que precede ou acompanha o achatamento. É visto melhor em **rã**. Define estágio **III**.",
+   "ref": "Helms — Condições diversas"
+  },
+  {
+   "enunciado": "Mergulhador profissional com osteonecrose de cabeça umeral. O mecanismo proposto é:",
+   "opcoes": [
+    "Embolia gasosa por nitrogênio nos vasos intraósseos",
+    "Vasculite por crioglobulinas",
+    "Compressão extrínseca por derrame articular",
+    "Infiltração medular por macrófagos com lipídio",
+    "Trombose por hiperviscosidade de hemácias"
+   ],
+   "correta": 0,
+   "explicacao": "**Osteonecrose disbárica**: bolhas de **nitrogênio**. Gaucher: infiltração por macrófagos. Falciforme: oclusão por hemácias. Corticoide e álcool: fatores lipídicos e vasculares.",
+   "ref": "Helms — Condições diversas"
+  },
+  {
+   "enunciado": "Homem de 70 anos com ossificação fluente torácica e discos preservados. Qual achado **afasta** DISH pelos critérios de Resnick?",
+   "opcoes": [
+    "Erosões e anquilose intra-articular das sacroilíacas",
+    "Entesófitos volumosos nas cristas ilíacas",
+    "Ossificação de ligamentos iliolombares",
+    "Ossificação do ligamento longitudinal posterior cervical",
+    "Ponte óssea anterossuperior sobre a sacroilíaca"
+   ],
+   "correta": 0,
+   "explicacao": "A **sacroiliíte** com erosão ou fusão **intra-articular** aponta espondiloartrite. Na DISH pode haver **ponte extra-articular** (entesófito) na sacroilíaca.",
+   "ref": "Helms — Condições diversas"
+  },
+  {
+   "enunciado": "Diabético de 55 anos com pé quente, edemaciado e indolor, sem úlcera. Radiografia normal. A RM mostra edema periarticular no mediopé. A melhor interpretação é:",
+   "opcoes": [
+    "Charcot em fase aguda (estágio 0 de Eichenholtz)",
+    "Osteomielite hematogênica do mediopé",
+    "Gota tarsal aguda",
+    "Distrofia simpática com necrose",
+    "Fratura de Jones oculta"
+   ],
+   "correta": 0,
+   "explicacao": "Sem **úlcera**, osteomielite é improvável. **Charcot agudo** pode ter radiografia normal; imobilizar cedo evita o colapso de **Lisfranc**.",
+   "ref": "Helms — Condições diversas"
+  },
+  {
+   "enunciado": "Periostite espessa e nodular, dolorosa, com flúor sérico elevado, em paciente transplantado. O fármaco mais provavelmente implicado é:",
+   "opcoes": [
+    "Voriconazol",
+    "Tacrolimo",
+    "Prednisona",
+    "Aciclovir",
+    "Micofenolato"
+   ],
+   "correta": 0,
+   "explicacao": "O **voriconazol** de uso prolongado causa **periostite** nodular, multifocal e assimétrica, por excesso de **flúor**. A osteoartropatia hipertrófica dá periostite **lisa e simétrica** nas diáfises.",
+   "ref": "Helms — Condições diversas"
+  },
+  {
+   "enunciado": "Além da anemia falciforme, em qual doença a vértebra em H também é descrita?",
+   "opcoes": [
+    "Doença de Gaucher",
     "Osteoporose senil",
-    "Osteodistrofia renal"
-   ],
-   "correta": 0,
-   "explicacao": "As vértebras em \"H\" resultam de **infartos** na porção central da placa terminal (irrigada por vasos terminais) e são muito sugestivas de **anemia falciforme**.",
-   "ref": "Helms — condições diversas"
-  },
-  {
-   "enunciado": "Doença de Paget na fase lítica no crânio aparece como:",
-   "opcoes": [
-    "Osteoporose circunscrita",
-    "Crânio em sal e pimenta",
-    "Hiperostose frontal interna",
-    "Crânio em escova"
-   ],
-   "correta": 0,
-   "explicacao": "Fase lítica do Paget no crânio = **osteoporose circunscrita**; na tíbia, lesão em 'folha de grama/chama de vela'.",
-   "ref": "Helms — Condições diversas"
-  },
-  {
-   "enunciado": "Doença de Paget na fase mista tipicamente:",
-   "opcoes": [
-    "Espessa a cortical, engrossa as trabéculas e aumenta o osso",
-    "Reduz o tamanho do osso",
-    "Poupa as epífises",
-    "Causa periostite em raios de sol"
-   ],
-   "correta": 0,
-   "explicacao": "**Paget**: osso **aumentado**, cortical espessa, trabéculas grosseiras; começa na extremidade do osso longo.",
-   "ref": "Helms — Condições diversas"
-  },
-  {
-   "enunciado": "Transformação sarcomatosa na doença de Paget é sugerida por:",
-   "opcoes": [
-    "Área lítica destrutiva com massa de partes moles",
-    "Aumento do osso",
-    "Espessamento cortical",
-    "Vértebra em moldura"
-   ],
-   "correta": 0,
-   "explicacao": "Destruição lítica com **massa** em osso pagético sugere **sarcoma** (raro, prognóstico ruim).",
-   "ref": "Helms — Condições diversas"
-  },
-  {
-   "enunciado": "Vértebra em 'moldura de quadro' (picture frame) é típica de:",
-   "opcoes": [
     "Doença de Paget",
-    "Osteoporose",
-    "Hemangioma",
+    "Mieloma múltiplo",
     "Osteodistrofia renal"
    ],
    "correta": 0,
-   "explicacao": "**Moldura**: espessamento cortical periférico na vértebra pagética.",
+   "explicacao": "O **infarto da porção central** da placa ocorre na **falciforme** e, menos vezes, na **doença de Gaucher**. Na osteoporose, a depressão é **bicôncava** e suave (\"vértebra em peixe\").",
    "ref": "Helms — Condições diversas"
   },
   {
-   "enunciado": "Na osteonecrose da cabeça femoral, o 'sinal do crescente' na radiografia indica:",
+   "enunciado": "Idoso com mielopatia progressiva. Observe a TC sagital. Qual estrutura ossificada explica melhor a compressão da medula?",
    "opcoes": [
-    "Colapso subcondral (estágio avançado)",
-    "Fase inicial sem alteração",
-    "Cura",
-    "Infecção"
+    "Ligamento longitudinal posterior",
+    "Ligamento longitudinal anterior",
+    "Ligamento amarelo",
+    "Membrana tectória",
+    "Ligamento nucal"
    ],
    "correta": 0,
-   "explicacao": "**Crescente** subcondral = fratura subcondral/colapso, estágio avançado (ARCO 3).",
-   "ref": "Helms — Condições diversas"
-  },
-  {
-   "enunciado": "Fatores de risco de osteonecrose incluem:",
-   "opcoes": [
-    "Corticoterapia, álcool, anemia falciforme e doença de Gaucher",
-    "Hipotireoidismo e gota apenas",
-    "Exercício físico",
-    "Osteoartrite"
-   ],
-   "correta": 0,
-   "explicacao": "Corticoide, álcool, falciforme, Gaucher, LES, radiação, mergulho (disbárica).",
-   "ref": "Helms — Condições diversas"
-  },
-  {
-   "enunciado": "Hiperostose esquelética difusa idiopática (DISH) exige:",
-   "opcoes": [
-    "Ossificação fluente anterolateral de pelo menos 4 corpos vertebrais contíguos com discos preservados",
-    "Sacroiliíte bilateral",
-    "Sindesmófitos marginais finos",
-    "Redução acentuada dos discos"
-   ],
-   "correta": 0,
-   "explicacao": "**DISH**: ponte anterolateral em ≥ 4 vértebras, discos preservados, sacroilíacas normais (sem erosões).",
-   "ref": "Helms — Condições diversas"
-  },
-  {
-   "enunciado": "Na artropatia de Charcot do pé diabético, a forma mais comum acomete:",
-   "opcoes": [
-    "Articulações de Lisfranc (tarsometatarsais)",
-    "Tornozelo isoladamente",
-    "Hálux apenas",
-    "Calcâneo"
-   ],
-   "correta": 0,
-   "explicacao": "Charcot no diabético é mais comum no **médio-pé (Lisfranc/Chopart)**: os 5 'D' (destruição, densidade, debris, desorganização, deslocamento).",
-   "ref": "Helms — Condições diversas"
-  },
-  {
-   "enunciado": "Osteoartropatia hipertrófica (periostite bilateral das diáfises com baqueteamento) associa-se principalmente a:",
-   "opcoes": [
-    "Neoplasias intratorácicas (ex.: câncer de pulmão)",
-    "Osteoporose",
-    "Gota",
-    "Raquitismo"
-   ],
-   "correta": 0,
-   "explicacao": "**Osteoartropatia hipertrófica**: câncer de pulmão, doenças pulmonares crônicas, cardiopatias cianóticas.",
-   "ref": "Helms — Condições diversas"
-  },
-  {
-   "enunciado": "Na anemia falciforme, vértebras com depressão central das placas em degrau ('em H') decorrem de:",
-   "opcoes": [
-    "Infartos da porção central da placa terminal",
-    "Osteoporose",
-    "Fraturas por estresse",
-    "Infecção"
-   ],
-   "correta": 0,
-   "explicacao": "**Vértebra em H (Lincoln log)**: infarto da porção central da placa terminal na falciforme.",
-   "ref": "Helms — Condições diversas"
-  },
-  {
-   "enunciado": "TC sagital cervical de idoso mostra ossificação anterior fluente e ossificação do ligamento longitudinal posterior. Diagnóstico e risco associado:",
-   "opcoes": [
-    "DISH; estreitamento do canal cervical",
-    "Espondilite anquilosante; sacroiliíte",
-    "Paget; sarcoma",
-    "Metástases blásticas; fratura"
-   ],
-   "correta": 0,
-   "explicacao": "DISH associa-se à OLLP.",
+   "explicacao": "A ossificação **anterior** fluente (DISH) causa disfagia. A do **longitudinal posterior** estreita o **canal** e causa mielopatia; as duas coexistem com frequência.",
    "ref": "Helms — condições diversas",
    "img": {
     "src": "img/msk_dish_cervical_olpl.jpg",
@@ -331,15 +352,16 @@
    }
   },
   {
-   "enunciado": "Radiografia da tíbia distal de adolescente mostra lesão lítica metafisária bem definida que se confirmou ser osteomielite estafilocócica subaguda. Nome dessa lesão:",
+   "enunciado": "Adolescente com dor no tornozelo há 2 meses, sem febre. Observe a radiografia. Que aspecto da lesão favorece infecção subaguda em relação a fibroma não ossificante?",
    "opcoes": [
-    "Abscesso de Brodie",
-    "Sequestro",
-    "Tumor de Ewing",
-    "Fibroma não ossificante"
+    "Posição central na metáfise, com esclerose de transição gradual",
+    "Posição cortical excêntrica, com halo fino lobulado",
+    "Expansão com casca cortical fina",
+    "Matriz calcificada em anéis e arcos",
+    "Fragmento cortical caído"
    ],
    "correta": 0,
-   "explicacao": "Osteomielite subaguda.",
+   "explicacao": "O **abscesso de Brodie** é lítico, metafisário **intramedular**, com **esclerose reativa** que se perde no osso normal. O FNO é cortical, excêntrico, com halo nítido.",
    "ref": "Helms — condições diversas",
    "img": {
     "src": "img/msk_abscesso_brodie.jpg",
@@ -350,75 +372,81 @@
    }
   },
   {
-   "enunciado": "Na osteomielite crônica, o fragmento de osso morto isolado chama-se:",
+   "enunciado": "Homem com fístula crônica na tíbia. A TC mostra fragmento denso dentro de cavidade, envolto por osso neoformado com orifício cortical. As estruturas são, na ordem:",
    "opcoes": [
-    "Sequestro",
-    "Invólucro",
-    "Cloaca",
-    "Involucrum fistuloso"
+    "Sequestro, invólucro e cloaca",
+    "Invólucro, sequestro e cloaca",
+    "Cloaca, sequestro e invólucro",
+    "Sequestro, cloaca e invólucro",
+    "Nidus, invólucro e sequestro"
    ],
    "correta": 0,
-   "explicacao": "TC mostra melhor.",
+   "explicacao": "**Sequestro**: osso morto, denso. **Invólucro**: osso novo ao redor. **Cloaca**: abertura que drena pus. O sequestro mantém a infecção e precisa ser retirado; a **TC** o mostra melhor.",
    "ref": "Helms — condições diversas"
   },
   {
-   "enunciado": "Abertura no invólucro por onde drena o pus:",
+   "enunciado": "Qual achado na TC ou na RM indica osteomielite crônica **ativa**?",
    "opcoes": [
-    "Cloaca",
-    "Sequestro",
-    "Seio de Marjolin",
-    "Penumbra"
+    "Sequestro com coleção e trajeto fistuloso que realça",
+    "Espessamento cortical com medula gordurosa",
+    "Esclerose medular sem edema",
+    "Deformidade diafisária estável em dois exames",
+    "Cavidade antiga preenchida por gordura"
    ],
    "correta": 0,
-   "explicacao": "Osteomielite crônica.",
+   "explicacao": "**Sequestro, abscesso, fístula** e edema medular apontam **atividade**. Cortical espessa e medula gordurosa estáveis sugerem sequela.",
    "ref": "Helms — condições diversas"
   },
   {
-   "enunciado": "Complicação tardia de fístula crônica de osteomielite:",
+   "enunciado": "Paciente com fístula crônica há 25 anos passa a ter sangramento, dor e massa vegetante com destruição óssea. O diagnóstico mais provável é:",
    "opcoes": [
-    "Carcinoma espinocelular do trajeto",
-    "Osteossarcoma",
-    "Linfoma",
-    "Melanoma"
+    "Carcinoma espinocelular no trajeto",
+    "Osteossarcoma secundário",
+    "Linfoma ósseo primário",
+    "Actinomicose cervical",
+    "Granuloma piogênico"
    ],
    "correta": 0,
-   "explicacao": "Úlcera de Marjolin.",
+   "explicacao": "O **carcinoma espinocelular** (Marjolin) surge em fístulas de longa data, em pequena parcela dos casos. Mudança do padrão de drenagem, **massa** e destruição pedem **biópsia**.",
    "ref": "Helms — condições diversas"
   },
   {
-   "enunciado": "Critério que diferencia DISH de espondilite anquilosante:",
+   "enunciado": "Coluna torácica com ossificação anterior em ponte. Qual achado favorece espondilite anquilosante em relação a DISH?",
    "opcoes": [
-    "Sacroilíacas sem erosão nem anquilose intra-articular",
-    "Sindesmófitos marginais finos",
-    "Início em jovens",
-    "Anquilose das facetas"
+    "Sindesmófitos finos e verticais, com facetas anquilosadas",
+    "Ossificação espessa, separada do corpo por linha lucente",
+    "Ossificação à direita, com discos preservados",
+    "Entesófitos exuberantes no olécrano e na patela",
+    "Início após os 60 anos em diabético"
    ],
    "correta": 0,
-   "explicacao": "DISH preserva as sacroilíacas.",
+   "explicacao": "**EA**: ossificação do **ânulo** (fina, marginal) com **facetas e sacroilíacas** fundidas. **DISH**: ossificação do **ligamento longitudinal anterior**, espessa, com fenda lucente.",
    "ref": "Helms — condições diversas"
   },
   {
-   "enunciado": "Sintoma que pode resultar de osteófitos cervicais anteriores volumosos na DISH:",
+   "enunciado": "Homem de 72 anos com disfagia para sólidos e DISH cervical. Qual exame relaciona melhor o osteófito com o sintoma?",
    "opcoes": [
-    "Disfagia",
-    "Ptose",
-    "Hematúria",
-    "Claudicação intermitente"
+    "Videofluoroscopia da deglutição",
+    "Radiografia com flexão e extensão",
+    "Cintilografia óssea",
+    "RM com contraste da coluna",
+    "Densitometria da coluna"
    ],
    "correta": 0,
-   "explicacao": "Compressão esofágica.",
+   "explicacao": "A **videofluoroscopia** mostra a impressão do osteófito e exclui outra causa. Os níveis **C4-C6**, junto à cartilagem cricoide, são os mais sintomáticos.",
    "ref": "Helms — condições diversas"
   },
   {
-   "enunciado": "Na RM, o halo com sinal discretamente alto em T1 ao redor de uma cavidade óssea sugere:",
+   "enunciado": "O sinal da penumbra em T1, na osteomielite subaguda, corresponde a:",
    "opcoes": [
-    "Abscesso (sinal da penumbra)",
-    "Encondroma",
-    "Metástase",
-    "Cisto ósseo simples"
+    "Tecido de granulação vascularizado na parede da cavidade",
+    "Pus proteináceo no centro da cavidade",
+    "Esclerose reativa ao redor da lesão",
+    "Gordura medular preservada",
+    "Hemorragia subaguda no centro"
    ],
    "correta": 0,
-   "explicacao": "Tecido de granulação.",
+   "explicacao": "A orla de sinal **um pouco maior que o músculo e o pus** em T1 é **granulação**. O pus é hipointenso, e a esclerose externa é escura em todas as sequências.",
    "ref": "Helms — condições diversas"
   }
  ],

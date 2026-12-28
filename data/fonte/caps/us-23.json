@@ -21,63 +21,68 @@
  ],
  "questoes": [
   {
-   "enunciado": "Transdutor padrão para o US musculoesquelético superficial:",
+   "enunciado": "Paciente com suspeita de sinovite nas interfalângicas. Qual transdutor oferece a melhor combinação de resolução e contato?",
    "opcoes": [
-    "Linear de alta frequência",
-    "Convexo de 2 MHz",
-    "Endocavitário",
-    "Setorial cardíaco"
+    "Linear compacto (hockey stick) acima de 15 MHz",
+    "Linear de 5 a 7 MHz",
+    "Convexo de 2 a 5 MHz",
+    "Microconvexo de 5 a 8 MHz",
+    "Setorial de 2 a 4 MHz"
    ],
    "correta": 0,
-   "explicacao": "Compactos para dedos.",
+   "explicacao": "Estruturas **superficiais** pedem **alta frequência**; a base pequena do **hockey stick** acompanha articulações curvas. O convexo fica para quadril e regiões profundas.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Modo Doppler preferido para sinovite e neovascularização:",
+   "enunciado": "No US de artrite inicial, o power Doppler não mostra sinal em sinóvia espessada. Antes de laudar inativa, qual ajuste é mais adequado?",
    "opcoes": [
-    "Doppler de amplitude (power) com PRF baixa",
-    "Doppler pulsado com PRF alta",
-    "Modo M",
-    "Doppler com filtro alto"
+    "Reduzir PRF e filtro de parede e aliviar a pressão",
+    "Aumentar PRF e filtro de parede e manter a pressão",
+    "Aumentar o ganho do modo B e a profundidade",
+    "Trocar para Doppler contínuo",
+    "Fletir a articulação ao máximo"
    ],
    "correta": 0,
-   "explicacao": "Fluxo lento.",
+   "explicacao": "Fluxo sinovial é **lento**: **PRF baixa** (cerca de 0,5 a 1 kHz), **filtro baixo**, ganho logo abaixo do ruído, bastante gel e articulação relaxada.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Por que usar pressão mínima com o transdutor no Doppler de partes moles?",
+   "enunciado": "Dois examinadores divergem sobre hiperemia em tendão patelar com tendinopatia: um examina em flexão, outro em extensão. Qual a explicação?",
    "opcoes": [
-    "A compressão abole o fluxo lento",
-    "Para reduzir anisotropia",
-    "Para aumentar a frequência",
-    "Não importa"
+    "A flexão tensiona o tendão e reduz os neovasos detectáveis",
+    "A flexão relaxa o tendão e aumenta o ruído de cor",
+    "A extensão causa anisotropia do Doppler",
+    "A extensão comprime os vasos de Hoffa",
+    "A posição só altera a medida de espessura"
    ],
    "correta": 0,
-   "explicacao": "Falso-negativo.",
+   "explicacao": "**Tensão do tendão** e **pressão do transdutor** apagam o fluxo. Pesquisar neovasos com o tendão **relaxado** (joelho estendido) e medir com leve flexão.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Ferramenta para mostrar uma rotura longa com retração em uma única imagem:",
+   "enunciado": "Paciente com rotura completa e retração de 9 cm do bíceps. O cirurgião pede a medida entre os cotos em uma só imagem. Qual recurso usar e qual sua principal fonte de erro?",
    "opcoes": [
-    "Campo de visão estendido (panorâmico)",
-    "Modo M",
-    "Doppler espectral",
-    "Harmônica"
+    "Campo de visão estendido; variação da velocidade e do trajeto da varredura",
+    "Imagem composta espacial; variação da frequência harmônica",
+    "Imagem trapezoidal; perda da relação sinal-ruído na superfície",
+    "Elastografia por deformação; excesso de pré-compressão",
+    "Doppler de amplitude; variação do filtro de parede"
    ],
    "correta": 0,
-   "explicacao": "Panorâmico.",
+   "explicacao": "O **campo de visão estendido** registra quadros sucessivos. Movimento irregular ou trajeto curvo **distorce as medidas**. Confirmar a retração marcando os cotos na pele.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Padrão normal do tendão (imagem) no eixo longo:",
+   "enunciado": "Observe o US longitudinal do ombro. O tendão tem ecotextura homogênea. Se um segmento dele ficasse escuro só na porção curva, junto à inserção, a melhor explicação e a manobra seriam:",
    "opcoes": [
-    "Fibrilar ecogênico, linhas paralelas",
-    "Favo de mel",
-    "Céu estrelado",
-    "Anecoico"
+    "Anisotropia; inclinar o feixe até ficar perpendicular às fibras",
+    "Rotura parcial; comprimir o tendão com o transdutor",
+    "Tendinopatia; ligar o power Doppler",
+    "Calcificação; reduzir a frequência",
+    "Sombra lateral; aumentar o ganho"
    ],
    "correta": 0,
-   "explicacao": "Rótulos da fonte.",
+   "explicacao": "O tendão normal é **fibrilar e ecogênico**. Onde ele se **curva**, o feixe deixa de ser perpendicular e surge falsa hipoecogenicidade. Lesão real **persiste** após a correção.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações",
    "img": {
     "src": "img/us_supraespinal_longitudinal.jpg",
@@ -88,111 +93,120 @@
    }
   },
   {
-   "enunciado": "Aspecto do músculo no eixo curto:",
+   "enunciado": "No eixo curto, um músculo aparece difusamente **hiperecoico**, com perda dos septos e sombra parcial do osso subjacente. Isso indica:",
    "opcoes": [
-    "Céu estrelado (septos ecogênicos em fundo hipoecoico)",
-    "Fibrilar compacto",
-    "Favo de mel",
-    "Anecoico homogêneo"
+    "Infiltração gordurosa por denervação ou rotura crônica",
+    "Edema agudo pós-exercício",
+    "Contratura fisiológica",
+    "Hematoma liquefeito",
+    "Anisotropia muscular"
    ],
    "correta": 0,
-   "explicacao": "No longo: penado.",
+   "explicacao": "O músculo normal é **hipoecoico** com septos ecogênicos (\"céu estrelado\" no eixo curto, penado no longo). **Gordura e fibrose** aumentam a ecogenicidade (escala de Heckmatt).",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Aspecto do nervo periférico no eixo curto:",
+   "enunciado": "No punho, como diferenciar o nervo mediano dos tendões flexores no eixo curto?",
    "opcoes": [
-    "Favo de mel (fascículos hipoecoicos e epineuro ecogênico)",
-    "Fibrilar",
-    "Penado",
-    "Anecoico"
+    "O nervo é fascicular e muda menos com a inclinação do transdutor",
+    "O nervo é fibrilar e muda mais com a inclinação do transdutor",
+    "O nervo fica profundo aos flexores profundos",
+    "O nervo é anecoico e compressível",
+    "O nervo desliza mais que os tendões na flexão dos dedos"
    ],
    "correta": 0,
-   "explicacao": "Menos anisotrópico que o tendão.",
+   "explicacao": "**Nervo**: \"**favo de mel**\", menos **anisotrópico**, desliza pouco e pode ser seguido até o antebraço, entre os flexores superficial e profundo. **Tendão**: fibrilar, muito anisotrópico.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Estrutura mais sujeita à anisotropia:",
+   "enunciado": "Ordene as estruturas da mais para a menos anisotrópica ao US:",
    "opcoes": [
-    "Tendão",
-    "Nervo",
-    "Gordura",
-    "Cartilagem hialina"
+    "Tendão, ligamento, músculo e nervo",
+    "Nervo, músculo, ligamento e tendão",
+    "Músculo, nervo, tendão e ligamento",
+    "Ligamento, nervo, tendão e músculo",
+    "Nervo, tendão, músculo e ligamento"
    ],
    "correta": 0,
-   "explicacao": "Tendões > ligamentos > nervos.",
+   "explicacao": "O **tendão** é o mais anisotrópico, pela organização paralela do colágeno. O fenômeno pode ajudar a **localizar** um tendão em meio à gordura ecogênica.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Correção da anisotropia:",
+   "enunciado": "Durante o exame do supraespinal, o foco hipoecoico na inserção some ao bascular o transdutor (manobra heel-toe). Qual a melhor conduta?",
    "opcoes": [
-    "Angular o transdutor até ficar perpendicular às fibras",
-    "Aumentar o ganho",
-    "Usar Doppler",
-    "Trocar para convexo"
+    "Considerar anisotropia e não descrever lesão",
+    "Descrever tendinopatia focal leve",
+    "Descrever rotura parcial articular pequena",
+    "Repetir com contraste por microbolhas",
+    "Solicitar RM para excluir rotura oculta"
    ],
    "correta": 0,
-   "explicacao": "Heel-toe.",
+   "explicacao": "A **anisotropia** surge quando o feixe não está a **90°** das fibras. O foco que desaparece com a correção **não** é lesão. Tendinopatia e rotura persistem em **dois planos**.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Artefato típico de corpo estranho metálico ou vidro:",
+   "enunciado": "Fragmento de vidro na mão, com radiografia não disponível. Qual aspecto diferencia vidro ou metal de madeira ao US?",
    "opcoes": [
-    "Reverberação/cauda de cometa",
-    "Reforço posterior",
-    "Anisotropia",
-    "Espelho"
+    "Vidro e metal dão reverberação; madeira dá sombra",
+    "Vidro e metal dão reforço posterior; madeira dá reverberação",
+    "Vidro e metal são anecoicos; madeira é hiperecoica",
+    "Vidro e metal dão sombra limpa; madeira é isoecoica",
+    "Todos têm o mesmo artefato posterior"
    ],
    "correta": 0,
-   "explicacao": "Madeira costuma ter sombra.",
+   "explicacao": "Todos são **hiperecoicos**. **Metal e vidro**: reverberação ou cauda de cometa. **Madeira**: sombra; é **radiolucente**, o que dá ao US papel decisivo.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Reforço acústico posterior sugere:",
+   "enunciado": "Nódulo hipoecoico homogêneo no punho com **reforço acústico posterior**. Qual tumor sólido pode apresentar esse artefato e ser confundido com gânglio?",
    "opcoes": [
-    "Lesão líquida (cisto, bursa)",
-    "Calcificação",
-    "Metal",
-    "Osso"
+    "Schwannoma",
+    "Lipoma",
+    "Tofo gotoso",
+    "Fibromatose palmar",
+    "Osteocondroma"
    ],
    "correta": 0,
-   "explicacao": "Diferencia de sólido hipoecoico.",
+   "explicacao": "O reforço indica **baixa atenuação**, não obrigatoriamente líquido. **Schwannoma** e tumor de células gigantes da bainha podem mostrá-lo. **Doppler** e compressibilidade ajudam.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Tendão espessado, hipoecoico, com neovascularização e sem defeito:",
+   "enunciado": "Tendão do calcâneo espessado, com áreas anecoicas lineares que **não** atingem as superfícies, e neovasos. A descrição mais precisa é:",
    "opcoes": [
-    "Tendinopatia",
-    "Rotura completa",
-    "Tenossinovite isolada",
-    "Normal"
+    "Tendinopatia com rotura intrassubstancial",
+    "Rotura completa com hiato",
+    "Rotura parcial da superfície anterior",
+    "Peritendinite isolada",
+    "Xantoma"
    ],
    "correta": 0,
-   "explicacao": "Doppler positivo.",
+   "explicacao": "**Fendas anecoicas internas** são roturas **intrassubstanciais**. Rotura **parcial** alcança uma superfície; **completa**, as duas. A peritendinite poupa a ecotextura do tendão.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Líquido e espessamento sinovial com hiperemia dentro da bainha tendínea:",
+   "enunciado": "Paciente com dor no 1º compartimento extensor. Qual variante anatômica no US prediz falha da infiltração?",
    "opcoes": [
-    "Tenossinovite",
-    "Tendinopatia",
-    "Rotura",
-    "Bursite"
+    "Septo que separa o abdutor longo do extensor curto do polegar",
+    "Tendão acessório do extensor longo do polegar",
+    "Ventre muscular baixo do extensor do indicador",
+    "Artéria mediana persistente",
+    "Nervo radial superficial bífido"
    ],
    "correta": 0,
-   "explicacao": "Bainha sinovial.",
+   "explicacao": "Na **tenossinovite de De Quervain**, o **septo** cria dois túneis. O fármaco deve chegar aos dois, sobretudo ao do **extensor curto do polegar**. US: bainha espessa, líquido e hiperemia.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Radiografia e US do tornozelo (imagem) com interrupção do tendão ao longo de vários centímetros:",
+   "enunciado": "Observe a radiografia e o US do tornozelo, com a extensão da lesão marcada em vermelho. Qual estrutura íntegra pode levar o clínico a acreditar que a lesão é parcial?",
    "opcoes": [
-    "Rotura completa do tendão do calcâneo",
-    "Tendinopatia insercional",
-    "Bursite retrocalcânea",
-    "Fratura do calcâneo"
+    "Tendão do plantar delgado",
+    "Tendão do fibular longo",
+    "Tendão do tibial anterior",
+    "Fáscia plantar",
+    "Ligamento deltoide"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "Há **rotura completa** do tendão do calcâneo. O **plantar delgado**, medial, costuma permanecer íntegro e pode ser confundido com fibras residuais. Flexores profundos também mantêm alguma flexão plantar.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações",
    "img": {
     "src": "img/us_ruptura_aquiles.jpg",
@@ -203,39 +217,42 @@
    }
   },
   {
-   "enunciado": "Local típico da rotura do Aquiles:",
+   "enunciado": "Rotura completa do tendão do calcâneo a 5 cm da inserção. Por que essa região é a mais vulnerável?",
    "opcoes": [
-    "2-6 cm acima da inserção",
-    "Na junção com o sóleo apenas",
-    "Na inserção sempre",
-    "No calcâneo"
+    "Porque fica entre a irrigação da junção miotendínea e a da inserção",
+    "Porque recebe a inserção do plantar delgado",
+    "Porque é coberta por bainha sinovial",
+    "Porque contém fibrocartilagem",
+    "Porque é o ponto de maior diâmetro do tendão"
    ],
    "correta": 0,
-   "explicacao": "Zona hipovascular.",
+   "explicacao": "A zona de **2 a 6 cm** é menos vascularizada e sofre torção das fibras. O tendão tem **paratendão**, e **não** bainha sinovial.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Na rotura do Aquiles, por que avaliar em flexão plantar?",
+   "enunciado": "Rotura completa do tendão do calcâneo: hiato de 3 cm em posição neutra que fecha para 4 mm em flexão plantar. Essa informação:",
    "opcoes": [
-    "Verificar a aposição dos cotos (gap)",
-    "Medir a espessura normal",
-    "Avaliar o nervo sural",
-    "Ver a fáscia plantar"
+    "Favorece a possibilidade de tratamento conservador",
+    "Indica lesão crônica irreparável",
+    "Mostra que a rotura é parcial",
+    "Indica interposição do plantar delgado",
+    "Contraindica o tratamento conservador"
    ],
    "correta": 0,
-   "explicacao": "Decisão terapêutica.",
+   "explicacao": "O exame **dinâmico** mede a **aposição** dos cotos. Hiato pequeno em flexão plantar é um dos critérios para tratamento **funcional** não cirúrgico. Relatar também gordura interposta.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "US panorâmico (imagem) com hematoma e músculo retraído após esforço:",
+   "enunciado": "Observe o US panorâmico: braço normal (acima) e braço após esforço (abaixo). A lesão ocorreu na porção proximal. Em relação à força, o déficit costuma ser:",
    "opcoes": [
-    "Rotura do tendão do bíceps",
-    "Tendinopatia calcária",
-    "Lipoma",
-    "Miosite ossificante"
+    "Pequeno, porque a cabeça curta do bíceps permanece íntegra",
+    "Grande, com perda da maior parte da supinação",
+    "Grande, com perda da extensão do cotovelo",
+    "Ausente na flexão, com perda da rotação externa do ombro",
+    "Grande, com incapacidade de abduzir o ombro"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "A rotura da **cabeça longa** proximal gera deformidade de **Popeye** com perda funcional pequena. A rotura **distal** reduz muito a **supinação** e costuma ser operada.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações",
    "img": {
     "src": "img/us_ruptura_biceps_panoramica.jpg",
@@ -246,87 +263,94 @@
    }
   },
   {
-   "enunciado": "Local típico das lesões musculares por estiramento:",
+   "enunciado": "Jogador de futebol com dor posterior na coxa durante corrida. US: área hipoecoica com desorganização das fibras ao redor de um septo ecogênico. O músculo mais acometido é:",
    "opcoes": [
-    "Junção miotendínea",
-    "Ventre central sempre",
-    "Origem óssea",
-    "Fáscia superficial"
+    "Cabeça longa do bíceps femoral",
+    "Semimembranoso",
+    "Semitendíneo",
+    "Cabeça curta do bíceps femoral",
+    "Adutor magno"
    ],
    "correta": 0,
-   "explicacao": "Músculos biarticulares.",
+   "explicacao": "Estiramentos ocorrem na **junção miotendínea** de músculos **biarticulares**. Na corrida, predomina a **cabeça longa do bíceps femoral**; no alongamento extremo, o semimembranoso. Extensão ao **tendão central** retarda o retorno.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Perna de tenista corresponde a lesão do:",
+   "enunciado": "Homem de 45 anos com \"pedrada\" na panturrilha. US: coleção entre o gastrocnêmio medial e o sóleo. A lesão responsável mais comum é:",
    "opcoes": [
-    "Gastrocnêmio medial",
-    "Sóleo",
-    "Tibial anterior",
-    "Fibular longo"
+    "Desinserção distal do gastrocnêmio medial na aponeurose",
+    "Rotura do tendão do calcâneo",
+    "Rotura do ventre do sóleo",
+    "Rotura de cisto de Baker",
+    "Trombose da veia fibular"
    ],
    "correta": 0,
-   "explicacao": "Junção miotendínea.",
+   "explicacao": "\"**Perna de tenista**\": junção miotendínea **distal** do **gastrocnêmio medial**. A rotura do plantar delgado é menos comum e dá coleção no mesmo plano. Avaliar **TVP** associada.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Evolução ultrassonográfica do hematoma muscular:",
+   "enunciado": "Hematoma muscular da coxa em paciente sem trauma nem anticoagulante, que cresce em 8 semanas. A conduta mais adequada é:",
    "opcoes": [
-    "Ecogênico agudo → heterogêneo → hipo/anecoico",
-    "Sempre anecoico",
-    "Sempre calcificado",
-    "Ecogênico permanente"
+    "RM com contraste, por suspeita de sarcoma hemorrágico",
+    "Drenagem e alta, pois hematoma cresce por semanas",
+    "Repetir US em 6 meses",
+    "Fisioterapia com calor local",
+    "Antibiótico empírico"
    ],
    "correta": 0,
-   "explicacao": "Liquefação.",
+   "explicacao": "O hematoma vai de **ecogênico** a **heterogêneo** e **anecoico**, e **diminui**. Crescimento, nódulo sólido com **Doppler** ou ausência de trauma obrigam a excluir **sarcoma**.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Lesão pós-traumática com calcificação periférica em semanas (padrão zonal):",
+   "enunciado": "Massa dolorosa no braquial 4 semanas após contusão. US: centro hipoecoico e faixa ecogênica periférica com sombra. Em relação à radiografia, o US:",
    "opcoes": [
-    "Miosite ossificante",
-    "Osteossarcoma",
-    "Lipoma",
-    "Gânglio"
+    "Detecta a mineralização periférica mais cedo",
+    "Detecta a mineralização mais tarde",
+    "É inferior em qualquer fase",
+    "Só é útil após a maturação óssea",
+    "Confirma malignidade pela sombra"
    ],
    "correta": 0,
-   "explicacao": "Maduro na periferia.",
+   "explicacao": "Padrão **zonal** de **miosite ossificante**. O **US** pode mostrar a mineralização periférica cerca de **2 semanas** antes da radiografia. Confirmar com TC, se houver dúvida.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Hérnia muscular é melhor demonstrada:",
+   "enunciado": "Corredor com nódulo na face anterolateral da perna que aparece em ortostase. US em repouso normal. Qual o achado esperado com contração ou em pé?",
    "opcoes": [
-    "Com contração muscular (exame dinâmico)",
-    "Em repouso",
-    "Com Doppler",
-    "Com elastografia"
+    "Protrusão de músculo normal por defeito da fáscia",
+    "Dilatação de veia perfurante com refluxo",
+    "Massa hipoecoica com nervo nos polos",
+    "Coleção anecoica com colo articular",
+    "Lipoma móvel sobre a fáscia"
    ],
    "correta": 0,
-   "explicacao": "Defeito fascial.",
+   "explicacao": "A **hérnia muscular** predomina no **tibial anterior**, onde o nervo **fibular superficial** perfura a fáscia. O exame **dinâmico** e com pouca pressão é essencial.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Pelo OMERACT, o derrame articular é:",
+   "enunciado": "Paciente com artrite reumatoide. US da metacarpofalângica: material intra-articular hipoecoico, **não deslocável**, pouco compressível, **sem** sinal ao power Doppler. A interpretação correta é:",
    "opcoes": [
-    "Anecoico/hipoecoico, deslocável e compressível, sem Doppler",
-    "Não deslocável com Doppler",
-    "Hiperecoico fixo",
-    "Cortical interrompida"
+    "Hipertrofia sinovial sem hiperemia detectável",
+    "Derrame articular simples",
+    "Sinovite excluída pelo Doppler negativo",
+    "Tenossinovite dos extensores",
+    "Cartilagem hialina normal"
    ],
    "correta": 0,
-   "explicacao": "Hipertrofia sinovial não é deslocável.",
+   "explicacao": "Pelo **OMERACT**, a **hipertrofia sinovial** é definida no modo B: não deslocável e pouco compressível, **com ou sem** Doppler. O derrame é deslocável e sem fluxo.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Recesso suprapatelar com conteúdo (imagem) classificado pela fonte como derrame do joelho. Como diferenciar derrame de hipertrofia sinovial?",
+   "enunciado": "Observe o US do recesso suprapatelar. Há conteúdo hipoecoico e tecido ecogênico interno. Qual manobra ajuda a separar líquido de hipertrofia sinovial, segundo o OMERACT?",
    "opcoes": [
-    "Compressibilidade/deslocamento e Doppler",
-    "Tamanho",
-    "Idade",
-    "Lado"
+    "Compressão com o transdutor, que desloca o líquido, mas não a sinóvia",
+    "Aumento da PRF, que mostra fluxo no líquido",
+    "Rotação do transdutor, que corrige a anisotropia da sinóvia",
+    "Uso de harmônica, que torna a sinóvia anecoica",
+    "Extensão do joelho, que esvazia a sinóvia"
    ],
    "correta": 0,
-   "explicacao": "OMERACT.",
+   "explicacao": "**Derrame**: deslocável e **compressível**, sem Doppler. **Hipertrofia sinovial**: pouco compressível, **não deslocável**, com ou sem Doppler.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações",
    "img": {
     "src": "img/us_derrame_joelho.jpg",
@@ -337,15 +361,16 @@
    }
   },
   {
-   "enunciado": "US do ombro (imagem) descrito como sinovite. Achado que indica sinovite ativa:",
+   "enunciado": "US de ombro de paciente com artrite reumatoide. Observe a imagem. Pelo escore combinado EULAR-OMERACT, qual achado define sinovite ativa grau 3?",
    "opcoes": [
-    "Sinal Doppler na hipertrofia sinovial",
-    "Anisotropia",
-    "Sombra acústica",
-    "Reforço posterior"
+    "Hipertrofia sinovial acentuada ou Doppler em mais de 50% da sinóvia",
+    "Derrame anecoico volumoso, sem hipertrofia",
+    "Erosão cortical isolada em um plano",
+    "Até três sinais isolados de Doppler",
+    "Espessamento da cartilagem hialina"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "O escore de **0 a 3** combina **modo B** (hipertrofia) e **power Doppler**: grau 1, até 3 sinais; grau 2, menos de 50% da área; **grau 3, mais de 50%**. Vale o maior dos dois componentes.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações",
    "img": {
     "src": "img/us_ombro_sinovite.jpg",
@@ -356,51 +381,55 @@
    }
   },
   {
-   "enunciado": "Erosão óssea ao US deve ser vista:",
+   "enunciado": "Falha cortical na cabeça do 2º metacarpo, vista em um só plano, lisa e na face **dorsal**, acima da cartilagem. A interpretação mais provável é:",
    "opcoes": [
-    "Em dois planos ortogonais",
-    "Em um plano",
-    "Só com Doppler",
-    "Só com elastografia"
+    "Pseudoerosão do colo do metacarpo",
+    "Erosão da artrite reumatoide",
+    "Erosão por tofo",
+    "Fratura por avulsão",
+    "Cisto sinovial"
    ],
    "correta": 0,
-   "explicacao": "Evita falso-positivo.",
+   "explicacao": "A depressão **dorsal** normal do colo simula erosão. **Erosão** = descontinuidade intra-articular em **dois planos perpendiculares**; é mais específica na face **radial da 2ª MCF** e na lateral da 5ª MTF.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Sinal do duplo contorno:",
+   "enunciado": "US da cartilagem do côndilo femoral: linha hiperecoica irregular **sobre** a superfície, que persiste com a mudança do ângulo. Qual falso-positivo desaparece quando o feixe é inclinado?",
    "opcoes": [
-    "Gota (cristais sobre a cartilagem)",
-    "Pirofosfato de cálcio",
-    "Artrite reumatoide",
-    "Osteoartrose"
+    "Sinal da interface cartilaginosa",
+    "Condrocalcinose",
+    "Osteófito marginal",
+    "Tofo intra-articular",
+    "Calcificação meniscal"
    ],
    "correta": 0,
-   "explicacao": "Superfície da cartilagem.",
+   "explicacao": "O **duplo contorno** (urato na superfície) **persiste** com a angulação. A **interface** normal só aparece com incidência **perpendicular**. O pirofosfato fica **dentro** da cartilagem.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Depósitos ecogênicos dentro da cartilagem e dos meniscos:",
+   "enunciado": "US do joelho de idosa: faixa hiperecoica **no interior** da cartilagem hialina, paralela à superfície, e focos no menisco. Qual local do punho tem melhor rendimento para confirmar a doença?",
    "opcoes": [
-    "Doença por pirofosfato de cálcio",
-    "Gota",
-    "Artrite séptica",
-    "Lúpus"
+    "Fibrocartilagem triangular",
+    "Bainha dos extensores",
+    "Articulação carpometacarpal do 5º dedo",
+    "Retináculo dos flexores",
+    "Polo distal do escafoide"
    ],
    "correta": 0,
-   "explicacao": "Intracartilaginoso.",
+   "explicacao": "**Doença por pirofosfato de cálcio**: depósitos **intracartilaginosos**. Menisco e **fibrocartilagem triangular** têm a melhor acurácia, segundo as definições do OMERACT.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Calcificações no tendão do infraespinal (imagem). Artefato associado aos depósitos duros:",
+   "enunciado": "Observe o US posterior do ombro, com calcificações na inserção. Se os depósitos fossem em arco, com sombra densa e pouca dor, a fase e o achado esperado na punção seriam:",
    "opcoes": [
-    "Sombra acústica posterior",
-    "Reforço posterior",
-    "Cauda de cometa",
-    "Espelho"
+    "Formativa ou de repouso; material duro, difícil de aspirar",
+    "Reabsorção; material pastoso, fácil de aspirar",
+    "Reabsorção; material duro, difícil de aspirar",
+    "Pré-calcificação; líquido claro, fácil de aspirar",
+    "Pós-calcificação; sangue, sem cálcio na seringa"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "**Arco com sombra** = depósito **duro**. **Fragmentado, sem sombra**, com hiperemia e dor = **reabsorção**, melhor para lavagem. A imagem mostra o **infraespinal** por via posterior.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações",
    "img": {
     "src": "img/us_infraespinal_calcificacoes.jpg",
@@ -411,15 +440,16 @@
    }
   },
   {
-   "enunciado": "Lesão anecoica de paredes finas no dorso do punho com colo para a articulação (imagem):",
+   "enunciado": "Observe o US do dorso do punho e a radiografia correlata. Qual ligamento costuma dar origem ao pedículo dessa lesão?",
    "opcoes": [
-    "Cisto gangliônico",
-    "Lipoma",
-    "Schwannoma",
-    "Tofo"
+    "Escafossemilunar",
+    "Semilunopiramidal",
+    "Colateral radial",
+    "Radiossemilunar volar",
+    "Piso-hamato"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "O **gânglio dorsal** nasce, em geral, do **escafossemilunar**. O **volar** fica entre o flexor radial do carpo e a artéria **radial**: usar Doppler antes de puncionar.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações",
    "img": {
     "src": "img/us_ganglio_punho.jpg",
@@ -430,27 +460,29 @@
    }
   },
   {
-   "enunciado": "Colo característico do cisto de Baker:",
+   "enunciado": "Massa cística na fossa poplítea **sem** colo entre semimembranoso e gastrocnêmio medial, com fluxo turbulento ao Doppler. O diagnóstico e o que mais avaliar são:",
    "opcoes": [
-    "Entre o semimembranoso e a cabeça medial do gastrocnêmio",
-    "Entre o bíceps femoral e o gastrocnêmio lateral",
-    "No tendão patelar",
-    "No trato iliotibial"
+    "Aneurisma da artéria poplítea; o lado oposto e a aorta",
+    "Cisto de Baker complicado; o menisco medial",
+    "Aneurisma da veia poplítea; o coração direito",
+    "Schwannoma do tibial; o nervo ciático",
+    "Cisto parameniscal; o menisco lateral"
    ],
    "correta": 0,
-   "explicacao": "Bursa gastrocnêmio-semimembranosa.",
+   "explicacao": "A falta do **colo típico** exclui Baker. O **aneurisma poplíteo** é **bilateral** em cerca de metade dos casos e se associa a **aneurisma da aorta**. O Doppler antes da punção é obrigatório.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Cisto poplíteo de 42 x 12,8 mm (imagem). Complicação que simula TVP:",
+   "enunciado": "Homem com cisto poplíteo conhecido, medido em exame anterior (imagem), chega com dor e edema súbitos da panturrilha. Qual achado ao US indica rotura?",
    "opcoes": [
-    "Rotura com líquido na panturrilha",
-    "Calcificação",
-    "Infecção sempre",
-    "Transformação maligna"
+    "Extremidade inferior pontiaguda, com líquido no subcutâneo da panturrilha",
+    "Extremidade inferior arredondada, com parede regular",
+    "Septos finos internos",
+    "Aumento do reforço posterior",
+    "Corpos ecogênicos móveis no interior"
    ],
    "correta": 0,
-   "explicacao": "Estudar as veias.",
+   "explicacao": "O cisto íntegro tem contorno **arredondado**. A perda desse contorno, com **ponta** e líquido dissecando distalmente, indica **rotura**. As **veias profundas** devem ser estudadas no mesmo exame.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações",
    "img": {
     "src": "img/us_baker_medida.jpg",
@@ -461,15 +493,16 @@
    }
   },
   {
-   "enunciado": "Fossa poplítea (imagem) descrita como cisto de Baker. Origem:",
+   "enunciado": "Observe o US da fossa poplítea. Em adulto com essa lesão, qual a conduta mais racional antes de propor punção?",
    "opcoes": [
-    "Bursa gastrocnêmio-semimembranosa",
-    "Bursa pré-patelar",
-    "Bursa anserina",
-    "Bursa infrapatelar"
+    "Investigar a causa do derrame, como artrose e lesão meniscal",
+    "Ressecar o cisto, pela alta taxa de malignização",
+    "Anticoagular, pelo risco de trombose associada",
+    "Biopsiar a parede, para excluir sarcoma sinovial",
+    "Repetir o US em 1 mês, para confirmar a natureza cística"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "No adulto, o **cisto de Baker** é secundário a **derrame** que passa por mecanismo valvular para a bursa **gastrocnêmio-semimembranosa**. Sem tratar a causa, a **recidiva** é comum. Na criança costuma ser primário e regredir.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações",
    "img": {
     "src": "img/us_baker_nd.jpg",
@@ -480,15 +513,16 @@
    }
   },
   {
-   "enunciado": "Massa na eminência tenar, hiperecoica com finas linhas ecogênicas (imagem):",
+   "enunciado": "Observe o US da eminência tenar. A massa é macia, com finas linhas paralelas à pele. Que achado tornaria obrigatória a RM antes da cirurgia?",
    "opcoes": [
-    "Lipoma",
-    "Sarcoma",
-    "Gânglio",
-    "Hematoma"
+    "Septos espessos com fluxo e posição profunda à fáscia",
+    "Cápsula ecogênica fina e compressibilidade",
+    "Isoecogenicidade em relação ao subcutâneo",
+    "Ausência de fluxo ao Doppler",
+    "Diâmetro estável de 2 cm em dois anos"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "**Lipoma**: linhas ecogênicas paralelas à pele, compressível, sem fluxo. **Septos espessos, fluxo, > 5 cm, profundo** ou em crescimento: excluir **tumor lipomatoso atípico/lipossarcoma**.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações",
    "img": {
     "src": "img/us_lipoma_tenar.jpg",
@@ -499,51 +533,55 @@
    }
   },
   {
-   "enunciado": "Sinal de alerta em massa gordurosa que indica RM/biópsia:",
+   "enunciado": "Massa gordurosa de 9 cm, profunda à fáscia da coxa, com septos de 3 mm. Na biópsia, qual marcador confirma tumor lipomatoso atípico?",
    "opcoes": [
-    "> 5 cm, profunda à fáscia, crescimento ou fluxo interno",
-    "Compressível",
-    "Subcutânea pequena",
-    "Linhas paralelas à pele"
+    "Amplificação de MDM2",
+    "Rearranjo de EWSR1",
+    "Mutação de GNAS",
+    "Fusão SS18-SSX",
+    "Mutação de APC"
    ],
    "correta": 0,
-   "explicacao": "Excluir lipossarcoma.",
+   "explicacao": "**MDM2/CDK4** amplificados definem o **tumor lipomatoso atípico/lipossarcoma bem diferenciado**. SS18-SSX: sarcoma sinovial. APC/CTNNB1: desmoide.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Massa fusiforme com o nervo entrando e saindo pelos polos:",
+   "enunciado": "Massa fusiforme no trajeto do nervo mediano, com o nervo entrando de forma **excêntrica** e áreas císticas internas. O tumor mais provável é:",
    "opcoes": [
-    "Tumor da bainha nervosa",
-    "Lipoma",
-    "Gânglio",
-    "Linfonodo"
+    "Schwannoma",
+    "Neurofibroma",
+    "Lipofibroma do nervo",
+    "Neuroma de amputação",
+    "Gânglio intraneural"
    ],
    "correta": 0,
-   "explicacao": "Sinal do alvo.",
+   "explicacao": "O **schwannoma** é **excêntrico**, encapsulado e pode degenerar em cisto. O **neurofibroma** é **central**, com sinal do alvo. No **lipofibroma**, os fascículos ficam separados por gordura.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Critério ultrassonográfico mais usado na síndrome do túnel do carpo:",
+   "enunciado": "US do punho com nervo mediano de 15 mm² no pisiforme em paciente **sem** sintomas. A melhor conduta no laudo é:",
    "opcoes": [
-    "Área do mediano no pisiforme a partir de ~10 mm²",
-    "Espessura do retináculo de 1 mm",
-    "Fluxo arterial ulnar",
-    "Diâmetro do tendão flexor"
+    "Descrever o aumento e recomendar correlação clínica e eletrofisiológica",
+    "Diagnosticar síndrome do túnel do carpo grave",
+    "Indicar liberação cirúrgica",
+    "Considerar normal, pois o limite é 20 mm²",
+    "Diagnosticar tumor da bainha nervosa"
    ],
    "correta": 0,
-   "explicacao": "Nervo aumentado proximalmente.",
+   "explicacao": "A área **≥ 10 a 12 mm²** apoia o diagnóstico, que continua **clínico**. Diabetes, polineuropatias e nervo **bífido** aumentam a área sem compressão.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Farpa de madeira no dedo (imagem), invisível na radiografia. Ao US, corpos estranhos são:",
+   "enunciado": "Observe o US do dedo de paciente com ferimento há 2 dias e radiografia normal. A estrutura linear entre os marcadores é hiperecoica. O que o laudo deve informar, além do tamanho?",
    "opcoes": [
-    "Ecogênicos (todos)",
-    "Anecoicos",
-    "Invisíveis",
-    "Sempre com reverberação"
+    "Profundidade e relação com tendões, vasos, nervos e articulação",
+    "Índice de resistência da artéria digital",
+    "Grau de anisotropia do corpo estranho",
+    "Espessura da cartilagem hialina",
+    "Volume da polpa digital"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "**Farpa de madeira** é radiolucente e hiperecoica ao US. O laudo orienta a retirada: **profundidade, orientação**, relação com **tendões, feixe neurovascular e articulação** e sinais de infecção.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações",
    "img": {
     "src": "img/us_corpo_estranho_dedo.jpg",
@@ -554,27 +592,29 @@
    }
   },
   {
-   "enunciado": "Halo hipoecoico ao redor de corpo estranho após alguns dias:",
+   "enunciado": "Corpo estranho de madeira há 10 dias. Qual achado ao redor dele indica complicação que muda a conduta imediata?",
    "opcoes": [
-    "Tecido de granulação/edema ou abscesso",
-    "Artefato de anisotropia",
-    "Cartilagem",
-    "Gordura normal"
+    "Coleção com debris móveis, comunicada à bainha tendínea",
+    "Halo hipoecoico fino e regular",
+    "Sombra acústica posterior",
+    "Hiperemia discreta periférica",
+    "Espessamento da pele no ponto de entrada"
    ],
    "correta": 0,
-   "explicacao": "Facilita a localização.",
+   "explicacao": "O **halo hipoecoico** (granulação) é esperado e ajuda a localizar. **Coleção** com extensão para a **bainha dos flexores** sugere tenossinovite séptica, urgência cirúrgica.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   },
   {
-   "enunciado": "Líquido ao longo da fáscia profunda e gás em partes moles, com dor desproporcional:",
+   "enunciado": "Diabético com celulite, dor desproporcional e hipotensão. US: líquido acima de 4 mm ao longo da fáscia profunda e focos ecogênicos com sombra suja. Conduta:",
    "opcoes": [
-    "Fasciíte necrosante (emergência)",
-    "Celulite simples",
-    "Lipoma",
-    "Gânglio"
+    "Avaliação cirúrgica imediata, sem aguardar outros exames",
+    "RM com contraste antes de chamar a cirurgia",
+    "Punção do líquido e reavaliação em 24 horas",
+    "Antibiótico oral e novo US em 48 horas",
+    "Cintilografia com leucócitos marcados"
    ],
    "correta": 0,
-   "explicacao": "Não retardar cirurgia.",
+   "explicacao": "**Gás** e líquido fascial em paciente instável indicam **fasciíte necrosante**. O diagnóstico é clínico-cirúrgico. A imagem **não deve atrasar** o desbridamento.",
    "ref": "Rumack — US musculoesquelético: técnicas e aplicações"
   }
  ],

@@ -21,15 +21,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Corte longitudinal do ombro (imagem) com estruturas rotuladas. O tendão entre o deltoide e a cabeça umeral é:",
+   "enunciado": "Observe o US longitudinal do ombro. Uma rotura parcial articular desse tendão começaria em qual ponto da imagem?",
    "opcoes": [
-    "Supraespinal normal",
-    "Bíceps rompido",
-    "Subescapular",
-    "Infraespinal calcificado"
+    "Na face profunda do tendão, junto à cartilagem e à inserção",
+    "Na face superficial do tendão, junto à gordura peribursal",
+    "Na junção miotendínea, sob o acrômio",
+    "No terço médio do tendão, sem contato com superfícies",
+    "No plano entre o deltoide e o subcutâneo"
    ],
    "correta": 0,
-   "explicacao": "Rótulos da fonte.",
+   "explicacao": "A imagem mostra o **supraespinal** no eixo longo. A face **profunda** é a articular; a **superficial**, a bursal. As parciais são mais comuns na face **articular**, junto à inserção (footprint).",
    "ref": "Rumack — Ombro",
    "img": {
     "src": "img/us_supraespinal_longitudinal.jpg",
@@ -40,15 +41,16 @@
    }
   },
   {
-   "enunciado": "Corte transversal do supraespinal (imagem). Por que estudar sempre em dois planos?",
+   "enunciado": "Observe o US do supraespinal no eixo curto. Partindo da margem posterior do bíceps, até que distância aproximada o tendão visto ainda é o supraespinal?",
    "opcoes": [
-    "Confirmar achados e medir defeitos nas duas dimensões",
-    "Reduzir o tempo",
-    "Evitar o Doppler",
-    "Não é necessário"
+    "1,5 a 2 cm",
+    "0,3 a 0,5 cm",
+    "3,5 a 4 cm",
+    "5 a 6 cm",
+    "7 a 8 cm"
    ],
    "correta": 0,
-   "explicacao": "Também ajuda com a anisotropia.",
+   "explicacao": "Os primeiros **1,5 a 2 cm** posteriores à **porção intra-articular do bíceps** correspondem ao **supraespinal**; depois, predomina o infraespinal. Essa medida localiza a rotura para o cirurgião.",
    "ref": "Rumack — Ombro",
    "img": {
     "src": "img/us_supraespinal_transversal.jpg",
@@ -59,183 +61,198 @@
    }
   },
   {
-   "enunciado": "Posição para expor o supraespinal:",
+   "enunciado": "Paciente com ombro doloroso não consegue levar a mão às costas (posição de Crass). Qual alternativa expõe o supraespinal e mantém melhor o intervalo rotador?",
    "opcoes": [
-    "Crass ou Crass modificada (mão nas costas/bolso traseiro)",
-    "Rotação externa com cotovelo junto ao corpo",
-    "Mão no ombro oposto",
-    "Abdução de 180°"
+    "Crass modificada, com a mão no bolso traseiro e cotovelo para trás",
+    "Rotação externa, com o cotovelo junto ao corpo",
+    "Mão no ombro oposto, com o cotovelo elevado",
+    "Abdução a 90°, com o cotovelo estendido",
+    "Braço pendente, em rotação neutra"
    ],
    "correta": 0,
-   "explicacao": "Tira o tendão de baixo do acrômio.",
+   "explicacao": "Na **Crass**, a rotação interna extrema leva o bíceps e o intervalo para medial. A **modificada (Middleton)** é mais tolerada e mostra melhor o **intervalo rotador**, mas pode superestimar roturas no plano anteroposterior.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Posição para estudar o subescapular:",
+   "enunciado": "No US do subescapular em rotação externa, o eixo curto mostra feixes ecogênicos separados por faixas hipoecoicas. A interpretação mais correta é:",
    "opcoes": [
-    "Rotação externa com cotovelo junto ao corpo",
-    "Crass",
-    "Mão no ombro oposto",
-    "Decúbito ventral"
+    "Aspecto multipenado normal",
+    "Rotura parcial intrassubstancial",
+    "Infiltração gordurosa grau 3",
+    "Tendinopatia calcária em reabsorção",
+    "Subluxação do bíceps para dentro do tendão"
    ],
    "correta": 0,
-   "explicacao": "Também dinâmica do bíceps.",
+   "explicacao": "O **subescapular** é **multipenado**: no eixo curto, os tendões alternam com fibras musculares. Confundir com **rotura** é erro comum. As lesões reais começam no terço **superior**.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Abordagem para infraespinal, redondo menor e recesso posterior:",
+   "enunciado": "Paciente com dor posterior no ombro. O US é feito por via posterior, com a mão no ombro oposto. Qual lesão essa abordagem permite detectar?",
    "opcoes": [
-    "Posterior, com a mão no ombro oposto",
-    "Anterior em rotação externa",
-    "Axilar",
-    "Supraclavicular"
+    "Cisto na incisura espinoglenoidal",
+    "Rotura do terço superior do subescapular",
+    "Subluxação medial do bíceps",
+    "Espessamento do ligamento coracoumeral",
+    "Rotura do ligamento coracoacromial"
    ],
    "correta": 0,
-   "explicacao": "Derrame e incisura espinoglenoidal.",
+   "explicacao": "A via **posterior** mostra **infraespinal, redondo menor, recesso posterior**, lábio posterior e **incisura espinoglenoidal**. Subescapular, bíceps e intervalo rotador são anteriores.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Principal armadilha técnica do US de tendões:",
+   "enunciado": "No eixo longo do bíceps, a porção distal do tendão no sulco fica hipoecoica, e a proximal, fibrilar. Sem líquido na bainha. Qual a causa e como confirmar?",
    "opcoes": [
-    "Anisotropia",
-    "Reverberação",
-    "Sombra lateral",
-    "Aliasing"
+    "Trajeto oblíquo do tendão; pressionar a extremidade distal do transdutor",
+    "Tenossinovite; ligar o Doppler com PRF alta",
+    "Rotura longitudinal; fletir o cotovelo contra resistência",
+    "Subluxação; fazer rotação interna do ombro",
+    "Tofo na bainha; reduzir o ganho"
    ],
    "correta": 0,
-   "explicacao": "Tendão hipoecoico se o feixe não for perpendicular.",
+   "explicacao": "O **bíceps** aprofunda-se distalmente, e o feixe deixa de ser perpendicular: **anisotropia**. A manobra **heel-toe** restaura o padrão fibrilar. Doença verdadeira persiste nos dois planos.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Correção da anisotropia:",
+   "enunciado": "Qual combinação de achados separa, com maior segurança, rotura parcial articular de anisotropia na inserção do supraespinal?",
    "opcoes": [
-    "Angular o transdutor até o feixe ficar perpendicular às fibras",
-    "Aumentar o ganho",
-    "Usar Doppler",
-    "Usar transdutor convexo"
+    "Defeito que persiste com angulação e aparece em dois planos",
+    "Defeito que surge em um plano e some com angulação",
+    "Hipoecogenicidade sem irregularidade cortical em um plano",
+    "Área escura que aumenta quando o transdutor inclina",
+    "Área escura simétrica no ombro contralateral"
    ],
    "correta": 0,
-   "explicacao": "Heel-toe.",
+   "explicacao": "A lesão **persiste** com o feixe perpendicular e aparece em **eixo longo e curto**. **Irregularidade cortical** da tuberosidade maior adjacente reforça rotura do supraespinal.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Espessura normal habitual da bursa subacromial-subdeltóidea:",
+   "enunciado": "US do ombro: faixa hipoecoica de 4 mm entre a gordura peribursal e o supraespinal, com Doppler positivo; tendão íntegro. Qual doença sistêmica deve ser lembrada se for bilateral em paciente de 72 anos com rigidez matinal?",
    "opcoes": [
-    "< 2 mm",
-    "< 10 mm",
-    "> 5 mm",
-    "Não é visível"
+    "Polimialgia reumática",
+    "Gota tofácea",
+    "Esclerose sistêmica",
+    "Hiperparatireoidismo secundário",
+    "Lúpus eritematoso sistêmico"
    ],
    "correta": 0,
-   "explicacao": "Linha hipoecoica entre gorduras.",
+   "explicacao": "A **bursa** normal tem **< 2 mm**. **Bursite bilateral** com tenossinovite do bíceps apoia **polimialgia reumática** nos critérios **EULAR/ACR 2012**, que incluem o US.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Faixa hipoecoica regular sobre a cortical da cabeça umeral:",
+   "enunciado": "Faixa anecoica de 1,5 mm, regular, entre o supraespinal íntegro e a cortical da cabeça umeral. Seu limite superficial fica **mais brilhante** quando há:",
    "opcoes": [
-    "Cartilagem hialina normal",
-    "Derrame",
-    "Rotura",
-    "Bursite"
+    "Rotura transfixante do tendão acima",
+    "Tendinopatia calcária formativa acima",
+    "Bursite subacromial sem rotura",
+    "Capsulite adesiva",
+    "Artrose acromioclavicular"
    ],
    "correta": 0,
-   "explicacao": "Não confundir com líquido.",
+   "explicacao": "A faixa é **cartilagem hialina**. Líquido no defeito transmite melhor o som, e a superfície cartilaginosa fica evidente: **sinal da interface** (cartilagem descoberta), indireto de **rotura**.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Tendão do supraespinal espessado, hipoecoico e heterogêneo, sem defeito:",
+   "enunciado": "Homem de 50 anos com dor ao elevar o braço. US: supraespinal espessado e heterogêneo, hipoecoico, com fibras contínuas e contorno bursal convexo. Qual laudo é o mais correto?",
    "opcoes": [
-    "Tendinopatia",
-    "Rotura transfixante",
-    "Calcificação formativa",
-    "Normal"
+    "Tendinopatia, sem rotura definida",
+    "Rotura parcial bursal",
+    "Rotura transfixante pequena",
+    "Infiltração gordurosa grau 2",
+    "Tendinopatia calcária em repouso"
    ],
    "correta": 0,
-   "explicacao": "Confirmar nos dois planos.",
+   "explicacao": "Na **tendinopatia**, não há **defeito** anecoico, afilamento nem perda da convexidade. A rotura **bursal** achata ou deprime o contorno superficial.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Superfície mais comumente acometida nas roturas parciais:",
+   "enunciado": "Rotura parcial articular do supraespinal com 7 mm de profundidade em um tendão de 12 mm. Pela classificação de Ellman, o grau e o significado são:",
    "opcoes": [
-    "Articular",
-    "Bursal",
-    "Intrassubstancial",
-    "Muscular"
+    "Grau 3; acomete mais da metade da espessura",
+    "Grau 2; acomete de um quarto a metade da espessura",
+    "Grau 1; acomete menos de um quarto da espessura",
+    "Grau 4; é transfixante com retração",
+    "Grau 2; indica apenas tendinopatia"
    ],
    "correta": 0,
-   "explicacao": "Rumack.",
+   "explicacao": "**Ellman**: grau 1, **< 3 mm**; grau 2, **3 a 6 mm**; grau 3, **> 6 mm** ou > 50% da espessura. A letra **A, B ou C** indica face articular, bursal ou intrassubstancial.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Definição de rotura transfixante:",
+   "enunciado": "Defeito anecoico do supraespinal que vai da cartilagem à bursa, com 8 mm no eixo curto e fibras preservadas à frente e atrás. A melhor descrição é:",
    "opcoes": [
-    "Defeito que vai da superfície bursal à articular",
-    "Defeito só na superfície articular",
-    "Tendão espessado",
-    "Calcificação"
+    "Rotura transfixante de largura parcial",
+    "Rotura parcial de espessura alta",
+    "Rotura completa com retração",
+    "Rotura intrassubstancial",
+    "Rotura maciça"
    ],
    "correta": 0,
-   "explicacao": "Espessura total.",
+   "explicacao": "**Transfixante** se refere à **espessura** (da face articular à bursal). O tendão pode estar preservado em parte da **largura**. **Completa** é a que envolve toda a largura do tendão.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Sinal direto de rotura completa grande:",
+   "enunciado": "US em posição de Crass: o deltoide toca a cabeça umeral e o supraespinal não é identificado. Qual informação ainda deve ser buscada para o cirurgião?",
    "opcoes": [
-    "Não visualização do tendão, deltoide sobre a cabeça umeral",
-    "Anisotropia",
-    "Bursa < 2 mm",
-    "Tendão fibrilar"
+    "Posição do coto e trofismo dos ventres musculares",
+    "Espessura da cartilagem do colo umeral",
+    "Índice de resistência da artéria circunflexa",
+    "Diâmetro do tendão do peitoral maior",
+    "Volume da bursa subdeltóidea"
    ],
    "correta": 0,
-   "explicacao": "Sinal direto.",
+   "explicacao": "A **não visualização** com deltoide sobre a cabeça indica rotura **completa e retraída**. **Retração**, extensão a infraespinal/subescapular e **atrofia gordurosa** definem se é reparável. Coto sob o acrômio pede RM.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Sinal indireto de rotura transfixante:",
+   "enunciado": "No supraespinal, o contorno superficial ficou plano e afunda quando se comprime com o transdutor. A gordura peribursal acompanha essa depressão. O achado indica:",
    "opcoes": [
-    "Perda da convexidade bursal",
-    "Tendão convexo",
-    "Bursa fina",
-    "Cartilagem normal"
+    "Rotura, com perda de fibras preenchida pela gordura e bursa",
+    "Bursite, com líquido livre deslocável",
+    "Tendinopatia, com edema das fibras",
+    "Calcificação em reabsorção, com material pastoso",
+    "Variação normal do cabo rotador"
    ],
    "correta": 0,
-   "explicacao": "Também sinal da interface cartilaginosa.",
+   "explicacao": "A **perda da convexidade** com herniação da gordura peribursal é sinal de **rotura** (transfixante ou bursal). A **compressão** desloca líquido e debris e revela defeitos ocultos.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Sinal da interface cartilaginosa:",
+   "enunciado": "Qual dos achados é sinal **indireto** de rotura transfixante, e não o próprio defeito?",
    "opcoes": [
-    "Linha ecogênica sobre a cartilagem sob o defeito tendíneo",
-    "Sombra da calcificação",
-    "Derrame no bíceps",
-    "Gêiser"
+    "Linha ecogênica sobre a cartilagem, sob o tendão",
+    "Fenda anecoica da face articular à bursal",
+    "Ausência do tendão em toda a largura",
+    "Hiato entre os cotos no eixo longo",
+    "Descontinuidade de fibras nos dois planos"
    ],
    "correta": 0,
-   "explicacao": "Transmissão através do defeito.",
+   "explicacao": "**Indiretos**: **interface cartilaginosa**, irregularidade da **tuberosidade maior**, líquido na bursa **e** na articulação, perda da convexidade. Os demais mostram o defeito em si.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Líquido simultâneo na articulação e na bursa sugere:",
+   "enunciado": "US do ombro: líquido na bursa subacromial **e** na bainha do bíceps, supraespinal mal visto por obesidade. Qual a melhor interpretação?",
    "opcoes": [
-    "Rotura transfixante do manguito",
-    "Tendinopatia calcária",
-    "Normalidade",
-    "Capsulite"
+    "Alta suspeita de rotura transfixante; completar com RM",
+    "Bursite isolada; infiltrar sem outros exames",
+    "Tenossinovite isolada; tratar com repouso",
+    "Achado fisiológico; sem necessidade de seguimento",
+    "Capsulite adesiva; iniciar distensão hidráulica"
    ],
    "correta": 0,
-   "explicacao": "Comunicação.",
+   "explicacao": "Líquido **simultâneo** nos dois compartimentos tem alto valor preditivo para **rotura do manguito**, pela comunicação através do defeito. Líquido só na bainha do bíceps é inespecífico.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "US do ombro (imagem) descrito pela fonte como rotura do manguito. Tendão mais frequentemente rompido:",
+   "enunciado": "Observe o US do ombro de paciente com fraqueza para elevar o braço. Se o defeito for degenerativo típico, onde ele costuma começar?",
    "opcoes": [
-    "Supraespinal",
-    "Redondo menor",
-    "Subescapular",
-    "Bíceps"
+    "Cerca de 15 mm atrás do bíceps, na junção supra-infraespinal",
+    "Na margem anterior, junto ao bíceps",
+    "No terço inferior do subescapular",
+    "Na junção miotendínea do redondo menor",
+    "Na inserção do deltoide"
    ],
    "correta": 0,
-   "explicacao": "Porção anterior, zona crítica.",
+   "explicacao": "Estudo com US (**Kim, 2010**) mostrou que as roturas **degenerativas** começam cerca de **13 a 17 mm** posteriores ao bíceps. A perda do **cabo anterior** associa-se a mais infiltração gordurosa.",
    "ref": "Rumack — Ombro",
    "img": {
     "src": "img/us_rotura_manguito.jpg",
@@ -246,15 +263,16 @@
    }
   },
   {
-   "enunciado": "Imagem descrita como rotura de espessura total do manguito. Como medir?",
+   "enunciado": "Observe o US do ombro em dois planos. O defeito mede 2,2 cm no eixo curto e 2,8 cm de retração no eixo longo. Pela classificação de DeOrio e Cofield, usando a maior dimensão, a rotura é:",
    "opcoes": [
-    "Em dois planos: anteroposterior e retração",
-    "Só no transversal",
-    "Só a profundidade",
-    "Não se mede"
+    "Média",
+    "Pequena",
+    "Grande",
+    "Maciça",
+    "Parcial"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "**DeOrio e Cofield**: pequena, **< 1 cm**; média, **1 a 3 cm**; grande, **3 a 5 cm**; maciça, **> 5 cm**. O **eixo curto** mede a largura anteroposterior; o **longo**, a retração.",
    "ref": "Rumack — Ombro",
    "img": {
     "src": "img/us_rotura_manguito_completa.jpg",
@@ -265,27 +283,29 @@
    }
   },
   {
-   "enunciado": "Rotura maciça do manguito:",
+   "enunciado": "Rotura completa do supraespinal e do infraespinal, com 4,5 cm no maior eixo. Dois radiologistas divergem se é \"maciça\". A divergência se explica porque:",
    "opcoes": [
-    "≥ 5 cm ou dois ou mais tendões",
-    "< 1 cm",
-    "Só parcial",
-    "Só do bíceps"
+    "Cofield usa o tamanho, e Gerber usa o número de tendões",
+    "Cofield usa a gordura, e Gerber usa a retração",
+    "Patte usa o número de tendões, e Cofield usa a gordura",
+    "Goutallier usa o tamanho, e Patte usa o número de tendões",
+    "Ellman usa a retração, e Gerber usa a espessura"
    ],
    "correta": 0,
-   "explicacao": "Migração superior da cabeça.",
+   "explicacao": "**Cofield**: maciça **> 5 cm**. **Gerber**: **dois ou mais tendões** completamente rotos. O laudo deve trazer as medidas **e** os tendões envolvidos.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Radiografia AP (imagem) de idosa com cabeça umeral alta e neoarticulação com o acrômio:",
+   "enunciado": "Observe a radiografia do ombro. Pela classificação de Hamada, a presença de **acetabulização** do acrômio, sem artrose glenoumeral, corresponde ao grau:",
    "opcoes": [
-    "Rotura crônica do manguito (artropatia)",
-    "Luxação anterior",
-    "Tendinopatia calcária",
-    "Fratura"
+    "3",
+    "1",
+    "2",
+    "4",
+    "5"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "**Hamada**: 1, espaço acromioumeral **≥ 6 mm**; 2, **≤ 5 mm**; 3, com **acetabulização**; 4, com artrose **glenoumeral**; 5, com **colapso** da cabeça. A artroplastia **reversa** é opção na artropatia do manguito.",
    "ref": "Rumack — Ombro",
    "img": {
     "src": "img/msk_artropatia_manguito.jpg",
@@ -296,15 +316,16 @@
    }
   },
   {
-   "enunciado": "RM coronal (imagem) com retração do supraespinal em três níveis coloridos. Classificação:",
+   "enunciado": "Observe a RM com três posições possíveis do coto. Paciente de 68 anos tem o coto na posição **laranja** e infiltração gordurosa em quantidade **igual** à de músculo. A descrição correta é:",
    "opcoes": [
-    "Patte",
-    "Goutallier",
-    "Gärtner",
-    "Neer"
+    "Patte 2 e Goutallier 3",
+    "Patte 2 e Goutallier 2",
+    "Patte 3 e Goutallier 3",
+    "Patte 3 e Goutallier 4",
+    "Patte 1 e Goutallier 4"
    ],
    "correta": 0,
-   "explicacao": "Rótulos da fonte.",
+   "explicacao": "**Patte 2**: coto ao nível da **cabeça umeral**. **Goutallier**: 1, estrias; 2, gordura **menor** que músculo; 3, **igual**; 4, **maior**. A partir de 3, o reparo cicatriza menos.",
    "ref": "Rumack — Ombro",
    "img": {
     "src": "img/rm_patte_retracao.jpg",
@@ -315,63 +336,68 @@
    }
   },
   {
-   "enunciado": "Ventres musculares menores e mais ecogênicos que trapézio e deltoide indicam:",
+   "enunciado": "US do ombro com ventre do infraespinal fino, hiperecoico e sem distinção dos septos; tendão **íntegro**. Qual a próxima hipótese a investigar?",
    "opcoes": [
-    "Atrofia e infiltração gordurosa",
-    "Normalidade",
-    "Hematoma",
-    "Miosite"
+    "Denervação do nervo supraescapular",
+    "Rotura transfixante do infraespinal",
+    "Lesão do nervo axilar",
+    "Hematoma organizado",
+    "Miopatia por estatina"
    ],
    "correta": 0,
-   "explicacao": "Pior resultado do reparo.",
+   "explicacao": "Atrofia gordurosa **sem rotura** aponta para **denervação**: cisto espinoglenoidal, tração ou **síndrome de Parsonage-Turner**. O nervo **axilar** supre deltoide e **redondo menor**.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Composição da tendinopatia calcária do manguito:",
+   "enunciado": "Homem de 46 anos com dor no ombro. Qual dado favorece depósito de hidroxiapatita no manguito em relação a pirofosfato de cálcio?",
    "opcoes": [
-    "Hidroxiapatita de cálcio",
-    "Pirofosfato de cálcio",
-    "Urato",
-    "Oxalato"
+    "Depósito único e denso no tendão, em articulação preservada",
+    "Linhas finas na cartilagem hialina, com artrose",
+    "Calcificação da fibrocartilagem triangular associada",
+    "Depósito na superfície da cartilagem, com hiperuricemia",
+    "Calcificação bilateral dos meniscos associada"
    ],
    "correta": 0,
-   "explicacao": "Supraespinal.",
+   "explicacao": "**Hidroxiapatita**: depósito **tendíneo**, amorfo, em adultos de 30 a 60 anos, sobretudo no **supraespinal**. **Pirofosfato**: cartilagem e fibrocartilagem, com artropatia, em idosos. **Urato**: superfície da cartilagem.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Calcificação em arco com sombra acústica forte:",
+   "enunciado": "Paciente com calcificação de 14 mm no supraespinal, em arco, com sombra acústica completa e **sem** hiperemia. Ao propor lavagem guiada por US, deve-se informar que:",
    "opcoes": [
-    "Fase formativa (dura)",
-    "Fase de reabsorção",
-    "Bursite calcária aguda",
-    "Gota"
+    "O depósito duro tende a render menos aspirado",
+    "O depósito duro sai com facilidade em jato leitoso",
+    "A sombra prova que há rotura associada",
+    "A ausência de Doppler contraindica o procedimento",
+    "A dor aguda intensa é típica dessa fase"
    ],
    "correta": 0,
-   "explicacao": "Menos dolorosa.",
+   "explicacao": "**Arco com sombra**: fase **formativa/repouso**, consistência de **giz**. A **reabsorção** traz dor aguda, hiperemia e material em **pasta de dente**, com melhor aspiração.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Calcificação fragmentada, pouco ecogênica, sem sombra, com hiperemia e dor intensa:",
+   "enunciado": "Mulher com dor súbita e intensa no ombro. US: calcificação pouco ecogênica, sem sombra, contígua a bursa espessada e com material ecogênico. Radiografia: calcificação tênue. O diagnóstico é:",
    "opcoes": [
-    "Fase de reabsorção",
-    "Fase formativa",
-    "Normal",
-    "Osteófito"
+    "Reabsorção com migração do cálcio para a bursa",
+    "Fase formativa com bursite infecciosa",
+    "Artrite séptica com gás na bursa",
+    "Rotura transfixante com hemorragia",
+    "Gota com tofo intrabursal"
    ],
    "correta": 0,
-   "explicacao": "Melhor para lavagem.",
+   "explicacao": "A calcificação em **reabsorção** pode romper para a **bursa**, com dor intensa e imagem radiográfica **tênue**. Pode também migrar para o **osso** e simular tumor ou infecção na RM.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "US posterior (imagem) com calcificações e pequeno líquido na inserção:",
+   "enunciado": "Observe o US feito por via posterior. Para reproduzir essa imagem, qual posição e qual ponto de reparo ósseo são os mais úteis?",
    "opcoes": [
-    "Tendinopatia calcária do infraespinal",
-    "Rotura do bíceps",
-    "Cisto paralabral",
-    "Bursite séptica"
+    "Mão no ombro oposto; espinha da escápula",
+    "Mão no bolso traseiro; processo coracoide",
+    "Rotação externa; tubérculo menor",
+    "Abdução a 90°; extremidade da clavícula",
+    "Rotação neutra; sulco intertubercular"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "O **infraespinal** corre **abaixo da espinha da escápula** até a faceta média da tuberosidade maior. O redondo menor fica logo abaixo. **Coracoide** e tubérculo menor orientam o **subescapular**.",
    "ref": "Rumack — Ombro",
    "img": {
     "src": "img/us_infraespinal_calcificacoes.jpg",
@@ -382,15 +408,16 @@
    }
   },
   {
-   "enunciado": "Radiografias (imagem) com depósitos destacados acima da grande tuberosidade:",
+   "enunciado": "Observe as radiografias, com os depósitos destacados em vermelho. Qual incidência adicional separa melhor depósito do **supraespinal** de depósito do **infraespinal**?",
    "opcoes": [
-    "Tendinose calcária do supraespinal",
-    "Fratura da grande tuberosidade",
-    "Condrocalcinose",
-    "Osteocondroma"
+    "AP em rotação interna, que projeta o infraespinal lateralmente",
+    "AP com carga, que abre a acromioclavicular",
+    "Axilar em abdução, que mostra o coracoide",
+    "AP com inclinação cefálica, que mostra o acrômio",
+    "Zanca, que mostra a clavícula distal"
    ],
    "correta": 0,
-   "explicacao": "Anotação da fonte.",
+   "explicacao": "Em rotação **externa** ou neutra, o supraespinal aparece de perfil. Em rotação **interna**, os depósitos **posteriores** (infraespinal e redondo menor) passam a ser vistos **lateralmente**.",
    "ref": "Rumack — Ombro",
    "img": {
     "src": "img/rx_tendinose_calcarea_supra.jpg",
@@ -401,75 +428,81 @@
    }
   },
   {
-   "enunciado": "Tratamento percutâneo guiado por US da tendinopatia calcária:",
+   "enunciado": "Na lavagem percutânea (barbotagem) da tendinopatia calcária com **uma** agulha, por que se evita perfurar o depósito várias vezes?",
    "opcoes": [
-    "Lavagem (barbotagem) com agulha e infiltração bursal",
-    "Radiofrequência",
-    "Embolização",
-    "Escleroterapia"
+    "Porque o líquido vaza e se perde a pressão para a aspiração",
+    "Porque aumenta o risco de embolia por cálcio",
+    "Porque o depósito endurece após a primeira punção",
+    "Porque o US deixa de mostrar a agulha",
+    "Porque a sombra acústica aumenta"
    ],
    "correta": 0,
-   "explicacao": "Depósitos moles.",
+   "explicacao": "Uma parede **íntegra** mantém o ciclo de **injeção e retorno**. Usa-se soro **aquecido** e finaliza-se com corticoide na **bursa**, o que reduz a bursite pós-procedimento. Remoção parcial também melhora a dor.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Impacto subacromial dinâmico ao US:",
+   "enunciado": "Paciente jovem com dor na abdução e RM em repouso normal. No US dinâmico em abdução, qual achado apoia impacto **subacromial**?",
    "opcoes": [
-    "Acúmulo da bursa e do tendão sob o acrômio na abdução",
-    "Tendão fibrilar",
-    "Sulco vazio",
-    "Gêiser"
+    "Acúmulo de líquido e espessamento da bursa ao lado do acrômio",
+    "Deslocamento medial do bíceps para fora do sulco",
+    "Encarceramento do subescapular sob o coracoide",
+    "Abertura da articulação acromioclavicular maior que 3 mm",
+    "Translação posterior da cabeça do úmero"
    ],
    "correta": 0,
-   "explicacao": "RM estática não mostra.",
+   "explicacao": "O **US dinâmico** mostra a **bursa** ou o tendão represados sob o **acrômio/ligamento coracoacromial**. O impacto **subcoracoide** envolve subescapular e coracoide. Correlacionar com a dor no movimento.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Líquido na bainha do bíceps isolado:",
+   "enunciado": "US do ombro com líquido circunferencial na bainha do bíceps, sem Doppler, sinóvia fina e tendão fibrilar. O próximo passo do exame é:",
    "opcoes": [
-    "Pode refletir derrame glenoumeral (bainha comunica com a articulação)",
-    "É sempre tenossinovite",
-    "Indica rotura",
-    "É artefato"
+    "Procurar derrame no recesso posterior e rotura do manguito",
+    "Diagnosticar tenossinovite e infiltrar a bainha",
+    "Diagnosticar rotura parcial do bíceps",
+    "Puncionar a bainha para cultura",
+    "Repetir com contraste por microbolhas"
    ],
    "correta": 0,
-   "explicacao": "Comunicação.",
+   "explicacao": "A **bainha comunica-se** com a articulação: líquido pode ser só **derrame**. **Tenossinovite** pede sinóvia espessa, **Doppler** ou líquido desproporcional ao da articulação.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Sulco intertubercular vazio e deformidade de Popeye:",
+   "enunciado": "Idoso com abaulamento no braço. Sulco intertubercular vazio ao US, e tendão **não** encontrado medialmente ao sulco. Antes de laudar rotura, qual erro deve ser excluído?",
    "opcoes": [
-    "Rotura da cabeça longa do bíceps",
-    "Subluxação",
-    "Tenossinovite",
-    "Normal"
+    "Tendão deslocado para dentro ou sob o subescapular",
+    "Tendão com anisotropia dentro do sulco",
+    "Tendão bífido com duas cabeças",
+    "Bainha com líquido em excesso",
+    "Tendão do peitoral maior sobre o sulco"
    ],
    "correta": 0,
-   "explicacao": "Coto retraído.",
+   "explicacao": "**Sulco vazio**: **rotura** ou **luxação**. Buscar o tendão medialmente, **sobre, dentro ou sob** o subescapular, e o **coto** distal na altura do peitoral maior.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Subluxação medial do bíceps na rotação externa associa-se a:",
+   "enunciado": "No US dinâmico em rotação externa, o bíceps sai do sulco e passa **profundamente** ao subescapular, em direção à articulação. A lesão associada é:",
    "opcoes": [
-    "Rotura do subescapular ou da polia",
-    "Rotura do redondo menor",
-    "Capsulite",
-    "Calcificação"
+    "Rotura do subescapular na inserção",
+    "Rotura isolada do ligamento umeral transverso",
+    "Rotura do infraespinal",
+    "Avulsão do lábio posterior",
+    "Rotura do redondo menor"
    ],
    "correta": 0,
-   "explicacao": "Manobra dinâmica.",
+   "explicacao": "Bíceps **intra-articular** indica rotura do **subescapular** e da **polia** (ligamentos coracoumeral e glenoumeral superior). Se desloca **sobre** o subescapular, ele pode estar íntegro.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "US do ombro esquerdo (imagem) descrito pela fonte como sinovite. Onde pesquisar derrame glenoumeral?",
+   "enunciado": "Observe o US do ombro de paciente com poliartrite. Para detectar derrame glenoumeral pequeno, qual posição e abordagem têm maior rendimento?",
    "opcoes": [
-    "Recesso posterior e bainha do bíceps",
-    "Acromioclavicular apenas",
-    "Deltoide",
-    "Trapézio"
+    "Via posterior, com rotação externa do braço",
+    "Via anterior, com a mão às costas",
+    "Via superior, com o braço em adução",
+    "Via axilar, com o braço pendente",
+    "Via lateral, em Crass modificada"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "A **rotação externa** relaxa a cápsula posterior e acumula líquido no **recesso posterior**. Também é útil a **bainha do bíceps**. O recesso **axilar** ajuda a ver sinovite.",
    "ref": "Rumack — Ombro",
    "img": {
     "src": "img/us_ombro_sinovite.jpg",
@@ -480,87 +513,94 @@
    }
   },
   {
-   "enunciado": "Capsulite adesiva — achado de apoio ao US:",
+   "enunciado": "Mulher diabética de 52 anos com perda da rotação externa **passiva** e dor. Radiografia normal. Qual conjunto ao US ou à RM apoia o diagnóstico?",
    "opcoes": [
-    "Espessamento do ligamento coracoumeral e do intervalo rotador",
-    "Rotura transfixante",
-    "Calcificação",
-    "Sulco vazio"
+    "Cápsula axilar espessa e ligamento coracoumeral espessado",
+    "Bursa espessa e acúmulo dinâmico sob o acrômio",
+    "Sulco vazio e coto retraído do bíceps",
+    "Calcificação fragmentada e hiperemia da bursa",
+    "Cisto espinoglenoidal e atrofia do infraespinal"
    ],
    "correta": 0,
-   "explicacao": "Diagnóstico clínico.",
+   "explicacao": "**Capsulite adesiva**: diagnóstico **clínico**. Apoiam: **coracoumeral espesso** (≥ 3 a 4 mm), cápsula **axilar** espessa e tecido no **intervalo rotador**. Associa-se a **diabetes** e doença da tireoide.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Atrofia isolada do infraespinal com cisto na incisura espinoglenoidal:",
+   "enunciado": "Jogador de vôlei com fraqueza de rotação externa. US: cisto na incisura espinoglenoidal. Quais músculos e qual lesão articular são esperados?",
    "opcoes": [
-    "Compressão do nervo supraescapular por cisto paralabral",
-    "Rotura do supraespinal",
-    "Neuropatia axilar",
-    "Capsulite"
+    "Atrofia só do infraespinal; rotura do lábio posterossuperior",
+    "Atrofia do supra e do infraespinal; rotura do lábio anteroinferior",
+    "Atrofia só do redondo menor; rotura do lábio inferior",
+    "Atrofia do deltoide; rotura da cápsula axilar",
+    "Atrofia só do supraespinal; rotura do lábio anterior"
    ],
    "correta": 0,
-   "explicacao": "Lesão labral subjacente.",
+   "explicacao": "Na incisura **espinoglenoidal**, o nervo supraescapular já emitiu o ramo do supraespinal: atrofia **só do infraespinal**. Na incisura **supraescapular**, atrofiam **os dois**. O cisto vem de **lesão labral**.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Sinal do gêiser:",
+   "enunciado": "Idoso com massa macia sobre a acromioclavicular. US: coleção que se comunica com essa articulação e cabeça umeral alta. Por que **não** se recomenda punção simples?",
    "opcoes": [
-    "Cisto sobre a acromioclavicular na rotura maciça crônica",
-    "Calcificação na bursa",
-    "Líquido no bíceps",
-    "Luxação"
+    "Porque recidiva, já que a causa é a rotura maciça do manguito",
+    "Porque há risco alto de sangramento da artéria toracoacromial",
+    "Porque a lesão é um tumor sólido hipoecoico",
+    "Porque a punção causa artrite por cristais",
+    "Porque o cisto regride com imobilização"
    ],
    "correta": 0,
-   "explicacao": "Comunicação articulação-bursa-AC.",
+   "explicacao": "**Sinal do gêiser**: líquido glenoumeral passa pela rotura **maciça** e pela cápsula da **acromioclavicular**. A aspiração tem **recidiva** alta e risco de **fístula**.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Trauma com radiografia normal e degrau cortical na grande tuberosidade ao US:",
+   "enunciado": "Após queda, paciente tem dor na abdução e radiografias normais. US: tendões íntegros, degrau cortical na tuberosidade maior e hiperemia. Qual a melhor conduta?",
    "opcoes": [
-    "Fratura oculta da grande tuberosidade",
-    "Tendinopatia",
-    "Calcificação",
-    "Normal"
+    "Tratar como fratura oculta; RM ou TC se restar dúvida",
+    "Tratar como tendinopatia; fisioterapia imediata",
+    "Tratar como bursite; infiltração com corticoide",
+    "Considerar variação anatômica; alta",
+    "Considerar lesão de Hill-Sachs; cirurgia"
    ],
    "correta": 0,
-   "explicacao": "Confirmar.",
+   "explicacao": "A **fratura oculta da tuberosidade maior** simula rotura do manguito. O US mostra **descontinuidade cortical**; a **RM** mostra o traço e o edema. Hill-Sachs fica **posterolateral** na cabeça.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Pela metanálise de Liang (2020), o US para roturas do manguito tem:",
+   "enunciado": "Em um serviço, a prevalência de rotura do manguito é de 50%. Usando sensibilidade de 95% e especificidade de 72% para o US (Liang, 2020), qual o valor preditivo **negativo** aproximado?",
    "opcoes": [
-    "Sensibilidade ~95% e especificidade ~72%",
-    "Sensibilidade 50%",
-    "Especificidade 100%",
-    "AUC 0,5"
+    "94%",
+    "72%",
+    "77%",
+    "50%",
+    "99%"
    ],
    "correta": 0,
-   "explicacao": "AUC 0,89.",
+   "explicacao": "Em 100 pacientes: 50 doentes, **2,5 falsos-negativos**; 50 sadios, **36 verdadeiros-negativos**. VPN = 36/38,5 = **94%**. VPP = 47,5/61,5 = **77%**. O US negativo ajuda a afastar rotura.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Roturas parciais versus completas na acurácia dos métodos:",
+   "enunciado": "US do ombro negativo para rotura em atleta com dor persistente e suspeita de rotura **parcial** articular. A melhor conduta é:",
    "opcoes": [
-    "Parciais têm desempenho menor e mais variável",
-    "Iguais",
-    "Parciais mais fáceis",
-    "US não vê parciais"
+    "Fazer RM ou artro-RM, pois o US é menos sensível para parciais",
+    "Encerrar a investigação, pois o US exclui parciais",
+    "Repetir o US em 1 semana, com outro transdutor",
+    "Fazer TC sem contraste, pela melhor resolução tendínea",
+    "Fazer cintilografia, para achar hiperemia"
    ],
    "correta": 0,
-   "explicacao": "Neary 2026.",
+   "explicacao": "A acurácia de US e RM é **alta e parecida** para roturas **transfixantes** e **menor e mais variável** para **parciais**. A **artro-RM** tem o melhor desempenho para a face articular e avalia o lábio.",
    "ref": "Rumack — Ombro"
   },
   {
-   "enunciado": "Estrutura melhor avaliada por RM/artro-RM que por US:",
+   "enunciado": "Qual pergunta clínica **não** pode ser respondida de forma confiável pelo US do ombro e pede artro-RM?",
    "opcoes": [
-    "Lábio glenoidal",
-    "Bursa subacromial",
-    "Bíceps no sulco",
-    "Calcificação"
+    "Há lesão de Bankart ou SLAP em jovem com instabilidade?",
+    "Há luxação do bíceps na rotação externa?",
+    "Há retração do supraespinal até a cabeça umeral?",
+    "Há calcificação em reabsorção no infraespinal?",
+    "Há bursite subacromial com hiperemia?"
    ],
    "correta": 0,
-   "explicacao": "Limitação do US.",
+   "explicacao": "**Lábio, cartilagem e medula óssea** são limites do US. A **artro-RM** é preferida em **instabilidade**. O US é superior no estudo **dinâmico** e no guia de procedimentos.",
    "ref": "Rumack — Ombro"
   }
  ],

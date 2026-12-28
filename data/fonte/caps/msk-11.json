@@ -51,15 +51,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Mulher de 31 anos com ciatalgia. RM lombar (sagitais T1, T2, STIR e axial/coronal T2). O nível L4-L5 mostra:",
+   "enunciado": "Mulher de 31 anos com ciatalgia. Observe a RM em L4-L5. Pela nomenclatura de 2014, por que a lesão é extrusão, e não protrusão?",
    "opcoes": [
-    "Extrusão discal comprimindo o saco dural e a raiz no recesso",
-    "Abaulamento discal difuso",
-    "Espondilodiscite",
-    "Cisto sinovial facetário"
+    "Porque o material deslocado supera a largura da base em pelo menos um plano",
+    "Porque o material deslocado ocupa mais de 25% da circunferência",
+    "Porque há contato com o saco dural",
+    "Porque há perda de sinal do disco em T2",
+    "Porque a base é mais larga que o material deslocado"
    ],
    "correta": 0,
-   "explicacao": "Material discal deslocado com dimensão **maior que a base** (aspecto em cogumelo) e efeito de massa no saco dural/recesso: **extrusão**. O abaulamento acomete mais de 25% da circunferência e não é hérnia.",
+   "explicacao": "**Extrusão**: distância do material **maior que a base** em qualquer plano, ou perda de continuidade. **Protrusão**: base mais larga. Contato com o saco não entra na definição.",
    "ref": "Helms — coluna lombar",
    "img": {
     "src": "img/msk_hernia_l45.jpg",
@@ -70,15 +71,16 @@
    }
   },
   {
-   "enunciado": "Homem de 62 anos com claudicação neurogênica. RM sagital T2. As raízes serpiginosas acima do nível de estreitamento do saco dural indicam:",
+   "enunciado": "Homem de 62 anos com claudicação neurogênica. Observe a RM sagital T2. O trajeto serpiginoso das raízes acima da estenose pode ser confundido com qual lesão, que deve ser afastada pela análise do cone medular e dos vasos?",
    "opcoes": [
-    "Estenose importante do canal (raízes redundantes)",
-    "Malformação arteriovenosa dural",
-    "Aracnoidite",
-    "Medula ancorada"
+    "Fístula arteriovenosa dural",
+    "Aracnoidite adesiva",
+    "Lipoma do filo terminal",
+    "Ependimoma mixopapilar",
+    "Cisto aracnóideo"
    ],
    "correta": 0,
-   "explicacao": "**Raízes redundantes** da cauda equina acima de um nível estenótico são sinal de **estenose central importante**. Na fístula dural, os vasos serpiginosos ficam na **superfície da medula**, com edema medular.",
+   "explicacao": "**Raízes redundantes** resultam de estenose central importante. Na **fístula dural**, há vasos com flow void na superfície medular e **edema do cone**.",
    "ref": "Helms — coluna lombar",
    "img": {
     "src": "img/msk_estenose_lombar.jpg",
@@ -89,15 +91,16 @@
    }
   },
   {
-   "enunciado": "TC lombar de homem de 51 anos com lombalgia crônica. O achado em L5 é:",
+   "enunciado": "Homem de 51 anos com lombalgia crônica. Observe a TC. Por que o canal central tende a **alargar-se**, e não estreitar, nesse tipo de listese?",
    "opcoes": [
-    "Espondilólise (defeito da pars interarticularis) com espondilolistese ístmica",
-    "Fratura de Chance",
-    "Espondilolistese degenerativa com facetas íntegras",
-    "Metástase lítica"
+    "Porque o arco posterior fica para trás, separado do corpo",
+    "Porque as facetas degeneradas se alargam",
+    "Porque o disco se retrai para o espaço anterior",
+    "Porque o ligamento amarelo se rompe",
+    "Porque o sacro se inclina para a frente"
    ],
    "correta": 0,
-   "explicacao": "Fenda na **pars interarticularis** de L5 com deslizamento anterior: **espondilólise com espondilolistese ístmica**. Na forma degenerativa, a pars é íntegra e as facetas são artrósicas (mais em L4-L5).",
+   "explicacao": "É a **listese ístmica**, com defeito da **pars**. O estreitamento é **foraminal** (raiz L5 em L5-S1). Na **degenerativa**, o arco está íntegro e o canal **estreita**.",
    "ref": "Helms — coluna lombar",
    "img": {
     "src": "img/msk_espondilolise.jpg",
@@ -108,219 +111,237 @@
    }
   },
   {
-   "enunciado": "Hérnia discal paracentral (subarticular) em L4-L5 comprime principalmente qual raiz?",
+   "enunciado": "Homem com hérnia **subarticular** esquerda em L4-L5. Qual quadro clínico é esperado?",
    "opcoes": [
-    "L5",
-    "L4",
-    "S1",
-    "L3"
+    "Fraqueza de extensão do hálux e dor no dorso do pé",
+    "Reflexo patelar reduzido e dor na face medial da perna",
+    "Reflexo aquileu reduzido e fraqueza de flexão plantar",
+    "Fraqueza de flexão do quadril e dor na virilha",
+    "Anestesia perineal e retenção urinária"
    ],
    "correta": 0,
-   "explicacao": "A raiz que **desce** no recesso lateral em L4-L5 é a **L5**. A L4 sai pelo forame L4-L5 e é comprimida por hérnias **foraminais/extraforaminais** nesse nível.",
+   "explicacao": "A hérnia **subarticular/paracentral** atinge a raiz **descendente**: **L5** (extensor longo do hálux). L4: patelar. S1: aquileu.",
    "ref": "Helms — coluna lombar"
   },
   {
-   "enunciado": "Hérnia foraminal em L4-L5 comprime qual raiz?",
+   "enunciado": "Paciente com dor na face anterior da coxa e reflexo patelar reduzido. RM: hérnia **extraforaminal** direita. O nível mais provável é:",
    "opcoes": [
-    "L4",
-    "L5",
-    "S1",
-    "L3"
+    "L4-L5",
+    "L5-S1",
+    "L3-L4",
+    "L2-L3",
+    "T12-L1"
    ],
    "correta": 0,
-   "explicacao": "No forame L4-L5 sai a raiz **L4** (mesmo número da vértebra de cima). Hérnias foraminais e extraforaminais acometem a raiz que sai.",
+   "explicacao": "A hérnia **foraminal/extraforaminal** comprime a raiz **emergente**. Reflexo patelar e dor na coxa/perna medial indicam **L4**, que emerge em **L4-L5**.",
    "ref": "Helms — coluna lombar"
   },
   {
-   "enunciado": "Material discal deslocado que perdeu continuidade com o disco de origem é chamado de:",
+   "enunciado": "RM: fragmento epidural anterior a L5, sem continuidade com o disco L4-L5, com realce **periférico**. O diagnóstico e o principal diferencial tumoral são:",
    "opcoes": [
-    "Sequestro",
-    "Protrusão",
-    "Abaulamento",
-    "Fissura anular"
+    "Sequestro; schwannoma",
+    "Protrusão; lipoma",
+    "Cicatriz; ependimoma",
+    "Abaulamento; meningioma",
+    "Cisto sinovial; metástase"
    ],
    "correta": 0,
-   "explicacao": "Pela nomenclatura 2.0, **sequestro** é o fragmento extruso sem continuidade com o disco. Pode migrar e simular massa epidural.",
+   "explicacao": "O **sequestro** pode migrar e realçar na borda (granulação). O **schwannoma** costuma realçar de forma difusa e alargar o forame.",
    "ref": "Helms — coluna lombar"
   },
   {
-   "enunciado": "Placas terminais com sinal alto em T1 e em T2 adjacentes a disco degenerado correspondem a:",
+   "enunciado": "Paciente com lombalgia. Placas de L4-L5 com T1 **baixo** e STIR **alto**, disco **desidratado e escuro** em T2. O que favorece Modic 1 em relação à espondilodiscite?",
    "opcoes": [
-    "Modic tipo 2 (substituição gordurosa)",
-    "Modic tipo 1 (edema)",
-    "Modic tipo 3 (esclerose)",
-    "Espondilodiscite"
+    "Disco sem hipersinal em T2 e difusão com sinal em garra",
+    "Disco com hipersinal em T2 e placas erodidas",
+    "Coleção no psoas com realce periférico",
+    "Realce difuso do disco e do espaço epidural",
+    "PCR elevada com febre"
    ],
    "correta": 0,
-   "explicacao": "**Modic 2**: T1 alto e T2 alto/intermediário, gordura, crônico e estável. Modic 1 é T1 baixo e T2 alto (edema); Modic 3, baixo em ambos.",
+   "explicacao": "Na **Modic 1** degenerativa, o disco costuma ser **escuro** e a difusão mostra o **sinal da garra** na transição. Hipersinal discal, placas destruídas e coleções apontam infecção.",
    "ref": "Helms — coluna lombar"
   },
   {
-   "enunciado": "Paciente operado de hérnia L5-S1 com dor recorrente. Na RM com gadolínio, tecido epidural anterior que realça de forma homogênea, sem continuidade com o disco, sugere:",
+   "enunciado": "Paciente operado de hérnia L5-S1 com dor recorrente. Qual cuidado técnico permite separar cicatriz de hérnia recorrente?",
    "opcoes": [
-    "Cicatriz epidural (fibrose)",
-    "Hérnia recorrente",
-    "Abscesso epidural",
-    "Pseudomeningocele"
+    "Adquirir as imagens logo após a injeção de gadolínio",
+    "Adquirir as imagens 45 minutos após a injeção",
+    "Usar apenas T2 com saturação de gordura",
+    "Usar difusão com b alto",
+    "Usar mielo-RM sem contraste"
    ],
    "correta": 0,
-   "explicacao": "A **fibrose epidural realça** de forma homogênea e precoce. A **hérnia recorrente não realça** no centro (apenas periferia) e mantém continuidade com o disco.",
+   "explicacao": "A **cicatriz** realça **cedo e por inteiro**. A **hérnia** não realça no centro, mas pode captar por difusão em imagens **tardias**, o que leva a erro.",
    "ref": "Helms — coluna lombar"
   },
   {
-   "enunciado": "No axial T2, raízes da cauda equina que não se individualizam, sem líquor visível, mas com gordura epidural posterior preservada, correspondem a qual grau de Schizas?",
+   "enunciado": "No axial T2, as raízes não se individualizam, não há líquor visível e **não** há gordura epidural posterior. Pela classificação de Schizas, o grau e seu significado são:",
    "opcoes": [
-    "C",
-    "B",
-    "D",
-    "A"
+    "D, estenose extrema",
+    "C, estenose acentuada",
+    "B, estenose moderada",
+    "A4, estenose leve",
+    "A1, sem estenose"
    ],
    "correta": 0,
-   "explicacao": "**C**: raízes não individualizáveis e sem líquor, com gordura epidural posterior. **D**: sem gordura epidural posterior. C e D são estenose importante.",
+   "explicacao": "**A**: líquor visível; **B**: raízes ocupam o saco, com algum líquor; **C**: sem líquor, com gordura posterior; **D**: também **sem gordura posterior**.",
    "ref": "Helms — coluna lombar"
   },
   {
-   "enunciado": "Pela graduação de Lee, obliteração da gordura perineural nas quatro direções, sem alteração morfológica da raiz, é grau:",
+   "enunciado": "Forame L5-S1: gordura perineural obliterada em todas as direções e raiz **achatada**. Pela graduação de Lee, trata-se de grau:",
    "opcoes": [
+    "3",
     "2",
     "1",
-    "3",
-    "0"
+    "0",
+    "4"
    ],
    "correta": 0,
-   "explicacao": "Grau 1: obliteração em duas direções opostas; **grau 2**: nas quatro direções, sem alteração da raiz; grau 3: colapso/alteração morfológica da raiz.",
+   "explicacao": "**1**: obliteração em duas direções opostas; **2**: nas quatro, sem alterar a raiz; **3**: **colapso ou deformidade da raiz**. A escala vai de 0 a 3.",
    "ref": "Helms — coluna lombar"
   },
   {
-   "enunciado": "Pela nomenclatura de 2014 (NASS/ASSR/ASNR), protrusão discal é quando:",
+   "enunciado": "Material discal em L4-L5 com base de 14 mm e deslocamento posterior de 6 mm, mas que desce 9 mm **abaixo da placa** do disco, em continuidade com ele. A classificação é:",
    "opcoes": [
-    "A maior distância do material deslocado é menor que a base",
-    "O material deslocado é maior que a base em algum plano",
-    "Há perda de continuidade com o disco",
-    "O disco se estende além de 50% da circunferência"
+    "Extrusão com migração caudal",
+    "Protrusão focal",
+    "Sequestro caudal",
+    "Abaulamento assimétrico",
+    "Protrusão de base larga"
    ],
    "correta": 0,
-   "explicacao": "**Protrusão**: base mais larga que o deslocamento; **extrusão**: deslocamento maior que a base (ou migração); **sequestro**: sem continuidade.",
+   "explicacao": "O deslocamento **além do nível do disco** no eixo craniocaudal já define **extrusão**, mesmo com base larga no axial. Como há continuidade, não é **sequestro**.",
    "ref": "Helms — Coluna lombar"
   },
   {
-   "enunciado": "Abaulamento discal (bulging) envolve:",
+   "enunciado": "Um laudo descreve \"hérnia difusa em 60% da circunferência do disco\". Pela nomenclatura de 2014, a correção é:",
    "opcoes": [
-    "Mais de 25% (50% na nomenclatura antiga) da circunferência do disco",
-    "Menos de 25% da circunferência",
-    "Somente o forame",
-    "Material sequestrado"
+    "Chamar de abaulamento, pois acima de 25% não é hérnia",
+    "Chamar de extrusão, pois acima de 50% há rotura completa",
+    "Chamar de protrusão de base larga, limitada a 50%",
+    "Manter, pois a hérnia pode ocupar toda a circunferência",
+    "Chamar de sequestro, pela extensão"
    ],
    "correta": 0,
-   "explicacao": "**Abaulamento**: extensão do disco em > 25% da circunferência; não é hérnia.",
+   "explicacao": "**Hérnia** é focal, **até 25%** (90°) da circunferência. Acima disso, **abaulamento**. O termo hérnia de base larga (25 a 50%) foi abandonado na versão 2.0.",
    "ref": "Helms — Coluna lombar"
   },
   {
-   "enunciado": "Alterações de Modic tipo 1 nas placas terminais correspondem a:",
+   "enunciado": "Qual tipo de alteração de Modic tem maior associação com dor lombar e pode evoluir para os outros tipos?",
    "opcoes": [
-    "Edema/inflamação: T1 baixo e T2 alto",
-    "Gordura: T1 e T2 altos",
-    "Esclerose: T1 e T2 baixos",
-    "Normalidade"
+    "Tipo 1",
+    "Tipo 2",
+    "Tipo 3",
+    "Tipos 2 e 3 igualmente",
+    "Nenhum tem associação"
    ],
    "correta": 0,
-   "explicacao": "**Modic 1** = edema (T1↓ T2↑); **2** = gordura (T1↑ T2↑); **3** = esclerose (T1↓ T2↓).",
+   "explicacao": "O **tipo 1** (edema: T1 baixo, T2 alto) é o mais ligado a **dor** e a instabilidade. Pode converter-se em **2** (gordura) ou **3** (esclerose).",
    "ref": "Helms — Coluna lombar"
   },
   {
-   "enunciado": "Na fibrose epidural pós-operatória, ao contrário da hérnia recorrente, ocorre:",
+   "enunciado": "Dez dias após discectomia, paciente com febre e dor. Qual achado sugere discite, e não mudança pós-operatória esperada?",
    "opcoes": [
-    "Realce homogêneo precoce após gadolínio",
-    "Ausência de realce central com realce periférico",
-    "Efeito de massa sempre",
-    "Sinal de gordura"
+    "Hipersinal do disco e das placas, com realce e coleção paravertebral",
+    "Realce linear do ânulo no local da incisão",
+    "Tecido epidural anterior com realce homogêneo",
+    "Edema na musculatura paravertebral do acesso",
+    "Pequena coleção subcutânea sem realce"
    ],
    "correta": 0,
-   "explicacao": "**Fibrose** realça de forma **homogênea**; a **hérnia recorrente** realça só na periferia.",
+   "explicacao": "Realce do ânulo, do tecido epidural e do trajeto é **esperado**. **Placas destruídas, realce discal amplo e coleções**, com PCR em ascensão, indicam **espondilodiscite**.",
    "ref": "Helms — Coluna lombar"
   },
   {
-   "enunciado": "Espondilólise é:",
+   "enunciado": "Ginasta de 14 anos com lombalgia. TC sem fratura, e RM com edema no pedículo de L5 em STIR. O significado é:",
    "opcoes": [
-    "Defeito na pars interarticularis",
-    "Escorregamento vertebral sempre",
-    "Fratura do corpo",
-    "Estenose foraminal"
+    "Reação de estresse da pars, potencialmente reversível",
+    "Espondilólise crônica com pseudartrose",
+    "Espondilodiscite inicial",
+    "Hemangioma agressivo",
+    "Variante de medula vermelha"
    ],
    "correta": 0,
-   "explicacao": "**Espondilólise**: defeito da **pars**; pode levar a espondilolistese (sinal do 'cão escocês com coleira' nas oblíquas).",
+   "explicacao": "A **RM** detecta lesão por estresse **antes do traço** na TC. Nessa fase, o repouso pode evitar a espondilólise. Defeito com bordas escleróticas indica fase crônica.",
    "ref": "Helms — Coluna lombar"
   },
   {
-   "enunciado": "Espondilodiscite piogênica na RM caracteriza-se por:",
+   "enunciado": "Paciente com lesão em T10-T11: disco **relativamente preservado**, disseminação sob o ligamento em três níveis e grandes abscessos paravertebrais de parede fina e lisa. O agente mais provável é:",
    "opcoes": [
-    "Disco com T2 alto e realce, com edema e erosão das placas adjacentes",
-    "Disco com T2 baixo e sem realce",
-    "Corpo vertebral isolado sem acometer o disco",
-    "Fratura em cunha sem edema"
+    "Mycobacterium tuberculosis",
+    "Staphylococcus aureus",
+    "Escherichia coli",
+    "Streptococcus viridans",
+    "Pseudomonas aeruginosa"
    ],
    "correta": 0,
-   "explicacao": "Na piogênica, o **disco** é acometido (T2↑, realce) com placas erodidas; na tuberculose o disco tende a ser poupado até tarde, com abscessos grandes.",
+   "explicacao": "**Tuberculose**: disco poupado até tarde, extensão **subligamentar**, abscesso grande de **parede fina e regular**, predomínio torácico. Piogênica: disco destruído cedo, parede espessa e irregular.",
    "ref": "Helms — Coluna lombar"
   },
   {
-   "enunciado": "Hérnia discal L5-S1 paracentral direita tipicamente comprime a raiz:",
+   "enunciado": "Homem com dor na face posterior da perna e reflexo aquileu abolido. RM: hérnia em L5-S1. Em que localização ela explica melhor o quadro?",
    "opcoes": [
-    "S1 direita",
-    "L5 direita",
-    "L4 direita",
-    "S2 direita"
+    "Subarticular (recesso lateral)",
+    "Foraminal",
+    "Extraforaminal",
+    "Central anterior ao corpo de S1",
+    "Intraforaminal em L4-L5"
    ],
    "correta": 0,
-   "explicacao": "Paracentral comprime a raiz **descendente** (S1 em L5-S1); foraminal/extraforaminal comprime a **emergente** (L5).",
+   "explicacao": "Reflexo **aquileu** = **S1**, raiz **descendente** no recesso lateral de L5-S1. Hérnia **foraminal** em L5-S1 atingiria **L5**.",
    "ref": "Helms — Coluna lombar"
   },
   {
-   "enunciado": "Cisto sinovial facetário:",
+   "enunciado": "Idosa com dor radicular. RM: lesão cística extradural **posterolateral**, com parede hipointensa e realce fino. Qual alteração da coluna acompanha essa lesão com maior frequência?",
    "opcoes": [
-    "Origina-se da articulação facetária degenerada e pode comprimir raízes",
-    "É hérnia discal sequestrada",
-    "É neoplasia maligna",
-    "Ocorre no corpo vertebral"
+    "Espondilolistese degenerativa",
+    "Espondilolistese ístmica",
+    "Escoliose congênita",
+    "Hemangioma vertebral",
+    "Megassaco dural"
    ],
    "correta": 0,
-   "explicacao": "**Cisto sinovial**: junto à faceta degenerada (L4-L5), pode causar estenose lateral.",
+   "explicacao": "O **cisto sinovial facetário** predomina em **L4-L5**, o nível mais móvel, com artrose das facetas e **listese degenerativa**. Radiografia dinâmica ajuda no planejamento.",
    "ref": "Helms — Coluna lombar"
   },
   {
-   "enunciado": "Lipomatose epidural:",
+   "enunciado": "Homem obeso, em corticoterapia, com claudicação neurogênica. Axial T1: saco dural comprimido em forma de \"Y\" por tecido **hiperintenso**. O diagnóstico é:",
    "opcoes": [
-    "Excesso de gordura epidural que comprime o saco dural (sinal do 'Y')",
+    "Lipomatose epidural",
+    "Hematoma epidural subagudo",
     "Lipoma intradural",
-    "Infiltração tumoral",
-    "Hérnia de disco"
+    "Abscesso epidural",
+    "Melanoma metastático"
    ],
    "correta": 0,
-   "explicacao": "Associada a **corticoide** e obesidade; saco dural em **'Y'** no axial.",
+   "explicacao": "**Gordura epidural** em excesso, que cai com supressão. Causas: **corticoide**, obesidade, Cushing. O **hematoma** subagudo também brilha em T1, mas **não** cai com supressão de gordura.",
    "ref": "Helms — Coluna lombar"
   },
   {
-   "enunciado": "Fissura anular (zona de alto sinal) na RM:",
+   "enunciado": "O laudo cita \"zona de alto sinal\" no ânulo posterior de L4-L5 em assintomático. A interpretação mais correta é:",
    "opcoes": [
-    "Representa ruptura do ânulo fibroso, sem implicar trauma agudo",
-    "Indica sempre trauma recente",
-    "É infecção",
-    "Exige cirurgia"
+    "Fissura anular, que não indica trauma nem causa obrigatória de dor",
+    "Rasgo traumático agudo, com implicação legal",
+    "Sinal de infecção discal inicial",
+    "Fragmento sequestrado intradural",
+    "Veia epidural ectasiada, sem relação com o disco"
    ],
    "correta": 0,
-   "explicacao": "**Fissura anular** é degenerativa; o termo 'rasgo' não deve sugerir trauma.",
+   "explicacao": "O termo recomendado é **fissura anular**. É comum em assintomáticos, pode realçar e **não** permite datar trauma.",
    "ref": "Helms — Coluna lombar"
   },
   {
-   "enunciado": "RM T2 axial lombar de idosa mostra lesão cística arredondada junto a faceta com artrose, projetando-se no canal, com estenose acentuada. Diagnóstico:",
+   "enunciado": "Observe a RM axial T2 da coluna lombar de uma idosa. A lesão que reduz o canal tem origem em qual estrutura?",
    "opcoes": [
-    "Cisto sinovial facetário",
-    "Hérnia discal extrusa",
-    "Schwannoma",
-    "Abscesso epidural"
+    "Articulação facetária degenerada",
+    "Disco intervertebral",
+    "Bainha de raiz nervosa",
+    "Ligamento longitudinal posterior",
+    "Plexo venoso epidural"
    ],
    "correta": 0,
-   "explicacao": "Continuidade com a faceta.",
+   "explicacao": "O **cisto sinovial** é extradural, **posterolateral** e contíguo à **faceta** com artrose. A hérnia migrada tende a ser anterior ou anterolateral e contígua ao disco.",
    "ref": "Helms — coluna lombar",
    "img": {
     "src": "img/msk_cisto_facetario.jpg",
@@ -331,87 +352,94 @@
    }
   },
   {
-   "enunciado": "Nível mais comum de cisto sinovial facetário lombar:",
+   "enunciado": "Qual achado na TC confirma que uma lesão cística epidural é de origem facetária?",
    "opcoes": [
-    "L4-L5",
-    "L1-L2",
-    "T12-L1",
-    "L5-S1 exclusivamente"
+    "Gás no cisto e na faceta adjacente",
+    "Calcificação do disco adjacente",
+    "Erosão do corpo vertebral",
+    "Alargamento do forame",
+    "Gordura no interior da lesão"
    ],
    "correta": 0,
-   "explicacao": "Associa-se a listese degenerativa.",
+   "explicacao": "**Gás (vácuo)** que passa da faceta para o cisto demonstra comunicação. Calcificação da parede também pode ocorrer. Alargamento do forame sugere tumor de bainha.",
    "ref": "Helms — coluna lombar"
   },
   {
-   "enunciado": "Piora súbita da dor radicular em paciente com cisto facetário conhecido sugere:",
+   "enunciado": "Paciente com cisto facetário conhecido tem piora súbita da dor. RM: cisto maior, com **hipersinal em T1** que não cai com supressão de gordura. O diagnóstico é:",
    "opcoes": [
     "Hemorragia no cisto",
-    "Calcificação do cisto",
-    "Regressão do cisto",
-    "Fusão da faceta"
+    "Transformação lipomatosa",
+    "Infecção do cisto",
+    "Ossificação do cisto",
+    "Fístula liquórica"
    ],
    "correta": 0,
-   "explicacao": "Aumento súbito.",
+   "explicacao": "**Metemoglobina** explica T1 alto sem queda na supressão. A hemorragia aumenta o volume e pode causar **cauda equina**.",
    "ref": "Helms — coluna lombar"
   },
   {
-   "enunciado": "Herniação de disco através da placa terminal para dentro do corpo vertebral:",
+   "enunciado": "Os nódulos de Schmorl múltiplos em adolescente com cifose torácica integram qual doença, e o que mais é exigido na radiografia?",
    "opcoes": [
-    "Nódulo de Schmorl",
+    "Scheuermann; acunhamento de pelo menos 5° em três vértebras contíguas",
+    "Scheuermann; fusão de duas vértebras contíguas",
+    "Calvé; colapso de um corpo vertebral",
+    "Espondilite juvenil; sindesmófitos em três níveis",
+    "Osteogênese imperfeita; vértebras bicôncavas em todos os níveis"
+   ],
+   "correta": 0,
+   "explicacao": "Critério de Sorensen: **≥ 3 vértebras contíguas com ≥ 5°** de acunhamento, com irregularidade das placas, redução discal e nódulos de Schmorl.",
+   "ref": "Helms — coluna lombar"
+  },
+  {
+   "enunciado": "Após trauma, perfil lombar com fragmento triangular no canto anterossuperior de L3, de margens **corticadas**, e defeito correspondente. O diagnóstico é:",
+   "opcoes": [
     "Vértebra limbus",
-    "Modic tipo 2",
-    "Espondilólise"
+    "Fratura em gota de lágrima",
+    "Fratura por compressão A1",
+    "Osteófito fraturado",
+    "Avulsão do ligamento longitudinal anterior"
    ],
    "correta": 0,
-   "explicacao": "Geralmente incidental.",
+   "explicacao": "A **vértebra limbus** é herniação do disco sob o **anel apofisário** antes da fusão. Bordas **escleróticas** e ausência de edema na RM afastam fratura.",
    "ref": "Helms — coluna lombar"
   },
   {
-   "enunciado": "Fragmento ósseo triangular corticado na margem anterior do corpo vertebral, por herniação discal:",
+   "enunciado": "Adolescente com hiperlordose e dor. Radiografia: L5 trapezoidal, S1 arredondado, L5 deslocada 60% sobre S1. Pela classificação de Meyerding, o grau é:",
    "opcoes": [
-    "Vértebra limbus",
-    "Fratura em lágrima",
-    "Osteófito",
-    "Sindesmófito"
+    "III",
+    "I",
+    "II",
+    "IV",
+    "V"
    ],
    "correta": 0,
-   "explicacao": "Não é fratura.",
+   "explicacao": "**Meyerding**: I até 25%; II 26 a 50%; **III 51 a 75%**; IV 76 a 100%; **V** espondiloptose. L5 trapezoidal e S1 em cúpula indicam forma **displásica** de alto grau.",
    "ref": "Helms — coluna lombar"
   },
   {
-   "enunciado": "Critério radiográfico da doença de Scheuermann:",
+   "enunciado": "Mulher com lombalgia aguda. RM: defeito na placa superior de L2 contendo disco, com edema medular em anel. O diagnóstico, que pode ser confundido com metástase, é:",
    "opcoes": [
-    "Acunhamento de 5° ou mais em três ou mais vértebras contíguas",
-    "Um corpo vertebral achatado",
-    "Fusão de duas vértebras",
-    "Escoliose lombar isolada"
+    "Nódulo de Schmorl agudo",
+    "Hemangioma atípico",
+    "Fratura de Chance",
+    "Ilhota óssea",
+    "Espondilodiscite tuberculosa"
    ],
    "correta": 0,
-   "explicacao": "Cifose torácica no adolescente.",
+   "explicacao": "O **Schmorl agudo** tem **edema concêntrico** ao redor de herniação intraóssea **contínua com o disco**. Regride no controle e evita biópsia.",
    "ref": "Helms — coluna lombar"
   },
   {
-   "enunciado": "Nódulo de Schmorl agudo pode mostrar na RM:",
+   "enunciado": "Lesão epidural lombar **posterolateral** de 12 mm. Qual achado favorece hérnia sequestrada em relação a cisto sinovial?",
    "opcoes": [
-    "Edema medular ao redor",
-    "Sinal de gordura homogêneo",
-    "Ausência de qualquer sinal",
-    "Calcificação densa"
+    "Sinal igual ao do disco de origem e espaço posterior livre da faceta",
+    "Sinal de líquido e contato com a faceta",
+    "Parede hipointensa com calcificação",
+    "Gás no interior e na faceta",
+    "Associação com líquido na faceta"
    ],
    "correta": 0,
-   "explicacao": "Pode doer.",
-   "ref": "Helms — coluna lombar"
-  },
-  {
-   "enunciado": "Diferença entre cisto facetário e hérnia sequestrada:",
-   "opcoes": [
-    "O cisto tem continuidade com a faceta",
-    "A hérnia nasce da faceta",
-    "O cisto nunca realça",
-    "A hérnia sempre tem gás"
-   ],
-   "correta": 0,
-   "explicacao": "Localização de origem.",
+   "explicacao": "O **sequestro** acompanha o sinal do disco e realça só na periferia; é raro na posição posterior. **Contato com a faceta** e conteúdo líquido ou gasoso indicam **cisto**.",
    "ref": "Helms — coluna lombar"
   }
  ],

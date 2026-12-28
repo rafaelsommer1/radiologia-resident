@@ -41,15 +41,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Homem de 35 anos com dor no joelho. Radiografia: lesão lítica excêntrica na epífise distal do fêmur, estendendo-se até o osso subcondral, com zona de transição estreita e sem halo esclerótico; fises fechadas. O diagnóstico mais provável é:",
+   "enunciado": "Homem de 35 anos com dor no joelho. Observe a radiografia. Qual característica, além da idade, sustenta tumor de células gigantes?",
    "opcoes": [
-    "Tumor de células gigantes",
-    "Condroblastoma",
-    "Fibroma não ossificante",
-    "Cisto ósseo simples"
+    "Lesão lítica excêntrica que chega ao osso subcondral, com fise fechada e margem não esclerótica",
+    "Lesão lítica central na diáfise, com fise aberta e margem esclerótica",
+    "Lesão blástica metafisária com osteoide e periostite em raios de sol",
+    "Lesão cortical metafisária com halo esclerótico lobulado",
+    "Lesão epifisária com fise aberta e calcificação condroide"
    ],
    "correta": 0,
-   "explicacao": "Lesão **epifisária** que chega ao osso **subcondral**, excêntrica, **sem borda esclerótica**, em esqueleto **maduro**: tumor de células gigantes. O condroblastoma também é epifisário, mas ocorre com a fise aberta e costuma ter borda esclerótica.",
+   "explicacao": "Os critérios do Helms para **TCG**: **fise fechada**, contato com a superfície articular, posição **excêntrica** e margem definida, mas **não esclerótica**. Epifisária com fise aberta e condroide é condroblastoma.",
    "ref": "Helms — Fundamentos de Radiologia do Esqueleto, lesões líticas benignas",
    "img": {
     "src": "img/msk_tcg.jpg",
@@ -60,27 +61,29 @@
    }
   },
   {
-   "enunciado": "Pelo mnemônico do Helms, quais lesões líticas não apresentam reação periosteal nem dor, a não ser que haja fratura?",
+   "enunciado": "Uma lesão lítica diafisária em adulto jovem tem periostite e dor, sem fratura. Pelas regras do Helms, qual diagnóstico fica **excluído** por esses dois achados?",
    "opcoes": [
-    "Displasia fibrosa, encondroma, fibroma não ossificante e cisto ósseo simples",
-    "Histiocitose, infecção, cisto aneurismático e tumor de células gigantes",
-    "Condroblastoma, osteoblastoma, metástase e mieloma",
-    "Tumor marrom, condroblastoma, histiocitose e infecção"
+    "Displasia fibrosa",
+    "Infecção",
+    "Granuloma eosinofílico",
+    "Osteoblastoma",
+    "Metástase"
    ],
    "correta": 0,
-   "explicacao": "Displasia fibrosa, encondroma, fibroma não ossificante e cisto simples são indolores e sem periostite na ausência de fratura. Histiocitose, infecção e condroblastoma, por exemplo, podem ter reação periosteal.",
+   "explicacao": "**Displasia fibrosa, encondroma, fibroma não ossificante e cisto simples** não causam dor nem periostite sem fratura. As demais podem apresentar ambas.",
    "ref": "Helms — FEGNOMASHIC"
   },
   {
-   "enunciado": "Criança de 9 anos com fratura patológica no úmero proximal. A lesão é central, metafisária, lítica, e há um fragmento cortical depositado na porção dependente da lesão. O diagnóstico é:",
+   "enunciado": "Criança de 9 anos com dor súbita no ombro após arremesso. Observe a radiografia. Qual achado indica conteúdo líquido na lesão?",
    "opcoes": [
-    "Cisto ósseo simples",
-    "Cisto ósseo aneurismático",
-    "Displasia fibrosa",
-    "Histiocitose de células de Langerhans"
+    "Fragmento cortical desprendido na porção dependente da lesão",
+    "Trabéculas grosseiras cruzando a lesão",
+    "Expansão excêntrica com casca cortical fina",
+    "Calcificações em anéis e arcos no interior",
+    "Reação periosteal lamelada na margem"
    ],
    "correta": 0,
-   "explicacao": "O **sinal do fragmento caído** indica lesão de conteúdo líquido, característica do **cisto ósseo simples (unicameral)**, típico do úmero e fêmur proximais na criança.",
+   "explicacao": "O **fragmento caído** só migra se a lesão for **líquida**: cisto ósseo simples, central e metafisário no úmero proximal. No cisto aneurismático há expansão excêntrica e septos.",
    "ref": "Helms — lesões líticas benignas",
    "img": {
     "src": "img/msk_cisto_simples.jpg",
@@ -91,219 +94,237 @@
    }
   },
   {
-   "enunciado": "Na RM, níveis líquido-líquido numa lesão óssea expansiva de adolescente obrigam a considerar, além do cisto ósseo aneurismático:",
+   "enunciado": "Adolescente com lesão metafisária expansiva e níveis líquido-líquido na RM. Qual achado mais afasta cisto ósseo aneurismático primário e favorece osteossarcoma telangiectásico?",
    "opcoes": [
-    "Osteossarcoma telangiectásico",
-    "Encondroma",
-    "Fibroma não ossificante",
-    "Ilhota óssea"
+    "Tecido sólido nodular que realça, com destruição cortical e massa de partes moles",
+    "Septos finos com realce linear e regular",
+    "Margem esclerótica fina e casca cortical contínua",
+    "Níveis líquido-líquido em mais de dois lóculos",
+    "Edema medular discreto ao redor da lesão"
    ],
    "correta": 0,
-   "explicacao": "Níveis líquido-líquido não são exclusivos do cisto aneurismático: ocorrem também no **osteossarcoma telangiectásico**, no tumor de células gigantes e no condroblastoma (cisto aneurismático secundário). A avaliação de componente sólido e da agressividade é essencial.",
+   "explicacao": "Níveis líquido-líquido são **inespecíficos**. **Componente sólido espesso/nodular**, matriz osteoide, destruição cortical e massa extraóssea indicam osteossarcoma telangiectásico e orientam a biópsia da área sólida.",
    "ref": "Helms — lesões líticas benignas"
   },
   {
-   "enunciado": "Paciente de 55 anos com lesão lítica nova no fêmur, de bordas mal definidas. Segundo o Helms, as primeiras hipóteses devem ser:",
+   "enunciado": "Mulher de 55 anos com lesão lítica única no fêmur, de bordas bem definidas e sem dor. Segundo o Helms, a conduta diagnóstica deve considerar que:",
    "opcoes": [
-    "Metástase e mieloma",
-    "Fibroma não ossificante e cisto ósseo simples",
-    "Condroblastoma e cisto aneurismático",
-    "Histiocitose de células de Langerhans e displasia fibrosa"
+    "Metástase e mieloma entram no diferencial de toda lesão lítica acima de 40 anos, mesmo com aspecto benigno",
+    "Bordas definidas afastam metástase em qualquer idade",
+    "Ausência de dor afasta mieloma, mas não metástase",
+    "Fibroma não ossificante é a primeira hipótese nessa idade",
+    "Lesão única afasta metástase, que é sempre múltipla"
    ],
    "correta": 0,
-   "explicacao": "Acima de 40 anos, metástase e mieloma devem estar no topo do diferencial de qualquer lesão lítica. Fibroma não ossificante, cisto simples, condroblastoma, cisto aneurismático e histiocitose ocorrem quase só abaixo de 30 anos.",
+   "explicacao": "Acima de **40 anos**, metástase e mieloma devem ser citados em **qualquer lesão lítica**, com ou sem aspecto agressivo. FNO e cisto simples raramente persistem nessa idade.",
    "ref": "Helms — lesões líticas benignas"
   },
   {
-   "enunciado": "Lesão do fêmur proximal com matriz em vidro fosco e deformidade em cajado de pastor sugere:",
+   "enunciado": "Homem de 22 anos, claudicação desde a infância. Fêmur proximal com lesão longa, matriz em vidro fosco, cortical afilada e varo progressivo do colo. Sobre a doença de base:",
    "opcoes": [
-    "Displasia fibrosa",
-    "Encondroma",
-    "Doença de Paget",
-    "Tumor de células gigantes"
+    "Na forma poliostótica, predomina de um lado do corpo e pode cursar com endocrinopatia",
+    "Na forma monostótica, costuma evoluir para a poliostótica após a puberdade",
+    "A periostite é habitual, mesmo sem fratura",
+    "A cintilografia é normal nas lesões ativas",
+    "A transformação sarcomatosa ocorre em cerca de um terço dos casos"
    ],
    "correta": 0,
-   "explicacao": "Matriz em **vidro fosco** e a deformidade em **cajado de pastor** são clássicas da displasia fibrosa. Na forma poliostótica com manchas café com leite e puberdade precoce, pensar em McCune-Albright.",
+   "explicacao": "**Displasia fibrosa** com deformidade em **cajado de pastor**. A forma poliostótica tende a ser unilateral e pode integrar a síndrome de McCune-Albright. A monostótica **não** vira poliostótica, e a malignização é rara (< 1%).",
    "ref": "Helms — lesões líticas benignas"
   },
   {
-   "enunciado": "Criança de 5 anos com dor nas costas; radiografia mostra colapso uniforme de um corpo vertebral torácico, com discos preservados (vértebra plana). A causa mais provável é:",
+   "enunciado": "Criança de 5 anos com dorsalgia. Colapso uniforme de T8 com discos preservados e sem massa paravertebral. Qual exame complementar tem maior valor para definir a extensão da doença mais provável?",
    "opcoes": [
-    "Histiocitose de células de Langerhans",
-    "Fratura osteoporótica",
-    "Espondilodiscite tuberculosa",
-    "Hemangioma vertebral"
+    "Levantamento esquelético ou estudo de corpo inteiro, em busca de outras lesões",
+    "Punção do disco adjacente, para cultura de micobactéria",
+    "Densitometria óssea com Z-score",
+    "Angiografia da artéria de Adamkiewicz",
+    "Mielotomografia para avaliar compressão"
    ],
    "correta": 0,
-   "explicacao": "**Vértebra plana** na criança é a apresentação clássica do granuloma eosinofílico (histiocitose de células de Langerhans). A espondilodiscite acomete o disco.",
+   "explicacao": "A **vértebra plana** com discos preservados sugere **histiocitose de células de Langerhans**. A pesquisa de outras lesões define doença uni ou multifocal, que muda tratamento e prognóstico.",
    "ref": "Helms — lesões líticas benignas"
   },
   {
-   "enunciado": "Num encondroma de osso longo, qual achado favorece condrossarcoma?",
+   "enunciado": "Mulher de 50 anos, lesão condroide de 6 cm na metáfise distal do fêmur, achada em RM por lesão meniscal. Qual achado torna condrossarcoma mais provável que encondroma?",
    "opcoes": [
-    "Erosão endosteal profunda, de mais de dois terços da espessura cortical",
-    "Calcificação em anéis e arcos",
-    "Localização metafisária central",
-    "Ausência de reação periosteal"
+    "Escavação endosteal maior que dois terços da espessura cortical",
+    "Mineralização em anéis e arcos",
+    "Lóbulos com hipersinal em T2",
+    "Realce septal e periférico",
+    "Captação discreta na cintilografia"
    ],
    "correta": 0,
-   "explicacao": "Erosão endosteal profunda (mais de dois terços da cortical), destruição cortical, massa de partes moles e **dor sem fratura** sugerem condrossarcoma. Matriz em anéis e arcos ocorre nos dois.",
+   "explicacao": "**Escavação endosteal > 2/3**, destruição cortical, massa de partes moles, periostite e dor não mecânica sugerem malignidade. Anéis e arcos, lóbulos em T2 e realce septal ocorrem nos dois.",
    "ref": "Murphey et al., RadioGraphics 1998; Helms"
   },
   {
-   "enunciado": "Pelo mnemônico do Helms para lesões líticas (FEGNOMASHIC), quais lesões costumam ocorrer em pacientes com menos de 30 anos?",
+   "enunciado": "Paciente de 17 anos com lesão lítica. Qual diagnóstico é **incompatível** com fise aberta, pelos critérios do Helms?",
    "opcoes": [
-    "Osteoblastoma, cisto ósseo simples, cisto ósseo aneurismático, condroblastoma, fibroma não ossificante",
-    "Mieloma e metástase",
-    "Tumor de células gigantes e plasmocitoma",
-    "Cisto subcondral e mieloma"
-   ],
-   "correta": 0,
-   "explicacao": "Lesões típicas de jovens (< 30): FNO, COS, COA, condroblastoma, osteoblastoma, displasia fibrosa e granuloma eosinofílico.",
-   "ref": "Helms — Lesões líticas benignas"
-  },
-  {
-   "enunciado": "Lesão lítica epifisária em adolescente com cartilagem de crescimento aberta, com bordas escleróticas e calcificações. A hipótese principal é:",
-   "opcoes": [
-    "Condroblastoma",
     "Tumor de células gigantes",
+    "Condroblastoma",
+    "Cisto ósseo aneurismático",
     "Fibroma não ossificante",
     "Cisto ósseo simples"
    ],
    "correta": 0,
-   "explicacao": "Lesão **epifisária** com **fise aberta**: **condroblastoma** (ou infecção). O TCG exige fise fechada.",
+   "explicacao": "O **TCG** exige **fise fechada** no raciocínio do Helms. As demais lesões são típicas de menores de 30 anos e ocorrem com fise aberta.",
    "ref": "Helms — Lesões líticas benignas"
   },
   {
-   "enunciado": "Lesão lítica excêntrica, epifisometafisária, que chega ao osso subcondral, sem borda esclerótica, em adulto com fise fechada. A hipótese é:",
+   "enunciado": "Menino de 14 anos com dor no ombro. Lesão lítica de 3 cm na epífise proximal do úmero, com halo esclerótico, calcificações puntiformes e edema medular extenso na RM. Qual o principal diferencial infeccioso e o diagnóstico tumoral mais provável?",
    "opcoes": [
-    "Tumor de células gigantes",
+    "Abscesso epifisário; condroblastoma",
+    "Tuberculose vertebral; tumor de células gigantes",
+    "Artrite séptica; osteossarcoma",
+    "Osteomielite crônica com sequestro; encondroma",
+    "Abscesso subperiosteal; sarcoma de Ewing"
+   ],
+   "correta": 0,
+   "explicacao": "Lesão **epifisária com fise aberta**: **condroblastoma** ou infecção. O edema desproporcional é típico do condroblastoma e não significa agressividade.",
+   "ref": "Helms — Lesões líticas benignas"
+  },
+  {
+   "enunciado": "Mulher de 28 anos com TCG do rádio distal já biopsiado. Qual exame deve ser considerado no estadiamento, apesar de o tumor ser classificado como benigno?",
+   "opcoes": [
+    "TC de tórax, porque pode haver implantes pulmonares",
+    "Cintilografia com MIBG, por origem neuroendócrina",
+    "RM de crânio, por metástase meníngea",
+    "PET-CT com PSMA, por captação óssea",
+    "US de abdome, por metástase hepática precoce"
+   ],
+   "correta": 0,
+   "explicacao": "O TCG é localmente agressivo e, em pequena parcela dos casos, dá **metástases pulmonares** com histologia benigna, mais comuns após recidiva local.",
+   "ref": "Helms — Lesões líticas benignas"
+  },
+  {
+   "enunciado": "Qual conjunto diferencia melhor cisto ósseo simples de cisto ósseo aneurismático na radiografia do úmero proximal?",
+   "opcoes": [
+    "Simples: central, expansão discreta; aneurismático: excêntrico, expansão acentuada",
+    "Simples: excêntrico, expansão acentuada; aneurismático: central, sem expansão",
+    "Simples: epifisário; aneurismático: diafisário",
+    "Simples: matriz condroide; aneurismático: matriz osteoide",
+    "Simples: periostite lamelada; aneurismático: halo esclerótico espesso"
+   ],
+   "correta": 0,
+   "explicacao": "O **cisto simples** é central, metafisário e pouco expansivo. O **aneurismático** é excêntrico e insuflativo, com septos e níveis líquido-líquido; pode ser secundário a outra lesão.",
+   "ref": "Helms — Lesões líticas benignas"
+  },
+  {
+   "enunciado": "Lesões líticas falangianas são quase sempre encondromas. Qual particularidade é aceita no encondroma da mão, sem indicar malignidade como indicaria no fêmur?",
+   "opcoes": [
+    "Escavação endosteal e afilamento cortical acentuados",
+    "Massa de partes moles que ultrapassa a cortical",
+    "Destruição cortical permeativa",
+    "Crescimento rápido após os 50 anos",
+    "Periostite em raios de sol"
+   ],
+   "correta": 0,
+   "explicacao": "Nas falanges, o osso é pequeno e a **escavação endosteal extensa** é comum em lesões benignas. Destruição cortical com massa de partes moles continua sendo sinal de malignidade.",
+   "ref": "Helms — Lesões líticas benignas"
+  },
+  {
+   "enunciado": "Paciente com múltiplos encondromas e flebólitos em partes moles da mão. Em relação à doença de Ollier, essa síndrome tem:",
+   "opcoes": [
+    "Hemangiomas associados e maior risco de malignidade, inclusive não esquelética",
+    "Osteocondromas associados e menor risco de malignidade",
+    "Mixomas associados e risco de malignidade semelhante",
+    "Fibromas ungueais associados e nenhum risco de malignidade",
+    "Osteomas associados e risco de carcinoma colorretal"
+   ],
+   "correta": 0,
+   "explicacao": "**Maffucci** = encondromatose + malformações vasculares (flebólitos), com risco de condrossarcoma e de neoplasias viscerais e do SNC maior que na doença de **Ollier**.",
+   "ref": "Helms — Lesões líticas benignas"
+  },
+  {
+   "enunciado": "Menina de 6 anos com puberdade precoce, manchas café com leite de borda irregular e lesões ósseas em vidro fosco. Qual alteração genética está envolvida?",
+   "opcoes": [
+    "Mutação ativadora pós-zigótica de GNAS",
+    "Mutação germinativa de NF1",
+    "Mutação germinativa de EXT1",
+    "Mutação somática de H3F3A",
+    "Mutação germinativa de APC"
+   ],
+   "correta": 0,
+   "explicacao": "**McCune-Albright**: mutação em mosaico de **GNAS**. As manchas têm borda irregular (\"costa do Maine\"), ao contrário da borda lisa da neurofibromatose tipo 1. H3F3A é do TCG; EXT, dos osteocondromas.",
+   "ref": "Helms — Lesões líticas benignas"
+  },
+  {
+   "enunciado": "Mulher com displasia fibrosa do fêmur apresenta massa na coxa ipsilateral, bem delimitada, com sinal muito alto em T2 e baixo em T1. O diagnóstico mais provável da massa é:",
+   "opcoes": [
+    "Mixoma intramuscular",
+    "Lipossarcoma mixoide metastático",
+    "Hemangioma cavernoso",
+    "Sarcoma sinovial",
+    "Abscesso frio"
+   ],
+   "correta": 0,
+   "explicacao": "Displasia fibrosa + **mixomas intramusculares** = síndrome de **Mazabraud**. O mixoma tem sinal de líquido, com realce discreto e fina borda de gordura; o lipossarcoma mixoide é o diferencial a lembrar.",
+   "ref": "Helms — Lesões líticas benignas"
+  },
+  {
+   "enunciado": "Qual padrão de imagem ajuda a separar histiocitose de células de Langerhans de espondilodiscite em vértebra colapsada de criança?",
+   "opcoes": [
+    "Disco com altura e sinal preservados",
+    "Colapso assimétrico com cifose angular",
+    "Coleção paravertebral com realce periférico",
+    "Erosão das duas placas terminais vizinhas",
+    "Acometimento de vértebras contíguas"
+   ],
+   "correta": 0,
+   "explicacao": "Na **histiocitose** o **disco é poupado** e o colapso costuma ser uniforme. Disco acometido, erosão de placas vizinhas e coleções apontam para infecção.",
+   "ref": "Helms — Lesões líticas benignas"
+  },
+  {
+   "enunciado": "Homem de 48 anos com lesão lítica no calcâneo, no triângulo de Ward, com calcificação central. Qual sequência de RM confirma o diagnóstico que dispensa biópsia?",
+   "opcoes": [
+    "T1 com e sem supressão de gordura",
+    "Difusão com mapa de ADC",
+    "Gradiente eco T2*",
+    "T1 pós-contraste dinâmico",
+    "STIR isolado"
+   ],
+   "correta": 0,
+   "explicacao": "Sinal alto em T1 que **cai com supressão de gordura** confirma **lipoma intraósseo**; a calcificação central em alvo resulta de necrose gordurosa. O diferencial é o cisto simples, com líquido.",
+   "ref": "Helms — Lesões líticas benignas"
+  },
+  {
+   "enunciado": "Menino de 11 anos com dor noturna na tíbia distal há 6 semanas, sem febre. Cavidade metafisária com halo esclerótico e canal que cruza a fise. Na RM, qual sinal favorece abscesso de Brodie?",
+   "opcoes": [
+    "Fina orla interna com hipersinal relativo em T1 (penumbra)",
+    "Nidus com realce arterial precoce",
+    "Níveis líquido-líquido em vários lóculos",
+    "Queda de sinal fora de fase",
+    "Hipossinal em T1 e em T2 no centro"
+   ],
+   "correta": 0,
+   "explicacao": "O **sinal da penumbra** (tecido de granulação com T1 discretamente alto) é característico. Um trajeto que cruza a fise também aponta infecção, e não osteoma osteoide.",
+   "ref": "Helms — Lesões líticas benignas"
+  },
+  {
+   "enunciado": "Adolescente de 13 anos, lesão cortical excêntrica na metáfise distal da tíbia, com halo esclerótico lobulado, ocupando 60% do diâmetro transverso. Qual a principal preocupação?",
+   "opcoes": [
+    "Risco de fratura patológica",
+    "Transformação em osteossarcoma",
+    "Metástase pulmonar benigna",
+    "Crescimento após a maturidade",
+    "Invasão da epífise"
+   ],
+   "correta": 0,
+   "explicacao": "O **fibroma não ossificante** não precisa de biópsia e regride. Lesões grandes (classicamente > 50% do diâmetro) têm **risco de fratura**, o que pode exigir acompanhamento ou tratamento.",
+   "ref": "Helms — Lesões líticas benignas"
+  },
+  {
+   "enunciado": "Paciente com dor no dedo após trauma mínimo. Observe a radiografia da falange distal. Além de encondroma, qual lesão da falange distal deve ser lembrada quando há trauma penetrante prévio?",
+   "opcoes": [
+    "Cisto epidermoide de inclusão intraósseo",
     "Condroblastoma",
-    "Encondroma",
-    "Cisto ósseo simples"
-   ],
-   "correta": 0,
-   "explicacao": "**TCG**: fise fechada, epífise até o osso subcondral, excêntrica, **margem não esclerótica**.",
-   "ref": "Helms — Lesões líticas benignas"
-  },
-  {
-   "enunciado": "O sinal do 'fragmento caído' (fallen fragment) é típico de:",
-   "opcoes": [
-    "Cisto ósseo simples com fratura",
-    "Cisto ósseo aneurismático",
-    "Displasia fibrosa",
-    "Encondroma"
-   ],
-   "correta": 0,
-   "explicacao": "Fragmento cortical que 'cai' para a parte pendente do **cisto ósseo simples** (conteúdo líquido).",
-   "ref": "Helms — Lesões líticas benignas"
-  },
-  {
-   "enunciado": "Lesão lítica com matriz condroide ('anéis e arcos') na falange da mão, sem dor. A hipótese é:",
-   "opcoes": [
-    "Encondroma",
-    "Condrossarcoma",
-    "Osteoblastoma",
-    "Granuloma eosinofílico"
-   ],
-   "correta": 0,
-   "explicacao": "Lesões cartilaginosas nas **mãos** são quase sempre **encondromas**.",
-   "ref": "Helms — Lesões líticas benignas"
-  },
-  {
-   "enunciado": "Encondromas múltiplos associados a hemangiomas de partes moles caracterizam:",
-   "opcoes": [
-    "Síndrome de Maffucci",
-    "Doença de Ollier",
-    "Exostoses múltiplas hereditárias",
-    "Síndrome de McCune-Albright"
-   ],
-   "correta": 0,
-   "explicacao": "**Maffucci** = encondromatose + **hemangiomas**; **Ollier** = encondromatose sem hemangiomas.",
-   "ref": "Helms — Lesões líticas benignas"
-  },
-  {
-   "enunciado": "Displasia fibrosa poliostótica com manchas café com leite e puberdade precoce caracteriza:",
-   "opcoes": [
-    "Síndrome de McCune-Albright",
-    "Neurofibromatose tipo 1",
-    "Síndrome de Mazabraud",
-    "Doença de Paget"
-   ],
-   "correta": 0,
-   "explicacao": "**McCune-Albright**: displasia fibrosa poliostótica, café com leite 'costa do Maine' e endocrinopatias.",
-   "ref": "Helms — Lesões líticas benignas"
-  },
-  {
-   "enunciado": "Displasia fibrosa associada a mixomas intramusculares caracteriza:",
-   "opcoes": [
-    "Síndrome de Mazabraud",
-    "Síndrome de Maffucci",
-    "Síndrome de McCune-Albright",
-    "Síndrome de Gardner"
-   ],
-   "correta": 0,
-   "explicacao": "**Mazabraud** = displasia fibrosa + **mixomas** intramusculares.",
-   "ref": "Helms — Lesões líticas benignas"
-  },
-  {
-   "enunciado": "Vértebra plana em criança sugere principalmente:",
-   "opcoes": [
-    "Granuloma eosinofílico (histiocitose de células de Langerhans)",
-    "Metástase de neuroblastoma sempre",
-    "Osteoporose",
-    "Hemangioma"
-   ],
-   "correta": 0,
-   "explicacao": "**Vértebra plana** na criança: **granuloma eosinofílico** é a causa clássica.",
-   "ref": "Helms — Lesões líticas benignas"
-  },
-  {
-   "enunciado": "Lesão lítica no fêmur que mostra queda de sinal fora de fase ou gordura na RM, em adulto assintomático, sugere:",
-   "opcoes": [
-    "Lipoma intraósseo",
-    "Metástase",
-    "Mieloma",
-    "Abscesso de Brodie"
-   ],
-   "correta": 0,
-   "explicacao": "Gordura na lesão (com ou sem calcificação central) = **lipoma intraósseo**, lesão 'não toque'.",
-   "ref": "Helms — Lesões líticas benignas"
-  },
-  {
-   "enunciado": "Cavidade com borda esclerótica e trajeto serpiginoso até a fise, em criança com dor, corresponde a:",
-   "opcoes": [
-    "Abscesso de Brodie",
     "Osteoma osteoide",
-    "Cisto ósseo simples",
-    "Condroblastoma"
+    "Osteossarcoma parosteal",
+    "Displasia fibrosa"
    ],
    "correta": 0,
-   "explicacao": "**Abscesso de Brodie**: osteomielite subaguda; o trajeto (sinal do penumbra/trato) ajuda.",
-   "ref": "Helms — Lesões líticas benignas"
-  },
-  {
-   "enunciado": "Fibroma não ossificante típico é:",
-   "opcoes": [
-    "Lesão cortical excêntrica, metafisária, com borda esclerótica lobulada em criança/adolescente",
-    "Lesão epifisária com fise aberta",
-    "Lesão diafisária central com matriz condroide",
-    "Lesão permeativa"
-   ],
-   "correta": 0,
-   "explicacao": "**FNO**: metafisário, cortical, excêntrico, borda esclerótica; involui com a idade; lesão 'não toque'.",
-   "ref": "Helms — Lesões líticas benignas"
-  },
-  {
-   "enunciado": "A radiografia do dedo mostra lesão lítica na falange distal com fratura patológica, sem matriz visível. Diagnóstico mais provável:",
-   "opcoes": [
-    "Encondroma",
-    "Osteossarcoma",
-    "Metástase",
-    "Tumor glômico intraósseo calcificado"
-   ],
-   "correta": 0,
-   "explicacao": "Encondroma é a lesão mais comum das falanges e frequentemente se apresenta com fratura.",
+   "explicacao": "Lesão lítica da **falange distal**: encondroma, **cisto epidermoide de inclusão** (história de trauma penetrante) e tumor glômico (dor ao frio). O encondroma pode não ter matriz calcificada visível.",
    "ref": "Helms — Fundamentos de Radiologia do Esqueleto, lesões líticas benignas",
    "img": {
     "src": "img/msk_encondroma_falange_fratura.jpg",
@@ -314,87 +335,94 @@
    }
   },
   {
-   "enunciado": "Em lesão cartilaginosa de osso longo, qual achado mais favorece condrossarcoma sobre encondroma?",
+   "enunciado": "Sobre as lesões condroides centrais dos ossos longos, assinale a alternativa correta.",
    "opcoes": [
-    "Erosão endosteal de mais de dois terços da cortical",
-    "Matriz em anéis e arcos",
-    "Tamanho de 2 cm",
-    "Ausência de dor"
+    "O tumor cartilaginoso atípico corresponde ao condrossarcoma grau 1 do esqueleto apendicular",
+    "O condrossarcoma grau 1 da pelve também deve ser chamado de tumor cartilaginoso atípico",
+    "A biópsia separa com alta concordância encondroma de lesão grau 1",
+    "O realce septal é exclusivo das lesões de alto grau",
+    "A ausência de calcificação exclui origem cartilaginosa"
    ],
    "correta": 0,
-   "explicacao": "Também destruição cortical, massa de partes moles e dor.",
+   "explicacao": "Pela OMS, **tumor cartilaginoso atípico** é o termo para o grau 1 **apendicular**; no esqueleto **axial** mantém-se condrossarcoma grau 1, pelo pior prognóstico. A distinção histológica com encondroma tem baixa concordância.",
    "ref": "Helms — Fundamentos de Radiologia do Esqueleto, lesões líticas benignas"
   },
   {
-   "enunciado": "Cisto ósseo aneurismático secundário pode surgir associado a:",
+   "enunciado": "Lesão com níveis líquido-líquido na epífise proximal da tíbia de paciente de 32 anos, com componente sólido que realça e chega ao osso subcondral. A melhor interpretação é:",
    "opcoes": [
-    "Tumor de células gigantes, condroblastoma ou osteoblastoma",
-    "Gota",
-    "Infarto ósseo",
-    "Paget"
+    "Componente de cisto aneurismático secundário a tumor de células gigantes",
+    "Cisto ósseo aneurismático primário, típico da epífise do adulto",
+    "Cisto ósseo simples com hemorragia",
+    "Cisto subcondral degenerativo com sangramento",
+    "Fibroma não ossificante com degeneração cística"
    ],
    "correta": 0,
-   "explicacao": "Procure componente sólido.",
+   "explicacao": "A área de **COA secundário** acompanha TCG, condroblastoma e osteoblastoma, entre outros. Lesão **epifisária subcondral em adulto com parte sólida** = TCG; a biópsia deve visar a porção sólida.",
    "ref": "Helms — Fundamentos de Radiologia do Esqueleto, lesões líticas benignas"
   },
   {
-   "enunciado": "Lesão com níveis líquido-líquido, septos espessos e nódulos sólidos que realçam. Diagnóstico a excluir:",
+   "enunciado": "Qual marcador molecular favorece cisto ósseo aneurismático **primário** em relação ao secundário?",
    "opcoes": [
-    "Osteossarcoma telangiectásico",
-    "Cisto ósseo simples",
-    "Fibroma não ossificante",
-    "Lipoma intraósseo"
+    "Rearranjo de USP6",
+    "Mutação de H3F3A",
+    "Mutação de IDH1",
+    "Fusão EWSR1-FLI1",
+    "Amplificação de MDM2"
    ],
    "correta": 0,
-   "explicacao": "Componente sólido sugere sarcoma.",
+   "explicacao": "O COA **primário** é neoplasia com rearranjo de **USP6**, ausente no secundário. H3F3A: TCG; IDH: tumores cartilaginosos; EWSR1-FLI1: Ewing; MDM2: osteossarcoma parosteal e lipossarcoma bem diferenciado.",
    "ref": "Helms — Fundamentos de Radiologia do Esqueleto, lesões líticas benignas"
   },
   {
-   "enunciado": "Lesão epifisária em adolescente com fise aberta e edema medular extenso na RM:",
+   "enunciado": "Adolescente com lesão epifisária e edema medular e sinovial extensos. O edema desproporcional ao tamanho da lesão é mais característico de:",
    "opcoes": [
-    "Condroblastoma",
-    "Tumor de células gigantes",
-    "Osteossarcoma",
-    "Fibroma não ossificante"
+    "Condroblastoma e osteoma osteoide",
+    "Encondroma e cisto ósseo simples",
+    "Fibroma não ossificante e displasia fibrosa",
+    "Osteocondroma e ilhota óssea",
+    "Lipoma intraósseo e hemangioma"
    ],
    "correta": 0,
-   "explicacao": "Edema desproporcional é típico.",
+   "explicacao": "**Condroblastoma, osteoma osteoide, osteoblastoma** e histiocitose produzem mediadores inflamatórios e edema exuberante, que pode simular infecção ou malignidade.",
    "ref": "Helms — Fundamentos de Radiologia do Esqueleto, lesões líticas benignas"
   },
   {
-   "enunciado": "No mnemônico do Helms, quais diagnósticos entram em qualquer idade e local?",
+   "enunciado": "Qual par de diagnósticos o Helms recomenda incluir no diferencial de lesão lítica de um paciente de **20 anos**, independentemente do aspecto e do local?",
    "opcoes": [
     "Infecção e granuloma eosinofílico",
     "Metástase e mieloma",
-    "Cisto simples e COA",
-    "TCG e condroblastoma"
+    "Tumor marrom e metástase",
+    "Tumor de células gigantes e condroblastoma",
+    "Encondroma e displasia fibrosa"
    ],
    "correta": 0,
-   "explicacao": "Simulam qualquer lesão.",
+   "explicacao": "**Infecção e granuloma eosinofílico** podem ter qualquer aspecto antes dos 30 anos. Metástase e mieloma são o par universal **acima dos 40**.",
    "ref": "Helms — Fundamentos de Radiologia do Esqueleto, lesões líticas benignas"
   },
   {
-   "enunciado": "Cisto ósseo simples tipicamente localiza-se:",
+   "enunciado": "Lesão lítica no calcâneo com paredes finas e escleróticas, sem calcificação central e com sinal de líquido na RM. Em relação ao cisto ósseo simples, essa localização:",
    "opcoes": [
-    "No centro da metáfise proximal do úmero ou do fêmur",
-    "Na epífise distal do rádio",
-    "Na diáfise da tíbia, excêntrico",
-    "No corpo vertebral"
+    "É esperada em pacientes mais velhos, enquanto úmero e fêmur predominam na infância",
+    "É a mais frequente na primeira década",
+    "Praticamente afasta o diagnóstico",
+    "Indica cisto aneurismático secundário",
+    "Exige biópsia para afastar metástase acral"
    ],
    "correta": 0,
-   "explicacao": "Fragmento caído quando fraturado.",
+   "explicacao": "Na infância, o cisto simples ocorre no **úmero e no fêmur proximais**; após o fechamento das fises, **calcâneo** e ilíaco ganham importância.",
    "ref": "Helms — Fundamentos de Radiologia do Esqueleto, lesões líticas benignas"
   },
   {
-   "enunciado": "Crescimento de lesão cartilaginosa após a maturidade esquelética sugere:",
+   "enunciado": "Homem de 45 anos com exostoses múltiplas hereditárias relata crescimento e dor em lesão do ilíaco. Qual exame e qual medida orientam a suspeita de malignidade?",
    "opcoes": [
-    "Transformação maligna (condrossarcoma)",
-    "Regressão natural",
-    "Infarto ósseo",
-    "Cisto simples"
+    "RM; espessura da capa cartilaginosa",
+    "Radiografia; comprimento do pedículo",
+    "Cintilografia; razão de captação",
+    "TC sem contraste; densidade da medular",
+    "US com Doppler; índice de resistência"
    ],
    "correta": 0,
-   "explicacao": "Sinal de alerta.",
+   "explicacao": "Crescimento ou dor após a maturidade sugere **condrossarcoma secundário**. A **RM** mede a capa cartilaginosa; > 1,5 a 2 cm no adulto é suspeito. O risco é maior na forma hereditária múltipla.",
    "ref": "Helms — Fundamentos de Radiologia do Esqueleto, lesões líticas benignas"
   }
  ],
