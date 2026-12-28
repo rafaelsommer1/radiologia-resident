@@ -21,39 +21,42 @@
  ],
  "questoes": [
   {
-   "enunciado": "O método não invasivo de escolha para avaliar as vias biliares é:",
+   "enunciado": "Mulher de 58 anos com bilirrubina de 4 mg/dL e colédoco de 11 mm no US, sem cálculo visível e sem febre. Qual é a melhor sequência?",
    "opcoes": [
-    "Colangiorressonância",
-    "CPRE",
-    "Colangiografia transparietal",
-    "Radiografia simples"
+    "Colangio-RM; CPRE se houver o que tratar",
+    "CPRE diagnóstica; colangio-RM se falhar",
+    "Colangiografia percutânea; depois CPRE",
+    "TC sem contraste; depois cirurgia",
+    "Cintilografia; depois US de controle"
    ],
    "correta": 0,
-   "explicacao": "**CPRM**; CPRE para terapia.",
+   "explicacao": "A **colangio-RM** diagnostica **sem risco** de pancreatite. A **CPRE** fica para **tratar**. Quando a chance de cálculo é muito alta (cálculo visto no US ou **colangite**), pode-se ir direto à CPRE. A **ecoendoscopia** é alternativa, melhor para cálculos < 5 mm.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Na CPRM, o cálculo no colédoco aparece como:",
+   "enunciado": "Colangio-RM axial em T2: foco escuro de 5 mm na parte de baixo do colédoco e outro, escuro, flutuando na parte de cima. O paciente fez papilotomia há um mês. O que são, respectivamente?",
    "opcoes": [
-    "Falha de enchimento hipointensa com menisco de bile",
-    "Foco hiperintenso em T2",
-    "Área de realce",
-    "Gás com nível"
+    "Cálculo e gás",
+    "Gás e cálculo",
+    "Tumor e coágulo",
+    "Prótese e parasita",
+    "Barro e tumor"
    ],
    "correta": 0,
-   "explicacao": "Cálculo: **falha hipointensa**.",
+   "explicacao": "Ambos são **vazios de sinal**. O **cálculo** desce para a parte **dependente**, com menisco de bile; o **gás** flutua e forma nível. A imagem **axial** separa os dois, o que a projeção espessa não faz. **Fluxo** central também simula falha.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "A imagem mostra CPRM com falhas de enchimento no colédoco (b) e cálculos na vesícula (a). O diagnóstico é:",
+   "enunciado": "Mulher com dor e icterícia. Observe a colangio-RM. Ela está sem febre. A conduta para o achado no ducto principal é:",
    "opcoes": [
-    "Coledocolitíase",
-    "Colangite esclerosante",
-    "Colangiocarcinoma",
-    "Pâncreas divisum"
+    "CPRE com retirada e depois colecistectomia",
+    "Colecistectomia sem tratar o colédoco",
+    "Ácido ursodesoxicólico por 12 meses",
+    "Litotripsia extracorpórea isolada",
+    "Observação até surgir colangite"
    ],
    "correta": 0,
-   "explicacao": "**Coledocolitíase**.",
+   "explicacao": "Cálculos do **colédoco** devem ser retirados, mesmo com poucos sintomas, pelo risco de **colangite** e pancreatite. Pode ser por **CPRE** antes da cirurgia ou por exploração na **mesma cirurgia**. Tratar só um dos dois locais favorece recorrência.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares",
    "img": {
     "src": "img/abd_cprm_coledocolitiase.jpg",
@@ -64,15 +67,16 @@
    }
   },
   {
-   "enunciado": "Armadilha da CPRM que simula falha de enchimento no ducto hepático comum:",
+   "enunciado": "Colangio-RM em projeção espessa mostra falha curta no ducto hepático comum, sem dilatação acima. Como verificar se é real?",
    "opcoes": [
-    "Compressão pela artéria hepática direita cruzando o ducto",
-    "Cálculo verdadeiro",
-    "Ducto de Santorini",
-    "Divertículo duodenal com líquido"
+    "Rever os cortes finos e as imagens axiais",
+    "Repetir a projeção com mais contraste",
+    "Indicar CPRE para confirmar",
+    "Fazer TC sem contraste",
+    "Pedir US com bexiga cheia"
    ],
    "correta": 0,
-   "explicacao": "**Pseudofalha** vascular.",
+   "explicacao": "A **artéria hepática direita** cruza o ducto e deixa marca que imita cálculo ou estenose. Os **cortes finos** e o T2 axial mostram o vaso, e a **falta de dilatação** reforça. Clipes cirúrgicos e gás são outras armadilhas.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
@@ -96,75 +100,81 @@
    }
   },
   {
-   "enunciado": "A tríade de Charcot é composta por:",
+   "enunciado": "Homem de 70 anos com febre de 39 °C, icterícia e dor no hipocôndrio direito. Por que a ausência dessa tríade não afastaria colangite?",
    "opcoes": [
-    "Febre, icterícia e dor no quadrante superior direito",
-    "Dor, icterícia e massa palpável",
-    "Febre, hipotensão e confusão",
-    "Dor, vômitos e distensão"
+    "Ela é específica, mas pouco sensível",
+    "Ela só ocorre em crianças",
+    "Ela depende de cultura positiva",
+    "Ela só surge após a drenagem",
+    "Ela é sensível, mas pouco específica"
    ],
    "correta": 0,
-   "explicacao": "**Charcot**.",
+   "explicacao": "A **tríade de Charcot** aparece completa em cerca de **um quarto** dos casos. Os critérios de **Tóquio 2018** juntam **inflamação** sistêmica, **colestase** e **imagem** (dilatação ou causa). Idosos podem ter só confusão ou hipotensão.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "A pêntade de Reynolds acrescenta à tríade de Charcot:",
+   "enunciado": "Paciente com colangite tem pressão de 80/50 mmHg e confusão mental. Pelas Diretrizes de Tóquio (2018), qual é o grau e o que fazer?",
    "opcoes": [
-    "Hipotensão e alteração do estado mental",
-    "Prurido e colúria",
-    "Leucopenia e plaquetopenia",
-    "Ascite e esplenomegalia"
+    "Grave; suporte e drenagem urgente",
+    "Moderada; antibiótico por 48 horas",
+    "Leve; antibiótico oral",
+    "Grave; colecistectomia imediata",
+    "Moderada; drenagem em 7 dias"
    ],
    "correta": 0,
-   "explicacao": "**Reynolds**: colangite supurativa grave.",
+   "explicacao": "A **disfunção de órgão** define a forma **grave** (III). Dor, febre e icterícia mais **choque** e **confusão** formam a **pêntade de Reynolds**. Estabiliza-se e drena-se com **urgência**, de preferência por **CPRE**. O cálculo pode ficar para depois.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "A causa mais comum de colangite aguda é:",
+   "enunciado": "Homem de 62 anos com icterícia e colédoco dilatado, sem cálculo e sem febre. Após CPRE sem drenagem completa, surge colangite. Por que isso é mais comum em obstrução tumoral do hilo do que em cálculo não manipulado?",
    "opcoes": [
-    "Coledocolitíase",
-    "Colangiocarcinoma",
-    "CEP",
-    "Pancreatite crônica"
+    "Contaminação de segmentos que não drenam",
+    "Falta de resposta imune ao tumor",
+    "Excesso de bile na vesícula",
+    "Ausência de bactérias em cálculos",
+    "Calcificação da parede dos ductos"
    ],
    "correta": 0,
-   "explicacao": "**Cálculos**.",
+   "explicacao": "O **cálculo** é a causa mais comum de colangite **espontânea**. A obstrução **maligna** costuma ser estéril até ser **manipulada**: o contraste leva bactérias a segmentos **não drenados**. Por isso se mapeia o hilo por **RM** antes.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Pelas Diretrizes de Tóquio 2018, na colangite aguda moderada indica-se:",
+   "enunciado": "Colangite aguda por cálculo: leucócitos de 14.000, febre de 39,2 °C, 78 anos, sem disfunção de órgão. Pelas Diretrizes de Tóquio (2018), o ideal é:",
    "opcoes": [
-    "Drenagem biliar precoce (endoscópica ou percutânea)",
-    "Apenas antibiótico por 14 dias",
-    "Colecistectomia de urgência",
-    "Observação"
+    "Antibiótico e drenagem biliar precoce",
+    "Antibiótico isolado por 14 dias",
+    "Colecistectomia aberta de urgência",
+    "Observação sem antibiótico",
+    "Drenagem só se surgir choque"
    ],
    "correta": 0,
-   "explicacao": "**Moderada**: drenagem precoce.",
+   "explicacao": "**Dois** entre leucocitose > 12.000 ou < 4.000, febre **≥ 39 °C**, idade **≥ 75**, bilirrubina **≥ 5** e albumina baixa definem forma **moderada**. Indica-se **drenagem precoce**. Na forma **leve**, drena-se se o antibiótico falhar em 24 horas.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Achado de TC na colangite aguda:",
+   "enunciado": "TC arterial de homem com febre e icterícia: manchas de realce no fígado, que somem na portal, e parede do colédoco com realce. Como explicar as manchas?",
    "opcoes": [
-    "Realce parietal dos ductos e realce heterogêneo transitório do parênquima na fase arterial",
-    "Calcificação da vesícula",
-    "Gás portal periférico obrigatório",
-    "Fígado hiperdenso difuso"
+    "Aumento do fluxo arterial periportal",
+    "Metástases hipervasculares de tumor oculto",
+    "Hemangiomas de enchimento rápido",
+    "Infartos por oclusão da artéria hepática",
+    "Áreas poupadas de gordura"
    ],
    "correta": 0,
-   "explicacao": "Realce **ductal** e parenquimatoso **transitório**.",
+   "explicacao": "A inflamação **periportal** reduz o fluxo portal local e aumenta o **arterial**: realce **heterogêneo e transitório**, típico de colangite **aguda**. O achado regride com a drenagem. Procurar a causa, **abscesso** e **trombo portal**.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "A imagem mostra múltiplos pequenos abscessos hepáticos na colangiossepse. Os microabscessos colangíticos tendem a:",
+   "enunciado": "Paciente com sepse biliar. Observe a TC. Após desobstrução e antibiótico, a febre persiste no 5º dia e uma lesão cresceu para 6 cm. O próximo passo é:",
    "opcoes": [
-    "Agrupar-se ao longo dos ductos e responder a antibiótico",
-    "Ser únicos e subcapsulares",
-    "Ter vesículas-filhas",
-    "Calcificar precocemente"
+    "Drenagem percutânea da maior lesão",
+    "Ressecção do lobo acometido",
+    "Trocar para antiparasitário",
+    "Aguardar mais três semanas",
+    "Embolização da veia porta"
    ],
    "correta": 0,
-   "explicacao": "Microabscessos **ao longo dos ductos**.",
+   "explicacao": "**Microabscessos** agrupam-se ao longo dos **ductos** e respondem à **desobstrução** com antibiótico. Uma coleção **dominante** que cresce passa a exigir **drenagem** e cultura. Confirmar também se a via biliar segue **pérvia**.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares",
    "img": {
     "src": "img/abd_microabscessos_colangite.jpg",
@@ -175,27 +185,29 @@
    }
   },
   {
-   "enunciado": "A doença inflamatória intestinal mais associada à CEP é:",
+   "enunciado": "Homem de 34 anos recebe diagnóstico de colangite esclerosante primária. Não tem diarreia. Que exame é indicado mesmo assim?",
    "opcoes": [
-    "Retocolite ulcerativa",
-    "Doença de Crohn ileal isolada",
-    "Doença celíaca",
-    "Colite microscópica"
+    "Colonoscopia com biópsias seriadas",
+    "Cápsula endoscópica do delgado",
+    "Trânsito intestinal com bário",
+    "PET-CT de corpo inteiro",
+    "Endoscopia digestiva semestral"
    ],
    "correta": 0,
-   "explicacao": "**RCU** (60-80% dos pacientes com CEP).",
+   "explicacao": "**60 a 80%** têm doença inflamatória intestinal, sobretudo **retocolite**, muitas vezes **pouco sintomática**, com pancolite e reto poupado. O risco de **câncer colorretal** é maior: vigilância a cada **1 a 2 anos** desde o diagnóstico conjunto.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "A imagem mostra colangiografia com estenoses multifocais curtas e segmentos irregulares. Esse aspecto em contas de rosário é típico de:",
+   "enunciado": "Homem de 38 anos com fosfatase alcalina alta. Observe a colangiografia. Que achado, se presente, indicaria forma secundária e não a primária?",
    "opcoes": [
-    "Colangite esclerosante primária",
-    "Coledocolitíase",
-    "Colangite IgG4 típica",
-    "Doença de Caroli"
+    "História de lesão da artéria hepática",
+    "Estenoses curtas em vários pontos",
+    "Divertículos da parede ductal",
+    "Retocolite ulcerativa associada",
+    "Ductos intra e extra-hepáticos acometidos"
    ],
    "correta": 0,
-   "explicacao": "**CEP**: estenoses multifocais curtas.",
+   "explicacao": "Estenoses **curtas e múltiplas** com segmentos normais formam o aspecto em **contas**. O diagnóstico de forma **primária** exige excluir causas: **isquemia**, IgG4, aids, cálculos crônicos e quimioterapia intra-arterial.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares",
    "img": {
     "src": "img/abd_cep_colangio.jpg",
@@ -206,183 +218,198 @@
    }
   },
   {
-   "enunciado": "Na CEP, 'ductos podados' significa:",
+   "enunciado": "Colangio-RM de homem com colestase: ductos centrais visíveis e quase nenhum ramo periférico. Qual condição técnica pode simular essa poda?",
    "opcoes": [
-    "Redução da arborização periférica dos ductos intra-hepáticos",
-    "Dilatação cística dos ductos",
-    "Ductos com cálculos",
-    "Ductos com gás"
+    "Resolução baixa ou pouca distensão dos ductos",
+    "Excesso de secretina antes do exame",
+    "Uso de gadoxetato na fase tardia",
+    "Jejum maior que 6 horas",
+    "Bobina de superfície bem posicionada"
    ],
    "correta": 0,
-   "explicacao": "**Pruning** da árvore biliar.",
+   "explicacao": "Os **ductos podados** resultam da obliteração dos ramos **finos** na colangite esclerosante. Movimento e baixa **resolução** também escondem ramos. A **cirrose** avançada, de qualquer causa, deforma e afila os ductos.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Pequenas saculações (divertículos) da parede ductal são mais típicas de:",
+   "enunciado": "Colangiografia de paciente com estenoses biliares mostra pequenas bolsas na parede entre as estenoses. Em relação à colangite por IgG4, o que essas bolsas favorecem?",
    "opcoes": [
-    "CEP",
-    "Colangite IgG4",
-    "Colangiopatia da aids",
-    "Coledocolitíase"
+    "Colangite esclerosante primária",
+    "Colangite por IgG4 em fase inicial",
+    "Colangite por citomegalovírus",
+    "Coledocolitíase com edema",
+    "Cisto de colédoco tipo II"
    ],
    "correta": 0,
-   "explicacao": "**Divertículos**: CEP.",
+   "explicacao": "**Divertículos** e estenoses **curtas em faixa** favorecem a forma **primária**. Na **IgG4**, as estenoses são **longas**, com dilatação acima, e o colédoco **baixo** é muito acometido. Os dois quadros podem se parecer.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "A estenose dominante na CEP é definida por diâmetro:",
+   "enunciado": "Em paciente com colangite esclerosante, a CPRE mostra colédoco com 1,2 mm no ponto mais estreito. A colangio-RM sugeria estreitamento, mas não mediu. Por que a medida não vale para a RM?",
    "opcoes": [
-    "< 1,5 mm no colédoco ou < 1 mm no ducto hepático",
-    "< 5 mm no colédoco",
-    "< 3 mm em qualquer ducto",
-    "Qualquer estenose"
+    "A resolução da RM é insuficiente",
+    "A RM aumenta o calibre dos ductos",
+    "A RM não mostra o colédoco",
+    "A medida exige contraste venoso",
+    "A medida depende da pressão portal"
    ],
    "correta": 0,
-   "explicacao": "**< 1,5 mm** (colédoco) / **< 1 mm** (hepático).",
+   "explicacao": "**Estenose dominante** foi definida na **CPRE**: **≤ 1,5 mm** no colédoco ou **≤ 1 mm** no ducto hepático. Na **RM**, prefere-se **estenose de alto grau** (redução **≥ 75%**). O que indica tratar são **sintomas** ou piora da colestase.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Estenose dominante nova e progressiva em paciente com CEP deve levantar suspeita de:",
+   "enunciado": "Homem com colangite esclerosante há 9 anos. A RM anual mostra nova estenose do hilo com espessamento de 5 mm. O escovado é negativo. O que fazer?",
    "opcoes": [
-    "Colangiocarcinoma",
-    "Coledocolitíase simples",
-    "Pancreatite aguda",
-    "Hemangioma"
+    "Repetir a amostra e discutir em equipe",
+    "Encerrar a investigação",
+    "Aguardar a RM do ano seguinte",
+    "Tratar como cálculo e dar alta",
+    "Iniciar corticoide por suspeita de IgG4"
    ],
    "correta": 0,
-   "explicacao": "**Colangiocarcinoma**: CPRE com escovado.",
+   "explicacao": "O escovado tem **sensibilidade baixa**: negativo **não afasta colangiocarcinoma**. Repetir com **FISH**, colangioscopia ou biópsia. Quase metade dos tumores surge no **primeiro ano** após o diagnóstico da colangite. CA 19-9 ajuda, com limites.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Morfologia hepática típica da CEP avançada:",
+   "enunciado": "TC de paciente com colestase crônica: parte central e caudado muito grandes, periferia atrófica e contorno com grandes lóbulos. Em que isso difere da cirrose por álcool?",
    "opcoes": [
-    "Hipertrofia do caudado e central com atrofia periférica, contorno grosseiramente lobulado",
-    "Fígado pequeno e liso",
-    "Hipertrofia do lobo direito isolada",
-    "Fígado normal sempre"
+    "Nódulos grandes e atrofia periférica",
+    "Fígado liso, com periferia preservada",
+    "Lobo direito maior que os demais",
+    "Caudado pequeno e periferia aumentada",
+    "Fígado pequeno e uniforme"
    ],
    "correta": 0,
-   "explicacao": "Central/caudado hipertrofiados, **periferia atrófica**.",
+   "explicacao": "Na **colangite esclerosante** avançada, a **periferia** drenada por ductos estreitos atrofia, e o **centro** e o **caudado** crescem, com **macronódulos**. No **álcool**, a nodularidade é **fina** e difusa. O caudado pode parecer massa.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Linfonodos periportais aumentados em paciente com CEP:",
+   "enunciado": "RM de paciente com colangite esclerosante estável: linfonodos de 1,8 cm no hilo, sem massa nem estenose nova. O CA 19-9 é normal. A melhor interpretação é:",
    "opcoes": [
-    "São comuns e não indicam neoplasia por si só",
-    "Indicam sempre colangiocarcinoma",
-    "Indicam linfoma",
-    "Indicam tuberculose"
+    "Reação da própria doença; manter a vigilância",
+    "Linfoma; biopsiar de imediato",
+    "Metástase de colangiocarcinoma; operar",
+    "Tuberculose; iniciar tratamento",
+    "Sarcoidose; pedir TC de tórax"
    ],
    "correta": 0,
-   "explicacao": "Linfonodos **reacionais** comuns.",
+   "explicacao": "Linfonodos **periportais** grandes são **comuns** na colangite esclerosante e na biliar **primária**. Sozinhos não indicam tumor. **Necrose**, crescimento, massa ou estenose nova mudam a leitura. Comparar com exames anteriores.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "A CEP de pequenos ductos apresenta:",
+   "enunciado": "Homem com retocolite, fosfatase alcalina alta há um ano, antimitocôndria negativo e colangio-RM de boa qualidade normal. Qual exame pode confirmar colangite esclerosante de pequenos ductos?",
    "opcoes": [
-    "Colangiografia normal com diagnóstico histológico",
-    "Estenoses extra-hepáticas longas",
-    "Pâncreas em salsicha",
-    "Hepatolitíase"
+    "Biópsia hepática",
+    "CPRE com pressão",
+    "TC em três fases",
+    "US com microbolhas",
+    "Cintilografia hepatobiliar"
    ],
    "correta": 0,
-   "explicacao": "Pequenos ductos: **CPRM normal**.",
+   "explicacao": "A forma de **pequenos ductos** tem colangiografia **normal** e histologia compatível. O prognóstico é **melhor** e o risco de colangiocarcinoma, menor. Uma parte evolui para a forma **clássica**. O exame normal não exclui a doença.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Estenose longa do colédoco distal com espessamento parietal liso e concêntrico, pâncreas em 'salsicha' com halo hipodenso, em homem idoso, sugere:",
+   "enunciado": "Homem de 71 anos com icterícia. RM: estenose longa do colédoco baixo, parede lisa e concêntrica, pâncreas em salsicha e lesões escuras em T2 nos rins. Qual conduta evita cirurgia desnecessária?",
    "opcoes": [
-    "Colangite relacionada à IgG4",
-    "CEP",
-    "Colangiocarcinoma distal",
-    "Colangite piogênica recorrente"
+    "Confirmar doença por IgG4 e dar corticoide",
+    "Fazer duodenopancreatectomia imediata",
+    "Fazer transplante hepático",
+    "Colocar prótese metálica definitiva",
+    "Iniciar quimioterapia sem biópsia"
    ],
    "correta": 0,
-   "explicacao": "**IgG4** + pancreatite autoimune.",
+   "explicacao": "A **colangite por IgG4** acompanha **pancreatite autoimune** em cerca de 90%. **Vários órgãos** acometidos são a pista. Antes do corticoide, fazer **biópsia** ou escovado para afastar câncer. A resposta costuma ser vista em **semanas**.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "A colangite IgG4 responde tipicamente a:",
+   "enunciado": "Colangite por IgG4 tratada com prednisona por 4 semanas. A RM não mostra melhora da estenose nem do pâncreas. A conclusão mais prudente é:",
    "opcoes": [
-    "Corticoide",
-    "Antibiótico",
-    "Ácido ursodesoxicólico isolado",
-    "Albendazol"
+    "Rever o diagnóstico e buscar câncer",
+    "Dobrar a dose e repetir em 6 meses",
+    "Aceitar como resposta habitual",
+    "Trocar por antibiótico prolongado",
+    "Indicar albendazol"
    ],
    "correta": 0,
-   "explicacao": "**Corticoide**.",
+   "explicacao": "A doença por IgG4 em fase inflamatória responde **rápido** ao **corticoide**. **Falta de resposta** deve levantar **colangiocarcinoma** ou câncer de pâncreas. A fibrose antiga responde pouco. **Recidiva** é comum após retirar o corticoide.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Comparada à CEP, a colangite IgG4 tem:",
+   "enunciado": "Duas colangio-RM: A tem estenoses curtas, contas e poda; B tem estenose longa com dilatação acima e parede lisa e espessa. Qual paciente é mais provavelmente idoso, sem doença intestinal?",
    "opcoes": [
-    "Estenoses mais longas e espessamento liso, com menos contas e divertículos",
-    "Mais divertículos",
-    "Mais estenoses curtas em contas",
-    "Sempre doença só intra-hepática"
+    "B, com colangite por IgG4",
+    "A, com colangite por IgG4",
+    "B, com colangite esclerosante primária",
+    "A, com colangite biliar primária",
+    "Ambos, com cálculos de colédoco"
    ],
    "correta": 0,
-   "explicacao": "IgG4: estenoses **longas**, parede **lisa**.",
+   "explicacao": "A **IgG4** predomina em homens **idosos**, com estenose **longa** e parede espessa, e raramente tem doença intestinal. A **esclerosante primária** predomina entre **30 e 40 anos**, com contas e retocolite.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Colangite esclerosante após quimioembolização ou lesão da artéria hepática é:",
+   "enunciado": "Três meses após transplante hepático, a colangio-RM mostra múltiplas estenoses e um ducto necrótico no hilo. Qual vaso deve ser avaliado com urgência?",
    "opcoes": [
-    "Isquêmica (secundária)",
-    "Primária",
-    "IgG4",
-    "Da aids"
+    "Artéria hepática",
+    "Veia porta",
+    "Veia hepática direita",
+    "Artéria esplênica",
+    "Veia cava inferior"
    ],
    "correta": 0,
-   "explicacao": "Ductos dependem da **artéria hepática**.",
+   "explicacao": "Os ductos dependem só da **artéria hepática**. **Trombose** ou estenose causa **colangiopatia isquêmica**, com estenoses, bilomas e abscessos. A **quimioembolização** e a cirurgia podem dar o mesmo. Se a artéria está pérvia, pensar em lesão de **preservação**.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Estenose papilar com dilatação do colédoco e estenoses intra-hepáticas em paciente com CD4 < 100 sugere:",
+   "enunciado": "Homem com HIV, CD4 de 60, dor no hipocôndrio direito e fosfatase alcalina alta. US: colédoco dilatado até a papila, com parede espessa. Qual agente deve ser pesquisado primeiro?",
    "opcoes": [
-    "Colangiopatia da aids",
-    "CEP",
-    "Colangite IgG4",
-    "Colangiocarcinoma"
+    "*Cryptosporidium*",
+    "*Helicobacter pylori*",
+    "*Clostridioides difficile*",
+    "*Giardia lamblia*",
+    "*Schistosoma mansoni*"
    ],
    "correta": 0,
-   "explicacao": "**Colangiopatia da aids** (Cryptosporidium, CMV).",
+   "explicacao": "A **colangiopatia da aids** ocorre com CD4 **< 100**: **estenose papilar** com estenoses intra-hepáticas é a combinação sugestiva. O ***Cryptosporidium*** é o agente mais ligado; também **CMV** e microsporídios. Trata-se com **antirretroviral**; a papilotomia alivia a dor.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Compressão e irregularidade dos ductos biliares por colaterais de um cavernoma portal é chamada:",
+   "enunciado": "Homem de 28 anos com trombose portal antiga, icterícia e colédoco ondulado. A TC mostra vasos tortuosos ao redor do ducto. Por que uma papilotomia sem estudo prévio é arriscada?",
    "opcoes": [
-    "Colangiopatia portal",
-    "Síndrome de Mirizzi",
-    "Colangite IgG4",
-    "Doença de Caroli"
+    "Pode sangrar por varizes ao redor do ducto",
+    "Pode soltar o trombo para o pulmão",
+    "Pode romper a artéria hepática",
+    "Pode agravar a ascite",
+    "Pode causar insuficiência hepática"
    ],
    "correta": 0,
-   "explicacao": "**Colangiopatia portal**.",
+   "explicacao": "Na **colangiopatia portal**, colaterais do **cavernoma** comprimem e irritam o ducto. As veias podem formar varizes **na parede**. Realce na fase **portal** separa do colangiocarcinoma. Trata-se a **hipertensão portal**, quando possível.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Colangite biliar primária acomete:",
+   "enunciado": "Mulher de 55 anos com fadiga, prurido e fosfatase alcalina alta. A colangio-RM é normal. Qual combinação confirma colangite biliar primária sem biópsia?",
    "opcoes": [
-    "Pequenos ductos intra-hepáticos, com colangiografia normal",
-    "Colédoco distal",
-    "Ductos extra-hepáticos com estenoses longas",
-    "Ducto cístico"
+    "Colestase e antimitocôndria positivo",
+    "Colestase e IgG4 elevada",
+    "Icterícia e CA 19-9 elevado",
+    "Colestase e ceruloplasmina baixa",
+    "Prurido e ferritina elevada"
    ],
    "correta": 0,
-   "explicacao": "CBP: **pequenos ductos**; antimitocôndria.",
+   "explicacao": "Bastam **dois de três**: fosfatase alcalina alta, **antimitocôndria** (ou anticorpos específicos) e biópsia. A doença destrói ductos **interlobulares**, invisíveis à imagem. A imagem serve para **excluir obstrução**, medir rigidez e vigiar cirrose.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "O sinal do halo periportal na RM (hipointenso em T1 e T2 ao redor dos ramos portais) é descrito na:",
+   "enunciado": "RM de mulher com cirrose: anéis escuros de 5 a 10 mm ao redor de ramos portais, em todos os segmentos, em T1 e T2. Por que não são nódulos regenerativos?",
    "opcoes": [
-    "Colangite biliar primária",
-    "CEP",
-    "Colangite aguda",
-    "Hepatite viral aguda"
+    "Têm um ramo portal no centro",
+    "Realçam forte na fase arterial",
+    "São maiores que 3 cm",
+    "Têm gordura no interior",
+    "São claros na fase hepatobiliar"
    ],
    "correta": 0,
-   "explicacao": "**CBP**.",
+   "explicacao": "No **halo periportal**, cada anel **centra-se em um ramo portal** e não tem efeito de massa: é **fibrose** com perda de hepatócitos na **colangite biliar primária**. Nódulos regenerativos se distribuem **entre** os espaços porta.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
@@ -406,39 +433,42 @@
    }
   },
   {
-   "enunciado": "Os cálculos da colangite piogênica recorrente são tipicamente:",
+   "enunciado": "Mulher de 45 anos, criada em zona rural do Vietnã, tem colangites desde jovem e vesícula sem cálculos. A TC mostra cálculos densos nos ductos do lobo esquerdo. De que são formados?",
    "opcoes": [
-    "Pigmentares primários (marrons), formados nos ductos",
-    "De colesterol, migrados da vesícula",
-    "De oxalato",
-    "Sempre muito calcificados"
+    "Bilirrubinato de cálcio, por infecção",
+    "Colesterol, por obesidade",
+    "Oxalato, por má absorção",
+    "Ácido úrico, por gota",
+    "Cistina, por defeito genético"
    ],
    "correta": 0,
-   "explicacao": "Pigmentares **primários**.",
+   "explicacao": "Na **colangite piogênica recorrente**, bactérias quebram a bilirrubina, e os cálculos **marrons** se formam **dentro dos ductos**. A vesícula pode estar **vazia**. O lobo **esquerdo lateral** é o mais atingido, talvez pelo ângulo do ducto.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Complicação a longo prazo da colangite piogênica recorrente:",
+   "enunciado": "Colangite piogênica recorrente há 20 anos. O segmento lateral esquerdo está atrófico, cheio de cálculos, e a RM mostra área nova com realce tardio. A melhor conduta é:",
    "opcoes": [
-    "Colangiocarcinoma",
-    "Hemangioma",
-    "Adenoma hepático",
-    "Hiperplasia nodular focal"
+    "Ressecção, por suspeita de câncer",
+    "Antibiótico contínuo e RM anual",
+    "Litotripsia externa em série",
+    "Embolização da artéria esquerda",
+    "Albendazol por 6 meses"
    ],
    "correta": 0,
-   "explicacao": "**Colangiocarcinoma**.",
+   "explicacao": "**Colangiocarcinoma** surge em uma parcela dos casos, em geral no segmento **atrófico** e com cálculos. A hepatectomia trata **as duas** condições. Também há risco de abscesso, cirrose biliar e trombose portal.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "A imagem mostra gás em ductos centrais após anastomose biliodigestiva. A aerobilia diferencia-se do gás portal por:",
+   "enunciado": "Paciente com derivação biliodigestiva antiga, sem sintomas. Observe a TC. Que mudança na distribuição do gás exigiria avaliação urgente?",
    "opcoes": [
-    "Ser central, perto do hilo, e não chegar à periferia",
-    "Chegar até a cápsula hepática",
-    "Estar sempre associada a infarto intestinal",
-    "Ser posterior e periférica"
+    "Ramos finos até 2 cm da cápsula",
+    "Gás no ducto hepático esquerdo",
+    "Gás no colédoco e na anastomose",
+    "Mudança com o decúbito",
+    "Quantidade menor que no exame anterior"
    ],
    "correta": 0,
-   "explicacao": "Aerobilia **central**; gás portal **periférico**.",
+   "explicacao": "A **aerobilia** é **central**, pois a bile corre para o hilo, e é **esperada** após anastomose. O gás **portal** segue para a **periferia** e pode indicar **isquemia intestinal**. Procurar pneumatose e realce das alças.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares",
    "img": {
     "src": "img/abd_aerobilia_anastomose.jpg",
@@ -469,63 +499,68 @@
    }
   },
   {
-   "enunciado": "Aerobilia, obstrução do delgado e cálculo ectópico compõem a tríade de:",
+   "enunciado": "Mulher de 81 anos com vômitos. TC: gás nos ductos, delgado dilatado e imagem densa em anel de 3 cm no íleo distal. Antes de operar, qual outra informação da TC é útil?",
    "opcoes": [
-    "Rigler (íleo biliar)",
-    "Charcot",
-    "Reynolds",
-    "Quincke"
+    "Presença de outros cálculos no intestino",
+    "Densidade do fígado sem contraste",
+    "Espessura da parede do estômago",
+    "Calibre da artéria esplênica",
+    "Volume da próstata"
    ],
    "correta": 0,
-   "explicacao": "**Rigler**.",
+   "explicacao": "A **tríade de Rigler** (aerobilia, obstrução, cálculo ectópico) define o **íleo biliar**. Pode haver **mais de um cálculo**, causa de recorrência. O local usual é o **íleo distal**; no duodeno, é a síndrome de **Bouveret**. A fístula mais comum é **colecistoduodenal**.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "A complicação mais comum da CPRE é:",
+   "enunciado": "Doze horas após CPRE, o paciente tem dor epigástrica e lipase 6 vezes o normal. A TC mostra bolhas de gás atrás do duodeno, sem líquido. O que a TC acrescentou?",
    "opcoes": [
-    "Pancreatite",
-    "Perfuração duodenal",
-    "Colangite IgG4",
-    "Fístula aortoentérica"
+    "Sinal de perfuração retroperitoneal",
+    "Confirmação de pancreatite grave",
+    "Sinal de isquemia do duodeno",
+    "Gás esperado, sem significado",
+    "Sinal de colangite enfisematosa"
    ],
    "correta": 0,
-   "explicacao": "**Pancreatite pós-CPRE**.",
+   "explicacao": "A **pancreatite** é a complicação mais comum da CPRE, em cerca de **3 a 10%**. A **perfuração** duodenal ou periampular dá gás **retroperitoneal** e pode coexistir. Estável e sem extravasamento: tratamento **conservador**; coleção ou sepse muda a conduta.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Hepatolitíase com dilatação dos ductos centrais, afilamento periférico abrupto e atrofia do segmento lateral esquerdo, em imigrante do Sudeste Asiático, sugere:",
+   "enunciado": "Homem de 50 anos, nascido no Camboja, com crises de febre e icterícia. TC: ductos centrais muito largos que afilam de repente, com cálculos à esquerda. Qual achado o distingue da doença de Caroli?",
    "opcoes": [
-    "Colangite piogênica recorrente",
-    "Coledocolitíase simples",
-    "Colangite biliar primária",
-    "Hamartomas biliares"
+    "Ductos centrais dilatados, com cálculos",
+    "Cistos periféricos com ponto central",
+    "Fibrose hepática congênita",
+    "Rins com ectasia tubular",
+    "Início sempre na infância"
    ],
    "correta": 0,
-   "explicacao": "**Colangite piogênica recorrente** (oriental).",
+   "explicacao": "Na **colangite piogênica recorrente**, dilatam-se ductos **centrais e extra-hepáticos**, com **afilamento abrupto** (ponta de seta) e cálculos. Na **Caroli**, há dilatação **sacular** com **ponto central** e ligação com doença renal fibrocística.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Cálculo impactado no infundíbulo da vesícula comprimindo o ducto hepático comum, com colédoco distal normal, caracteriza:",
+   "enunciado": "Mulher de 66 anos com icterícia. Colangio-RM: cálculo de 2 cm no infundíbulo da vesícula estreita o ducto hepático comum. Por que o cirurgião precisa saber disso antes da operação?",
    "opcoes": [
-    "Síndrome de Mirizzi",
-    "Íleo biliar",
-    "Síndrome de Bouveret",
-    "Colangite IgG4"
+    "Há risco de lesar o ducto e de fístula",
+    "O cálculo impede a anestesia",
+    "A vesícula deve ser mantida",
+    "O tumor hilar é quase certo",
+    "A icterícia contraindica cirurgia"
    ],
    "correta": 0,
-   "explicacao": "**Mirizzi**.",
+   "explicacao": "Na **síndrome de Mirizzi**, a inflamação apaga o **triângulo de Calot**, e o ducto pode ser confundido com o cístico. O cálculo pode erodir o ducto e formar **fístula colecistobiliar**. Pode simular ou coexistir com **câncer da vesícula**.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   },
   {
-   "enunciado": "Estrutura tubular ecogênica longa com faixa central anecoica, móvel, dentro do colédoco, sugere:",
+   "enunciado": "Criança do interior do Nordeste com cólica biliar. US: tubo ecogênico no colédoco, com linha escura central, que se move durante o exame. Se a colangio-RM fosse feita, como apareceria?",
    "opcoes": [
-    "Ascaris lumbricoides",
-    "Cálculo",
-    "Prótese plástica",
-    "Coágulo"
+    "Faixa escura longa dentro da bile clara",
+    "Foco redondo escuro com menisco",
+    "Dilatação sacular com ponto central",
+    "Estenose curta com realce",
+    "Nível líquido com camada escura"
    ],
    "correta": 0,
-   "explicacao": "***Ascaris***: tubo com faixa central.",
+   "explicacao": "O ***Ascaris lumbricoides*** aparece como **faixa linear** sem sombra, com **tubo digestivo** central. Na colangio-RM, é falha **linear**. Trata-se com **anti-helmíntico**; a CPRE retira o verme se houver colangite ou se ele não sair.",
    "ref": "Gore & Levine — Doenças inflamatórias das vias biliares"
   }
  ],
