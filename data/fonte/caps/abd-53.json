@@ -4,135 +4,146 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Colonografia por TC.\n- Spada C, Hassan C, Bellini D, et al. Imaging alternatives to colonoscopy: CT colonography and colon capsule. ESGE and ESGAR guideline — update 2020. Eur Radiol. 2021;31(5):2967-2982. doi:10.1007/s00330-020-07413-4\n- Pickhardt PJ, Choi JR, Hwang I, et al. Computed tomographic virtual colonoscopy to screen for colorectal neoplasia in asymptomatic adults. N Engl J Med. 2003;349(23):2191-2200. doi:10.1056/NEJMoa031618\n- Zalis ME, Barish MA, Choi JR, et al. CT colonography reporting and data system: a consensus proposal. Radiology. 2005;236(1):3-9. doi:10.1148/radiol.2361041926\n- Halligan S, Wooldrage K, Dadswell E, et al. Computed tomographic colonography versus barium enema for diagnosis of colorectal cancer or large polyps in symptomatic patients (SIGGAR): a multicentre randomised trial. Lancet. 2013;381(9873):1185-1193. doi:10.1016/S0140-6736(12)62124-2\n- Mang T, Lampichler K, Scharitzer M. CT colonography: technique and indications. Radiologie (Heidelb). 2023;63(6):418-428. doi:10.1007/s00117-023-01153-4\n- Puliti D, Sali L, Mascalchi M, et al. Colorectal cancer and advanced adenoma after single CT colonography or biennial FIT screening in the SAVE randomized controlled trial. Radiology. 2025;316(3):e250091. doi:10.1148/radiol.250091\n- Pickhardt PJ, Correale L, Hassan C. CT colonography versus multitarget stool DNA test for colorectal cancer screening: a cost-effectiveness analysis. Radiology. 2025;315(3):e243775. doi:10.1148/radiol.243775\n- Chen X, Qiu MY, Zhang JP, et al. Colorectal cancer detection using noncontrast CT and deep learning: a multicenter and international cohort study. Ann Oncol. 2026;37(8):1144-1156. doi:10.1016/j.annonc.2026.04.009\n",
  "questoes": [
   {
-   "enunciado": "ESGE/ESGAR 2020: exame radiológico de escolha para neoplasia colorretal:",
+   "enunciado": "Paciente com sintomas de alarme não pode fazer colonoscopia. Qual exame radiológico as diretrizes ESGE/ESGAR (2020) recomendam e qual deixaram de recomendar?",
    "opcoes": [
-    "Colonografia por TC",
-    "Enema baritado de duplo contraste",
-    "Cápsula colônica",
-    "RM de abdome"
+    "Colonografia por TC; enema baritado",
+    "Enema baritado; colonografia por TC",
+    "Colonografia por RM; enema baritado",
+    "PET-CT; colonografia por TC",
+    "Cápsula colônica; colonografia por RM"
    ],
    "correta": 0,
-   "explicacao": "Spada 2021.",
+   "explicacao": "A **colonografia por TC** é o exame radiológico de escolha, com sensibilidade semelhante à da colonoscopia para **câncer**. O **enema baritado** deixou de ser recomendado para esse fim (Spada, 2021).",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Colonoscopia incompleta: quando fazer a colonografia (ESGE/ESGAR)?",
+   "enunciado": "Colonoscopia parou no transverso por angulação às 10 horas. Quando fazer a colonografia por TC, segundo ESGE/ESGAR?",
    "opcoes": [
-    "De preferência no mesmo dia ou no dia seguinte",
-    "Após 3 meses",
-    "Após 1 ano",
-    "Nunca"
+    "No mesmo dia ou no dia seguinte",
+    "Após duas semanas, com novo preparo",
+    "Após três meses, com nova colonoscopia",
+    "Só se surgirem sintomas de alarme",
+    "Após enema baritado inconclusivo"
    ],
    "correta": 0,
-   "explicacao": "Spada 2021.",
+   "explicacao": "Fazer **no mesmo dia ou no seguinte** aproveita o preparo. Se houve **biópsia profunda ou polipectomia**, o risco de perfuração deve ser discutido antes de insuflar gás.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Contraindicação à colonografia por TC:",
+   "enunciado": "Paciente com dor na fossa ilíaca esquerda e febre tem colonografia agendada para rastreio. Qual a conduta?",
    "opcoes": [
-    "Diverticulite aguda",
-    "Colonoscopia incompleta",
-    "Anticoagulação",
-    "Idade acima de 80 anos"
+    "Adiar e fazer TC com contraste venoso",
+    "Manter, com pressão de CO₂ reduzida",
+    "Manter, sem o uso de sonda retal",
+    "Trocar por colonoscopia no mesmo dia",
+    "Trocar por enema com duplo contraste"
    ],
    "correta": 0,
-   "explicacao": "Inflamação aguda.",
+   "explicacao": "**Diverticulite aguda e colite ativa** contraindicam a colonografia, porque a insuflação pode **perfurar**. A TC comum com contraste venoso responde à dúvida aguda.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Outra contraindicação (ESGE/ESGAR):",
+   "enunciado": "Paciente operado do cólon há dez dias precisa avaliar o restante do órgão. O que a ESGE/ESGAR orienta sobre a colonografia?",
    "opcoes": [
-    "Cirurgia colorretal recente",
-    "Pólipo prévio",
-    "Obesidade",
-    "Hérnia inguinal"
+    "Evitar até discussão multidisciplinar",
+    "Fazer com ar manual em baixa pressão",
+    "Fazer apenas em decúbito dorsal",
+    "Fazer sem marcação das fezes",
+    "Fazer com contraste iodado retal"
    ],
    "correta": 0,
-   "explicacao": "Cirurgia recente.",
+   "explicacao": "**Cirurgia colorretal recente** é contraindicação até **avaliação multidisciplinar**, pelo risco na **anastomose**. O estudo do cólon restante é feito após a cicatrização.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "ESGE/ESGAR: conduta diante de pólipo de 6 mm ou mais na colonografia:",
+   "enunciado": "Colonografia mostra um único pólipo de 7 mm no descendente em paciente sem comorbidades. Pela ESGE/ESGAR, qual a orientação padrão?",
    "opcoes": [
     "Encaminhar para polipectomia",
-    "Ignorar",
-    "Repetir em 10 anos",
-    "Fazer enema"
+    "Repetir a colonografia em 5 anos",
+    "Repetir a colonografia em 6 meses",
+    "Ignorar, por ser menor que 1 cm",
+    "Indicar colectomia segmentar"
    ],
    "correta": 0,
-   "explicacao": "≥ 6 mm.",
+   "explicacao": "**Pólipo de 6 mm ou mais** leva à **polipectomia**. A vigilância por colonografia nos de 6 a 9 mm cabe a quem não a faz, por escolha, comorbidade ou baixo risco.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Pickhardt 2003: sensibilidade da colonografia para adenomas de 10 mm ou mais:",
+   "enunciado": "No estudo de Pickhardt et al. (2003), com 1.233 assintomáticos, qual foi a sensibilidade da colonografia para adenomas de 10 mm ou mais?",
    "opcoes": [
     "93,8%",
-    "50%",
-    "70%",
-    "99,9%"
+    "55,2%",
+    "73,1%",
+    "84,2%",
+    "100%"
    ],
    "correta": 0,
-   "explicacao": "NEJM 2003.",
+   "explicacao": "A sensibilidade foi de **93,8%**, com leitura **3D primária**, comparável à da colonoscopia. O estudo firmou o método no rastreamento. 84,2% é o valor da colonografia por RM para adenomas de 6 a 9 mm (Hartmann).",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Marcação fecal (fecal tagging):",
+   "enunciado": "Na colonografia, uma elevação de 9 mm está coberta por camada muito densa. Que recurso do preparo permite dizer que o interior também é denso, e portanto fezes?",
    "opcoes": [
-    "Contraste oral que opacifica fezes e líquido residuais",
-    "Contraste venoso",
-    "Gás retal",
-    "Laxante"
+    "Marcação fecal com contraste oral",
+    "Contraste venoso em fase portal",
+    "Espasmolítico antes da aquisição",
+    "Insuflação automática de CO₂",
+    "Reconstrução em vista endoluminal"
    ],
    "correta": 0,
-   "explicacao": "Tagging.",
+   "explicacao": "A **marcação fecal** impregna **resíduos**, que ficam densos por dentro. O pólipo tem densidade de **partes moles**, às vezes com fina película de contraste na superfície.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Gás preferido para distensão:",
+   "enunciado": "Por que se prefere CO₂ por insuflador automático ao ar ambiente aplicado à mão?",
    "opcoes": [
-    "CO₂ por insuflador automático",
-    "Ar ambiente por bomba manual",
-    "Nitrogênio",
-    "Oxigênio"
+    "É absorvido rápido e a pressão é controlada",
+    "É mais denso e realça a mucosa do cólon",
+    "É retido por mais tempo e dispensa sonda",
+    "É visível na TC, ao contrário do ar",
+    "É espasmolítico e dispensa escopolamina"
    ],
    "correta": 0,
-   "explicacao": "CO₂.",
+   "explicacao": "O **CO₂** é **absorvido rapidamente**, com menos dor depois do exame, e o aparelho **controla a pressão**. A insuflação manual se associa a mais perfuração.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Por que adquirir em duas posições?",
+   "enunciado": "Na primeira aquisição, em decúbito dorsal, o sigmoide está colabado e há líquido no reto. O que se ganha com a segunda em ventral?",
    "opcoes": [
-    "Fezes e líquido mudam de lugar e segmentos colabados distendem",
-    "Para dobrar a dose",
-    "Para contraste venoso",
-    "Exigência legal"
+    "O segmento distende e o líquido se move",
+    "O segmento realça e o líquido some",
+    "O ruído diminui e a dose cai à metade",
+    "A peristalse para e o gás é absorvido",
+    "A sonda sai e o reto fica visível"
    ],
    "correta": 0,
-   "explicacao": "Duas posições.",
+   "explicacao": "**Duas posições** mudam o **líquido e as fezes** de lugar e **distendem** segmentos colabados. O decúbito lateral substitui o ventral em idosos ou obesos.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Contraste venoso na colonografia é usado:",
+   "enunciado": "Em qual paciente o contraste venoso deve ser incluído na colonografia?",
    "opcoes": [
-    "Em sintomáticos e no estadiamento",
-    "Sempre no rastreamento",
-    "Nunca",
-    "Só em crianças"
+    "Sintomático com tumor estenosante",
+    "Assintomático em rastreio de rotina",
+    "Assintomático com exame prévio C1",
+    "Alérgico ao contraste iodado",
+    "Jovem em rastreio familiar normal"
    ],
    "correta": 0,
-   "explicacao": "Contraste venoso.",
+   "explicacao": "O **contraste venoso** serve a **sintomáticos e ao estadiamento** (fígado, linfonodos) e ajuda a separar lesão de fezes. No **rastreamento**, usa-se **baixa dose sem contraste**.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Colonografia (imagem): elevações no reto que não realçaram na dupla energia. Diagnóstico final:",
+   "enunciado": "Observe a colonografia com elevações na parede posterior do reto que não realçaram na dupla energia. Que passo teria evitado a dúvida entre tumor e fezes?",
    "opcoes": [
-    "Fezes",
-    "Carcinoma",
-    "Pólipo séssil",
-    "Lipoma"
+    "Marcação fecal e segunda posição",
+    "Dose maior de radiação nos cortes",
+    "Sonda retal de calibre mais grosso",
+    "Reconstrução apenas em 3D",
+    "Jejum de 24 horas sem laxante"
    ],
    "correta": 0,
-   "explicacao": "Sem iodo.",
+   "explicacao": "Eram **fezes**: sem iodo na dupla energia. **Marcação fecal** adequada e **mudança de decúbito** costumam resolver. A 3D isolada mostra só a forma, sem densidade interna.",
    "ref": "Gore & Levine — Colonografia por TC",
    "img": {
     "src": "img/ctc_massa_retal_fezes_dupla_energia.jpg",
@@ -143,195 +154,211 @@
    }
   },
   {
-   "enunciado": "Critério que favorece pólipo e não fezes:",
+   "enunciado": "Elevação de 8 mm está na parede posterior em dorsal e na mesma parede posterior em ventral, agora no teto do lúmen. O que isso sugere?",
    "opcoes": [
-    "Fixo na mesma posição nas duas aquisições",
-    "Gás interno",
-    "Hiperdenso pela marcação",
-    "Muda de lugar"
+    "Pólipo, pois ficou fixo à parede",
+    "Fezes, pois ficou fixo à parede",
+    "Fezes, pois mudou de parede",
+    "Bolha, pois subiu com a gravidade",
+    "Artefato, pois aparece nas duas"
    ],
    "correta": 0,
-   "explicacao": "Pólipo fixo.",
+   "explicacao": "A lesão **fixa na mesma parede**, contra a gravidade, é **pólipo**. As **fezes** caem para a parede de declive. O pólipo **pediculado** pode se mover em torno do pedículo e confundir.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Fezes na colonografia:",
+   "enunciado": "Qual descrição aponta para resíduo fecal e não para pólipo?",
    "opcoes": [
-    "Gás interno, marcação hiperdensa e mobilidade",
-    "Partes moles homogêneas e fixas",
-    "Realce venoso",
-    "Pedículo"
+    "Contém gás e muda de parede",
+    "Homogênea e fixa à parede",
+    "Realça após contraste venoso",
+    "Lobulada e com pedículo curto",
+    "Lisa e com densidade de músculo"
    ],
    "correta": 0,
-   "explicacao": "Fezes.",
+   "explicacao": "**Gás interno, densidade heterogênea ou marcada, contorno anguloso e mobilidade** indicam **fezes**. Pólipo é **homogêneo**, fixo, com realce se houver contraste venoso.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Densidade de gordura numa 'lesão' do ceco junto à válvula:",
+   "enunciado": "A vista 3D do ceco mostra massa lisa de 3 cm. No 2D, a densidade é de -80 UH e ela faz parte dos lábios da válvula. Qual a conclusão?",
    "opcoes": [
-    "Válvula ileocecal lipomatosa ou lipoma",
-    "Carcinoma",
-    "Adenoma viloso",
-    "Fezes marcadas"
+    "Válvula ileocecal lipomatosa",
+    "Adenoma viloso da válvula",
+    "Carcinoma do ceco inicial",
+    "Mucocele do apêndice",
+    "Resíduo fecal marcado"
    ],
    "correta": 0,
-   "explicacao": "Gordura.",
+   "explicacao": "**Gordura** nos lábios da **válvula** é **lipomatose**; se for massa focal, **lipoma**. Nenhuma requer polipectomia por si. O **2D** é indispensável para checar densidade do que se vê no 3D.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Lesão plana na colonografia:",
+   "enunciado": "Lesão do ascendente tem 12 mm de largura e 2 mm de altura. Como se classifica e por que preocupa?",
    "opcoes": [
-    "Altura menor que 3 mm acima da mucosa",
-    "Altura de 10 mm",
-    "Com pedículo",
-    "Massa de 3 cm"
+    "Plana; é das mais perdidas",
+    "Plana; é sempre invasiva",
+    "Séssil; é das mais perdidas",
+    "Massa; é sempre invasiva",
+    "Pediculada; é das mais móveis"
    ],
    "correta": 0,
-   "explicacao": "Plana.",
+   "explicacao": "Altura **menor que 3 mm** define lesão **plana**, que inclui as **serrilhadas** do cólon direito, as mais difíceis na colonografia. O tamanho lateral decide a categoria.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Massa na colonografia:",
+   "enunciado": "Lesão de partes moles do sigmoide mede 34 mm na colonografia. Qual termo é o adequado e por que não \"pólipo grande\"?",
    "opcoes": [
-    "Lesão de 3 cm ou mais",
-    "Lesão de 6 mm",
-    "Lesão plana",
-    "Qualquer pólipo"
+    "Massa; a partir de 3 cm",
+    "Massa; a partir de 1 cm",
+    "Pólipo; até 5 cm",
+    "Lesão plana; até 5 cm",
+    "Estenose; a partir de 3 cm"
    ],
    "correta": 0,
-   "explicacao": "Massa.",
+   "explicacao": "**Massa** é lesão de **3 cm ou mais**, com alta chance de carcinoma, descrita com segmento, extensão, estenose e sinais de invasão. Entra em **C4** quando tem aspecto maligno.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "C-RADS C0:",
+   "enunciado": "Colonografia com sigmoide colabado nas duas posições e muitas fezes não marcadas. Que categoria C-RADS e que conduta?",
    "opcoes": [
-    "Exame inadequado",
-    "Normal",
-    "Pólipo de 6 a 9 mm",
-    "Massa"
+    "C0; repetir ou completar o estudo",
+    "C1; retorno em cinco anos",
+    "C2; controle em três anos",
+    "C3; colonoscopia com polipectomia",
+    "C4; estadiamento e cirurgia"
    ],
    "correta": 0,
-   "explicacao": "C0.",
+   "explicacao": "**C0** é exame **inadequado** ou à espera de comparação. Dar C1 a um exame ruim é erro que gera falso-negativo. Completar com decúbito lateral ou colonoscopia.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "C-RADS C1:",
+   "enunciado": "Colonografia adequada mostra diverticulose, um lipoma de 2 cm e um pólipo de 4 mm. Qual categoria C-RADS?",
    "opcoes": [
-    "Normal ou lesão benigna, sem pólipo ≥ 6 mm",
-    "Um pólipo de 8 mm",
-    "Pólipo de 12 mm",
-    "Massa"
+    "C1",
+    "C0",
+    "C2",
+    "C3",
+    "C4"
    ],
    "correta": 0,
-   "explicacao": "C1.",
+   "explicacao": "**C1** é cólon **normal ou com lesão benigna, sem pólipo de 6 mm ou mais**. Lipoma e divertículos são benignos, e pólipos menores que 6 mm não mudam a conduta. Rotina em **5 anos**.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "C-RADS C2:",
+   "enunciado": "Colonografia mostra dois pólipos, de 6 e de 8 mm. Qual a categoria C-RADS e quais opções ela admite?",
    "opcoes": [
-    "1 ou 2 pólipos de 6 a 9 mm",
-    "Pólipo de 10 mm",
-    "3 pólipos de 6 a 9 mm",
-    "Massa"
+    "C2; vigilância em 3 anos ou colonoscopia",
+    "C3; colonoscopia obrigatória em um mês",
+    "C1; retorno de rotina em cinco anos",
+    "C2; retorno de rotina em cinco anos",
+    "C4; encaminhamento para cirurgia"
    ],
    "correta": 0,
-   "explicacao": "C2.",
+   "explicacao": "**C2**: **um ou dois pólipos de 6 a 9 mm**. Pode-se fazer **vigilância em 3 anos** ou colonoscopia. A ESGE/ESGAR prefere a polipectomia para 6 mm ou mais.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "C-RADS C3:",
+   "enunciado": "Colonografia mostra quatro pólipos, todos de 7 mm. Por que a categoria é a mesma de um pólipo único de 12 mm?",
    "opcoes": [
-    "Pólipo ≥ 10 mm ou 3 ou mais de 6 a 9 mm",
-    "1 pólipo de 6 mm",
-    "Exame inadequado",
-    "Normal"
+    "Três ou mais de 6 a 9 mm são C3",
+    "Quatro ou mais de 6 a 9 mm são C4",
+    "A soma dos diâmetros passa de 2 cm",
+    "Qualquer pólipo acima de 6 mm é C3",
+    "O número não conta, só o segmento"
    ],
    "correta": 0,
-   "explicacao": "C3.",
+   "explicacao": "**C3** é **pólipo de 10 mm ou mais ou três ou mais de 6 a 9 mm**, com **colonoscopia** indicada. O risco de adenoma avançado é semelhante nas duas situações.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "C-RADS C4:",
+   "enunciado": "Lesão estenosante irregular do ascendente com linfonodos vizinhos é achada na colonografia. Qual a categoria C-RADS e o que completar?",
    "opcoes": [
-    "Massa provavelmente maligna",
-    "Pólipo de 6 mm",
-    "Normal",
-    "Inadequado"
+    "C4; estadiamento com contraste venoso",
+    "C3; controle com nova colonografia",
+    "C4; vigilância em três anos",
+    "C0; repetir com melhor preparo",
+    "C2; colonoscopia eletiva em um ano"
    ],
    "correta": 0,
-   "explicacao": "C4.",
+   "explicacao": "**C4** é **massa colônica provavelmente maligna**. O passo é cirurgia ou oncologia, com **estadiamento** (fígado, pulmão, linfonodos), biópsia e avaliação do restante do cólon.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "C-RADS E4:",
+   "enunciado": "Colonografia normal do cólon mostra aneurisma de aorta de 5,6 cm. Como codificar o achado e o que fazer?",
    "opcoes": [
-    "Achado extracolônico potencialmente importante",
-    "Cisto renal simples",
-    "Variante anatômica",
-    "Normal"
+    "E4; comunicar o achado",
+    "E2; não requer conduta",
+    "E1; variante anatômica",
+    "E3; ignorar no laudo",
+    "C4; indicar colectomia"
    ],
    "correta": 0,
-   "explicacao": "E4.",
+   "explicacao": "**E4** é achado extracolônico **potencialmente importante** (aneurisma, massa renal sólida, linfonodomegalia), que deve ser **comunicado**. O cólon continua C1, pois as escalas são independentes.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Exemplo de achado E2:",
+   "enunciado": "Qual destes achados extracolônicos cabe na categoria E2 do C-RADS?",
    "opcoes": [
-    "Cisto renal simples",
-    "Aneurisma de aorta",
-    "Massa renal sólida",
-    "Linfonodomegalia"
+    "Cisto simples do rim",
+    "Massa sólida do rim",
+    "Aneurisma da aorta",
+    "Linfonodos retroperitoneais",
+    "Nódulo pulmonar de 2 cm"
    ],
    "correta": 0,
-   "explicacao": "E2.",
+   "explicacao": "**E2** é achado **sem importância clínica**, como **cisto renal simples**, cálculo vesicular ou hemangioma típico. Os demais são **E4**. Codificar evita exames desnecessários.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Intervalo de rastreamento após colonografia C1:",
+   "enunciado": "Colonografia C1 em mulher de 55 anos de risco habitual. Quando repetir, e que estudo de 2025 apoiou esse intervalo?",
    "opcoes": [
-    "5 anos",
-    "1 ano",
-    "10 anos",
-    "Nunca mais"
+    "5 anos; SAVE",
+    "10 anos; SAVE",
+    "1 ano; SIGGAR",
+    "3 anos; SIGGAR",
+    "2 anos; SAVE"
    ],
    "correta": 0,
-   "explicacao": "C1.",
+   "explicacao": "O intervalo é de **5 anos**. No **SAVE** (Puliti), houve **um câncer de intervalo nos 5 anos** após colonografia única, e nenhum depois. FIT é bienal, e colonoscopia normal, em geral 10 anos.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Principal causa de falso-negativo na colonografia:",
+   "enunciado": "Câncer do sigmoide foi diagnosticado um ano após colonografia dada como normal. Na revisão, qual a causa mais provável da falha?",
    "opcoes": [
-    "Preparo e distensão inadequados",
-    "Dose baixa",
-    "Contraste venoso",
-    "CO₂"
+    "Preparo ou distensão inadequados",
+    "Dose de radiação muito baixa",
+    "Falta de contraste venoso",
+    "Leitura sem inteligência artificial",
+    "Tumor de crescimento acelerado"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "**Preparo e distensão ruins** são a principal causa de **falso-negativo**. Segmento colabado nas duas posições não pode ser dado como normal. Contraste e dose têm papel menor.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Segmento frequentemente colabado que reduz a sensibilidade:",
+   "enunciado": "Antes de liberar o paciente da colonografia, qual segmento merece checagem especial de distensão?",
    "opcoes": [
-    "Sigmoide com diverticulose",
-    "Ceco",
-    "Transverso médio",
-    "Reto proximal"
+    "Sigmoide com divertículos",
+    "Ceco com válvula gordurosa",
+    "Ascendente com fezes marcadas",
+    "Transverso em posição baixa",
+    "Flexura esplênica alta"
    ],
    "correta": 0,
-   "explicacao": "Diverticulose.",
+   "explicacao": "O **sigmoide com diverticulose** tem parede muscular espessa e fica **colabado** nas duas posições. O **decúbito lateral direito** adicional costuma abri-lo.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "TC (imagem): diverticulose do sigmoide. Na colonografia, isso pode:",
+   "enunciado": "Observe a TC com diverticulose do sigmoide. Na colonografia, que estrutura do próprio divertículo pode simular um pólipo?",
    "opcoes": [
-    "Esconder ou simular lesões e dificultar a distensão",
-    "Melhorar a sensibilidade",
-    "Contraindicar o exame sempre",
-    "Não ter efeito"
+    "Divertículo invertido ou com fezes",
+    "Divertículo cheio de gás",
+    "Divertículo com colo largo",
+    "Divertículo na borda mesentérica",
+    "Divertículo com contraste oral"
    ],
    "correta": 0,
-   "explicacao": "Diverticulose.",
+   "explicacao": "O **divertículo invertido** ou com **fecalito** aparece como elevação na vista 3D. No 2D, há gás ou material denso no centro. A **hipertrofia muscular** também esconde lesões.",
    "ref": "Gore & Levine — Colonografia por TC",
    "img": {
     "src": "img/abd_diverticulose2.jpg",
@@ -342,51 +369,55 @@
    }
   },
   {
-   "enunciado": "Lesões mais difíceis na colonografia:",
+   "enunciado": "Mulher com colonografia normal tem lesão serrilhada séssil de 15 mm achada na colonoscopia. Qual característica explica a falha?",
    "opcoes": [
-    "Planas e serrilhadas do cólon direito",
-    "Pólipos pedunculados grandes",
-    "Massas",
-    "Lipomas"
+    "É plana e fica no cólon direito",
+    "É pediculada e fica no sigmoide",
+    "É calcificada e fica no reto",
+    "É gordurosa e fica na válvula",
+    "É ulcerada e fica no transverso"
    ],
    "correta": 0,
-   "explicacao": "Planas.",
+   "explicacao": "As **serrilhadas** são **planas**, no **cólon direito**, com pouco relevo. Uma fina **camada de contraste oral aderida** à superfície pode ser a única pista. São precursoras de câncer.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Cuidado com o reto distal:",
+   "enunciado": "Lesão de 2 cm do reto distal não foi vista na colonografia, mas o toque a encontrou. O que provavelmente a escondeu?",
    "opcoes": [
-    "A sonda retal pode esconder lesões",
-    "Sempre normal",
-    "Não precisa ser avaliado",
-    "Só avaliável na 3D"
+    "Sonda retal com balão inflado",
+    "Líquido marcado no ceco",
+    "Artefato de prótese de quadril",
+    "Válvula ileocecal gordurosa",
+    "Dose baixa de radiação"
    ],
    "correta": 0,
-   "explicacao": "Sonda.",
+   "explicacao": "A **sonda e o balão** encostam na parede e **escondem** o reto distal. Recomenda-se esvaziar o balão em uma das aquisições e fazer **toque retal**.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Perfuração na colonografia:",
+   "enunciado": "Dos pacientes abaixo, em qual o risco de perfuração na colonografia é maior?",
    "opcoes": [
-    "Muito rara; mais com insuflação manual e colite ou obstrução",
-    "Frequente",
-    "Sempre com CO₂",
-    "Mais comum que na colonoscopia"
+    "Colite ativa com insuflação manual",
+    "Diverticulose com insuflador automático",
+    "Rastreio com insuflador automático",
+    "Cólon longo com insuflador automático",
+    "Obeso com insuflação em baixa pressão"
    ],
    "correta": 0,
-   "explicacao": "Rara.",
+   "explicacao": "A **perfuração** é **muito rara**, mas mais comum com **insuflação manual, colite ou obstrução**. Pressão controlada e parar em caso de dor reduzem o risco.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Radiografias e TC (imagem): obstrução por carcinoma do descendente. Na colonoscopia incompleta por tumor estenosante, a colonografia:",
+   "enunciado": "Observe os exames de paciente com obstrução por carcinoma do descendente. Se a colonoscopia não passa pelo tumor, por que a colonografia com contraste venoso ajuda antes da cirurgia?",
    "opcoes": [
-    "Avalia o cólon proximal e o estadiamento",
-    "Está contraindicada sempre",
-    "Substitui a biópsia",
-    "Não vê o tumor"
+    "Busca lesões sincrônicas e metástases",
+    "Biopsia o tumor pela luz do cólon",
+    "Dilata a estenose com o CO₂",
+    "Mede a pressão a montante do tumor",
+    "Substitui a peça cirúrgica na análise"
    ],
    "correta": 0,
-   "explicacao": "Cólon proximal.",
+   "explicacao": "A colonografia avalia o cólon **proximal**, onde pode haver **lesão sincrônica**, e **estadia** no mesmo exame. Obstrução **completa** contraindica insuflar, e a distensão pode ser limitada.",
    "ref": "Gore & Levine — Colonografia por TC",
    "img": {
     "src": "img/abd_ccr_obstrucao.jpg",
@@ -397,27 +428,29 @@
    }
   },
   {
-   "enunciado": "SIGGAR: colonografia × enema em sintomáticos:",
+   "enunciado": "No SIGGAR, sintomáticos com 55 anos ou mais foram sorteados entre colonografia e enema. Que resultado mudou a prática?",
    "opcoes": [
-    "Maior detecção com colonografia",
-    "Enema superior",
-    "Iguais",
-    "Colonografia mais perigosa"
+    "A colonografia detectou mais lesões grandes",
+    "O enema detectou mais lesões grandes",
+    "Os dois detectaram a mesma proporção",
+    "A colonografia causou mais perfurações",
+    "O enema reduziu a mortalidade"
    ],
    "correta": 0,
-   "explicacao": "Halligan 2013.",
+   "explicacao": "A **colonografia** detectou mais câncer ou pólipos de 10 mm ou mais (**7,3% contra 5,6%**) e perdeu menos cânceres. O **enema** deixou de ser opção nesse grupo.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Enema com duplo contraste (imagem): carcinoma retossigmoide. Hoje, para pacientes sintomáticos, o exame radiológico preferido é:",
+   "enunciado": "Observe o enema com carcinoma do retossigmoide. Se esse paciente sintomático fosse avaliado hoje sem poder fazer colonoscopia, que vantagem a colonografia por TC traria além da detecção?",
    "opcoes": [
-    "Colonografia por TC",
-    "Enema baritado",
-    "Radiografia simples",
-    "Trânsito intestinal"
+    "Avalia os órgãos fora do cólon",
+    "Dispensa o preparo intestinal",
+    "Dispensa qualquer radiação",
+    "Permite retirar o tumor",
+    "Mostra a mucosa em cores"
    ],
    "correta": 0,
-   "explicacao": "SIGGAR.",
+   "explicacao": "A **colonografia** detecta mais que o enema e ainda mostra **fígado, linfonodos e outros achados extracolônicos**. Requer preparo e radiação, e não permite biópsia.",
    "ref": "Gore & Levine — Colonografia por TC",
    "img": {
     "src": "img/abd_ccr_enema.jpg",
@@ -428,87 +461,94 @@
    }
   },
   {
-   "enunciado": "Rastreamento com colonografia é opção (ESGE/ESGAR) quando:",
+   "enunciado": "Município sem programa de teste fecal quer oferecer colonografia para rastreio. O que diz a ESGE/ESGAR (2020)?",
    "opcoes": [
-    "Não há programa organizado com FIT",
-    "Sempre em vez de FIT",
-    "Nunca",
-    "Só após os 80 anos"
+    "É opção, com o paciente informado",
+    "É proibida, por causa da radiação",
+    "É obrigatória a partir dos 50 anos",
+    "É opção apenas após teste fecal negativo",
+    "É opção apenas com contraste venoso"
    ],
    "correta": 0,
-   "explicacao": "Spada 2021.",
+   "explicacao": "A colonografia é **opção de rastreamento** onde **não há programa organizado com FIT**, desde que o paciente seja **bem informado** sobre benefícios, limites e achados extracolônicos.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "FIT positivo com colonoscopia inviável:",
+   "enunciado": "Paciente com teste fecal positivo e doença pulmonar grave não tolera sedação. Qual a conduta por ESGE/ESGAR?",
    "opcoes": [
-    "Colonografia recomendada",
-    "Enema baritado",
-    "Nada",
-    "Cápsula sempre"
+    "Fazer colonografia por TC",
+    "Repetir o teste fecal em um ano",
+    "Fazer enema de duplo contraste",
+    "Fazer cintilografia com hemácias",
+    "Encerrar a investigação"
    ],
    "correta": 0,
-   "explicacao": "Spada 2021.",
+   "explicacao": "**FIT positivo com colonoscopia inviável ou incompleta** é indicação de **colonografia**. Repetir o FIT ou parar atrasa o diagnóstico, pois a chance de neoplasia avançada é alta nesse grupo.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "SAVE 2025: cânceres de intervalo após colonografia única:",
+   "enunciado": "No SAVE (Puliti, 2025), com seguimento médio de 8,4 anos, como se comportaram os cânceres de intervalo após uma única colonografia?",
    "opcoes": [
-    "Um nos 5 anos seguintes e nenhum depois",
-    "Muitos",
-    "Nenhum seguimento",
-    "Iguais ao FIT"
+    "Um em cinco anos e nenhum depois",
+    "Sete em cinco anos e nenhum depois",
+    "Nenhum em cinco anos e sete depois",
+    "Um por ano durante todo o estudo",
+    "Mais numerosos que no grupo do FIT"
    ],
    "correta": 0,
-   "explicacao": "Puliti 2025.",
+   "explicacao": "Houve **um câncer de intervalo nos 5 anos** e **nenhum depois**, o que apoia o intervalo de **5 anos**. Os 7 casos são os cânceres em estádio IV do braço FIT.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "SAVE 2025: cânceres em estádio IV:",
+   "enunciado": "No SAVE, a incidência de câncer foi semelhante entre colonografia única e FIT bienal (HR 0,73; IC 0,36 a 1,47). Qual diferença chamou atenção?",
    "opcoes": [
-    "Todos no braço FIT",
-    "Todos no braço colonografia",
-    "Metade em cada",
-    "Nenhum"
+    "Os sete tumores em estádio IV eram do FIT",
+    "Os sete tumores em estádio IV eram da TC",
+    "A mortalidade geral foi o dobro no FIT",
+    "A adesão foi maior na colonografia",
+    "As perfurações foram maiores no FIT"
    ],
    "correta": 0,
-   "explicacao": "Puliti 2025.",
+   "explicacao": "**Todos os 7 cânceres em estádio IV** ocorreram no braço **FIT**, o que sugere diagnóstico mais precoce com a colonografia. O intervalo de confiança do HR inclui 1, sem diferença de **incidência**.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Pickhardt 2025 (custo-efetividade): estratégia de colonografia com melhor equilíbrio:",
+   "enunciado": "Em modelo econômico de 2025 (Pickhardt), a polipectomia de todos os pólipos de 6 mm ou mais reduziu o câncer em 75%, e a vigilância dos de 6 a 9 mm, em 70%. Qual estratégia teve o melhor equilíbrio?",
    "opcoes": [
-    "Vigilância em 3 anos para pólipos de 6 a 9 mm e polipectomia para ≥ 10 mm",
-    "Polipectomia de todos os pólipos",
-    "Sem rastreamento",
-    "DNA fecal"
+    "Vigilância em 3 anos dos de 6 a 9 mm",
+    "Polipectomia de todos acima de 6 mm",
+    "Teste de DNA fecal multialvo",
+    "Colonografia anual sem polipectomia",
+    "Nenhum rastreamento até os 60 anos"
    ],
    "correta": 0,
-   "explicacao": "Pickhardt 2025.",
+   "explicacao": "A **vigilância em 3 anos** dos pólipos de **6 a 9 mm**, com polipectomia a partir de **10 mm**, teve o melhor custo-efetividade. O **DNA fecal** reduziu 59% e foi superado pelas duas.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Chen 2026: modelo de IA detecta câncer colorretal em:",
+   "enunciado": "Paciente fez TC sem contraste por cólica renal, e um modelo de inteligência artificial apontou lesão no cólon. Segundo Chen et al. (2026), qual o papel proposto para essa ferramenta?",
    "opcoes": [
-    "TC de abdome sem contraste feita por outros motivos",
-    "Só colonografia",
-    "Só RM",
-    "Radiografia"
+    "Rastreamento oportunista",
+    "Substituição da colonoscopia",
+    "Estadiamento definitivo",
+    "Triagem de apendicite",
+    "Medida de resposta"
    ],
    "correta": 0,
-   "explicacao": "Chen 2026.",
+   "explicacao": "O modelo detecta **câncer colorretal** em TC **sem contraste, preparo ou distensão**, com sensibilidade de 86,6% e especificidade de 99,8%. Serve ao **rastreamento oportunista**; o achado segue para colonoscopia.",
    "ref": "Gore & Levine — Colonografia por TC"
   },
   {
-   "enunciado": "Radiografia (imagem): clipes no cólon após polipectomia. Na colonografia de seguimento, clipes metálicos:",
+   "enunciado": "Observe a radiografia com clipes no cólon após polipectomia. Na colonografia de seguimento, o que confirma que o foco denso não é calcificação de tumor?",
    "opcoes": [
-    "Aparecem como focos metálicos e não devem ser confundidos com lesões",
-    "Contraindicam o exame",
-    "Sempre causam perfuração",
-    "São invisíveis"
+    "Densidade metálica com artefato em raios",
+    "Densidade de gordura com cápsula fina",
+    "Mobilidade entre os dois decúbitos",
+    "Realce após contraste venoso",
+    "Gás no interior do foco denso"
    ],
    "correta": 0,
-   "explicacao": "Clipes.",
+   "explicacao": "Os **clipes metálicos** têm densidade muito alta e **artefato em raios**, no local da polipectomia. Podem cair e sair nas fezes. A história do procedimento encerra a dúvida.",
    "ref": "Gore & Levine — Colonografia por TC",
    "img": {
     "src": "img/rx_clipes_polipectomia_colon.jpg",

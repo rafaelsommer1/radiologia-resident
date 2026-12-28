@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Delgado: diagnóstico diferencial.\n- Bruining DH, Zimmermann EM, Loftus EV Jr, et al. Consensus Recommendations for Evaluation, Interpretation, and Utilization of Computed Tomography and Magnetic Resonance Enterography in Patients With Small Bowel Crohn's Disease. Radiology. 2018;286(3):776-799. doi:10.1148/radiol.2018171737\n- ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg. 2018;13:24. doi:10.1186/s13017-018-0185-2\n",
  "questoes": [
   {
-   "enunciado": "TC (imagem): espessamento parietal difuso do jejuno em paciente anticoagulado. Diagnóstico mais provável:",
+   "enunciado": "Observe a TC com espessamento difuso do jejuno em paciente anticoagulado. Quais dois dados da imagem favorecem hematoma sobre linfoma?",
    "opcoes": [
-    "Hematoma intramural",
-    "Linfoma",
-    "Crohn",
-    "Whipple"
+    "Hiperdensidade e segmento longo",
+    "Hipodensidade e segmento curto",
+    "Luz ampla e linfonodos volumosos",
+    "Assimetria e massa excêntrica",
+    "Captação de FDG e luz ampla"
    ],
    "correta": 0,
-   "explicacao": "Anticoagulação é a causa mais comum de hemorragia intramural; segmento longo, parede hiperdensa sem contraste.",
+   "explicacao": "**Parede hiperdensa sem contraste** em **segmento longo** e circunferencial sugere **hematoma intramural**. Linfoma tem densidade de partes moles, luz ampla e linfonodos, e não some em semanas.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/tc_hemorragia_intramural_anticoagulante.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Pregas do delgado espessadas, retas e regulares (pilha de moedas) indicam:",
+   "enunciado": "Observe a TC com espessamento do jejuno por hemorragia. No trânsito, o padrão regular das pregas teria quais outras causas?",
    "opcoes": [
-    "Edema ou sangue na submucosa",
-    "Linfoma",
-    "Whipple",
-    "Mastocitose"
+    "Isquemia, vasculite e hipoalbuminemia",
+    "Linfoma, amiloidose e Whipple",
+    "Mastocitose, Crohn e tuberculose",
+    "Celíaca, esclerodermia e sprue",
+    "Polipose, metástase e carcinoide"
    ],
    "correta": 0,
-   "explicacao": "Padrão regular = edema/hemorragia.",
+   "explicacao": "Pregas **retas e regulares** indicam **edema ou sangue** na submucosa: **isquemia, vasculite, hipoalbuminemia**, congestão venosa. Linfoma, amiloide e Whipple dão pregas **irregulares**.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/tc_hemorragia_intramural_anticoagulante.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Na TC sem contraste, parede do delgado hiperdensa sugere:",
+   "enunciado": "Observe a TC com parede jejunal espessada. Antes do iodo, a parede media 70 UH. Qual interpretação está correta?",
    "opcoes": [
-    "Hemorragia intramural",
-    "Edema",
-    "Gordura",
-    "Fibrose"
+    "Sangue recente na parede",
+    "Edema recente na parede",
+    "Gordura antiga na parede",
+    "Fibrose antiga na parede",
+    "Realce precoce da parede"
    ],
    "correta": 0,
-   "explicacao": "Sangue é hiperdenso.",
+   "explicacao": "**Sangue recente** mede cerca de 50 a 80 UH. Edema fica perto da água, gordura é negativa, e **realce** só existe após o contraste. Com o tempo, o hematoma perde densidade.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/tc_hemorragia_intramural_anticoagulante.jpg",
@@ -61,27 +64,29 @@
    }
   },
   {
-   "enunciado": "Angioedema intestinal por inibidor da ECA:",
+   "enunciado": "Mulher hipertensa tem o terceiro episódio de dor com alça jejunal edemaciada e ascite, sempre com recuperação total. Que pergunta resolve o caso?",
    "opcoes": [
-    "Espessamento segmentar transitório com edema e ascite",
-    "Massa mesentérica calcificada",
-    "Pregas finas próximas",
-    "Linfonodos gordurosos"
+    "Usa inibidor da ECA?",
+    "Usa anticoagulante oral?",
+    "Usa anti-inflamatório?",
+    "Usa contraceptivo oral?",
+    "Usa antibiótico?"
    ],
    "correta": 0,
-   "explicacao": "Episódico e reversível.",
+   "explicacao": "**Edema segmentar recorrente e reversível com ascite** é típico do **angioedema por inibidor da ECA**. Anticoagulante causa hemorragia, anti-inflamatório, diafragmas, e contraceptivo, trombose venosa ou isquemia.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial"
   },
   {
-   "enunciado": "TC (imagem): pregas espessadas por linfangiectasia intestinal. Esse padrão é:",
+   "enunciado": "Observe a TC com pregas espessadas por linfangiectasia intestinal. Que dado diferencia esse padrão do espessamento por hipoalbuminemia de origem hepática?",
    "opcoes": [
-    "Nodular irregular, com perda proteica",
-    "Regular por sangue",
-    "Normal",
-    "Aneurismático"
+    "Linfopenia com perda proteica fecal",
+    "Fígado nodular com esplenomegalia",
+    "Pregas lisas em toda a extensão",
+    "Ascite com gradiente elevado",
+    "Bilirrubina alta com plaquetas baixas"
    ],
    "correta": 0,
-   "explicacao": "Linfangiectasia: pregas nodulares e edema.",
+   "explicacao": "A **linfangiectasia** perde **linfa**: albumina, imunoglobulinas e **linfócitos**. As pregas podem ser nodulares. Na cirrose, a albumina cai por falta de síntese, com sinais de hipertensão portal e pregas lisas.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/tc_linfangiectasia_intestinal.jpg",
@@ -92,39 +97,42 @@
    }
   },
   {
-   "enunciado": "Linfonodos mesentéricos de baixa densidade com pregas espessadas no jejuno proximal:",
+   "enunciado": "Jejuno proximal com pregas grossas e linfonodos mesentéricos de 10 UH em homem de 50 anos. Qual sintoma, muitas vezes anos antes, aponta para o diagnóstico?",
    "opcoes": [
-    "Doença de Whipple",
-    "Crohn",
-    "Linfangiectasia",
-    "Angioedema"
+    "Artralgia migratória",
+    "Asma de início tardio",
+    "Bolhas na pele",
+    "Úlceras orais e genitais",
+    "Rubor após refeições"
    ],
    "correta": 0,
-   "explicacao": "Whipple: linfonodos gordurosos.",
+   "explicacao": "A **doença de Whipple** começa com **artralgia** anos antes da diarreia. Linfonodos **gordurosos** hipodensos com pregas nodulares são a pista. Bolhas sugerem celíaca, e úlceras orogenitais, Behçet.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Múltiplos nódulos pequenos e uniformes no delgado em imunodeficiência comum variável:",
+   "enunciado": "Nódulos de 2 a 3 mm, uniformes, cobrem o delgado de adulto com infecções respiratórias. O que os separa de linfoma?",
    "opcoes": [
-    "Hiperplasia linfoide nodular",
-    "Peutz-Jeghers",
-    "Metástases",
-    "Linfoma"
+    "São todos iguais e a parede é normal",
+    "São desiguais e a parede é espessa",
+    "São umbilicados e formam alvos",
+    "São pediculados e obstruem a luz",
+    "São calcificados e retraem alças"
    ],
    "correta": 0,
-   "explicacao": "Associação clássica.",
+   "explicacao": "A **hiperplasia linfoide nodular** tem nódulos **uniformes, com parede normal**, e se liga à **imunodeficiência comum variável**. No **linfoma**, são de tamanhos **variados**, com pregas espessas. O risco de linfoma existe.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Realce estratificado (em alvo) do delgado indica em geral:",
+   "enunciado": "Observe a imagem do íleo terminal. Quando a parede mostra camadas alternadas de realce e baixa densidade, que conclusão geral é a mais segura?",
    "opcoes": [
-    "Processo benigno (inflamação, isquemia, edema)",
-    "Adenocarcinoma",
-    "GIST",
-    "Metástase"
+    "O processo tende a ser benigno",
+    "O processo tende a ser maligno",
+    "O processo tende a ser crônico",
+    "O processo tende a ser incurável",
+    "O processo tende a ser funcional"
    ],
    "correta": 0,
-   "explicacao": "Camadas preservadas.",
+   "explicacao": "O **realce estratificado** indica **camadas preservadas** com edema: inflamação, isquemia, edema. **Perda das camadas** com realce homogêneo sugere tumor ou fibrose. A exceção inclui carcinoma cirroso.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_crohn_ileite.jpg",
@@ -135,15 +143,16 @@
    }
   },
   {
-   "enunciado": "Imagem: ileíte terminal em Crohn. Sinal de atividade inflamatória:",
+   "enunciado": "Observe a imagem de ileíte terminal em Crohn. Qual par de achados indica atividade?",
    "opcoes": [
-    "Realce mucoso intenso e sinal do pente",
-    "Realce homogêneo tardio sem edema",
-    "Gordura submucosa isolada",
-    "Calcificação"
+    "Realce mucoso intenso e vasos dilatados",
+    "Gordura na submucosa e luz estreita",
+    "Realce tardio e ausência de edema",
+    "Pseudossaculações e parede fina",
+    "Calcificação e retração do mesentério"
    ],
    "correta": 0,
-   "explicacao": "Consenso de enterografia.",
+   "explicacao": "**Hiper-realce mucoso** e **sinal do pente** refletem hiperemia e **atividade**. Gordura submucosa, realce tardio homogêneo e pseudossaculações apontam para doença **crônica ou fibrótica**.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_crohn_ileite.jpg",
@@ -154,15 +163,16 @@
    }
   },
   {
-   "enunciado": "Fibrose na doença de Crohn caracteriza-se por:",
+   "enunciado": "Observe a imagem de ileíte em Crohn. Se o segmento tivesse parede homogênea, sem sinal alto em T2 e com realce maior na fase tardia, que componente predominaria?",
    "opcoes": [
-    "Espessamento homogêneo, realce tardio, sem edema em T2",
-    "Edema T2 intenso",
-    "Realce mucoso estratificado",
-    "Sinal do pente"
+    "Fibrose",
+    "Edema",
+    "Abscesso",
+    "Hemorragia",
+    "Necrose"
    ],
    "correta": 0,
-   "explicacao": "Fibrose × inflamação.",
+   "explicacao": "**Realce tardio homogêneo sem edema** sugere **fibrose**, com menor chance de resposta a fármaco. Edema dá sinal alto em T2, e abscesso, restrição com parede realçada.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_crohn_ileite.jpg",
@@ -173,15 +183,16 @@
    }
   },
   {
-   "enunciado": "Pseudossaculações na doença de Crohn ocorrem na borda:",
+   "enunciado": "Observe a imagem de ileíte em Crohn. Por que, na fase crônica, a borda oposta ao mesentério forma bolsas?",
    "opcoes": [
-    "Antimesentérica",
-    "Mesentérica",
-    "Ambas igualmente",
-    "Nenhuma"
+    "A borda mesentérica encurta por fibrose",
+    "A borda mesentérica dilata por estase",
+    "A borda livre inflama com mais força",
+    "A borda livre tem divertículos congênitos",
+    "A borda livre recebe mais vasos retos"
    ],
    "correta": 0,
-   "explicacao": "A borda mesentérica é mais acometida e retrai.",
+   "explicacao": "O **Crohn** atinge mais a **borda mesentérica**, que retrai. A borda **antimesentérica**, menos doente, fica redundante e forma **pseudossaculações**.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_crohn_ileite.jpg",
@@ -192,15 +203,16 @@
    }
   },
   {
-   "enunciado": "Consenso SAR/AGA recomenda enterografia na doença de Crohn:",
+   "enunciado": "Observe a imagem do íleo terminal. Paciente com Crohn confirmado na colonoscopia pergunta se ainda precisa de enterografia. O que diz o consenso SAR/AGA (Bruining, 2018)?",
    "opcoes": [
-    "Ao diagnóstico e no monitoramento",
-    "Só em emergências",
-    "Nunca em crianças",
-    "Só após cirurgia"
+    "Sim, ao diagnóstico e no seguimento",
+    "Sim, mas só se houver cirurgia marcada",
+    "Não, pois a colonoscopia já basta",
+    "Não, exceto se surgir obstrução",
+    "Sim, mas somente após cinco anos"
    ],
    "correta": 0,
-   "explicacao": "Bruining 2018.",
+   "explicacao": "A enterografia mostra **doença proximal, transmural e penetrante** que a ileoscopia não vê, e é recomendada **ao diagnóstico e no monitoramento**, com impressões padronizadas.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_crohn_ileite.jpg",
@@ -211,15 +223,16 @@
    }
   },
   {
-   "enunciado": "Imagem (RM): Crohn com edema em T2. Diferencia inflamação de fibrose porque:",
+   "enunciado": "Observe a RM coronal com segmento ileal estreitado. O sinal alto da parede em T2 tem qual implicação para a escolha entre fármaco e cirurgia?",
    "opcoes": [
-    "Edema em T2 indica inflamação ativa",
-    "T2 escuro indica atividade",
-    "T2 não ajuda",
-    "Edema indica fibrose"
+    "Favorece tentar anti-inflamatório",
+    "Favorece cirurgia sem demora",
+    "Favorece dilatação endoscópica imediata",
+    "Favorece antibiótico isolado",
+    "Favorece apenas observar"
    ],
    "correta": 0,
-   "explicacao": "Sinal alto em T2 = edema.",
+   "explicacao": "**Edema em T2** indica **inflamação ativa**, parte potencialmente **reversível** da estenose. Fibrose sem edema tende a dilatação ou cirurgia. Fístula e abscesso devem ser excluídos.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_crohn_t2.jpg",
@@ -230,27 +243,29 @@
    }
   },
   {
-   "enunciado": "Segmento espessado curto e excêntrico, com ombros:",
+   "enunciado": "Segmento jejunal de 3 cm tem espessamento excêntrico, bordas em ombro e alça a montante dilatada. Por que isquemia é improvável?",
    "opcoes": [
-    "Tumor (adenocarcinoma)",
-    "Isquemia",
-    "Edema por hipoalbuminemia",
-    "Hemorragia"
+    "Isquemia é longa e circunferencial",
+    "Isquemia é curta e excêntrica",
+    "Isquemia nunca espessa a parede",
+    "Isquemia sempre causa gás portal",
+    "Isquemia só ocorre no íleo distal"
    ],
    "correta": 0,
-   "explicacao": "Curto e excêntrico = neoplasia.",
+   "explicacao": "Lesão **curta, excêntrica, com ombros** indica **neoplasia**, sobretudo adenocarcinoma. Isquemia, hemorragia e inflamação envolvem segmentos mais **longos** e simétricos.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial"
   },
   {
-   "enunciado": "TC (imagem): obstrução do delgado por bridas. Causa mais comum de obstrução do delgado em adultos:",
+   "enunciado": "Observe a TC com obstrução do delgado por bridas. Quais são, nessa ordem, as três causas mais comuns de obstrução do delgado no adulto em países ocidentais?",
    "opcoes": [
-    "Bridas/aderências",
-    "Hérnias",
-    "Tumores",
-    "Íleo biliar"
+    "Bridas, neoplasias e hérnias",
+    "Hérnias, cálculos e bezoares",
+    "Crohn, bridas e tuberculose",
+    "Neoplasias, volvo e íleo biliar",
+    "Intussuscepção, hérnias e Crohn"
    ],
    "correta": 0,
-   "explicacao": "Aderências pós-operatórias.",
+   "explicacao": "As **aderências** respondem pela maioria, seguidas de **neoplasias e hérnias**, em ordem que varia entre séries. Sem cirurgia prévia, a chance de hérnia, tumor e Crohn aumenta.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_obstrucao_bridas.jpg",
@@ -261,15 +276,16 @@
    }
   },
   {
-   "enunciado": "Sinal de alça fechada na TC:",
+   "enunciado": "Observe a TC de obstrução do delgado. Que configuração exigiria avaliação cirúrgica imediata, mesmo com realce ainda normal?",
    "opcoes": [
-    "Dois pontos de transição com configuração em C/U",
-    "Ponto único",
-    "Dilatação difusa sem transição",
-    "Pneumobilia"
+    "Alça em C com dois pontos de transição",
+    "Alça longa com um ponto de transição",
+    "Alça com fezes antes da transição",
+    "Alça com líquido e gás em níveis",
+    "Alça com pregas visíveis e finas"
    ],
    "correta": 0,
-   "explicacao": "Risco de estrangulamento.",
+   "explicacao": "A **alça fechada** tem **dois pontos de transição próximos**, forma em **C ou U** e vasos convergentes. O risco de **estrangulamento** é alto mesmo antes de o realce cair.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_obstrucao_bridas.jpg",
@@ -280,15 +296,16 @@
    }
   },
   {
-   "enunciado": "Contraindicação ao tratamento não operatório da obstrução aderencial (Bologna):",
+   "enunciado": "Observe a TC de obstrução por bridas. Pela diretriz de Bologna (ten Broek, 2018), qual achado impede o tratamento não operatório?",
    "opcoes": [
-    "Estrangulamento/isquemia",
-    "Dilatação de 3 cm",
-    "Ponto de transição",
-    "Sonda nasogástrica"
+    "Estrangulamento com realce reduzido",
+    "Alça dilatada com 3,5 cm de calibre",
+    "Sinal das fezes antes da transição",
+    "História de duas laparotomias prévias",
+    "Conteúdo gástrico acima de 500 mL"
    ],
    "correta": 0,
-   "explicacao": "ten Broek 2018.",
+   "explicacao": "**Peritonite, estrangulamento e isquemia** contraindicam o conservador. O laudo deve buscar realce reduzido, pneumatose, edema mesentérico, líquido e alça fechada. Dilatação e fezes não contraindicam.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_obstrucao_bridas.jpg",
@@ -299,15 +316,16 @@
    }
   },
   {
-   "enunciado": "Radiografia (imagem): alças de delgado dilatadas com níveis. Íleo adinâmico difere da obstrução por:",
+   "enunciado": "Observe a radiografia com alças dilatadas e níveis. Que achado faria pensar em íleo adinâmico e não em obstrução mecânica?",
    "opcoes": [
-    "Dilatação difusa de delgado e cólon sem transição",
-    "Ponto de transição",
-    "Alças distais colabadas",
-    "Redemoinho"
+    "Gás também no cólon e no reto",
+    "Níveis em alturas diferentes na alça",
+    "Ausência de gás distal à dilatação",
+    "Bolhas em colar de contas",
+    "Alça única em C na pelve"
    ],
    "correta": 0,
-   "explicacao": "Íleo funcional.",
+   "explicacao": "No **íleo adinâmico**, delgado e **cólon** dilatam **sem transição**, com gás até o reto. Níveis em alturas diferentes, colar de contas e falta de gás distal sugerem obstrução mecânica.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_obstrucao_rx.jpg",
@@ -318,39 +336,42 @@
    }
   },
   {
-   "enunciado": "Padrão jejunoileal invertido:",
+   "enunciado": "Íleo com mais pregas que o jejuno em exame de paciente com osteoporose precoce. Qual o elo entre os dois achados?",
    "opcoes": [
-    "Doença celíaca",
-    "Esclerodermia",
-    "Crohn",
-    "Whipple"
+    "Má absorção de cálcio e vitamina D",
+    "Uso crônico de corticoide sistêmico",
+    "Metástases ósseas de linfoma",
+    "Deficiência de sais biliares no íleo",
+    "Depósito de amiloide no osso"
    ],
    "correta": 0,
-   "explicacao": "Jejuno perde pregas, íleo ganha.",
+   "explicacao": "O **padrão jejunoileal invertido** aponta **doença celíaca**, em que a mucosa proximal doente **absorve mal cálcio e vitamina D**, com osteopenia. Pode ser a única manifestação no adulto.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Alças dilatadas com pregas finas muito próximas (hidden bowel):",
+   "enunciado": "Delgado dilatado com pregas finas e aproximadas. Que achado no esôfago do mesmo paciente seria esperado?",
    "opcoes": [
-    "Esclerodermia",
-    "Celíaca",
-    "Linfoma",
-    "Isquemia"
+    "Dilatado com esfíncter aberto",
+    "Dilatado com esfíncter fechado",
+    "Estreito com anéis múltiplos",
+    "Tortuoso com ondas terciárias",
+    "Normal em toda a extensão"
    ],
    "correta": 0,
-   "explicacao": "Atrofia muscular e fibrose.",
+   "explicacao": "O ***hidebound*** é da **esclerodermia**, com esôfago distal **atônico e esfíncter patente**, refluxo e estenose péptica. Dilatado com esfíncter fechado é **acalasia**.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial"
   },
   {
-   "enunciado": "TC (imagem): obstrução por hérnia femoral. Sinal de sofrimento de alça:",
+   "enunciado": "Observe a TC de obstrução por hérnia femoral. Entre os achados possíveis na alça herniada, qual é o mais específico de isquemia?",
    "opcoes": [
-    "Realce parietal reduzido",
-    "Alça colabada distal",
-    "Gás no cólon",
-    "Fezes no delgado"
+    "Realce reduzido da parede",
+    "Líquido dentro da luz",
+    "Diâmetro acima de 3 cm",
+    "Gordura no saco herniário",
+    "Pregas espessas e realçadas"
    ],
    "correta": 0,
-   "explicacao": "Isquemia.",
+   "explicacao": "**Realce parietal reduzido** é o mais **específico**. A hérnia **femoral**, de colo estreito, medial à veia femoral, estrangula com frequência e é mais comum em mulheres idosas.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_hernia_femoral_encarcerada.jpg",
@@ -361,15 +382,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): íleo biliar. Tríade de Rigler:",
+   "enunciado": "Observe a TC de íleo biliar. Se o mesmo paciente tivesse feito papilotomia no passado, qual elemento da tríade perderia valor?",
    "opcoes": [
-    "Pneumobilia, obstrução do delgado e cálculo ectópico",
-    "Gás portal, pneumatose e ascite",
-    "Pneumoperitônio e níveis",
-    "Calcificações pancreáticas"
+    "Pneumobilia",
+    "Cálculo ectópico",
+    "Obstrução do delgado",
+    "Fístula visível",
+    "Dilatação gástrica"
    ],
    "correta": 0,
-   "explicacao": "Clássica.",
+   "explicacao": "A **pneumobilia** é comum após **papilotomia** ou derivação biliar e perde valor diagnóstico. **Cálculo ectópico no ponto de transição** continua sendo o achado decisivo da tríade de Rigler.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_ileo_biliar.jpg",
@@ -380,15 +402,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): tumor neuroendócrino do íleo. Aspecto mesentérico típico:",
+   "enunciado": "Observe a TC de tumor neuroendócrino do íleo. O que gera o aspecto espiculado da massa mesentérica?",
    "opcoes": [
-    "Massa espiculada com calcificação e desmoplasia",
-    "Linfonodos gordurosos",
-    "Pregas finas",
-    "Alça aneurismática"
+    "Fibrose induzida por mediadores",
+    "Necrose do centro da metástase",
+    "Edema por congestão venosa isolada",
+    "Hemorragia em torno do linfonodo",
+    "Gordura inflamada por enzimas"
    ],
    "correta": 0,
-   "explicacao": "Raios de roda.",
+   "explicacao": "Serotonina e fatores de crescimento induzem **desmoplasia**, com **espículas** em raio de roda, retração e, muitas vezes, **calcificação**. A mesenterite retrátil é o principal diferencial.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_net_ileo_mesenterio.jpg",
@@ -399,15 +422,16 @@
    }
   },
   {
-   "enunciado": "Localização mais comum do tumor neuroendócrino do delgado:",
+   "enunciado": "Observe a TC de tumor neuroendócrino. Se só a massa mesentérica fosse vista, em que segmento o primário deveria ser procurado e por que escapa?",
    "opcoes": [
-    "Íleo distal",
-    "Duodeno proximal",
-    "Jejuno proximal",
-    "Ângulo de Treitz"
+    "Íleo distal; é pequeno e submucoso",
+    "Jejuno proximal; é grande e cavitado",
+    "Duodeno; é pediculado e móvel",
+    "Ceco; é plano e sem realce",
+    "Estômago; é difuso e rígido"
    ],
    "correta": 0,
-   "explicacao": "Íleo.",
+   "explicacao": "O primário fica no **íleo distal**, muitas vezes **menor que 2 cm** e **múltiplo**. **Contraste neutro** com fase arterial e **PET com 68Ga** ajudam. A metástase mesentérica costuma ser maior que ele.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_net_ileo_mesenterio.jpg",
@@ -418,27 +442,29 @@
    }
   },
   {
-   "enunciado": "Adenocarcinoma do delgado predomina em:",
+   "enunciado": "Dois tumores do delgado: um anular no jejuno a 20 cm do Treitz, outro nodular a 15 cm da válvula ileocecal. Quais os tipos mais prováveis?",
    "opcoes": [
-    "Duodeno e jejuno proximal",
-    "Íleo terminal",
-    "Apêndice",
-    "Ceco"
+    "Adenocarcinoma e neuroendócrino",
+    "Neuroendócrino e adenocarcinoma",
+    "Linfoma e lipoma",
+    "GIST e adenocarcinoma",
+    "Adenocarcinoma e melanoma"
    ],
    "correta": 0,
-   "explicacao": "Proximal.",
+   "explicacao": "O **adenocarcinoma** predomina **proximal** (duodeno e jejuno) e é **anular**. O **neuroendócrino** predomina no **íleo distal** e é **nodular**. No Crohn, o adenocarcinoma se desloca para o íleo.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial"
   },
   {
-   "enunciado": "TC (imagem): linfoma do delgado. Achado típico:",
+   "enunciado": "Observe a TC de linfoma do delgado, com espessamento longo. Que sintoma está ausente em muitos pacientes apesar da massa volumosa?",
    "opcoes": [
-    "Espessamento com dilatação aneurismática sem obstrução",
-    "Estenose curta com ombros",
-    "Pregas finas",
-    "Massa calcificada"
+    "Obstrução",
+    "Perda de peso",
+    "Anemia",
+    "Dor vaga",
+    "Febre"
    ],
    "correta": 0,
-   "explicacao": "Linfoma não obstrui.",
+   "explicacao": "O **linfoma** infiltra a muscular e o plexo **sem desmoplasia**, e a luz fica normal ou **aneurismática**, por isso **raramente obstrui**. Perfuração e sangramento podem ocorrer, sobretudo no tratamento.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_linfoma_delgado.jpg",
@@ -449,15 +475,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): GIST do jejuno. Aspecto típico:",
+   "enunciado": "Observe a TC e o achado cirúrgico do tumor jejunal. Qual conjunto de imagem corresponde ao tipo de tumor confirmado?",
    "opcoes": [
-    "Massa exofítica hipervascular com necrose",
-    "Estenose anular",
-    "Linfonodomegalia volumosa",
-    "Gordura"
+    "Exofítico, hipervascular e com necrose",
+    "Anular, hipovascular e obstrutivo",
+    "Circunferencial, homogêneo e sem obstrução",
+    "Submucoso, com densidade de gordura",
+    "Pequeno, com massa mesentérica calcificada"
    ],
    "correta": 0,
-   "explicacao": "GIST.",
+   "explicacao": "O **GIST** é **exofítico, hipervascular**, com **necrose** quando grande. Anular obstrutivo é adenocarcinoma, circunferencial homogêneo, linfoma, gordura, lipoma, e massa calcificada no mesentério, neuroendócrino.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_gist_jejuno.jpg",
@@ -468,27 +495,29 @@
    }
   },
   {
-   "enunciado": "Metástases de melanoma no delgado:",
+   "enunciado": "Trânsito mostra três nódulos lisos com úlcera central no jejuno. Além de melanoma, que doença entra no diferencial de lesões em alvo múltiplas?",
    "opcoes": [
-    "Lesões em olho de boi",
-    "Pregas regulares",
-    "Estenose longa",
-    "Calcificação"
+    "Linfoma",
+    "Lipomatose",
+    "Brunner",
+    "Celíaca",
+    "Giardíase"
    ],
    "correta": 0,
-   "explicacao": "Ulceração central.",
+   "explicacao": "**Alvos múltiplos** são lesões **submucosas ulceradas** por disseminação hematogênica: **melanoma, linfoma, Kaposi**, mama e pulmão. A história oncológica e a biópsia definem.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial"
   },
   {
-   "enunciado": "TC (imagem): lipoma do delgado. Achado que define o diagnóstico:",
+   "enunciado": "Observe a TC da região ileocecal com lesão de baixa densidade. Que medida afasta cisto e fecha o diagnóstico?",
    "opcoes": [
-    "Densidade de gordura",
-    "Realce intenso",
-    "Calcificação",
-    "Necrose"
+    "-90 UH",
+    "5 UH",
+    "20 UH",
+    "45 UH",
+    "130 UH"
    ],
    "correta": 0,
-   "explicacao": "UH negativa.",
+   "explicacao": "**Densidade negativa** nessa faixa é de **gordura**, e a lesão é **lipoma**. Entre 0 e 20 UH, pensa-se em líquido (cisto, mucocele), e valores maiores, em partes moles ou calcificação.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/tc_lipoma_valvula_ileocecal.jpg",
@@ -499,15 +528,16 @@
    }
   },
   {
-   "enunciado": "Intussuscepção no adulto:",
+   "enunciado": "Observe a TC com intussuscepção jejunal. Em adulto com sintomas e segmento longo, por que não basta observar?",
    "opcoes": [
-    "Frequentemente tem lesão-guia",
-    "Nunca tem lesão-guia",
-    "É sempre cirúrgica mesmo transitória",
-    "Só em crianças"
+    "Costuma haver lesão guia por trás",
+    "Costuma haver infecção viral por trás",
+    "Costuma haver hérnia interna por trás",
+    "Costuma resolver com enema de ar",
+    "Costuma ser artefato de peristalse"
    ],
    "correta": 0,
-   "explicacao": "Lesão-guia; transitória curta pode ser incidental.",
+   "explicacao": "A intussuscepção **sintomática do adulto** tem com frequência **lesão guia**, benigna ou maligna, e requer cirurgia. A curta, incidental e sem guia é transitória.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/tc_invaginacao_jejuno.jpg",
@@ -538,15 +568,16 @@
    }
   },
   {
-   "enunciado": "Diafragmas finos múltiplos no delgado:",
+   "enunciado": "Paciente com artrite tem estenoses finas, curtas, múltiplas e em série no jejuno e íleo, como membranas. O que diferencia de Crohn?",
    "opcoes": [
-    "Enteropatia por AINE",
-    "Crohn",
-    "Linfoma",
-    "Celíaca"
+    "Parede entre as membranas é normal",
+    "Parede entre as membranas é espessa",
+    "Há fístulas entre alças vizinhas",
+    "Há gordura mesentérica proliferada",
+    "Há linfonodos com centro necrótico"
    ],
    "correta": 0,
-   "explicacao": "Diaphragm disease.",
+   "explicacao": "Na **enteropatia por AINE**, os **diafragmas** têm 2 a 4 mm e a **parede entre eles é normal**, sem alteração mesentérica. No **Crohn**, há espessamento transmural, pente e fístulas.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial"
   },
   {
@@ -570,27 +601,29 @@
    }
   },
   {
-   "enunciado": "Mesenterite esclerosante:",
+   "enunciado": "Massa na raiz do mesentério envolve os vasos, mas uma faixa de gordura normal os contorna, e há fina cápsula periférica. Qual o diagnóstico e a principal alternativa a excluir?",
    "opcoes": [
-    "Halo de gordura preservada ao redor dos vasos e pseudocápsula",
-    "Linfonodos necróticos",
-    "Massa calcificada espiculada sempre",
-    "Pneumatose"
+    "Mesenterite esclerosante; linfoma",
+    "Mesenterite esclerosante; lipoma simples",
+    "Tumor desmoide; cisto mesentérico",
+    "Metástase de carcinoide; hematoma",
+    "Peritonite tuberculosa; duplicação"
    ],
    "correta": 0,
-   "explicacao": "Sinal do halo.",
+   "explicacao": "O **halo de gordura** perivascular e a **pseudocápsula** favorecem **mesenterite esclerosante (paniculite)**. O **linfoma** é o principal diferencial, e o seguimento é indicado se houver linfonodos grandes ou história de câncer.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial"
   },
   {
-   "enunciado": "TC (imagem): trombose da veia mesentérica superior. Achado associado:",
+   "enunciado": "Observe a TC com alças de parede espessada por trombose da veia mesentérica superior. Por que a parede fica mais espessa do que na oclusão arterial?",
    "opcoes": [
-    "Espessamento parietal com edema mesentérico",
-    "Pneumobilia",
-    "Calcificação",
-    "Pregas finas"
+    "O sangue entra e não consegue sair",
+    "O sangue não entra e a parede seca",
+    "O trombo invade a camada mucosa",
+    "O plexo nervoso é destruído",
+    "A gordura ocupa a submucosa"
    ],
    "correta": 0,
-   "explicacao": "Congestão venosa.",
+   "explicacao": "Na **trombose venosa**, há **congestão**: entrada arterial mantida, com **edema** da parede e do mesentério e ascite. Na **oclusão arterial**, a parede tende a ser **fina e sem realce**.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_trombose_vms.jpg",
@@ -601,15 +634,16 @@
    }
   },
   {
-   "enunciado": "Imagem: pneumatose e gás portal em isquemia. Significado:",
+   "enunciado": "Observe a imagem com pneumatose e gás portal em paciente com isquemia. Que achado clínico ou laboratorial reforça que a necrose é transmural?",
    "opcoes": [
-    "Sinal de gravidade (isquemia transmural)",
-    "Achado sempre benigno",
-    "Fase inicial reversível",
-    "Artefato"
+    "Acidose láctica com peritonite",
+    "Eosinofilia com ascite",
+    "Amilase normal com diarreia",
+    "Bilirrubina alta com prurido",
+    "Leucopenia isolada sem dor"
    ],
    "correta": 0,
-   "explicacao": "Isquemia avançada.",
+   "explicacao": "**Pneumatose com gás portal** e **oclusão vascular**, somadas a **acidose láctica e peritonite**, indicam **isquemia transmural**, com alta mortalidade. Sem esse contexto, causas benignas são possíveis.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_isquemia_pneumatose_gas_portal.jpg",
@@ -620,15 +654,16 @@
    }
   },
   {
-   "enunciado": "Ingurgitamento dos vasa recta (sinal do pente) sugere:",
+   "enunciado": "Observe a imagem de ileíte terminal com vasos retos dilatados. Em paciente com lúpus e vários segmentos acometidos, que outra causa produz o mesmo sinal?",
    "opcoes": [
-    "Crohn ativo ou vasculite",
-    "Linfoma",
-    "Celíaca",
-    "Esclerodermia"
+    "Vasculite mesentérica",
+    "Doença celíaca inicial",
+    "Obstrução por bezoar",
+    "Lipomatose da válvula",
+    "Diverticulose do jejuno"
    ],
    "correta": 0,
-   "explicacao": "Hiperemia.",
+   "explicacao": "O **sinal do pente** é **hiperemia** dos vasa recta, no **Crohn ativo** e em **vasculites** como a do lúpus. O padrão multissegmentar, com alvo e ascite, favorece lúpus.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_crohn_ileite.jpg",
@@ -639,15 +674,16 @@
    }
   },
   {
-   "enunciado": "Imagem: múltiplos divertículos do jejuno. Complicação associada:",
+   "enunciado": "Observe a imagem com múltiplos divertículos do jejuno. Que complicação hemorrágica se investiga melhor com TC multifásica nesses pacientes?",
    "opcoes": [
-    "Supercrescimento bacteriano/má absorção",
-    "Linfoma",
-    "Whipple",
-    "Celíaca"
+    "Sangramento de vaso no colo",
+    "Sangramento de varizes do fundo",
+    "Sangramento por mucosa gástrica ectópica",
+    "Sangramento por pólipo pediculado",
+    "Sangramento por fístula aortoentérica"
    ],
    "correta": 0,
-   "explicacao": "Estase.",
+   "explicacao": "Os divertículos jejunais podem sangrar pelo **vaso reto** junto ao colo, além de **supercrescimento, diverticulite e perfuração**. Mucosa gástrica ectópica é do **Meckel**, na borda oposta.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial",
    "img": {
     "src": "img/tc_diverticulos_jejuno.jpg",
@@ -658,27 +694,29 @@
    }
   },
   {
-   "enunciado": "Giardíase:",
+   "enunciado": "Trânsito mostra duodeno e jejuno espásticos, com pregas grossas e excesso de secreção, e íleo normal. Qual parasita e que exame o encontra?",
    "opcoes": [
-    "Espasmo e pregas espessas no jejuno",
-    "Íleo terminal ulcerado",
-    "Massa mesentérica",
-    "Pregas finas"
+    "Giardia; antígeno nas fezes",
+    "Ascaris; sorologia no sangue",
+    "Strongyloides; urocultura",
+    "Taenia; radiografia de coxa",
+    "Anisakis; hemocultura"
    ],
    "correta": 0,
-   "explicacao": "Jejuno.",
+   "explicacao": "A ***Giardia*** adere à mucosa **proximal**, com **espasmo**, pregas espessas e secreção. **Antígeno fecal ou PCR** diagnostica. *Strongyloides* também é proximal, com risco de hiperinfecção.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Tuberculose intestinal acomete preferencialmente:",
+   "enunciado": "Por que o íleo terminal e o ceco concentram as lesões da tuberculose intestinal, e que alteração do ceco é típica?",
    "opcoes": [
-    "Íleo terminal e ceco",
-    "Duodeno",
-    "Jejuno proximal",
-    "Reto"
+    "Tecido linfoide; ceco retraído",
+    "Tecido linfoide; ceco dilatado",
+    "Contato com a bile; ceco retraído",
+    "Contato com o ácido; ceco dilatado",
+    "Drenagem venosa; ceco volvido"
    ],
    "correta": 0,
-   "explicacao": "Tecido linfoide.",
+   "explicacao": "O **tecido linfoide** e a **estase** favorecem a **região ileocecal**. A fibrose deixa o **ceco cônico e retraído**, com válvula aberta. No Crohn, o íleo é mais afetado que o ceco.",
    "ref": "Gore & Levine — Delgado: diagnóstico diferencial"
   }
  ],

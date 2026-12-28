@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Alterações diversas do intestino delgado.\n- Zeng Y, Yang F, Hu X, et al. Radiological predictive factors of transmural intestinal necrosis in acute mesenteric ischemia: systematic review and meta-analysis. Eur Radiol. 2023;33(4):2792-2799. doi:10.1007/s00330-022-09258-5\n- Atre ID, Eurboonyanun K, O'Shea A, et al. Predictors of transmural intestinal necrosis in patients presenting with acute mesenteric ischemia on computed tomography. Abdom Radiol (NY). 2022;47(5):1636-1643. doi:10.1007/s00261-020-02558-8\n",
  "questoes": [
   {
-   "enunciado": "TC (imagem): várias bolsas grandes junto ao jejuno, algumas inflamadas. Diagnóstico:",
+   "enunciado": "Observe a TC com várias bolsas grandes junto às alças de delgado, algumas inflamadas. Que característica as distingue de alças jejunais normais?",
    "opcoes": [
-    "Divertículos jejunais",
-    "Divertículo de Meckel",
-    "Duplicação intestinal",
-    "Pseudoaneurismas"
+    "Falta de pregas no interior",
+    "Presença de gás no interior",
+    "Presença de contraste oral",
+    "Realce fino da parede",
+    "Contato com o mesentério"
    ],
    "correta": 0,
-   "explicacao": "Borda mesentérica.",
+   "explicacao": "**Divertículos jejunais** são bolsas **sem pregas coniventes**, com colo junto à **borda mesentérica**. Gás, contraste e realce fino também existem nas alças. A inflamação da gordura ao redor indica diverticulite.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/tc_diverticulos_jejuno.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Divertículos jejunais localizam-se na borda:",
+   "enunciado": "Observe a TC com divertículos grandes do delgado. Se um deles perfurar, para onde o gás tende a ir primeiro, dada a sua posição?",
    "opcoes": [
-    "Mesentérica",
-    "Antimesentérica",
-    "Indiferente",
-    "Livre (serosa)"
+    "Entre as folhas do mesentério",
+    "Para a face anterior do fígado",
+    "Para o retroperitônio pélvico",
+    "Para a parede abdominal",
+    "Para dentro da bexiga"
    ],
    "correta": 0,
-   "explicacao": "Entrada dos vasos retos.",
+   "explicacao": "Eles nascem na **borda mesentérica**, onde entram os vasos retos. A perfuração costuma ser **contida no mesentério**, com gás e líquido entre suas folhas, o que atrasa o diagnóstico.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/tc_diverticulos_jejuno.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Complicação metabólica clássica dos divertículos jejunais:",
+   "enunciado": "Observe a TC com divertículos grandes do delgado. Paciente com essa anatomia tem anemia megaloblástica e esteatorreia. Qual tratamento clínico tem mais lógica?",
    "opcoes": [
-    "Supercrescimento bacteriano com deficiência de B12",
-    "Hipercalcemia",
-    "Hipoglicemia",
-    "Hipertireoidismo"
+    "Antibiótico em ciclos",
+    "Dieta sem glúten",
+    "Corticoide sistêmico",
+    "Inibidor de bomba",
+    "Enzimas pancreáticas"
    ],
    "correta": 0,
-   "explicacao": "Estase.",
+   "explicacao": "A estase causa **supercrescimento bacteriano**, com consumo de **B12** e desconjugação de sais biliares. **Antibiótico** e reposição de B12 tratam. Cirurgia fica para complicações.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/tc_diverticulos_jejuno.jpg",
@@ -61,15 +64,16 @@
    }
   },
   {
-   "enunciado": "Divertículos jejunais grandes podem causar:",
+   "enunciado": "Observe a TC com divertículos grandes do delgado. Paciente com essa anatomia tem gás livre, sem dor, febre ou líquido. Como explicar e conduzir?",
    "opcoes": [
-    "Pneumoperitônio sem perfuração",
-    "Calcificação mesentérica",
-    "Pneumobilia",
-    "Ascite quilosa"
+    "Gás difunde pela parede fina; observar",
+    "Perfuração de úlcera; operar de imediato",
+    "Isquemia transmural; operar de imediato",
+    "Gás do cólon perfurado; drenar o abdome",
+    "Gás de gastrite enfisematosa; antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Armadilha.",
+   "explicacao": "**Divertículos jejunais** podem gerar **pneumoperitônio sem peritonite**, por microperfuração ou difusão do gás. Sem sinais clínicos ou líquido, observa-se. É armadilha que evita laparotomia.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/tc_diverticulos_jejuno.jpg",
@@ -80,15 +84,16 @@
    }
   },
   {
-   "enunciado": "Divertículos jejunais são do tipo:",
+   "enunciado": "Peça de jejuno mostra bolsas sem camada muscular própria. Que fator explica seu surgimento com a idade?",
    "opcoes": [
-    "Pseudodivertículos adquiridos",
-    "Verdadeiros congênitos",
-    "Por tração",
-    "Intraluminais"
+    "Pressão alta e dismotilidade",
+    "Falha embrionária do ducto vitelino",
+    "Tração por linfonodos calcificados",
+    "Infecção crônica por Whipple",
+    "Isquemia por ateromatose distal"
    ],
    "correta": 0,
-   "explicacao": "Sem muscular.",
+   "explicacao": "São **pseudodivertículos adquiridos**, por **pulsão**, ligados a **dismotilidade** e pressão nos pontos vasculares. Esclerodermia e miopatias aumentam o risco. O Meckel é congênito e verdadeiro.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   },
   {
@@ -172,27 +177,29 @@
    }
   },
   {
-   "enunciado": "Hérnia de Littré contém:",
+   "enunciado": "Na cirurgia de hérnia inguinal encarcerada, o saco contém um divertículo da borda antimesentérica do íleo. Qual o epônimo e qual seria se contivesse o apêndice?",
    "opcoes": [
-    "Divertículo de Meckel",
-    "Apêndice",
-    "Ovário",
-    "Bexiga"
+    "Littré; Amyand",
+    "Amyand; Littré",
+    "Richter; Amyand",
+    "Littré; Spiegel",
+    "Richter; Littré"
    ],
    "correta": 0,
-   "explicacao": "Epônimo.",
+   "explicacao": "**Littré** contém o **divertículo de Meckel**, e **Amyand**, o **apêndice**. **Richter** prende só parte da parede da alça. Spiegel é definida pelo local, na linha semilunar.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   },
   {
-   "enunciado": "TC (imagem): alça jejunal invaginada com gordura mesentérica dentro. Diagnóstico:",
+   "enunciado": "Observe a TC com alça jejunal invaginada, com gordura mesentérica no interior. Qual dado define qual segmento é o intussuscepto?",
    "opcoes": [
-    "Intussuscepção",
-    "Volvo",
-    "Hérnia interna",
-    "Hematoma"
+    "É o interno, com mesentério próprio",
+    "É o externo, com parede mais fina",
+    "É o distal, que recebe a outra alça",
+    "É o que tem maior diâmetro externo",
+    "É o que fica fora do mesentério"
    ],
    "correta": 0,
-   "explicacao": "Sinal do alvo/salsicha.",
+   "explicacao": "O **intussuscepto** é o segmento **interno**, que entra levando **mesentério e vasos**, e o **intussuscipiente** é o externo que recebe. A compressão dos vasos do primeiro causa a isquemia.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/tc_invaginacao_jejuno.jpg",
@@ -203,15 +210,16 @@
    }
   },
   {
-   "enunciado": "Intussuscepção transitória no adulto tipicamente:",
+   "enunciado": "Observe a TC com intussuscepção jejunal. Que conjunto permitiria chamá-la de transitória em um adulto?",
    "opcoes": [
-    "É curta, sem cabeça e sem obstrução",
-    "Exige cirurgia",
-    "Tem lipoma sempre",
-    "É colocólica"
+    "Curta, sem guia e sem obstrução",
+    "Longa, sem guia e com obstrução",
+    "Curta, com guia e sem obstrução",
+    "Longa, com guia e com ascite",
+    "Curta, com edema e sem realce"
    ],
    "correta": 0,
-   "explicacao": "Benigna.",
+   "explicacao": "A **transitória** é **curta** (até cerca de 3,5 cm), **sem lesão guia nem obstrução**, e muda ou some entre as fases. Guia, extensão longa, edema e falta de realce indicam forma patológica.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/tc_invaginacao_jejuno.jpg",
@@ -222,15 +230,16 @@
    }
   },
   {
-   "enunciado": "Cabeça maligna clássica de intussuscepção no delgado do adulto:",
+   "enunciado": "Observe a TC com intussuscepção jejunal. O paciente retirou uma lesão pigmentada da pele há cinco anos. Que lesão guia se deve procurar?",
    "opcoes": [
     "Metástase de melanoma",
-    "Lipoma",
-    "Pólipo hiperplásico",
-    "Divertículo jejunal"
+    "Metástase de próstata",
+    "Adenoma viloso",
+    "Lipoma submucoso",
+    "Hamartoma isolado"
    ],
    "correta": 0,
-   "explicacao": "Metástase.",
+   "explicacao": "O **melanoma** é a **metástase** mais comum no delgado e a guia maligna clássica, às vezes **anos** após o primário. O achado de uma metástase pede busca de outras e reestadiamento.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/tc_invaginacao_jejuno.jpg",
@@ -241,15 +250,16 @@
    }
   },
   {
-   "enunciado": "Sinais de intussuscepção que exige cirurgia:",
+   "enunciado": "Observe a TC com intussuscepção do jejuno. Quais achados apontam para forma patológica, com indicação de cirurgia?",
    "opcoes": [
-    "Massa na extremidade e obstrução a montante",
-    "Comprimento < 3,5 cm",
-    "Ausência de obstrução",
-    "Resolução no controle"
+    "Massa na ponta e dilatação a montante",
+    "Gordura no centro e vasos visíveis",
+    "Diâmetro de 2,5 cm e realce uniforme",
+    "Desaparecimento na fase tardia",
+    "Localização jejunal e extensão de 2 cm"
    ],
    "correta": 0,
-   "explicacao": "Patológica.",
+   "explicacao": "**Massa na extremidade e obstrução a montante** definem a forma **patológica**. Gordura e vasos no centro existem em toda intussuscepção. Sumir na fase tardia indica transitória.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/tc_invaginacao_jejuno.jpg",
@@ -260,15 +270,16 @@
    }
   },
   {
-   "enunciado": "TC em janela de pulmão (imagem): gás na parede de alças em paciente com isquemia. Achado:",
+   "enunciado": "Observe a TC em janela de pulmão com gás na parede das alças em paciente com isquemia. Como distinguir esse gás do que fica preso junto à mucosa?",
    "opcoes": [
-    "Pneumatose intestinal",
-    "Pneumoperitônio",
-    "Gás intraluminal normal",
-    "Enfisema subcutâneo"
+    "Contorna também a parede de declive",
+    "Fica apenas na parede de cima da alça",
+    "Some quando se muda a janela",
+    "Mistura-se com resíduos na luz",
+    "Aparece somente na luz do cólon"
    ],
    "correta": 0,
-   "explicacao": "Parede.",
+   "explicacao": "A **pneumatose** segue a parede inclusive na porção de **declive**, onde o gás livre na luz não ficaria. Gás preso a fezes ou pregas é a **pseudopneumatose**, em geral na parte superior e irregular.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/abd_pneumatose_isquemia.jpg",
@@ -279,15 +290,16 @@
    }
   },
   {
-   "enunciado": "Pneumatose linear associada a gás portal sugere:",
+   "enunciado": "Observe a TC com pneumatose. Se houver também gás em ramos periféricos do fígado, o que isso indica em paciente com dor intensa e lactato alto?",
    "opcoes": [
-    "Isquemia com necrose transmural",
-    "Pneumatose cistoide benigna",
-    "Efeito de corticoide",
-    "DPOC"
+    "Provável necrose transmural da alça",
+    "Provável aerobilia por papilotomia",
+    "Provável enfisema por doença pulmonar",
+    "Provável abscesso hepático com gás",
+    "Provável efeito do uso de corticoide"
    ],
    "correta": 0,
-   "explicacao": "Gravidade.",
+   "explicacao": "**Pneumatose linear com gás portal** em contexto de dor e acidose sugere **isquemia transmural**. O **gás portal** é **periférico**, e a **aerobilia**, central. Causas benignas exigem paciente bem.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/abd_pneumatose_isquemia.jpg",
@@ -298,15 +310,16 @@
    }
   },
   {
-   "enunciado": "Achados com maior especificidade para necrose transmural (Zeng 2023):",
+   "enunciado": "Observe a TC de isquemia com gás na parede. Segundo a metanálise de Zeng et al. (2023), quais achados tiveram maior especificidade para necrose transmural?",
    "opcoes": [
-    "Afinamento da parede e gás portomesentérico",
-    "Dilatação isolada",
-    "Líquido livre mínimo",
-    "Linfonodos"
+    "Parede afinada e gás portomesentérico",
+    "Parede espessada e líquido livre",
+    "Dilatação de alças e líquido livre",
+    "Edema mesentérico e parede em alvo",
+    "Realce mucoso e linfonodos aumentados"
    ],
    "correta": 0,
-   "explicacao": "Metanálise.",
+   "explicacao": "**Afinamento da parede (98%)** e **gás portomesentérico (95%)** foram os mais específicos. Realce reduzido, dilatação, pneumatose e oclusão arterial também foram fatores de risco.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/abd_pneumatose_isquemia.jpg",
@@ -317,15 +330,16 @@
    }
   },
   {
-   "enunciado": "Janela melhor para detectar pneumatose:",
+   "enunciado": "Observe a TC com gás na parede das alças. Por que o exame foi mostrado em janela de pulmão?",
    "opcoes": [
-    "Pulmão",
-    "Partes moles",
-    "Óssea",
-    "Cerebral"
+    "Separa gás de gordura com mais clareza",
+    "Separa edema de sangue com mais clareza",
+    "Realça a parede que recebeu contraste",
+    "Reduz o ruído causado pela gordura",
+    "Destaca calcificações dos vasos"
    ],
    "correta": 0,
-   "explicacao": "Contraste gás/gordura.",
+   "explicacao": "A **janela larga e baixa** diferencia **gás** (cerca de -1.000 UH) de **gordura** (-100 UH), que na janela de partes moles são ambos escuros. Vale para pneumatose, gás portal e pneumoperitônio.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/abd_pneumatose_isquemia.jpg",
@@ -336,39 +350,42 @@
    }
   },
   {
-   "enunciado": "Causa benigna de pneumatose:",
+   "enunciado": "TC de tórax em paciente com doença pulmonar obstrutiva, em uso de corticoide e sem sintomas abdominais, mostra bolhas na parede do cólon. Que combinação sustenta causa benigna?",
    "opcoes": [
-    "Uso de corticoide/DPOC",
-    "Volvo",
-    "Trombose arterial",
-    "Enterocolite necrosante"
+    "Paciente bem e parede com realce normal",
+    "Paciente bem e gás na veia porta",
+    "Dor intensa e parede com realce normal",
+    "Lactato alto e parede afinada",
+    "Febre e líquido livre no abdome"
    ],
    "correta": 0,
-   "explicacao": "Benigna.",
+   "explicacao": "**Corticoide, doença pulmonar** e quimioterapia causam **pneumatose benigna**. O que decide é a **clínica**, somada a **realce normal** e ausência de obstrução vascular, líquido ou gás portal.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   },
   {
-   "enunciado": "Preditores independentes de necrose transmural (Atre 2022):",
+   "enunciado": "Isquemia mesentérica arterial: a equipe hesita entre revascularização endovascular e laparotomia. Segundo Atre et al. (2022), quais achados da TC mais predisseram necrose transmural?",
    "opcoes": [
-    "Pneumatose e estenose vascular > 70%",
-    "Ascite e linfonodos",
-    "Espessamento leve e hiperemia",
-    "Dilatação isolada"
+    "Pneumatose e estenose acima de 70%",
+    "Líquido livre e estenose abaixo de 50%",
+    "Ascite e espessamento da parede",
+    "Linfonodos e edema do mesentério",
+    "Dilatação do estômago e do duodeno"
    ],
    "correta": 0,
-   "explicacao": "Coorte cirúrgica.",
+   "explicacao": "**Pneumatose** e **estenose acima de 70% ou oclusão** foram os preditores independentes. Na **ausência** deles, o tratamento **endovascular** pode ser considerado. Foi uma coorte cirúrgica de 48 pacientes.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   },
   {
-   "enunciado": "TC (imagem) de anticoagulado: jejuno com parede espessada e segmentos hiperdensos. Diagnóstico:",
+   "enunciado": "Observe a TC de paciente anticoagulado com jejuno espesso e trechos hiperdensos. Que exame de laboratório se espera alterado e qual a evolução habitual?",
    "opcoes": [
-    "Hemorragia intramural",
-    "Isquemia arterial",
-    "Linfoma",
-    "Crohn"
+    "INR alto; melhora em dias a semanas",
+    "INR normal; piora até a necrose",
+    "Lactato alto; necessidade de ressecção",
+    "Eosinófilos altos; melhora em horas",
+    "Plaquetas altas; trombose da veia"
    ],
    "correta": 0,
-   "explicacao": "Anticoagulação.",
+   "explicacao": "A **hemorragia intramural** por **anticoagulante** cursa com **INR elevado** e resolve com correção da coagulação. Edema que some em horas a dias, sem hiperdensidade, é angioedema.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/tc_hemorragia_intramural_anticoagulante.jpg",
@@ -379,15 +396,16 @@
    }
   },
   {
-   "enunciado": "Tratamento usual da hemorragia intramural por anticoagulante:",
+   "enunciado": "Observe a TC de hemorragia difusa da parede do jejuno por anticoagulante. O paciente está estável, com suboclusão. Qual a conduta?",
    "opcoes": [
-    "Clínico, com correção da coagulação",
-    "Laparotomia",
-    "Ressecção segmentar",
-    "Embolização"
+    "Corrigir a coagulação e observar",
+    "Ressecar o segmento acometido",
+    "Embolizar a artéria mesentérica",
+    "Dilatar o segmento por endoscopia",
+    "Drenar o hematoma por punção"
    ],
    "correta": 0,
-   "explicacao": "Evita cirurgia.",
+   "explicacao": "O tratamento é **clínico**: reverter a **anticoagulação**, repouso intestinal e controle. Cirurgia cabe em perfuração, isquemia ou sangramento não controlado. Reconhecer o padrão evita ressecção.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/tc_hemorragia_intramural_anticoagulante.jpg",
@@ -398,15 +416,16 @@
    }
   },
   {
-   "enunciado": "No trânsito, o hematoma intramural mostra:",
+   "enunciado": "Observe a TC com hemorragia na parede do jejuno. Se o paciente fizesse trânsito, por que as pregas pareceriam moedas empilhadas?",
    "opcoes": [
-    "Pregas espessas e regulares em pilha de moedas",
-    "Úlceras aftoides",
-    "Pedra de calçamento",
-    "Fístulas"
+    "O sangue engrossa pregas ainda paralelas",
+    "O sangue destrói pregas e forma nódulos",
+    "O sangue afasta pregas e as deixa finas",
+    "O sangue ulcera pregas e as deixa curtas",
+    "O sangue une pregas e forma aderências"
    ],
    "correta": 0,
-   "explicacao": "Clássico.",
+   "explicacao": "O sangue na **submucosa** engrossa as pregas de modo **uniforme e regular**, mantidas paralelas: **pilha de moedas**. Isquemia e vasculite são iguais. Infiltração tumoral as torna irregulares.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/tc_hemorragia_intramural_anticoagulante.jpg",
@@ -417,15 +436,16 @@
    }
   },
   {
-   "enunciado": "Hiperatenuação da parede na TC sem contraste indica:",
+   "enunciado": "Observe a TC com segmentos hiperdensos na parede do jejuno. Por que a fase sem contraste é essencial para afirmar que há sangue?",
    "opcoes": [
-    "Sangue",
-    "Edema",
-    "Gordura",
-    "Gás"
+    "Após o iodo, realce e sangue se confundem",
+    "Após o iodo, o sangue perde toda densidade",
+    "Após o iodo, a gordura fica mais densa",
+    "Antes do iodo, o edema parece hiperdenso",
+    "Antes do iodo, a alça está mais distendida"
    ],
    "correta": 0,
-   "explicacao": "Densidade.",
+   "explicacao": "**Sangue agudo** é **hiperdenso sem contraste**. Só com a fase contrastada, a parede densa pode ser **realce**. Edema é hipodenso nas duas fases.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/tc_hemorragia_intramural_anticoagulante.jpg",
@@ -436,15 +456,16 @@
    }
   },
   {
-   "enunciado": "Segmento mais acometido na hemorragia intramural espontânea:",
+   "enunciado": "Observe a TC de hemorragia intramural espontânea. Em comparação, o hematoma traumático costuma ocorrer em outro segmento. Quais são, na ordem, os locais típicos?",
    "opcoes": [
-    "Jejuno",
-    "Íleo terminal",
-    "Reto",
-    "Esôfago"
+    "Jejuno; duodeno",
+    "Duodeno; jejuno",
+    "Íleo; ceco",
+    "Jejuno; sigmoide",
+    "Ceco; duodeno"
    ],
    "correta": 0,
-   "explicacao": "Frequência.",
+   "explicacao": "A hemorragia **espontânea** por anticoagulante predomina no **jejuno**, em segmento longo. A **traumática** atinge o **duodeno**, fixo contra a coluna, em geral como massa focal.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/tc_hemorragia_intramural_anticoagulante.jpg",
@@ -455,15 +476,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): pneumobilia, fístula colecistoduodenal e cálculo impactado no delgado. Diagnóstico:",
+   "enunciado": "Observe a TC com gás na via biliar, fístula entre a vesícula e o duodeno e cálculo no delgado. Que sequência de eventos produziu o quadro?",
    "opcoes": [
-    "Íleo biliar",
-    "Colangite",
-    "Síndrome de Mirizzi",
-    "Colecistite enfisematosa"
+    "Colecistite, fístula, passagem e impactação",
+    "Coledocolitíase, colangite, abscesso e perfuração",
+    "Pancreatite, pseudocisto, fístula e obstrução",
+    "Úlcera, penetração, aerobilia e estenose",
+    "Papilotomia, aerobilia, estase e novo cálculo"
    ],
    "correta": 0,
-   "explicacao": "Rigler.",
+   "explicacao": "No **íleo biliar**, a **colecistite crônica** erode para o **duodeno**, o cálculo passa e **impacta** no delgado, e o gás sobe à via biliar. É mais comum em idosas.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/abd_rigler.jpg",
@@ -474,15 +496,16 @@
    }
   },
   {
-   "enunciado": "Local mais comum de impactação do cálculo no íleo biliar:",
+   "enunciado": "Observe a TC de íleo biliar. Por que o cálculo costuma parar no íleo terminal, e a partir de que tamanho isso é mais provável?",
    "opcoes": [
-    "Íleo terminal",
-    "Duodeno",
-    "Jejuno proximal",
-    "Cólon sigmoide"
+    "Segmento mais estreito; acima de 2,5 cm",
+    "Segmento mais largo; acima de 2,5 cm",
+    "Segmento mais estreito; acima de 0,5 cm",
+    "Segmento sem peristalse; acima de 1 cm",
+    "Segmento mais fixo; acima de 5 cm"
    ],
    "correta": 0,
-   "explicacao": "Mais estreito.",
+   "explicacao": "O **íleo terminal** tem o **menor calibre** e peristalse mais fraca. Cálculos com mais de **2 a 2,5 cm** tendem a impactar. Procurar um segundo cálculo evita recidiva.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/abd_rigler.jpg",
@@ -493,15 +516,16 @@
    }
   },
   {
-   "enunciado": "Síndrome de Bouveret:",
+   "enunciado": "Observe a TC de íleo biliar. Em outra paciente, o cálculo parou no bulbo duodenal. Que quadro clínico e epônimo correspondem?",
    "opcoes": [
-    "Obstrução da saída gástrica por cálculo biliar",
-    "Íleo biliar no sigmoide",
-    "Cálculo no ducto cístico comprimindo o hepático",
-    "Pneumobilia pós-papilotomia"
+    "Vômitos sem bile; Bouveret",
+    "Vômitos com bile; Bouveret",
+    "Icterícia com febre; Mirizzi",
+    "Vômitos sem bile; Mirizzi",
+    "Constipação com dor; Ogilvie"
    ],
    "correta": 0,
-   "explicacao": "Duodeno.",
+   "explicacao": "A **síndrome de Bouveret** é a **obstrução da saída gástrica** por cálculo no **duodeno**, com vômitos sem bile. **Mirizzi** é compressão do ducto hepático comum por cálculo no cístico.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/abd_rigler.jpg",
@@ -512,15 +536,16 @@
    }
   },
   {
-   "enunciado": "Tríade de Rigler:",
+   "enunciado": "Observe a TC de íleo biliar. Na radiografia, qual elemento da tríade de Rigler é o menos visível e por quê?",
    "opcoes": [
-    "Pneumobilia, obstrução do delgado e cálculo ectópico",
-    "Febre, icterícia, dor",
-    "Pneumoperitônio, ascite, íleo",
-    "Gás portal, pneumatose, ascite"
+    "Cálculo ectópico; muitos são pouco densos",
+    "Pneumobilia; o gás some em minutos",
+    "Obstrução; as alças ficam vazias",
+    "Fístula; o trajeto fica calcificado",
+    "Pneumoperitônio; a dose é baixa"
    ],
    "correta": 0,
-   "explicacao": "Íleo biliar.",
+   "explicacao": "A tríade é **pneumobilia, obstrução do delgado e cálculo ectópico**. Muitos cálculos são **radiotransparentes**, e a radiografia mostra a tríade em minoria dos casos. A TC mostra os três e a fístula.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado",
    "img": {
     "src": "img/abd_rigler.jpg",
@@ -531,135 +556,146 @@
    }
   },
   {
-   "enunciado": "Enterite actínica crônica mostra:",
+   "enunciado": "Mulher irradiada há cinco anos por câncer ginecológico tem suboclusão. A TC mostra alças ileais anguladas, fixas, com estenoses. O que limita a cirurgia nesse caso?",
    "opcoes": [
-    "Estenoses e alças fixas angulosas no campo irradiado",
-    "Úlceras aftoides difusas",
-    "Dilatação com pregas finas",
-    "Pólipos múltiplos"
+    "Tecidos com má cicatrização e fístulas",
+    "Tumor residual que impede a ressecção",
+    "Alças longas que sofrem novo volvo",
+    "Coagulopatia por falta de vitamina K",
+    "Pressão portal alta com varizes pélvicas"
    ],
    "correta": 0,
-   "explicacao": "Radiação.",
+   "explicacao": "A **enterite actínica crônica** dá **alças fixas, anguladas e estenosadas** no campo. A **isquemia** dos tecidos aumenta **deiscência e fístula**, por isso a cirurgia usa alça não irradiada na anastomose.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   },
   {
-   "enunciado": "Esclerodermia no delgado:",
+   "enunciado": "Trânsito mostra jejuno dilatado com pregas finas empacotadas. Que complicação tomográfica benigna pode aparecer nesses pacientes e enganar?",
    "opcoes": [
-    "Dilatação com pregas finas e muito próximas (hidebound)",
-    "Pregas espessas nodulares",
-    "Estenoses múltiplas",
-    "Úlceras longitudinais"
+    "Pneumatose com gás livre",
+    "Aerobilia com cálculo",
+    "Varizes com sangramento",
+    "Abscesso com nível",
+    "Fístula com a bexiga"
    ],
    "correta": 0,
-   "explicacao": "Clássico.",
+   "explicacao": "O padrão ***hidebound*** é da **esclerodermia**, em que **pneumatose cística** e **pneumoperitônio** podem ser **benignos**. A clínica define, e a cirurgia deve ser evitada em paciente estável.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   },
   {
-   "enunciado": "Pseudossaculações na esclerodermia ocorrem na borda:",
+   "enunciado": "Delgado de paciente com esclerodermia tem saculações largas em uma borda. Qual borda é, e que outra doença produz saculações na mesma borda por mecanismo diferente?",
    "opcoes": [
-    "Antimesentérica",
-    "Mesentérica",
-    "Indiferente",
-    "Apenas no duodeno"
+    "Antimesentérica; doença de Crohn",
+    "Mesentérica; doença de Crohn",
+    "Antimesentérica; diverticulose jejunal",
+    "Mesentérica; divertículo de Meckel",
+    "Antimesentérica; doença celíaca"
    ],
    "correta": 0,
-   "explicacao": "Atrofia assimétrica.",
+   "explicacao": "Na **esclerodermia**, a atrofia muscular desigual cria saculações **antimesentéricas**. No **Crohn**, elas vêm da retração da borda mesentérica. Diverticulose jejunal fica na borda **mesentérica**.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   },
   {
-   "enunciado": "Angioedema intestinal por IECA:",
+   "enunciado": "Paciente em uso de enalapril há dois anos tem dor e vômitos, com jejuno em alvo e ascite. Por que o tempo de uso não exclui a hipótese do fármaco?",
    "opcoes": [
-    "Edema segmentar transitório com ascite, resolve em 24–72 h",
-    "Estenose fibrosa",
-    "Pneumatose",
-    "Massa com gordura"
+    "O quadro pode surgir anos após o início",
+    "O quadro só surge com dose dobrada",
+    "O quadro só surge no primeiro dia",
+    "O quadro depende de alergia prévia",
+    "O quadro depende de função renal"
    ],
    "correta": 0,
-   "explicacao": "Fármaco.",
+   "explicacao": "O **angioedema por inibidor da ECA** pode ocorrer de dias a **anos** após o início. A resolução em **24 a 72 horas** após suspender confirma. Bloqueadores do receptor de angiotensina raramente o causam.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   },
   {
-   "enunciado": "Endometriose intestinal mais comum:",
+   "enunciado": "Mulher de 34 anos com dor ao evacuar no período menstrual. Em qual segmento intestinal a endometriose é mais comum e qual camada costuma infiltrar?",
    "opcoes": [
-    "Retossigmoide",
-    "Jejuno",
-    "Duodeno",
-    "Esôfago"
+    "Retossigmoide; muscular própria",
+    "Retossigmoide; mucosa isolada",
+    "Íleo terminal; muscular própria",
+    "Apêndice; mucosa isolada",
+    "Ceco; submucosa isolada"
    ],
    "correta": 0,
-   "explicacao": "Pelve.",
+   "explicacao": "O **retossigmoide** é o segmento mais afetado, com nódulo na **serosa e muscular própria**, em cogumelo, e **mucosa preservada**. Por isso a colonoscopia pode ser normal. RM e ultrassom com preparo mostram.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   },
   {
-   "enunciado": "Diverticulite jejunal na TC:",
+   "enunciado": "Idoso com dor no flanco esquerdo tem bolsa jejunal de parede espessa e gordura mesentérica densa. Qual a hipótese e como a localização difere da diverticulite do sigmoide?",
    "opcoes": [
-    "Espessamento do divertículo e densificação da gordura mesentérica",
-    "Pneumobilia",
-    "Gás portal",
-    "Fístula colecistoentérica"
+    "Diverticulite jejunal; borda mesentérica",
+    "Diverticulite jejunal; borda antimesentérica",
+    "Apendagite do cólon; borda mesentérica",
+    "Infarto do omento; borda antimesentérica",
+    "Jejunite de Crohn; borda antimesentérica"
    ],
    "correta": 0,
-   "explicacao": "Inflamação.",
+   "explicacao": "Na **diverticulite jejunal**, o processo se centra no **divertículo mesentérico**, com gordura densa e, às vezes, gás no mesentério. Conduta conservadora ou cirurgia, conforme a perfuração.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   },
   {
-   "enunciado": "Meckel deve ser diferenciado de:",
+   "enunciado": "Estrutura tubular em fundo cego ligada ao íleo está inflamada. Que verificação separa Meckel de apendicite?",
    "opcoes": [
-    "Apêndice e cisto de duplicação ileal",
-    "Divertículo duodenal",
-    "Esôfago",
-    "Ureter"
+    "Identificar o apêndice normal no ceco",
+    "Medir o diâmetro da estrutura inflamada",
+    "Avaliar a densidade da gordura vizinha",
+    "Verificar a presença de gás no interior",
+    "Verificar o realce da parede inflamada"
    ],
    "correta": 0,
-   "explicacao": "Mimetizadores.",
+   "explicacao": "Diâmetro, gordura, gás e realce são iguais. **Ver o apêndice normal** partindo do **ceco** e a base da estrutura no **íleo** aponta **Meckel**. **Cisto de duplicação** fica na borda mesentérica e raramente comunica.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   },
   {
-   "enunciado": "Volvo associado a Meckel ocorre em torno de:",
+   "enunciado": "Criança sem cirurgia prévia tem volvo do delgado em torno de cordão que vai do íleo à cicatriz umbilical. Qual a origem do cordão?",
    "opcoes": [
-    "Banda fibrosa até o umbigo",
-    "Artéria mesentérica inferior",
-    "Ligamento de Treitz",
+    "Resto do ducto vitelino",
+    "Resto do úraco",
+    "Resto da veia umbilical",
+    "Banda de Ladd",
     "Ligamento falciforme"
    ],
    "correta": 0,
-   "explicacao": "Resto vitelino.",
+   "explicacao": "O **resto do ducto onfalomesentérico (vitelino)** pode ser **banda fibrosa** do Meckel ao **umbigo**, eixo de **volvo** e hérnia interna. O úraco vai à bexiga, e a banda de Ladd cruza o duodeno.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   },
   {
-   "enunciado": "Intussuscepção no cólon do adulto tem maior probabilidade de:",
+   "enunciado": "TC de adulto mostra intussuscepção colocólica. Em relação à do delgado, o que muda na probabilidade de câncer e na conduta?",
    "opcoes": [
-    "Malignidade",
-    "Ser transitória",
-    "Ser idiopática",
-    "Resolver espontaneamente"
+    "Maior; ressecção oncológica",
+    "Menor; redução por enema",
+    "Igual; observação clínica",
+    "Menor; tratamento endoscópico",
+    "Maior; antibiótico e controle"
    ],
    "correta": 0,
-   "explicacao": "Cólon.",
+   "explicacao": "No **cólon do adulto**, a lesão guia é com frequência **maligna** (adenocarcinoma), e a regra é **ressecar sem reduzir**, pelo risco de disseminação. No delgado, lesões benignas são mais comuns.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   },
   {
-   "enunciado": "Pneumatose bolhosa em paciente assintomático com DPOC e sem sinais de isquemia: conduta mais adequada?",
+   "enunciado": "Paciente estável com doença pulmonar crônica tem gás em cachos na parede do cólon e pequeno pneumoperitônio, sem dor, com lactato normal. Qual a conduta?",
    "opcoes": [
-    "Conduta clínica e correlação; provável benigna",
-    "Laparotomia imediata",
-    "Embolização",
-    "Colectomia"
+    "Observar e correlacionar com a clínica",
+    "Operar pela presença de gás livre",
+    "Drenar o gás com cateter pélvico",
+    "Fazer colonoscopia com biópsia ampla",
+    "Embolizar a mesentérica inferior"
    ],
    "correta": 0,
-   "explicacao": "Contexto.",
+   "explicacao": "**Pneumatose cística** em cachos é, em geral, **benigna**, e cistos rompidos geram **pneumoperitônio** sem peritonite. A conduta segue a **clínica**, não só a imagem. Isquemia tende a ser linear, com alterações da parede.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   },
   {
-   "enunciado": "Hematoma duodenal traumático em criança sem história compatível:",
+   "enunciado": "Lactente de 14 meses tem hematoma duodenal, e os cuidadores relatam queda do sofá. Que combinação de exames completa a avaliação?",
    "opcoes": [
-    "Suspeitar de maus-tratos",
-    "Pâncreas anular",
-    "Doença celíaca",
-    "Úlcera"
+    "Inventário ósseo e imagem do crânio",
+    "Trânsito e pHmetria do esôfago",
+    "Colangio-RM e dosagem de lipase",
+    "Cintilografia renal e urografia",
+    "Teste do suor e TC de tórax"
    ],
    "correta": 0,
-   "explicacao": "Trauma fechado.",
+   "explicacao": "A lesão é **incompatível** com queda de baixa altura e exige suspeita de **maus-tratos**. **Inventário ósseo** e **neuroimagem** buscam outras lesões, com notificação à proteção da criança.",
    "ref": "Gore & Levine — Alterações diversas do intestino delgado"
   }
  ],
