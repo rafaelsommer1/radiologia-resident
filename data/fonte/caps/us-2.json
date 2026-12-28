@@ -31,159 +31,172 @@
  ],
  "questoes": [
   {
-   "enunciado": "O princípio ALARA em ultrassonografia significa:",
+   "enunciado": "Exame obstétrico de rotina. Qual conduta traduz o princípio ALARA?",
    "opcoes": [
-    "Obter a informação diagnóstica com a menor exposição acústica razoavelmente possível",
-    "Usar sempre a potência máxima para garantir qualidade",
-    "Evitar o ultrassom na gestação",
-    "Limitar o exame a 5 minutos em qualquer situação"
+    "Obter as imagens necessárias com menos energia e tempo",
+    "Obter o maior número de imagens com energia baixa",
+    "Evitar todo exame antes de 20 semanas",
+    "Usar energia máxima para encurtar o exame",
+    "Trocar o modo B pelo Doppler quando possível"
    ],
    "correta": 0,
-   "explicacao": "ALARA (as low as reasonably achievable): minimizar potência e tempo de exposição sem comprometer o diagnóstico.",
+   "explicacao": "**ALARA** é a **menor exposição** que ainda responde à **pergunta clínica**: potência, modo e **tempo**. Não significa negar exame indicado nem aceitar imagem não diagnóstica.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Os dois mecanismos principais de efeitos biológicos do ultrassom diagnóstico são:",
+   "enunciado": "Quais efeitos do ultrassom diagnóstico são acompanhados, cada um, por TI e por MI?",
    "opcoes": [
-    "Térmico e mecânico (cavitação)",
-    "Ionização e excitação",
-    "Químico e elétrico",
-    "Magnético e térmico"
+    "Aquecimento e cavitação",
+    "Ionização e aquecimento",
+    "Cavitação e ionização",
+    "Radiação e refração",
+    "Atenuação e reflexão"
    ],
    "correta": 0,
-   "explicacao": "O ultrassom não ioniza; seus efeitos possíveis decorrem do aquecimento por absorção e de efeitos mecânicos, sobretudo a cavitação.",
+   "explicacao": "O som **não ioniza**. O **índice térmico (TI)** estima o **aquecimento** por absorção; o **mecânico (MI)**, a chance de **cavitação** e outros efeitos de pressão.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "O índice térmico (TI) exibido na tela representa:",
+   "enunciado": "A tela mostra TI de 2,0. O que esse número quer dizer?",
    "opcoes": [
-    "A razão entre a potência emitida e a necessária para elevar a temperatura em 1 °C num modelo de tecido",
-    "A temperatura real medida no tecido",
-    "A pressão de rarefação dividida pela raiz da frequência",
-    "A intensidade de pico espacial e média temporal"
+    "A potência é o dobro da que aqueceria 1 °C",
+    "A temperatura subiu 2 °C com certeza",
+    "A pressão é o dobro da permitida",
+    "O exame pode durar no máximo 2 minutos",
+    "A intensidade é de 2 W/cm² no foco"
    ],
    "correta": 0,
-   "explicacao": "O TI é uma estimativa baseada em modelos; TI = 1 indica possível elevação de cerca de 1 °C em condições pessimistas.",
+   "explicacao": "O **TI** é **razão** entre a potência emitida e a que elevaria **1 °C** em um **modelo**. É uma **estimativa**, não medida no paciente, e não inclui o **tempo**.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "No exame obstétrico de segundo trimestre, com osso fetal ossificado na zona focal, o índice térmico mais adequado a monitorar é:",
+   "enunciado": "US morfológico de 22 semanas, avaliando a coluna. Qual índice térmico deve estar na tela?",
    "opcoes": [
     "TIB",
     "TIS",
     "TIC",
-    "MI"
+    "MI",
+    "ISPPA"
    ],
    "correta": 0,
-   "explicacao": "O TIB (bone) modela o osso na zona focal, onde a absorção é máxima; é o índice indicado a partir do 2º trimestre.",
+   "explicacao": "O **TIB** supõe **osso no foco**, situação a partir do **2º trimestre**, quando a ossificação aumenta a absorção. O **TIS** subestimaria o risco. O **TIC** é para osso junto ao transdutor.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "O índice TIS é o mais apropriado para:",
+   "enunciado": "Embrião de 7 semanas por via transvaginal. Qual índice térmico melhor representa o tecido no feixe?",
    "opcoes": [
-    "Exames de primeiro trimestre, antes da ossificação significativa",
-    "Exame transcraniano do adulto",
-    "Exames com osso no foco no terceiro trimestre",
-    "Avaliar cavitação"
+    "TIS",
+    "TIB",
+    "TIC",
+    "MI",
+    "Todos por igual"
    ],
    "correta": 0,
-   "explicacao": "O TIS modela tecido mole homogêneo; no início da gestação não há osso significativo no feixe.",
+   "explicacao": "O **TIS** supõe **tecido mole homogêneo**, adequado antes da **ossificação**. Após cerca de 10 semanas, passa-se ao **TIB**.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "O TIC (índice térmico craniano) modela a situação de:",
+   "enunciado": "Doppler transcraniano em adulto pela janela temporal. Por que o índice adequado é o TIC?",
    "opcoes": [
-    "Osso próximo à superfície, junto ao transdutor, como no transcraniano do adulto",
-    "Osso na zona focal profunda",
-    "Tecido mole homogêneo",
-    "Líquido amniótico"
+    "O osso fica logo sob o transdutor",
+    "O osso fica no foco, longe da face",
+    "O feixe só atravessa tecido mole",
+    "O crânio não absorve energia",
+    "A pressão é maior dentro do crânio"
    ],
    "correta": 0,
-   "explicacao": "O TIC considera o osso logo abaixo do transdutor, que absorve energia na superfície (por exemplo, janela temporal).",
+   "explicacao": "O **TIC** modela **osso na superfície**, que absorve muito e aquece junto à face do transdutor. No feto, o osso está **no foco**, e se usa o **TIB**.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "O índice mecânico (MI) é calculado como:",
+   "enunciado": "Pressão de rarefação de 2 MPa com frequência de 4 MHz. Qual o índice mecânico?",
    "opcoes": [
-    "Pressão de rarefação de pico (derated) dividida pela raiz quadrada da frequência",
-    "Potência emitida dividida pela potência para elevar 1 °C",
-    "Intensidade média dividida pela área do feixe",
-    "Frequência multiplicada pela profundidade"
+    "1,0",
+    "0,5",
+    "2,0",
+    "4,0",
+    "8,0"
    ],
    "correta": 0,
-   "explicacao": "MI = p−/√f; por isso aumenta em frequências baixas e em pressões altas.",
+   "explicacao": "**MI = pressão de rarefação / √frequência** = 2/√4 = **1,0**. A pressão **negativa** é a que faz bolhas crescerem. O limite geral diagnóstico é 1,9.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Considerando a fórmula do índice mecânico, mantendo a mesma pressão de rarefação, o MI será maior com:",
+   "enunciado": "Com a mesma pressão de rarefação, qual transdutor dá o maior índice mecânico?",
    "opcoes": [
-    "Frequência mais baixa",
-    "Frequência mais alta",
-    "Maior profundidade de foco",
-    "Menor ganho"
+    "2 MHz",
+    "5 MHz",
+    "7 MHz",
+    "12 MHz",
+    "18 MHz"
    ],
    "correta": 0,
-   "explicacao": "Como a frequência está no denominador (sob raiz), frequências menores aumentam o MI.",
+   "explicacao": "A frequência está no **denominador** (sob raiz). **Frequência baixa** dá mais tempo para a bolha **crescer** em cada ciclo. Na prática, a pressão também muda entre transdutores.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "A cavitação inercial (transitória) caracteriza-se por:",
+   "enunciado": "Bolha oscila sem romper em um caso e colapsa em outro. Qual a consequência própria do segundo?",
    "opcoes": [
-    "Crescimento e colapso violento de bolhas, com altas temperatura e pressão locais e radicais livres",
-    "Oscilação estável de bolhas sem colapso",
-    "Aquecimento uniforme do tecido",
-    "Deslocamento de líquido sem bolhas"
+    "Calor extremo local e radicais livres",
+    "Microcorrentes suaves ao redor dela",
+    "Aumento lento e uniforme da temperatura",
+    "Reforço do sinal harmônico contínuo",
+    "Deslocamento do tecido sem dano"
    ],
    "correta": 0,
-   "explicacao": "Na cavitação inercial, as bolhas colapsam e podem lesar células; na estável, oscilam e geram microcorrentes.",
+   "explicacao": "A **cavitação inercial** é o **colapso violento**, com **alta temperatura, pressão e radicais livres**. A **estável** é a oscilação, com **microcorrentes**.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Em estudos experimentais em animais, o ultrassom diagnóstico produziu hemorragia capilar em qual órgão, motivo de cautela no US pulmonar neonatal?",
+   "enunciado": "Por que se pede cautela com o índice mecânico no US pulmonar do recém-nascido?",
    "opcoes": [
-    "Pulmão",
-    "Fígado",
-    "Rim",
-    "Baço"
+    "Houve hemorragia capilar em animais",
+    "Houve pneumotórax em estudos humanos",
+    "O pulmão aquece mais que o osso",
+    "O surfactante é destruído pelo calor",
+    "O gás do pulmão absorve o contraste"
    ],
    "correta": 0,
-   "explicacao": "Tecidos com gás (pulmão e intestino) são suscetíveis a efeitos mecânicos; hemorragia pulmonar foi demonstrada em animais, sem relevância clínica comprovada em humanos.",
+   "explicacao": "Tecidos com **gás** sofrem mais efeito mecânico: em **animais**, houve **hemorragia capilar pulmonar**. A relevância em **humanos** não foi demonstrada (Miller, 2020). Usa-se MI baixo e tempo curto.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "A presença de microbolhas de contraste aumenta o potencial de efeitos mecânicos porque:",
+   "enunciado": "Por que o risco mecânico teórico aumenta durante US com microbolhas?",
    "opcoes": [
-    "Fornecem núcleos de gás para cavitação",
-    "Aumentam a absorção térmica do sangue",
-    "Reduzem a pressão de rarefação",
-    "Diminuem a frequência do transdutor"
+    "Há núcleos de gás para cavitação",
+    "Há aumento da viscosidade do sangue",
+    "Há mais absorção de calor no osso",
+    "Há ionização do gás no capilar",
+    "Há redução da perfusão dos tecidos"
    ],
    "correta": 0,
-   "explicacao": "Sem contraste há poucos núcleos gasosos no organismo; as microbolhas oscilam e podem colapsar sob pressão de rarefação suficiente.",
+   "explicacao": "Sem contraste, há poucos **núcleos gasosos** no corpo. As **microbolhas** podem oscilar e **colapsar** com MI alto. Por isso se usa **MI baixo**, que também preserva o contraste.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Entre os modos abaixo, o que costuma apresentar a maior intensidade média temporal (e maior potencial de aquecimento) é:",
+   "enunciado": "Ordene do menor para o maior potencial de aquecimento.",
    "opcoes": [
-    "Doppler pulsado (espectral)",
-    "Modo B",
-    "Modo M",
-    "Imagem harmônica em modo B"
+    "Modo B, Doppler colorido, Doppler pulsado",
+    "Doppler pulsado, Doppler colorido, modo B",
+    "Doppler colorido, modo B, Doppler pulsado",
+    "Modo B, Doppler pulsado, Doppler colorido",
+    "Doppler pulsado, modo B, Doppler colorido"
    ],
    "correta": 0,
-   "explicacao": "O Doppler espectral concentra pulsos longos e repetidos numa única linha, com alto fator de trabalho.",
+   "explicacao": "O **Doppler pulsado** repete **pulsos longos** na **mesma linha**, com maior intensidade média. O **colorido** varre uma caixa, e o **modo B** espalha pulsos curtos por todo o campo.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Na imagem de exame do primeiro trimestre, a frequência cardíaca embrionária foi registrada com modo M. Por que esse método é preferido nessa fase?",
+   "enunciado": "Observe o registro da frequência cardíaca no primeiro trimestre com modo M. Que diferença de emissão o torna mais seguro que o Doppler pulsado?",
    "opcoes": [
-    "Expõe menos o embrião que o Doppler pulsado",
-    "Tem melhor resolução de contraste",
-    "Mede velocidades com precisão",
-    "Dispensa o modo B"
+    "Pulsos curtos com baixa intensidade média",
+    "Pulsos longos com alta intensidade média",
+    "Feixe contínuo com frequência baixa",
+    "Feixe sem pressão de rarefação",
+    "Feixe que não atinge o embrião"
    ],
    "correta": 0,
-   "explicacao": "No 1º trimestre, recomenda-se registrar o batimento com modo M, reservando o Doppler para indicações clínicas, com TI baixo.",
+   "explicacao": "O **modo M** usa **uma linha** com **pulsos curtos** do modo B. É o método recomendado no **1º trimestre** (Salvesen, 2021). O Doppler pulsado só entra com indicação clínica.",
    "ref": "Rumack — Efeitos biológicos e segurança",
    "img": {
     "src": "img/us_modo_m_fc_1tri.jpg",
@@ -194,15 +207,16 @@
    }
   },
   {
-   "enunciado": "Na imagem, Doppler colorido sobre embrião de 7 semanas e 3 dias. Segundo a ISUOG, o Doppler no primeiro trimestre:",
+   "enunciado": "Observe o Doppler colorido sobre embrião de 7 semanas. Que condição torna o Doppler aceitável antes de 14 semanas, segundo a ISUOG (2021)?",
    "opcoes": [
-    "Pode ser usado com indicação clínica, mantendo TI ≤ 1,0 e exposição curta",
-    "Deve ser usado de rotina em todos os exames",
-    "É proibido em qualquer circunstância",
-    "Deve usar TI acima de 2,0 para melhor sinal"
+    "Indicação clínica, TI até 1,0 e tempo curto",
+    "Pedido da família, TI até 3,0 e tempo livre",
+    "Uso de rotina, TI até 2,0 e tempo curto",
+    "Uso de rotina, MI até 1,9 e tempo livre",
+    "Indicação clínica, sem limite de TI"
    ],
    "correta": 0,
-   "explicacao": "A declaração da ISUOG (2021) desaconselha o Doppler pulsado de rotina, mas permite seu uso com indicação, TI baixo e tempo mínimo.",
+   "explicacao": "O Doppler no 1º trimestre **não é de rotina**. Com indicação, como **ducto venoso** entre 11 e 13+6 semanas, usa-se **TI de até 1,0** e a **menor duração** possível.",
    "ref": "Rumack — Efeitos biológicos e segurança",
    "img": {
     "src": "img/us_doppler_embriao_7s.jpg",
@@ -213,147 +227,159 @@
    }
   },
   {
-   "enunciado": "Segundo a diretriz da SOGC sobre segurança do US obstétrico, são situações de maior preocupação com energia, EXCETO:",
+   "enunciado": "Qual destas situações a SOGC considera de menor preocupação com a energia?",
    "opcoes": [
-    "Modo B de rotina no terceiro trimestre com TI baixo",
-    "Doppler pulsado, colorido ou de amplitude",
-    "Trajeto transvesical longo (> 5 cm) no primeiro trimestre",
-    "Paciente febril"
+    "Modo B no 3º trimestre com TI baixo",
+    "Doppler pulsado em embrião de 8 semanas",
+    "Trajeto pela bexiga de 6 cm no 1º trimestre",
+    "Osso fetal no foco no 2º trimestre",
+    "Exame em gestante com febre"
    ],
    "correta": 0,
-   "explicacao": "A SOGC destaca Doppler, trajeto transvesical longo no 1º trimestre, osso na zona focal no 2º/3º trimestres, tecido pouco perfundido (embrião) e febre (Van den Hof, 2018).",
+   "explicacao": "Preocupam **Doppler, trajeto líquido longo** (atenua pouco), **osso no foco, tecido pouco perfundido e febre** (Van den Hof, 2018). O **modo B** tem baixa intensidade média.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "A febre materna exige cautela adicional durante o exame obstétrico porque:",
+   "enunciado": "Gestante de 9 semanas com 39 °C precisa de US. Por que reduzir ainda mais o tempo e o TI?",
    "opcoes": [
-    "O aquecimento acústico soma-se à hipertermia, que é teratógena",
-    "Aumenta a cavitação",
-    "Reduz o índice mecânico",
-    "Aumenta a velocidade do som"
+    "O calor do exame soma-se ao da febre",
+    "A febre aumenta a pressão do feixe",
+    "A febre reduz a absorção pelo osso",
+    "A febre impede a formação da imagem",
+    "O exame eleva a febre da mãe"
    ],
    "correta": 0,
-   "explicacao": "A hipertermia é teratógena conhecida; o aquecimento pelo US se soma à elevação de temperatura basal.",
+   "explicacao": "A **hipertermia** é **teratógena**, e o aquecimento se **soma** à temperatura já elevada (Van den Hof, 2018). O exame indicado não é negado: usa-se modo B, TI baixo e pouco tempo.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "O tecido fetal mais suscetível ao aquecimento no segundo e terceiro trimestres, por absorver intensamente o ultrassom, é:",
+   "enunciado": "No terceiro trimestre, por que o encéfalo junto à calota pode aquecer mais que o fígado fetal?",
    "opcoes": [
-    "Osso ossificado",
-    "Líquido amniótico",
-    "Pulmão fetal sem ar",
-    "Fígado"
+    "O osso vizinho absorve muita energia",
+    "O encéfalo contém gás dissolvido",
+    "O fígado reflete todo o feixe",
+    "O encéfalo não recebe sangue",
+    "O líquor concentra a pressão negativa"
    ],
    "correta": 0,
-   "explicacao": "O osso absorve muito mais energia; tecidos adjacentes (como o encéfalo fetal junto à calota) podem aquecer.",
+   "explicacao": "O **osso ossificado** **absorve** muito mais som e **conduz calor** ao tecido vizinho. É a razão do **TIB**. O encéfalo é bem perfundido, o que ajuda a dissipar.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "O principal fator fisiológico que reduz o aquecimento dos tecidos durante o exame é:",
+   "enunciado": "Dois tecidos recebem a mesma energia. Qual tende a aquecer mais, e por quê?",
    "opcoes": [
-    "A perfusão sanguínea",
-    "A ossificação",
-    "O gás intestinal",
-    "A espessura da pele"
+    "Cristalino; não tem perfusão",
+    "Fígado; tem muita perfusão",
+    "Rim; tem muita perfusão",
+    "Miocárdio; tem movimento",
+    "Placenta; tem lagos de sangue"
    ],
    "correta": 0,
-   "explicacao": "O fluxo sanguíneo dissipa calor; tecidos pouco perfundidos, como o embrião inicial e o cristalino, aquecem mais.",
+   "explicacao": "A **perfusão** retira calor. **Cristalino e embrião inicial** têm pouca ou nenhuma, e por isso exigem limites mais **baixos** e tempo curto.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "O limite regulatório (FDA) de índice mecânico para aplicações diagnósticas gerais é de:",
+   "enunciado": "Residente usa o preset abdominal, com MI de 1,5, para examinar o olho. Qual o erro?",
    "opcoes": [
-    "1,9",
-    "0,23",
-    "0,7",
-    "4,0"
+    "O limite ocular é de 0,23",
+    "O limite ocular é de 1,9",
+    "O limite ocular é de 1,0",
+    "O limite ocular é de 3,0",
+    "O olho não tem limite de MI"
    ],
    "correta": 0,
-   "explicacao": "Para aplicações gerais o MI máximo é 1,9; para uso oftálmico, 0,23.",
+   "explicacao": "O limite do **FDA** é de **1,9** no uso geral e de **0,23** no **olho**. O **preset oftálmico** ajusta a saída. O índice térmico ocular também é limitado, até 1,0.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Em exames oftálmicos, os limites de saída são muito mais restritivos porque:",
+   "enunciado": "Por que o cristalino é o ponto mais vulnerável do olho ao ultrassom?",
    "opcoes": [
-    "O olho tem pouca perfusão e o cristalino é sensível ao calor",
-    "O olho contém gás",
-    "A frequência usada é baixa",
-    "O olho reflete todo o som"
+    "Não tem vasos para dissipar calor",
+    "Tem gás dissolvido em seu interior",
+    "Tem osso logo atrás dele",
+    "Reflete todo o som para a córnea",
+    "Tem velocidade do som muito baixa"
    ],
    "correta": 0,
-   "explicacao": "Por isso os presets oftálmicos limitam TI (≤ 1,0) e MI (≤ 0,23).",
+   "explicacao": "O **cristalino** é **avascular** e sensível ao **calor**, com risco teórico de **catarata**. Limites oculares: **TI até 1,0** e **MI até 0,23**.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Para clarear uma imagem escura respeitando o princípio ALARA, a primeira medida é:",
+   "enunciado": "Fígado aparece escuro só na parte profunda. Que ajuste corrige sem expor mais o paciente?",
    "opcoes": [
-    "Aumentar o ganho de recepção/TGC",
-    "Aumentar a potência de saída",
-    "Mudar para Doppler pulsado",
-    "Aumentar o tempo de permanência"
+    "Subir o TGC da parte profunda",
+    "Subir a potência de saída",
+    "Subir a frequência do transdutor",
+    "Baixar o ganho geral",
+    "Aumentar o tempo de exame"
    ],
    "correta": 0,
-   "explicacao": "O ganho amplifica os ecos recebidos sem aumentar a exposição do paciente.",
+   "explicacao": "O **TGC** amplifica ecos por **profundidade**, sem mudar a **energia emitida**. Subir a frequência reduziria a penetração. A **potência** é o último recurso.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "São medidas que reduzem a exposição fetal, EXCETO:",
+   "enunciado": "Durante o exame fetal, o médico para e explica os achados à família. O que fazer com o transdutor?",
    "opcoes": [
-    "Manter o transdutor parado sobre o feto com a imagem descongelada enquanto se conversa",
-    "Usar o preset obstétrico",
-    "Reduzir o tempo de Doppler espectral",
-    "Congelar a imagem quando não estiver examinando"
+    "Congelar a imagem ou afastá-lo",
+    "Mantê-lo parado com imagem ao vivo",
+    "Trocar para o Doppler colorido",
+    "Aumentar o ganho e seguir ao vivo",
+    "Passar para o modo de elastografia"
    ],
    "correta": 0,
-   "explicacao": "Reduzir o dwell time é essencial; manter o feixe sobre o feto sem necessidade aumenta a exposição.",
+   "explicacao": "O **tempo de permanência** no mesmo ponto soma exposição sem ganho. **Congelar** interrompe a emissão. Também reduzem: potência menor, TI adequado e menos Doppler.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Sobre o uso de ultrassom obstétrico para 'vídeos de lembrança' ou entretenimento, as sociedades e agências reguladoras:",
+   "enunciado": "Clínica oferece 40 minutos de US fetal só para vídeo de recordação. O que dizer?",
    "opcoes": [
-    "Desaconselham, por expor o feto sem benefício diagnóstico",
-    "Recomendam como rotina",
-    "Consideram obrigatório no terceiro trimestre",
-    "Recomendam apenas com Doppler"
+    "Desaconselhar; não há benefício médico",
+    "Aprovar; o ultrassom é inofensivo",
+    "Aprovar; desde que use Doppler",
+    "Desaconselhar; há risco de radiação",
+    "Aprovar; desde que seja no 1º trimestre"
    ],
    "correta": 0,
-   "explicacao": "O US obstétrico deve ter indicação médica; o uso recreativo e o Doppler fetal doméstico são desaconselhados.",
+   "explicacao": "As sociedades recomendam US por **razão clínica**, com profissional treinado. A preocupação é **exposição sem benefício**, e não radiação **ionizante**, que o método não tem.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "O padrão de exibição na tela (Output Display Standard) informa ao operador:",
+   "enunciado": "O aparelho mostra TIb 0,6 e MI 0,9 ao vivo. Para que serve essa exibição?",
    "opcoes": [
-    "O TI e o MI em tempo real",
-    "A temperatura real do feto",
-    "A dose absorvida em mGy",
-    "O número de pulsos emitidos"
+    "Permitir ajuste da saída durante o exame",
+    "Medir a temperatura do feto em tempo real",
+    "Bloquear o aparelho ao passar de 1,0",
+    "Registrar a dose acumulada na gestação",
+    "Calcular a frequência ideal do transdutor"
    ],
    "correta": 0,
-   "explicacao": "O ODS mostra TI e MI para que o operador acompanhe e ajuste a exposição.",
+   "explicacao": "O **padrão de exibição de saída (ODS)** informa **TI e MI em tempo real**, para o operador **ajustar**. Não mede temperatura, não bloqueia e não soma **tempo**.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "A intensidade de pico espacial e média temporal (ISPTA) relaciona-se principalmente a:",
+   "enunciado": "Dois ajustes têm a mesma pressão de pico, mas o B tem ISPTA dez vezes maior. O que muda no risco?",
    "opcoes": [
-    "Efeitos térmicos",
-    "Cavitação inercial",
-    "Resolução axial",
-    "Aliasing"
+    "Maior aquecimento em B",
+    "Maior cavitação em B",
+    "Maior ionização em B",
+    "Menor aquecimento em B",
+    "Nenhuma mudança entre eles"
    ],
    "correta": 0,
-   "explicacao": "A ISPTA reflete a energia média depositada, ligada ao aquecimento; a pressão de rarefação e a ISPPA, aos efeitos mecânicos.",
+   "explicacao": "A **ISPTA** é a intensidade **média no tempo**, ligada ao **calor**. A **pressão de rarefação** (e a ISPPA) se liga a efeitos **mecânicos**.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Na imagem, a frequência cardíaca fetal foi medida com Doppler pulsado em exame de terceiro trimestre. Comparado ao modo M, esse modo:",
+   "enunciado": "Observe a frequência cardíaca fetal medida por Doppler pulsado no terceiro trimestre. Que alternativa daria a mesma informação com menos energia?",
    "opcoes": [
-    "Tem maior intensidade média e maior potencial de aquecimento",
-    "Tem menor exposição",
-    "Não exibe TI",
-    "Não depende do ângulo"
+    "Modo M",
+    "Doppler colorido",
+    "Doppler contínuo",
+    "Elastografia",
+    "Doppler de amplitude"
    ],
    "correta": 0,
-   "explicacao": "O Doppler espectral é o modo diagnóstico de maior intensidade média; deve ser usado com indicação e por tempo curto.",
+   "explicacao": "O **modo M** mede a **frequência** com menos energia. O **Doppler pulsado** é útil quando se quer a **onda**, como em arritmia ou artéria umbilical. No 3º trimestre, é aceitável com TI baixo.",
    "ref": "Rumack — Efeitos biológicos e segurança",
    "img": {
     "src": "img/us_fc_fetal_doppler.jpg",
@@ -384,159 +410,172 @@
    }
   },
   {
-   "enunciado": "A elastografia por força de radiação acústica (ARFI/onda de cisalhamento) merece atenção quanto à segurança porque:",
+   "enunciado": "Pesquisador quer fazer elastografia por onda de cisalhamento no feto. Que característica do método pede cautela?",
    "opcoes": [
-    "Usa pulsos de empurrão longos e intensos, com aquecimento local",
-    "Usa radiação ionizante",
-    "Depende de microbolhas",
-    "Não exibe índices de saída"
+    "Pulsos de empurrão longos e intensos",
+    "Pulsos curtos de alta frequência",
+    "Compressão manual do abdome",
+    "Uso obrigatório de microbolhas",
+    "Emissão contínua de baixa pressão"
    ],
    "correta": 0,
-   "explicacao": "Os pulsos de empurrão podem aproximar-se dos limites diagnósticos, com atenção em aplicações fetais e oculares (Srivastava et al., 2026).",
+   "explicacao": "Os **pulsos de empurrão** podem se aproximar dos **limites diagnósticos** e **aquecer** o local, sobretudo junto a **osso**. Olho e feto são as situações de mais cuidado (Srivastava, 2026).",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Os estudos epidemiológicos sobre ultrassom diagnóstico na gestação:",
+   "enunciado": "Gestante pergunta se os exames de ultrassom prejudicam o desenvolvimento do bebê. O que os estudos epidemiológicos sustentam?",
    "opcoes": [
-    "Não demonstraram associação consistente com baixo peso, câncer infantil ou atraso do neurodesenvolvimento",
-    "Mostraram aumento claro de malformações",
-    "Mostraram aumento de câncer infantil",
-    "Demonstraram surdez congênita"
+    "Sem associação consistente com dano",
+    "Associação clara com baixo peso",
+    "Associação clara com câncer infantil",
+    "Atraso motor após três exames",
+    "Risco igual ao da radiografia"
    ],
    "correta": 0,
-   "explicacao": "O histórico de segurança é excelente; a associação com não destralidade é fraca e de significado incerto.",
+   "explicacao": "Não se demonstrou relação **consistente** com **baixo peso, câncer ou atraso**. Há associação **fraca** com não destralidade, de significado incerto. Mantém-se a **prudência** (ALARA).",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Segundo a classificação de Spaulding, o transdutor transvaginal é um dispositivo:",
+   "enunciado": "Transdutor transvaginal foi usado com capa íntegra. O que é preciso antes da próxima paciente?",
    "opcoes": [
-    "Semicrítico, exigindo desinfecção de alto nível além da capa",
-    "Não crítico, exigindo apenas limpeza",
-    "Crítico, exigindo esterilização por autoclave",
-    "Isento de reprocessamento se usada capa"
+    "Limpeza e desinfecção de alto nível",
+    "Limpeza com papel seco",
+    "Troca da capa, sem outra medida",
+    "Desinfecção de baixo nível",
+    "Esterilização em autoclave"
    ],
    "correta": 0,
-   "explicacao": "Transdutores em contato com mucosas são semicríticos: capa e desinfecção de alto nível; a capa pode romper e não substitui a desinfecção.",
+   "explicacao": "É **semicrítico** (contato com **mucosa**) pela classificação de **Spaulding**: **alto nível**, mesmo com capa, que pode ter **microfuros**. Autoclave danifica o cristal.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Um transdutor linear usado em pele íntegra para exame de tireoide requer, entre pacientes:",
+   "enunciado": "Entre dois exames de tireoide em pele íntegra, qual o cuidado com o transdutor linear?",
    "opcoes": [
     "Limpeza e desinfecção de baixo nível",
     "Desinfecção de alto nível",
-    "Esterilização",
-    "Nenhum reprocessamento"
+    "Esterilização por óxido de etileno",
+    "Apenas retirada do gel visível",
+    "Capa estéril em todos os casos"
    ],
    "correta": 0,
-   "explicacao": "Dispositivos em contato com pele íntegra são não críticos.",
+   "explicacao": "O contato com **pele íntegra** é **não crítico**. Se houver **ferida, sangue** ou contato com mucosa, sobe para **alto nível**. O gel residual reduz a ação do desinfetante.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Em procedimento guiado por US com acesso a tecido estéril (por exemplo, biópsia), deve-se usar:",
+   "enunciado": "Biópsia hepática guiada por US. Por que usar gel estéril em sachê, e não do frasco da sala?",
    "opcoes": [
-    "Capa estéril e gel estéril",
-    "Apenas gel comum",
-    "Capa não estéril de procedimento",
-    "Nenhuma barreira se o transdutor for limpo depois"
+    "Gel contaminado já causou surtos",
+    "Gel comum atenua mais o feixe",
+    "Gel comum danifica a agulha",
+    "Gel comum impede a anestesia",
+    "Gel estéril melhora a resolução"
    ],
    "correta": 0,
-   "explicacao": "O transdutor entra no campo estéril; frascos multiuso de gel já foram associados a surtos.",
+   "explicacao": "Frascos **multiuso** já foram associados a **surtos** de infecção. Em acesso a **tecido estéril**, usam-se **capa e gel estéreis**, ou antisséptico como meio de contato.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Sobre ergonomia do ultrassonografista, é correto afirmar:",
+   "enunciado": "Ultrassonografista tem dor no ombro ao fim do dia. Qual ajuste reduz a causa mais comum?",
    "opcoes": [
-    "Distúrbios musculoesqueléticos relacionados ao trabalho são frequentes, e ajustes de equipamento e postura são recomendados",
-    "São raros e não exigem medidas",
-    "Afetam apenas os membros inferiores",
-    "São prevenidos pela abdução do ombro"
+    "Aproximar o paciente e baixar o braço",
+    "Afastar o paciente e elevar o braço",
+    "Segurar o transdutor com mais força",
+    "Elevar o monitor acima da cabeça",
+    "Fazer exames longos sem pausa"
    ],
    "correta": 0,
-   "explicacao": "Ombro, punho e coluna cervical são acometidos; recomenda-se ajustar maca, cadeira e monitor, fazer pausas e evitar abdução e preensão forte (Fowlkes et al., 2025).",
+   "explicacao": "A **abdução do ombro** mantida e a **preensão forte** são os principais fatores. Ajudam **maca e cadeira ajustadas**, monitor na altura dos olhos, apoio do braço e **pausas**.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Elevações de temperatura de até quanto acima da fisiológica são consideradas sem risco relevante nos dados de segurança do ultrassom?",
+   "enunciado": "Estimativas indicam elevação de 1,2 °C em tecido fetal por poucos minutos, em mãe sem febre. Como interpretar?",
    "opcoes": [
-    "1,5 °C",
-    "4 °C",
-    "6 °C",
-    "10 °C"
+    "Abaixo do limiar tido como de risco",
+    "Acima do limiar, com dano provável",
+    "Igual ao limiar, com exame proibido",
+    "Sem sentido, pois o som não aquece",
+    "Perigosa só no terceiro trimestre"
    ],
    "correta": 0,
-   "explicacao": "Elevações de até 1,5 °C não são consideradas de risco; elevações maiores e prolongadas foram associadas a efeitos teratogênicos em animais.",
+   "explicacao": "Elevações de **até 1,5 °C** acima do fisiológico não são consideradas de risco relevante (Van den Hof, 2018). Mesmo assim, reduz-se **tempo e TI**. **Febre** muda a conta.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "O termo 'derated' aplicado às medidas acústicas significa:",
+   "enunciado": "A ficha do transdutor traz pressão medida em água e pressão \"derated\". Por que a segunda é menor?",
    "opcoes": [
-    "Valores medidos em água corrigidos para estimar a atenuação no tecido",
-    "Valores reduzidos pelo ganho",
-    "Medidas feitas no osso",
-    "Valores máximos permitidos"
+    "Desconta a atenuação do tecido",
+    "Desconta a reflexão do gel",
+    "Desconta o calor do cristal",
+    "Soma o ganho do receptor",
+    "Soma o efeito das bolhas"
    ],
    "correta": 0,
-   "explicacao": "As medidas de saída são feitas em água e corrigidas (0,3 dB/cm/MHz) para estimar a exposição nos tecidos.",
+   "explicacao": "A água quase não **atenua**. Aplica-se correção de **0,3 dB/cm/MHz** para estimar o valor **no tecido**. É a base do cálculo do **MI**.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "O fator de trabalho (duty factor) é:",
+   "enunciado": "Modo com pulso de 10 µs repetido a cada 1.000 µs. Qual o fator de trabalho?",
    "opcoes": [
-    "A fração do tempo em que o transdutor emite",
-    "A razão entre ganho e potência",
-    "O número de zonas focais",
-    "A profundidade máxima"
+    "1%",
+    "0,1%",
+    "10%",
+    "50%",
+    "100%"
    ],
    "correta": 0,
-   "explicacao": "É baixo no modo B e alto no Doppler pulsado, o que explica sua maior intensidade média.",
+   "explicacao": "É a **fração do tempo em emissão**: 10/1.000 = **1%**. No **modo B**, é ainda menor, e no **Doppler contínuo**, 100%. Quanto maior, maior a intensidade média.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "A pré-configuração (preset) correta do equipamento contribui para a segurança porque:",
+   "enunciado": "Médico examina feto com o preset \"abdome adulto\". Qual o risco principal?",
    "opcoes": [
-    "Limita a saída acústica conforme a aplicação (por exemplo, obstétrica ou oftálmica)",
-    "Aumenta automaticamente a potência",
-    "Desliga o TI",
-    "Elimina a necessidade de ALARA"
+    "Saída acústica acima da indicada",
+    "Frequência alta demais para a mãe",
+    "Perda do registro da idade gestacional",
+    "Impossibilidade de medir o fêmur",
+    "Ausência de TI e MI na tela"
    ],
    "correta": 0,
-   "explicacao": "Presets obstétricos e oftálmicos têm limites de saída apropriados.",
+   "explicacao": "O **preset** define **limites de saída** e o índice térmico exibido. O **obstétrico** e o **oftálmico** são mais restritos. Também otimiza tabelas e imagem.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Em relação ao ultrassom terapêutico (HIFU, litotripsia), é correto:",
+   "enunciado": "Por que a ablação por HIFU destrói tecido e o US diagnóstico não?",
    "opcoes": [
-    "Usa intensidades muito maiores e não segue os limites diagnósticos",
-    "Segue os mesmos limites de 720 mW/cm²",
-    "Não produz efeitos térmicos",
-    "É usado para imagem obstétrica"
+    "A intensidade focal é muito maior",
+    "A frequência é de radiação ionizante",
+    "O feixe atravessa o osso sem perda",
+    "O tempo de pulso é muito menor",
+    "O transdutor toca o tecido alvo"
    ],
    "correta": 0,
-   "explicacao": "As aplicações terapêuticas exploram justamente os efeitos térmicos e mecânicos, com intensidades muito superiores.",
+   "explicacao": "O **HIFU** concentra intensidade **milhares de vezes** maior no foco, com **coagulação térmica** e cavitação. A **litotripsia** usa ondas de pressão. Nenhum segue os **limites diagnósticos**.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "A força de radiação acústica no líquido pode produzir:",
+   "enunciado": "Partículas dentro de um cisto se afastam do transdutor durante o Doppler. Que fenômeno é esse?",
    "opcoes": [
-    "Acoustic streaming (fluxo de líquido)",
-    "Ionização",
-    "Aliasing",
-    "Reforço posterior"
+    "Corrente gerada pela força do som",
+    "Fluxo arterial dentro do cisto",
+    "Convecção pelo calor do corpo",
+    "Artefato de lobo lateral",
+    "Movimento respiratório transmitido"
    ],
    "correta": 0,
-   "explicacao": "A transferência de momento ao meio gera deslocamento tecidual e fluxo de líquidos; é a base da elastografia por força de radiação.",
+   "explicacao": "A **corrente acústica (streaming)** vem da **força de radiação** sobre o líquido. Indica conteúdo **fluido** e ajuda a distinguir cisto de sólido. A mesma força é a base da elastografia **ARFI**.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   },
   {
-   "enunciado": "Um índice térmico baixo mantido por muito tempo sobre o mesmo ponto fetal:",
+   "enunciado": "Exame A: TI 0,5 por 40 minutos no mesmo ponto. Exame B: TI 1,0 por 1 minuto. Por que A não é automaticamente mais seguro?",
    "opcoes": [
-    "Pode representar exposição relevante, pois o tempo de permanência também importa",
-    "É sempre irrelevante",
-    "Elimina qualquer efeito mecânico",
-    "Equivale a MI zero"
+    "O tempo não entra no índice térmico",
+    "O TI de 0,5 é proibido no feto",
+    "O TI baixo aumenta a cavitação",
+    "O TI só vale para exames curtos",
+    "O exame B usa radiação menor"
    ],
    "correta": 0,
-   "explicacao": "TI e MI são estimativas instantâneas; a exposição total depende também do tempo (dwell time).",
+   "explicacao": "O **TI** é **instantâneo**: não soma o **tempo**. A segurança depende dos dois. Diretrizes sugerem **tempo máximo** conforme o TI. Mover o feixe distribui a energia.",
    "ref": "Rumack — Efeitos biológicos e segurança"
   }
  ],

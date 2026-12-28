@@ -31,87 +31,94 @@
  ],
  "questoes": [
   {
-   "enunciado": "As microbolhas dos agentes de contraste ultrassonográfico de segunda geração têm diâmetro médio de:",
+   "enunciado": "Microbolhas têm em média 2 a 3 µm. O que ocorreria se tivessem 30 µm?",
    "opcoes": [
-    "2 a 3 µm, permitindo atravessar os capilares pulmonares",
-    "50 a 100 µm",
-    "0,01 µm",
-    "Mais de 20 µm, ficando retidas no pulmão"
+    "Ficariam retidas nos capilares do pulmão",
+    "Passariam para o interstício do fígado",
+    "Seriam filtradas pelos glomérulos",
+    "Realçariam melhor o ventrículo esquerdo",
+    "Seriam captadas pelos hepatócitos"
    ],
    "correta": 0,
-   "explicacao": "Com 1-10 µm (média 2-3 µm), semelhantes a hemácias, atravessam a circulação pulmonar e chegam à circulação sistêmica.",
+   "explicacao": "Com tamanho **semelhante ao das hemácias**, passam pelos **capilares pulmonares** e chegam à circulação arterial. **Maiores** ficariam presas no pulmão.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "A principal característica farmacocinética dos agentes de contraste de ultrassom como o hexafluoreto de enxofre é:",
+   "enunciado": "Colangiocarcinoma retém contraste na fase tardia da TC, mas lava no US com microbolhas. Que propriedade explica a diferença?",
    "opcoes": [
-    "Permanecer no espaço intravascular (pool sanguíneo puro)",
-    "Difundir para o interstício como o iodo",
-    "Ser excretado pelos rins",
-    "Concentrar-se na bile"
+    "As microbolhas não saem dos vasos",
+    "As microbolhas saem mais rápido dos vasos",
+    "O iodo não chega ao interstício",
+    "O iodo é captado por hepatócitos",
+    "As microbolhas se ligam à fibrose"
    ],
    "correta": 0,
-   "explicacao": "As microbolhas não atravessam o endotélio; por isso o CEUS mostra apenas a vascularização, ao contrário dos contrastes de TC e RM, que vão ao interstício.",
+   "explicacao": "O **iodo** passa ao **interstício** e fica no **estroma fibroso**. As **microbolhas** são **intravasculares puras**: refletem só a rede de vasos.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "A eliminação do gás das microbolhas ocorre por:",
+   "enunciado": "Após US com contraste, para onde vai o gás das microbolhas?",
    "opcoes": [
-    "Expiração pulmonar",
-    "Filtração glomerular",
-    "Excreção biliar",
-    "Metabolismo hepático do gás"
+    "É exalado pelos pulmões",
+    "É excretado na urina",
+    "É excretado na bile",
+    "É captado pela tireoide",
+    "É metabolizado no fígado"
    ],
    "correta": 0,
-   "explicacao": "O gás é exalado em poucos minutos e a cápsula é metabolizada; não há nefrotoxicidade.",
+   "explicacao": "O **gás** é **exalado** em minutos, e a cápsula é metabolizada. Por isso o exame não depende da **função renal**. O contraste não tem iodo.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Paciente com insuficiência renal grave e nódulo hepático indeterminado. Sobre o CEUS nesse caso:",
+   "enunciado": "Paciente com TFG de 12, alergia grave a iodo e nódulo hepático indeterminado na US. Qual exame resolve com menos restrição?",
    "opcoes": [
-    "Pode ser realizado, pois o contraste não é nefrotóxico nem exige função renal",
-    "É contraindicado pela insuficiência renal",
-    "Exige diálise logo após",
-    "Exige creatinina prévia como para o gadolínio"
+    "US com microbolhas",
+    "TC trifásica com pré-medicação",
+    "Arteriografia hepática",
+    "PET com FDG",
+    "TC sem contraste"
    ],
    "correta": 0,
-   "explicacao": "O CEUS é alternativa valiosa quando TC e RM com contraste estão contraindicadas.",
+   "explicacao": "O US com microbolhas **não é nefrotóxico** e não contém **iodo**. Limita-se à lesão visível ao US e a **uma região por injeção**. RM com gadolínio do grupo II é outra opção.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "O agente de contraste ultrassonográfico com fase pós-vascular (de Kupffer) é:",
+   "enunciado": "Centro quer usar agente que permita procurar lesões malignas em todo o fígado 10 minutos após a injeção. Qual escolher?",
    "opcoes": [
-    "Perflubutano (Sonazoid)",
-    "Hexafluoreto de enxofre (SonoVue)",
-    "Perflutreno com albumina (Optison)",
-    "Ar com galactose (primeira geração)"
+    "Perflubutano",
+    "Hexafluoreto de enxofre",
+    "Perflutreno lipídico",
+    "Galactose com ar",
+    "Gadoxetato dissódico"
    ],
    "correta": 0,
-   "explicacao": "O perflubutano é fagocitado pelas células de Kupffer; lesões malignas, sem essas células, aparecem como defeitos na fase de Kupffer (≥ 10 min).",
+   "explicacao": "O **perflubutano (Sonazoid)** é fagocitado por **células de Kupffer**: a fase **pós-vascular** mostra o tumor como **defeito**. Os outros agentes são só vasculares.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "A imagem específica para contraste com índice mecânico baixo baseia-se em:",
+   "enunciado": "Como o aparelho apaga o fígado e deixa só o sinal das microbolhas?",
    "opcoes": [
-    "Resposta não linear das microbolhas, com cancelamento do sinal linear do tecido (por exemplo, inversão de pulso)",
-    "Destruição contínua das bolhas",
-    "Doppler espectral",
-    "Aumento do ganho em modo B"
+    "Cancela o eco linear do tecido",
+    "Cancela o eco não linear das bolhas",
+    "Aumenta o ganho do tecido profundo",
+    "Usa pressão alta para romper as bolhas",
+    "Subtrai uma imagem de TC prévia"
    ],
    "correta": 0,
-   "explicacao": "Com MI baixo, as bolhas oscilam de forma não linear sem se romper; inversão de pulso e modulação de amplitude cancelam o sinal tecidual.",
+   "explicacao": "Na **inversão de pulso**, dois pulsos opostos se **anulam** no tecido (**linear**); as bolhas respondem de forma **não linear**, e o resíduo forma a imagem. Funciona com **MI baixo**.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Na imagem, o monitor mostra MI 0,10 durante o CEUS. O objetivo de usar MI tão baixo é:",
+   "enunciado": "Observe o monitor com MI de 0,10 no US com contraste. Se o operador subir para 0,8 durante a fase portal, o que verá?",
    "opcoes": [
-    "Evitar a destruição das microbolhas, permitindo o estudo contínuo em tempo real",
-    "Aumentar a penetração",
-    "Produzir cavitação para melhorar o sinal",
-    "Medir a velocidade do fluxo"
+    "Perda súbita do realce no plano",
+    "Realce mais forte e duradouro",
+    "Melhor definição da lavagem",
+    "Passagem das bolhas ao interstício",
+    "Aumento da fase de Kupffer"
    ],
    "correta": 0,
-   "explicacao": "MI baixo preserva as bolhas e permite observar todas as fases do realce continuamente.",
+   "explicacao": "O **MI alto** **rompe as bolhas**: o plano escurece e enche de novo. Pode simular **lavagem**. A manobra é usada de propósito na **destruição e reperfusão**.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia",
    "img": {
     "src": "img/us_ceus_chc.jpg",
@@ -122,63 +129,68 @@
    }
   },
   {
-   "enunciado": "São fatores que aumentam a destruição das microbolhas durante o CEUS, EXCETO:",
+   "enunciado": "Durante o exame, o realce some rápido demais no campo proximal. Qual ajuste preserva mais as bolhas?",
    "opcoes": [
-    "Foco posicionado abaixo da região de interesse",
-    "MI alto",
-    "Exposição prolongada no mesmo plano",
-    "Foco superficial"
+    "Pôr o foco abaixo da lesão",
+    "Pôr o foco acima da lesão",
+    "Aumentar a taxa de quadros",
+    "Subir o índice mecânico",
+    "Varrer sem parar por 5 minutos"
    ],
    "correta": 0,
-   "explicacao": "Recomenda-se o foco profundo (abaixo da lesão) para reduzir a pressão acústica sobre as bolhas no campo de interesse.",
+   "explicacao": "O foco **profundo** reduz a **pressão** sobre as bolhas do campo de interesse. Também ajudam **MI menor**, menos quadros e varredura **intermitente** na fase tardia.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "A técnica de destruição-reperfusão no CEUS serve para:",
+   "enunciado": "Tumor em tratamento: rompem-se as bolhas do plano e mede-se o reenchimento. O que um reenchimento mais lento indica?",
    "opcoes": [
-    "Estimar a perfusão pela velocidade de reenchimento após destruir as bolhas no plano",
-    "Eliminar o contraste do organismo",
-    "Reduzir efeitos adversos",
-    "Calibrar o modo B"
+    "Queda da perfusão do tumor",
+    "Aumento da perfusão do tumor",
+    "Maior passagem ao interstício",
+    "Maior captação por Kupffer",
+    "Falha na injeção do contraste"
    ],
    "correta": 0,
-   "explicacao": "Um pulso de MI alto destrói as bolhas; o reenchimento é quantificado em curvas tempo-intensidade.",
+   "explicacao": "A **velocidade de reenchimento** reflete a **velocidade do sangue**, e o platô, o **volume**. A queda sugere resposta a **antiangiogênico**. A infusão contínua dá medidas mais estáveis.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "No CEUS hepático com SonoVue, a fase portal estende-se aproximadamente de:",
+   "enunciado": "Lesão hepática mantém realce aos 50 s e fica escura aos 100 s. Em que fase ocorreu a lavagem com SonoVue?",
    "opcoes": [
-    "30-45 s até 120 s após a injeção",
-    "0 a 10 s",
-    "10 a 20 s",
-    "Após 10 minutos"
+    "Portal",
+    "Arterial",
+    "Tardia",
+    "Pós-vascular",
+    "Hepatobiliar"
    ],
    "correta": 0,
-   "explicacao": "Arterial: ~10-20 s a 30-45 s; portal: 30-45 s a 120 s; tardia: > 120 s até o desaparecimento das bolhas (Dietrich et al., 2020).",
+   "explicacao": "A **arterial** vai até **30 a 45 s**, a **portal** até **120 s** e a **tardia** depois disso (Dietrich, 2020). Lavagem **após 60 s** é \"tardia\" no LI-RADS, embora esteja na fase portal.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "O princípio geral do CEUS hepático para diferenciar lesões benignas e malignas é que:",
+   "enunciado": "Fígado não cirrótico, lesão que realça na fase arterial e segue mais clara que o fígado aos 4 minutos. O que isso favorece?",
    "opcoes": [
-    "Lesões malignas tendem a apresentar lavagem (hipoecoicas) nas fases portal e tardia",
-    "Lesões benignas sempre lavam precocemente",
-    "Lesões malignas nunca realçam na fase arterial",
-    "Não há diferença nas fases tardias"
-   ],
-   "correta": 0,
-   "explicacao": "A maioria das benignas permanece iso/hiperecoica nas fases tardias; a lavagem é o principal sinal de malignidade.",
-   "ref": "Rumack — Agentes de contraste em ultrassonografia"
-  },
-  {
-   "enunciado": "Na imagem de CEUS, realce periférico nodular na fase arterial (a) com preenchimento centrípeto nas fases seguintes (b). O diagnóstico mais provável é:",
-   "opcoes": [
-    "Hemangioma",
+    "Lesão benigna",
     "Metástase",
-    "Carcinoma hepatocelular",
-    "Abscesso"
+    "Colangiocarcinoma",
+    "Linfoma",
+    "Hepatocelular pouco diferenciado"
    ],
    "correta": 0,
-   "explicacao": "Realce periférico nodular descontínuo com preenchimento centrípeto e sem lavagem é característico do hemangioma.",
+   "explicacao": "**Realce mantido** na fase tardia favorece **benignidade** (hiperplasia nodular focal, hemangioma). **Lavagem** aponta **malignidade**. O adenoma pode lavar de leve, e há exceções.",
+   "ref": "Rumack — Agentes de contraste em ultrassonografia"
+  },
+  {
+   "enunciado": "Observe o US com contraste em duas fases. Por que lesões pequenas desse tipo podem confundir com hepatocelular?",
+   "opcoes": [
+    "Enchem por completo já na fase arterial",
+    "Lavam de forma marcada aos 40 s",
+    "Não realçam em nenhuma das fases",
+    "Realçam só no centro da lesão",
+    "Têm cápsula na fase tardia"
+   ],
+   "correta": 0,
+   "explicacao": "O padrão é **nodular periférico centrípeto**. O **hemangioma de enchimento rápido** é homogêneo na fase arterial; a **falta de lavagem** e o T2 na RM o separam.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia",
    "img": {
     "src": "img/us_ceus_hemangioma.jpg",
@@ -229,15 +241,16 @@
    }
   },
   {
-   "enunciado": "Na imagem de CEUS de lesão hepática em paciente febril, o achado esperado no abscesso é:",
+   "enunciado": "Observe a US e o exame com contraste de lesão hepática em paciente febril. O que o contraste ajuda a decidir para o tratamento?",
    "opcoes": [
-    "Realce periférico e septal com áreas centrais sem realce",
-    "Realce homogêneo persistente",
-    "Preenchimento centrípeto completo",
-    "Hiper-realce arterial com lavagem tardia leve"
+    "Se há cavidade líquida para drenar",
+    "Se a bactéria é sensível ao antibiótico",
+    "Se a lesão contém gordura",
+    "Se a função hepática está normal",
+    "Se há cálculo dentro da lesão"
    ],
    "correta": 0,
-   "explicacao": "As áreas de necrose/pus não realçam; paredes e septos vascularizados realçam.",
+   "explicacao": "O **abscesso** tem **parede e septos** que realçam e **áreas sem realce** (pus ou necrose). Lesão ainda **sem cavidade** responde a antibiótico. Tumor necrótico entra no diferencial.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia",
    "img": {
     "src": "img/abd_abscesso_ceus.jpg",
@@ -248,123 +261,133 @@
    }
   },
   {
-   "enunciado": "O comportamento típico do carcinoma hepatocelular no CEUS é:",
+   "enunciado": "Dois nódulos em cirrótico têm realce arterial. O primeiro lava aos 95 s, de leve; o segundo, aos 35 s, de forma marcada. Como interpretar?",
    "opcoes": [
-    "Hiper-realce arterial não periférico seguido de lavagem tardia (≥ 60 s) e leve",
-    "Realce em anel com lavagem precoce e intensa",
-    "Preenchimento centrípeto",
-    "Ausência de realce em todas as fases"
+    "Hepatocelular; outra malignidade",
+    "Outra malignidade; hepatocelular",
+    "Os dois são hepatocelulares típicos",
+    "Hemangioma; hepatocelular",
+    "Os dois são benignos"
    ],
    "correta": 0,
-   "explicacao": "O CHC lava mais tarde e com menor intensidade que metástases e colangiocarcinoma.",
+   "explicacao": "O **hepatocelular** lava **tarde (60 s ou mais) e pouco**. **Lavagem precoce e marcada** sugere **metástase ou colangiocarcinoma**, embora hepatocelulares pouco diferenciados também a tenham.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Segundo o CEUS LI-RADS, uma observação de 15 mm em cirrótico com hiper-realce arterial não periférico e lavagem leve iniciando aos 90 s é classificada como:",
+   "enunciado": "Cirrótico com nódulo de 8 mm, realce arterial não periférico e lavagem leve aos 90 s. Por que não é LR-5 no LI-RADS do US com contraste?",
    "opcoes": [
-    "LR-5",
-    "LR-M",
-    "LR-3",
-    "LR-TIV"
+    "Tem menos de 10 mm",
+    "Tem lavagem tardia",
+    "Tem realce sem anel",
+    "Tem lavagem leve",
+    "Tem cirrose de base"
    ],
    "correta": 0,
-   "explicacao": "LR-5: ≥ 10 mm, hiper-realce arterial não em anel e lavagem tardia (≥ 60 s) e leve.",
+   "explicacao": "**LR-5** exige **10 mm ou mais**, realce arterial **não em anel** e lavagem **tardia e leve**. Com 8 mm, fica **LR-4**.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "No CEUS LI-RADS, observação com hiper-realce arterial em anel e lavagem precoce (< 60 s) em paciente cirrótico é classificada como:",
+   "enunciado": "Nódulo de 2 cm em cirrótico com realce em anel e lavagem aos 40 s. Qual a categoria e o diagnóstico que mais preocupa?",
    "opcoes": [
-    "LR-M",
-    "LR-5",
-    "LR-4",
-    "LR-1"
+    "LR-M; colangiocarcinoma",
+    "LR-5; hepatocelular",
+    "LR-3; nódulo regenerativo",
+    "LR-4; hepatocelular inicial",
+    "LR-TIV; trombo tumoral"
    ],
    "correta": 0,
-   "explicacao": "Realce em anel, lavagem precoce ou acentuada indicam LR-M (maligno não necessariamente CHC), sugerindo colangiocarcinoma, entre outros.",
+   "explicacao": "**Anel, lavagem antes de 60 s ou marcada** definem **LR-M**: maligno, **não específico de hepatocelular**. O **colangiocarcinoma** é a principal preocupação.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "A principal implicação clínica de uma lesão LR-M no CEUS é:",
+   "enunciado": "Nódulo LR-M em candidato a transplante. Qual o próximo passo?",
    "opcoes": [
-    "Necessidade frequente de biópsia, pois pode ser colangiocarcinoma ou outra neoplasia",
-    "Tratamento como CHC sem biópsia",
-    "Seguimento anual apenas",
-    "Considerar benigna"
+    "Biópsia da lesão",
+    "Listar para transplante",
+    "Quimioembolização imediata",
+    "Controle em seis meses",
+    "Ablação sem histologia"
    ],
    "correta": 0,
-   "explicacao": "LR-M indica malignidade provável, mas não específica de CHC; a histologia orienta o tratamento.",
+   "explicacao": "**LR-M** pode ser **colangiocarcinoma, metástase** ou hepatocelular atípico, com condutas opostas. A **histologia** define, inclusive a possibilidade de transplante.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Na metanálise de dados individuais do CEUS LI-RADS v2017, o valor preditivo positivo para CHC da categoria LR-5 foi aproximadamente:",
+   "enunciado": "Na metanálise de Awad et al. (2026), qual sequência de valor preditivo positivo para hepatocelular corresponde a LR-3, LR-4 e LR-5?",
    "opcoes": [
-    "95%",
-    "40%",
-    "70%",
-    "50%"
+    "40%, 70% e 95%",
+    "10%, 40% e 70%",
+    "70%, 85% e 99%",
+    "40%, 50% e 60%",
+    "5%, 30% e 80%"
    ],
    "correta": 0,
-   "explicacao": "LR-3 ≈ 40%, LR-4 ≈ 70% e LR-5 ≈ 95% (Awad et al., 2026).",
+   "explicacao": "Foram **40,4%, 69,7% e 95,1%**, sem diferença entre combinações de critérios dentro da categoria. Assim, **LR-5** dispensa biópsia em paciente de risco, e **LR-3** ainda tem risco relevante.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Uma vantagem do CEUS em relação à TC e à RM na avaliação da fase arterial é:",
+   "enunciado": "TC mostrou lesão isodensa na fase arterial, e o US com contraste mostrou realce fugaz aos 14 s. O que explica?",
    "opcoes": [
-    "Imagem contínua em tempo real, captando hiper-realce arterial fugaz",
-    "Avaliar todo o fígado numa só injeção",
-    "Melhor desempenho em pacientes obesos",
-    "Independência do operador"
+    "O US registra a fase sem interrupção",
+    "O US usa contraste mais concentrado",
+    "O US mede também o interstício",
+    "A TC não detecta lesões hipervasculares",
+    "A TC usa dose baixa demais de radiação"
    ],
    "correta": 0,
-   "explicacao": "O CEUS tem altíssima resolução temporal; suas limitações incluem lesões profundas, obesidade e a avaliação de uma região por injeção.",
+   "explicacao": "A **resolução temporal** é contínua, sem depender de escolher o instante. A TC adquire **um momento**, e realce **breve** pode escapar. Em troca, o US vê uma região por vez.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Na análise retrospectiva de 23.188 exames abdominais com SonoVue, a taxa de eventos adversos graves foi de:",
+   "enunciado": "Paciente teme reação grave ao SonoVue. Que dado de Piscaglia e Bolondi (23.188 exames) informar?",
    "opcoes": [
-    "0,0086%",
-    "1%",
-    "5%",
-    "0,5%"
+    "Cerca de 1 em cada 10 mil exames",
+    "Cerca de 1 em cada 100 exames",
+    "Cerca de 1 em cada 10 exames",
+    "Cerca de 1 em cada mil exames",
+    "Cerca de 5 em cada 100 exames"
    ],
    "correta": 0,
-   "explicacao": "Sem eventos fatais; perfil igual ou melhor que os contrastes de TC e RM (Piscaglia e Bolondi, 2006).",
+   "explicacao": "Eventos **graves** em **0,0086%**, ou quase **1 em 10 mil**, **sem mortes**. Mesmo raros, exigem sala com material de **reanimação**.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Contraindicação ao uso do SonoVue:",
+   "enunciado": "Qual destes pacientes não deve receber SonoVue?",
    "opcoes": [
-    "Hipersensibilidade conhecida ao agente ou a seus componentes, como o polietilenoglicol",
-    "Insuficiência renal crônica",
-    "Alergia a contraste iodado",
-    "Hipotireoidismo"
+    "Alérgico grave a polietilenoglicol",
+    "Alérgico a contraste iodado",
+    "Em hemodiálise três vezes por semana",
+    "Com marca-passo cardíaco",
+    "Diabético em uso de metformina"
    ],
    "correta": 0,
-   "explicacao": "A alergia a PEG é relevante; a função renal e a alergia ao iodo não contraindicam o CEUS.",
+   "explicacao": "A contraindicação é **hipersensibilidade** ao agente ou componentes, como o **PEG** (macrogol), presente em laxantes. **Alergia a iodo, insuficiência renal e metformina** não impedem.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "O agente aprovado para uso intravesical em crianças na urossonografia miccional com contraste, para avaliação de refluxo vesicoureteral, é:",
+   "enunciado": "Menina de 2 anos com infecção urinária febril: quer-se pesquisar refluxo sem radiação. Que exame usar?",
    "opcoes": [
-    "Hexafluoreto de enxofre (SonoVue/Lumason)",
-    "Perflubutano",
-    "Gadolínio diluído",
-    "Iodo diluído"
+    "Urossonografia com contraste",
+    "Uretrocistografia miccional",
+    "Cintilografia renal com DMSA",
+    "Urografia excretora",
+    "TC com fase excretora"
    ],
    "correta": 0,
-   "explicacao": "A urossonografia miccional com contraste detecta e gradua o refluxo sem radiação ionizante.",
+   "explicacao": "O **hexafluoreto de enxofre** na bexiga por sonda permite **ver as bolhas** no ureter e rim e **graduar** o refluxo **sem radiação**. O DMSA avalia **cicatriz**.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Na imagem de CEUS renal em tela dupla após ablação térmica de carcinoma de células renais, a ausência de realce na área tratada indica:",
+   "enunciado": "Observe o US renal em tela dupla após ablação de carcinoma. Que achado, no seguimento, indicaria tumor residual?",
    "opcoes": [
-    "Tratamento completo (sem tumor viável)",
-    "Recidiva tumoral",
-    "Falha técnica do contraste",
-    "Pseudotumor"
+    "Nódulo que realça na borda da área tratada",
+    "Halo fino e regular logo após a ablação",
+    "Área tratada maior que o tumor original",
+    "Ausência total de realce no centro",
+    "Redução lenta da área tratada"
    ],
    "correta": 0,
-   "explicacao": "Áreas com realce residual sugerem tumor viável; sem realce, ablação completa.",
+   "explicacao": "**Sem realce** significa ablação **completa**. **Nódulo ou crescente irregular com realce** sugere **tumor viável**. O **halo fino** precoce é hiperemia e regride.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia",
    "img": {
     "src": "img/us_ceus_ablacao_renal.jpg",
@@ -375,27 +398,29 @@
    }
   },
   {
-   "enunciado": "A tela dupla usada no CEUS mostra lado a lado:",
+   "enunciado": "Na tela dupla do US com contraste, a lesão não aparece no lado do contraste antes da injeção. Isso é defeito?",
    "opcoes": [
-    "A imagem em modo B (referência anatômica) e a imagem específica de contraste",
-    "Doppler colorido e espectral",
-    "Duas fases de TC",
-    "Elastografia e modo M"
+    "Não; o tecido foi suprimido",
+    "Não; a lesão é um cisto",
+    "Sim; o ganho está desligado",
+    "Sim; o índice mecânico está baixo",
+    "Não; a lesão já lavou"
    ],
    "correta": 0,
-   "explicacao": "O modo B serve de referência para localizar a lesão enquanto a imagem de contraste mostra o realce.",
+   "explicacao": "O lado de **contraste** fica **escuro** antes das bolhas, porque o sinal do **tecido** é cancelado. O **modo B** ao lado guia a posição e mantém o alvo no plano.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Na imagem, lesão cortical renal inespecífica na TC foi caracterizada pelo CEUS com fusão de imagens como cística e benigna. A vantagem do CEUS nesse cenário é:",
+   "enunciado": "Observe a TC e o US com fusão de lesão renal. A lesão teve ganho de 14 UH na TC. O que a ausência total de bolhas em seu interior significa?",
    "opcoes": [
-    "Alta sensibilidade para fluxo e realce de septos e componentes sólidos, sem nefrotoxicidade",
-    "Maior resolução espacial que a TC em lesões profundas",
-    "Uso de radiação reduzida",
-    "Dispensar o modo B"
+    "Cisto; o ganho na TC era falso",
+    "Tumor; o US não vê tumor renal",
+    "Tumor papilar; ele nunca realça",
+    "Infarto; o rim perdeu a irrigação",
+    "Abscesso; o pus não realça"
    ],
    "correta": 0,
-   "explicacao": "O CEUS caracteriza cistos complexos e lesões indeterminadas; a fusão ajuda a localizar lesões vistas na TC/RM.",
+   "explicacao": "O US com contraste é muito sensível a **pouca vascularização**. **Sem bolhas**, a lesão não tem vaso: **cisto denso** com **pseudorrealce**. Tumor papilar mostra ao menos algumas bolhas.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia",
    "img": {
     "src": "img/us_ceus_fusao_tc.jpg",
@@ -406,159 +431,172 @@
    }
   },
   {
-   "enunciado": "Na classificação de cistos renais, o CEUS comparado à TC:",
+   "enunciado": "Cisto Bosniak II na TC mostra vários septos com bolhas no US com contraste. O que isso pode causar na classificação?",
    "opcoes": [
-    "Pode detectar mais septos e realce sutil, eventualmente elevando a categoria de Bosniak",
-    "É menos sensível ao realce",
-    "Não deve ser usado em cistos",
-    "Substitui sempre a RM"
+    "Categoria mais alta que a da TC",
+    "Categoria mais baixa que a da TC",
+    "Exclusão da classificação de Bosniak",
+    "Confirmação imediata de malignidade",
+    "Nenhuma mudança possível"
    ],
    "correta": 0,
-   "explicacao": "Por sua sensibilidade a fluxo lento e microvascular, o CEUS mostra realce de septos não visto na TC (Sidhu et al., 2018).",
+   "explicacao": "O US com contraste vê **septos e realce sutis** e pode **elevar** a categoria (Sidhu, 2018). Há risco de **supervalorizar**: a decisão considera também espessura e nódulos.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "No trauma abdominal fechado em criança estável, as lacerações de órgãos sólidos ao CEUS aparecem como:",
+   "enunciado": "Criança estável após queda de bicicleta, com dor no flanco esquerdo. Como o US com contraste mostra laceração do baço e sangramento ativo?",
    "opcoes": [
-    "Áreas sem realce",
-    "Áreas de hiper-realce persistente",
-    "Lavagem tardia leve",
-    "Realce centrípeto"
+    "Faixa sem realce; bolhas fora do órgão",
+    "Faixa com realce; bolhas dentro da veia",
+    "Faixa clara; ausência de bolhas no hilo",
+    "Área com lavagem; bolhas na bexiga",
+    "Área com anel; bolhas na vesícula"
    ],
    "correta": 0,
-   "explicacao": "As lacerações e hematomas não realçam; extravasamento de bolhas indica sangramento ativo.",
+   "explicacao": "A **laceração** não tem vasos: **defeito** em fígado, baço ou rim. **Bolhas extravasando** são **sangramento ativo**. Evita radiação em trauma de **baixa energia**; não avalia bem intestino e coletor.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Uma aplicação vascular bem estabelecida do CEUS é:",
+   "enunciado": "Após endoprótese de aorta, o saco aneurismático cresce e a angio-TC não mostra vazamento. O que o US com contraste acrescenta?",
    "opcoes": [
-    "Detecção de endoleaks após reparo endovascular de aneurisma",
-    "Medida do IMT carotídeo",
-    "Avaliação de varizes",
-    "Rastreamento de aneurisma intracraniano"
+    "Detecta vazamento lento, ao longo do tempo",
+    "Detecta fratura da malha metálica",
+    "Mede o tamanho da prótese com exatidão",
+    "Mostra compressão do ureter",
+    "Avalia a parede com placa calcificada"
    ],
    "correta": 0,
-   "explicacao": "O CEUS é muito sensível a endoleaks, inclusive lentos, sem nefrotoxicidade.",
+   "explicacao": "A observação **contínua** por minutos revela **endoleak lento**, como o tipo II, perdido em fases fixas. Mostra também a **direção** do fluxo, sem nefrotoxicidade.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "No pâncreas, o CEUS ajuda a diferenciar:",
+   "enunciado": "Duas massas do pâncreas: A com menos bolhas que o pâncreas em todas as fases; B com realce arterial intenso. Quais os diagnósticos prováveis?",
    "opcoes": [
-    "Adenocarcinoma (hipovascular) de tumor neuroendócrino (hipervascular)",
-    "Pancreatite aguda de lipomatose",
-    "Pâncreas divisum de anular",
-    "Cisto simples de pseudocisto pela ecogenicidade"
+    "Adenocarcinoma; neuroendócrino",
+    "Neuroendócrino; adenocarcinoma",
+    "Pseudocisto; adenocarcinoma",
+    "Linfoma; pseudocisto",
+    "Cistoadenoma mucinoso; linfoma"
    ],
    "correta": 0,
-   "explicacao": "O adenocarcinoma ductal é tipicamente hipoecoico em todas as fases; os neuroendócrinos realçam intensamente na fase arterial.",
+   "explicacao": "O **adenocarcinoma ductal** é **hipovascular**; o **neuroendócrino**, **hipervascular**. Pseudocisto não tem bolhas. O método caracteriza a lesão, e a TC estadia.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Durante biópsia de tumor necrótico, o CEUS é útil para:",
+   "enunciado": "Biópsia anterior de massa hepática trouxe só necrose. Como o US com contraste muda a segunda tentativa?",
    "opcoes": [
-    "Direcionar a agulha para áreas com realce (viáveis)",
-    "Aumentar a ecogenicidade da agulha",
-    "Reduzir o sangramento",
-    "Substituir a anestesia local"
+    "Mostra a parte com vasos para puncionar",
+    "Mostra a parte com cálcio para puncionar",
+    "Dispensa a análise do fragmento",
+    "Aumenta o calibre do trajeto",
+    "Reduz o movimento respiratório"
    ],
    "correta": 0,
-   "explicacao": "Amostrar áreas viáveis aumenta o rendimento diagnóstico da biópsia.",
+   "explicacao": "A área que **realça** é **viável**. Guiar a agulha para ela eleva o rendimento. Também ajuda em lesões **mal visíveis** no modo B e a detectar **sangramento** após a punção.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "A dose típica de SonoVue para estudo hepático em adulto com transdutor convexo é de aproximadamente:",
+   "enunciado": "Transdutor linear para lesão superficial do fígado: a dose usual de 1,2 a 2,4 mL de SonoVue deu realce fraco. O que fazer?",
    "opcoes": [
-    "1,2 a 2,4 mL em bolus, seguidos de soro fisiológico",
-    "20 mL em infusão lenta",
-    "0,01 mL",
-    "100 mL"
+    "Aumentar a dose",
+    "Reduzir a dose",
+    "Aumentar o índice mecânico",
+    "Injetar sem soro em seguida",
+    "Trocar por contraste iodado"
    ],
    "correta": 0,
-   "explicacao": "A dose é ajustada ao equipamento; transdutores lineares exigem ajustes por destruírem mais bolhas.",
+   "explicacao": "O **linear** de alta frequência está longe da **ressonância** das bolhas (2 a 5 MHz) e as aproveita menos: exige **dose maior**. O bolus é seguido de **soro**.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "A primeira geração de agentes de contraste ultrassonográfico diferia da segunda por:",
+   "enunciado": "Por que os contrastes de segunda geração duram minutos e os de ar duravam segundos?",
    "opcoes": [
-    "Conter ar, sendo pouco estável e de curta duração",
-    "Conter gás perfluorado",
-    "Ser excretada pelo rim",
-    "Ter captação de Kupffer"
+    "O gás é pouco solúvel no sangue",
+    "O gás é mais solúvel no sangue",
+    "A bolha é maior que a hemácia",
+    "A bolha é presa pela albumina",
+    "A bolha não oscila com o som"
    ],
    "correta": 0,
-   "explicacao": "Os gases perfluorados/hexafluoreto, de baixa solubilidade, tornaram as bolhas estáveis e permitiram imagem com MI baixo.",
+   "explicacao": "**Hexafluoreto e perfluorados** têm **baixa solubilidade** e a cápsula flexível resiste. Isso permitiu imagem **contínua com MI baixo**. O **ar** se dissolve rápido.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Durante o CEUS, a fase arterial deve ser registrada:",
+   "enunciado": "Que registro é obrigatório na fase arterial do US com contraste, e por quê?",
    "opcoes": [
-    "Continuamente em vídeo (cine), pois é rápida",
-    "Com uma única imagem estática aos 2 minutos",
-    "Apenas após 5 minutos",
-    "Com Doppler espectral"
+    "Vídeo contínuo; o realce dura segundos",
+    "Uma foto aos 60 s; o pico é nesse tempo",
+    "Uma foto por minuto; evita romper bolhas",
+    "Vídeo só da fase tardia; mostra lavagem",
+    "Doppler colorido; mostra a direção"
    ],
    "correta": 0,
-   "explicacao": "Gravar o cine das fases é essencial para não perder realces arteriais fugazes.",
+   "explicacao": "O padrão de enchimento (**nodular, anel, centrífugo**) ocorre em **poucos segundos**. O **cine** permite rever quadro a quadro. Depois, usam-se imagens **intermitentes**.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Uma limitação do CEUS hepático é:",
+   "enunciado": "Paciente obeso com seis nódulos hepáticos, alguns a 14 cm de profundidade. Por que TC ou RM é melhor nesse caso?",
    "opcoes": [
-    "Avaliar apenas uma região por injeção e ter desempenho reduzido em lesões profundas e obesos",
-    "Nefrotoxicidade",
-    "Radiação ionizante",
-    "Impossibilidade de repetir injeções"
+    "Avalia todo o fígado de uma vez",
+    "Avalia melhor o realce fugaz",
+    "Não usa contraste venoso",
+    "Mostra as bolhas no interstício",
+    "Tem maior resolução temporal"
    ],
    "correta": 0,
-   "explicacao": "Podem ser feitas novas injeções, mas o exame é limitado pela janela acústica.",
+   "explicacao": "O US com contraste estuda **uma região por injeção** e perde qualidade em lesões **profundas** e em **obesos**. É ótimo para **caracterizar** uma lesão visível, não para **estadiar**.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "A ressonância das microbolhas ocorre na faixa de frequências diagnósticas porque:",
+   "enunciado": "Por que o transdutor convexo de 3 MHz é tão eficiente com microbolhas de 2 a 3 µm?",
    "opcoes": [
-    "Bolhas de 2-3 µm ressoam entre cerca de 2 e 5 MHz",
-    "Toda bolha ressoa em 50 MHz",
-    "A cápsula absorve todo o som",
-    "O gás é incompressível"
+    "A frequência coincide com a ressonância",
+    "O comprimento de onda é igual ao da bolha",
+    "O feixe rompe todas as bolhas do plano",
+    "A bolha absorve o som e o transforma em luz",
+    "A frequência impede a oscilação da bolha"
    ],
    "correta": 0,
-   "explicacao": "A ressonância torna as bolhas refletores muito eficientes e produz harmônicos.",
+   "explicacao": "Bolhas desse tamanho **ressoam** entre cerca de **2 e 5 MHz**, faixa do convexo, e devolvem sinal forte com **harmônicos**. O comprimento de onda é de cerca de 0,5 mm, muito maior que a bolha.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Sobre o uso de contraste ultrassonográfico na gestação:",
+   "enunciado": "Gestante com nódulo hepático indeterminado. Qual a posição sobre o uso de microbolhas?",
    "opcoes": [
-    "Os dados são insuficientes; usar apenas se claramente necessário",
-    "É indicado de rotina no pré-natal",
-    "É absolutamente seguro em qualquer fase",
-    "É necessário para avaliar a placenta"
+    "Só se claramente necessário; faltam dados",
+    "Liberado de rotina; não cruza a placenta",
+    "Proibido; causa malformação comprovada",
+    "Liberado só no primeiro trimestre",
+    "Preferido à RM sem contraste"
    ],
    "correta": 0,
-   "explicacao": "Não há dados de segurança suficientes em gestantes e lactantes.",
+   "explicacao": "Os dados na **gestação** são **insuficientes**. **RM sem contraste** ou espera até o parto costumam bastar. O uso depende de **benefício claro** e decisão compartilhada.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Curvas tempo-intensidade obtidas no CEUS permitem quantificar:",
+   "enunciado": "Curva de tempo e intensidade após tratamento: a área sob a curva caiu 60%. O que isso reflete?",
    "opcoes": [
-    "Tempo de chegada, pico, tempo até o pico e área sob a curva",
-    "A dose de radiação",
-    "A rigidez tecidual",
-    "O índice de resistividade"
+    "Menor volume de sangue no tumor",
+    "Maior tempo de vida das bolhas",
+    "Maior passagem ao interstício",
+    "Menor frequência cardíaca",
+    "Maior tamanho do tumor"
    ],
    "correta": 0,
-   "explicacao": "A quantificação é usada em perfusão tumoral e resposta a tratamentos.",
+   "explicacao": "A **área sob a curva** se relaciona ao **volume de sangue**; **pico, tempo até o pico e inclinação**, ao fluxo. A comparação exige **mesmos ajustes** e dose.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   },
   {
-   "enunciado": "Área hiperecoica em fígado esteatótico, próxima à fossa da vesícula, que ao CEUS se comporta exatamente como o parênquima adjacente em todas as fases. O diagnóstico é:",
+   "enunciado": "Área clara junto à vesícula, em fígado gorduroso, realça como o restante em todas as fases. Que conduta?",
    "opcoes": [
-    "Pseudolesão por alteração focal da gordura (esteatose ou poupança focal)",
-    "Hemangioma",
-    "Metástase",
-    "Carcinoma hepatocelular"
+    "Nenhuma; é alteração focal da gordura",
+    "Biópsia; é hepatocelular bem diferenciado",
+    "RM; é metástase com gordura",
+    "Cirurgia; é adenoma com sangramento",
+    "Controle mensal; é hemangioma atípico"
    ],
    "correta": 0,
-   "explicacao": "Pseudolesões têm a mesma vascularização do fígado e realçam de forma idêntica em todas as fases.",
+   "explicacao": "**Realce idêntico** ao fígado em **todas as fases** indica **pseudolesão**: esteatose focal ou área poupada. **Local típico, sem efeito de massa** e vasos retos reforçam.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia"
   }
  ],
