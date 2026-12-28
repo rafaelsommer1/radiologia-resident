@@ -4,183 +4,198 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Fígado pediátrico.\n- Pio L, O'Neill AF, Woodley H, et al. Hepatoblastoma. Nat Rev Dis Primers. 2025;11(1):36. doi:10.1038/s41572-025-00620-7\n- Towbin AJ, Meyers RL, Woodley H, et al. 2017 PRETEXT: radiologic staging system for primary hepatic malignancies of childhood revised for the Paediatric Hepatic International Tumour Trial (PHITT). Pediatr Radiol. 2018;48(4):536-554. doi:10.1007/s00247-018-4078-z\n- Cao Y, Wu S, Tang H. An update on diagnosis and treatment of hepatoblastoma. Biosci Trends. 2024;17(6):445-457. doi:10.5582/bst.2023.01311\n- Zavras N, Dimopoulou A, Machairas N, et al. Infantile hepatic hemangioma: current state of the art, controversies, and perspectives. Eur J Pediatr. 2020;179(1):1-8. doi:10.1007/s00431-019-03504-7\n- Ostertag-Hill CA, Fevurly RD, Kulungowski AM, et al. The natural history of congenital hepatic hemangiomas. J Pediatr. 2025;281:114523. doi:10.1016/j.jpeds.2025.114523\n- Vos MB, Abrams SH, Barlow SE, et al. NASPGHAN clinical practice guideline for the diagnosis and treatment of nonalcoholic fatty liver disease in children. J Pediatr Gastroenterol Nutr. 2017;64(2):319-334. doi:10.1097/MPG.0000000000001482\n- Williams RF, Grewal H, Jamshidi R, et al. Updated APSA guidelines for the management of blunt liver and spleen injuries. J Pediatr Surg. 2023;58(8):1411-1418. doi:10.1016/j.jpedsurg.2023.03.012\n- Gates RL, Price M, Cameron DB, et al. Non-operative management of solid organ injuries in children: an APSA Outcomes and Evidence Based Practice Committee systematic review. J Pediatr Surg. 2019;54(8):1519-1526. doi:10.1016/j.jpedsurg.2019.01.012\n",
  "questoes": [
   {
-   "enunciado": "Tumor hepático maligno primário mais comum na criança:",
+   "enunciado": "Menino de 14 meses com massa única no fígado, plaquetas de 900 mil e alfafetoproteína de 300 mil. O diagnóstico mais provável é:",
    "opcoes": [
     "Hepatoblastoma",
     "Carcinoma hepatocelular",
+    "Hemangioma",
+    "Hamartoma mesenquimal",
+    "Neuroblastoma"
+   ],
+   "correta": 0,
+   "explicacao": "**Hepatoblastoma**: o maligno primário mais comum, até 3 anos. **Trombocitose** por trombopoetina. **CHC**: criança maior, doença de base. Alfafetoproteína **baixa** (< 100) piora.",
+   "ref": "Gore & Levine — Fígado pediátrico"
+  },
+  {
+   "enunciado": "Massa hepática com alfafetoproteína alta em criança de 11 anos. Por que hepatoblastoma cai na lista?",
+   "opcoes": [
+    "Só 5% ocorrem após os 4 anos",
+    "É tumor só de meninas",
+    "Só ocorre no recém-nascido",
+    "Não produz alfafetoproteína",
+    "Não dá massa única"
+   ],
+   "correta": 0,
+   "explicacao": "A mediana é de cerca de **18 meses** (Pio, 2025). Em **maiores**, pensar em **CHC**: hepatite B, tirosinemia, atresia biliar. **Fibrolamelar**: alfafetoproteína normal.",
+   "ref": "Gore & Levine — Fígado pediátrico"
+  },
+  {
+   "enunciado": "Bebê com língua grande e um lado do corpo maior. Até que idade a US a cada 3 meses e a alfafetoproteína buscam hepatoblastoma?",
+   "opcoes": [
+    "Cerca de 4 anos",
+    "3 meses",
+    "12 anos",
+    "18 anos",
+    "Só ao nascer"
+   ],
+   "correta": 0,
+   "explicacao": "**Beckwith-Wiedemann**: fígado até cerca de **4 anos** e **Wilms** até 7 a 8. Outros riscos: **peso muito baixo**, **polipose** (*APC*), trissomia 18.",
+   "ref": "Gore & Levine — Fígado pediátrico"
+  },
+  {
+   "enunciado": "Hepatoblastoma após dois ciclos: a massa encolheu 15%, mas a alfafetoproteína caiu de 500 mil para 2 mil. A leitura é:",
+   "opcoes": [
+    "Boa resposta",
+    "Progressão",
+    "Sem resposta",
+    "Recidiva",
+    "Erro do laboratório"
+   ],
+   "correta": 0,
+   "explicacao": "O **marcador** cai em escala logarítmica e reflete **célula viva**; o volume pode atrasar por necrose e **cálcio**. A queda também guia a hora da **cirurgia**.",
+   "ref": "Gore & Levine — Fígado pediátrico"
+  },
+  {
+   "enunciado": "Recém-nascido de 5 dias, com nódulo hepático vascular e alfafetoproteína de 60 mil. Isso significa:",
+   "opcoes": [
+    "Valor possível na idade",
+    "Hepatoblastoma certo",
+    "Metástase",
+    "Hepatite",
+    "Atresia biliar"
+   ],
+   "correta": 0,
+   "explicacao": "Ao nascer, chega a dezenas de **milhares** e cai até cerca de 8 meses a 1 ano. Comparar com **tabela** por idade e **repetir**: queda favorece benigno; subida, tumor.",
+   "ref": "Gore & Levine — Fígado pediátrico"
+  },
+  {
+   "enunciado": "Hepatoblastoma ressecável no fígado. A TC de tórax acha três nódulos de 6 mm. Isso muda:",
+   "opcoes": [
+    "O risco e a quimioterapia",
+    "Nada",
+    "A indicação de vacina",
+    "O nome do tumor",
+    "O PRETEXT de I para II"
+   ],
+   "correta": 0,
+   "explicacao": "O **pulmão** é o principal local de metástase. **M+** passa a alto **risco**. Nódulo que some com quimioterapia ainda permite cura. O **PRETEXT** mede só o **fígado**.",
+   "ref": "Gore & Levine — Fígado pediátrico"
+  },
+  {
+   "enunciado": "Tumor no lobo direito (setores anterior e posterior). Medial e lateral esquerdos livres. O PRETEXT é:",
+   "opcoes": [
+    "II",
+    "I",
+    "III",
+    "IV",
+    "0"
+   ],
+   "correta": 0,
+   "explicacao": "Conta-se quantos setores **vizinhos** estão livres: 3 = **I**; 2 = **II**; 1 = **III**; 0 = **IV**. Aqui, **dois** vizinhos livres. Lobo **caudado** é anotado à parte (**C**).",
+   "ref": "Gore & Levine — Fígado pediátrico"
+  },
+  {
+   "enunciado": "Tumor central nos setores anterior direito e medial esquerdo. Dois setores livres, mas nas pontas opostas. O PRETEXT é:",
+   "opcoes": [
+    "III",
+    "I",
+    "II",
+    "IV",
+    "0"
+   ],
+   "correta": 0,
+   "explicacao": "Os setores livres precisam ser **vizinhos**. Livre só **um** contíguo de cada lado: **III**. É a pegadinha da tumoração **central**. A cirurgia seria mesohepatectomia.",
+   "ref": "Gore & Levine — Fígado pediátrico"
+  },
+  {
+   "enunciado": "Hepatoblastoma encosta nas três veias hepáticas e entra na cava. A anotação e a consequência são:",
+   "opcoes": [
+    "V+; centro com transplante",
+    "P+; radioterapia",
+    "M+; só paliação",
+    "F+; ablação",
+    "E+; quimioterapia só"
+   ],
+   "correta": 0,
+   "explicacao": "**V**: veias hepáticas e **cava**. **P**: porta. **E**: extra-hepático. **F**: vários focos. **R**: ruptura. **V+** ou P+ com PRETEXT III e IV: avaliar **transplante** cedo.",
+   "ref": "Gore & Levine — Fígado pediátrico"
+  },
+  {
+   "enunciado": "Hepatoblastoma com três nódulos em setores separados. Após quimioterapia, dois somem na TC. Por que o cirurgião ainda se preocupa com esses locais?",
+   "opcoes": [
+    "Pode haver célula viva",
+    "São cicatriz sempre",
+    "Viram hemangioma",
+    "São cistos",
+    "São vasos"
+   ],
+   "correta": 0,
+   "explicacao": "**F+** (multifocal): nódulo que **some** pode ter doença. Tende-se a retirar toda a área ou **transplantar**. RM com **gadoxetato** acha focos pequenos.",
+   "ref": "Gore & Levine — Fígado pediátrico"
+  },
+  {
+   "enunciado": "Hepatoblastoma POSTTEXT IV, sem metástase, após quimioterapia. A melhor conduta é:",
+   "opcoes": [
+    "Transplante",
+    "Embolização apenas",
+    "Radioterapia",
+    "Nova quimioterapia por 1 ano",
+    "Cuidados paliativos"
+   ],
+   "correta": 0,
+   "explicacao": "Sem setor livre: **transplante**, com sobrevida de cerca de 80%. Metástase no pulmão que **sumiu** não impede. **POSTTEXT** é o PRETEXT refeito **após** quimioterapia.",
+   "ref": "Gore & Levine — Fígado pediátrico"
+  },
+  {
+   "enunciado": "Adolescente sem hepatite: massa com cicatriz central e cálcio. Na RM, que sinal da cicatriz aponta fibrolamelar, e não hiperplasia nodular focal?",
+   "opcoes": [
+    "Escura em T2",
+    "Clara em T2",
+    "Com realce tardio forte",
+    "Com gordura",
+    "Com fluxo"
+   ],
+   "correta": 0,
+   "explicacao": "**Fibrolamelar**: cicatriz **escura** em T2, cálcio, linfonodos. **HNF**: cicatriz **clara** em T2 que realça **tarde**, e capta gadoxetato. Alfafetoproteína normal.",
+   "ref": "Gore & Levine — Fígado pediátrico"
+  },
+  {
+   "enunciado": "Menina de 8 anos com dor e massa de 12 cm. A TC mostra \"cisto\"; a US mostra massa sólida. Essa discordância é típica de:",
+   "opcoes": [
     "Sarcoma embrionário",
-    "Angiossarcoma"
+    "Cisto simples",
+    "Abscesso",
+    "Hidatidose",
+    "Hemangioma"
    ],
    "correta": 0,
-   "explicacao": "Hepatoblastoma.",
+   "explicacao": "O **estroma mixoide** tem muita **água**: escuro na TC e **sólido** na US. De **6 a 10 anos**, alfafetoproteína normal. Tratar como cisto pode **romper** o tumor.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "Idade mediana do hepatoblastoma (Pio 2025):",
+   "enunciado": "Bebê de 3 meses com fígado enorme e nódulos azulados na pele. A adrenal tem massa de 3 cm. Em que estágio INRG essa doença pode regredir sozinha?",
    "opcoes": [
-    "Cerca de 18 meses",
-    "10 anos",
-    "Recém-nascido sempre",
-    "Adolescência"
+    "MS",
+    "M",
+    "L1",
+    "L2",
+    "IV-S com osso"
    ],
    "correta": 0,
-   "explicacao": "Só 5% após os 4 anos.",
+   "explicacao": "**MS**: menos de **18 meses**, metástases só em **pele, fígado e medula**. Prognóstico bom, salvo falta de ar por fígado grande ou *MYCN*. Catecolaminas na urina.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "Fator de risco para hepatoblastoma:",
+   "enunciado": "Observe a TC da massa que envolve os vasos. Em relação ao tumor de Wilms, essa massa costuma:",
    "opcoes": [
-    "Síndrome de Beckwith-Wiedemann",
-    "Doença celíaca",
-    "Asma",
-    "Síndrome de Down obrigatoriamente"
+    "Cercar a aorta e ter cálcio",
+    "Sair de dentro do rim",
+    "Invadir a veia renal",
+    "Poupar a linha média",
+    "Ser um cisto"
    ],
    "correta": 0,
-   "explicacao": "Também prematuridade, PAF e trissomia 18.",
-   "ref": "Gore & Levine — Fígado pediátrico"
-  },
-  {
-   "enunciado": "Marcador sérico elevado na maioria dos hepatoblastomas:",
-   "opcoes": [
-    "Alfa-fetoproteína",
-    "CA 19-9",
-    "CEA",
-    "Cromogranina"
-   ],
-   "correta": 0,
-   "explicacao": "Interpretar conforme a idade.",
-   "ref": "Gore & Levine — Fígado pediátrico"
-  },
-  {
-   "enunciado": "Por que a alfa-fetoproteína deve ser interpretada conforme a idade?",
-   "opcoes": [
-    "É fisiologicamente muito alta no recém-nascido",
-    "Nunca se altera",
-    "É sempre baixa no lactente",
-    "Só sobe em adultos"
-   ],
-   "correta": 0,
-   "explicacao": "Fisiologia.",
-   "ref": "Gore & Levine — Fígado pediátrico"
-  },
-  {
-   "enunciado": "Exame de imagem para metástases no estadiamento do hepatoblastoma:",
-   "opcoes": [
-    "TC de tórax",
-    "Cintilografia óssea sempre",
-    "PET obrigatório",
-    "US de tórax"
-   ],
-   "correta": 0,
-   "explicacao": "Pulmão.",
-   "ref": "Gore & Levine — Fígado pediátrico"
-  },
-  {
-   "enunciado": "O grupo PRETEXT é definido por:",
-   "opcoes": [
-    "Número de setores hepáticos contíguos livres de tumor",
-    "Tamanho em cm",
-    "Nível de alfa-fetoproteína",
-    "Histologia"
-   ],
-   "correta": 0,
-   "explicacao": "PRETEXT I: três setores contíguos livres.",
-   "ref": "Gore & Levine — Fígado pediátrico"
-  },
-  {
-   "enunciado": "PRETEXT IV significa:",
-   "opcoes": [
-    "Nenhum setor livre de tumor",
-    "Três setores livres",
-    "Tumor extra-hepático",
-    "Metástase pulmonar"
-   ],
-   "correta": 0,
-   "explicacao": "IV: todos os setores acometidos.",
-   "ref": "Gore & Levine — Fígado pediátrico"
-  },
-  {
-   "enunciado": "Fator de anotação 'V' no PRETEXT:",
-   "opcoes": [
-    "Envolvimento das veias hepáticas ou da cava",
-    "Veia porta",
-    "Vesícula",
-    "Volume tumoral"
-   ],
-   "correta": 0,
-   "explicacao": "P = porta.",
-   "ref": "Gore & Levine — Fígado pediátrico"
-  },
-  {
-   "enunciado": "Fator de anotação 'F' no PRETEXT:",
-   "opcoes": [
-    "Multifocalidade",
-    "Fibrose",
-    "Fístula",
-    "Fígado gorduroso"
-   ],
-   "correta": 0,
-   "explicacao": "Anotação.",
-   "ref": "Gore & Levine — Fígado pediátrico"
-  },
-  {
-   "enunciado": "Tratamento do hepatoblastoma irressecável após quimioterapia:",
-   "opcoes": [
-    "Transplante hepático",
-    "Radioterapia exclusiva",
-    "Observação",
-    "Embolização isolada curativa"
-   ],
-   "correta": 0,
-   "explicacao": "Transplante.",
-   "ref": "Gore & Levine — Fígado pediátrico"
-  },
-  {
-   "enunciado": "Carcinoma fibrolamelar: a cicatriz central tipicamente:",
-   "opcoes": [
-    "É hipointensa em T2 e não realça",
-    "É hiperintensa em T2 e realça tardiamente",
-    "Não existe",
-    "Capta gadoxetato"
-   ],
-   "correta": 0,
-   "explicacao": "Diferente da HNF.",
-   "ref": "Gore & Levine — Fígado pediátrico"
-  },
-  {
-   "enunciado": "Sarcoma embrionário indiferenciado tem aspecto:",
-   "opcoes": [
-    "Cístico na TC/RM e sólido no ultrassom",
-    "Sólido em todos os métodos",
-    "Calcificado sempre",
-    "Gorduroso"
-   ],
-   "correta": 0,
-   "explicacao": "Estroma mixoide.",
-   "ref": "Gore & Levine — Fígado pediátrico"
-  },
-  {
-   "enunciado": "Tumor cujas metástases causam hepatomegalia maciça no lactente:",
-   "opcoes": [
-    "Neuroblastoma",
-    "Tumor de Wilms",
-    "Linfoma de Hodgkin",
-    "Osteossarcoma"
-   ],
-   "correta": 0,
-   "explicacao": "Neuroblastoma.",
-   "ref": "Gore & Levine — Fígado pediátrico"
-  },
-  {
-   "enunciado": "TC (imagem): massa retroperitoneal que envolve os vasos e cruza a linha média. No lactente, esse tumor pode infiltrar o fígado de forma:",
-   "opcoes": [
-    "Difusa, com grande hepatomegalia",
-    "Sempre nodular única",
-    "Apenas biliar",
-    "Nunca"
-   ],
-   "correta": 0,
-   "explicacao": "Neuroblastoma.",
+   "explicacao": "**Neuroblastoma**: **envolve** vasos, cruza a linha média, **cálcio** em 80 a 90%, desloca o rim. **Wilms**: garra do rim, **empurra** vasos, invade a **veia**.",
    "ref": "Gore & Levine — Fígado pediátrico",
    "img": {
     "src": "img/abd_neuroblastoma_tc.jpg",
@@ -191,87 +206,94 @@
    }
   },
   {
-   "enunciado": "Tumor hepático benigno mais comum no lactente:",
+   "enunciado": "Bebê de 2 meses com vários nódulos hepáticos claros em T2 e manchas vermelhas na pele que crescem. A evolução natural é:",
    "opcoes": [
-    "Hemangioma hepático infantil",
-    "Adenoma",
-    "Hamartoma mesenquimal",
-    "HNF"
+    "Crescer e depois regredir",
+    "Aumentar até a idade adulta",
+    "Virar câncer na maioria",
+    "Romper em quase todos",
+    "Ficar do mesmo tamanho"
    ],
    "correta": 0,
-   "explicacao": "Hemangioma infantil.",
+   "explicacao": "O **hemangioma infantil** cresce até **6 a 12 meses** e involui em anos. Múltiplo, realce que vai da borda ao centro. Triagem de **tireoide** e coração.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "Marcador imuno-histoquímico do hemangioma infantil:",
+   "enunciado": "Biópsia de tumor vascular do fígado de lactente: endotélio GLUT-1 negativo. O tumor é:",
    "opcoes": [
-    "GLUT-1 positivo",
-    "GLUT-1 negativo",
-    "CD117",
-    "Calretinina"
+    "Hemangioma congênito",
+    "Hemangioma infantil",
+    "Hepatoblastoma",
+    "Angiossarcoma sempre",
+    "Metástase"
    ],
    "correta": 0,
-   "explicacao": "Congênito é GLUT-1 negativo.",
+   "explicacao": "**GLUT-1 positivo**: **infantil**. **Negativo**: **congênito** (ou malformação). O congênito já nasce **pronto**, é único e não responde a **propranolol**.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "Hemangioma hepático congênito:",
+   "enunciado": "US fetal de 34 semanas: massa vascular única no fígado, com cálcio. Ao nascer, ela já está no maior tamanho. O esperado no 1º ano é:",
    "opcoes": [
-    "Já formado ao nascer, GLUT-1 negativo, geralmente único, involução rápida",
-    "Surge após o nascimento e cresce no 1º ano",
-    "GLUT-1 positivo",
-    "Sempre maligno"
+    "Encolher rápido",
+    "Crescer até 1 ano",
+    "Dar metástase",
+    "Ficar igual sempre",
+    "Precisar de propranolol"
    ],
    "correta": 0,
-   "explicacao": "Congênito.",
+   "explicacao": "**Congênito** de involução rápida (**RICH**): centro com necrose, trombo e **cálcio**. Diferencial: **hepatoblastoma**: seguir alfafetoproteína e tamanho.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "Complicação endócrina dos hemangiomas hepáticos infantis multifocais ou difusos:",
+   "enunciado": "Lactente com fígado cheio de hemangiomas e TSH muito alto, apesar de dose alta de hormônio. O tumor produz uma enzima que:",
    "opcoes": [
-    "Hipotireoidismo por consumo",
-    "Hipertireoidismo",
-    "Diabetes insípido",
-    "Cushing"
+    "Inativa o hormônio",
+    "Produz TSH",
+    "Bloqueia o iodo",
+    "Destrói a tireoide",
+    "Imita o hormônio"
    ],
    "correta": 0,
-   "explicacao": "Desiodase tipo 3.",
+   "explicacao": "A **deiodinase tipo 3** degrada T4 e T3: hipotireoidismo por **consumo**, com dano ao **cérebro**. Dose **alta** de hormônio até o tumor regredir. Dosar em todo caso **difuso**.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "Complicação hemodinâmica do hemangioma hepático infantil:",
+   "enunciado": "Lactente com tumor vascular do fígado. A aorta afina logo abaixo do tronco celíaco. O que esse sinal traduz?",
    "opcoes": [
-    "Insuficiência cardíaca de alto débito",
-    "Hipotensão por baixo débito",
-    "Hipertensão portal pré-sinusoidal",
-    "Budd-Chiari"
+    "Desvio grande de sangue ao fígado",
+    "Coarctação da aorta abdominal",
+    "Arterite dos grandes vasos",
+    "Trombose",
+    "Desidratação"
    ],
    "correta": 0,
-   "explicacao": "Shunt.",
+   "explicacao": "Fluxo alto na **artéria hepática** com aorta **fina** abaixo e veias hepáticas largas: **alto débito**. Risco de **insuficiência cardíaca**. Remédio; **embolizar** se falha.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "Tratamento clínico do hemangioma hepático infantil:",
+   "enunciado": "Hemangiomas hepáticos infantis múltiplos com sintomas. Antes de iniciar propranolol, qual risco orientar à família?",
    "opcoes": [
-    "Propranolol",
-    "Quimioterapia com platina",
-    "Ressecção imediata sempre",
-    "Radioterapia"
+    "Hipoglicemia em jejum",
+    "Cegueira",
+    "Surdez",
+    "Cálculo renal",
+    "Hipertireoidismo"
    ],
    "correta": 0,
-   "explicacao": "Propranolol.",
+   "explicacao": "**Propranolol** é a 1ª linha. Dar **com** alimentação e parar se não come. Também **bradicardia** e broncoespasmo. Não funciona no **congênito**. Sem sintoma: seguir.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "Múltiplos hemangiomas cutâneos no lactente indicam:",
+   "enunciado": "Bebê de 7 semanas com seis hemangiomas pequenos na pele e bom estado. A partir de quantos se indica US do fígado?",
    "opcoes": [
-    "Ultrassom do fígado",
-    "TC de crânio",
-    "Cintilografia óssea",
-    "Nada"
+    "Cinco",
+    "Um",
+    "Dois",
+    "Vinte",
+    "Cinquenta"
    ],
    "correta": 0,
-   "explicacao": "Hemangiomas hepáticos.",
+   "explicacao": "**Cinco ou mais** na pele: US do **fígado**. Se há lesões: função da **tireoide** e coração. Um hemangioma só, mesmo grande, não é a mesma indicação.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
@@ -295,51 +317,55 @@
    }
   },
   {
-   "enunciado": "Ostertag-Hill 2025: volume residual médio do hemangioma hepático congênito aos 24 meses:",
+   "enunciado": "Hemangioma hepático congênito de 6 cm ao nascer. Aos 12 meses, tem 43% do volume. Segundo Ostertag-Hill (2025), a conduta é:",
    "opcoes": [
-    "16%",
-    "80%",
-    "100%",
-    "50%"
+    "Seguir; a média é essa",
+    "Biópsia por atraso",
+    "Transplante",
+    "Embolizar",
+    "Quimioterapia"
    ],
    "correta": 0,
-   "explicacao": "43% aos 12 meses.",
+   "explicacao": "Volume médio restante: **43%** aos 12 meses e **16%** aos 24. Queda **mais lenta** ou crescimento após os primeiros meses pede rever o diagnóstico.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "Ostertag-Hill 2025: efeito do tratamento clínico na involução do hemangioma congênito:",
+   "enunciado": "Família pede remédio para acelerar a involução de hemangioma congênito sem sintomas. O estudo de Ostertag-Hill (2025) mostrou que o remédio:",
    "opcoes": [
-    "Não acelerou a involução",
-    "Acelerou muito",
-    "Impediu a involução",
-    "Causou malignização"
+    "Não acelera",
+    "Dobra a velocidade",
+    "Cura em 1 mês",
+    "Causa câncer",
+    "Só age na menina"
    ],
    "correta": 0,
-   "explicacao": "Sem diferença.",
+   "explicacao": "O **congênito** (GLUT-1 negativo) involui **sozinho**. Tratar as **complicações**: insuficiência cardíaca, plaquetas baixas. Diferente do **infantil**, que responde a propranolol.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "Hamartoma mesenquimal:",
+   "enunciado": "Menino de 15 meses com massa de cistos no fígado, com septos, sem elevação real da alfafetoproteína. Por que retirar, se é benigno?",
    "opcoes": [
-    "Massa multicística grande antes dos 2 anos",
-    "Tumor sólido calcificado do adolescente",
-    "Sempre maligno",
-    "Lesão gordurosa"
+    "Pode virar sarcoma",
+    "Sempre rompe",
+    "Dá metástase",
+    "É infeccioso",
+    "Dá hepatite"
    ],
    "correta": 0,
-   "explicacao": "Benigno.",
+   "explicacao": "O **hamartoma mesenquimal** é raro virar **sarcoma embrionário** (alteração em 19q13). Cistos sem comunicação com ductos. Alfafetoproteína pode subir **pouco**.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "Adenoma hepatocelular na criança associa-se a:",
+   "enunciado": "Menina de 12 anos com glicogenose tipo I e vários nódulos com gordura no fígado. Um cresceu e perdeu a gordura. O temor é:",
    "opcoes": [
-    "Glicogenose tipo I e shunts portossistêmicos congênitos",
-    "Atresia de esôfago",
-    "Hirschsprung",
-    "Doença celíaca"
+    "Carcinoma hepatocelular",
+    "Hepatoblastoma tardio",
+    "Hemangioma gigante",
+    "Abscesso por fungo",
+    "Cisto"
    ],
    "correta": 0,
-   "explicacao": "Associações.",
+   "explicacao": "**Adenomas** surgem na **glicogenose I** e em **shunt** congênito, e no uso de anabolizantes. Podem **sangrar** ou virar **CHC**. RM **anual**; controle da dieta reduz.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
@@ -363,51 +389,55 @@
    }
   },
   {
-   "enunciado": "Consequência dos shunts portossistêmicos congênitos:",
+   "enunciado": "Criança com cansaço e baixa oxigenação. TC: porta ligada direto à cava. Bolhas no eco com contraste chegam tarde ao átrio esquerdo. A complicação é:",
    "opcoes": [
-    "Hiperamonemia, síndrome hepatopulmonar e nódulos hepáticos",
-    "Atresia biliar",
-    "Cisto de colédoco",
-    "Estenose pilórica"
+    "Síndrome hepatopulmonar",
+    "Embolia de pulmão",
+    "Comunicação atrial",
+    "Asma",
+    "Fibrose cística"
    ],
    "correta": 0,
-   "explicacao": "Falta de fluxo portal trófico.",
+   "explicacao": "Sangue do intestino **pula** o fígado (**Abernethy**): **amônia** alta, hepatopulmonar, hipertensão pulmonar e **nódulos**. Fechar o **shunt** reverte. Comunicação atrial: bolhas **cedo**.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "Shunts intra-hepáticos congênitos frequentemente:",
+   "enunciado": "Triagem neonatal com galactose alta, sem defeito de enzima. US: ligação de 3 mm entre porta e veia hepática dentro do fígado. A conduta inicial é:",
    "opcoes": [
-    "Fecham espontaneamente no 1º ou 2º ano",
-    "Sempre exigem cirurgia",
-    "Malignizam",
-    "Causam atresia"
+    "Seguir; pode fechar só",
+    "Transplante",
+    "Embolizar já",
+    "Cirurgia de Kasai",
+    "Dieta por toda a vida"
    ],
    "correta": 0,
-   "explicacao": "Evolução.",
+   "explicacao": "Os **intra-hepáticos** muitas vezes **fecham** no 1º a 2º ano. Persistindo com sintoma: **fechar**. Os **extra-hepáticos** não fecham sozinhos. Doppler e **amônia** no controle.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "Causa associada à obstrução extra-hepática da veia porta na criança:",
+   "enunciado": "Menino de 5 anos vomita sangue. Fígado normal, baço grande. Foi prematuro, internado 2 meses. O dado do berçário que explica é:",
    "opcoes": [
-    "Cateterização da veia umbilical neonatal",
-    "Obesidade",
-    "Esteatose",
-    "Hepatite A"
+    "Cateter na veia umbilical",
+    "Transfusão de plaquetas",
+    "Fototerapia prolongada",
+    "Sonda gástrica",
+    "Surfactante"
    ],
    "correta": 0,
-   "explicacao": "Cavernoma.",
+   "explicacao": "O **cateter umbilical** pode causar **trombose da porta** e, depois, **cavernoma**. Também onfalite e sepse. Muitos não têm **causa** achada.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "TC (imagem): colaterais tortuosas no hilo no lugar do tronco portal. Na criança, esse quadro causa:",
+   "enunciado": "Observe a TC com vasos tortuosos no hilo. A função do fígado é boa. O que o cavernoma pode causar na via biliar?",
    "opcoes": [
-    "Hipertensão portal com função hepática preservada",
-    "Insuficiência hepática aguda",
-    "Atresia biliar",
-    "Esteatose"
+    "Estreitamento por colaterais",
+    "Fístula com o duodeno",
+    "Cisto do colédoco",
+    "Fístula",
+    "Verme"
    ],
    "correta": 0,
-   "explicacao": "Cavernoma portal.",
+   "explicacao": "**Biliopatia portal**: colaterais comprimem o **colédoco**. O sangramento por **varizes** é bem tolerado, pois o fígado funciona. Crescimento e atenção podem ser afetados.",
    "ref": "Gore & Levine — Fígado pediátrico",
    "img": {
     "src": "img/abd_cavernoma_portal.jpg",
@@ -418,39 +448,42 @@
    }
   },
   {
-   "enunciado": "Cirurgia que restaura fluxo portal no cavernoma da criança:",
+   "enunciado": "Cavernoma em menina de 6 anos. Antes do shunt meso-Rex, que veia a imagem deve mostrar aberta?",
    "opcoes": [
-    "Shunt meso-Rex",
-    "TIPS",
-    "Kasai",
-    "Ladd"
+    "Porta esquerda no recesso de Rex",
+    "Tronco da porta no hilo",
+    "Veia umbilical no ligamento",
+    "Gástrica esquerda",
+    "Veia cava superior"
    ],
    "correta": 0,
-   "explicacao": "Meso-Rex.",
+   "explicacao": "O enxerto liga a **mesentérica superior** à **porta esquerda** e devolve sangue ao fígado. **Portografia** retrógrada (cunha) confirma. Shunt **esplenorrenal** só descomprime.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "NASPGHAN 2017: rastreamento da doença gordurosa em crianças obesas:",
+   "enunciado": "Menino obeso de 10 anos em consulta. A NASPGHAN (2017) indica rastrear gordura no fígado com:",
    "opcoes": [
-    "ALT, não ultrassom",
-    "Ultrassom anual",
-    "RM anual",
-    "Biópsia"
+    "ALT",
+    "US",
+    "TC",
+    "Biópsia",
+    "RM"
    ],
    "correta": 0,
-   "explicacao": "US não recomendado para rastreamento.",
+   "explicacao": "**ALT** entre **9 e 11 anos** nos obesos. A **US** erra na gordura **leve** e não serve de triagem. ALT **> 80**, ou acima do dobro por 3 meses: investigar outras causas.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "US (imagem): fígado mais ecogênico que o córtex renal. Quantificação de gordura mais precisa:",
+   "enunciado": "Observe a US com fígado claro. Para medir se a dieta funcionou em 6 meses, o melhor é:",
    "opcoes": [
-    "Fração de gordura por densidade de prótons na RM",
-    "Radiografia",
-    "Cintilografia",
-    "Doppler"
+    "Fração de gordura na RM",
+    "Elastografia do fígado",
+    "Nova US pelo mesmo médico",
+    "TC sem contraste",
+    "Radiografia"
    ],
    "correta": 0,
-   "explicacao": "PDFF.",
+   "explicacao": "A **PDFF** mede a gordura em **%**; acima de cerca de **5%** é anormal. A US é **subjetiva**. **Elastografia** mede fibrose. A TC tem **radiação** e é pouco sensível.",
    "ref": "Gore & Levine — Fígado pediátrico",
    "img": {
     "src": "img/abd_esteatose_us.jpg",
@@ -461,39 +494,42 @@
    }
   },
   {
-   "enunciado": "Trauma hepático infantil fechado: base do tratamento não cirúrgico:",
+   "enunciado": "Duas crianças com laceração do fígado grau IV. A está normal; B segue com pressão baixa após sangue. O que decide a cirurgia?",
    "opcoes": [
-    "Estabilidade hemodinâmica",
-    "Grau da lesão na TC",
-    "Idade",
-    "Presença de líquido livre"
+    "O estado de B",
+    "O grau",
+    "A idade",
+    "O volume do hemoperitônio",
+    "O mecanismo"
    ],
    "correta": 0,
-   "explicacao": "Fisiologia.",
+   "explicacao": "A **hemodinâmica** decide, e não o grau. **A**: observar. **B**: cirurgia ou embolização. Mais de **90%** na criança são tratadas sem operar.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "APSA 2023: imagem de controle após trauma hepático:",
+   "enunciado": "Criança com laceração do fígado grau III, sem sintomas, na alta. A mãe pergunta quando será a TC de controle. Pela APSA (2023):",
    "opcoes": [
-    "Só para crianças sintomáticas",
-    "Sempre em 48 h",
-    "Sempre antes da alta",
-    "Semanal"
+    "Não é preciso",
+    "Em 7 dias",
+    "Em 1 mês",
+    "Em 6 meses",
+    "Todo ano"
    ],
    "correta": 0,
-   "explicacao": "Williams 2023.",
+   "explicacao": "Imagem só com **sintoma**: dor, febre, icterícia, sangue nas fezes (**hemobilia**). Se preciso, **US** com contraste ou Doppler. Limita **radiação**.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "TC (imagem): laceração hepática grau 4 em criança estável. Conduta mais provável:",
+   "enunciado": "Observe a TC da laceração em criança estável. Há foco de extravasamento, mas ela segue estável sem transfusão. A conduta é:",
    "opcoes": [
-    "Tratamento não cirúrgico com observação",
-    "Laparotomia imediata",
-    "Embolização profilática obrigatória",
-    "Transplante"
+    "Observar de perto",
+    "Embolizar sempre",
+    "Operar sempre",
+    "Dar alta",
+    "Repetir TC a cada 6 h"
    ],
    "correta": 0,
-   "explicacao": "Gates 2019: embolização só se sangramento contínuo.",
+   "explicacao": "Na criança, **extravasamento** isolado não obriga a **embolizar** (Gates, 2019). Intervir se há sangramento **clínico** contínuo. No adulto, o limiar é menor.",
    "ref": "Gore & Levine — Fígado pediátrico",
    "img": {
     "src": "img/abd_trauma_figado_lac.jpg",
@@ -504,27 +540,29 @@
    }
   },
   {
-   "enunciado": "Lesões em alvo no fígado e baço de criança neutropênica em recuperação sugerem:",
+   "enunciado": "Menino com leucemia sai da neutropenia e segue com febre. RM: focos pequenos no fígado e baço. Que fase os mostra melhor antes de calcificar?",
    "opcoes": [
-    "Candidíase hepatoesplênica",
-    "Hemangiomas",
-    "Hepatoblastoma",
-    "Esteatose focal"
+    "T2 e pós-contraste arterial",
+    "T1 sem contraste em fase",
+    "Colangio-RM com secretina",
+    "Colangio-RM",
+    "T1 fora de fase"
    ],
    "correta": 0,
-   "explicacao": "Microabscessos fúngicos.",
+   "explicacao": "Focos **claros** em T2, com realce em **anel** na arterial. **Candidíase**. Antifúngico por **meses**, sem atrasar a quimioterapia. A US pode ser **normal**.",
    "ref": "Gore & Levine — Fígado pediátrico"
   },
   {
-   "enunciado": "US (imagem): cisto hepático com membranas e septos. Em área endêmica, pensar em:",
+   "enunciado": "Observe a US com membranas. Cisto CE3a de 6 cm em criança de área rural. O tratamento usual é:",
    "opcoes": [
-    "Cisto hidático",
-    "Hamartoma mesenquimal",
-    "Hemangioma",
-    "Adenoma"
+    "Punção com escolicida e albendazol",
+    "Antibiótico na veia por 14 dias",
+    "Só observar com US anual",
+    "Transplante do fígado",
+    "Quimioterapia"
    ],
    "correta": 0,
-   "explicacao": "Equinococose.",
+   "explicacao": "**CE1** e **CE3a** (membrana solta): **PAIR** com **albendazol** ou cirurgia. **CE4 e CE5**: observar. **CE2** e CE3b: cirurgia. Preparar para **anafilaxia**.",
    "ref": "Gore & Levine — Fígado pediátrico",
    "img": {
     "src": "img/abd_hidatide_us.jpg",

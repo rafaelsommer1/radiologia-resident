@@ -4,135 +4,146 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Pâncreas pediátrico.\n- Trout AT, Ayyala RS, Murati MA, et al. Current state of imaging of pediatric pancreatitis: AJR expert panel narrative review. AJR Am J Roentgenol. 2021;217(2):265-277. doi:10.2214/AJR.21.25508\n- Trout AT, Anupindi SA, Browne LP, et al. Consensus reporting standards for CT, MRI, and MRCP of pediatric chronic pancreatitis. AJR Am J Roentgenol. 2025;224(6):e2532706. doi:10.2214/AJR.25.32706\n- Li Y, Dillman JR, Anton CG, et al. Secretin improves visualization of nondilated pancreatic ducts in children undergoing MRCP. AJR Am J Roentgenol. 2020;214(4):917-922. doi:10.2214/AJR.19.21798\n- Gariepy CE, Heyman MB, Lowe ME, et al. Causal evaluation of acute recurrent and chronic pancreatitis in children: consensus from the INSPPIRE group. J Pediatr Gastroenterol Nutr. 2017;64(1):95-103. doi:10.1097/MPG.0000000000001446\n- Wall JM. Clinical guideline highlights for the hospitalist: management of acute pancreatitis in the pediatric population. J Hosp Med. 2019;14(12):762-763. doi:10.12788/jhm.3285\n- Samuel AS, Boddu D, Patricia S, et al. Pediatric solid pseudopapillary neoplasm of the pancreas. J Indian Assoc Pediatr Surg. 2024;29(4):345-350. doi:10.4103/jiaps.jiaps_7_24\n- Pontrelli A, Di Meo G, Prete FP, et al. Management and outcomes of solid pseudopapillary neoplasm of the pancreas: a systematic review. Clin Exp Med. 2025;25(1):318. doi:10.1007/s10238-025-01733-9\n- Chittchang C, Netinatsunton N, Kritsaneepaiboon S. Pancreaticopleural fistula in a Thai boy with SPINK1 variant-related chronic pancreatitis: a case report and literature review. Asian Biomed (Res Rev News). 2022;16(2):99-107. doi:10.2478/abm-2022-0012\n",
  "questoes": [
   {
-   "enunciado": "Diagnóstico de pancreatite aguda na criança exige:",
+   "enunciado": "Menina com dor alta há 1 dia e lipase quatro vezes o limite. O residente pede TC \"para fechar pancreatite\". A resposta é:",
    "opcoes": [
-    "Dois de três critérios: dor, enzimas ≥ 3 vezes o limite e imagem",
-    "Sempre TC",
-    "Apenas amilase elevada",
-    "Biópsia"
+    "Já há dois critérios",
+    "TC é obrigatória",
+    "Falta a biópsia",
+    "Falta a amilase",
+    "Falta a RM"
    ],
    "correta": 0,
-   "explicacao": "Critérios.",
+   "explicacao": "Bastam **dois de três**: dor, enzima **≥ 3 vezes** o limite, imagem. **US** busca **cálculo**. TC fica para dúvida ou piora após **72 a 96 h**.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "Primeiro exame de imagem na pancreatite aguda pediátrica:",
+   "enunciado": "Menino com primeira pancreatite. A US mostra colédoco de 9 mm em fuso, sem cálculo. O próximo exame é:",
    "opcoes": [
-    "Ultrassom",
-    "TC com contraste imediata",
-    "CPRE",
+    "Colangio-RM",
+    "TC",
+    "Endoscopia",
+    "Cintilografia",
+    "Enema"
+   ],
+   "correta": 0,
+   "explicacao": "Colédoco **largo** na criança (> 3 a 4 mm) sugere **cisto do colédoco** ou obstrução. A **colangio-RM** mostra canal **comum longo**, divisum e cálculo.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "Pancreatite há 20 horas, criança piora pouco. TC feita agora sem necrose. Qual limite citar no laudo?",
+   "opcoes": [
+    "Pode aparecer depois",
+    "Necrose afastada",
+    "A TC não vê necrose",
+    "A criança não necrosa",
+    "O contraste causa necrose"
+   ],
+   "correta": 0,
+   "explicacao": "A **necrose** se define após **72 a 96 h**. TC cedo **subestima**. Indicar quando muda conduta. RM evita **radiação**. Necrose na criança é menos comum.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "Em pancreatite aguda na criança, a investigação difere da do adulto porque se deve buscar mais:",
+   "opcoes": [
+    "Anomalia, gene e remédio",
+    "Álcool",
+    "Câncer do pâncreas",
+    "Aterosclerose",
+    "Tabaco"
+   ],
+   "correta": 0,
+   "explicacao": "**Álcool** quase não ocorre. Causas: **biliar**, remédio, trauma, **anomalia** do ducto, doença sistêmica, metabólica (**triglicérides**, cálcio) e **gene**.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "Menina com leucemia linfoide, na indução, com dor forte e lipase alta. A droga suspeita é:",
+   "opcoes": [
+    "Asparaginase",
+    "Vincristina",
+    "Metotrexato",
+    "Prednisona",
+    "Dexrazoxano"
+   ],
+   "correta": 0,
+   "explicacao": "**L-asparaginase**: 2 a 18% têm pancreatite, muitas vezes **necrosante**. Se grave, **não** usar de novo. Também **valproato**, azatioprina, mesalazina. Risco de **trombose** junto.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "Menino caiu sobre o guidão ontem. TC inicial normal. Hoje, amilase sobe e há dor. A lesão mais provável que a TC perdeu é:",
+   "opcoes": [
+    "Corte do pâncreas",
+    "Laceração do baço",
+    "Lesão do rim",
+    "Hérnia",
+    "Fratura de costela"
+   ],
+   "correta": 0,
+   "explicacao": "Nas primeiras **12 a 24 h**, o pâncreas pode parecer **normal**. Repetir TC ou **colangio-RM**. Líquido entre pâncreas e **esplênica** é pista. Duodeno também.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "Bebê de 9 meses com pseudocisto do pâncreas. Os pais negam trauma. O próximo passo inclui:",
+   "opcoes": [
+    "Radiografias do esqueleto",
+    "Dieta sem gordura e alta",
+    "Biópsia da parede do cisto",
+    "Cirurgia já",
+    "Teste do suor apenas"
+   ],
+   "correta": 0,
+   "explicacao": "Trauma sem história em **bebê** que não anda: **maus-tratos**. Inventário ósseo, crânio e **fundo de olho**. Notificar. Causas genéticas vêm depois.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "TC de trauma: linha escura vertical no pâncreas, em frente à coluna. O lado da artéria mesentérica superior decide o grau. À esquerda dela, com ducto cortado, é AAST:",
+   "opcoes": [
+    "III",
+    "I",
+    "II",
+    "IV",
+    "V"
+   ],
+   "correta": 0,
+   "explicacao": "**III**: corte **distal** com lesão do ducto. **IV**: à **direita** da mesentérica (proximal). **V**: cabeça destruída. **I e II**: ducto íntegro.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "Duas crianças com laceração do pâncreas de mesmo tamanho. Uma evolui com fístula. O dado que faltou no laudo inicial foi:",
+   "opcoes": [
+    "Estado do ducto",
+    "Volume do baço",
+    "Nível da bexiga",
+    "Tamanho da vesícula",
+    "Idade óssea"
+   ],
+   "correta": 0,
+   "explicacao": "**Ducto** íntegro: tratar sem cirurgia. **Rompido**: pancreatectomia distal, **stent** ou observação em centro com experiência. Corte **> 50%** da espessura sugere ruptura.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "Trauma do pâncreas em menino de 8 anos estável. A TC é duvidosa quanto ao ducto. Qual exame vem antes da CPRE?",
+   "opcoes": [
+    "Colangio-RM com secretina",
+    "Cintilografia com hemácias",
+    "Seriografia do duodeno",
+    "US com Doppler",
     "Radiografia"
    ],
    "correta": 0,
-   "explicacao": "US.",
+   "explicacao": "A **colangio-RM** mostra corte e coleção que **enche** após secretina. **CPRE** confirma e permite **stent**, mas traz risco de pancreatite. **US** com contraste é opção.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "Momento ideal para TC na suspeita de necrose pancreática:",
+   "enunciado": "Observe a TC da coleção junto ao estômago. Se a coleção tivesse restos sólidos na RM, o nome correto seria:",
    "opcoes": [
-    "Após 72 a 96 horas do início",
-    "Na primeira hora",
-    "Nunca",
-    "Após 6 meses"
-   ],
-   "correta": 0,
-   "explicacao": "Necrose demora a se definir.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "Causa de pancreatite praticamente ausente na criança:",
-   "opcoes": [
-    "Álcool",
-    "Medicamentos",
-    "Trauma",
-    "Doença biliar"
-   ],
-   "correta": 0,
-   "explicacao": "Álcool.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "Medicamento classicamente associado a pancreatite na criança com leucemia:",
-   "opcoes": [
-    "L-asparaginase",
-    "Paracetamol",
-    "Amoxicilina",
-    "Salbutamol"
-   ],
-   "correta": 0,
-   "explicacao": "Também valproato e azatioprina.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "Mecanismo típico de trauma pancreático na criança:",
-   "opcoes": [
-    "Impacto do guidão da bicicleta no epigástrio",
-    "Queda de pé",
-    "Mordida de cão",
-    "Queimadura"
-   ],
-   "correta": 0,
-   "explicacao": "Compressão contra a coluna.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "Lactente com pancreatite traumática sem história compatível:",
-   "opcoes": [
-    "Considerar maus-tratos",
-    "Atribuir a virose",
-    "Ignorar",
-    "Pensar em divisum apenas"
-   ],
-   "correta": 0,
-   "explicacao": "Trauma não acidental.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "Local típico da transecção pancreática traumática:",
-   "opcoes": [
-    "Corpo, sobre a coluna vertebral",
-    "Cauda no hilo esplênico",
-    "Processo uncinado",
-    "Papila"
-   ],
-   "correta": 0,
-   "explicacao": "Coluna como bigorna.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "Fator que mais influencia a conduta no trauma pancreático:",
-   "opcoes": [
-    "Integridade do ducto pancreático principal",
-    "Volume do pâncreas",
-    "Nível de amilase isolado",
-    "Idade"
-   ],
-   "correta": 0,
-   "explicacao": "Ducto.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "Melhor exame não invasivo para avaliar o ducto no trauma pancreático:",
-   "opcoes": [
-    "Colangiorressonância (com secretina)",
-    "Radiografia",
-    "US convencional",
-    "Seriografia"
-   ],
-   "correta": 0,
-   "explicacao": "CPRM.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "TC (imagem): coleção líquida encapsulada junto ao estômago após mais de 4 semanas de pancreatite. Diagnóstico:",
-   "opcoes": [
+    "Necrose encapsulada",
     "Pseudocisto",
-    "Necrose encapsulada obrigatória",
-    "Coleção peripancreática aguda",
-    "Cistoadenoma"
+    "Coleção aguda",
+    "Abscesso",
+    "Cisto de duplicação"
    ],
    "correta": 0,
-   "explicacao": "Atlanta revisada.",
+   "explicacao": "Após **4 semanas** com parede: só **líquido** = **pseudocisto**; com **restos** = necrose **encapsulada**. Muda o dreno. Na criança, após **trauma**, muitos somem sozinhos.",
    "ref": "Gore & Levine — Pâncreas pediátrico",
    "img": {
     "src": "img/abd_pseudocisto.jpg",
@@ -143,15 +154,16 @@
    }
   },
   {
-   "enunciado": "US (imagem): pâncreas volumoso e hipoecoico. Em criança com pancreatite, o ultrassom é útil sobretudo para:",
+   "enunciado": "Observe a US do pâncreas grande e escuro. O pâncreas de um bebê sadio também pode parecer:",
    "opcoes": [
-    "Procurar cálculos, dilatação biliar e cisto de colédoco",
-    "Graduar necrose",
-    "Excluir divisum",
-    "Diagnosticar mutação genética"
+    "Mais claro que o fígado",
+    "Com cálcio",
+    "Sem ducto sempre",
+    "Com cistos",
+    "Com gás"
    ],
    "correta": 0,
-   "explicacao": "Causas biliares.",
+   "explicacao": "No **neonato** e prematuro, o pâncreas é **claro**. Na criança, igual ou pouco mais claro que o fígado. Na pancreatite: **escuro** ou normal; o ducto **> 1,5 a 2 mm** ajuda.",
    "ref": "Gore & Levine — Pâncreas pediátrico",
    "img": {
     "src": "img/us_pancreatite_aguda.jpg",
@@ -162,51 +174,55 @@
    }
   },
   {
-   "enunciado": "Função da secretina na colangiorressonância:",
+   "enunciado": "Colangio-RM com secretina: aos 5 minutos, o ducto alargou 1 mm e aos 10 voltou. O duodeno encheu. A leitura é:",
    "opcoes": [
-    "Distender transitoriamente os ductos e melhorar a visualização",
-    "Contraste venoso",
-    "Sedar a criança",
-    "Reduzir peristalse"
+    "Resposta normal",
+    "Estenose",
+    "Ruptura",
+    "Insuficiência grave",
+    "Divisum"
    ],
    "correta": 0,
-   "explicacao": "Secretina.",
+   "explicacao": "A **secretina** aumenta a secreção por **poucos minutos**. Ducto que **segue** largo após 10 a 15 min: obstrução na papila. Duodeno **vazio**: insuficiência.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "Li 2020: sensibilidade da CPRM sem secretina para variantes ductais na criança:",
+   "enunciado": "Colangio-RM sem secretina normal em criança com quatro pancreatites. Li (2020) achou sensibilidade de 37,5 a 50% para variantes. O passo é:",
    "opcoes": [
-    "Baixa (37,5% a 50%)",
-    "100%",
-    "90%",
-    "Não avaliada"
+    "Repetir com secretina",
+    "Encerrar a busca",
+    "TC",
+    "Laparotomia",
+    "Dieta e alta"
    ],
    "correta": 0,
-   "explicacao": "Secretina aumenta.",
+   "explicacao": "Ductos **finos** da criança passam sem secretina. Com ela, o **divisum** aparece mais. **Ecoendoscopia** é opção. Pedir também painel de **genes**.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "Variante ductal mais comum procurada na pancreatite aguda recorrente pediátrica:",
+   "enunciado": "Menina com três pancreatites e gene CFTR alterado. A colangio-RM mostra ducto dorsal que cruza o colédoco. O papel do divisum é:",
    "opcoes": [
-    "Pâncreas divisum",
-    "Ansa pancreatica",
-    "Pâncreas ectópico",
-    "Agenesia ventral"
+    "Um fator que se soma ao gene",
+    "A causa única da doença",
+    "Nenhum, é achado casual",
+    "Causa de tumor",
+    "Causa de diabetes"
    ],
    "correta": 0,
-   "explicacao": "Divisum.",
+   "explicacao": "**Divisum** está em 5 a 10% de todos. O risco sobe com **CFTR**, **SPINK1**. Tratar a **papila menor** só em casos escolhidos. É a variante mais comum.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "CPRM (imagem): colédoco cruzando ducto dorsal longo até a papila menor. Diagnóstico:",
+   "enunciado": "Observe a colangio-RM do ducto cruzado. Nesse paciente, a cateterização da papila maior mostra:",
    "opcoes": [
-    "Pâncreas divisum",
-    "Pâncreas anular",
-    "Junção biliopancreática anômala",
-    "Pancreatite crônica"
+    "Ducto ventral curto",
+    "Ducto até a cauda",
+    "Ausência de colédoco",
+    "Papila fechada",
+    "Cisto"
    ],
    "correta": 0,
-   "explicacao": "Ducto cruzado.",
+   "explicacao": "Pela **maior** saem **colédoco** e ducto **ventral** curto, que pode parecer cortado por tumor. A **menor** drena corpo e cauda. No **incompleto**, há ligação fina.",
    "ref": "Gore & Levine — Pâncreas pediátrico",
    "img": {
     "src": "img/rm_colangio_pancreas_divisum.jpg",
@@ -237,111 +253,120 @@
    }
   },
   {
-   "enunciado": "Agenesia do pâncreas dorsal associa-se a:",
+   "enunciado": "Menina com diabetes e vários baços. TC: só a cabeça do pâncreas. O estômago toca a veia esplênica. Esse contato se chama:",
    "opcoes": [
-    "Poliesplenia/heterotaxia e diabetes",
-    "Trissomia 21 obrigatória",
-    "Fibrose cística",
-    "Hirschsprung"
+    "Sinal do estômago dependente",
+    "Sinal do duplo ducto",
+    "Sinal da garra",
+    "Sinal do halo",
+    "Sinal do cometa"
    ],
    "correta": 0,
-   "explicacao": "Lateralidade.",
+   "explicacao": "Sem corpo e cauda, **estômago** ou alças ocupam o leito e encostam na **esplênica**. **Agenesia dorsal** liga-se à **poliesplenia**. Atrofia deixaria **gordura** e ducto.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "Pâncreas ectópico pode aparecer como:",
+   "enunciado": "Seriografia de adolescente: nódulo de 1,5 cm no antro com ponto de contraste no centro. O ponto é:",
    "opcoes": [
-    "Nódulo submucoso com umbilicação central no estômago ou duodeno",
-    "Massa retroperitoneal calcificada",
-    "Cisto hepático",
-    "Pólipo colônico pediculado"
+    "Ducto rudimentar",
+    "Úlcera de câncer",
+    "Bolha de ar",
+    "Vaso",
+    "Comida"
    ],
    "correta": 0,
-   "explicacao": "Ectopia.",
+   "explicacao": "O **pâncreas ectópico** fica a até **6 cm** do piloro, na **submucosa**. O umbigo é o **ducto**. Pode inflamar ou sangrar. Diferencial: GIST. Ecoendoscopia ajuda.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "Gene da pancreatite hereditária autossômica dominante:",
+   "enunciado": "Pai, avô e menino de 7 anos com pancreatite. Gene PRSS1. Que risco a longo prazo muda o seguimento?",
    "opcoes": [
-    "PRSS1",
-    "BRCA1",
-    "APC",
-    "RET"
+    "Câncer do pâncreas",
+    "Hepatoblastoma",
+    "Linfoma",
+    "Wilms",
+    "Cirrose"
    ],
    "correta": 0,
-   "explicacao": "Também SPINK1, CFTR, CTRC.",
+   "explicacao": "**Pancreatite hereditária** dominante (tripsina ativa). Risco de **câncer** até 40% aos 70 anos, pior com **tabaco**. **SPINK1**, **CTRC** e **CFTR** são modificadores.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "Definição de pancreatite aguda recorrente:",
+   "enunciado": "Criança com duas crises de pancreatite, com enzimas normais e sem dor entre elas. O ducto é regular. O nome é:",
    "opcoes": [
-    "Pelo menos dois episódios com resolução completa entre eles",
-    "Um episódio com necrose",
-    "Dor crônica contínua",
-    "Calcificações pancreáticas"
+    "Aguda recorrente",
+    "Crônica",
+    "Necrosante",
+    "Autoimune",
+    "Hereditária certa"
    ],
    "correta": 0,
-   "explicacao": "INSPPIRE.",
+   "explicacao": "**INSPPIRE**: **≥ 2** crises com **recuperação** (1 mês sem dor ou enzimas normais). **Crônica**: imagem com dano mais dor, insuficiência **exócrina** ou diabetes. Muitas evoluem.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "Trout 2025: prevalência da pancreatite crônica em crianças:",
+   "enunciado": "Serviço atende 500 mil crianças. Pela prevalência citada por Trout (2025), de 6 por 100 mil, quantas teriam pancreatite crônica?",
    "opcoes": [
-    "Cerca de 6 por 100.000",
-    "1 em 100",
-    "1 em 10",
-    "Nenhuma"
+    "30",
+    "3",
+    "300",
+    "6",
+    "60"
    ],
    "correta": 0,
-   "explicacao": "AJR 2025.",
+   "explicacao": "6 em 100 mil × 5 = **30**. É **rara**, com dor, faltas à escola e uso de opioide. Causa **genética** na maioria. **Imagem** define dano: ducto, cálcio, atrofia.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "Por que os critérios de imagem do adulto não servem todos para a criança (Trout 2025)?",
+   "enunciado": "Ducto do pâncreas de 2,5 mm em criança de 5 anos. Pelos critérios de adulto, seria normal. Segundo Trout (2025), o erro é:",
    "opcoes": [
-    "O pâncreas muda com o crescimento",
-    "A criança não tem ducto",
-    "A RM não funciona em crianças",
-    "Não há pancreatite crônica pediátrica"
+    "Ignorar o crescimento",
+    "Usar RM",
+    "Medir na cabeça",
+    "Usar secretina",
+    "Medir em jejum"
    ],
    "correta": 0,
-   "explicacao": "Padronização pediátrica.",
+   "explicacao": "**Volume** e ducto crescem com a **idade**: 2,5 mm é **largo** aos 5 anos. Volume pequeno e sinal **baixo em T1** também indicam dano. Usar tabelas pediátricas.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "Melhor método para ver calcificações pancreáticas:",
+   "enunciado": "Pancreatite crônica em planejamento de cirurgia. A RM mostra falha escura no ducto. O exame que diz se é cálcio é:",
    "opcoes": [
-    "TC",
-    "RM",
+    "TC sem contraste",
+    "Nova RM",
+    "Cintilografia",
     "US com Doppler",
-    "Cintilografia"
+    "Seriografia"
    ],
    "correta": 0,
-   "explicacao": "Calcificações.",
+   "explicacao": "A **TC** é a melhor para **cálcio**; RM é ruim. Usar **baixa dose**. Cálculo que obstrui: endoscopia ou litotripsia. **Pancreatectomia total** com ilhotas em casos escolhidos.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "Derrame pleural volumoso em criança com pancreatite crônica sugere:",
+   "enunciado": "Menino com falta de ar e derrame grande à esquerda, com sangue. Amilase do líquido de 12 mil. O exame seguinte é:",
    "opcoes": [
-    "Fístula pancreaticopleural",
-    "Pneumonia lobar",
-    "Quilotórax congênito",
-    "Insuficiência cardíaca"
+    "Colangio-RM",
+    "Broncoscopia",
+    "Biópsia da pleura",
+    "Ecocardiograma",
+    "Mielograma"
    ],
    "correta": 0,
-   "explicacao": "Chittchang 2022.",
+   "explicacao": "Fístula **pancreaticopleural**: o ducto vaza pelo hiato até a pleura. A dor pode **faltar**. Tratar: jejum, octreotida, **stent**. Drenar só o tórax **recidiva**.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "RM (imagem): substituição lipomatosa completa do pâncreas em paciente com fibrose cística. Outro achado pancreático possível nessa doença:",
+   "enunciado": "Observe a RM com o pâncreas trocado por gordura. Adolescente com fibrose cística e gordura total tem quase certamente:",
    "opcoes": [
-    "Cistose pancreática",
-    "Pancreatoblastoma",
-    "Pâncreas anular",
+    "Insuficiência exócrina",
+    "Pancreatite de repetição",
+    "Câncer",
+    "Pseudocisto",
     "Insulinoma"
    ],
    "correta": 0,
-   "explicacao": "FC.",
+   "explicacao": "Sem ácinos: **esteatorreia**, enzimas por boca. **Pancreatite** ocorre em quem ainda tem **função**. **Cistose**: cistos de retenção no lugar do pâncreas. Seguir **diabetes**.",
    "ref": "Gore & Levine — Pâncreas pediátrico",
    "img": {
     "src": "img/rm_lipomatose_pancreas_fc.jpg",
@@ -352,147 +377,159 @@
    }
   },
   {
-   "enunciado": "Shwachman-Diamond: tríade:",
+   "enunciado": "Menina com esteatorreia, neutropenia e baixa estatura. O pâncreas é gordura, e o teste do suor, normal. A radiografia do joelho mostra:",
    "opcoes": [
-    "Insuficiência pancreática com lipomatose, neutropenia e disostose metafisária",
-    "Pancreatite, cálculos e diabetes",
-    "Divisum, cisto de colédoco e atresia",
-    "Pâncreas anular, Down e atresia"
+    "Metáfises irregulares",
+    "Fraturas em alça",
+    "Linha densa de chumbo",
+    "Osso em mármore",
+    "Luxação"
    ],
    "correta": 0,
-   "explicacao": "Ductos normais.",
+   "explicacao": "**Shwachman-Diamond**: segunda causa de insuficiência **exócrina** na criança. Disostose **metafisária**. Risco de **leucemia**. Ductos normais.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "Tumor pancreático mais comum na primeira infância:",
+   "enunciado": "Menino de 4 anos com massa grande e mista no pâncreas, com cálcio, que empurra vasos. O diagnóstico é:",
    "opcoes": [
     "Pancreatoblastoma",
-    "Adenocarcinoma ductal",
-    "Neoplasia sólida pseudopapilar",
-    "Cistoadenoma mucinoso"
-   ],
-   "correta": 0,
-   "explicacao": "Antes dos 10 anos.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "Marcador que pode estar elevado no pancreatoblastoma:",
-   "opcoes": [
-    "Alfa-fetoproteína",
-    "PSA",
-    "CA-125",
-    "Calcitonina"
-   ],
-   "correta": 0,
-   "explicacao": "AFP.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "Síndrome associada ao pancreatoblastoma:",
-   "opcoes": [
-    "Beckwith-Wiedemann",
-    "Marfan",
-    "Turner",
-    "Noonan"
-   ],
-   "correta": 0,
-   "explicacao": "BWS.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "Neoplasia sólida pseudopapilar ocorre tipicamente em:",
-   "opcoes": [
-    "Meninas adolescentes e mulheres jovens",
-    "Meninos lactentes",
-    "Idosos",
-    "Recém-nascidos"
-   ],
-   "correta": 0,
-   "explicacao": "Frantz.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "Aspecto típico da neoplasia sólida pseudopapilar:",
-   "opcoes": [
-    "Massa encapsulada sólido-cística com hemorragia",
-    "Lesão microcística em favo com cicatriz central",
-    "Massa infiltrativa hipovascular com dilatação ductal",
-    "Cisto unilocular simples"
-   ],
-   "correta": 0,
-   "explicacao": "Hemorragia: hipersinal T1.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "Samuel 2024 (série pediátrica de tumor de Frantz): localização predominante:",
-   "opcoes": [
-    "Cabeça do pâncreas",
-    "Cauda sempre",
-    "Processo uncinado exclusivo",
-    "Fora do pâncreas"
-   ],
-   "correta": 0,
-   "explicacao": "56% na cabeça.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "Pontrelli 2025: complicação pós-operatória mais comum na neoplasia sólida pseudopapilar:",
-   "opcoes": [
-    "Fístula pancreática",
-    "Diabetes imediato",
-    "Trombose portal",
-    "Íleo biliar"
-   ],
-   "correta": 0,
-   "explicacao": "Mais comum em cirurgias que preservam parênquima.",
-   "ref": "Gore & Levine — Pâncreas pediátrico"
-  },
-  {
-   "enunciado": "Tumor neuroendócrino pancreático mais comum na criança:",
-   "opcoes": [
+    "Adenocarcinoma",
+    "Pseudopapilar",
     "Insulinoma",
-    "Gastrinoma",
-    "VIPoma",
-    "Glucagonoma"
+    "Pancreatite focal"
    ],
    "correta": 0,
-   "explicacao": "Insulinoma.",
+   "explicacao": "O **pancreatoblastoma** é o mais comum na **1ª década**. Metástase no **fígado**. Difícil dizer a origem: **neuroblastoma** é diferencial. **Pseudopapilar**: menina adolescente.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "Síndromes a lembrar no tumor neuroendócrino pancreático pediátrico:",
+   "enunciado": "Massa entre fígado e pâncreas em criança de 3 anos, com alfafetoproteína de 9 mil. Além de hepatoblastoma, qual tumor eleva esse marcador?",
    "opcoes": [
-    "MEN1 e von Hippel-Lindau",
-    "Down e Turner",
-    "Marfan e Ehlers-Danlos",
-    "Alport"
+    "Pancreatoblastoma",
+    "Pseudopapilar",
+    "Neuroblastoma",
+    "Wilms",
+    "Linfoma"
    ],
    "correta": 0,
-   "explicacao": "Hereditárias.",
+   "explicacao": "**Alfafetoproteína** alta em parte dos **pancreatoblastomas** (até dois terços em séries). Olhar a **garra** do órgão e a artéria que nutre. **Germinativo** também eleva.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "Exame que localiza a forma focal do hiperinsulinismo congênito:",
+   "enunciado": "Recém-nascido com massa no pâncreas e onfalocele. Qual região genética pode ligar os dois?",
    "opcoes": [
-    "PET com 18F-DOPA",
-    "Cintilografia com MIBG",
-    "TC sem contraste",
-    "US convencional"
+    "11p15",
+    "22q11",
+    "7q31",
+    "5q21",
+    "13q14"
    ],
    "correta": 0,
-   "explicacao": "Forma focal operável.",
+   "explicacao": "**Beckwith-Wiedemann** (11p15): **pancreatoblastoma** (forma cística no neonato), hepatoblastoma, Wilms. Também hiperplasia de **ilhotas** com hipoglicemia. **5q21**: *APC*.",
    "ref": "Gore & Levine — Pâncreas pediátrico"
   },
   {
-   "enunciado": "RM/PET (imagem): linfoma com acometimento pancreático em jovem de 18 anos. Linfoma que infiltra o pâncreas na criança:",
+   "enunciado": "Menina de 14 anos com massa de 8 cm na cauda do pâncreas, com cápsula. O prognóstico após retirada completa é:",
    "opcoes": [
-    "Linfoma de Burkitt, entre outros",
-    "Hodgkin exclusivamente",
-    "Nenhum",
-    "Só MALT"
+    "Sobrevida acima de 95%",
+    "Sobrevida de 20%",
+    "Recidiva em todos",
+    "Metástase em 1 ano",
+    "Cirrose"
    ],
    "correta": 0,
-   "explicacao": "Linfoma pode simular pancreatite.",
+   "explicacao": "**Pseudopapilar** (Frantz): **baixo grau**. Mulher jovem. Mesmo com metástase, a sobrevida é longa. Ressecar com margem, sem romper. *CTNNB1*.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "RM de massa do pâncreas em adolescente: cápsula escura, centro com áreas claras em T1 com fat-sat e nível líquido. O T1 claro é:",
+   "opcoes": [
+    "Sangue",
+    "Gordura",
+    "Muco",
+    "Cálcio",
+    "Gás"
+   ],
+   "correta": 0,
+   "explicacao": "**Hemorragia** numa massa **com cápsula**, sólida e cística, é a assinatura da **pseudopapilar**. Realce **progressivo** da borda. **Neuroendócrino**: hipervascular na arterial.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "Tumor de Frantz em 16 crianças (Samuel, 2024). O local mais comum foi a cabeça, em 9 (56%). O que isso muda em relação à ideia de tumor da cauda?",
+   "opcoes": [
+    "Mais cirurgias de Whipple",
+    "Mais esplenectomia",
+    "Menos dor",
+    "Menos cirurgia",
+    "Mais quimioterapia"
+   ],
+   "correta": 0,
+   "explicacao": "Tumor na **cabeça** pede duodenopancreatectomia, com preservação do **piloro**, ou enucleação. Pode comprimir o **colédoco**, mas icterícia é rara: ele é **mole**.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "Menina operada de tumor pseudopapilar com enucleação. No 4º dia, o dreno tem amilase muito alta. Segundo Pontrelli (2025), essa complicação é:",
+   "opcoes": [
+    "A mais comum",
+    "Rara",
+    "Típica da ressecção ampla",
+    "Sinal de recidiva",
+    "Sinal de metástase"
+   ],
+   "correta": 0,
+   "explicacao": "**Fístula pancreática**: mais frequente nas técnicas que **poupam** o pâncreas. O ganho é menos **diabetes**. Coleção infectada: dreno guiado.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "Menino de 9 anos com desmaios em jejum e glicose de 38, com insulina alta. Na RM, o nódulo típico no pâncreas é:",
+   "opcoes": [
+    "Pequeno e muito vascular",
+    "Grande e necrótico",
+    "Cístico",
+    "Com gordura",
+    "Com cálcio grosso"
+   ],
+   "correta": 0,
+   "explicacao": "**Insulinoma**: < 2 cm, claro em T2, forte na **arterial**. **DOTATATE** pode falhar; **exendina** é melhor. Pensar em **MEN1**. Sangue e insulina na mesma hora.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "Adolescente com tumor neuroendócrino do pâncreas, cistos no pâncreas e nódulo na adrenal. O gene é:",
+   "opcoes": [
+    "VHL",
+    "MEN1",
+    "RET",
+    "APC",
+    "TP53"
+   ],
+   "correta": 0,
+   "explicacao": "**Von Hippel-Lindau**: cistos, neuroendócrino, **feocromocitoma**, hemangioblastoma, rim. **MEN1**: paratireoide, hipófise e vários tumores pequenos. Dosar **metanefrinas** antes de operar.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "Recém-nascido com hipoglicemia grave que não responde a diazóxido. O PET com DOPA capta um ponto no corpo do pâncreas. O tratamento é:",
+   "opcoes": [
+    "Retirar só o foco",
+    "Retirar 95% do pâncreas",
+    "Quimioterapia",
+    "Radioiodo",
+    "Transplante"
+   ],
+   "correta": 0,
+   "explicacao": "Forma **focal**: cirurgia limitada **cura**. **Difusa**: pancreatectomia quase total, com diabetes. US, TC e RM não separam. Genes *ABCC8* e *KCNJ11*.",
+   "ref": "Gore & Levine — Pâncreas pediátrico"
+  },
+  {
+   "enunciado": "Observe a RM e o PET do linfoma no pâncreas. O achado que afasta adenocarcinoma, mesmo com massa grande na cabeça, é:",
+   "opcoes": [
+    "Ducto pouco dilatado",
+    "Ducto muito dilatado",
+    "Atrofia da cauda",
+    "Vaso ocluído",
+    "Cálcio"
+   ],
+   "correta": 0,
+   "explicacao": "O **linfoma** (**Burkitt** na criança) é **homogêneo**, envolve vasos sem fechar e dilata pouco o ducto. Pode deixar o pâncreas todo **grosso**, como pancreatite. Biópsia.",
    "ref": "Gore & Levine — Pâncreas pediátrico",
    "img": {
     "src": "img/rm_pet_linfoma_pancreas.jpg",
@@ -503,15 +540,16 @@
    }
   },
   {
-   "enunciado": "US (imagem): pâncreas e tronco celíaco em corte transversal. Na criança, o pâncreas ao ultrassom é favorecido por:",
+   "enunciado": "Observe a US do pâncreas. Em criança com gás no estômago, que manobra melhora a imagem?",
    "opcoes": [
-    "Janela do lobo esquerdo do fígado e tamanho proporcionalmente maior",
-    "Gás intestinal abundante",
-    "Gordura retroperitoneal espessa",
-    "Calcificações"
+    "Dar água e usar o fígado como janela",
+    "Dar bário e virar de bruços",
+    "Prender a sonda no flanco direito",
+    "Dar refrigerante gelado",
+    "Deitar de bruços"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "**Água** desloca o gás e cria janela. O lobo **esquerdo** do fígado, grande na criança, ajuda. Compressão suave. Sonda **linear** nos pequenos.",
    "ref": "Gore & Levine — Pâncreas pediátrico",
    "img": {
     "src": "img/us_pancreas_normal_tronco_celiaco.jpg",

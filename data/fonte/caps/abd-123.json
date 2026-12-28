@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Parede abdominal, peritônio e mesentério pediátricos.\n- Bence CM, Wagner AJ. Abdominal wall defects. Transl Pediatr. 2021;10(5):1461-1469. doi:10.21037/tp-20-94\n- Mowrer AR, DeUgarte DA, Wagner AJ. Abdominal wall defects: a review of current practice guidelines. Clin Perinatol. 2022;49(4):943-953. doi:10.1016/j.clp.2022.07.004\n- Dreuning KMA, Ten Broeke CEM, Twisk JWR, et al. Diagnostic accuracy of preoperative ultrasonography in predicting contralateral inguinal hernia in children: a systematic review and meta-analysis. Eur Radiol. 2019;29(2):866-876. doi:10.1007/s00330-018-5625-6\n- Abdelmotaal YS, Taher H, Kaddah S, et al. Patent processus vaginalis: role of ultrasound in pediatric population with unilateral inguinal hernia and other predictors. Pediatr Surg Int. 2023;40(1):9. doi:10.1007/s00383-023-05576-x\n- Shinar S, Agrawal S, Ryu M, Van Mieghem T. Fetal meconium peritonitis: prenatal findings and postnatal outcome: a case series, systematic review, and meta-analysis. Ultraschall Med. 2022;43(2):194-203. doi:10.1055/a-1194-4363\n- Wong CWY, Wong KKY. Meconium peritonitis: a 22-year review in a tertiary referral center. J Pediatr Surg. 2022;57(8):1504-1508. doi:10.1016/j.jpedsurg.2021.10.006\n- He F, Yin Y, Huang L, Li H. Using prenatal MRI to define features of meconium peritonitis: an overall outcome. Clin Radiol. 2018;73(2):135-140. doi:10.1016/j.crad.2017.08.006\n- McCusker R, Gent R, Goh DW. Diagnosis and management of omental infarction in children: our 10 year experience with ultrasound. J Pediatr Surg. 2018;53(7):1360-1364. doi:10.1016/j.jpedsurg.2018.02.047\n- Wohlgemuth WA, Brill R, Dendl LM, et al. Abdominal lymphatic malformations. Radiologe. 2018;58(Suppl 1):29-33. doi:10.1007/s00117-017-0337-5\n- Wu W, Mo J, Tan K, et al. Misdiagnosis of scrotal and retroperitoneal lymphangioma in children. BMC Pediatr. 2023;23(1):551. doi:10.1186/s12887-023-04380-9\n",
  "questoes": [
   {
-   "enunciado": "US fetal (imagem): alças livres no líquido amniótico à direita da inserção do cordão, sem membrana. Diagnóstico:",
+   "enunciado": "Observe a US fetal com alças soltas à direita do cordão. No seguimento, qual achado mais preocupa quanto a atresia?",
    "opcoes": [
-    "Gastrosquise",
-    "Onfalocele",
-    "Hérnia umbilical fisiológica",
-    "Extrofia cloacal"
+    "Alça dilatada dentro do abdome",
+    "Alça solta com 8 mm de calibre",
+    "Estômago visível e cheio",
+    "Líquido normal",
+    "Bexiga cheia"
    ],
    "correta": 0,
-   "explicacao": "Defeito paraumbilical direito sem membrana.",
+   "explicacao": "**Gastrosquise**: alça **intra-abdominal** larga prevê **atresia** e quadro complexo. Também restrição de **crescimento** e óbito tardio: vigilância no 3º trimestre.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos",
    "img": {
     "src": "img/us_gastrosquise.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Esquema (imagem): vísceras herniadas na base do cordão, cobertas por membrana. Diagnóstico:",
+   "enunciado": "Observe o esquema do defeito coberto. Se o saco tivesse também coração e o esterno fosse aberto, pensar em:",
    "opcoes": [
-    "Onfalocele",
-    "Gastrosquise",
-    "Prune belly",
-    "Hérnia epigástrica"
+    "Pentalogia de Cantrell",
+    "Síndrome de Down",
+    "Associação VACTERL",
+    "Sequência de Potter",
+    "Gastrosquise"
    ],
    "correta": 0,
-   "explicacao": "Cordão inserido no saco.",
+   "explicacao": "**Cantrell**: onfalocele alta, esterno, **diafragma**, pericárdio e **coração**. Abaixo do umbigo: complexo **OEIS** (extrofia de cloaca). Membrana presente = onfalocele.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos",
    "img": {
     "src": "img/esq_onfalocele.jpg",
@@ -62,147 +64,159 @@
    }
   },
   {
-   "enunciado": "Até que idade gestacional as alças no cordão podem ser herniação fisiológica?",
+   "enunciado": "US com 11 semanas: alças na base do cordão, 5 mm, sem fígado. O casal está ansioso. A conduta é:",
    "opcoes": [
-    "Cerca de 12 semanas",
-    "Cerca de 20 semanas",
-    "Cerca de 28 semanas",
-    "Nunca são fisiológicas"
+    "Repetir após 12 semanas",
+    "Pedir cariótipo já",
+    "RM fetal nesta semana",
+    "Interromper a gestação",
+    "Cirurgia fetal"
    ],
    "correta": 0,
-   "explicacao": "Retorno até ~12 semanas.",
+   "explicacao": "A herniação **fisiológica** volta até cerca de **12 semanas** (CCN de 45 a 55 mm). Massa **> 7 mm**, com **fígado** ou após 12 semanas: onfalocele.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Característica materna típica da gastrosquise:",
+   "enunciado": "Gestante de 17 anos, fumante, com alfafetoproteína muito alta e feto com alças soltas. O cariótipo tende a ser:",
    "opcoes": [
-    "Mãe jovem",
-    "Idade materna avançada",
-    "Diabetes tipo 1",
-    "Hipertireoidismo"
+    "Normal",
+    "Trissomia 21",
+    "Trissomia 18",
+    "Monossomia X",
+    "Triploidia"
    ],
    "correta": 0,
-   "explicacao": "Mães jovens.",
+   "explicacao": "**Gastrosquise** ocorre em mães **jovens** e raramente tem anomalia **cromossômica**. Procurar **atresia** do intestino. **Onfalocele**: mães mais velhas, trissomias.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Associação típica da onfalocele:",
+   "enunciado": "Feto com onfalocele, língua grande e rins aumentados. O cariótipo é normal. O próximo teste é:",
    "opcoes": [
-    "Cardiopatias, aneuploidias e Beckwith-Wiedemann",
-    "Atresia intestinal isolada sem outras anomalias",
-    "Mãe adolescente sem outras anomalias",
-    "Nenhuma"
+    "Metilação de 11p15",
+    "Teste do suor",
+    "Gene APC",
+    "Gene CFTR",
+    "Gene FGFR3"
    ],
    "correta": 0,
-   "explicacao": "Avaliação completa e cariótipo.",
+   "explicacao": "**Beckwith-Wiedemann** não aparece no cariótipo comum. Onfalocele, **macroglossia**, vísceras grandes. Cuidar da **hipoglicemia** ao nascer. **Eco** fetal sempre.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Risco de aneuploidia na onfalocele é maior quando:",
+   "enunciado": "Dois fetos com onfalocele: A com fígado no saco; B só com alça. Qual tem maior risco de trissomia, e qual maior risco de pulmão pequeno?",
    "opcoes": [
-    "O saco contém só alças, sem fígado",
-    "O saco contém fígado",
-    "O defeito é à direita",
-    "Não há membrana"
+    "B; A",
+    "A; B",
+    "A; A",
+    "B; B",
+    "Sem diferença"
    ],
    "correta": 0,
-   "explicacao": "Onfalocele pequena.",
+   "explicacao": "**Só alça**: mais **aneuploidia**. **Gigante** com fígado: tórax estreito e **hipoplasia** pulmonar. Parto em centro terciário nos dois.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Beckwith-Wiedemann predispõe a:",
+   "enunciado": "Lactente com Beckwith-Wiedemann em US trimestral. Surge nódulo sólido de 2 cm no rim. O provável é:",
    "opcoes": [
-    "Hepatoblastoma e tumor de Wilms",
-    "Linfoma de Hodgkin",
-    "Feocromocitoma",
-    "Carcinoma de cólon"
+    "Tumor de Wilms",
+    "Neuroblastoma",
+    "Angiomiolipoma",
+    "Carcinoma renal",
+    "Abscesso"
    ],
    "correta": 0,
-   "explicacao": "Tumores embrionários; rastreamento com US.",
+   "explicacao": "**11p15**: **Wilms** e **hepatoblastoma**. US a cada **3 meses** até 7 a 8 anos, com alfafetoproteína até cerca de 4. **Nefroblastomatose**: placas homogêneas na borda.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Marcador sérico materno elevado na gastrosquise e na onfalocele:",
+   "enunciado": "Alfafetoproteína materna muito alta com 16 semanas. A idade gestacional está certa e o feto é único. O que revisar na US?",
    "opcoes": [
-    "Alfafetoproteína",
-    "Beta-hCG baixo isolado",
-    "Estriol alto",
-    "CA-125"
+    "Coluna e parede abdominal",
+    "Colo do útero e placenta",
+    "Só as mãos e o rosto",
+    "Só o crânio",
+    "Ovários"
    ],
    "correta": 0,
-   "explicacao": "AFP.",
+   "explicacao": "**Defeitos abertos**: tubo neural, **gastrosquise** (mais alta que na onfalocele). Também óbito, gêmeos, nefrose **congênita**, teratoma. Datação errada é a causa comum.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Onfalocele rota pode simular gastrosquise. Pista a favor de onfalocele:",
+   "enunciado": "Recém-nascido com vísceras expostas e sem membrana à vista. O fígado está fora e restos do saco cercam o cordão. O diagnóstico é:",
    "opcoes": [
-    "Fígado herniado e defeito na inserção do cordão",
-    "Defeito à direita do cordão normal",
-    "Alças espessadas",
-    "Mãe jovem"
+    "Onfalocele rota",
+    "Gastrosquise",
+    "Extrofia de bexiga",
+    "Prune belly",
+    "Hérnia umbilical"
    ],
    "correta": 0,
-   "explicacao": "Posição e conteúdo.",
+   "explicacao": "**Fígado** fora e cordão **no defeito** indicam onfalocele. Na **gastrosquise**, há pele entre cordão e defeito, à direita. A diferença pede **cariótipo** e eco.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Tríade da síndrome de prune belly:",
+   "enunciado": "Recém-nascido menino com abdome enrugado, testículos ausentes na bolsa e ureteres tortuosos. A causa de óbito precoce é:",
    "opcoes": [
-    "Deficiência da musculatura abdominal, dilatação urinária e criptorquidia",
-    "Onfalocele, macroglossia e macrossomia",
-    "Atresia de esôfago, anal e renal",
-    "Gastrosquise, atresia e volvo"
+    "Pulmão pequeno",
+    "Hepatite",
+    "Volvo",
+    "Sangramento",
+    "Leucemia"
    ],
    "correta": 0,
-   "explicacao": "Eagle-Barrett.",
+   "explicacao": "**Prune belly**: a obstrução urinária leva a pouco **líquido amniótico** e **hipoplasia** pulmonar. Uretra prostática **larga** sem válvula. Depois, o **rim** define a evolução.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Sinal radiográfico da extrofia vesical:",
+   "enunciado": "US fetal: a bexiga nunca é vista, o líquido é normal e há massa abaixo do cordão, que tem inserção baixa. O diagnóstico é:",
    "opcoes": [
-    "Diástase da sínfise púbica",
-    "Sinal da dupla bolha",
-    "Sinal de Rigler",
-    "Sinal do redemoinho"
+    "Extrofia de bexiga",
+    "Agenesia renal",
+    "Válvula de uretra",
+    "Gastrosquise",
+    "Hidronefrose"
    ],
    "correta": 0,
-   "explicacao": "Pube aberta.",
+   "explicacao": "**Extrofia**: bexiga **aberta** na parede. Radiografia: **púbis** afastado. Líquido **normal** exclui falta de urina. **Epispádia** associada. Fechar cedo.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Mecanismo da hérnia inguinal pediátrica:",
+   "enunciado": "Hérnia inguinal em menino de 6 meses. Em relação aos vasos epigástricos inferiores, o saco sai:",
    "opcoes": [
-    "Persistência do processo vaginal (hérnia indireta)",
-    "Fraqueza da parede posterior (direta)",
-    "Trauma",
-    "Hérnia femoral"
+    "Por fora deles",
+    "Por dentro deles",
+    "Abaixo do ligamento",
+    "Pelo umbigo",
+    "Pelo obturador"
    ],
    "correta": 0,
-   "explicacao": "Indireta.",
+   "explicacao": "**Indireta**: lateral aos epigástricos, pelo conduto **peritônio-vaginal** aberto. Direta (medial) é do **adulto**. Tratar: só **ligar** o saco, sem tela.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Fatores de risco para hérnia inguinal na criança:",
+   "enunciado": "Prematuro de 27 semanas vai receber alta. Por que examinar a virilha com atenção?",
    "opcoes": [
-    "Sexo masculino e prematuridade",
-    "Sexo feminino e pós-termo",
-    "Obesidade apenas",
-    "Idade escolar"
+    "Até um terço tem hérnia",
+    "Tem torção em todos",
+    "Tem trombose",
+    "Tem abscesso",
+    "Não é preciso"
    ],
    "correta": 0,
-   "explicacao": "Prematuros.",
+   "explicacao": "**Prematuridade** é o maior fator: até **30%** nos de peso muito baixo. Menino mais que menina; lado **direito**. Risco de **encarcerar** é maior no 1º ano.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "US (imagem): hérnia inguinal indireta com gordura, à esquerda, em adulto. Na menina, conteúdo que deve ser procurado e avaliado com Doppler:",
+   "enunciado": "Observe a US da hérnia. Em menina de 2 meses, o saco tem estrutura oval com pequenos cistos e sem Doppler. A conduta é:",
    "opcoes": [
-    "Ovário",
-    "Testículo",
-    "Baço",
-    "Rim"
+    "Cirurgia já",
+    "Reduzir com força",
+    "Alta",
+    "Antibiótico",
+    "Punção"
    ],
    "correta": 0,
-   "explicacao": "Ovário no canal de Nuck.",
+   "explicacao": "É o **ovário** na hérnia (canal de **Nuck**), com possível **torção**. Folículos são a pista. Mesmo com fluxo, operar **cedo**. Útero e tuba podem estar juntos.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos",
    "img": {
     "src": "img/us_hernia_inguinal_indireta.jpg",
@@ -213,27 +227,29 @@
    }
   },
   {
-   "enunciado": "Sinais de hérnia inguinal encarcerada ao US:",
+   "enunciado": "Bebê com caroço na virilha há 8 horas. A US mostra alça parada, com líquido e parede grossa. Qual órgão vizinho pode sofrer?",
    "opcoes": [
-    "Alça com líquido, parede espessa, sem peristalse e sem redução",
-    "Alça com peristalse que reduz",
-    "Apenas gordura móvel",
-    "Hidrocele simples"
+    "Testículo",
+    "Rim",
+    "Bexiga",
+    "Baço",
+    "Apêndice"
    ],
    "correta": 0,
-   "explicacao": "Encarceramento.",
+   "explicacao": "A hérnia **encarcerada** comprime os vasos do cordão: **infarto** do **testículo**. Reduzir se não há necrose e operar em 24 a 48 h. Sem redução: já.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "US (imagem): líquido anecoico ao redor do testículo em lactente. Diagnóstico:",
+   "enunciado": "Observe a US do líquido em volta do testículo do lactente. Sem mudança de volume e sem alça, a conduta é:",
    "opcoes": [
-    "Hidrocele",
-    "Torção testicular",
-    "Orquite",
-    "Varicocele"
+    "Esperar até 1 a 2 anos",
+    "Punção do líquido",
+    "Cirurgia nesta semana",
+    "Antibiótico",
+    "Orquiectomia"
    ],
    "correta": 0,
-   "explicacao": "Túnica vaginal.",
+   "explicacao": "A **hidrocele** some na maioria até **12 a 24 meses**. Varia no dia ou tem alça: **comunicante** ou hérnia. O testículo **não** toca o líquido na parte de trás.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos",
    "img": {
     "src": "img/us_hidrocele_lactente.jpg",
@@ -244,63 +260,68 @@
    }
   },
   {
-   "enunciado": "Hidrocele comunicante:",
+   "enunciado": "Menino de 4 anos: bolsa inchada à noite e normal pela manhã. O líquido vem:",
    "opcoes": [
-    "Processo vaginal pérvio; volume varia ao longo do dia",
-    "Processo vaginal fechado",
-    "Sempre infectada",
-    "Sempre bilateral"
+    "Do peritônio",
+    "Da uretra",
+    "Do testículo",
+    "Da pele",
+    "Do sangue"
    ],
    "correta": 0,
-   "explicacao": "Comunicante.",
+   "explicacao": "**Comunicante**: conduto **aberto** estreito, que deixa passar líquido, não alça. Após **2 anos**, operar como hérnia. Pressionar durante a US mostra o fluxo.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Equivalente da hidrocele do cordão na menina:",
+   "enunciado": "Menina de 3 anos com cisto liso na virilha, que não reduz e não muda com choro. A US não mostra ovário nem alça. O diagnóstico é:",
    "opcoes": [
-    "Hidrocele do canal de Nuck",
-    "Cisto de Gartner",
-    "Cisto de Bartholin",
-    "Cisto de úraco"
+    "Cisto do canal de Nuck",
+    "Linfonodo",
+    "Hérnia femoral",
+    "Lipoma",
+    "Aneurisma"
    ],
    "correta": 0,
-   "explicacao": "Nuck.",
+   "explicacao": "O canal de **Nuck** é o resto do **peritônio** no ligamento redondo. Forma de **vírgula**. Equivale à hidrocele do **cordão**. Um terço tem hérnia junto.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Dreuning 2019 (metanálise): US para processo vaginal contralateral pérvio, comparado à cirurgia:",
+   "enunciado": "US antes de cirurgia de hérnia mostra conduto aberto do outro lado, com sensibilidade de 93% e especificidade de 88% (Dreuning, 2019). Por que não operar sempre os dois lados?",
    "opcoes": [
-    "Sensibilidade 93% e especificidade 88%",
-    "Sensibilidade 50%",
-    "Especificidade 40%",
-    "Sem acurácia"
+    "Conduto aberto nem sempre vira hérnia",
+    "A US erra na metade",
+    "O lado esquerdo fecha aos 10 anos",
+    "A cirurgia não funciona",
+    "O conduto é artéria"
    ],
    "correta": 0,
-   "explicacao": "Mas superestima o risco de hérnia.",
+   "explicacao": "Muitos condutos **fecham** ou ficam sem sintoma. Hérnia do outro lado surge em cerca de **6 a 10%**. Pesar risco ao **ducto deferente** e aos vasos.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Abdelmotaal 2023: preditores de processo vaginal contralateral pérvio:",
+   "enunciado": "Qual criança com hérnia tem maior chance de conduto aberto do outro lado, segundo Abdelmotaal (2023)?",
    "opcoes": [
-    "Idade < 1 ano, hérnia à direita e defeito > 10 mm",
-    "Idade > 5 anos",
-    "Hérnia à esquerda",
-    "Sexo feminino"
+    "8 meses, à direita, defeito de 12 mm",
+    "6 anos, à direita, defeito de 5 mm",
+    "4 anos, à esquerda, defeito de 6 mm",
+    "9 anos, à esquerda, defeito de 4 mm",
+    "3 anos, à direita, defeito de 8 mm"
    ],
    "correta": 0,
-   "explicacao": "Preditores.",
+   "explicacao": "Preditores: menos de **1 ano**, lado **direito** e defeito **> 10 mm**. Ajudam a decidir quem merece **US** ou laparoscopia do outro lado.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "RX (imagem): decúbito lateral esquerdo com gás livre sobre o fígado. Causa mais comum de pneumoperitônio no prematuro em UTI:",
+   "enunciado": "Observe a radiografia em decúbito lateral com gás sobre o fígado. Em prematuro intubado e estável, sem sinais no abdome, outra origem do gás é:",
    "opcoes": [
-    "Perfuração por enterocolite necrosante",
-    "Apendicite",
-    "Úlcera péptica",
-    "Trauma"
+    "Tórax",
+    "Bexiga",
+    "Pele",
+    "Vesícula",
+    "Cateter venoso"
    ],
    "correta": 0,
-   "explicacao": "NEC.",
+   "explicacao": "Ar da ventilação pode ir do **pneumomediastino** ao abdome. Mas a causa **principal** é perfuração por **enterocolite**. Nível líquido e piora clínica favorecem **intestino**.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos",
    "img": {
     "src": "img/abd_pneumoperitonio_decubito.jpg",
@@ -311,51 +332,55 @@
    }
   },
   {
-   "enunciado": "Sinal da bola de futebol:",
+   "enunciado": "Recém-nascido deitado: área escura oval em todo o abdome. Duas faixas verticais que convergem à pelve, em V invertido, são:",
    "opcoes": [
-    "Grande coleção de gás livre no abdome anterior em decúbito dorsal",
-    "Alças em grão de café",
-    "Dupla bolha",
-    "Calcificação do pseudocisto"
+    "Artérias umbilicais",
+    "Ureteres",
+    "Bordas do reto",
+    "Costelas",
+    "Alças"
    ],
    "correta": 0,
-   "explicacao": "Pneumoperitônio maciço.",
+   "explicacao": "O gás desenha o **falciforme**, o úraco e as pregas **umbilicais** (V invertido). A oval é a **bola de futebol**. Volume grande. Cirurgia.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Sinal de Rigler:",
+   "enunciado": "Radiografia de prematuro: a parede da alça aparece como linha fina nítida dos dois lados. Antes de laudar gás livre, excluir:",
    "opcoes": [
-    "Visualização das duas faces da parede intestinal",
-    "Gás no espaço de Morison",
-    "Ar na veia porta",
-    "Nível hidroaéreo gástrico"
+    "Alças coladas",
+    "Pneumatose",
+    "Ascite",
+    "Cateter",
+    "Sonda"
    ],
    "correta": 0,
-   "explicacao": "Gás dentro e fora da alça.",
+   "explicacao": "**Falso Rigler**: duas alças com gás **encostadas**; a linha tem espessura de **duas** paredes. Decúbito **lateral** esquerdo resolve. **Pneumatose**: linha **dentro** da parede.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Perfuração intestinal espontânea do prematuro extremo difere da NEC por:",
+   "enunciado": "Prematuro de 25 semanas, 5 dias de vida, em indometacina. Abdome azulado e gás livre, sem pneumatose. O diagnóstico é:",
    "opcoes": [
-    "Ausência de pneumatose, geralmente no íleo terminal",
-    "Pneumatose extensa",
-    "Gás portal",
-    "Ocorrer só em termo"
+    "Perfuração isolada do íleo",
+    "Enterocolite no estágio II",
+    "Volvo do intestino médio",
+    "Íleo meconial",
+    "Hirschsprung"
    ],
    "correta": 0,
-   "explicacao": "SIP.",
+   "explicacao": "A **perfuração espontânea** ocorre na **1ª semana**, no **íleo** final, sem pneumatose nem gás portal. **Corticoide** com indometacina aumenta o risco. **Dreno** ou cirurgia.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "RX (imagem): grande massa com calcificação periférica deslocando alças em RN. Diagnóstico:",
+   "enunciado": "Observe a radiografia da massa com casca calcificada. Na US, o interior é claro com ecos. O sinal da \"tempestade de neve\" mostra:",
    "opcoes": [
-    "Pseudocisto meconial",
-    "Neuroblastoma",
-    "Teratoma",
-    "Hepatoblastoma"
+    "Mecônio espalhado",
+    "Gás na parede",
+    "Sangue coagulado",
+    "Pus",
+    "Gordura"
    ],
    "correta": 0,
-   "explicacao": "Peritonite meconial.",
+   "explicacao": "A US da **peritonite meconial**: ecos difusos entre as alças com focos de **cálcio**. **Pseudocisto**: contido. Diferencial: **teratoma**, duplicação, cisto de ovário.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos",
    "img": {
     "src": "img/rx_cisto_meconial_atresia_ileal.jpg",
@@ -366,99 +391,107 @@
    }
   },
   {
-   "enunciado": "Peritonite meconial resulta de:",
+   "enunciado": "US fetal de 26 semanas: focos claros com sombra na superfície do fígado e ascite. A infecção também entra na lista. Que dado favorece perfuração?",
    "opcoes": [
-    "Perfuração intestinal intraútero com peritonite química estéril",
-    "Infecção bacteriana neonatal",
-    "Trauma de parto",
-    "Ascite urinária"
+    "Alça dilatada",
+    "Placenta grossa",
+    "Cálcio no cérebro",
+    "Fígado com nódulos",
+    "Coração grande"
    ],
    "correta": 0,
-   "explicacao": "Estéril.",
+   "explicacao": "**Peritonite meconial**: cálcio na **superfície**, ascite, alça **larga**, polidrâmnio. **Infecção** (CMV): cálcio **dentro** do fígado e no cérebro. O mecônio é estéril.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Causa mais comum de peritonite meconial (Shinar 2022):",
+   "enunciado": "Recém-nascido com calcificações peritoneais e obstrução. Em Shinar (2022), a causa mais comum da peritonite meconial foi:",
    "opcoes": [
-    "Atresia do intestino delgado",
+    "Atresia do delgado",
+    "Íleo meconial",
+    "Volvo",
     "Hirschsprung",
-    "Má rotação",
-    "Duplicação"
+    "Intussuscepção"
    ],
    "correta": 0,
-   "explicacao": "52,2%.",
+   "explicacao": "**Atresia** em **52,2%**. O enema mostra **microcólon** se a obstrução é distal. Pesquisar **fibrose cística** mesmo assim.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Doença a investigar na peritonite meconial:",
+   "enunciado": "Peritonite meconial em feto. Os pais serão testados. Se ambos têm variante no CFTR, a chance de o feto ter a doença é de:",
    "opcoes": [
-    "Fibrose cística",
-    "Doença celíaca",
-    "Doença de Crohn",
-    "Anemia falciforme"
+    "25%",
+    "10%",
+    "50%",
+    "75%",
+    "100%"
    ],
    "correta": 0,
-   "explicacao": "~10%.",
+   "explicacao": "**Recessiva**: 1 em 4. Na peritonite meconial em geral, cerca de **10%** têm **fibrose cística**. Se há **íleo meconial**, a chance é muito maior.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Preditor mais forte de cirurgia neonatal na peritonite meconial (Shinar 2022):",
+   "enunciado": "Feto com peritonite meconial. Entre os achados, qual mais prevê cirurgia ao nascer, segundo Shinar (2022)?",
    "opcoes": [
-    "Pseudocisto meconial",
-    "Calcificação isolada",
-    "Polidrâmnio isolado",
-    "Sexo masculino"
+    "Pseudocisto",
+    "Cálcio isolado",
+    "Ascite leve",
+    "Polidrâmnio leve",
+    "Feto feminino"
    ],
    "correta": 0,
-   "explicacao": "OR 6,75.",
+   "explicacao": "**Pseudocisto**: razão de chances de **6,75**. **Cálcio** isolado tem bom prognóstico e muitos não operam. Alça dilatada também conta. Parto em centro com cirurgia.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Calcificações escrotais no RN podem ser explicadas por:",
+   "enunciado": "Recém-nascido com caroços duros no escroto que a US mostra com cálcio, fora do testículo. Para evitar orquiectomia, o que procurar?",
    "opcoes": [
-    "Peritonite meconial com processo vaginal pérvio",
-    "Torção testicular",
-    "Orquite",
-    "Hidrocele simples"
+    "Cálcio no abdome",
+    "Metástase no pulmão",
+    "Febre",
+    "Cálculo no rim",
+    "Fratura"
    ],
    "correta": 0,
-   "explicacao": "Comunicação peritônio-escroto.",
+   "explicacao": "**Periorquite meconial**: mecônio passou pelo conduto **aberto**. Cálcio no **peritônio** confirma. Regride. **Teratoma** fica **no** testículo.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Ascite urinária neonatal: causa mais típica:",
+   "enunciado": "Recém-nascido menino com ascite, bexiga de parede grossa e uretra posterior larga. Creatinina do líquido igual à da urina. O mecanismo é:",
    "opcoes": [
-    "Válvulas de uretra posterior",
-    "Atresia duodenal",
-    "Gastrosquise",
-    "Hérnia inguinal"
+    "Pressão alta rompe o fórnice",
+    "A linfa vazou pelo mesentério",
+    "O fígado deixou de filtrar",
+    "O peritônio inflamou",
+    "Porta fechou"
    ],
    "correta": 0,
-   "explicacao": "Urinoma.",
+   "explicacao": "**Válvula de uretra posterior**: a urina escapa pelo **fórnice** ou bexiga. A **ascite urinária** alivia a pressão e pode **proteger** o rim. Sonda e **cistografia**.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Ascite biliar no lactente sem atresia: causa a lembrar:",
+   "enunciado": "Lactente de 2 meses com ascite e hérnias que ficaram amarelo-esverdeadas. Fezes claras que variam. A US mostra ductos normais. O exame que confirma é:",
    "opcoes": [
-    "Perfuração espontânea do ducto biliar",
-    "Colecistite calculosa",
-    "Cisto de colédoco sem perfuração",
-    "Hemangioma"
+    "Cintilografia biliar",
+    "Urografia",
+    "TC sem contraste",
+    "Ecocardiograma",
+    "Linfografia"
    ],
    "correta": 0,
-   "explicacao": "Cintilografia mostra extravasamento.",
+   "explicacao": "Ruptura **espontânea** do ducto biliar: traçador no **peritônio**. **Paracentese** com bilirrubina alta. Diferente da **atresia**, a ascite vem cedo e o fígado é normal.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "US (imagem): líquido anecoico ao redor de alças e mesentério. Ascite quilosa neonatal se associa a:",
+   "enunciado": "Observe a US da ascite. Recém-nascido em leite materno: o líquido puncionado é leitoso, com triglicérides de 900. O tratamento inicial é:",
    "opcoes": [
-    "Malformação linfática ou lesão do ducto torácico",
-    "Válvulas de uretra",
-    "Atresia biliar",
-    "Gastrosquise"
+    "Dieta com triglicéride médio",
+    "Cirurgia no mesmo dia",
+    "Antibiótico e jejum curto",
+    "Cirurgia já",
+    "Quimioterapia"
    ],
    "correta": 0,
-   "explicacao": "Leitosa após alimentação.",
+   "explicacao": "**Quilosa**: **triglicérides > 110 a 200** e linfócitos. **Triglicéride médio** vai pela **porta**, sem linfa. Octreotida depois. Causa: malformação **linfática**. Em jejum, é clara.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos",
    "img": {
     "src": "img/us_ascite_alcas.jpg",
@@ -469,15 +502,16 @@
    }
   },
   {
-   "enunciado": "US (imagem): linfonodos mesentéricos aumentados em menina com dor em FID. Para diagnosticar adenite mesentérica é essencial:",
+   "enunciado": "Observe a US com linfonodos grandes. O apêndice mede 9 mm e não comprime. O laudo correto é:",
    "opcoes": [
-    "Demonstrar o apêndice normal",
-    "Ver calcificações",
-    "Fazer TC sempre",
-    "Demonstrar ascite"
+    "Apendicite",
+    "Adenite mesentérica",
+    "Linfoma",
+    "Crohn",
+    "Exame normal"
    ],
    "correta": 0,
-   "explicacao": "Diagnóstico de exclusão.",
+   "explicacao": "Linfonodos **acompanham** a apendicite. **Adenite** primária só com apêndice **normal**. Visto e normal, com linfonodos **≥ 8 mm** agrupados: adenite, com alta e retorno.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos",
    "img": {
     "src": "img/abd_adenite_mesenterica_us.jpg",
@@ -488,63 +522,68 @@
    }
   },
   {
-   "enunciado": "Infarto omental pediátrico (US):",
+   "enunciado": "Menino obeso com dor à direita. US: área clara de 5 cm sob a parede, sem fluxo, dolorosa à pressão. O apêndice é normal. A TC mostraria:",
    "opcoes": [
-    "Gordura hiperecoica não compressível e dolorosa à direita, sob a parede",
-    "Massa cística multiloculada",
-    "Alvo em FID",
-    "Calcificação com sombra"
+    "Gordura densa com raias",
+    "Alça grossa",
+    "Massa sólida com realce",
+    "Líquido em toda a pelve",
+    "Gás livre"
    ],
    "correta": 0,
-   "explicacao": "Criança com sobrepeso.",
+   "explicacao": "**Infarto do omento**: massa de **gordura** com raias, à **direita**, à frente do cólon. Peso e exercício são fatores. Leucócitos quase normais.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "McCusker 2018: conduta na maioria das crianças com infarto omental:",
+   "enunciado": "Infarto do omento em criança de 9 anos, com dor controlada. Pelo estudo de McCusker (2018), a maioria:",
    "opcoes": [
-    "Tratamento sem cirurgia (17 de 30)",
-    "Omentectomia sempre",
-    "Antibiótico venoso",
-    "Drenagem percutânea"
+    "Melhorou sem cirurgia",
+    "Precisou de colectomia",
+    "Teve abscesso",
+    "Teve recidiva",
+    "Precisou de dreno"
    ],
    "correta": 0,
-   "explicacao": "Conservador.",
+   "explicacao": "**17 de 30** foram tratadas sem cirurgia. Melhora em dias a 2 semanas. Dor que **persiste** ou dúvida: vídeo. O diagnóstico por **imagem** evita operar.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Massa cística multiloculada de septos finos no mesentério de criança, sem componente sólido:",
+   "enunciado": "Menina de 3 anos com barriga grande. US: cistos com septos finos entre as alças, sem parte sólida. Um dos cistos tem nível. Isso sugere:",
    "opcoes": [
-    "Malformação linfática",
-    "Cisto de duplicação",
-    "Teratoma",
-    "Linfoma"
+    "Sangue ou infecção no cisto",
+    "Transformação em câncer",
+    "Gás vindo do intestino",
+    "Gordura normal",
+    "Cálculo"
    ],
    "correta": 0,
-   "explicacao": "Realce só de paredes e septos.",
+   "explicacao": "**Malformação linfática** do mesentério: molda-se às alças. **Sangramento** a faz crescer rápido e doer. **Volvo** é outro risco. Ascite não tem **septos** nem empurra.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "Diferencia o cisto de duplicação da malformação linfática:",
+   "enunciado": "Cisto único de 4 cm junto ao íleo, parede com linha clara interna e escura externa. Em relação à malformação linfática, essa lesão:",
    "opcoes": [
-    "Assinatura intestinal (parede com camadas) e geralmente unilocular",
-    "Septos finos múltiplos",
-    "Conteúdo quiloso",
-    "Ausência de parede"
+    "Pode ter mucosa gástrica",
+    "É feita de linfa",
+    "Tem muitos septos",
+    "Muda de forma entre alças",
+    "Não se retira"
    ],
    "correta": 0,
-   "explicacao": "Gut signature.",
+   "explicacao": "**Duplicação**: **camadas** do intestino, em geral **um** cisto. Mucosa **gástrica** sangra e capta pertecnetato. **Linfática**: muitos cistos de parede **fina**.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos"
   },
   {
-   "enunciado": "TC (imagem): espessamento de alças e infiltração reticular do mesentério em linfangiectasia intestinal primária. Espectro de doença:",
+   "enunciado": "Observe a TC da linfangiectasia intestinal. A criança tem inchaço e diarreia. O sangue mostra:",
    "opcoes": [
-    "Anomalias linfáticas",
-    "Doença inflamatória intestinal",
-    "Neoplasia",
-    "Isquemia"
+    "Albumina e linfócitos baixos",
+    "Amilase e lipase altas",
+    "Ferro e ferritina altos",
+    "Ferro alto",
+    "Cálcio alto"
    ],
    "correta": 0,
-   "explicacao": "Linfático.",
+   "explicacao": "A linfa **vaza** para o intestino: perde **proteína**, linfócitos e **imunoglobulina**. Parede grossa, mesentério com raias. Biópsia confirma. Dieta com triglicéride **médio**.",
    "ref": "Gore & Levine — Parede abdominal, peritônio e mesentério pediátricos",
    "img": {
     "src": "img/tc_linfangiectasia_intestinal.jpg",
