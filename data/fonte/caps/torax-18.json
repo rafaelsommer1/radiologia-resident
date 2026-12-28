@@ -4,63 +4,68 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Doença pulmonar por fármacos e pneumonite actínica.\n- Johkoh T, Lee KS, Nishino M, et al. Chest CT diagnosis and clinical management of drug-related pneumonitis in patients receiving molecular targeting agents and immune checkpoint inhibitors: a position paper from the Fleischner Society. Radiology. 2021;298(3):550-566. doi:10.1148/radiol.2021203427\n- Tseng SC, Lee HY, Nishino M. Imaging of drug-related pneumonitis in oncology. Semin Respir Crit Care Med. 2022;43(6):887-898. doi:10.1055/s-0042-1755569\n- Wang X, Yang J, E J, et al. Imaging features and prognostic significance of immune checkpoint inhibitor-related pneumonitis in NSCLC. BMC Cancer. 2025;25(1):1192. doi:10.1186/s12885-025-14628-5\n- Balaji A, Hsu M, Lin CT, et al. Steroid-refractory PD-(L)1 pneumonitis: incidence, clinical features, treatment, and outcomes. J Immunother Cancer. 2021;9(1):e001731. doi:10.1136/jitc-2020-001731\n- Beeskow AB, Mura R, Kifjak D, et al. Immune checkpoint inhibitor-related pneumonitis: differential diagnosis strategies. Radiologie (Heidelb). 2026;66(3):189-198. doi:10.1007/s00117-026-01564-z\n- Pantoja-Burbano OA, Amaya-Trigos MA, Aluja-Jaramillo F, et al. Lung injury after precision radiotherapy: temporal evolution, potential pitfalls, and complications. RadioGraphics. 2026;46(5):e250076. doi:10.1148/rg.250076\n- De Bruycker A, Schneiders F, Gulstene S, et al. Evaluation of chest CT-scans following lung stereotactic ablative radiotherapy: challenges and new insights. Lung Cancer. 2024;193:107848. doi:10.1016/j.lungcan.2024.107848\n",
  "questoes": [
   {
-   "enunciado": "O diagnóstico de pneumonite por fármacos é essencialmente:",
+   "enunciado": "Vidro fosco novo em paciente que iniciou droga há 5 semanas. O que é necessário para atribuir à droga?",
    "opcoes": [
-    "De exclusão, com relação temporal e padrão compatível",
-    "Feito pela biópsia obrigatória",
-    "Feito por marcador sérico específico",
-    "Feito pelo padrão de TC, que identifica a droga"
+    "Excluir outras causas",
+    "Biópsia típica",
+    "Nível alto da droga",
+    "Eosinófilos no sangue",
+    "Padrão exclusivo na TC"
    ],
    "correta": 0,
-   "explicacao": "Fleischner 2021.",
+   "explicacao": "É diagnóstico de **exclusão** (Fleischner, 2021): **tempo**, **padrão** compatível, sem **infecção, edema** ou tumor. **Não há** achado exclusivo. Melhora ao **suspender** apoia.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Padrões de TC da pneumonite por fármacos segundo a Fleischner (2021):",
+   "enunciado": "Quatro TC de pacientes em uso de drogas. Qual tem o padrão de maior mortalidade?",
    "opcoes": [
-    "DAD, eosinofilia simples, PO, PH e PINE",
-    "PIU, PIDR, PIL e PPFE",
-    "Somente DAD",
-    "Nódulos, massas e cavidades"
+    "Vidro fosco difuso com tração e colapso atrás",
+    "Consolidação periférica que migra",
+    "Nódulos fracos no centro dos lóbulos",
+    "Opacidade leve que some em dias",
+    "Vidro fosco basal com pleura livre"
    ],
    "correta": 0,
-   "explicacao": "Abordagem por padrões.",
+   "explicacao": "Os padrões: **dano alveolar difuso** (o pior), **eosinofilia simples, organização, hipersensibilidade, PINE** (Fleischner, 2021). O **padrão** estima gravidade melhor que o nome da droga.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Sobre fármaco e padrão de TC:",
+   "enunciado": "Dois pacientes usam a mesma droga: um tem organização e outro, dano alveolar difuso. Isso afasta a droga em um deles?",
    "opcoes": [
-    "Um mesmo fármaco pode causar vários padrões",
-    "Cada droga tem padrão único",
-    "O padrão define a droga",
-    "Padrão não importa"
+    "Não; uma droga dá vários padrões",
+    "Sim; cada droga tem um",
+    "Sim; o segundo é infecção",
+    "Não; mas a dose foi errada",
+    "Sim; o primeiro é tumor"
    ],
    "correta": 0,
-   "explicacao": "Fleischner 2021.",
+   "explicacao": "A mesma droga pode causar **vários** padrões, e o mesmo padrão vem de **várias** drogas. O **laudo** descreve o **padrão** e a **extensão**, e o clínico liga ao tempo.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Padrão de pneumonite por ICI mais frequente:",
+   "enunciado": "Câncer de pulmão em anti-PD-1, com consolidações periféricas novas. Na coorte de Wang (2025), qual padrão respondeu por metade dos casos?",
    "opcoes": [
-    "Pneumonia organizante",
+    "Organização",
+    "PINE",
+    "Hipersensibilidade",
+    "Dano alveolar",
+    "Eosinofilia"
+   ],
+   "correta": 0,
+   "explicacao": "**Organização: 50%; PINE: 27,4%; hipersensibilidade: 5,9%; dano alveolar: 2%**. Ocorreu em **15%** de 680. **Progressão** do tumor e infecção são os diferenciais.",
+   "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
+  },
+  {
+   "enunciado": "Pneumonite por imunoterapia sem melhora após 72 horas de corticoide em dose alta. Que padrão é o mais ligado a isso?",
+   "opcoes": [
     "Dano alveolar difuso",
-    "PIU",
-    "Linfangite"
-   ],
-   "correta": 0,
-   "explicacao": "Wang 2025: 50%.",
-   "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
-  },
-  {
-   "enunciado": "Padrão de pneumonite por ICI associado a maior gravidade e refratariedade ao corticoide:",
-   "opcoes": [
-    "Dano alveolar difuso",
-    "Pneumonia organizante",
+    "Organização",
+    "Hipersensibilidade",
     "Eosinofilia simples",
-    "PH"
+    "PINE"
    ],
    "correta": 0,
-   "explicacao": "Balaji 2021.",
+   "explicacao": "A forma **refratária** foi **18,5%** dos casos encaminhados, mais com **dano alveolar**, e com alta **mortalidade** (Balaji, 2021). Usar **imunoglobulina, infliximabe ou micofenolato**. Reexcluir infecção.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
@@ -84,27 +89,29 @@
    }
   },
   {
-   "enunciado": "Pneumonite por inibidores de mTOR costuma ser:",
+   "enunciado": "Câncer de rim em everolimo: consolidações leves nas bases, sem sintomas. Qual a conduta?",
    "opcoes": [
-    "Frequente, geralmente leve, padrão PO, às vezes só radiológica",
-    "Rara e sempre fatal",
-    "Exclusivamente cavitária",
-    "Unilateral apical"
+    "Manter a droga e vigiar",
+    "Suspender para sempre",
+    "Corticoide em pulso",
+    "Biópsia cirúrgica",
+    "Trocar por imunoterapia"
    ],
    "correta": 0,
-   "explicacao": "Tseng 2022.",
+   "explicacao": "Os **inibidores de mTOR** causam pneumonite **frequente**, em geral **leve**, em padrão de **organização**. **Grau 1**: manter e repetir TC. **Sintoma**: suspender. Pode até acompanhar resposta do tumor.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Imagem: TC antes e no início dos sintomas, com vidro fosco difuso bilateral novo em paciente oncológico. Conduta interpretativa:",
+   "enunciado": "Observe a TC com vidro fosco difuso novo em paciente com câncer. Qual exame tem mais chance de mudar o tratamento?",
    "opcoes": [
-    "Considerar pneumonite por fármaco após excluir infecção",
-    "Diagnosticar fibrose idiopática",
-    "Ignorar",
-    "Diagnosticar asbestose"
+    "Lavado broncoalveolar",
+    "PET",
+    "Cintilografia óssea",
+    "RM do tórax",
+    "Marcador tumoral"
    ],
    "correta": 0,
-   "explicacao": "Diagnóstico de exclusão.",
+   "explicacao": "Antes de dar **corticoide**, excluir **pneumocistose**, vírus e bactéria. **Edema** e **hemorragia** também entram. A comparação com a TC **antes** do sintoma define que é novo.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica",
    "img": {
     "src": "img/tc_pneumonite_farmaco_vidro_fosco.jpg",
@@ -115,159 +122,172 @@
    }
   },
   {
-   "enunciado": "Início médio da pneumonite por ICI:",
+   "enunciado": "Imunoterapia iniciada em janeiro. Em que mês a pneumonite costuma surgir, em média, e ela pode vir depois do fim do tratamento?",
    "opcoes": [
-    "Cerca de 3 meses após a primeira dose",
-    "Primeiras 24 horas",
-    "Após 5 anos",
-    "Só após suspensão"
+    "Abril; sim",
+    "Janeiro; não",
+    "Dezembro; não",
+    "Fevereiro do outro ano; não",
+    "Janeiro; sim"
    ],
    "correta": 0,
-   "explicacao": "Beeskow 2026; Wang 2025: mediana 4,6 meses.",
+   "explicacao": "Em média, **3 meses** (Beeskow, 2026); mediana de **4,6** em outra coorte (Wang, 2025). Pode ir de **dias a mais de 1 ano**, e mesmo **após** suspender. Pode **reativar**.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Fatores de maior risco de pneumonite por ICI:",
+   "enunciado": "Qual paciente em imunoterapia tem maior risco de pneumonite?",
    "opcoes": [
-    "Câncer de pulmão, terapia combinada e radioterapia torácica",
-    "Melanoma cutâneo isolado sem tratamento",
-    "Idade < 20 anos",
-    "Uso de anti-hipertensivos"
+    "Câncer de pulmão, dupla, tórax irradiado",
+    "Melanoma, droga única",
+    "Câncer de rim, droga única",
+    "Câncer de cólon, sem radioterapia",
+    "Melanoma, com vitiligo"
    ],
    "correta": 0,
-   "explicacao": "Tseng 2022.",
+   "explicacao": "Somam risco: **câncer de pulmão**, **anti-PD-1 com anti-CTLA-4**, **radioterapia**, doença **intersticial** prévia e fumo. Rever a TC **antes** de começar.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Principal diagnóstico diferencial a excluir na pneumonite por ICI:",
+   "enunciado": "Paciente em pembrolizumabe com febre, tosse e consolidação em um lobo. Qual a hipótese a tratar enquanto se investiga?",
    "opcoes": [
-    "Infecção",
-    "Sequestro",
-    "Hamartoma",
-    "Bolha"
+    "Pneumonia bacteriana",
+    "Pneumonite grau 1",
+    "Metástase",
+    "Embolia gordurosa",
+    "Silicose"
    ],
    "correta": 0,
-   "explicacao": "Lavado se necessário.",
+   "explicacao": "**Infecção** é o diferencial principal. **Focal**, com febre e escarro: **antibiótico**. **Bilateral**, sem resposta: pneumonite. O **lavado** separa nos casos graves.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Amiodarona na TC sem contraste:",
+   "enunciado": "Homem com arritmia: consolidação periférica de 85 UH sem contraste, e fígado de 90 UH. O que dá essa densidade?",
    "opcoes": [
-    "Consolidações periféricas hiperatenuantes e fígado hiperdenso",
-    "Cistos apicais",
-    "Calcificações em casca de ovo",
-    "Placas pleurais"
+    "Iodo",
+    "Ferro",
+    "Cálcio",
+    "Cobre",
+    "Sangue"
    ],
    "correta": 0,
-   "explicacao": "Iodo da droga.",
+   "explicacao": "A **amiodarona** tem **37% de iodo** e meia-vida de **meses**. Fígado **denso** mostra exposição, não toxicidade. **Consolidação densa** sugere. **Ferro** e glicogênio também deixam o fígado denso.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Fator que aumenta a toxicidade pulmonar da bleomicina:",
+   "enunciado": "Jovem tratado de câncer de testículo há 1 ano será operado. O que o anestesista deve evitar?",
    "opcoes": [
-    "Oxigênio em alta concentração",
-    "Vitamina C",
-    "Exercício",
-    "Dieta pobre em sal"
+    "Oxigênio em excesso",
+    "Relaxante muscular",
+    "Soro gelado",
+    "Contraste iodado",
+    "Antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Também dose, idade, rim, radioterapia.",
+   "explicacao": "A **bleomicina** gera **radicais livres**: oxigênio alto pode causar **SDRA**. Outros riscos: **dose alta, idade, rim ruim, radioterapia**. Padrão de fibrose **basal** ou organização **nodular**, que imita metástase.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Padrão típico da toxicidade por metotrexato:",
+   "enunciado": "Psoríase em metotrexato: febre, tosse seca e nódulos fracos no centro dos lóbulos com vidro fosco. A dose foi baixa. Isso afasta a droga?",
    "opcoes": [
-    "Pneumonite de hipersensibilidade",
-    "Linfangite",
-    "Bronquiectasias centrais",
-    "PPFE"
+    "Não; não depende da dose",
+    "Sim; só com dose alta",
+    "Sim; exige um ano de uso",
+    "Não; mas exige rim ruim",
+    "Sim; exige álcool"
    ],
    "correta": 0,
-   "explicacao": "Também PINE.",
+   "explicacao": "A pneumonite por **metotrexato** é **hipersensibilidade**: qualquer dose, em geral no **primeiro ano**. **Pneumocistose** precisa ser excluída. **PINE** também ocorre.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Nitrofurantoína em uso prolongado causa:",
+   "enunciado": "Mulher de 74 anos usa nitrofurantoína há 3 anos e tem falta de ar progressiva, com reticulado nas bases. O que esperar ao suspender?",
    "opcoes": [
-    "Doença crônica (PINE/fibrose)",
-    "Sequestro pulmonar",
-    "Hamartoma",
-    "Aspergiloma"
+    "Melhora parcial",
+    "Cura em 2 dias",
+    "Piora obrigatória",
+    "Nenhuma relação",
+    "Febre"
    ],
    "correta": 0,
-   "explicacao": "Forma aguda também existe.",
+   "explicacao": "A forma **crônica** surge após **6 meses ou mais**: **PINE ou fibrose**, com ou sem autoanticorpos. Pode deixar **sequela**. A **aguda** surge em **dias**, com eosinófilos.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Fármaco associado a fibrose de predomínio superior tardia:",
+   "enunciado": "Adulto tratado de tumor cerebral na infância tem fibrose nos lobos superiores e ápices espessos 15 anos depois. Qual a droga?",
    "opcoes": [
-    "Carmustina (BCNU)",
-    "Amiodarona",
-    "Paracetamol",
-    "Metformina"
+    "Carmustina",
+    "Bleomicina",
+    "Metotrexato",
+    "Cisplatina",
+    "Vincristina"
    ],
    "correta": 0,
-   "explicacao": "Anos depois.",
+   "explicacao": "A **carmustina** causa fibrose **tardia** e **superior**, parecida com **fibroelastose**. **Bleomicina**: bases, em meses. **Ciclofosfamida** também pode ser tardia e superior.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Pneumonite por inibidores de EGFR:",
+   "enunciado": "Câncer de pulmão com mutação em EGFR e fibrose prévia inicia osimertinibe. Em 3 semanas, vidro fosco difuso. O que fazer?",
    "opcoes": [
-    "Menos frequente, mas pode ser grave (DAD)",
-    "Sempre leve",
-    "Inexistente",
-    "Só com radioterapia"
+    "Suspender e dar corticoide",
+    "Dobrar a dose",
+    "Manter e observar",
+    "Só antibiótico",
+    "Trocar por outro inibidor já"
    ],
    "correta": 0,
-   "explicacao": "Maior risco com DPI prévia.",
+   "explicacao": "A pneumonite por **inibidor de EGFR** é **menos comum**, mas pode ser **fatal** (**dano alveolar**). Risco maior com doença **intersticial** e em **japoneses**. Opacidade **leve e passageira** sem sintoma pode ser tolerada.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Grau 1 de pneumonite (CTCAE) significa:",
+   "enunciado": "Três pacientes: A, só achado na TC; B, tosse que limita a compra e o trabalho em casa; C, precisa de oxigênio. Quais os graus?",
    "opcoes": [
-    "Achado apenas radiológico, assintomático",
-    "Insuficiência respiratória",
-    "Óbito",
-    "Necessidade de ventilação"
+    "1, 2 e 3",
+    "0, 1 e 2",
+    "1, 1 e 2",
+    "2, 3 e 4",
+    "1, 3 e 5"
    ],
    "correta": 0,
-   "explicacao": "Graduação clínica.",
+   "explicacao": "**1**: só imagem; **2**: sintomas que limitam atividades **instrumentais**; **3**: limita o autocuidado, **oxigênio**; **4**: risco de vida; **5**: morte. A graduação é **clínica**, com a TC para extensão.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Pneumonite actínica após radioterapia convencional ocorre tipicamente:",
+   "enunciado": "Radioterapia de mama terminou há 2 meses. Tosse e vidro fosco no pulmão sob o campo. O que é, e quando seria tarde demais?",
    "opcoes": [
-    "1 a 3 meses após o tratamento",
-    "No primeiro dia",
-    "Após 10 anos",
-    "Antes do tratamento"
+    "Pneumonite; após 6 meses",
+    "Fibrose; após 1 mês",
+    "Infecção; após 1 semana",
+    "Recidiva; após 3 meses",
+    "Embolia; após 1 dia"
    ],
    "correta": 0,
-   "explicacao": "Até 6 meses.",
+   "explicacao": "A **pneumonite actínica** surge entre **1 e 3 meses** (até **6**). Depois, vem a **fibrose**. **Corticoide** se houver sintomas. Fora do campo: **organização** ou infecção.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Achado característico da lesão actínica:",
+   "enunciado": "Opacidade com limite reto que atravessa a fissura e ocupa partes de dois lobos. O que perguntar?",
    "opcoes": [
-    "Margens retilíneas que não respeitam lobos e fissuras",
-    "Distribuição centrolobular difusa",
-    "Predomínio subpleural basal bilateral simétrico",
-    "Nódulos perilinfáticos"
+    "Irradiou o tórax?",
+    "Tem asma?",
+    "Usa aspirina?",
+    "Tem gato?",
+    "Fumou ontem?"
    ],
    "correta": 0,
-   "explicacao": "Confinada ao campo.",
+   "explicacao": "O limite **geométrico**, que **não respeita** anatomia, é do **campo**. Na **SBRT** e na intensidade modulada, a forma é menos reta e segue o tumor. Consultar o **plano** de dose.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Fibrose actínica começa a se formar:",
+   "enunciado": "Doze meses após radioterapia, faixa densa com brônquios dilatados e volume reduzido, estável em dois exames. E se surgisse nova convexidade no terceiro ano?",
    "opcoes": [
-    "6 a 12 meses após o tratamento",
-    "1 semana",
-    "1 mês",
-    "Nunca"
+    "Suspeita de recidiva",
+    "Evolução normal",
+    "Pneumonite tardia",
+    "Infecção certa",
+    "Efeito do contraste"
    ],
    "correta": 0,
-   "explicacao": "Estabiliza em ~2 anos.",
+   "explicacao": "A **fibrose** começa entre **6 e 12 meses** e **estabiliza** em cerca de **2 anos**. Mudança **depois** disso, como massa ou borda **convexa**, pede **PET** e biópsia.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
@@ -291,123 +311,133 @@
    }
   },
   {
-   "enunciado": "Após radioterapia de alta precisão, a pneumonite surge em geral:",
+   "enunciado": "SBRT terminou há 3 meses. A TC mostra vidro fosco ao redor do tumor. Comparando com a radioterapia comum, o que se espera do tempo e da área?",
    "opcoes": [
-    "Por volta de 3 meses após o fim do tratamento",
-    "Em 1 semana",
-    "Após 5 anos",
-    "Durante a primeira fração"
+    "Mais tarde e mais localizada",
+    "Mais cedo e mais extensa",
+    "Imediata e difusa",
+    "Nunca ocorre",
+    "Igual em tudo"
    ],
    "correta": 0,
-   "explicacao": "Pantoja-Burbano 2026.",
+   "explicacao": "Com técnicas de **alta precisão**, a pneumonite surge por volta de **3 meses** e a fibrose, após **9** (Pantoja-Burbano, 2026). O **tamanho** do tumor não deve ser medido nessa fase.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "A fibrose após radioterapia de alta precisão pode evoluir por até:",
+   "enunciado": "Após SBRT, a fibrose ainda muda de forma no terceiro ano, sem captação nem abaulamento. Isso é compatível com benignidade?",
    "opcoes": [
-    "4 anos",
-    "1 mês",
-    "6 meses",
-    "10 anos"
+    "Sim; evolui até 4 anos",
+    "Não; para em 6 meses",
+    "Não; para em 1 ano",
+    "Sim; evolui por 15 anos",
+    "Não; sempre é tumor"
    ],
    "correta": 0,
-   "explicacao": "Pantoja-Burbano 2026.",
+   "explicacao": "A fibrose pode **evoluir por até 4 anos** (Pantoja-Burbano, 2026). Por isso, julgar pela **forma**: retração e **broncograma** são bons; **massa** e abaulamento, não.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Padrões de lesão após SBRT:",
+   "enunciado": "Um ano após SBRT, a TC mostra opacidade redonda de 3 cm onde havia tumor de 1,5 cm. Além de recidiva, o que pode ser?",
    "opcoes": [
-    "Modificado convencional, semelhante a massa ou a cicatriz",
-    "Somente miliar",
-    "Somente cavitário",
-    "Somente pleural"
+    "Fibrose local",
+    "Pneumotórax loculado",
+    "Infarto",
+    "Linfonodo",
+    "Hérnia"
    ],
    "correta": 0,
-   "explicacao": "Podem simular recidiva.",
+   "explicacao": "Os padrões tardios: **convencional modificado**, tipo **massa** e tipo **cicatriz**. A forma de massa **imita** recidiva. **Estabilidade**, broncograma e SUV em **queda** favorecem fibrose.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Achado de alto risco para recidiva após SBRT:",
+   "enunciado": "Após SBRT, qual sequência é a mais suspeita?",
    "opcoes": [
-    "Aumento progressivo após 12 meses com abaulamento das margens",
-    "Retração com bronquiectasias de tração estáveis",
-    "Margens retilíneas",
-    "Redução progressiva"
+    "Cresce em dois exames após 12 meses",
+    "Cresce aos 4 meses",
+    "Encolhe aos 12 meses",
+    "Estável por 2 anos",
+    "Surge vidro fosco aos 3 meses"
    ],
    "correta": 0,
-   "explicacao": "De Bruycker 2024.",
+   "explicacao": "Alto risco: **crescimento após 12 meses**, em exames **seguidos**, borda **convexa**, perda de **margem reta** e do **broncograma**, crescimento **vertical**. Cada um sozinho é pouco específico (De Bruycker, 2024).",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Perda do broncograma aéreo na opacidade pós-SBRT sugere:",
+   "enunciado": "Opacidade após SBRT tinha brônquios com ar; agora, eles sumiram. O que os preencheu, na hipótese mais grave?",
    "opcoes": [
+    "Tumor",
+    "Ar",
+    "Gordura",
+    "Cálcio",
+    "Contraste"
+   ],
+   "correta": 0,
+   "explicacao": "A **perda do broncograma** é achado de **alto risco**. **Muco** e infecção também podem encher os brônquios. Confirmar com **PET** e **biópsia** se houver tratamento possível.",
+   "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
+  },
+  {
+   "enunciado": "De 50 pacientes tratados com SABR, quantos podem mostrar alterações benignas do pulmão (De Bruycker, 2024)?",
+   "opcoes": [
+    "Até 45",
+    "Até 5",
+    "Até 15",
+    "Até 25",
+    "Até 2"
+   ],
+   "correta": 0,
+   "explicacao": "**Até 90%**: a mudança é a **regra**. Por isso, **RECIST** falha, e decisões exigem **achados acionáveis** e reunião **multidisciplinar**. Laudos devem citar data e **dose**.",
+   "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
+  },
+  {
+   "enunciado": "Radioterapia há 2 anos, com cicatriz estável. Após iniciar docetaxel, opacidade nova só no antigo campo. O que é?",
+   "opcoes": [
+    "Reativação pela droga",
     "Recidiva",
-    "Fibrose estável",
-    "Pneumonite inicial",
-    "Artefato"
+    "Pneumonia comum",
+    "Edema",
+    "Embolia"
    ],
    "correta": 0,
-   "explicacao": "Achado de alto risco.",
+   "explicacao": "A pneumonite de **recall** é inflamação no **campo antigo** disparada por **quimioterapia** ou **imunoterapia**. Suspender a droga e dar **corticoide**. **Infecção** e tumor devem ser excluídos.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Proporção de pacientes com alterações benignas após SABR:",
+   "enunciado": "Mama esquerda irradiada há 5 meses: consolidação que passou da esquerda para a direita. O antibiótico falhou. O que explica estar do outro lado?",
    "opcoes": [
-    "Até 90%",
-    "Menos de 1%",
-    "Cerca de 5%",
-    "Nenhum"
+    "Reação imune, não dose",
+    "Dose errada no outro pulmão",
+    "Metástase",
+    "Aspiração",
+    "Infarto"
    ],
    "correta": 0,
-   "explicacao": "De Bruycker 2024.",
+   "explicacao": "A **organização** após radioterapia é **fora do campo**, **migratória** e responde a **corticoide**, com recidiva. Mais comum após **mama**. A pneumonite fica **dentro** do campo.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Pneumonite de 'recall':",
+   "enunciado": "Após SBRT de lesão central, falha de enchimento lisa na artéria junto à fibrose, sem trombo nas pernas. O que é?",
    "opcoes": [
-    "Reativação no campo irradiado após quimioterapia ou ICI",
-    "Pneumonia de aspiração",
-    "Reação a contraste iodado",
-    "Infecção nosocomial"
+    "Trombose no local",
+    "Embolia aguda",
+    "Sarcoma",
+    "Muco",
+    "Artefato de fluxo"
    ],
    "correta": 0,
-   "explicacao": "Pantoja-Burbano 2026.",
+   "explicacao": "A **trombose in situ** ocorre na artéria **irradiada**, não obstrui de forma aguda e em geral é **estável**. **Embolia** é múltipla e em pulmão são. Recidiva pode **invadir** o vaso: ver realce.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Após radioterapia de mama, opacidades migratórias fora do campo sugerem:",
+   "enunciado": "Observe a TC com pneumonia em organização. Que dupla de drogas do paciente oncológico mais a causa?",
    "opcoes": [
-    "Pneumonia organizante induzida por radiação",
-    "Metástases",
-    "Linfangite",
-    "Edema"
+    "Imunoterapia e inibidor de mTOR",
+    "Cisplatina e vincristina",
+    "Tamoxifeno e aspirina",
+    "Metformina e estatina",
+    "Bleomicina e filgrastim"
    ],
    "correta": 0,
-   "explicacao": "Reação fora do campo.",
-   "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
-  },
-  {
-   "enunciado": "Complicação vascular descrita após radioterapia de alta precisão:",
-   "opcoes": [
-    "Trombose arterial pulmonar in situ",
-    "Malformação arteriovenosa",
-    "Aneurisma de Rasmussen",
-    "Sequestro"
-   ],
-   "correta": 0,
-   "explicacao": "Pantoja-Burbano 2026.",
-   "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
-  },
-  {
-   "enunciado": "Imagem: TC com pneumonia organizante. Classes de fármacos que mais causam esse padrão:",
-   "opcoes": [
-    "ICI e inibidores de mTOR",
-    "Antiácidos",
-    "Diuréticos",
-    "Estatinas"
-   ],
-   "correta": 0,
-   "explicacao": "Fleischner/Tseng.",
+   "explicacao": "**Consolidação periférica** ou peribrônquica e **halo invertido**. **Amiodarona, bleomicina** e nitrofurantoína também. Diferenciar de **progressão** e infecção: resposta ao **corticoide**.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica",
    "img": {
     "src": "img/tc_pneumonia_organizante_boop.jpg",
@@ -418,51 +448,55 @@
    }
   },
   {
-   "enunciado": "PET-CT após SBRT:",
+   "enunciado": "PET 3 meses após SBRT com SUV de 6 na área tratada. Qual a melhor conduta?",
    "opcoes": [
-    "Captação persistente após 6–12 meses favorece recidiva, mas inflamação inicial também capta",
-    "É sempre negativo",
-    "Diferencia com 100% de certeza",
-    "Não deve ser usado"
+    "Repetir mais tarde",
+    "Reirradiar",
+    "Operar",
+    "Quimioterapia",
+    "Laudar recidiva"
    ],
    "correta": 0,
-   "explicacao": "Baixa especificidade isolada.",
+   "explicacao": "A **inflamação** capta por **6 meses** ou mais. Captação que **persiste ou sobe** após **6 a 12 meses**, **focal** e intensa, favorece recidiva. O SUV isolado tem **baixa especificidade**.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Diferencial da pneumonite por ICI com espessamento septal nodular e linfonodos:",
+   "enunciado": "Câncer de pulmão em imunoterapia: falta de ar, septos com contas só no lado do tumor e linfonodos maiores. É pneumonite?",
    "opcoes": [
-    "Linfangite carcinomatosa",
-    "PO",
-    "DAD",
-    "PH"
+    "Provável linfangite",
+    "Sim; é PINE",
+    "Sim; é organização",
+    "Provável edema",
+    "Provável asma"
    ],
    "correta": 0,
-   "explicacao": "Beeskow 2026.",
+   "explicacao": "Septos **nodulares**, **unilaterais**, com **linfonodos** crescendo indicam **progressão**. A pneumonite tem **vidro fosco** ou consolidação. Errar leva a dar corticoide e parar droga ou o contrário.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Exame de escolha para suspeita de pneumonite por fármaco:",
+   "enunciado": "Paciente em quimioterapia com tosse nova e radiografia normal. O que pedir?",
    "opcoes": [
-    "TC de alta resolução",
-    "Radiografia isolada",
+    "TC com cortes finos",
+    "Radiografia em 7 dias",
+    "PET",
     "RM",
-    "Ultrassom"
+    "Cintilografia"
    ],
    "correta": 0,
-   "explicacao": "Beeskow 2026.",
+   "explicacao": "A radiografia perde boa parte das pneumonites. A **TCAR** define **padrão, extensão** e alternativas. **Contraste** se houver suspeita de **embolia**. Comparar com a TC de base.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   },
   {
-   "enunciado": "Conduta geral na pneumonite por fármaco:",
+   "enunciado": "Pneumonite por droga, grau 3. Quais os dois pilares do tratamento, e quando repetir a TC?",
    "opcoes": [
-    "Suspensão da droga e/ou imunossupressão",
-    "Lobectomia",
-    "Radioterapia",
-    "Nenhuma"
+    "Suspender e imunossuprimir; em semanas",
+    "Manter e hidratar; em um ano",
+    "Reduzir a dose e drenar; em um dia",
+    "Trocar a droga e irradiar; nunca",
+    "Dar antibiótico e alta; em um ano"
    ],
    "correta": 0,
-   "explicacao": "Fleischner 2021.",
+   "explicacao": "**Suspender** a droga e dar **corticoide**, com redução em **4 a 6 semanas** ou mais. **Profilaxia** de pneumocistose. TC de controle mostra resposta ou **reativação** na redução. No **grau 3 ou 4**, em geral não se reintroduz.",
    "ref": "Webb & Higgins — Doença pulmonar por fármacos e pneumonite actínica"
   }
  ],

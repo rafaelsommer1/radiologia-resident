@@ -4,87 +4,94 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Bronquiectasias, bronquite crônica e bronquiolites.\n- Webb WR, Müller NL, Naidich DP. High-Resolution CT of the Lung — doenças das vias aéreas.\n- Aliberti S, Goeminne PC, O'Donnell AE, et al. Criteria and definitions for the radiological and clinical diagnosis of bronchiectasis in adults for use in clinical trials: international consensus recommendations. Lancet Respir Med. 2022;10(3):298-306. doi:10.1016/S2213-2600(21)00277-0\n- Chalmers JD, Haworth CS, Flume P, et al. European Respiratory Society clinical practice guideline for the management of adult bronchiectasis. Eur Respir J. 2025;66(6). doi:10.1183/13993003.01126-2025\n- Chalmers JD, Burgel PR, Daley CL, et al. Phase 3 trial of the DPP-1 inhibitor brensocatib in bronchiectasis. N Engl J Med. 2025;392(16):1569-1581. doi:10.1056/NEJMoa2411664\n- Shoemark A, Goutaki M, Kinghorn B, et al. European Respiratory Society and American Thoracic Society guidelines for the diagnosis of primary ciliary dyskinesia. Eur Respir J. 2025;66(6). doi:10.1183/13993003.00745-2025\n",
  "questoes": [
   {
-   "enunciado": "Bronquiectasia é definida como:",
+   "enunciado": "Brônquios dilatados na TC durante pneumonia. Quatro meses depois, normais. Era bronquiectasia?",
    "opcoes": [
-    "Dilatação irreversível dos brônquios",
-    "Dilatação transitória dos bronquíolos na asma",
-    "Estreitamento fixo dos brônquios",
-    "Espessamento isolado da parede sem dilatação"
+    "Não; ela é irreversível",
+    "Sim; curou",
+    "Sim; era leve",
+    "Não; era enfisema",
+    "Sim; mas congênita"
    ],
    "correta": 0,
-   "explicacao": "Irreversível; a dilatação reversível ocorre na pneumonia aguda.",
+   "explicacao": "**Bronquiectasia** é dilatação **irreversível**. Na **pneumonia** e no **colapso**, o brônquio dilata e **volta**. O diagnóstico clínico exige **imagem e sintomas** (tosse, escarro, exacerbações).",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "O sinal do anel de sinete corresponde a:",
+   "enunciado": "TC: brônquio de 9 mm ao lado de artéria de 5 mm. Qual a relação, e que doença da artéria pode falsear o sinal?",
    "opcoes": [
-    "Brônquio dilatado maior que a artéria pulmonar adjacente",
-    "Artéria pulmonar maior que o brônquio",
-    "Cisto de parede fina subpleural",
-    "Nódulo com halo em vidro fosco"
+    "1,8; artéria fina por embolia",
+    "0,55; artéria larga",
+    "1,8; hipertensão pulmonar",
+    "1,0; edema",
+    "0,55; asma"
    ],
    "correta": 0,
-   "explicacao": "Relação broncoarterial ≥ 1.",
+   "explicacao": "O **anel de sinete** é relação **maior que 1** (1 a 1,5 é duvidoso). Artéria **fina** (**embolia crônica**, falta de oxigênio) dá falso positivo. **Hipertensão pulmonar** esconde o sinal.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Critério de TC mais sensível para bronquiectasia:",
+   "enunciado": "Brônquio cortado ao longo mantém o mesmo calibre por mais de 2 cm após se dividir. Que critério é esse, e por que é útil?",
    "opcoes": [
-    "Ausência de afilamento brônquico em direção à periferia",
-    "Nível hidroaéreo",
-    "Espessamento pleural",
-    "Linfonodomegalia hilar"
+    "Falta de afilamento; o mais sensível",
+    "Anel de sinete; o mais específico",
+    "Muco; exclusivo",
+    "Parede espessa; definitivo",
+    "Ar preso; tardio"
    ],
    "correta": 0,
-   "explicacao": "Falta de tapering.",
+   "explicacao": "A **falta de afilamento** aparece cedo, na forma **cilíndrica**. Precisa de corte **fino** e contínuo. **Parede espessa** é inespecífica: asma e bronquite.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Brônquio visível na periferia que indica bronquiectasia:",
+   "enunciado": "Em corte fino, brônquio visto a 6 mm da pleura costal. É normal?",
    "opcoes": [
-    "A menos de 1 cm da pleura costal",
-    "A mais de 5 cm da pleura",
-    "Somente no hilo",
-    "Apenas no lobo médio"
+    "Não; indica dilatação",
+    "Sim; é a regra",
+    "Sim; se em inspiração",
+    "Não; indica fístula",
+    "Sim; até 3 mm"
    ],
    "correta": 0,
-   "explicacao": "Normalmente não se vê brônquio no centímetro subpleural.",
+   "explicacao": "Brônquio a menos de **1 cm** da pleura **costal**, ou que **toca** a pleura do mediastino, é anormal. Outros critérios: relação **maior que 1** e **falta de afilamento**.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Por que evitar diagnosticar bronquiectasia durante pneumonia aguda?",
+   "enunciado": "Criança com pneumonia e brônquios largos no lobo doente. Quando repetir a TC para falar em sequela?",
    "opcoes": [
-    "Pode haver dilatação brônquica reversível",
-    "A TC é contraindicada",
-    "A pneumonia oculta todos os brônquios",
-    "Não há motivo"
+    "Após meses da cura",
+    "No dia seguinte",
+    "Em 1 semana",
+    "Nunca",
+    "Durante a febre"
    ],
    "correta": 0,
-   "explicacao": "Repetir após a resolução.",
+   "explicacao": "A dilatação **reversível** pode levar **3 meses** ou mais para voltar. **Adenovírus** e coqueluche deixam sequela real. Evita rótulo e tratamento errados.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Relação broncoarterial discretamente acima de 1 sem doença pode ocorrer em:",
+   "enunciado": "Homem de 78 anos, sem sintomas, com relação entre brônquio e artéria de 1,1 em vários locais. O que concluir?",
    "opcoes": [
-    "Idosos e moradores de grandes altitudes",
-    "Crianças com fibrose cística",
-    "Pacientes com ABPA",
-    "Nenhuma situação"
-   ],
-   "correta": 0,
-   "explicacao": "Armadilha conhecida.",
-   "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
-  },
-  {
-   "enunciado": "Imagem: radiografia e TC com bronquiectasias acentuadas nos lobos inferiores, paredes espessadas, em paciente com infecções de repetição. A distribuição inferior sugere principalmente:",
-   "opcoes": [
-    "Causa pós-infecciosa, aspiração ou imunodeficiência",
+    "Pode ser da idade",
+    "Bronquiectasia grave",
     "Fibrose cística",
-    "ABPA",
-    "Sarcoidose"
+    "Aspergilose alérgica",
+    "Discinesia ciliar"
    ],
    "correta": 0,
-   "explicacao": "Distribuição inferior.",
+   "explicacao": "Relação pouco acima de **1** ocorre em **idosos** e em quem mora em **altitude** (a artéria contrai). Valorizar se há **falta de afilamento**, muco, parede espessa e **sintomas**.",
+   "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
+  },
+  {
+   "enunciado": "Observe as bronquiectasias nos lobos inferiores. Que dosagem no sangue é essencial em toda pessoa nova com o diagnóstico?",
+   "opcoes": [
+    "Imunoglobulinas",
+    "Troponina",
+    "TSH",
+    "Ferritina",
+    "PSA"
+   ],
+   "correta": 0,
+   "explicacao": "Predomínio **inferior**: **infecção antiga, aspiração, imunodeficiência**, discinesia ciliar. Pesquisa mínima: **hemograma, IgG, IgA, IgM** e teste para **Aspergillus**. A deficiência é **tratável**.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites",
    "img": {
     "src": "img/rx_tc_bronquiectasias_inferiores.jpg",
@@ -95,39 +102,42 @@
    }
   },
   {
-   "enunciado": "Bronquiectasias em trilho de trem e anel de sinete, de contorno regular, são do tipo:",
+   "enunciado": "Três brônquios: paredes paralelas; contas; cachos. Quais os tipos, do mais leve ao mais grave?",
    "opcoes": [
-    "Cilíndrico",
-    "Varicoso",
-    "Cístico",
-    "De tração"
+    "Cilíndrico, varicoso, cístico",
+    "Varicoso, cístico, cilíndrico",
+    "Cístico, varicoso, cilíndrico",
+    "Cilíndrico, cístico, varicoso",
+    "Varicoso, cilíndrico, cístico"
    ],
    "correta": 0,
-   "explicacao": "Classificação de Reid.",
+   "explicacao": "A classificação de **Reid**: **cilíndrico** (trilho de trem), **varicoso** (contas), **cístico** (cachos, com nível). O cístico liga-se a **Pseudomonas** e maior gravidade.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Aspecto em colar de contas, com constrições alternadas:",
+   "enunciado": "Brônquio com partes largas e estreitas alternadas, em meio a fibrose. Qual o tipo e a causa provável?",
    "opcoes": [
-    "Varicosa",
-    "Cilíndrica",
-    "Cística",
-    "Normal"
+    "Varicoso; tração",
+    "Cilíndrico; asma",
+    "Cístico; tuberculose",
+    "Cilíndrico; idade",
+    "Cístico; aspiração"
    ],
    "correta": 0,
-   "explicacao": "Reid.",
+   "explicacao": "A **varicosa** é comum na **tração** por **fibrose** e na aspergilose alérgica. O calibre irregular lembra varizes. Na fibrose, é marca de **remodelação**, não de infecção.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Imagem: TC coronal com dilatações saculares agrupadas na base esquerda. Tipo morfológico:",
+   "enunciado": "Observe as dilatações saculares na base esquerda. O que pode ser confundido com elas, e o que decide?",
    "opcoes": [
-    "Cística (sacular)",
-    "Cilíndrica",
-    "Varicosa",
-    "De tração"
+    "Favo de mel; trajeto",
+    "Enfisema; cor",
+    "Pneumotórax; gravidade",
+    "Abscesso; idade",
+    "Hérnia; lado"
    ],
    "correta": 0,
-   "explicacao": "Cachos de uva; forma mais grave.",
+   "explicacao": "Os sacos se ligam à **árvore brônquica** e têm **nível**. O **favo** fica junto à **pleura**. Doença **localizada** com hemoptise pode ser **operada** se o resto é são.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites",
    "img": {
     "src": "img/tc_bronquiectasias_basais_esq.jpg",
@@ -138,87 +148,94 @@
    }
   },
   {
-   "enunciado": "Bronquiectasias difusas com predomínio nos lobos superiores e impactação mucoide em jovem: pensar em",
+   "enunciado": "Homem de 22 anos com bronquiectasias em cima, muco, sinusite e ausência de ducto deferente. Que teste confirma?",
    "opcoes": [
-    "Fibrose cística",
-    "Discinesia ciliar primária",
-    "Imunodeficiência comum variável",
-    "Aspiração crônica"
+    "Cloro no suor",
+    "Óxido nítrico nasal",
+    "IgE total",
+    "Alfa-1",
+    "Tuberculínico"
    ],
    "correta": 0,
-   "explicacao": "Fibrose cística é superior.",
+   "explicacao": "A **fibrose cística** predomina nos lobos **superiores**, mais à **direita**. **Cloro de 60** ou mais. Formas leves aparecem no **adulto**. **Moduladores** reduzem muco na TC.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Bronquiectasias centrais com muco hiperdenso em asmático:",
+   "enunciado": "Asmático com exacerbações e brônquio central com muco de 110 UH. O que o torna diferente do muco comum?",
    "opcoes": [
-    "Aspergilose broncopulmonar alérgica",
-    "Micobactéria não tuberculosa",
-    "Síndrome de Swyer-James",
-    "Panbronquiolite"
+    "É muito denso",
+    "Tem gordura",
+    "Realça",
+    "Muda de lugar",
+    "Contém ar"
    ],
    "correta": 0,
-   "explicacao": "Muco mais denso que o músculo.",
+   "explicacao": "**Muco hiperdenso** (acima de **70 UH** ou do músculo): **aspergilose alérgica**. Muco comum: **até 20 a 30 UH**. Medir **sem contraste**. **Tumor** no brônquio realça.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Bronquiectasias cilíndricas e nódulos centrolobulares no lobo médio e língula de mulher idosa magra:",
+   "enunciado": "Mulher de 66 anos, magra, com escoliose e peito escavado: bronquiectasias no lobo médio e língula com nódulos. Quantas culturas de escarro positivas são necessárias?",
    "opcoes": [
-    "Complexo Mycobacterium avium (nodular-bronquiectásica)",
-    "Fibrose cística",
-    "ABPA",
-    "Sarcoidose"
+    "Duas",
+    "Uma",
+    "Cinco",
+    "Nenhuma",
+    "Dez"
    ],
    "correta": 0,
-   "explicacao": "Síndrome de Lady Windermere.",
+   "explicacao": "A forma **nodular-bronquiectásica** do **complexo avium** exige **duas** de escarro ou **uma** de lavado, mais clínica e imagem. A forma **cavitária** ocorre em **homens** com DPOC e é mais grave.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Bronquiectasias focais restritas a um segmento devem levantar a suspeita de:",
+   "enunciado": "Bronquiectasia em um só segmento, com lobo reduzido, em homem de 45 anos. Qual o próximo passo?",
    "opcoes": [
-    "Obstrução brônquica (corpo estranho, carcinoide, estenose)",
-    "Fibrose cística",
-    "Discinesia ciliar",
-    "Imunodeficiência"
+    "Broncoscopia",
+    "Teste do suor",
+    "Dosar IgG",
+    "Alta",
+    "Fisioterapia só"
    ],
    "correta": 0,
-   "explicacao": "Investigar obstrução.",
+   "explicacao": "Doença **focal** pede olhar o brônquio: **carcinoide, corpo estranho, broncolito, estenose**. Doença **difusa** pede causa **sistêmica**. TC com contraste mostra realce do carcinoide.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Bronquiectasia de tração ocorre em:",
+   "enunciado": "Fibrose na TC com brônquios largos e tortuosos dentro dela. O paciente quase não tem escarro. É preciso antibiótico contínuo?",
    "opcoes": [
-    "Áreas de fibrose pulmonar (PIU, PINE fibrosante, sarcoidose IV)",
-    "Bronquiolite aguda",
-    "Asma não complicada",
-    "Edema pulmonar"
+    "Não; é tração",
+    "Sim; é infecção",
+    "Sim; é fibrose cística",
+    "Não; é normal",
+    "Sim; é tuberculose"
    ],
    "correta": 0,
-   "explicacao": "Retração do parênquima.",
+   "explicacao": "A **bronquiectasia de tração** vem do pulmão **rígido** que puxa a parede. Marca **fibrose** e **prognóstico**. Não segue o ciclo de infecção da bronquiectasia **verdadeira**.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Síndrome de Williams-Campbell:",
+   "enunciado": "Lactente com chiado: bronquiectasias nos ramos médios, com traqueia e brônquios centrais normais, que inflam e colapsam. O que falta na parede?",
    "opcoes": [
-    "Deficiência de cartilagem dos brônquios de 4ª a 6ª geração",
-    "Traqueobroncomegalia",
-    "Situs inversus",
-    "Agenesia da artéria pulmonar"
+    "Cartilagem",
+    "Músculo liso",
+    "Cílio",
+    "Elastina",
+    "Muco"
    ],
    "correta": 0,
-   "explicacao": "Bronquiectasias centrais congênitas.",
+   "explicacao": "Em **Williams-Campbell**, falta cartilagem da **4ª à 6ª** geração: **balonismo** na inspiração e colapso na expiração. **Mounier-Kuhn** atinge traqueia e brônquios **centrais**.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Síndrome de Kartagener:",
+   "enunciado": "Radiografia com ápice do coração à direita e fígado à esquerda; brônquios dilatados no pulmão com dois lobos do lado direito. Que queixa reprodutiva o homem pode ter?",
    "opcoes": [
-    "Situs inversus, sinusite e bronquiectasias",
-    "Bronquiectasias, asma e eosinofilia",
-    "Hipertransparência unilateral e artéria pequena",
-    "Traqueomegalia e divertículos"
+    "Infertilidade",
+    "Puberdade precoce",
+    "Tumor de testículo",
+    "Varicocele obrigatória",
+    "Nenhuma"
    ],
    "correta": 0,
-   "explicacao": "Discinesia ciliar primária.",
+   "explicacao": "**Kartagener**: **situs inversus, sinusite, bronquiectasia**. Metade das pessoas com **discinesia ciliar** tem inversão. O **flagelo** do espermatozoide falha. Bronquiectasia no lobo **médio** e inferior.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
@@ -242,63 +259,68 @@
    }
   },
   {
-   "enunciado": "Na discinesia ciliar primária, a distribuição mais típica das bronquiectasias é:",
+   "enunciado": "Duas pessoas jovens: A, doença nos lobos superiores; B, no lobo médio, língula e inferiores, com otite desde bebê. Quais as causas?",
    "opcoes": [
-    "Lobo médio, língula e lobos inferiores",
-    "Ápices",
-    "Central peri-hilar",
-    "Exclusivamente no lobo superior esquerdo"
+    "A, fibrose cística; B, discinesia ciliar",
+    "A, discinesia ciliar; B, fibrose cística",
+    "As duas, imunodeficiência",
+    "A, aspiração; B, tuberculose",
+    "A, Mounier-Kuhn; B, asma"
    ],
    "correta": 0,
-   "explicacao": "Predomínio médio e inferior.",
+   "explicacao": "Na **discinesia ciliar**, a gravidade leva o muco para **baixo**. **Desconforto respiratório** em bebê a termo e **otite** são pistas. **Óxido nítrico nasal** baixo.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Segundo a diretriz ERS/ATS 2025 para discinesia ciliar primária:",
+   "enunciado": "Suspeita de discinesia ciliar com óxido nítrico nasal normal. Pela diretriz de 2025, a doença está excluída?",
    "opcoes": [
-    "Nenhum exame adjuvante isolado confirma ou exclui o diagnóstico",
-    "O óxido nítrico nasal basta para o diagnóstico",
-    "A TC de tórax confirma o diagnóstico",
-    "A biópsia pulmonar é o padrão"
+    "Não; nenhum exame isolado exclui",
+    "Sim; é definitivo",
+    "Sim; se feito duas vezes",
+    "Não; só biópsia do pulmão exclui",
+    "Sim; em adultos"
    ],
    "correta": 0,
-   "explicacao": "Adjuvantes à microscopia eletrônica e/ou genética.",
+   "explicacao": "**Óxido nítrico, vídeo de alta velocidade** e imunofluorescência são **adjuvantes** à **microscopia eletrônica** e à **genética** (Shoemark, 2025). Mais de **55 genes**. Encaminhar a centro.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Na radiografia, opacidades tubulares ramificadas por impactação mucoide formam o sinal:",
+   "enunciado": "Opacidade em dedos que parte do hilo esquerdo em adulto sem asma, com o resto normal. O que o contraste deve mostrar ou não?",
    "opcoes": [
-    "Do dedo de luva",
-    "Da silhueta",
-    "Do S de Golden",
-    "Do crescente aéreo"
+    "Realce na raiz sugere tumor",
+    "Realce no muco é normal",
+    "Cálcio exclui tumor",
+    "Ar exclui muco",
+    "Nada muda"
    ],
    "correta": 0,
-   "explicacao": "Impactação mucoide.",
+   "explicacao": "O **dedo de luva** é **muco**. Focal: **tumor** obstrutivo (**carcinoide**) ou **atresia**. O muco **não realça**; o tumor, sim. **Broncoscopia** quando há dúvida.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Definição de bronquite crônica:",
+   "enunciado": "Fumante com tosse e catarro 4 meses por ano há 3 anos; a TC só mostra paredes espessas. O diagnóstico de bronquite crônica depende de quê?",
    "opcoes": [
-    "Tosse produtiva na maioria dos dias por ≥ 3 meses em 2 anos consecutivos",
-    "Dilatação brônquica irreversível",
-    "Aprisionamento aéreo na TC",
-    "VEF1/CVF < 0,7 isolado"
+    "Dos sintomas",
+    "Da TC",
+    "Da biópsia",
+    "Da espirometria",
+    "Da cultura"
    ],
    "correta": 0,
-   "explicacao": "Definição clínica.",
+   "explicacao": "É **clínico**: tosse com **escarro** por **3 meses** ao ano em **2 anos** seguidos. A **TC** pode ser normal. **DPOC** exige **espirometria**. Outras causas devem ser excluídas.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Imagem: sinal clássico mostrado (estruturas ramificadas em V ou Y com nódulos na ponta). Nome:",
+   "enunciado": "Observe o sinal em V e Y com nódulos na ponta. Que parte do lóbulo está preenchida, e que região fica livre?",
    "opcoes": [
-    "Árvore em brotamento",
-    "Pavimentação em mosaico",
-    "Halo invertido",
-    "Favo de mel"
+    "Bronquíolo; pleura",
+    "Veia; o centro",
+    "Septo; o centro",
+    "Pleura; o hilo do pulmão",
+    "Alvéolo; nada"
    ],
    "correta": 0,
-   "explicacao": "Bronquíolos preenchidos.",
+   "explicacao": "A **árvore em brotamento** é o **bronquíolo centrolobular** com muco ou pus. Termina a **3 a 5 mm** da **pleura**. O bronquíolo normal (menos de 1 mm) **não** é visto.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites",
    "img": {
     "src": "img/tc_arvore_em_brotamento.jpg",
@@ -309,51 +331,55 @@
    }
   },
   {
-   "enunciado": "A causa mais frequente de árvore em brotamento é:",
+   "enunciado": "Árvore em brotamento nas bases, bilateral, em idoso com doença de Parkinson que engasga. Que causa e que exame?",
    "opcoes": [
-    "Infecção",
-    "Microangiopatia tumoral",
-    "Talcose",
-    "Edema"
+    "Aspiração; estudo da deglutição",
+    "Tuberculose; tuberculínico",
+    "Metástase; PET",
+    "Silicose; ocupação",
+    "Embolia; angio-TC"
    ],
    "correta": 0,
-   "explicacao": "Bacteriana, micobactérias, aspiração.",
+   "explicacao": "A **infecção** é a causa **mais comum**; a **aspiração** crônica dá o padrão nas partes **baixas**. **Videofluoroscopia** mostra a falha. Pode ter hérnia de hiato.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Árvore em brotamento em paciente com cavitação no ápice sugere:",
+   "enunciado": "Cavidade no ápice direito e árvore em brotamento no lobo inferior esquerdo. Como a doença chegou lá?",
    "opcoes": [
-    "Tuberculose ativa com disseminação endobrônquica",
-    "Sequela inativa de TB",
-    "Sarcoidose",
-    "Silicose"
+    "Pelos brônquios",
+    "Pelo sangue",
+    "Pela pleura",
+    "Pela linfa",
+    "Pelo esôfago"
    ],
    "correta": 0,
-   "explicacao": "Sinal de atividade.",
+   "explicacao": "A **cavidade** da **tuberculose** esvazia no brônquio e semeia o **outro** pulmão. Indica doença **ativa** e contagiosa. A via do **sangue** daria o padrão **miliar**.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Causa vascular rara de árvore em brotamento:",
+   "enunciado": "Câncer gástrico, falta de ar em dias, árvore em brotamento sem febre nem escarro, artéria pulmonar larga. O que preenche os ramos?",
    "opcoes": [
-    "Microangiopatia trombótica tumoral (embolia tumoral)",
-    "Tromboembolismo agudo",
-    "Hipertensão venocapilar",
-    "Aneurisma de Rasmussen"
+    "Tumor nas arteríolas",
+    "Muco nos bronquíolos",
+    "Fungo nos alvéolos",
+    "Pus nos brônquios",
+    "Contraste"
    ],
    "correta": 0,
-   "explicacao": "Preenchimento arteriolar.",
+   "explicacao": "Na **microangiopatia trombótica tumoral**, a artéria **centrolobular** espessa e imita bronquíolo cheio. **Hipertensão pulmonar** rápida. A **cintilografia** mostra defeitos **pequenos** periféricos.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Nódulos centrolobulares em vidro fosco, difusos, sem árvore em brotamento, em não fumante exposto a aves:",
+   "enunciado": "Não fumante com periquitos: nódulos em vidro fosco, mal definidos, por igual. Por que não há ramos em Y?",
    "opcoes": [
-    "Pneumonite de hipersensibilidade",
-    "Tuberculose",
-    "Aspiração",
-    "Fibrose cística"
+    "A inflamação cerca o bronquíolo",
+    "O bronquíolo está cheio de muco",
+    "Os vasos estão obstruídos",
+    "A doença é da pleura",
+    "Os septos estão espessos"
    ],
    "correta": 0,
-   "explicacao": "Bronquiolite celular sem muco.",
+   "explicacao": "Na **bronquiolite celular** da **hipersensibilidade**, a inflamação é em **volta** e a luz está **livre**. **Ar preso** acompanha. No fumante, pensar em **bronquiolite respiratória**.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
@@ -377,75 +403,81 @@
    }
   },
   {
-   "enunciado": "A panbronquiolite difusa associa-se a:",
+   "enunciado": "Homem japonês, não fumante, com sinusite crônica, nódulos em brotamento difusos e bronquiectasia. Que remédio mudou o prognóstico?",
    "opcoes": [
-    "Sinusite crônica, em pacientes do leste asiático",
-    "Situs inversus",
-    "Exposição a aves",
-    "Tabagismo pesado"
+    "Eritromicina",
+    "Corticoide",
+    "Isoniazida",
+    "Anfotericina",
+    "Broncodilatador"
    ],
    "correta": 0,
-   "explicacao": "Japão, Coreia, China.",
+   "explicacao": "A **panbronquiolite difusa** é do **leste asiático** e tem ligação genética. **Macrolídeo** por longo tempo age como **anti-inflamatório**: sobrevida passou de cerca de 50 para mais de **90%**.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Na bronquiolite constritiva, o achado que pode ser o único na TC é:",
+   "enunciado": "Falta de ar após transplante de medula; TC em inspiração normal. Qual o exame que não pode faltar?",
    "opcoes": [
-    "Aprisionamento aéreo nos cortes expiratórios",
-    "Consolidação lobar",
-    "Derrame pleural",
-    "Linfonodomegalia"
+    "Cortes em expiração",
+    "Contraste iodado venoso",
+    "Prono",
+    "RM",
+    "PET"
    ],
    "correta": 0,
-   "explicacao": "Sempre fazer expiração.",
+   "explicacao": "Na **bronquiolite constritiva**, o **ar preso** pode ser o **único** sinal. É forma de **doença do enxerto contra hospedeiro**. **Obstrução** sem resposta a broncodilatador. Biópsia por agulha não serve.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Principal forma de disfunção crônica do enxerto após transplante pulmonar:",
+   "enunciado": "Dois anos após transplante de pulmão: VEF1 caiu 30%, sem infecção nem rejeição aguda. A TC mostra ar preso. E se mostrasse fibrose nos ápices com restrição?",
    "opcoes": [
-    "Síndrome de bronquiolite obliterante",
-    "Pneumonia organizante",
-    "Proteinose alveolar",
-    "Edema de reperfusão"
+    "Bronquiolite obliterante; forma restritiva",
+    "Infecção; tumor",
+    "Forma restritiva; bronquiolite obliterante",
+    "Estenose; embolia",
+    "Rejeição aguda; normal"
    ],
    "correta": 0,
-   "explicacao": "Bronquiolite constritiva.",
+   "explicacao": "A **disfunção crônica do enxerto** tem a forma **obliterante** (a mais comum) e a **restritiva**, com **fibroelastose**, de pior prognóstico. Excluir **estenose** do brônquio e infecção.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Pulmão do trabalhador de pipoca de micro-ondas (diacetil) causa:",
+   "enunciado": "Operário de fábrica de pipoca com obstrução fixa e ar preso. Que substância?",
    "opcoes": [
-    "Bronquiolite constritiva",
-    "Silicose",
-    "Asbestose",
-    "Pneumonia lipoide"
+    "Diacetil",
+    "Sílica",
+    "Amônia",
+    "Asbesto",
+    "Cobalto"
    ],
    "correta": 0,
-   "explicacao": "Inalação de tóxico.",
+   "explicacao": "O **diacetil** do aroma de manteiga causa **bronquiolite constritiva**, também achado em alguns líquidos de **cigarro eletrônico**. **Dióxido de nitrogênio** (silo) e mostarda fazem o mesmo.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Pulmão hipertransparente de volume normal ou reduzido, artéria pulmonar pequena e aprisionamento aéreo:",
+   "enunciado": "Pulmão esquerdo escuro, pequeno, com hilo fino. Na expiração, não esvazia. Que doença na infância provavelmente ocorreu?",
    "opcoes": [
-    "Síndrome de Swyer-James (MacLeod)",
-    "Enfisema lobar congênito",
-    "Pneumotórax",
-    "Agenesia da artéria pulmonar"
+    "Infecção por adenovírus",
+    "Hérnia diafragmática",
+    "Asma leve",
+    "Engasgo com leite",
+    "Tuberculose primária"
    ],
    "correta": 0,
-   "explicacao": "Bronquiolite constritiva pós-infecciosa.",
+   "explicacao": "**Swyer-James**: **bronquiolite obliterante** pós-infecciosa antes dos **8 anos**, quando o pulmão ainda cresce. A TC mostra doença nos **dois** lados com frequência. **Bronquiectasia** acompanha.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Imagem: padrão em mosaico com aprisionamento aéreo. O que distingue a doença de pequenas vias aéreas da causa vascular?",
+   "enunciado": "Observe o mosaico com ar preso. Se os vasos fossem iguais nas áreas claras e escuras, qual parte seria a doente?",
    "opcoes": [
-    "Aprisionamento aéreo na expiração",
-    "Vasos menores nas áreas escuras",
-    "Artérias centrais dilatadas",
-    "Nada as distingue"
+    "A clara",
+    "A escura",
+    "As duas",
+    "Nenhuma",
+    "A pleura"
    ],
    "correta": 0,
-   "explicacao": "Na vascular não há aprisionamento significativo.",
+   "explicacao": "Vasos **iguais**: o **vidro fosco** (claro) é a doença. Vasos **finos** no escuro: **via aérea** (ar preso) ou **vascular** (sem ar preso). A **expiração** separa as duas.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites",
    "img": {
     "src": "img/tcar_mosaico_aprisionamento_aereo.jpg",
@@ -456,75 +488,81 @@
    }
   },
   {
-   "enunciado": "Sinal do queijo de cabeça (headcheese) é típico de:",
+   "enunciado": "TC com três densidades e ar preso em trabalhador de estufa de cogumelos. O que pesa mais no prognóstico?",
    "opcoes": [
-    "Pneumonite de hipersensibilidade",
-    "Bronquiolite infecciosa",
-    "Fibrose cística",
-    "Tromboembolismo crônico"
+    "Fibrose",
+    "Ar preso",
+    "Vidro fosco",
+    "Número de lóbulos claros",
+    "Idade abaixo de 40"
    ],
    "correta": 0,
-   "explicacao": "Vidro fosco + normal + aprisionamento.",
+   "explicacao": "O sinal das **três densidades** sugere **hipersensibilidade fibrótica**. **Fibrose**, favo e não achar o **antígeno** pioram. Afastar da **exposição** é o tratamento central.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "DIPNECH caracteriza-se por:",
+   "enunciado": "Mulher de 58 anos com tosse e obstrução há anos: vários nódulos de até 5 mm e ar preso em mosaico. O que a biópsia mostra?",
    "opcoes": [
-    "Pequenos nódulos e mosaico em mulheres de meia-idade",
-    "Cistos de parede fina em fumantes",
-    "Consolidação migratória",
-    "Bronquiectasias centrais"
+    "Células neuroendócrinas",
+    "Granulomas",
+    "Amiloide",
+    "Músculo liso",
+    "Linfócitos em folículos"
    ],
    "correta": 0,
-   "explicacao": "Hiperplasia neuroendócrina.",
+   "explicacao": "A **DIPNECH** é hiperplasia **neuroendócrina** difusa: pode formar **tumorlets** (menos de 5 mm) e **carcinoides**. Tratada por engano como **asma**. **Análogo da somatostatina** alivia.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Bronquiolite folicular associa-se a:",
+   "enunciado": "Mulher com Sjögren: nódulos fracos no centro dos lóbulos e ao longo dos brônquios, sem ar preso importante. O que há em volta dos bronquíolos?",
    "opcoes": [
-    "Artrite reumatoide e síndrome de Sjögren",
-    "Tabagismo e sílica",
-    "Exposição a aves",
-    "Fibrose cística"
+    "Folículos linfoides",
+    "Fibrose concêntrica",
+    "Granulomas",
+    "Eosinófilos",
+    "Tumor"
    ],
    "correta": 0,
-   "explicacao": "Folículos linfoides peribronquiolares.",
+   "explicacao": "A **bronquiolite folicular** é hiperplasia **linfoide**, em **artrite reumatoide, Sjögren** e imunodeficiência. Faz parte do espectro da **linfoide** intersticial. A **constritiva** tem fibrose.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Na diretriz ERS 2025 para bronquiectasias em adultos, tratamento com recomendação forte em pacientes com alto risco de exacerbação:",
+   "enunciado": "Bronquiectasia com quatro exacerbações ao ano. Antes do tratamento prolongado com macrolídeo (ERS, 2025), o que excluir no escarro?",
    "opcoes": [
-    "Macrolídeo de longo prazo",
-    "Corticoide inalatório de rotina",
-    "Antibiótico oral não macrolídeo contínuo",
-    "Broncoscopia periódica"
+    "Micobactéria atípica",
+    "Pneumococo resistente",
+    "Candida",
+    "Influenza",
+    "Haemophilus"
    ],
    "correta": 0,
-   "explicacao": "Chalmers 2025.",
+   "explicacao": "O **macrolídeo** de longo prazo tem recomendação **forte** no alto risco. Sozinho, gera **resistência** em micobactéria. Ver **QT** e audição. **Antibiótico inalado** para Pseudomonas.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "Brensocatib (ensaio ASPEN, 2025) atua inibindo:",
+   "enunciado": "O brensocatibe inibe a dipeptidil peptidase 1. Que célula sai menos agressiva da medula?",
    "opcoes": [
-    "Dipeptidil peptidase 1, reduzindo serinoproteases dos neutrófilos",
-    "CFTR",
-    "IL-5",
-    "Tirosina-quinase"
+    "Neutrófilo",
+    "Eosinófilo",
+    "Linfócito T",
+    "Macrófago",
+    "Mastócito"
    ],
    "correta": 0,
-   "explicacao": "Primeiro anti-inflamatório específico.",
+   "explicacao": "A **DPP-1** ativa as **serinoproteases** (elastase) do **neutrófilo**, que lesam o brônquio. No **ASPEN** (1.721 pacientes), reduziu a taxa de **exacerbações**. Age na **inflamação**, não no germe.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   },
   {
-   "enunciado": "No ensaio ASPEN, efeito adverso mais frequente com brensocatib:",
+   "enunciado": "Paciente em brensocatibe volta com pele grossa nas palmas. É esperado?",
    "opcoes": [
-    "Hiperqueratose",
-    "Fibrose pulmonar",
-    "Neutropenia grave",
-    "Hipotireoidismo"
+    "Sim; é efeito da droga",
+    "Não; é psoríase nova",
+    "Não; é infecção",
+    "Sim; é sinal de cura",
+    "Não; é alergia grave"
    ],
    "correta": 0,
-   "explicacao": "Chalmers et al., NEJM 2025.",
+   "explicacao": "A **hiperqueratose** foi mais frequente no **ASPEN** (2025). A falta genética da mesma enzima (**Papillon-Lefèvre**) causa pele grossa e doença da **gengiva**: vigiar os dentes.",
    "ref": "Webb & Higgins — Bronquiectasias, bronquite crônica e bronquiolites"
   }
  ],
