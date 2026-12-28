@@ -36,15 +36,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Mulher jovem com colangites de repetição; a CPRM mostra múltiplas dilatações saculares intra-hepáticas comunicando com os ductos. Diagnóstico:",
+   "enunciado": "Observe a colangiorressonância de mulher jovem com colangites de repetição. Que achado prova que as dilatações pertencem à árvore biliar?",
    "opcoes": [
-    "Doença de Caroli",
-    "Doença hepática policística",
-    "Complexos de von Meyenburg",
-    "Colangite esclerosante primária"
+    "Comunicação com os ductos",
+    "Tamanho maior que 2 cm",
+    "Sinal alto em T2 pesado",
+    "Parede fina, sem realce",
+    "Distribuição nos dois lobos"
    ],
    "correta": 0,
-   "explicacao": "Dilatações saculares que comunicam com a árvore biliar.",
+   "explicacao": "A **comunicação** separa **Caroli** da **doença policística** e dos hamartomas. **Gadoxetato** nas cavidades confirma. **Febre e cálculos** intra-hepáticos são frequentes.",
    "ref": "Gore & Levine — Anomalias e variantes biliares",
    "img": {
     "src": "img/cprm_caroli.jpg",
@@ -55,15 +56,16 @@
    }
   },
   {
-   "enunciado": "RM T2 de paciente com dilatações císticas intra-hepáticas. O sinal que, na TC/RM com contraste, é característico desta doença:",
+   "enunciado": "Observe a RM em T2 com dilatações císticas intra-hepáticas. Paciente também tem baço grande e varizes. Que diagnóstico une os achados?",
    "opcoes": [
-    "Ponto central (ramo portal dentro do ducto dilatado)",
-    "Sinal do alvo",
-    "Sinal do colar de contas",
-    "Sinal da cicatriz central"
+    "Síndrome de Caroli",
+    "Doença de Caroli isolada",
+    "Doença policística dominante",
+    "Colangite esclerosante primária",
+    "Peliose hepática"
    ],
    "correta": 0,
-   "explicacao": "Sinal do ponto central na doença de Caroli.",
+   "explicacao": "**Caroli com fibrose hepática congênita** é a **síndrome**, com **hipertensão portal** e rins policísticos **recessivos**. A **doença isolada** só tem os ductos dilatados. O **ponto central** ocorre nas duas.",
    "ref": "Gore & Levine — Anomalias e variantes biliares",
    "img": {
     "src": "img/rm_caroli.jpg",
@@ -74,15 +76,16 @@
    }
   },
   {
-   "enunciado": "No esquema de Todani, o tipo que corresponde à coledococele (dilatação intraduodenal) é:",
+   "enunciado": "Observe o esquema de Todani. Qual tipo tem o menor risco de câncer e costuma ser tratado por endoscopia?",
    "opcoes": [
-    "Tipo III",
-    "Tipo I",
-    "Tipo II",
-    "Tipo V"
+    "III",
+    "I",
+    "IVa",
+    "IVb",
+    "V"
    ],
    "correta": 0,
-   "explicacao": "Geralmente tratado por via endoscópica.",
+   "explicacao": "O **tipo III (coledococele)** tem **baixo potencial maligno** e se trata por **esfincterotomia**. **I e IV** têm o maior risco e precisam de **excisão completa**.",
    "ref": "Gore & Levine — Anomalias e variantes biliares",
    "img": {
     "src": "img/esq_cistos_coledoco.jpg",
@@ -93,15 +96,16 @@
    }
   },
   {
-   "enunciado": "Dobra do fundo da vesícula vista na US, sem outras alterações. Conduta:",
+   "enunciado": "Observe a US da vesícula com dobra no fundo. Se, em vez disso, houvesse estreitamento fixo no corpo com cálculos só no fundo, qual seria a hipótese?",
    "opcoes": [
-    "Reconhecer barrete frígio, variante sem significado patológico",
-    "Colecistectomia",
-    "TC com contraste",
-    "Biópsia"
+    "Vesícula em ampulheta por adenomiomatose",
+    "Barrete frígio com cálculos móveis",
+    "Duplicação completa da vesícula",
+    "Vesícula flutuante com torção",
+    "Carcinoma do ducto cístico"
    ],
    "correta": 0,
-   "explicacao": "Pode simular septo ou massa.",
+   "explicacao": "O **barrete frígio** é variante **sem significado**. Na **adenomiomatose segmentar**, a parede espessa **estreita** o corpo, com **estase e cálculos** no fundo. A cauda de cometa ajuda.",
    "ref": "Gore & Levine — Anomalias e variantes biliares",
    "img": {
     "src": "img/us_barrete_frigio.jpg",
@@ -132,423 +136,458 @@
    }
   },
   {
-   "enunciado": "Variante mais comum da drenagem biliar intra-hepática:",
+   "enunciado": "CPRM de doador hepático mostra o ducto dos segmentos VI e VII entrando no hepático esquerdo. Que lobectomia é a mais arriscada para quem doa?",
    "opcoes": [
-    "Ducto posterior direito drenando no ducto hepático esquerdo",
-    "Ducto direito no cístico",
-    "Ducto esquerdo no colédoco distal",
-    "Ausência do ducto hepático comum"
+    "Retirada do lobo esquerdo",
+    "Retirada do segmento VI",
+    "Retirada do lobo direito inteiro",
+    "Retirada do segmento VII",
+    "Retirada da vesícula"
    ],
    "correta": 0,
-   "explicacao": "Importante nas hepatectomias e doação de lobo esquerdo.",
+   "explicacao": "É a **variante mais comum**. Ao cortar o **hepático esquerdo**, pode-se lesar o **posterior direito** do fígado que fica. Na doação do **direito**, haverá dois ductos para anastomose no receptor.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Variante biliar com maior risco de lesão na colecistectomia:",
+   "enunciado": "Após colecistectomia, os segmentos VI e VII têm ductos dilatados, e a CPRE é \"normal\". Que variante explica?",
    "opcoes": [
-    "Ducto hepático direito (ou setorial) drenando no ducto cístico",
-    "Confluência tripla",
-    "Inserção lateral do cístico",
-    "Ducto esquerdo normal"
+    "Ducto direito que drenava no cístico",
+    "Ducto esquerdo que drenava no cístico",
+    "Ducto acessório do lobo caudado",
+    "Junção biliopancreática longa",
+    "Cístico com inserção medial baixa"
    ],
    "correta": 0,
-   "explicacao": "Pode ser confundido com o cístico e seccionado.",
+   "explicacao": "O **ducto setorial direito no cístico** é **ligado junto** com ele. A CPRE não mostra o setor **desconectado**, e a falta passa despercebida. A **CPRM** revela os ductos isolados.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Pequenos ductos no leito da vesícula, causa clássica de fístula biliar pós-colecistectomia:",
+   "enunciado": "Bile no leito vesicular após colecistectomia; clipe do cístico íntegro e CPRE com vazamento fino junto à fossa. Qual a origem?",
    "opcoes": [
-    "Ductos de Luschka (subvesicais)",
-    "Ducto de Santorini",
-    "Ducto de Wirsung",
-    "Seios de Rokitansky-Aschoff"
+    "Ductos subvesicais (Luschka)",
+    "Coto do ducto cístico",
+    "Colédoco distal",
+    "Hepático esquerdo",
+    "Ducto do lobo caudado"
    ],
    "correta": 0,
-   "explicacao": "Vazamento de bile pelo leito vesicular.",
+   "explicacao": "Os **ductos de Luschka** correm no **leito vesicular** e podem ser cortados. São a segunda causa de fístula, depois do **coto do cístico**. **Stent ou esfincterotomia** resolvem a maioria.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "O ducto anterior direito drena os segmentos:",
+   "enunciado": "CPRM: ducto que drena V e VIII está dilatado, e o de VI e VII é normal. Qual ramo está obstruído e como ele se orienta?",
    "opcoes": [
-    "V e VIII",
-    "VI e VII",
-    "II e III",
-    "I e IV"
+    "Anterior direito; mais vertical",
+    "Posterior direito; mais horizontal",
+    "Anterior direito; mais horizontal",
+    "Posterior direito; mais vertical",
+    "Hepático esquerdo; mais horizontal"
    ],
    "correta": 0,
-   "explicacao": "O posterior drena VI e VII.",
+   "explicacao": "O **anterior direito** drena **V e VIII** e tem trajeto mais **vertical**. O **posterior**, de **VI e VII**, é mais **horizontal** e passa por trás. A orientação ajuda na leitura da MIP.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Na CPRM, trajeto paralelo longo do cístico junto ao hepático comum pode:",
+   "enunciado": "CPRM mostra dois tubos paralelos por 4 cm no ligamento hepatoduodenal. Que risco traz ao cirurgião que liga o cístico \"perto do colédoco\"?",
    "opcoes": [
-    "Simular dilatação ou cálculo do colédoco e predispor à síndrome de Mirizzi",
-    "Indicar colangiocarcinoma",
-    "Causar pancreatite crônica sempre",
-    "Ser sinal de atresia"
+    "Lesar o hepático comum ou deixar coto longo",
+    "Lesar a veia porta ou deixar pólipo",
+    "Lesar o ducto de Santorini",
+    "Deixar aberta a papila menor",
+    "Ligar a artéria mesentérica superior"
    ],
    "correta": 0,
-   "explicacao": "Seguir o cístico até a inserção.",
+   "explicacao": "O **trajeto paralelo** tem bainha comum: a dissecção pode lesar o **hepático comum**, e o **coto longo** retém cálculo. Também predispõe a **Mirizzi** e simula colédoco dilatado.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Inserção mais comum do ducto cístico no hepático comum:",
+   "enunciado": "Em estudo com 930 CPRMs (Taştemur, 2020), qual inserção do ducto cístico foi a mais comum?",
    "opcoes": [
-    "Lateral (direita)",
-    "Medial",
-    "Posterior",
-    "Anterior"
+    "Lateral, 40%",
+    "Medial, 40%",
+    "Anterior, 60%",
+    "Posterior, 75%",
+    "No ducto direito, 24%"
    ],
    "correta": 0,
-   "explicacao": "Cerca de 40% num estudo de 930 CPRMs.",
+   "explicacao": "A **lateral** foi a mais comum (**40%**), e a **medial**, a segunda (**24%**). Variantes como **medial baixa, posterior e paralela** se associaram a **cálculos**.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Inserção medial do cístico costuma apresentar:",
+   "enunciado": "O ducto cístico entra pelo lado esquerdo do hepático comum. Que trajeto ele costuma fazer para chegar lá?",
    "opcoes": [
-    "Trajeto em espiral ao redor do hepático comum",
-    "Ausência de vesícula",
-    "Dilatação do colédoco obrigatória",
-    "Comunicação com o ducto pancreático"
+    "Dá a volta pela frente ou por trás",
+    "Atravessa a luz do hepático comum",
+    "Passa por dentro do pâncreas",
+    "Sobe até a confluência e desce",
+    "Segue a artéria hepática esquerda"
    ],
    "correta": 0,
-   "explicacao": "Espiral anterior ou posterior.",
+   "explicacao": "Na **inserção medial**, o cístico faz **espiral** anterior ou posterior ao hepático comum. Na CPRE, parece vir do colédoco. Se for **baixa**, pode confundir a leitura de estenose distal.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Agenesia da vesícula biliar pode ser confundida com:",
+   "enunciado": "US relata vesícula escleroatrófica em mulher sem cirurgia, e o cirurgião não acha a vesícula. Que exame teria evitado a operação?",
    "opcoes": [
-    "Vesícula contraída ou escleroatrófica",
-    "Barrete frígio",
-    "Pólipo",
-    "Adenomiomatose"
+    "CPRM",
+    "Radiografia simples",
+    "Trânsito do delgado",
+    "Arteriografia hepática",
+    "Cintilografia óssea"
    ],
    "correta": 0,
-   "explicacao": "A CPRM confirma a ausência e evita cirurgia.",
+   "explicacao": "A **agenesia da vesícula** é rara, e gás ou pregas do duodeno simulam **vesícula contraída com cálculos**. A **CPRM** mostra a falta de vesícula e cístico, e procura posição **ectópica**.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Vesícula com mesentério longo, sujeita a torção:",
+   "enunciado": "Idosa magra com dor súbita: vesícula grande, fora da fossa, em posição horizontal, com parede espessa e sem fluxo. Qual a conduta?",
    "opcoes": [
-    "Vesícula flutuante",
-    "Vesícula intra-hepática",
-    "Vesícula de porcelana",
-    "Vesícula em ampulheta"
+    "Colecistectomia de urgência",
+    "Antibiótico e cirurgia em seis semanas",
+    "Drenagem percutânea definitiva",
+    "CPRE com esfincterotomia",
+    "Colecistocinina para esvaziar"
    ],
    "correta": 0,
-   "explicacao": "Idosas magras são o grupo típico de torção.",
+   "explicacao": "A **vesícula flutuante** tem mesentério longo e pode **torcer**, com **isquemia**. O redemoinho do pedículo e a **posição anômala** são pistas. Só a cirurgia **distorce** e retira.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Vesícula intra-hepática tem maior risco de:",
+   "enunciado": "TC mostra vesícula totalmente cercada por parênquima hepático. Por que essa variante favorece cálculos e dificulta a cirurgia?",
    "opcoes": [
-    "Cálculos",
-    "Torção",
-    "Adenomiomatose",
-    "Perfuração espontânea"
+    "Esvazia mal e está dentro do fígado",
+    "Tem mais artérias e sangra ao toque",
+    "Produz mais bile e distende o fígado",
+    "Não tem ducto cístico para drenar",
+    "Tem parede dupla que calcifica"
    ],
    "correta": 0,
-   "explicacao": "Esvaziamento prejudicado.",
+   "explicacao": "A vesícula **intra-hepática** contrai mal, com **estase e cálculos**. A dissecção **sangra**, e a colecistite pode ser confundida com **abscesso hepático**.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Principal indicação de transplante hepático pediátrico:",
+   "enunciado": "Menina operada pela técnica de Kasai aos 50 dias tem cirrose aos 4 anos. O que a longo prazo costuma ser necessário?",
+   "opcoes": [
+    "Transplante hepático",
+    "Nova portoenterostomia",
+    "Colecistectomia",
+    "Stent biliar plástico",
+    "Embolização portal"
+   ],
+   "correta": 0,
+   "explicacao": "A **atresia biliar** é a **principal indicação** de **transplante pediátrico**. O **Kasai** restaura o fluxo em parte dos casos, mas a fibrose costuma progredir. A US segue **hipertensão portal**.",
+   "ref": "Gore & Levine — Anomalias e variantes biliares"
+  },
+  {
+   "enunciado": "Recém-nascido de 5 semanas com icterícia, fezes claras e bilirrubina direta alta. Por que a investigação não pode esperar?",
+   "opcoes": [
+    "O Kasai funciona melhor até 2 meses",
+    "O Kasai só é possível após 6 meses",
+    "A icterícia fisiológica dura 3 meses",
+    "A vacina deve ser dada antes disso",
+    "O transplante é feito antes de 2 meses"
+   ],
+   "correta": 0,
+   "explicacao": "A **portoenterostomia** tem melhores resultados nos **primeiros 60 dias**, antes da fibrose avançar. **Colestase com fezes claras após 2 semanas** é urgência diagnóstica.",
+   "ref": "Gore & Levine — Anomalias e variantes biliares"
+  },
+  {
+   "enunciado": "US de lactente com colestase mostra faixa ecogênica de 5 mm à frente da bifurcação portal. O que ela representa?",
+   "opcoes": [
+    "Remanescente fibroso dos ductos",
+    "Gordura normal do hilo hepático",
+    "Trombo organizado da veia porta",
+    "Linfonodo calcificado do hilo",
+    "Parede da vesícula contraída"
+   ],
+   "correta": 0,
+   "explicacao": "O **cordão triangular** (**4 mm ou mais**) é o **ducto extra-hepático fibrosado** da **atresia**. Pode faltar quando há **cisto** no hilo. Edema por hepatite pode simular.",
+   "ref": "Gore & Levine — Anomalias e variantes biliares"
+  },
+  {
+   "enunciado": "Lactente em jejum de 4 horas: vesícula de 12 mm, contorno irregular e sem parede ecogênica, que não muda após a mamada. O que sugere?",
    "opcoes": [
     "Atresia de vias biliares",
-    "Hepatoblastoma",
-    "Doença de Wilson",
-    "Hepatite autoimune"
+    "Hepatite neonatal em resolução",
+    "Icterícia pelo leite materno",
+    "Vesícula normal pós-prandial",
+    "Cisto de colédoco tipo I"
    ],
    "correta": 0,
-   "explicacao": "Mesmo após Kasai, muitos precisam de transplante.",
+   "explicacao": "A **vesícula fantasma** é **curta (menos de 19 mm)**, irregular e **sem contração**. Na **hepatite**, ela pode ser pequena, mas em geral contrai. Vesícula normal não exclui atresia.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Momento ideal da portoenterostomia de Kasai:",
-   "opcoes": [
-    "Primeiros 2 meses de vida",
-    "Após 1 ano",
-    "Na adolescência",
-    "Após transplante"
-   ],
-   "correta": 0,
-   "explicacao": "Resultados pioram com o atraso.",
-   "ref": "Gore & Levine — Anomalias e variantes biliares"
-  },
-  {
-   "enunciado": "Sinal ultrassonográfico do cordão triangular na atresia biliar:",
-   "opcoes": [
-    "Faixa ecogênica ≥ 4 mm anterior à bifurcação portal",
-    "Vesícula distendida com cálculos",
-    "Dilatação do colédoco",
-    "Ascite"
-   ],
-   "correta": 0,
-   "explicacao": "Remanescente fibroso no hilo.",
-   "ref": "Gore & Levine — Anomalias e variantes biliares"
-  },
-  {
-   "enunciado": "Achado de vesícula na atresia biliar:",
-   "opcoes": [
-    "Ausente, pequena ou irregular, sem contração após a mamada",
-    "Distendida com parede fina",
-    "Com cálculos múltiplos",
-    "Com pólipos"
-   ],
-   "correta": 0,
-   "explicacao": "'Fantasma da vesícula'.",
-   "ref": "Gore & Levine — Anomalias e variantes biliares"
-  },
-  {
-   "enunciado": "Segundo metanálise de 2025, o achado ultrassonográfico mais específico para atresia biliar:",
+   "enunciado": "Segundo metanálise de 2025 (Yang), qual achado ecográfico, quando presente, mais confirma atresia, embora falte na maioria dos casos?",
    "opcoes": [
     "Cisto no hilo hepático",
-    "Hepatomegalia",
-    "Esplenomegalia",
-    "Ascite"
+    "Sinal do cordão triangular",
+    "Vesícula menor que 19 mm",
+    "Artéria hepática calibrosa",
+    "Fluxo subcapsular ao Doppler"
    ],
    "correta": 0,
-   "explicacao": "Com baixa sensibilidade.",
+   "explicacao": "O **cisto no hilo** é o **mais específico**, com **baixa sensibilidade**. O **cordão triangular** segue como o mais aceito. **Cisto com fígado colestático** precisa ser separado de **cisto de colédoco**.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Na cintilografia hepatobiliar, a atresia biliar mostra:",
+   "enunciado": "Cintilografia de lactente com colestase: boa captação hepática e nenhum traçador no intestino em 24 horas. Que doença pode dar o mesmo resultado sem ser atresia?",
    "opcoes": [
-    "Boa captação hepática sem excreção intestinal em 24 h",
-    "Captação ausente",
-    "Excreção intestinal precoce",
-    "Captação esplênica"
-   ],
-   "correta": 0,
-   "explicacao": "Sensível, mas pouco específica.",
-   "ref": "Gore & Levine — Anomalias e variantes biliares"
-  },
-  {
-   "enunciado": "A síndrome BASM associa atresia biliar a:",
-   "opcoes": [
-    "Poliesplenia, veia porta pré-duodenal e interrupção da VCI",
-    "Asplenia e cardiopatia cianótica",
-    "Fibrose cística",
-    "Trissomia do 18"
-   ],
-   "correta": 0,
-   "explicacao": "Forma sindrômica.",
-   "ref": "Gore & Levine — Anomalias e variantes biliares"
-  },
-  {
-   "enunciado": "Exame que confirma atresia biliar:",
-   "opcoes": [
-    "Colangiografia intraoperatória",
-    "US Doppler isolada",
-    "TC sem contraste",
-    "Radiografia"
-   ],
-   "correta": 0,
-   "explicacao": "Padrão de referência.",
-   "ref": "Gore & Levine — Anomalias e variantes biliares"
-  },
-  {
-   "enunciado": "Tipo de cisto de colédoco mais comum:",
-   "opcoes": [
-    "Tipo I",
-    "Tipo II",
-    "Tipo III",
-    "Tipo V"
-   ],
-   "correta": 0,
-   "explicacao": "Dilatação fusiforme ou cística extra-hepática.",
-   "ref": "Gore & Levine — Anomalias e variantes biliares"
-  },
-  {
-   "enunciado": "Cisto de colédoco tipo IVa corresponde a:",
-   "opcoes": [
-    "Dilatações intra e extra-hepáticas",
-    "Divertículo",
-    "Coledococele",
-    "Dilatações intra-hepáticas apenas"
-   ],
-   "correta": 0,
-   "explicacao": "IVb é extra-hepático múltiplo.",
-   "ref": "Gore & Levine — Anomalias e variantes biliares"
-  },
-  {
-   "enunciado": "Patogênese mais aceita dos cistos de colédoco:",
-   "opcoes": [
-    "Junção pancreatobiliar anômala com refluxo de enzimas pancreáticas",
-    "Infecção viral",
-    "Trauma",
-    "Cálculos"
-   ],
-   "correta": 0,
-   "explicacao": "Canal comum longo.",
-   "ref": "Gore & Levine — Anomalias e variantes biliares"
-  },
-  {
-   "enunciado": "Risco de transformação maligna dos cistos de colédoco segundo revisão de 2023:",
-   "opcoes": [
-    "3-7,5%",
-    "Menos de 0,1%",
-    "50%",
-    "100%"
-   ],
-   "correta": 0,
-   "explicacao": "Aumenta com a idade.",
-   "ref": "Gore & Levine — Anomalias e variantes biliares"
-  },
-  {
-   "enunciado": "Tratamento dos cistos de colédoco tipo I e IV:",
-   "opcoes": [
-    "Excisão completa com hepaticojejunostomia em Y de Roux",
-    "Derivação cistoduodenal",
-    "Observação",
-    "Escleroterapia"
-   ],
-   "correta": 0,
-   "explicacao": "A derivação simples mantém o risco de câncer.",
-   "ref": "Gore & Levine — Anomalias e variantes biliares"
-  },
-  {
-   "enunciado": "Tratamento habitual da coledococele (tipo III):",
-   "opcoes": [
-    "Endoscópico (esfincterotomia/destelhamento)",
-    "Transplante",
-    "Hepatectomia",
-    "Duodenopancreatectomia sempre"
-   ],
-   "correta": 0,
-   "explicacao": "Novas técnicas endoscópicas.",
-   "ref": "Gore & Levine — Anomalias e variantes biliares"
-  },
-  {
-   "enunciado": "Cisto de colédoco é mais frequente em:",
-   "opcoes": [
-    "Mulheres e populações asiáticas",
-    "Homens idosos ocidentais",
-    "Atletas",
-    "Gestantes apenas"
-   ],
-   "correta": 0,
-   "explicacao": "A maioria é diagnosticada na infância.",
-   "ref": "Gore & Levine — Anomalias e variantes biliares"
-  },
-  {
-   "enunciado": "Diferencial principal do cisto de colédoco tipo I no adulto:",
-   "opcoes": [
-    "Dilatação por obstrução distal (cálculo, tumor)",
-    "Cisto renal",
-    "Linfangioma",
+    "Hepatite neonatal grave",
+    "Icterícia fisiológica",
+    "Refluxo gastroesofágico",
+    "Anemia hemolítica leve",
     "Hemangioma hepático"
    ],
    "correta": 0,
-   "explicacao": "Afilamento gradual com causa visível.",
+   "explicacao": "A falta de excreção é **sensível, mas pouco específica**: **colestase grave** de qualquer causa pode dar o mesmo. **Fenobarbital** prévio melhora. Traçador **no intestino** exclui atresia.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Síndrome de Caroli é a associação de Caroli com:",
+   "enunciado": "Lactente com atresia biliar tem vários baços à direita. Que alteração vascular procurar antes do Kasai?",
    "opcoes": [
-    "Fibrose hepática congênita (hipertensão portal)",
-    "Cirrose alcoólica",
-    "Colangite biliar primária",
-    "Hepatite B"
+    "Veia porta à frente do duodeno",
+    "Aneurisma da artéria renal",
+    "Coarctação da aorta torácica",
+    "Trombose do seio sagital",
+    "Persistência do ducto arterioso"
    ],
    "correta": 0,
-   "explicacao": "Associa-se à doença renal policística recessiva.",
+   "explicacao": "A forma com **malformação esplênica (BASM)** traz **poliesplenia, porta pré-duodenal, interrupção da cava com continuação ázigos** e má rotação. Mudam a técnica do **Kasai** e do transplante.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Doença renal associada à síndrome de Caroli:",
+   "enunciado": "US e biópsia sugerem atresia em lactente de 6 semanas. Qual exame confirma, e o que se vê?",
    "opcoes": [
-    "Doença renal policística autossômica recessiva",
-    "Doença de Fabry",
-    "Síndrome de Alport",
-    "Nefropatia por IgA"
+    "Colangiografia intraoperatória; vias não pérvias",
+    "CPRM; vias dilatadas acima do hilo",
+    "Cintilografia; vesícula visível em 1 hora",
+    "TC com contraste; massa no hilo hepático",
+    "Arteriografia; artéria hepática fina"
    ],
    "correta": 0,
-   "explicacao": "Rins aumentados e ecogênicos.",
+   "explicacao": "A **colangiografia intraoperatória** é a **referência**: falta de contraste para o fígado ou duodeno. Se confirma, faz-se o **Kasai** no **mesmo ato**. Na atresia, os ductos intra-hepáticos **não dilatam**.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Diferença entre Caroli e complexos de von Meyenburg:",
+   "enunciado": "Criança com dor, icterícia e massa: dilatação fusiforme do colédoco, com ductos intra-hepáticos normais. Qual tipo de Todani e que alteração do pâncreas procurar?",
    "opcoes": [
-    "Caroli comunica com os ductos; von Meyenburg não",
-    "Ambos comunicam",
-    "Von Meyenburg é sempre maior que 5 cm",
-    "Caroli nunca causa colangite"
+    "I; junção anômala",
+    "II; pâncreas divisum",
+    "III; pâncreas anular",
+    "IVa; agenesia dorsal",
+    "V; pâncreas ectópico"
    ],
    "correta": 0,
-   "explicacao": "Pista na CPRM.",
+   "explicacao": "O **tipo I** é o **mais comum**. A **junção anômala** aparece na maioria e explica **refluxo, pancreatite e câncer**. A tríade completa ocorre na minoria.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Complicações da doença de Caroli:",
+   "enunciado": "CPRM mostra dilatação cística do colédoco e do ducto hepático esquerdo. Qual o tipo de Todani e como difere do IVb?",
    "opcoes": [
-    "Cálculos intra-hepáticos, colangite, abscesso e colangiocarcinoma",
-    "Hemangiomas",
-    "Hiperplasia nodular focal",
-    "Esteatose"
+    "IVa; o IVb é só extra-hepático",
+    "IVb; o IVa é só extra-hepático",
+    "IVa; o IVb é só intra-hepático",
+    "V; o IVb inclui o duodeno",
+    "I; o IVb inclui a vesícula"
    ],
    "correta": 0,
-   "explicacao": "Por estase biliar.",
+   "explicacao": "**IVa** reúne dilatações **intra e extra-hepáticas**; **IVb** são **múltiplas extra-hepáticas**. Dilatação intra-hepática por **obstrução** regride após tratamento e pode confundir com IVa.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Criança com hipertensão portal, função hepática preservada e rins policísticos recessivos:",
+   "enunciado": "Bile colhida de cisto de colédoco tem amilase muito alta. Que mecanismo da doença isso apoia?",
+   "opcoes": [
+    "Refluxo pancreático por canal comum longo",
+    "Produção de amilase pelo epitélio do cisto",
+    "Obstrução da papila por cálculo",
+    "Infecção da bile por bactérias",
+    "Passagem de amilase salivar pelo Oddi"
+   ],
+   "correta": 0,
+   "explicacao": "A **junção anômala** fora do esfíncter permite que o **suco pancreático** suba à via biliar, com **lesão da parede, dilatação** e displasia.",
+   "ref": "Gore & Levine — Anomalias e variantes biliares"
+  },
+  {
+   "enunciado": "Adulto com cisto de colédoco pergunta sobre risco de câncer. O que diz a revisão de 2023 (Brown)?",
+   "opcoes": [
+    "3 a 7,5%, maior com a idade",
+    "Menos de 0,1%, igual em toda idade",
+    "30 a 50%, maior na infância",
+    "80%, maior após a excisão",
+    "Zero, se não houver sintomas"
+   ],
+   "correta": 0,
+   "explicacao": "O risco relatado foi de **3 a 7,5%** e **aumenta com a idade**. Por isso se propõe **excisão** mesmo em assintomáticos com tipos **I e IV**. O risco residual exige seguimento.",
+   "ref": "Gore & Levine — Anomalias e variantes biliares"
+  },
+  {
+   "enunciado": "Paciente teve cisto tipo I tratado há 20 anos com anastomose do cisto ao duodeno, sem retirada. Por que ele segue em risco?",
+   "opcoes": [
+    "A mucosa do cisto pode virar câncer",
+    "O cisto sempre volta a crescer",
+    "A anastomose causa cirrose em todos",
+    "O pâncreas deixa de drenar",
+    "A vesícula forma novo cisto"
+   ],
+   "correta": 0,
+   "explicacao": "A **derivação simples** mantém a mucosa doente e o refluxo: **câncer e colangite**. O correto é **excisão completa com hepaticojejunostomia em Y de Roux** e colecistectomia.",
+   "ref": "Gore & Levine — Anomalias e variantes biliares"
+  },
+  {
+   "enunciado": "Paciente com pancreatite de repetição e coledococele de 15 mm. Qual o tratamento habitual?",
+   "opcoes": [
+    "Esfincterotomia endoscópica",
+    "Duodenopancreatectomia",
+    "Hepatectomia direita",
+    "Hepaticojejunostomia em Y",
+    "Observação sem tratamento"
+   ],
+   "correta": 0,
+   "explicacao": "No **tipo III**, a abertura **endoscópica** do teto drena bile e suco pancreático. Lesões grandes ou com displasia vão à **ressecção**. O risco de câncer é baixo.",
+   "ref": "Gore & Levine — Anomalias e variantes biliares"
+  },
+  {
+   "enunciado": "Qual perfil é o mais típico do cisto de colédoco?",
+   "opcoes": [
+    "Menina asiática com dor e icterícia",
+    "Homem europeu idoso com prurido",
+    "Menino africano com massa renal",
+    "Homem jovem com retocolite",
+    "Mulher idosa com cálculo em porcelana"
+   ],
+   "correta": 0,
+   "explicacao": "O cisto é mais frequente em **mulheres** e em **populações asiáticas**, com diagnóstico em geral na **infância**. Homem jovem com retocolite sugere **colangite esclerosante**.",
+   "ref": "Gore & Levine — Anomalias e variantes biliares"
+  },
+  {
+   "enunciado": "Mulher de 60 anos com colédoco de 16 mm. Que achado da CPRM favorece dilatação por obstrução, e não cisto tipo I?",
+   "opcoes": [
+    "Afilamento gradual até lesão visível",
+    "Canal biliopancreático de 20 mm",
+    "Dilatação fusiforme com distal estreito",
+    "Ductos intra-hepáticos normais",
+    "Amilase alta na bile"
+   ],
+   "correta": 0,
+   "explicacao": "A **obstrução** tem **causa visível** (cálculo, tumor), com dilatação **também intra-hepática** proporcional. O **cisto** tem **junção anômala** e mudança **brusca** de calibre, sem causa.",
+   "ref": "Gore & Levine — Anomalias e variantes biliares"
+  },
+  {
+   "enunciado": "Criança com dilatações saculares intra-hepáticas tem hematêmese. A doença associada que explica o sangramento é?",
    "opcoes": [
     "Fibrose hepática congênita",
-    "Cirrose biliar primária",
+    "Trombose da artéria hepática",
     "Doença de Wilson",
-    "Budd-Chiari"
+    "Angiodisplasia gástrica",
+    "Úlcera por H. pylori"
    ],
    "correta": 0,
-   "explicacao": "Malformação da placa ductal.",
+   "explicacao": "Na **síndrome de Caroli**, a **fibrose hepática congênita** causa **hipertensão portal** com **varizes**. A função hepática costuma ser preservada. Rins policísticos **recessivos** acompanham.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Síndrome de Alagille caracteriza-se por:",
+   "enunciado": "US de recém-nascido com Caroli mostra rins muito grandes e claros, sem cistos grandes. Qual doença renal é essa?",
    "opcoes": [
-    "Escassez de ductos interlobulares, vértebras em borboleta e estenose pulmonar",
-    "Dilatação cística do colédoco",
-    "Atresia esofágica",
-    "Poliesplenia"
+    "Policística recessiva",
+    "Policística dominante",
+    "Displasia multicística",
+    "Nefronoftise juvenil",
+    "Tumor de Wilms bilateral"
    ],
    "correta": 0,
-   "explicacao": "JAG1/NOTCH2.",
+   "explicacao": "A **recessiva (PKHD1)** tem **microcistos** dos túbulos coletores, com rins **aumentados e ecogênicos**, ligada a **fibrose hepática**. A **dominante** dá cistos macroscópicos no adulto.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Malformações da placa ductal incluem:",
+   "enunciado": "RM mostra dezenas de cistos hepáticos de 3 a 10 mm, claros em T2, com ductos normais na CPRM. Qual o diagnóstico?",
    "opcoes": [
-    "Von Meyenburg, Caroli, fibrose hepática congênita e cistos policísticos",
-    "Hemangioma e HNF",
-    "Atresia biliar e cálculos",
-    "Colecistite e colangite"
+    "Complexos de von Meyenburg",
+    "Doença de Caroli",
+    "Microabscessos por cândida",
+    "Metástases císticas",
+    "Colangite esclerosante"
    ],
    "correta": 0,
-   "explicacao": "Remodelação incompleta da placa ductal.",
+   "explicacao": "Os **hamartomas biliares** são pequenos, uniformes e **não comunicam** com os ductos: **céu estrelado**. **Caroli** comunica. **Metástases** realçam e variam de tamanho; **microabscessos**, com febre, restringem.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "No laudo de CPRM pré-colecistectomia, é essencial descrever:",
+   "enunciado": "Paciente com Caroli há 25 anos tem dor, perda de peso e nódulo sólido com realce em ducto dilatado. Qual a complicação temida?",
    "opcoes": [
-    "Drenagem do ducto posterior direito e inserção do cístico",
-    "Volume do baço",
-    "Ducto de Santorini apenas",
-    "Calibre da aorta"
+    "Colangiocarcinoma",
+    "Hemangioma de crescimento rápido",
+    "Linfoma hepático primário",
+    "Hiperplasia nodular focal",
+    "Hidatidose com vesículas filhas"
    ],
    "correta": 0,
-   "explicacao": "Evita lesões iatrogênicas.",
+   "explicacao": "A **estase crônica** leva a **cálculos, colangite, abscesso** e **colangiocarcinoma** em cerca de 7%. **Nódulo que realça** não é cálculo. Doença restrita a um lobo pode ser curada por **ressecção**.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   },
   {
-   "enunciado": "Seios de Rokitansky-Aschoff diferenciam-se do divertículo congênito da vesícula por:",
+   "enunciado": "Adolescente com esplenomegalia, plaquetas de 60 mil, albumina e INR normais e rins com cistos. O que a biópsia hepática deve mostrar?",
    "opcoes": [
-    "Serem pequenos e múltiplos, ligados à adenomiomatose",
-    "Serem sempre únicos e grandes",
-    "Conterem bile calcificada",
-    "Comunicarem com o duodeno"
+    "Faixas de fibrose com ductos anormais",
+    "Nódulos regenerativos com esteatose",
+    "Infiltrado de linfócitos com necrose",
+    "Depósito de cobre nos hepatócitos",
+    "Trombose das veias centrais"
    ],
    "correta": 0,
-   "explicacao": "Adenomiomatose (cauda de cometa na US).",
+   "explicacao": "A **fibrose hepática congênita** é **malformação da placa ductal**: hipertensão portal com **função preservada**. Na cirrose, há nódulos e perda de função. Rins policísticos **recessivos** completam.",
+   "ref": "Gore & Levine — Anomalias e variantes biliares"
+  },
+  {
+   "enunciado": "Lactente com colestase tem sopro cardíaco, fronte larga e vértebras em borboleta. Por que o Kasai não é indicado?",
+   "opcoes": [
+    "Faltam ductos dentro do fígado, não fora",
+    "Há obstrução por cálculo no colédoco",
+    "O colédoco está dilatado e pérvio",
+    "A colestase some com fototerapia",
+    "O fígado já está com cirrose terminal"
+   ],
+   "correta": 0,
+   "explicacao": "Na **síndrome de Alagille (JAG1/NOTCH2)**, há **escassez de ductos interlobulares**, com **estenose pulmonar** e **vértebras em borboleta**. O **Kasai** não ajuda e pode piorar a evolução. Imita atresia na cintilografia.",
+   "ref": "Gore & Levine — Anomalias e variantes biliares"
+  },
+  {
+   "enunciado": "Qual lista reúne apenas malformações da placa ductal?",
+   "opcoes": [
+    "Caroli, von Meyenburg e fibrose congênita",
+    "Caroli, Klatskin e colangite esclerosante",
+    "Atresia, Mirizzi e coledococele",
+    "Alagille, Wilson e hemocromatose",
+    "Policística, hemangioma e adenoma"
+   ],
+   "correta": 0,
+   "explicacao": "A falha no **remodelamento da placa ductal** gera, conforme o **calibre** do ducto: **fibrose congênita e von Meyenburg** (pequenos), **policística** (médios) e **Caroli** (grandes).",
+   "ref": "Gore & Levine — Anomalias e variantes biliares"
+  },
+  {
+   "enunciado": "CPRM antes de colecistectomia. Qual frase do laudo mais ajuda a prevenir lesão biliar?",
+   "opcoes": [
+    "Ducto posterior direito entra no cístico",
+    "Vesícula com três cálculos de 8 mm",
+    "Wirsung com calibre de 2 mm",
+    "Fígado sem lesões focais",
+    "Colédoco com calibre de 5 mm"
+   ],
+   "correta": 0,
+   "explicacao": "A **drenagem do posterior direito** e a **inserção do cístico** orientam a dissecção no **triângulo de Calot**. Calibres e cálculos importam, mas não previnem a **secção de ducto aberrante**.",
+   "ref": "Gore & Levine — Anomalias e variantes biliares"
+  },
+  {
+   "enunciado": "US da vesícula: saco único de 2 cm com todas as camadas da parede, que contrai após refeição. Como difere dos seios de Rokitansky-Aschoff?",
+   "opcoes": [
+    "É divertículo verdadeiro e único",
+    "É mucosa invaginada e múltipla",
+    "É pseudodivertículo com cristais",
+    "É pólipo de colesterol pediculado",
+    "É cálculo preso na parede"
+   ],
+   "correta": 0,
+   "explicacao": "O **divertículo congênito** tem **todas as camadas** e contrai. Os **seios de Rokitansky-Aschoff** são **invaginações da mucosa**, pequenas e múltiplas, com **cauda de cometa** na **adenomiomatose**.",
    "ref": "Gore & Levine — Anomalias e variantes biliares"
   }
  ],
