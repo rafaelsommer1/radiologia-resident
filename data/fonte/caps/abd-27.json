@@ -4,51 +4,55 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Esôfago pós-operatório.\n- Flanagan JC, Batz R, Saboo SS, et al. Esophagectomy and gastric pull-through procedures: surgical techniques, imaging features, and potential complications. Radiographics. 2016;36(1):107-121. doi:10.1148/rg.2016150126\n- Robalino Gonzaga E, Chandan S, Abbasi A, et al. Clinical impact of routine esophagram after peroral endoscopic myotomy: a systematic review and meta-analysis. Gastrointest Endosc. 2026;103(3):451-458.e3. doi:10.1016/j.gie.2025.09.053\n- Kamat R, Patankar R, Supe A, et al. Computed tomography roadmap for post-operative fundoplication imaging with a novel structured reporting checklist. J Minim Access Surg. 2025;21(2):153-161. doi:10.4103/jmas.jmas_325_23\n- Arnoldner MA, Kristo I, Paireder M, et al. Swallowing MRI — a reliable method for the evaluation of the postoperative gastroesophageal situs after Nissen fundoplication. Eur Radiol. 2019;29(8):4400-4407. doi:10.1007/s00330-018-5779-2\n- Koch OO, Asche KU, Berger J, et al. Influence of the size of the hiatus on the rate of reherniation after laparoscopic fundoplication and refundopilication with mesh hiatoplasty. Surg Endosc. 2011;25(4):1024-1030. doi:10.1007/s00464-010-1308-3\n- Durand L, De Antón R, Caracoche M, et al. Short esophagus: selection of patients for surgery and long-term results. Surg Endosc. 2012;26(3):704-713. doi:10.1007/s00464-011-1940-6\n- Benjamin G, Ashfaq A, Chang YH, et al. Diaphragmatic hernia post-minimally invasive esophagectomy: a discussion and review of literature. Hernia. 2015;19(4):635-643. doi:10.1007/s10029-015-1363-8\n- Chudnovets A, Abbas KA, Abbas FA, et al. Paraconduit hernia after minimally invasive esophagectomy. J Vis Surg. 2024;10:16. doi:10.21037/jovs-24-7\n- Pomenti S, Blackett JW, Jodorkovsky D. Achalasia: diagnosis, management and surveillance. Gastroenterol Clin North Am. 2021;50(4):721-736. doi:10.1016/j.gtc.2021.07.001\n- Yadlapati R, Kahrilas PJ, Fox MR, et al. Esophageal motility disorders on high-resolution manometry: Chicago classification version 4.0. Neurogastroenterol Motil. 2021;33(1):e14058. doi:10.1111/nmo.14058\n",
  "questoes": [
   {
-   "enunciado": "Fundoplicatura de Nissen é uma válvula:",
+   "enunciado": "Paciente com pirose refratária e motilidade esofágica normal fará fundoplicatura de Nissen. Qual aspecto o radiologista deve esperar no esofagograma de controle?",
    "opcoes": [
-    "Completa de 360°",
-    "Posterior de 270°",
-    "Anterior de 180°",
-    "Sem envolver o esôfago"
+    "Envoltório de 360° com esôfago distal afilado",
+    "Envoltório anterior de 180° com esôfago livre atrás",
+    "Envoltório posterior de 270° com face anterior livre",
+    "Tubo da pequena curvatura prolongando o esôfago",
+    "Bolsa gástrica pequena separada do corpo gástrico"
    ],
    "correta": 0,
-   "explicacao": "Nissen 360°.",
+   "explicacao": "Na **Nissen** o fundo envolve toda a circunferência do esôfago distal (360°). Toupet é posterior parcial (270°) e Dor é anterior parcial; tubo da pequena curvatura é Collis e bolsa pequena é cirurgia bariátrica.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Fundoplicatura de Toupet é:",
+   "enunciado": "Paciente com refluxo e peristalse esofágica fraca recebe uma válvula parcial que passa por trás do esôfago e deixa a face anterior livre. Qual é o procedimento?",
    "opcoes": [
-    "Posterior parcial de 270°",
-    "Completa de 360°",
-    "Anterior parcial",
-    "Tubo da pequena curvatura"
+    "Toupet",
+    "Nissen",
+    "Dor",
+    "Collis",
+    "Heller"
    ],
    "correta": 0,
-   "explicacao": "Toupet.",
+   "explicacao": "A **Toupet** é a válvula posterior parcial de 270°, escolhida por muitos quando a motilidade é ruim, pelo menor risco de disfagia. Nissen é completa, Dor é anterior, Collis alonga o esôfago e Heller é miotomia.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Fundoplicatura de Dor é:",
+   "enunciado": "Após miotomia de Heller por acalasia, o cirurgião cobre a mucosa exposta com uma válvula parcial. Qual válvula cumpre esse papel e qual a sua posição?",
    "opcoes": [
-    "Anterior parcial, comum com a miotomia de Heller",
-    "Completa de 360°",
-    "Posterior de 270°",
-    "Gastroplastia"
+    "Dor, anterior",
+    "Toupet, anterior",
+    "Nissen, completa",
+    "Dor, posterior",
+    "Collis, anterior"
    ],
    "correta": 0,
-   "explicacao": "Dor.",
+   "explicacao": "A válvula de **Dor** é anterior e recobre a área da miotomia, além de reduzir o refluxo. A Toupet, também usada com Heller, é posterior. A Nissen completa aumentaria a resistência em um esôfago sem peristalse.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "A ilustração abaixo representa:",
+   "enunciado": "Observe a ilustração da cirurgia antirrefluxo. Pela extensão do envoltório de fundo gástrico em torno do esôfago, qual efeito colateral é mais esperado do que nas válvulas parciais?",
    "opcoes": [
-    "Fundoplicatura de Nissen",
-    "Miotomia de Heller",
-    "Esofagectomia de Ivor Lewis",
-    "Bypass gástrico"
+    "Disfagia e dificuldade de eructar",
+    "Refluxo biliar para o esôfago",
+    "Esvaziamento gástrico acelerado",
+    "Estenose do canal pilórico",
+    "Aspiração por lesão laríngea"
    ],
    "correta": 0,
-   "explicacao": "Válvula completa.",
+   "explicacao": "A ilustração mostra válvula **completa de 360° (Nissen)**, que controla bem o refluxo, porém causa mais disfagia e distensão gasosa que as parciais (Toupet e Dor). Os demais efeitos pertencem a outras cirurgias.",
    "ref": "Gore & Levine — Esôfago pós-operatório",
    "img": {
     "src": "img/esq_fundoplicatura_nissen.jpg",
@@ -59,171 +63,185 @@
    }
   },
   {
-   "enunciado": "Gastroplastia de Collis serve para:",
+   "enunciado": "Em hérnia paraesofágica gigante, o cirurgião não consegue trazer a junção esofagogástrica para o abdome sem tensão. Qual procedimento resolve o problema e que imagem ele cria?",
    "opcoes": [
-    "Alongar o esôfago curto",
-    "Tratar acalasia",
-    "Reconstruir após esofagectomia",
-    "Drenar o piloro"
+    "Collis: neoesôfago tubular da pequena curvatura",
+    "Heller: abaulamento da parede na miotomia distal",
+    "Dor: defeito extrínseco na face anterior do fundo",
+    "Ivor Lewis: anastomose acima da veia ázigo",
+    "Toupet: pseudomassa posterior no fundo gástrico"
    ],
    "correta": 0,
-   "explicacao": "Tubo da pequena curvatura.",
+   "explicacao": "A **gastroplastia de Collis** alonga o esôfago curto com um tubo da pequena curvatura, em torno do qual se faz a válvula. No exame, o segmento tem pregas gástricas acima do envoltório e não deve ser confundido com hérnia recidivada.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Aspecto normal da fundoplicatura no esofagograma:",
+   "enunciado": "Esofagograma de controle seis semanas após Nissen, paciente assintomático: massa lisa no fundo gástrico e segmento distal do esôfago curto, liso e afilado no seu interior, abaixo do diafragma. Como interpretar?",
    "opcoes": [
-    "Pseudomassa lisa no fundo com segmento curto, liso e estreitado abaixo do diafragma",
-    "Massa irregular ulcerada",
-    "Ausência de estômago",
-    "Esôfago dilatado com nível"
+    "Válvula íntegra e bem posicionada",
+    "Tumor submucoso do fundo gástrico",
+    "Estenose péptica do esôfago distal",
+    "Hérnia recidivada com válvula intacta",
+    "Deslizamento do estômago pela válvula"
    ],
    "correta": 0,
-   "explicacao": "Válvula íntegra.",
+   "explicacao": "A **pseudomassa** lisa no fundo, com o esôfago passando pelo centro e tudo abaixo do hiato, é o aspecto normal da válvula. Hérnia exigiria válvula acima do diafragma, e deslizamento mostraria estômago acima do envoltório.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Slipped Nissen (deslizamento) significa:",
+   "enunciado": "Paciente com pirose recorrente após Nissen. O esofagograma mostra o envoltório abaixo do diafragma, mas há uma bolsa com pregas gástricas acima dele, em aspecto de ampulheta. Qual é o tipo de falha?",
    "opcoes": [
-    "Parte do estômago acima da válvula",
-    "Válvula desfeita",
-    "Válvula no tórax inteira",
-    "Válvula muito frouxa"
+    "Deslizamento do estômago pela válvula",
+    "Migração intratorácica da válvula",
+    "Disrupção completa da válvula",
+    "Válvula excessivamente apertada",
+    "Hérnia paraesofágica isolada"
    ],
    "correta": 0,
-   "explicacao": "Bolsa gástrica entre esôfago e válvula.",
+   "explicacao": "No **slipped Nissen**, parte do estômago fica entre o esôfago e a válvula, que comprime o corpo gástrico. Na migração, a válvula sobe pelo hiato; na disrupção, a pseudomassa some; a válvula apertada dá apenas estreitamento e estase.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Causa anatômica mais frequente de falha da fundoplicatura laparoscópica:",
+   "enunciado": "Paciente operado por via laparoscópica há dois anos volta com dor torácica e refluxo. Qual falha anatômica é a mais frequente e deve ser procurada primeiro no exame?",
    "opcoes": [
-    "Herniação intratorácica da válvula",
-    "Necrose gástrica",
-    "Fístula traqueal",
-    "Estenose pilórica"
+    "Migração da válvula pelo hiato",
+    "Disrupção total da válvula",
+    "Torção da válvula sobre o eixo",
+    "Estenose fibrosa do envoltório",
+    "Deslizamento do antro no tórax"
    ],
    "correta": 0,
-   "explicacao": "Migração transhiatal.",
+   "explicacao": "A **herniação transhiatal da válvula** é a causa anatômica mais comum de falha na era laparoscópica. O examinador deve localizar o envoltório em relação ao diafragma antes de buscar disrupção ou deslizamento.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "No estudo de Koch et al. (2011), a reerniação após cirurgia primária com tela foi de:",
+   "enunciado": "Após hiatoplastia com tela, um paciente reoperado pergunta sobre o risco de nova hérnia. No estudo de Koch et al. (2011), como se comportou a reerniação?",
    "opcoes": [
-    "20,8% (40% após reoperação)",
-    "2%",
-    "80%",
-    "0%"
+    "20,8% na cirurgia primária e 40% na reoperação",
+    "40% na cirurgia primária e 20,8% na reoperação",
+    "2,6% na cirurgia primária e 4,5% na reoperação",
+    "3,4% na cirurgia primária e 42% na reoperação",
+    "20,8% nos dois grupos, sem relação com o hiato"
    ],
    "correta": 0,
-   "explicacao": "Tamanho do hiato influenciou.",
+   "explicacao": "Em Koch et al. (2011), a reerniação foi de **20,8%** após cirurgia primária e de **40%** após reoperação, com influência do tamanho do hiato. 2,6% e 4,5% são taxas de hérnia paraconduto; 3,4% e 42% vêm da metanálise sobre POEM.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Disrupção da válvula no esofagograma:",
+   "enunciado": "Dois anos após Nissen, o refluxo voltou. O esofagograma mostra junção abaixo do hiato, esôfago distal sem afilamento e fundo gástrico sem pseudomassa. Qual é a explicação?",
    "opcoes": [
-    "Retorno do refluxo sem pseudomassa visível",
-    "Pseudomassa maior",
-    "Estômago no tórax sempre",
-    "Esôfago encurtado"
+    "Disrupção da válvula",
+    "Migração da válvula",
+    "Válvula apertada",
+    "Deslizamento gástrico",
+    "Válvula normal tardia"
    ],
    "correta": 0,
-   "explicacao": "Válvula desfeita.",
+   "explicacao": "A ausência da pseudomassa e do afilamento, com refluxo de volta, indica que o envoltório se **desfez**. Na migração a válvula persiste acima do hiato e no deslizamento o estômago aparece acima dela; a válvula íntegra continua visível ao longo dos anos.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Disfagia logo após fundoplicatura geralmente se deve a:",
+   "enunciado": "No 5º dia após Nissen, paciente tem disfagia leve para sólidos. O esofagograma mostra afilamento liso na válvula, passagem lenta do contraste e nenhum extravasamento. Qual é a causa mais provável e a conduta?",
    "opcoes": [
-    "Edema transitório",
-    "Recidiva tumoral",
-    "Acalasia",
-    "Migração do stent"
+    "Edema no envoltório; observar com dieta adaptada",
+    "Fibrose no envoltório; dilatar com balão nesta semana",
+    "Migração da válvula; reoperar em caráter de urgência",
+    "Recidiva da acalasia; indicar miotomia endoscópica",
+    "Perfuração oculta; colocar prótese esofágica coberta"
    ],
    "correta": 0,
-   "explicacao": "Precoce e transitória.",
+   "explicacao": "A disfagia precoce costuma vir de **edema transitório** e melhora em semanas. Persistência além desse período é que levanta válvula apertada, fibrose do hiato ou migração e justifica intervenção.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Modalidade considerada ideal por Kamat et al. (2025) para falha da válvula após endoscopia:",
+   "enunciado": "Paciente com suspeita de falha de fundoplicatura já fez endoscopia. Segundo o grupo de Kamat et al. (2025), qual exame deve vir a seguir e como deve ser relatado?",
    "opcoes": [
-    "TC multiplanar com reconstruções",
-    "Radiografia simples",
-    "US",
-    "PET"
+    "TC multiplanar com laudo estruturado",
+    "RM dinâmica com laudo descritivo livre",
+    "Cintilografia com cálculo do refluxo",
+    "Radiografia de tórax em duas incidências",
+    "PET-CT com medida da captação hiatal"
    ],
    "correta": 0,
-   "explicacao": "Laudo estruturado.",
+   "explicacao": "Kamat et al. (2025) consideram a **TC multiplanar** a modalidade ideal após a endoscopia inicial e propõem um checklist de laudo com os tipos de falha de Hinder. A RM dinâmica foi estudada por outro grupo (Arnoldner, 2019).",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "RM dinâmica após Nissen (Arnoldner 2019) acertou disrupção da válvula em:",
+   "enunciado": "Em 79 pacientes sintomáticos após fundoplicatura, Arnoldner et al. (2019) testaram a RM dinâmica. Qual foi o resultado para disrupção da válvula?",
    "opcoes": [
-    "87,8%",
-    "20%",
-    "50%",
-    "100%"
+    "Identificada em 87,8% dos casos",
+    "Identificada em 42,0% dos casos",
+    "Identificada em 33,7% dos casos",
+    "Identificada em 20,8% dos casos",
+    "Não identificada pela técnica"
    ],
    "correta": 0,
-   "explicacao": "Também deslizamento 81,5% e hérnia 84,9%.",
+   "explicacao": "A RM com sequências dinâmicas reconheceu **disrupção em 87,8%**, deslizamento em 81,5% e hérnia recorrente em 84,9%. 42% e 33,7% são pneumoperitônio e pneumomediastino após POEM, e 20,8% é a reerniação de Koch.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Três opções definitivas de tratamento da acalasia:",
+   "enunciado": "Paciente jovem com acalasia deseja tratamento duradouro e não quer sessões repetidas de toxina botulínica. Quais são as três opções definitivas?",
    "opcoes": [
-    "Dilatação pneumática, Heller com fundoplicatura e POEM",
-    "Nissen, Toupet e Dor",
-    "Stent, Collis e Ivor Lewis",
-    "Bypass, sleeve e banda"
+    "Dilatação pneumática, Heller com válvula e POEM",
+    "Dilatação pneumática, Nissen isolada e Collis",
+    "Heller sem válvula, Collis e stent metálico",
+    "POEM, stent metálico e bloqueador de cálcio",
+    "Nitrato, dilatação por bugia e esofagectomia"
    ],
    "correta": 0,
-   "explicacao": "Pomenti 2021.",
+   "explicacao": "As três opções consolidadas são **dilatação pneumática, miotomia de Heller com fundoplicatura parcial e POEM** (Pomenti, 2021). Fármacos e toxina têm efeito temporário, e esofagectomia fica para o megaesôfago terminal.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Exame para acompanhar o esvaziamento esofágico após tratamento da acalasia:",
+   "enunciado": "Após dilatação por acalasia, o paciente diz estar melhor, mas o gastroenterologista quer medir o esvaziamento de forma objetiva. Qual exame e qual medida?",
    "opcoes": [
-    "Esofagograma temporizado com bário",
-    "Cintilografia óssea",
-    "TC de crânio",
-    "Colonoscopia"
+    "Bário temporizado; altura da coluna em 1, 2 e 5 min",
+    "Bário com pão; número de ondas em 1, 2 e 5 min",
+    "Iodo hidrossolúvel; calibre do cárdia em 24 horas",
+    "TC com contraste oral; espessura da parede distal",
+    "Cintilografia óssea; retenção torácica em 3 horas"
    ],
    "correta": 0,
-   "explicacao": "Altura da coluna em 1, 2 e 5 min.",
+   "explicacao": "O **esofagograma temporizado** mede a altura (e a largura) da coluna de bário em pé aos 1, 2 e 5 minutos e compara com o exame anterior. Melhora dos sintomas sem melhora do esvaziamento prediz recidiva.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Complicação típica da dilatação pneumática:",
+   "enunciado": "Uma hora após dilatação pneumática por acalasia, surgem dor torácica e enfisema subcutâneo. Onde o extravasamento é mais provável no exame com contraste hidrossolúvel?",
    "opcoes": [
-    "Perfuração do esôfago distal, geralmente à esquerda",
-    "Estenose pilórica",
-    "Hérnia paraconduto",
-    "Fístula biliar"
+    "Esôfago distal, parede esquerda",
+    "Esôfago distal, parede direita",
+    "Esôfago médio, junto à carina",
+    "Esôfago cervical, parede posterior",
+    "Fundo gástrico, parede posterior"
    ],
    "correta": 0,
-   "explicacao": "Extravasamento na parede esquerda.",
+   "explicacao": "A **perfuração pós-dilatação** ocorre no esôfago distal, em geral à esquerda, onde a parede tem menos apoio. Perfuração cervical posterior sugere trauma do endoscópio no nível do cricofaríngeo.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Complicação frequente após miotomia ou POEM:",
+   "enunciado": "Um ano após POEM, paciente sem disfagia desenvolve pirose e erosões no esôfago distal. Qual mecanismo explica e por que é menos frequente após Heller com Dor?",
    "opcoes": [
-    "Refluxo e esofagite",
-    "Estenose da anastomose cervical",
-    "Migração de stent",
-    "Quilotórax"
+    "Refluxo pelo esfíncter seccionado sem válvula",
+    "Refluxo por hérnia criada pelo túnel submucoso",
+    "Estase pela miotomia curta com esfíncter íntegro",
+    "Isquemia da mucosa que recobre o túnel antigo",
+    "Fermentação do alimento retido no megaesôfago"
    ],
    "correta": 0,
-   "explicacao": "Por isso Dor/Toupet com Heller.",
+   "explicacao": "O **POEM** secciona o esfíncter sem criar barreira antirrefluxo, daí a esofagite mais frequente. A cirurgia de Heller costuma associar válvula de Dor ou Toupet para reduzir o problema. Miotomia incompleta causaria disfagia, não refluxo.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Na imagem abaixo (esofagograma e PET-CT), a estenose da junção por tumor ativo corresponde a:",
+   "enunciado": "Observe o esofagograma e a PET-CT de paciente com disfagia recente e esôfago distal afilado. Qual dado do conjunto afasta a acalasia primária?",
    "opcoes": [
-    "Pseudoacalasia",
-    "Acalasia primária",
-    "Slipped Nissen",
-    "Deiscência"
+    "Captação focal de FDG na junção",
+    "Dilatação do esôfago a montante",
+    "Afilamento do esôfago distal",
+    "Retenção de contraste no esôfago",
+    "Ausência de bolha gástrica"
    ],
    "correta": 0,
-   "explicacao": "Excluir tumor antes de tratar.",
+   "explicacao": "Dilatação, afilamento, retenção e bolha gástrica ausente existem tanto na acalasia quanto na pseudoacalasia. A **captação focal na junção** aponta tumor ativo, e o diagnóstico passa a ser **pseudoacalasia**, que exige biópsia e estadiamento.",
    "ref": "Gore & Levine — Esôfago pós-operatório",
    "img": {
     "src": "img/abd_esofago_pseudoacalasia_pet.jpg",
@@ -234,111 +252,120 @@
    }
   },
   {
-   "enunciado": "Pseudoacalasia deve ser excluída antes de tratar acalasia porque:",
+   "enunciado": "Homem de 72 anos com disfagia há três meses e perda de 12 kg tem manometria compatível com acalasia. Antes da dilatação, qual é a etapa necessária e por quê?",
    "opcoes": [
-    "Um tumor da junção pode imitar acalasia",
-    "É sempre benigna",
-    "Responde a Heller",
-    "É congênita"
+    "Endoscopia e TC, pois tumor da junção imita acalasia",
+    "Cintilografia, pois gastroparesia simula a acalasia",
+    "pHmetria, pois refluxo oculto contraindica a dilatação",
+    "RM de crânio, pois lesão central é a causa habitual",
+    "Repetir a manometria, pois idosos têm falso-positivo"
    ],
    "correta": 0,
-   "explicacao": "TC e endoscopia.",
+   "explicacao": "Idade avançada, sintomas de curta duração e grande perda de peso sugerem **pseudoacalasia** por neoplasia da junção, que pode ter manometria igual à da acalasia. Endoscopia com biópsia e TC precisam excluí-la antes do tratamento.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Esofagectomia de Ivor Lewis tem anastomose:",
+   "enunciado": "TC após esofagectomia mostra linha de grampos intratorácica no nível da ázigos e sinais de toracotomia direita e laparotomia. Qual técnica foi usada?",
    "opcoes": [
-    "Intratorácica",
-    "Cervical",
-    "Abdominal",
-    "Faríngea"
+    "Ivor Lewis",
+    "McKeown",
+    "Transiatal",
+    "Sweet",
+    "Merendino"
    ],
    "correta": 0,
-   "explicacao": "Toracotomia direita.",
+   "explicacao": "A **Ivor Lewis** combina laparotomia e toracotomia direita, com anastomose intratorácica alta. McKeown e transiatal têm anastomose cervical, Sweet usa toracotomia esquerda e Merendino interpõe jejuno.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Esofagectomia de McKeown tem anastomose:",
+   "enunciado": "Paciente operado de câncer do esôfago médio tem cicatrizes abdominal, torácica direita e cervical esquerda. Onde procurar a anastomose e qual o nome da técnica?",
    "opcoes": [
-    "Cervical (três campos)",
-    "Intratorácica baixa",
-    "Abdominal",
-    "Gástrica"
+    "No pescoço; McKeown",
+    "No pescoço; Ivor Lewis",
+    "No tórax; McKeown",
+    "No tórax; transiatal",
+    "No abdome; Ivor Lewis"
    ],
    "correta": 0,
-   "explicacao": "Pescoço.",
+   "explicacao": "A **McKeown** é a esofagectomia em três campos, com anastomose **cervical**. A Ivor Lewis tem dois campos e anastomose intratorácica. A transiatal também é cervical, porém sem toracotomia.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Esofagectomia transiatal:",
+   "enunciado": "Paciente com reserva pulmonar limitada e adenocarcinoma distal será operado sem toracotomia. Qual é a técnica e qual sua principal limitação oncológica?",
    "opcoes": [
-    "Abdome e pescoço, sem toracotomia; anastomose cervical",
-    "Só toracotomia",
-    "Anastomose intratorácica",
-    "Sem conduto"
+    "Transiatal; linfadenectomia mediastinal restrita",
+    "Transiatal; margem gástrica sempre comprometida",
+    "McKeown; linfadenectomia mediastinal restrita",
+    "Ivor Lewis; impossibilidade de ressecar a cárdia",
+    "Ivor Lewis; anastomose cervical sob tensão"
    ],
    "correta": 0,
-   "explicacao": "Transiatal.",
+   "explicacao": "A via **transiatal** usa abdome e pescoço, com anastomose cervical, e evita a toracotomia. O preço é a dissecção mediastinal às cegas e uma **linfadenectomia menos extensa**. McKeown e Ivor Lewis abrem o tórax direito.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Conduto mais usado após esofagectomia:",
+   "enunciado": "TC de controle após esofagectomia mostra estrutura tubular mediastinal com linha de grampos longitudinal e pregas gástricas, contendo líquido. Qual a interpretação?",
    "opcoes": [
-    "Tubo gástrico",
-    "Íleo",
-    "Apêndice",
-    "Vesícula"
+    "Tubo gástrico usado como conduto",
+    "Megaesôfago residual com estase",
+    "Hérnia hiatal paraesofágica volumosa",
+    "Empiema loculado com drenagem",
+    "Cólon interposto com haustrações"
    ],
    "correta": 0,
-   "explicacao": "Gastric pull-up.",
+   "explicacao": "O **tubo gástrico** é o conduto mais usado e aparece no mediastino com grampos ao longo da antiga pequena curvatura. Cólon teria haustrações e é reservado para quando o estômago não serve; conteúdo líquido moderado no conduto é habitual.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Procedimento associado ao tubo gástrico para facilitar o esvaziamento:",
+   "enunciado": "Na confecção do tubo gástrico os vagos são seccionados. Que procedimento associado reduz a retenção e qual achado indica que ele falhou?",
    "opcoes": [
-    "Piloroplastia ou piloromiotomia",
-    "Colecistectomia",
-    "Esplenectomia",
-    "Gastrostomia"
+    "Piloroplastia; conduto distendido com nível",
+    "Piloroplastia; duodeno distendido com nível",
+    "Fundoplicatura; conduto com paredes finas",
+    "Jejunostomia; alças de delgado distendidas",
+    "Vagotomia seletiva; conduto colabado e fino"
    ],
    "correta": 0,
-   "explicacao": "Drenagem pilórica.",
+   "explicacao": "A **piloroplastia** (ou piloromiotomia) compensa a denervação vagal. Conduto dilatado, com nível e retenção de contraste, indica esvaziamento lento por piloro funcionalmente fechado ou por angulação no hiato.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Principais causas de morbimortalidade após esofagectomia (Flanagan 2016):",
+   "enunciado": "No pós-operatório de esofagectomia, quais complicações respondem pela maior parte da morbimortalidade (Flanagan, 2016) e devem guiar a leitura da TC?",
    "opcoes": [
-    "Complicações pulmonares e deiscência da anastomose",
-    "Hérnia incisional",
-    "Trombose de membros",
-    "Litíase biliar"
+    "Pulmonares e deiscência da anastomose",
+    "Pulmonares e hérnia paraconduto",
+    "Trombose portal e deiscência do coto",
+    "Quilotórax e estenose da anastomose",
+    "Paralisia de prega e necrose traqueal"
    ],
    "correta": 0,
-   "explicacao": "Flanagan 2016.",
+   "explicacao": "Segundo Flanagan (2016), **complicações pulmonares** e **deiscência da anastomose** dominam a morbimortalidade. Quilotórax, lesão do laríngeo e hérnia paraconduto existem, mas são menos frequentes ou menos letais; estenose é tardia.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Deiscência na TC após esofagectomia:",
+   "enunciado": "No 7º dia após Ivor Lewis, paciente tem febre e taquicardia. Qual achado de TC sustenta deiscência da anastomose, e não apenas pós-operatório normal?",
    "opcoes": [
-    "Gás e líquido extraluminais no mediastino ou pescoço",
-    "Espessamento do cólon",
-    "Ascite isolada",
-    "Calcificação"
+    "Gás e líquido mediastinais junto aos grampos",
+    "Líquido e gás dentro do conduto distendido",
+    "Pequeno derrame pleural esquerdo simples",
+    "Atelectasia laminar da base pulmonar direita",
+    "Densificação discreta da gordura do hiato"
    ],
    "correta": 0,
-   "explicacao": "Mais coleções e empiema.",
+   "explicacao": "**Gás e líquido extraluminais** junto à anastomose, sobretudo com coleção ou empiema, sugerem deiscência. Conteúdo dentro do conduto, derrame pequeno, atelectasia e leve densificação da gordura são comuns sem complicação.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Deiscência que costuma ser mais benigna:",
+   "enunciado": "Dois pacientes têm deiscência após esofagectomia, um com anastomose cervical e outro com intratorácica. Qual comparação é correta?",
    "opcoes": [
-    "Cervical",
-    "Intratorácica",
-    "Gástrica proximal",
-    "Duodenal"
+    "A cervical costuma ser mais benigna e drena pelo pescoço",
+    "A cervical é mais rara e tem maior letalidade que a torácica",
+    "A torácica fecha sozinha por estar envolvida pela pleura",
+    "As duas causam mediastinite na mesma proporção de casos",
+    "A torácica raramente exige drenagem ou colocação de stent"
    ],
    "correta": 0,
-   "explicacao": "Drena pelo pescoço.",
+   "explicacao": "A deiscência **cervical** é mais frequente, porém costuma drenar pela ferida e ter evolução melhor. A **intratorácica** pode causar mediastinite, empiema e sepse, e pede drenagem, stent, terapia a vácuo ou reoperação.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
@@ -362,63 +389,68 @@
    }
   },
   {
-   "enunciado": "Hérnia paraconduto é mais frequente após:",
+   "enunciado": "TC de controle um ano após esofagectomia mostra cólon transverso no tórax ao lado do tubo gástrico. Qual fator técnico aumenta essa complicação, segundo Benjamin (2015)?",
    "opcoes": [
-    "Esofagectomia minimamente invasiva",
-    "Esofagectomia aberta",
-    "Nissen",
-    "POEM"
+    "Via minimamente invasiva",
+    "Via aberta com toracotomia",
+    "Anastomose cervical manual",
+    "Conduto feito com cólon",
+    "Piloroplastia associada"
    ],
    "correta": 0,
-   "explicacao": "4,5% vs 2,6% (Benjamin 2015).",
+   "explicacao": "A **hérnia paraconduto** foi mais frequente após técnica minimamente invasiva (4,5% contra 2,6%; Benjamin, 2015), possivelmente por menos aderências. O cólon transverso é a víscera que mais migra pelo hiato alargado.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Conduta em hérnia paraconduto assintomática (Chudnovets 2024):",
+   "enunciado": "Paciente assintomático com hérnia paraconduto contendo cólon, sem distensão nem sinais de isquemia na TC. Conforme Chudnovets et al. (2024), qual é a conduta?",
    "opcoes": [
-    "Pode ser observada",
-    "Cirurgia urgente sempre",
-    "Stent",
-    "Dilatação"
+    "Observar; operar se surgirem sintomas",
+    "Operar de imediato, pelo risco de volvo",
+    "Colocar stent no conduto pelo hiato",
+    "Refazer a esofagectomia com cólon",
+    "Drenar o tórax e repetir a TC em 24 h"
    ],
    "correta": 0,
-   "explicacao": "Correção para sintomáticas.",
+   "explicacao": "A hérnia paraconduto **assintomática pode ser observada**, porque a correção tem morbidade e recidiva altas. Sintomas obstrutivos, isquemia ou estrangulamento mudam a decisão para cirurgia.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Complicação tardia típica da anastomose esofágica:",
+   "enunciado": "Quatro meses após esofagectomia, paciente tem disfagia progressiva para sólidos. O esofagograma mostra afilamento curto, liso e concêntrico na anastomose. Qual a hipótese principal e a próxima etapa?",
    "opcoes": [
-    "Estenose",
-    "Pneumonia",
-    "Quilotórax",
-    "Deiscência"
+    "Estenose benigna; endoscopia com dilatação",
+    "Deiscência precoce; drenagem mediastinal",
+    "Hérnia paraconduto; correção cirúrgica",
+    "Acalasia residual; miotomia endoscópica",
+    "Compressão por quilotórax; embolização"
    ],
    "correta": 0,
-   "explicacao": "Tardia.",
+   "explicacao": "A **estenose benigna** é a complicação tardia típica da anastomose, mais comum após deiscência ou isquemia do conduto. Endoscopia confirma, colhe biópsia para excluir recidiva e permite dilatar. Margem irregular ou massa sugeririam tumor.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Lesão do nervo laríngeo recorrente após esofagectomia causa:",
+   "enunciado": "Após McKeown, paciente tem rouquidão e pneumonias de repetição. A videofluoroscopia mostra aspiração durante a deglutição. Qual estrutura foi provavelmente lesada?",
    "opcoes": [
-    "Rouquidão e aspiração",
-    "Quilotórax",
-    "Deiscência",
-    "Refluxo biliar"
+    "Nervo laríngeo recorrente",
+    "Nervo frênico esquerdo",
+    "Ducto torácico no mediastino",
+    "Tronco simpático cervical",
+    "Nervo hipoglosso direito"
    ],
    "correta": 0,
-   "explicacao": "Paralisia de prega.",
+   "explicacao": "A lesão do **laríngeo recorrente** paralisa a prega vocal, com rouquidão e fechamento glótico incompleto, o que favorece aspiração. Frênico elevaria o diafragma, ducto torácico daria quilotórax e simpático daria Horner.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Na radiografia abaixo, a estrutura tubular metálica no esôfago inferior é:",
+   "enunciado": "Observe a radiografia de paciente com câncer de esôfago irressecável e disfagia. Qual é a finalidade mais provável do dispositivo metálico visível no esôfago inferior?",
    "opcoes": [
-    "Prótese esofágica (stent)",
-    "Sonda nasogástrica",
-    "Clipe cirúrgico",
-    "Corpo estranho"
+    "Manter a luz pérvia e paliar a disfagia",
+    "Medir o pH e a impedância do esôfago",
+    "Reforçar o esfíncter e conter o refluxo",
+    "Descomprimir o estômago após cirurgia",
+    "Marcar o tumor para a radioterapia"
    ],
    "correta": 0,
-   "explicacao": "Stent paliativo.",
+   "explicacao": "A malha tubular expandida é um **stent esofágico**, usado para paliar disfagia ou cobrir fístula. Na radiografia, convém avaliar posição, expansão e migração. Anel magnético, sonda e clipes têm formas diferentes.",
    "ref": "Gore & Levine — Esôfago pós-operatório",
    "img": {
     "src": "img/rx_stent_esofago.jpg",
@@ -429,15 +461,16 @@
    }
   },
   {
-   "enunciado": "Na imagem abaixo, dois stents foram necessários para cobrir:",
+   "enunciado": "Observe a TC e a radiografia com duas próteses sobrepostas na junção esofagogástrica. O que melhor explica o uso de dois stents?",
    "opcoes": [
-    "Estenose tumoral longa da junção esofagogástrica",
-    "Fístula traqueal",
-    "Acalasia primária",
-    "Divertículo"
+    "Estenose tumoral mais longa que uma prótese",
+    "Fratura do primeiro stent por acalasia",
+    "Perfuração de úlcera do bulbo duodenal",
+    "Refluxo refratário após fundoplicatura",
+    "Varizes do fundo com sangramento ativo"
    ],
    "correta": 0,
-   "explicacao": "Pseudoacalasia por tumor.",
+   "explicacao": "Neste caso, a **estenose tumoral longa** da junção (pseudoacalasia por tumor) não foi coberta por um só stent. A sobreposição garante margem acima e abaixo da lesão; refluxo, varizes e úlcera duodenal não são indicações.",
    "ref": "Gore & Levine — Esôfago pós-operatório",
    "img": {
     "src": "img/tc_rx_stents_estenose_jeg.jpg",
@@ -448,75 +481,81 @@
    }
   },
   {
-   "enunciado": "Complicação mais típica de stent coberto que cruza a junção esofagogástrica:",
+   "enunciado": "Stent totalmente coberto foi colocado através da junção esofagogástrica. A disfagia volta e a radiografia já não mostra a prótese no local. Qual complicação ocorreu e por quê?",
    "opcoes": [
-    "Migração para o estômago",
-    "Crescimento ósseo",
-    "Pneumoperitônio",
-    "Pancreatite"
+    "Migração, pela menor fixação à parede",
+    "Crescimento tumoral através da malha",
+    "Fratura, pela rigidez da cobertura",
+    "Erosão da aorta, pela força radial",
+    "Obstrução alimentar com stent no lugar"
    ],
    "correta": 0,
-   "explicacao": "Também refluxo.",
+   "explicacao": "Stents **cobertos** impedem o crescimento pela malha, mas fixam pouco. Atravessando a junção, a extremidade livre no estômago facilita a **migração**. Os stents descobertos têm o problema inverso.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Crescimento tumoral através da malha do stent:",
+   "enunciado": "TC de paciente com stent descoberto mostra tecido realçante dentro da luz, atravessando a malha no terço médio da prótese. As extremidades estão livres. Qual o termo correto?",
    "opcoes": [
     "Ingrowth",
     "Overgrowth",
     "Migração",
+    "Impactação",
     "Fratura"
    ],
    "correta": 0,
-   "explicacao": "Overgrowth = nas bordas.",
+   "explicacao": "**Ingrowth** é o crescimento do tumor através da malha, típico do stent descoberto. **Overgrowth** ocorre nas extremidades, por cima ou por baixo. Impactação alimentar não realça.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Ordem dos contrastes no esofagograma pós-operatório:",
+   "enunciado": "No 6º dia após esofagectomia, há suspeita de deiscência e o paciente não aspira. Qual é a sequência correta do esofagograma?",
    "opcoes": [
-    "Hidrossolúvel primeiro; se negativo, bário",
-    "Bário primeiro sempre",
-    "Só gadolínio",
-    "Só ar"
+    "Hidrossolúvel primeiro; bário se for negativo",
+    "Bário primeiro; hidrossolúvel se for negativo",
+    "Só hidrossolúvel; bário é proibido no caso",
+    "Só bário diluído; hidrossolúvel é impreciso",
+    "Bário e hidrossolúvel misturados em um gole"
    ],
    "correta": 0,
-   "explicacao": "Bário detecta vazamentos pequenos.",
+   "explicacao": "O **hidrossolúvel** vem primeiro porque é reabsorvido se vazar no mediastino. Se for negativo, o **bário**, mais denso e aderente, detecta vazamentos pequenos. Com risco de aspiração, evita-se o iodado hiperosmolar.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Contraste injetado pela sonda nasogástrica após esofagectomia:",
+   "enunciado": "Paciente recém-operado de esofagectomia não consegue deglutir com segurança, mas precisa de avaliação da anastomose. Qual alternativa técnica é descrita por Flanagan (2016)?",
    "opcoes": [
-    "Técnica descrita para o esofagograma",
-    "Contraindicado",
-    "Sem utilidade",
-    "Só para TC"
+    "Injetar contraste pela sonda nasogástrica",
+    "Injetar contraste pelo dreno torácico",
+    "Administrar bário espesso em decúbito",
+    "Usar contraste venoso em fase tardia",
+    "Oferecer cápsulas de bário com água"
    ],
    "correta": 0,
-   "explicacao": "Flanagan 2016.",
+   "explicacao": "O contraste pode ser **injetado pela sonda nasogástrica** já posicionada, com a ponta ajustada em relação à anastomose, o que dispensa a deglutição. Bário oral nesse contexto traz risco de aspiração.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Na metanálise sobre esofagograma de rotina após POEM, a mudança de conduta em assintomáticos foi de:",
+   "enunciado": "Serviço faz esofagograma em todos os pacientes entre 24 e 72 horas após POEM. Segundo a metanálise de Robalino Gonzaga (2026), o que se conclui nos assintomáticos?",
    "opcoes": [
-    "3,4%",
-    "34%",
-    "50%",
-    "90%"
+    "Mudou a conduta em 3,4%, a favor de exame seletivo",
+    "Mudou a conduta em 42%, a favor de exame de rotina",
+    "Mudou a conduta em 33,7%, a favor de TC de rotina",
+    "Achou vazamento em 42%, a favor de exame de rotina",
+    "Não achou vazamentos, a favor de abolir o exame"
    ],
    "correta": 0,
-   "explicacao": "Imagem seletiva.",
+   "explicacao": "O exame de rotina mudou a conduta em apenas **3,4%** dos assintomáticos, o que favorece **imagem seletiva**. Houve vazamento intramural em 2,3% e extramural em 1,4%; 42% e 33,7% são as taxas de pneumoperitônio e pneumomediastino.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   },
   {
-   "enunciado": "Achado mais comum no esofagograma após POEM:",
+   "enunciado": "No dia seguinte ao POEM, paciente está bem, sem febre ou dor, e o exame mostra gás livre sob o diafragma sem extravasamento. Qual a conduta?",
    "opcoes": [
-    "Pneumoperitônio",
-    "Vazamento extramural",
-    "Estenose",
-    "Hérnia paraconduto"
+    "Observar; é achado comum, em geral sem consequência",
+    "Operar; gás livre indica perfuração da parede gástrica",
+    "Drenar o tórax; o gás indica fístula esofagopleural",
+    "Colocar stent; o gás indica falha do fechamento",
+    "Repetir a endoscopia; o gás indica túnel aberto"
    ],
    "correta": 0,
-   "explicacao": "42%, geralmente sem consequência.",
+   "explicacao": "**Pneumoperitônio** foi o achado mais comum após POEM (42%; Robalino Gonzaga, 2026), por dissecção do gás insuflado pelo túnel. Sem sintomas nem vazamento, não requer intervenção. Febre, dor ou coleção mudariam a leitura.",
    "ref": "Gore & Levine — Esôfago pós-operatório"
   }
  ],
