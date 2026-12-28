@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Alterações funcionais da faringe.\n- Rosenbek JC, Robbins JA, Roecker EB, Coyle JL, Wood JL. A penetration-aspiration scale. Dysphagia. 1996;11(2):93-98. doi:10.1007/BF00417897\n- Martin-Harris B, Brodsky MB, Michel Y, et al. MBS measurement tool for swallow impairment — MBSImp: establishing a standard. Dysphagia. 2008;23(4):392-405. doi:10.1007/s00455-008-9185-9\n",
  "questoes": [
   {
-   "enunciado": "Videofluoroscopia em perfil (imagem): contraste no vestíbulo laríngeo com glote fechada. O achado é:",
+   "enunciado": "Observe a videofluoroscopia em perfil. A glote está fechada e há contraste no vestíbulo. Que evento tornaria o quadro uma aspiração?",
    "opcoes": [
-    "Penetração laríngea",
-    "Aspiração",
-    "Refluxo nasofaríngeo",
-    "Zenker"
+    "Passar das pregas vocais",
+    "Ficar na valécula",
+    "Chegar ao nariz",
+    "Tocar a epiglote",
+    "Entrar no esôfago"
    ],
    "correta": 0,
-   "explicacao": "Acima das pregas vocais.",
+   "explicacao": "**Penetração**: até as **pregas**. **Aspiração**: abaixo delas. Registrar **quando** ocorre e se há **tosse**.",
    "ref": "Gore & Levine — Alterações funcionais da faringe",
    "img": {
     "src": "img/rf_penetracao_laringea.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Diferença entre penetração e aspiração:",
+   "enunciado": "Observe o exame. Em dois pacientes o contraste entrou na laringe: em um parou nas pregas, no outro desceu. O risco de pneumonia:",
    "opcoes": [
-    "Aspiração passa abaixo das pregas vocais",
-    "Penetração passa abaixo das pregas",
-    "São sinônimos",
-    "Aspiração fica nas valéculas"
+    "É maior no segundo",
+    "É maior no primeiro",
+    "É igual",
+    "Não existe",
+    "Depende do bário"
    ],
    "correta": 0,
-   "explicacao": "Nível das pregas vocais.",
+   "explicacao": "O material **abaixo** das pregas vai ao pulmão. **Penetração** leve pode ser normal. Risco maior ainda se **silenciosa** e com boca mal cuidada.",
    "ref": "Gore & Levine — Alterações funcionais da faringe",
    "img": {
     "src": "img/rf_penetracao_laringea.jpg",
@@ -62,15 +64,16 @@
    }
   },
   {
-   "enunciado": "Videofluoroscopia (imagem): após penetração, glote aberta e contraste na traqueia. Classificação temporal:",
+   "enunciado": "Observe a videofluoroscopia: o contraste que tinha parado na laringe desceu quando a glote abriu. Pelo tempo, a aspiração é:",
    "opcoes": [
-    "Aspiração pós-deglutição",
-    "Aspiração pré-deglutição",
-    "Penetração sem aspiração",
-    "Normal"
+    "Pós-deglutição",
+    "Pré-deglutição",
+    "Intradeglutição",
+    "Esofágica",
+    "Nasal"
    ],
    "correta": 0,
-   "explicacao": "Depois.",
+   "explicacao": "Após engolir, a **glote** reabre para respirar e o que ficou **cai**. **Tossir** logo após engolir (**supraglótica**) ajuda.",
    "ref": "Gore & Levine — Alterações funcionais da faringe",
    "img": {
     "src": "img/rf_aspiracao_pos_penetracao.jpg",
@@ -81,15 +84,16 @@
    }
   },
   {
-   "enunciado": "Retenção aumentada na hipofaringe predispõe a:",
+   "enunciado": "Observe o exame. Qual achado, ao fim de cada gole, mais avisa que haverá aspiração na respiração seguinte?",
    "opcoes": [
-    "Aspiração pós-deglutição",
-    "Acalasia",
-    "Refluxo",
-    "Zenker obrigatório"
+    "Hipofaringe cheia",
+    "Boca vazia",
+    "Epiglote invertida",
+    "Palato elevado",
+    "Esôfago com contraste"
    ],
    "correta": 0,
-   "explicacao": "Transbordamento.",
+   "explicacao": "**Resíduo** que transborda: aspiração **pós**. Medir o quanto enche **valéculas** e piriformes. Tratar a causa: força ou **esfíncter**.",
    "ref": "Gore & Levine — Alterações funcionais da faringe",
    "img": {
     "src": "img/rf_aspiracao_pos_penetracao.jpg",
@@ -100,15 +104,16 @@
    }
   },
   {
-   "enunciado": "Videofluoroscopia (imagem): bolo retido na hipofaringe transborda para a laringe após a deglutição. Mecanismo:",
+   "enunciado": "Observe a videofluoroscopia com resíduo que transborda. Se a abertura do esfíncter superior é de 3 mm, o tratamento dirigido é:",
    "opcoes": [
-    "Resíduo faríngeo",
-    "Atraso do reflexo",
-    "Escape oral precoce",
-    "Fístula"
+    "Dilatar ou cortar o cricofaríngeo",
+    "Medializar a prega vocal fraca",
+    "Operar o palato",
+    "Antiácido",
+    "Traqueostomia sempre"
    ],
    "correta": 0,
-   "explicacao": "Pós-deglutição.",
+   "explicacao": "**Resíduo** por saída **estreita**: dilatação, **toxina** ou **miotomia**. Se o problema é força da **faringe**: exercício.",
    "ref": "Gore & Levine — Alterações funcionais da faringe",
    "img": {
     "src": "img/rf_aspiracao_pos_degluticao.jpg",
@@ -119,27 +124,29 @@
    }
   },
   {
-   "enunciado": "Aspiração antes da deglutição sugere:",
+   "enunciado": "AVC há 5 dias: o contraste chega aos piriformes e só depois a laringe sobe. O tipo de aspiração esperado é:",
    "opcoes": [
-    "Atraso no disparo do reflexo ou escape oral precoce",
-    "Resíduo nos piriformes",
-    "Barra cricofaríngea",
-    "Divertículo"
+    "Antes da deglutição",
+    "Durante",
+    "Depois, por resíduo",
+    "Do refluxo",
+    "Nenhum"
    ],
    "correta": 0,
-   "explicacao": "Pré-deglutição.",
+   "explicacao": "**Atraso** do reflexo ou **escape** oral. Muitos melhoram em **semanas**. Queixo baixo, líquido **espesso**, estímulo.",
    "ref": "Gore & Levine — Alterações funcionais da faringe"
   },
   {
-   "enunciado": "Aspiração durante a deglutição sugere:",
+   "enunciado": "Observe a fluoroscopia e a TC. A laringe sobe pouco após cirurgia do pescoço. Aspirar durante o gole indica falha de:",
    "opcoes": [
-    "Falha do fechamento ou da elevação laríngea",
-    "Resíduo valecular",
-    "Estenose esofágica",
-    "Refluxo"
+    "Fechamento da laringe",
+    "Sucção da língua",
+    "Relaxamento do cárdia",
+    "Palato mole",
+    "Peristalse"
    ],
    "correta": 0,
-   "explicacao": "Intra.",
+   "explicacao": "**Intra**: glote não fecha ou laringe não **sobe**. Causas: paralisia de **prega**, radioterapia, cirurgia. A TC mostra o contraste nos **brônquios**.",
    "ref": "Gore & Levine — Alterações funcionais da faringe",
    "img": {
     "src": "img/rf_tc_aspiracao_intra_pos.jpg",
@@ -170,187 +177,200 @@
    }
   },
   {
-   "enunciado": "Aspiração silenciosa:",
+   "enunciado": "Por que um teste com copo de água, sem tosse, não libera a dieta após AVC?",
    "opcoes": [
-    "Aspiração sem tosse ou reação",
-    "Penetração com tosse",
-    "Refluxo nasal",
-    "Resíduo sem aspiração"
+    "Pode haver aspiração silenciosa",
+    "A água não aspira",
+    "O teste mede o palato",
+    "A tosse aparece só com sólido",
+    "A água é densa"
    ],
    "correta": 0,
-   "explicacao": "Silenciosa.",
+   "explicacao": "Falta de **sensibilidade** da laringe: sem **tosse**. Cerca de **1 em 3 a 2 em 3** dos que aspiram. **Videofluoroscopia** ou FEES.",
    "ref": "Gore & Levine — Alterações funcionais da faringe"
   },
   {
-   "enunciado": "Escala de penetração-aspiração: escore 8 corresponde a:",
+   "enunciado": "Exame 1: contraste na traqueia, tosse fraca, não sai. Exame 2: contraste na traqueia, sem reação. As notas são:",
    "opcoes": [
-    "Material abaixo das pregas vocais sem esforço para expulsar",
-    "Sem entrada na via aérea",
-    "Penetração expulsa",
-    "Toca as pregas e é expulso"
+    "7 e 8",
+    "6 e 7",
+    "8 e 7",
+    "5 e 6",
+    "3 e 4"
    ],
    "correta": 0,
-   "explicacao": "Silenciosa.",
+   "explicacao": "**7**: há **esforço**, mas não sai. **8**: **sem** esforço. **6**: sai. A piora de 7 para 8 indica perda de **sensibilidade**.",
    "ref": "Gore & Levine — Alterações funcionais da faringe"
   },
   {
-   "enunciado": "Escala de penetração-aspiração: escore 1:",
+   "enunciado": "Controle após terapia: PAS caiu de 6 para 1. O laudo ainda deve descrever resíduo porque o PAS 1 significa só que:",
    "opcoes": [
-    "Material não entra na via aérea",
-    "Aspiração silenciosa",
-    "Penetração",
-    "Toca pregas"
+    "Nada entrou na via aérea",
+    "Não há resíduo",
+    "O esôfago é normal",
+    "A força é normal",
+    "A boca é normal"
    ],
    "correta": 0,
-   "explicacao": "Normal.",
+   "explicacao": "O PAS não mede **resíduo**, atraso nem **esfíncter**. Descrever cada **fase** e a consistência testada.",
    "ref": "Gore & Levine — Alterações funcionais da faringe"
   },
   {
-   "enunciado": "Escores 2-5 da escala de Rosenbek indicam:",
+   "enunciado": "Laudo com PAS de 4. Isso significa que o contraste:",
    "opcoes": [
-    "Penetração (acima ou tocando as pregas vocais)",
-    "Aspiração",
-    "Normal",
-    "Refluxo"
+    "Tocou as pregas e saiu",
+    "Passou das pregas",
+    "Não entrou",
+    "Foi para o nariz",
+    "Ficou na traqueia"
    ],
    "correta": 0,
-   "explicacao": "Penetração.",
+   "explicacao": "**2 e 3**: acima. **4 e 5**: **tocam** as pregas. Par = **expulso**; ímpar = **ficou** (2 a 5). **6 a 8**: abaixo.",
    "ref": "Gore & Levine — Alterações funcionais da faringe"
   },
   {
-   "enunciado": "Resíduo nas valéculas indica principalmente:",
+   "enunciado": "Resíduo só nas valéculas, em paciente com esclerose lateral. O exercício deve mirar a:",
    "opcoes": [
-    "Retropulsão fraca da base da língua",
-    "Esfíncter superior que não abre",
-    "Paresia do palato",
-    "Refluxo"
+    "Base da língua",
+    "Prega vocal",
+    "Mandíbula",
+    "Bochecha",
+    "Laringe"
    ],
    "correta": 0,
-   "explicacao": "Base da língua.",
+   "explicacao": "A **base da língua** empurra o bolo contra a parede. Fraca: sobra nas **valéculas**. Epiglote que não **inverte** também.",
    "ref": "Gore & Levine — Alterações funcionais da faringe"
   },
   {
-   "enunciado": "Resíduo nos recessos piriformes indica:",
+   "enunciado": "Resíduo só nos piriformes, com barra posterior em C5. A causa provável é:",
    "opcoes": [
-    "Fraqueza dos constritores ou abertura incompleta do esfíncter superior",
-    "Base da língua fraca apenas",
-    "Normal",
-    "Escape oral"
+    "Abertura curta do esfíncter",
+    "Base da língua fraca",
+    "Escape oral precoce",
+    "Palato fraco",
+    "Epiglote curta"
    ],
    "correta": 0,
-   "explicacao": "Piriformes.",
+   "explicacao": "**Piriformes**: **saída** ruim ou constritor fraco. A **barra** aponta o cricofaríngeo. **Manometria** separa espasmo de fibrose.",
    "ref": "Gore & Levine — Alterações funcionais da faringe"
   },
   {
-   "enunciado": "Resíduo unilateral na incidência frontal:",
+   "enunciado": "Frontal: resíduo só no piriforme direito, e o bolo passa pela esquerda. A manobra útil é virar a cabeça para:",
    "opcoes": [
-    "Paresia faríngea unilateral",
-    "Barra cricofaríngea",
+    "A direita",
+    "A esquerda",
+    "Cima",
+    "Trás",
+    "Nenhum lado"
+   ],
+   "correta": 0,
+   "explicacao": "O resíduo fica no lado **fraco**. **Virar para ele** fecha esse lado e leva o bolo ao lado **bom**. Investigar **tronco** cerebral e base do crânio.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Observe o segmento faringoesofágico em paciente com refluxo. O gastro pergunta se deve operar o músculo. O dado que pesa é:",
+   "opcoes": [
+    "Disfagia com resíduo",
+    "Idade",
+    "Só o tamanho na imagem",
+    "Sexo",
+    "Peso"
+   ],
+   "correta": 0,
+   "explicacao": "**Barra cricofaríngea** é comum. Operar se há **sintoma** e retenção. Tratar o **refluxo** antes: miotomia com refluxo pode levar à aspiração.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe",
+   "img": {
+    "src": "img/rf_segmento_faringoesofagico_proeminente.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Prominentes_pharyngooesophagealen_Segment_bei_gastrooesophagealem_Reflux_51M_-_RF_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Estudo da deglutição em perfil: segmento faringoesofágico proeminente em pacient"
+   }
+  },
+  {
+   "enunciado": "Observe a impressão posterior. Um osteófito poderia imitá-la. O que indica músculo?",
+   "opcoes": [
+    "Fica em C5-C6 e muda no gole",
+    "Fica em C2 e é fixa",
+    "Tem cálcio",
+    "Desloca a traqueia ao lado",
+    "Fica à esquerda"
+   ],
+   "correta": 0,
+   "explicacao": "**Cricofaríngeo**: em **C5-C6**, lisa, varia. **Osteófito**: **osso** visível, fixo, em qualquer nível. Tumor: irregular.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe",
+   "img": {
+    "src": "img/rf_segmento_faringoesofagico_proeminente.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Prominentes_pharyngooesophagealen_Segment_bei_gastrooesophagealem_Reflux_51M_-_RF_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Estudo da deglutição em perfil: segmento faringoesofágico proeminente em pacient"
+   }
+  },
+  {
+   "enunciado": "Observe a barra. A pressão alta acima dela, ao longo dos anos, forma:",
+   "opcoes": [
     "Zenker",
-    "Normal"
+    "Killian-Jamieson",
+    "Laringocele",
+    "Membrana cervical",
+    "Bolsa lateral"
    ],
    "correta": 0,
-   "explicacao": "Lado parético.",
+   "explicacao": "**Zenker**: **pulsão** por esfíncter que abre mal. Sempre olhar **acima** da barra e atrás. **Refluxo** também se associa.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe",
+   "img": {
+    "src": "img/rf_segmento_faringoesofagico_proeminente.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Prominentes_pharyngooesophagealen_Segment_bei_gastrooesophagealem_Reflux_51M_-_RF_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Estudo da deglutição em perfil: segmento faringoesofágico proeminente em pacient"
+   }
+  },
+  {
+   "enunciado": "Observe a barra pequena, achada em exame por outro motivo. O laudo adequado sugere:",
+   "opcoes": [
+    "Sem conduta se não há sintoma",
+    "Miotomia",
+    "Toxina",
+    "Endoscopia com biópsia em 48 h",
+    "Manometria"
+   ],
+   "correta": 0,
+   "explicacao": "Está em **5 a 20%** dos exames, mais em **idosos**. Citar o grau de **estreitamento** e se há resíduo.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe",
+   "img": {
+    "src": "img/rf_segmento_faringoesofagico_proeminente.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Prominentes_pharyngooesophagealen_Segment_bei_gastrooesophagealem_Reflux_51M_-_RF_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Estudo da deglutição em perfil: segmento faringoesofágico proeminente em pacient"
+   }
+  },
+  {
+   "enunciado": "Laringe presa por fibrose após cirurgia; o cricofaríngeo relaxa na manometria, mas a passagem não abre. Falta:",
+   "opcoes": [
+    "Tração da laringe para a frente",
+    "Força da parede do estômago",
+    "Saliva",
+    "Pressão da boca",
+    "Gravidade"
+   ],
+   "correta": 0,
+   "explicacao": "Relaxar não basta: o **hioide** e a laringe **puxam** o esfíncter. Exercício de **Shaker** fortalece esses músculos.",
    "ref": "Gore & Levine — Alterações funcionais da faringe"
   },
   {
-   "enunciado": "Estudo (imagem): impressão posterior na transição faringoesofágica em paciente com refluxo. Diagnóstico:",
+   "enunciado": "Observe a videofluoroscopia feita com isosmolar. Trocar por diatrizoato, se há aspiração, traria risco de:",
    "opcoes": [
-    "Segmento faringoesofágico/barra cricofaríngea proeminente",
-    "Zenker",
-    "Membrana",
-    "Tumor"
+    "Edema do pulmão",
+    "Granuloma",
+    "Trombose",
+    "Hipotireoidismo",
+    "Convulsão"
    ],
    "correta": 0,
-   "explicacao": "Cricofaríngeo.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe",
-   "img": {
-    "src": "img/rf_segmento_faringoesofagico_proeminente.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Prominentes_pharyngooesophagealen_Segment_bei_gastrooesophagealem_Reflux_51M_-_RF_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Estudo da deglutição em perfil: segmento faringoesofágico proeminente em pacient"
-   }
-  },
-  {
-   "enunciado": "Barra cricofaríngea localiza-se tipicamente no nível de:",
-   "opcoes": [
-    "C5-C6",
-    "C2",
-    "T4",
-    "T10"
-   ],
-   "correta": 0,
-   "explicacao": "Nível.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe",
-   "img": {
-    "src": "img/rf_segmento_faringoesofagico_proeminente.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Prominentes_pharyngooesophagealen_Segment_bei_gastrooesophagealem_Reflux_51M_-_RF_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Estudo da deglutição em perfil: segmento faringoesofágico proeminente em pacient"
-   }
-  },
-  {
-   "enunciado": "Barra cricofaríngea associa-se a:",
-   "opcoes": [
-    "Refluxo gastroesofágico e divertículo de Zenker",
-    "Acalasia apenas",
-    "Membrana de Plummer-Vinson",
-    "Varizes"
-   ],
-   "correta": 0,
-   "explicacao": "Associações.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe",
-   "img": {
-    "src": "img/rf_segmento_faringoesofagico_proeminente.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Prominentes_pharyngooesophagealen_Segment_bei_gastrooesophagealem_Reflux_51M_-_RF_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Estudo da deglutição em perfil: segmento faringoesofágico proeminente em pacient"
-   }
-  },
-  {
-   "enunciado": "Barra cricofaríngea pequena em exame de rotina:",
-   "opcoes": [
-    "Frequentemente assintomática",
-    "Sempre exige cirurgia",
-    "Indica câncer",
-    "Indica Zenker obrigatório"
-   ],
-   "correta": 0,
-   "explicacao": "Comum.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe",
-   "img": {
-    "src": "img/rf_segmento_faringoesofagico_proeminente.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Prominentes_pharyngooesophagealen_Segment_bei_gastrooesophagealem_Reflux_51M_-_RF_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Estudo da deglutição em perfil: segmento faringoesofágico proeminente em pacient"
-   }
-  },
-  {
-   "enunciado": "Abertura do esfíncter esofágico superior depende de:",
-   "opcoes": [
-    "Relaxamento do cricofaríngeo e tração anterior pela laringe",
-    "Só da peristalse",
-    "Só da gravidade",
-    "Da epiglote"
-   ],
-   "correta": 0,
-   "explicacao": "Mecanismo.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Videofluoroscopia (imagem): aspiração de contraste hidrossolúvel isosmolar. Contraste contraindicado com risco de aspiração:",
-   "opcoes": [
-    "Iodado hiperosmolar (diatrizoato)",
-    "Bário",
-    "Iodado isosmolar",
-    "Iodado não iônico"
-   ],
-   "correta": 0,
-   "explicacao": "Edema pulmonar químico.",
+   "explicacao": "**Hiperosmolar**: puxa **líquido** ao alvéolo. Outras opções: **bário** fino em pouca quantidade ou **não iônico**.",
    "ref": "Gore & Levine — Alterações funcionais da faringe",
    "img": {
     "src": "img/rf_aspiracao_contraste_hidrossoluvel.jpg",
@@ -361,219 +381,237 @@
    }
   },
   {
-   "enunciado": "Pequena aspiração de bário costuma:",
+   "enunciado": "Uma colher de bário foi aspirada no exame. A radiografia mostra traços densos na base. O paciente está bem. Deve-se:",
    "opcoes": [
-    "Ser bem tolerada e eliminada com tosse e fisioterapia",
-    "Causar edema pulmonar fulminante",
-    "Exigir broncoscopia sempre",
-    "Ser fatal"
+    "Fisioterapia e vigiar",
+    "Broncoscopia já",
+    "Corticoide",
+    "Antibiótico",
+    "Internar na UTI"
    ],
    "correta": 0,
-   "explicacao": "Bário.",
+   "explicacao": "**Inerte**: a tosse e os **cílios** limpam em dias. Traços podem ficar. **Grande** volume: broncoscopia. Interromper o exame.",
    "ref": "Gore & Levine — Alterações funcionais da faringe"
   },
   {
-   "enunciado": "Causa mais frequente de disfagia orofaríngea:",
+   "enunciado": "Mulher de 70 anos com engasgo súbito há 2 dias e fala enrolada. O primeiro exame é:",
    "opcoes": [
-    "Doenças neurológicas (AVC)",
-    "Tumores",
-    "Zenker",
-    "Refluxo"
+    "Imagem do cérebro",
+    "Esofagograma",
+    "Endoscopia",
+    "TC do pescoço",
+    "Manometria"
    ],
    "correta": 0,
-   "explicacao": "Neurológicas.",
+   "explicacao": "**Neurológica** é a causa mais comum: **AVC**, Parkinson, ELA. Início **súbito**: AVC. A videofluoroscopia vem depois, para a **dieta**.",
    "ref": "Gore & Levine — Alterações funcionais da faringe"
   },
   {
-   "enunciado": "Disfagia que piora com deglutições repetidas:",
+   "enunciado": "Jovem engole bem no início da refeição e engasga no fim; as pálpebras caem à noite. O exame de sangue é:",
    "opcoes": [
-    "Miastenia gravis",
+    "Anti-receptor de acetilcolina",
+    "Vitamina B12 e folato",
+    "TSH",
+    "Anti-Ro",
+    "CK e aldolase"
+   ],
+   "correta": 0,
+   "explicacao": "**Miastenia**: **fadiga**. Na videofluoroscopia, **repetir** goles para mostrar piora. TC do tórax: **timoma**.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Epiglote retirada por tumor. O paciente ainda pode engolir sem aspirar porque também fecham a laringe:",
+   "opcoes": [
+    "Pregas vocais e vestibulares",
+    "Palato e língua",
+    "Traqueia e tireoide",
+    "Hioide, mandíbula e dentes",
+    "Esôfago e cárdia"
+   ],
+   "correta": 0,
+   "explicacao": "São **três** níveis: **pregas vocais**, **pregas vestibulares** com aritenoides, **epiglote**. Perder um pode ser compensado com **treino**.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Voz anasalada e líquido que volta pelo nariz após cirurgia de base do crânio. O nervo lesado mais provável é o:",
+   "opcoes": [
+    "Vago",
+    "Óptico",
+    "Facial",
+    "Acústico",
+    "Trigêmeo sensitivo"
+   ],
+   "correta": 0,
+   "explicacao": "O **vago** (plexo faríngeo) eleva o **palato mole**. Sem vedar a **nasofaringe**, há refluxo e perda de pressão do bolo.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Laudo feito só com fotos paradas foi normal, mas o paciente aspira. A explicação é:",
+   "opcoes": [
+    "O evento dura fração de segundo",
+    "A foto usa dose baixa demais",
+    "O bário é fino",
+    "O perfil é errado",
+    "A traqueia não aparece"
+   ],
+   "correta": 0,
+   "explicacao": "A fase **faríngea** é curta: precisa de **vídeo**, a **≥ 15 quadros** por segundo, com revisão lenta.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Paciente obeso, ombros altos. O perfil não mostra a traqueia. A solução é:",
+   "opcoes": [
+    "Abaixar ombros ou leve oblíqua",
+    "Só frontal",
+    "Dar mais bário por gole",
+    "Trocar por TC",
+    "Encerrar"
+   ],
+   "correta": 0,
+   "explicacao": "O **perfil** é a principal incidência. **Traqueia** visível é obrigatória para excluir aspiração. Marcar **limitação** no laudo.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Queixo no peito reduziu a aspiração em paciente com atraso do reflexo, pois a posição:",
+   "opcoes": [
+    "Protege a entrada da laringe",
+    "Abre a glote",
+    "Relaxa o cárdia e o piloro",
+    "Seca a boca",
+    "Aumenta o gole"
+   ],
+   "correta": 0,
+   "explicacao": "A língua vai **para trás**, a valécula segura o bolo e a entrada da laringe **estreita**. Pouca ajuda se há resíduo nos **piriformes**.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Paresia da faringe à esquerda após AVC do bulbo. Ao comer, o paciente deve virar a cabeça para:",
+   "opcoes": [
+    "A esquerda",
+    "A direita",
+    "Cima",
+    "Para trás",
+    "Nenhum lado"
+   ],
+   "correta": 0,
+   "explicacao": "Virar para o lado **fraco** o **fecha** e abre o lado são, além de baixar a pressão do **esfíncter**. Testar no exame.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Dois anos após radioterapia da faringe: engasgo crescente e epiglote grossa que não vira. Antes de culpar a fibrose, é preciso excluir:",
+   "opcoes": [
+    "Recidiva",
+    "Refluxo",
+    "Miastenia",
+    "Anemia",
+    "Bócio"
+   ],
+   "correta": 0,
+   "explicacao": "**Fibrose** e edema reduzem a **elevação** da laringe. Assimetria, úlcera ou **massa**: TC ou PET. **Estenose** do esôfago cervical também.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Homem de 85 anos sadio: deglutição lenta, resíduo mínimo, sem aspiração. O laudo é:",
+   "opcoes": [
+    "Mudança da idade",
     "Parkinson",
+    "AVC antigo",
+    "Miopatia",
+    "ELA"
+   ],
+   "correta": 0,
+   "explicacao": "**Presbifagia**: atraso e força menores, **sem** aspiração. Com doença ou internação, pode virar **disfagia**. Menos reserva.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Sensação de bolo parado na fúrcula. Videofluoroscopia normal da faringe. O exame só termina após ver:",
+   "opcoes": [
+    "A junção esofagogástrica",
+    "O nariz",
+    "O piloro",
+    "O jejuno proximal",
+    "A tireoide"
+   ],
+   "correta": 0,
+   "explicacao": "Sintoma **referido**: lesão **distal** sentida no alto em cerca de 1 de 3. Goles **contínuos** e **bolo sólido**. Risco de perder câncer.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "O fonoaudiólogo pede exame que quantifique cada componente, da língua ao esôfago. O protocolo é o:",
+   "opcoes": [
+    "MBSImP",
+    "PAS",
+    "DIGEST só",
+    "EAT-10",
+    "FOIS"
+   ],
+   "correta": 0,
+   "explicacao": "**MBSImP** (Martin-Harris, 2008): **17** componentes com notas. **PAS**: via aérea. **EAT-10**: questionário. **FOIS**: dieta.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Recém-operado de câncer de esôfago com tosse a cada gole. Suspeita de fístula na traqueia. O contraste e o volume são:",
+   "opcoes": [
+    "Não iônico, goles pequenos",
+    "Diatrizoato, copo cheio",
+    "Bário denso, copo cheio",
+    "Gadolínio, 50 mL",
+    "Água, 200 mL"
+   ],
+   "correta": 0,
+   "explicacao": "**Isosmolar** ou baixa osmolaridade. Em **perfil**: ver se passa pela **fístula** ou por **aspiração** da laringe, que imitam.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Prótese na coluna cervical empurra a epiglote, que não vira. O resíduo mais esperado fica na:",
+   "opcoes": [
+    "Valécula",
+    "Boca",
+    "Nasofaringe",
+    "Traqueia",
+    "Cárdia"
+   ],
+   "correta": 0,
+   "explicacao": "Epiglote que não **inverte** segura o bolo na **valécula**. **Hardware** e edema pré-vertebral são causas. Também base da **língua** fraca.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Demência: o líquido cai na faringe enquanto o paciente ainda mastiga. Falhou a vedação entre língua e:",
+   "opcoes": [
+    "Palato mole",
+    "Epiglote",
+    "Dentes",
+    "Pregas vocais",
+    "Hioide"
+   ],
+   "correta": 0,
+   "explicacao": "**Escape** precoce: aspiração **antes** do reflexo. Em **sólido** com mastigação, um pouco de escape é normal.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Contraste passa das pregas, o paciente tosse e tudo sai. A nota e o que ela diz são:",
+   "opcoes": [
+    "6; tosse eficaz",
+    "8; silenciosa",
+    "7; tosse fraca",
+    "4; penetração",
+    "2; normal"
+   ],
+   "correta": 0,
+   "explicacao": "**6**: aspirou, mas **limpou**. Reflexo de **proteção** presente. Prognóstico melhor que **8**. Testar consistências mais seguras.",
+   "ref": "Gore & Levine — Alterações funcionais da faringe"
+  },
+  {
+   "enunciado": "Homem de 58 anos: pálpebras caídas há anos, disfagia, pai com o mesmo quadro. Na deglutição, resíduo nos dois lados. É:",
+   "opcoes": [
+    "Distrofia oculofaríngea",
+    "Polimiosite do adulto",
     "AVC",
-    "Zenker"
-   ],
-   "correta": 0,
-   "explicacao": "Fadigabilidade.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Estruturas que fecham a via aérea na deglutição:",
-   "opcoes": [
-    "Pregas vocais, pregas vestibulares e epiglote",
-    "Só a epiglote",
-    "Só o palato",
-    "Língua e dentes"
-   ],
-   "correta": 0,
-   "explicacao": "Três barreiras.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Elevação do palato mole na deglutição evita:",
-   "opcoes": [
-    "Refluxo nasofaríngeo",
-    "Aspiração traqueal",
-    "Resíduo valecular",
-    "Refluxo gástrico"
-   ],
-   "correta": 0,
-   "explicacao": "Fecha a nasofaringe.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Por que gravar a videofluoroscopia em vídeo?",
-   "opcoes": [
-    "Eventos duram frações de segundo",
-    "Para reduzir dose",
-    "Por exigência legal",
-    "Para medir o esôfago"
-   ],
-   "correta": 0,
-   "explicacao": "Dinâmica.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Incidência principal da videofluoroscopia:",
-   "opcoes": [
-    "Perfil",
-    "Frontal apenas",
-    "Oblíqua posterior",
-    "Axial"
-   ],
-   "correta": 0,
-   "explicacao": "Perfil.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Manobra do queixo no peito (chin tuck) serve para:",
-   "opcoes": [
-    "Proteger a via aérea em atraso do reflexo",
-    "Abrir o esfíncter",
-    "Esvaziar Zenker",
-    "Tratar refluxo"
-   ],
-   "correta": 0,
-   "explicacao": "Manobra.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Rotação da cabeça para o lado parético:",
-   "opcoes": [
-    "Direciona o bolo para o lado são",
-    "Piora a deglutição",
-    "Abre o cricofaríngeo",
-    "Fecha o palato"
-   ],
-   "correta": 0,
-   "explicacao": "Manobra.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Pós-radioterapia de cabeça e pescoço, disfagia decorre de:",
-   "opcoes": [
-    "Fibrose, edema e redução da elevação laríngea",
     "Zenker",
-    "Acalasia",
-    "Varizes"
+    "Parkinson"
    ],
    "correta": 0,
-   "explicacao": "Iatrogênica.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Presbifagia:",
-   "opcoes": [
-    "Alterações da deglutição pelo envelhecimento",
-    "Disfagia por câncer",
-    "Aspiração por fístula",
-    "Refluxo"
-   ],
-   "correta": 0,
-   "explicacao": "Idade.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Disfagia alta com exame faríngeo normal: conduta radiológica:",
-   "opcoes": [
-    "Estudar todo o esôfago e a junção esofagogástrica",
-    "Encerrar o exame",
-    "Só TC de pescoço",
-    "Só US"
-   ],
-   "correta": 0,
-   "explicacao": "Sintoma referido.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "MBSImP é:",
-   "opcoes": [
-    "Protocolo padronizado para graduar a fisiologia da deglutição",
-    "Escala de refluxo",
-    "Classificação de Zenker",
-    "Escore de varizes"
-   ],
-   "correta": 0,
-   "explicacao": "Martin-Harris 2008.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Contraste de escolha com risco alto de aspiração (fístula traqueoesofágica):",
-   "opcoes": [
-    "Iodado isosmolar ou de baixa osmolalidade",
-    "Diatrizoato",
-    "Ar",
-    "Gadolínio"
-   ],
-   "correta": 0,
-   "explicacao": "Seguro no pulmão.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Inversão incompleta da epiglote causa resíduo em:",
-   "opcoes": [
-    "Valéculas",
-    "Recessos piriformes",
-    "Esôfago distal",
-    "Nasofaringe"
-   ],
-   "correta": 0,
-   "explicacao": "Valéculas.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Escape oral precoce do bolo para a faringe ocorre por:",
-   "opcoes": [
-    "Falha de vedação entre língua e palato mole",
-    "Barra cricofaríngea",
-    "Refluxo",
-    "Zenker"
-   ],
-   "correta": 0,
-   "explicacao": "Oral.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Escore 6 na escala de penetração-aspiração:",
-   "opcoes": [
-    "Passa abaixo das pregas vocais e é expulso",
-    "Fica acima das pregas",
-    "Não entra",
-    "Silenciosa"
-   ],
-   "correta": 0,
-   "explicacao": "Rosenbek.",
-   "ref": "Gore & Levine — Alterações funcionais da faringe"
-  },
-  {
-   "enunciado": "Polimiosite e distrofia oculofaríngea causam disfagia por:",
-   "opcoes": [
-    "Fraqueza muscular faríngea",
-    "Obstrução mecânica",
-    "Refluxo",
-    "Divertículo"
-   ],
-   "correta": 0,
-   "explicacao": "Musculares.",
+   "explicacao": "Autossômica **dominante** (***PABPN1***): **ptose** e disfagia após os 40. **Polimiosite**: CK alta e fraqueza de ombros e quadris. **Miotomia** pode ajudar.",
    "ref": "Gore & Levine — Alterações funcionais da faringe"
   }
  ],

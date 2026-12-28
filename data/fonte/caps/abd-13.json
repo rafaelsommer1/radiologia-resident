@@ -26,15 +26,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Radiografia da pelve (imagem): múltiplas calcificações pequenas e redondas abaixo da linha interespinhosa em mulher idosa. Diagnóstico mais provável:",
+   "enunciado": "Observe a radiografia da pelve. Em uma paciente com cólica e hematúria, essas calcificações dificultam achar:",
    "opcoes": [
-    "Flebólitos",
-    "Cálculos ureterais bilaterais",
-    "Linfonodos metastáticos",
-    "Cisticercose"
+    "Cálculo no ureter distal",
+    "Mioma",
+    "Apendicolito",
+    "Aneurisma",
+    "Cálculo na vesícula"
    ],
    "correta": 0,
-   "explicacao": "Trombos venosos calcificados.",
+   "explicacao": "São **flebólitos**: redondos, baixos, com centro **claro**. O **ureter** distal passa entre eles. **TC sem contraste** segue o ureter.",
    "ref": "Gore & Levine — Calcificações abdominais",
    "img": {
     "src": "img/rx_flebolitos_pelve.jpg",
@@ -45,75 +46,81 @@
    }
   },
   {
-   "enunciado": "Sinal tomográfico que favorece flebólito:",
-   "opcoes": [
-    "Cauda de cometa",
-    "Sinal do anel",
-    "Hidronefrose",
-    "Densificação periureteral"
-   ],
-   "correta": 0,
-   "explicacao": "Veia afilando a partir da calcificação.",
-   "ref": "Gore & Levine — Calcificações abdominais"
-  },
-  {
-   "enunciado": "Sinal do anel (rim sign) na TC sem contraste indica:",
-   "opcoes": [
-    "Cálculo ureteral com parede edemaciada",
-    "Flebólito",
-    "Linfonodo",
-    "Artéria calcificada"
-   ],
-   "correta": 0,
-   "explicacao": "Alta especificidade.",
-   "ref": "Gore & Levine — Calcificações abdominais"
-  },
-  {
-   "enunciado": "Centro radiotransparente numa calcificação pélvica redonda sugere:",
+   "enunciado": "TC sem contraste: calcificação de 4 mm na pelve com faixa fina de partes moles que sai dela e afina. O ureter não está dilatado. É:",
    "opcoes": [
     "Flebólito",
-    "Cálculo de oxalato",
-    "Mioma",
-    "Teratoma"
+    "Cálculo no ureter",
+    "Apendicolito",
+    "Clipe",
+    "Granuloma"
    ],
    "correta": 0,
-   "explicacao": "Especificidade de 100% (Luk 2017).",
+   "explicacao": "**Cauda de cometa**: a **veia** que segue da calcificação; específica, mas ausente em muitos. **Anel** em volta: cálculo.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Prevalência aproximada de flebólitos pélvicos em adultos:",
+   "enunciado": "Calcificação de 5 mm na pelve com halo de tecido e gordura borrada, em homem com cólica. O halo é:",
    "opcoes": [
-    "Cerca de 40–50%",
-    "< 1%",
-    "90%",
-    "5%"
+    "Parede do ureter com edema",
+    "Parede da veia",
+    "Cápsula de linfonodo",
+    "Trombo",
+    "Músculo"
    ],
    "correta": 0,
-   "explicacao": "Luk 2017.",
+   "explicacao": "**Sinal do anel**: especificidade de **92 a 100%** e sensibilidade de 50 a 77% (Luk, 2017). Cálculo **grande** pode perder o anel. Ver **hidronefrose**.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Múltiplos flebólitos em criança ou adulto jovem sugerem:",
+   "enunciado": "Radiografia: três calcificações na pelve. Duas com centro claro e uma densa e angular. Qual investigar em cólica?",
    "opcoes": [
-    "Malformação venosa (Maffucci, Klippel-Trénaunay)",
-    "Normalidade",
-    "Tuberculose",
-    "Cálculos vesicais"
+    "A densa e angular",
+    "As duas claras",
+    "Todas igualmente",
+    "Nenhuma",
+    "A mais baixa"
    ],
    "correta": 0,
-   "explicacao": "Flebólitos são raros em jovens.",
+   "explicacao": "Centro **claro**: especificidade de **100%** para flebólito (Luk, 2017), mas falta em muitos. **Angular** e densa favorece **cálculo**.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Radiografia (imagem): calcificações grosseiras em pipoca na pelve de mulher de 90 anos. Diagnóstico:",
+   "enunciado": "TC de 200 adultos sem queixas. Pela revisão de Luk (2017), quantos devem ter flebólitos pélvicos?",
    "opcoes": [
-    "Leiomiomas uterinos calcificados",
-    "Teratoma",
-    "Litopédio",
-    "Cálculo vesical"
+    "80 a 95",
+    "5 a 10",
+    "20 a 30",
+    "150 a 180",
+    "Nenhum"
    ],
    "correta": 0,
-   "explicacao": "Massa calcificada pélvica mais comum.",
+   "explicacao": "**38,9 a 48%**. Por ser tão comum, não se deve laudar cálculo só por calcificação pélvica. Aumentam com a **idade**.",
+   "ref": "Gore & Levine — Calcificações abdominais"
+  },
+  {
+   "enunciado": "Criança de 9 anos com vários flebólitos no abdome e um membro mais grosso. O exame indicado é:",
+   "opcoes": [
+    "RM",
+    "Urografia",
+    "Enema",
+    "Cintilografia",
+    "TC sem contraste"
+   ],
+   "correta": 0,
+   "explicacao": "**Raros** em jovens: **malformação venosa** (Klippel-Trénaunay) ou **Maffucci** (encondromas). **RM**: canais claros em T2, extensão. Pode sangrar no **reto**.",
+   "ref": "Gore & Levine — Calcificações abdominais"
+  },
+  {
+   "enunciado": "Observe a radiografia da mulher de 90 anos. Calcificação em pipoca na massa uterina não precisa de tratamento. A causa do cálcio é:",
+   "opcoes": [
+    "Falta de sangue no mioma",
+    "Infecção crônica",
+    "Câncer do endométrio",
+    "Radioterapia",
+    "Excesso de vitamina D"
+   ],
+   "correta": 0,
+   "explicacao": "**Mioma** após a menopausa perde sangue e **calcifica**. Outros: **teratoma** (dente), ovário. Crescimento após a menopausa: pensar em **sarcoma**.",
    "ref": "Gore & Levine — Calcificações abdominais",
    "img": {
     "src": "img/rx_miomas_calcificados.jpg",
@@ -124,111 +131,120 @@
    }
   },
   {
-   "enunciado": "Os quatro padrões morfológicos de calcificação abdominal:",
+   "enunciado": "Pela forma, uma calcificação lisa, móvel, em camadas, dentro da luz de um órgão é classificada como:",
    "opcoes": [
-    "Concreção, conduto, parede de cisto e massa sólida",
-    "Linear, nodular, difusa e focal",
-    "Arterial, venosa, linfática e neural",
-    "Benigna, maligna, mista e indeterminada"
-   ],
-   "correta": 0,
-   "explicacao": "Classificação clássica.",
-   "ref": "Gore & Levine — Calcificações abdominais"
-  },
-  {
-   "enunciado": "Calcificação 'em trilho' (duas linhas paralelas) corresponde a:",
-   "opcoes": [
-    "Parede de conduto (artéria, ducto deferente)",
-    "Concreção",
-    "Massa sólida",
-    "Cisto"
-   ],
-   "correta": 0,
-   "explicacao": "Aterosclerose.",
-   "ref": "Gore & Levine — Calcificações abdominais"
-  },
-  {
-   "enunciado": "Calcificação curvilínea/anelar que delimita estrutura arredondada corresponde a:",
-   "opcoes": [
-    "Parede de cisto ou aneurisma",
     "Concreção",
     "Conduto",
-    "Massa em pipoca"
+    "Parede de cisto",
+    "Massa sólida",
+    "Metastática"
    ],
    "correta": 0,
-   "explicacao": "Cistos, aneurismas, vesícula de porcelana.",
+   "explicacao": "**Concreção**: cálculo, apendicolito. **Conduto**: trilho (artéria, ducto). **Cisto**: anel. **Massa**: irregular (mioma, linfonodo). A **posição** e o movimento completam.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Proporção de cálculos biliares radiopacos na radiografia:",
+   "enunciado": "Diabético: radiografia com dois trilhos finos simétricos na pelve, em forma de V, ao lado da bexiga. São:",
    "opcoes": [
-    "Cerca de 10–20%",
-    "80–90%",
-    "100%",
-    "Nenhum"
+    "Ductos deferentes",
+    "Ureteres",
+    "Trompas",
+    "Ilíacas externas",
+    "Nervos"
    ],
    "correta": 0,
-   "explicacao": "US é o método de escolha.",
+   "explicacao": "Calcificação do **deferente**: típica de **diabético**, simétrica, entra na próstata. **Artéria**: trilho irregular em placas. As duas são do tipo **conduto**.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Proporção de cálculos urinários radiopacos na radiografia:",
+   "enunciado": "Radiografia: anel fino incompleto de 5 cm à esquerda da coluna lombar em homem de 72 anos. O exame seguinte é:",
    "opcoes": [
-    "Cerca de 80–90%",
-    "10–20%",
-    "50%",
-    "Nenhum"
+    "US da aorta",
+    "Colonoscopia",
+    "Urografia",
+    "Cintilografia",
+    "Endoscopia"
    ],
    "correta": 0,
-   "explicacao": "Maioria contém cálcio.",
+   "explicacao": "Calcificação **curva**: parede de **cisto** ou **aneurisma**. No idoso, excluir **aorta**. Dor ou choque: angio-TC direto.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Cálculo urinário invisível na TC:",
+   "enunciado": "Cólica biliar típica com radiografia e TC normais. O residente exclui cálculo. O erro é que:",
+   "opcoes": [
+    "A maioria não tem cálcio",
+    "A TC mostra todos",
+    "O US é pior",
+    "Só se vê em pé",
+    "A dor é do rim"
+   ],
+   "correta": 0,
+   "explicacao": "Só **10 a 20%** aparecem na radiografia. Na TC, o de **colesterol** pode ter a densidade da **bile**. **US** > 95%.",
+   "ref": "Gore & Levine — Calcificações abdominais"
+  },
+  {
+   "enunciado": "Cálculo de cálcio de 7 mm no ureter foi visto na TC. Por que fazer também radiografia?",
+   "opcoes": [
+    "Servir de base para controle",
+    "Confirmar o diagnóstico",
+    "Medir a densidade",
+    "Ver a função renal",
+    "Reduzir a dor"
+   ],
+   "correta": 0,
+   "explicacao": "Se **visível** (80 a 90%), o controle é por **radiografia**, com menos dose, e ajuda na **litotripsia**. **Ácido úrico** não aparece.",
+   "ref": "Gore & Levine — Calcificações abdominais"
+  },
+  {
+   "enunciado": "Paciente com HIV, cólica e hidronefrose. A TC sem contraste não mostra cálculo. O remédio usado é:",
    "opcoes": [
     "Indinavir",
-    "Ácido úrico",
-    "Oxalato de cálcio",
-    "Estruvita"
+    "Zidovudina",
+    "Dolutegravir",
+    "Aciclovir",
+    "Fluconazol"
    ],
    "correta": 0,
-   "explicacao": "Ácido úrico é visível na TC.",
+   "explicacao": "O cristal de **indinavir** não aparece na **TC**. Ver sinais **indiretos** e falha na fase **excretora**. Quase todos os outros cálculos são densos.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Cálculo de ácido úrico:",
+   "enunciado": "Cálculo de 380 UH na TC, não visto na radiografia, urina ácida. O tratamento que pode evitar cirurgia é:",
    "opcoes": [
-    "Radiotransparente na radiografia, visível na TC",
-    "Visível em ambas sempre",
-    "Invisível em ambas",
-    "Só visível no US"
+    "Alcalinizar a urina",
+    "Acidificar a urina",
+    "Dieta com oxalato",
+    "Tiazídico",
+    "Antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Alta densidade na TC.",
+   "explicacao": "**Ácido úrico**: 200 a 500 UH, dissolve com **citrato**. **Dupla energia** confirma. Gota, obesidade, **diabetes**. Cálcio: > 800.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Cálculo coraliforme associa-se a:",
+   "enunciado": "Mulher com infecção por Proteus e molde denso ocupando pelve e cálices. Sem retirar todo o cálculo, ocorre:",
    "opcoes": [
-    "Infecção por germes produtores de urease (estruvita)",
-    "Hiperparatireoidismo apenas",
-    "Indinavir",
-    "Acidose tubular tipo 4"
+    "Nova infecção e perda do rim",
+    "Cura espontânea",
+    "Dissolução com citrato",
+    "Câncer do ureter em meses",
+    "Hipertireoidismo"
    ],
    "correta": 0,
-   "explicacao": "Molda os cálices.",
+   "explicacao": "**Coraliforme** de **estruvita**: germes com **urease**. O cálculo abriga bactérias. **Nefrolitotomia** percutânea. Risco de **pielonefrite xantogranulomatosa**.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "TC (imagem): vesícula com calcificação circunferencial da parede e cálculos. Diagnóstico:",
+   "enunciado": "Observe a TC da vesícula. O US mostra curva clara com sombra. O que a TC separa, que o US confunde?",
    "opcoes": [
-    "Vesícula de porcelana",
-    "Colecistite enfisematosa",
-    "Bile de leite de cálcio",
-    "Adenomiomatose"
+    "Parede calcificada e gás",
+    "Pólipo e lama",
+    "Bile e sangue",
+    "Cisto e tumor",
+    "Duodeno e ângulo do cólon"
    ],
    "correta": 0,
-   "explicacao": "Calcificação parietal.",
+   "explicacao": "Na **porcelana**, o cálcio é da **parede**. Sombra também ocorre em vesícula **cheia de cálculos** e na **enfisematosa** (gás). Risco de câncer é baixo.",
    "ref": "Gore & Levine — Calcificações abdominais",
    "img": {
     "src": "img/abd_vesicula_porcelana_tc.jpg",
@@ -239,15 +255,16 @@
    }
   },
   {
-   "enunciado": "Radiografia (imagem) com calcificação no quadrante superior direito em forma de vesícula. Padrão associado a maior risco de carcinoma:",
+   "enunciado": "Observe a radiografia. Entre calcificação completa da parede e pontos falhados na mucosa, o câncer se associa mais à:",
    "opcoes": [
-    "Calcificação seletiva/incompleta da mucosa",
-    "Calcificação transmural completa",
-    "Ausência de cálculos",
-    "Vesícula contraída"
+    "Falhada",
+    "Completa",
+    "As duas igualmente",
+    "Nenhuma",
+    "Só se há cálculo"
    ],
    "correta": 0,
-   "explicacao": "Associação menor do que se pensava.",
+   "explicacao": "A **seletiva** da mucosa deixa epitélio vivo. A **completa** quase não tem mucosa. Risco menor do que se dizia. Operar se **apto** e discutir.",
    "ref": "Gore & Levine — Calcificações abdominais",
    "img": {
     "src": "img/abd_vesicula_porcelana_rx.jpg",
@@ -258,27 +275,29 @@
    }
   },
   {
-   "enunciado": "Vesícula opacificada como em colecistografia, com nível, sem contraste prévio:",
+   "enunciado": "Radiografia sem contraste prévio: vesícula toda branca, com nível em pé. O US mostra cálculo no colo. O conteúdo é:",
    "opcoes": [
-    "Bile de leite de cálcio",
-    "Vesícula de porcelana",
-    "Adenomiomatose",
-    "Hidropsia"
+    "Leite de cálcio",
+    "Bário",
+    "Sangue",
+    "Contraste antigo",
+    "Gás"
    ],
    "correta": 0,
-   "explicacao": "Associa obstrução do cístico.",
+   "explicacao": "Carbonato de cálcio em vesícula com **cístico** obstruído. Diferencial: **excreção vicariante** (contraste há 1 a 3 dias). Em geral, **colecistectomia**.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "TC (imagem): pâncreas atrófico com calcificações grosseiras ao longo da glândula. Diagnóstico:",
+   "enunciado": "Observe a TC do pâncreas. O achado que faria suspeitar de câncer nesse paciente é:",
    "opcoes": [
-    "Pancreatite crônica",
-    "Cistadenoma seroso",
-    "Tumor neuroendócrino",
-    "Pancreatite aguda"
+    "Massa que desloca os cálculos",
+    "Atrofia difusa",
+    "Ducto em contas",
+    "Calcificação na cauda",
+    "Pseudocisto estável"
    ],
    "correta": 0,
-   "explicacao": "Calcificações intraductais.",
+   "explicacao": "**Pancreatite crônica** eleva o risco. Alerta: massa **sem** cálcio, ducto que **corta**, perda de peso, piora do **diabetes**. **Ecoendoscopia**.",
    "ref": "Gore & Levine — Calcificações abdominais",
    "img": {
     "src": "img/abd_pc_calcif.jpg",
@@ -289,51 +308,55 @@
    }
   },
   {
-   "enunciado": "Causa mais comum de pancreatite crônica calcificante no adulto:",
+   "enunciado": "Homem de 46 anos com pancreatite calcificante. Além do álcool, qual hábito a revisão da JAMA (2019) destaca?",
    "opcoes": [
-    "Álcool",
-    "Hiperlipidemia",
-    "Medicamentos",
-    "Trauma"
+    "Fumar",
+    "Tomar café",
+    "Comer carne",
+    "Fazer jejum",
+    "Tomar chá"
    ],
    "correta": 0,
-   "explicacao": "Também tabagismo (Singh 2019).",
+   "explicacao": "**Álcool** e **tabaco** somam risco. **SPINK1** e **CFTR** explicam parte dos casos sem causa. Diagnóstico: **cálcio**, ducto e **atrofia**.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Calcificação central em raio de sol numa lesão cística pancreática sugere:",
+   "enunciado": "Mulher de 68 anos: lesão de 4 cm no corpo do pâncreas com cistos de 3 mm e estrela calcificada no meio. A conduta usual é:",
    "opcoes": [
-    "Cistadenoma seroso",
-    "Neoplasia cística mucinosa",
-    "Pseudocisto",
-    "IPMN"
+    "Acompanhar",
+    "Whipple",
+    "Quimioterapia",
+    "Drenar",
+    "Enucleação urgente"
    ],
    "correta": 0,
-   "explicacao": "Cicatriz central.",
+   "explicacao": "**Cistadenoma seroso**: **favo**, cicatriz com cálcio em **raio de sol**, em 20 a 30%. **Benigno**. Operar se causa sintoma.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Calcificação periférica em casca de ovo numa lesão cística da cauda pancreática em mulher:",
+   "enunciado": "Mulher de 44 anos: cisto único de 6 cm na cauda, com cálcio fino na borda. A conduta é:",
    "opcoes": [
-    "Neoplasia cística mucinosa",
-    "Cistadenoma seroso",
-    "Pancreatite crônica",
-    "Linfoma"
+    "Ressecção",
+    "Alta",
+    "Drenagem interna",
+    "US em 5 anos",
+    "Antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Potencial maligno.",
+   "explicacao": "**Cística mucinosa**: mulher, **cauda**, sem ligação com o ducto, estroma **ovariano**. Cálcio **periférico** aumenta a suspeita. Seroso: cálcio **central**.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "TC e radiografia (imagem): múltiplas pequenas calcificações no baço. Causa mais comum:",
+   "enunciado": "Observe a TC e a radiografia do baço. Também há nódulos calcificados no pulmão e no hilo. A conduta é:",
    "opcoes": [
-    "Granulomas cicatrizados (histoplasmose/tuberculose)",
-    "Linfoma ativo",
-    "Metástases",
-    "Infarto agudo"
+    "Nada a fazer",
+    "Esplenectomia",
+    "Biópsia",
+    "Antifúngico",
+    "PET"
    ],
    "correta": 0,
-   "explicacao": "Achado incidental frequente.",
+   "explicacao": "**Granulomas** curados: **histoplasmose**, tuberculose. Pequenos e **densos**. Ativo: nódulos **hipodensos**. Outros: *Pneumocystis*, hemangioma.",
    "ref": "Gore & Levine — Calcificações abdominais",
    "img": {
     "src": "img/tc_rx_calcificacoes_baco.jpg",
@@ -344,15 +367,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): cisto esplênico com calcificação parietal grosseira. Origem mais provável:",
+   "enunciado": "Observe a TC do cisto esplênico. Homem com queda de moto há 8 anos. Diferente do cisto verdadeiro, este:",
    "opcoes": [
-    "Pseudocisto pós-traumático",
-    "Abscesso agudo",
-    "Hemangioma",
-    "Linfoma"
+    "Não tem epitélio",
+    "Tem septos com realce",
+    "É sempre infeccioso",
+    "Contém gordura",
+    "Nunca calcifica"
    ],
    "correta": 0,
-   "explicacao": "Calcificação de parede de cisto.",
+   "explicacao": "**Pseudocisto** de hematoma: parede **fibrosa**, cálcio em até metade. **Hidático**: vesículas filhas, membrana. Tratar se > 5 cm ou com dor.",
    "ref": "Gore & Levine — Calcificações abdominais",
    "img": {
     "src": "img/abd_baco_cisto_calcificado.jpg",
@@ -363,27 +387,29 @@
    }
   },
   {
-   "enunciado": "Calcificação anelar no hilo esplênico em mulher multípara:",
+   "enunciado": "Mulher com cinco gestações: anel calcificado de 2,2 cm junto ao baço. Para confirmar e medir:",
    "opcoes": [
-    "Aneurisma da artéria esplênica",
-    "Cálculo renal",
-    "Flebólito",
-    "Linfonodo"
+    "Angio-TC",
+    "Biópsia",
+    "Colonoscopia",
+    "Cintilografia",
+    "Enema"
    ],
    "correta": 0,
-   "explicacao": "Calcificação em casca de ovo.",
+   "explicacao": "**Aneurisma da esplênica**. **Nunca** puncionar. Tratar: idade **fértil**, sintoma ou **> 3 cm**. Calcificação não protege de romper.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "TC em janela óssea (imagem): material cálcico depositado na porção dependente de um cisto renal. Diagnóstico:",
+   "enunciado": "Observe a TC em janela óssea. Qual manobra comprova que o material é leite de cálcio?",
    "opcoes": [
-    "Leite de cálcio",
-    "Carcinoma renal calcificado",
-    "Cálculo coraliforme",
-    "Tuberculose renal"
+    "Mudar o decúbito",
+    "Dar contraste oral",
+    "Esvaziar a bexiga",
+    "Prender o ar",
+    "Tossir"
    ],
    "correta": 0,
-   "explicacao": "Sedimento que forma nível.",
+   "explicacao": "O **nível** segue a gravidade: em meia-lua. No **divertículo** calicial, o contraste entra na fase **tardia**. **Benigno**. Não é indicação de **litotripsia**.",
    "ref": "Gore & Levine — Calcificações abdominais",
    "img": {
     "src": "img/tc_leite_calcio_cisto_renal.jpg",
@@ -414,159 +440,172 @@
    }
   },
   {
-   "enunciado": "Causa de nefrocalcinose medular:",
+   "enunciado": "Mulher de 30 anos com nefrocalcinose medular, potássio baixo e urina com pH de 7. A causa é:",
    "opcoes": [
-    "Acidose tubular renal distal (tipo 1)",
-    "Necrose cortical aguda",
-    "Glomerulonefrite aguda",
-    "Rejeição hiperaguda"
-   ],
-   "correta": 0,
-   "explicacao": "Também rim esponja medular.",
-   "ref": "Gore & Levine — Calcificações abdominais"
-  },
-  {
-   "enunciado": "Calcificação cortical periférica em trilho no rim:",
-   "opcoes": [
-    "Necrose cortical aguda (tardia)",
+    "Acidose tubular distal",
+    "Sarcoidose",
     "Rim esponja medular",
     "Hiperparatireoidismo",
-    "ATR distal"
+    "Mieloma"
    ],
    "correta": 0,
-   "explicacao": "Nefrocalcinose cortical.",
+   "explicacao": "**Tipo 1**: não acidifica a urina; **cálcio** precipita. Pedir **Sjögren**. **Rim esponja**: urina normal e estrias. **Hiperparatireoidismo**: cálcio alto.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Rim pequeno com calcificação densa e amorfa (rim mastique):",
+   "enunciado": "Mulher com descolamento de placenta e anúria há 3 meses. TC: linhas de cálcio na borda dos dois rins. Trata-se de:",
    "opcoes": [
-    "Tuberculose renal (autonefrectomia)",
-    "Pielonefrite xantogranulomatosa",
-    "Carcinoma renal",
-    "Necrose papilar"
+    "Necrose cortical",
+    "Necrose de papila",
+    "Rim esponja",
+    "Tuberculose",
+    "Oxalose"
    ],
    "correta": 0,
-   "explicacao": "Estágio final.",
+   "explicacao": "**Cortical**: trilho **periférico**. Causas: **necrose cortical**, glomerulonefrite crônica, **rejeição**. Fase aguda: córtex **sem realce** e borda fina que realça.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Bexiga com parede calcificada em paciente de área endêmica:",
+   "enunciado": "Rim pequeno todo calcificado, em lobos, e ureter com cálcio. Radiografia de tórax com cicatriz no ápice. O rim:",
    "opcoes": [
-    "Esquistossomose",
-    "Tuberculose obrigatoriamente",
-    "Cistite intersticial",
-    "Cálculo vesical"
+    "Não funciona mais",
+    "Tem carcinoma",
+    "Está em rejeição",
+    "Tem fluxo normal",
+    "É dismorfismo congênito"
    ],
    "correta": 0,
-   "explicacao": "Schistosoma haematobium.",
+   "explicacao": "**Mastique**: **autonefrectomia** por **tuberculose**. Bacilos podem persistir. Antes: cálice **roído**, estenoses em vários pontos, bexiga pequena.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Concreção laminada na fossa ilíaca direita em paciente com dor:",
+   "enunciado": "Homem do Egito com hematúria: bexiga com anel fino de cálcio e ainda distensível. O câncer que se associa é o:",
    "opcoes": [
-    "Apendicolito",
-    "Flebólito",
-    "Cálculo vesical",
-    "Linfonodo"
-   ],
-   "correta": 0,
-   "explicacao": "Maior risco de perfuração.",
-   "ref": "Gore & Levine — Calcificações abdominais"
-  },
-  {
-   "enunciado": "Tríade de Rigler:",
-   "opcoes": [
-    "Cálculo ectópico, pneumobilia e obstrução do delgado",
-    "Calcificação, massa e ascite",
-    "Dor, febre e icterícia",
-    "Hidronefrose, cálculo e febre"
-   ],
-   "correta": 0,
-   "explicacao": "Íleo biliar.",
-   "ref": "Gore & Levine — Calcificações abdominais"
-  },
-  {
-   "enunciado": "Calcificações pontilhadas em metástases hepáticas sugerem primário:",
-   "opcoes": [
-    "Adenocarcinoma mucinoso (cólon)",
-    "Carcinoma de pequenas células",
-    "Melanoma",
+    "Epidermoide",
+    "Urotelial papilar",
+    "Adenocarcinoma do úraco",
+    "Sarcoma",
     "Linfoma"
    ],
    "correta": 0,
-   "explicacao": "Também estômago.",
+   "explicacao": "***S. haematobium***: ovos **calcificados** na submucosa. **Tuberculose**: bexiga **pequena** e rígida. Ureter distal também calcifica. No Brasil é o *mansoni*: fígado.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Calcificações peritoneais psamomatosas sugerem:",
+   "enunciado": "Apendicite sem perfuração na TC, com apendicolito de 9 mm. Isso muda a escolha porque:",
    "opcoes": [
-    "Carcinoma seroso de ovário",
-    "Carcinoma de células claras renal",
-    "Linfoma",
-    "Mesotelioma sempre"
+    "Antibiótico falha mais",
+    "A cirurgia é proibida",
+    "O diagnóstico cai",
+    "Exige colonoscopia",
+    "Indica tumor"
    ],
    "correta": 0,
-   "explicacao": "Psamomas.",
+   "explicacao": "**Apendicolito**: mais **perfuração** e falha do tratamento só com **antibiótico**: preferir **cirurgia**. Se fica solto após operar: **abscesso**.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Massa mesentérica com calcificação central e raios desmoplásicos:",
+   "enunciado": "Obstrução em idosa: cálculo de 3,5 cm no íleo, gás na via biliar. O tratamento inicial é:",
    "opcoes": [
-    "Tumor neuroendócrino do mesentério",
-    "Linfoma",
-    "Lipoma",
-    "Hematoma"
+    "Abrir o íleo e tirar o cálculo",
+    "Litotripsia do rim",
+    "CPRE isolada",
+    "Enema",
+    "Antibiótico, soro e observação"
    ],
    "correta": 0,
-   "explicacao": "Também mesenterite esclerosante.",
+   "explicacao": "**Íleo biliar**: **enterolitotomia**. Tratar a fístula depois, se preciso. Procurar **segundo** cálculo. **Bouveret**: para no duodeno.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Calcificações ovais em grão de arroz alinhadas às fibras musculares:",
+   "enunciado": "Fígado com vários nódulos com pontos de cálcio. Sem primário conhecido. O primeiro exame é:",
    "opcoes": [
-    "Cisticercose",
-    "Flebólitos",
-    "Granulomas de injeção",
-    "Calcinose da esclerodermia"
+    "Colonoscopia",
+    "Mamografia",
+    "Cistoscopia",
+    "US da tireoide",
+    "Cintilografia óssea"
    ],
    "correta": 0,
-   "explicacao": "Taenia solium.",
+   "explicacao": "**Mucinoso** do **cólon** é o mais comum. Também estômago, ovário, **neuroendócrino**. Após quimioterapia, cálcio pode ser **resposta**.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Cisto hepático com calcificação curvilínea completa da parede:",
+   "enunciado": "Mulher com ascite: placas finas de cálcio no peritônio e linfonodos calcificados. O marcador mais ligado ao tumor é:",
    "opcoes": [
-    "Cisto hidático provavelmente inativo",
-    "Cisto simples",
-    "Abscesso agudo",
-    "Hemangioma"
+    "CA 125",
+    "PSA",
+    "Alfafetoproteína",
+    "Calcitonina",
+    "HCG"
    ],
    "correta": 0,
-   "explicacao": "Echinococcus.",
+   "explicacao": "**Seroso** do ovário: corpos **psamomatosos**. Muito cálcio sugere **baixo grau**. **Diálise** peritoneal e bário antigo também calcificam.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "Aneurisma de aorta abdominal na radiografia lateral:",
+   "enunciado": "Homem com diarreia e rubor: massa no mesentério com cálcio e raios que puxam alças. O primário está em geral no:",
    "opcoes": [
-    "Calcificação curvilínea afastada da coluna",
-    "Calcificação em pipoca",
-    "Flebólitos",
-    "Calcificação pontilhada pancreática"
+    "Íleo",
+    "Estômago",
+    "Reto",
+    "Fígado",
+    "Esôfago"
    ],
    "correta": 0,
-   "explicacao": "Diâmetro > 3 cm.",
+   "explicacao": "**Neuroendócrino**: cálcio em até **70%**, desmoplasia por **serotonina**. Primário pequeno. **Mesenterite**: halo de gordura. **DOTATATE** resolve.",
    "ref": "Gore & Levine — Calcificações abdominais"
   },
   {
-   "enunciado": "TC (imagem): calcificação junto à próstata. Interpretação habitual:",
+   "enunciado": "Radiografia da coxa: dezenas de calcificações ovais, todas na direção do músculo. A pergunta clínica mais importante é sobre:",
    "opcoes": [
-    "Cálculo/calcificação prostática, geralmente sem significado",
-    "Cálculo ureteral distal obstrutivo",
-    "Flebólito",
-    "Carcinoma vesical"
+    "Convulsões",
+    "Tosse",
+    "Icterícia",
+    "Urina escura",
+    "Azia"
    ],
    "correta": 0,
-   "explicacao": "Achado comum em idosos.",
+   "explicacao": "**Cisticercose**: **grão de arroz** alinhado. Pesquisar **sistema nervoso**. ***Taenia solium***: ovos ingeridos. Dracunculose: linha enrolada.",
+   "ref": "Gore & Levine — Calcificações abdominais"
+  },
+  {
+   "enunciado": "Cisto no fígado de 7 cm com calcificação grossa em toda a volta e sem fluxo no interior. Pela OMS, a conduta é:",
+   "opcoes": [
+    "Observar",
+    "Albendazol por 2 anos",
+    "Punção",
+    "Cirurgia já",
+    "Embolização"
+   ],
+   "correta": 0,
+   "explicacao": "**CE5**: **inativo**. **CE1/CE3a**: PAIR e albendazol. **CE2/CE3b**: cirurgia. Cálcio **parcial** não garante inatividade. Metástase raramente tem esse anel.",
+   "ref": "Gore & Levine — Calcificações abdominais"
+  },
+  {
+   "enunciado": "Radiografia de perfil por dor lombar: linha calcificada curva 5 cm à frente das vértebras. Paciente com pressão de 90 x 60. O destino é:",
+   "opcoes": [
+    "Cirurgia vascular agora",
+    "Fisioterapia",
+    "US eletivo",
+    "RM da coluna",
+    "Repouso e analgésico"
+   ],
+   "correta": 0,
+   "explicacao": "**Aneurisma** com choque: tratar como **roto**. Estável: **angio-TC**. A radiografia mede com ampliação e não exclui. Rastrear com **US**.",
+   "ref": "Gore & Levine — Calcificações abdominais"
+  },
+  {
+   "enunciado": "Observe a TC com calcificação na próstata. O homem tem PSA normal. O laudo deve sugerir:",
+   "opcoes": [
+    "Nenhuma conduta",
+    "Biópsia",
+    "RM urgente",
+    "Cistoscopia",
+    "Radioterapia"
+   ],
+   "correta": 0,
+   "explicacao": "**Comum** após os 50 anos, entre as zonas de transição e periférica. Pode acompanhar **prostatite** crônica. Cuidado: cálculo de **uretra** ou da junção com o ureter.",
    "ref": "Gore & Levine — Calcificações abdominais",
    "img": {
     "src": "img/abd_calculo_prostatico_tc.jpg",

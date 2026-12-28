@@ -26,15 +26,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Radiografia de tórax em pé (imagem): crescentes lucentes sob as cúpulas diafragmáticas. Diagnóstico:",
+   "enunciado": "Observe a radiografia de tórax em pé. O paciente fez diálise peritoneal ontem e não tem dor. A conduta mais adequada é:",
    "opcoes": [
-    "Pneumoperitônio",
-    "Sinal de Chilaiditi",
-    "Bolha gástrica normal",
-    "Abscesso subfrênico"
+    "Observar sem operar",
+    "Laparotomia de urgência",
+    "Drenar o tórax direito",
+    "Retirar a vesícula",
+    "Repetir em 6 meses"
    ],
    "correta": 0,
-   "explicacao": "Gás livre sob o diafragma.",
+   "explicacao": "É **pneumoperitônio**. Diálise peritoneal, laparoscopia e **PEG** deixam gás **esperado**. Com dor, febre ou peritonite: **TC** e cirurgia. A clínica define a urgência.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles",
    "img": {
     "src": "img/abd_pneumoperitonio_rx_torax.jpg",
@@ -45,15 +46,16 @@
    }
   },
   {
-   "enunciado": "Radiografia em decúbito (imagem): as duas faces da parede das alças estão visíveis. Sinal:",
+   "enunciado": "Observe a radiografia em decúbito com as duas faces da parede visíveis. Quando duas alças com gás se encostam, a falsa parede dupla mostra:",
    "opcoes": [
-    "Sinal de Rigler (parede dupla)",
-    "Sinal do colar de contas",
-    "Sinal do grão de café",
-    "Sinal de Hellmer"
+    "Linha mais grossa, sem triângulos",
+    "Triângulos de gás entre alças",
+    "Falciforme bem visível",
+    "Gás sobre o fígado",
+    "Linha fina e contínua"
    ],
    "correta": 0,
-   "explicacao": "Gás dentro e fora da alça.",
+   "explicacao": "**Rigler** real: parede fina, gás **fora** da alça em **triângulos**. **Pseudo-Rigler**: duas paredes somadas. **Decúbito** ou TC decide.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles",
    "img": {
     "src": "img/abd_rigler_parede_dupla.jpg",
@@ -64,15 +66,16 @@
    }
   },
   {
-   "enunciado": "Radiografia em decúbito lateral esquerdo (imagem): gás entre a borda do fígado e a parede abdominal. Diagnóstico:",
+   "enunciado": "Observe a radiografia em decúbito lateral. Para achar pouco gás nessa posição, o paciente deve ficar assim antes da foto por cerca de:",
    "opcoes": [
-    "Pneumoperitônio",
-    "Pneumobilia",
-    "Gás portal",
-    "Interposição colônica"
+    "10 minutos",
+    "10 segundos",
+    "1 hora",
+    "4 horas",
+    "1 dia"
    ],
    "correta": 0,
-   "explicacao": "Incidência para pacientes graves.",
+   "explicacao": "O gás leva tempo para **subir** até a lateral do **fígado**. Raio **horizontal**. É a alternativa para quem não fica **em pé**. Incluir toda a borda **direita**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles",
    "img": {
     "src": "img/abd_pneumoperitonio_decubito.jpg",
@@ -83,15 +86,16 @@
    }
   },
   {
-   "enunciado": "Radiografia em decúbito lateral esquerdo (imagem): grande coleção de gás entre o fígado e a parede, em paciente com perfuração do sigmoide. Achado:",
+   "enunciado": "Observe a radiografia do paciente com perfuração do sigmoide. O volume grande de gás favorece origem no:",
    "opcoes": [
-    "Pneumoperitônio",
-    "Pneumatose cistoide",
-    "Abscesso hepático",
-    "Pneumotórax"
+    "Cólon",
+    "Apêndice",
+    "Jejuno",
+    "Íleo",
+    "Duodeno retroperitoneal"
    ],
    "correta": 0,
-   "explicacao": "Gás livre.",
+   "explicacao": "**Cólon** e **estômago** têm muito gás. **Delgado** e **apêndice** soltam pouco ou nenhum. **Duodeno** 2ª porção e reto baixo: gás **retroperitoneal**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles",
    "img": {
     "src": "img/abd_pneumo_decubito.jpg",
@@ -102,15 +106,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): gás anterior ao fígado, sob a parede abdominal. Achado:",
+   "enunciado": "Observe a TC com gás na frente do fígado. Que achado aponta melhor o local da perfuração?",
    "opcoes": [
-    "Gás livre intraperitoneal",
-    "Pneumobilia",
-    "Pneumatose",
-    "Enfisema subcutâneo"
+    "Falha focal na parede da alça",
+    "Líquido na pelve",
+    "Gás sob as duas cúpulas",
+    "Linfonodos no mesentério",
+    "Volume total de gás"
    ],
    "correta": 0,
-   "explicacao": "TC é o método mais sensível.",
+   "explicacao": "**Descontinuidade** da parede, bolhas **junto** à alça e espessamento focal. Gás no **hilo** hepático: duodeno. Gás no mesocólon: **sigmoide**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles",
    "img": {
     "src": "img/abd_pneumoperitonio_tc.jpg",
@@ -121,15 +126,16 @@
    }
   },
   {
-   "enunciado": "Radiografia de tórax (imagem): cólon interposto entre o fígado e o diafragma direito. Diagnóstico:",
+   "enunciado": "Observe a radiografia de tórax. Antes de uma biópsia do fígado, esse achado importa por risco de:",
    "opcoes": [
-    "Sinal de Chilaiditi",
-    "Pneumoperitônio",
-    "Abscesso subfrênico",
-    "Hérnia de Bochdalek"
+    "Perfurar o cólon",
+    "Pneumotórax hipertensivo",
+    "Romper o baço",
+    "Sangrar a aorta",
+    "Lesar o rim"
    ],
    "correta": 0,
-   "explicacao": "Pseudopneumoperitônio: há haustrações.",
+   "explicacao": "**Chilaiditi**: cólon **interposto**, com **haustrações**. Punção guiada por **US ou TC**. Sinal: sem sintoma. **Síndrome**: com dor. Diferencial: gás livre.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles",
    "img": {
     "src": "img/rx_chilaiditi.jpg",
@@ -140,15 +146,16 @@
    }
   },
   {
-   "enunciado": "TC sagital (imagem): alça colônica entre o fígado e o diafragma. Diagnóstico:",
+   "enunciado": "Observe a TC sagital. Que fator favorece essa posição do cólon?",
    "opcoes": [
-    "Interposição hepatodiafragmática do cólon (Chilaiditi)",
-    "Pneumoperitônio",
-    "Hérnia de hiato",
-    "Abscesso hepático"
+    "Fígado pequeno por cirrose",
+    "Baço grande",
+    "Bexiga cheia",
+    "Rim em ferradura",
+    "Escoliose lombar acentuada"
    ],
    "correta": 0,
-   "explicacao": "A TC esclarece o pseudopneumoperitônio.",
+   "explicacao": "**Chilaiditi**: fígado **atrófico**, cólon longo e móvel, **DPOC**, gravidez, paralisia do diafragma. A **TC** mostra a alça contínua com o resto do cólon.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles",
    "img": {
     "src": "img/tc_chilaiditi_sagital.jpg",
@@ -159,15 +166,16 @@
    }
   },
   {
-   "enunciado": "TC em janela de pulmão (imagem): pneumatose e gás que chega à periferia do fígado. Diagnóstico mais provável:",
+   "enunciado": "Observe a TC em janela de pulmão. Segundo a revisão citada no capítulo (2025), a mortalidade do gás portal, antes de até 75%, hoje é:",
    "opcoes": [
-    "Isquemia intestinal com gás portal",
-    "Pneumobilia pós-esfincterotomia",
-    "Pneumatose cistoide benigna",
-    "Abscesso hepático"
+    "Menor que 40%",
+    "Maior que 90%",
+    "Igual a zero",
+    "Cerca de 70%",
+    "Menor que 2%"
    ],
    "correta": 0,
-   "explicacao": "Gás portal é periférico.",
+   "explicacao": "Mais **TC** achou casos **leves** e o tratamento melhorou (Zhou, 2025). A causa decide: **isquemia** é grave. Pós-operatório sem **peritonite**: pode ser clínico.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles",
    "img": {
     "src": "img/abd_isquemia_pneumatose_gas_portal.jpg",
@@ -178,15 +186,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): pneumatose do ceco e do reto com gás nas veias mesentéricas e hepáticas. Diagnóstico:",
+   "enunciado": "Observe a TC com pneumatose e gás venoso. Que exame de sangue, com corte de 2,0 mmol/L, ajuda a prever necrose?",
    "opcoes": [
-    "Isquemia mesentérica",
-    "Pneumatose cistoide por DPOC",
-    "Colite pseudomembranosa",
-    "Diverticulite"
+    "Lactato",
+    "Potássio",
+    "Cálcio",
+    "Ureia",
+    "Glicose"
    ],
    "correta": 0,
-   "explicacao": "Pneumatose + gás venoso = alarme.",
+   "explicacao": "A revisão de **2026** cita **lactato ≥ 2,0**, peritonite, **vasopressor**, acidose e falência de órgão. Na TC: gás **portomesentérico** e menor **realce**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles",
    "img": {
     "src": "img/abd_isquemia_gas_mesenterico.jpg",
@@ -197,15 +206,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): gás nos ductos biliares centrais em paciente com anastomose biliodigestiva. Achado:",
+   "enunciado": "Observe a TC de paciente com anastomose biliodigestiva. Se no controle o gás sumir e os ductos dilatarem, pensar em:",
    "opcoes": [
-    "Aerobilia esperada",
-    "Gás portal por isquemia",
-    "Colangite enfisematosa obrigatória",
-    "Abscesso"
+    "Estenose da anastomose",
+    "Melhora esperada",
+    "Isquemia do intestino",
+    "Hepatite viral",
+    "Abscesso do baço"
    ],
    "correta": 0,
-   "explicacao": "Pneumobilia é central.",
+   "explicacao": "A **aerobilia** mostra passagem **aberta**. Sumiço com **dilatação**: estenose. Ver **bilirrubina** e colangio-RM. Gás portal vai à **periferia**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles",
    "img": {
     "src": "img/abd_aerobilia_anastomose.jpg",
@@ -216,15 +226,16 @@
    }
   },
   {
-   "enunciado": "Radiografia em pé (imagem): alças de delgado dilatadas e centrais. Padrão:",
+   "enunciado": "Observe a radiografia com alças centrais. O paciente nunca foi operado. A causa que deve ser procurada no exame físico é:",
    "opcoes": [
-    "Obstrução do delgado",
-    "Íleo adinâmico difuso",
-    "Volvo do sigmoide",
-    "Normal"
+    "Hérnia",
+    "Aderência",
+    "Hemorroida",
+    "Lipoma",
+    "Varicocele"
    ],
    "correta": 0,
-   "explicacao": "Pouco gás no cólon na obstrução.",
+   "explicacao": "Em **abdome virgem**: **hérnia**, tumor, Crohn, íleo biliar. Operado: **aderência** (cerca de 60 a 75%). Examinar **virilha**. TC para causa e isquemia.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles",
    "img": {
     "src": "img/abd_obstrucao_rx.jpg",
@@ -235,351 +246,380 @@
    }
   },
   {
-   "enunciado": "Radiografia mais sensível para pequeno pneumoperitônio:",
+   "enunciado": "Suspeita de perfuração. A radiografia de tórax pega 1 a 2 mL de gás e a deitada precisa de muito mais. O motivo é:",
    "opcoes": [
-    "Tórax em PA em pé",
-    "Abdome em decúbito dorsal",
-    "Abdome em decúbito ventral",
-    "Incidência oblíqua"
+    "O raio passa tangente ao gás",
+    "O filme é maior",
+    "O pulmão absorve o raio",
+    "O gás é mais denso",
+    "O tempo é maior"
    ],
    "correta": 0,
-   "explicacao": "Cerca de 1 mL em condições ideais.",
+   "explicacao": "Em pé, o gás fica **sob a cúpula**, visto de lado. Deitado, espalha-se de frente e só aparece com **grande** volume. **TC** vê bolhas mínimas.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Paciente grave que não fica em pé com suspeita de perfuração. Incidência:",
+   "enunciado": "Homem com choque séptico não pode sentar. O pedido \"abdome em pé\" deve ser trocado por:",
    "opcoes": [
-    "Decúbito lateral esquerdo com raios horizontais",
-    "Decúbito lateral direito",
-    "Decúbito dorsal com raios verticais",
-    "Oblíqua"
+    "Decúbito esquerdo com raio horizontal",
+    "Decúbito direito com raio vertical",
+    "De bruços com raio vertical",
+    "De costas com raio oblíquo",
+    "Tórax deitado"
    ],
    "correta": 0,
-   "explicacao": "Gás sobre o fígado.",
+   "explicacao": "Ou **TC**, se dá para transportar. Lado **direito** para cima: gás entre **fígado** e parede, longe da bolha **gástrica**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "No decúbito dorsal, o gás livre se acumula:",
+   "enunciado": "Trauma, paciente de costas. Onde a TC mostra primeiro uma bolha de gás livre?",
    "opcoes": [
-    "Na região anterior e central do abdome",
+    "Na frente do fígado",
+    "Atrás do rim",
     "Na pelve posterior",
-    "Nas goteiras paracólicas posteriores",
-    "No retroperitônio"
+    "Ao lado da coluna",
+    "No leito do pâncreas"
    ],
    "correta": 0,
-   "explicacao": "Parte mais alta.",
+   "explicacao": "O gás vai ao ponto mais **alto**: anterior, sob a **linha alba** e na frente do **fígado**. Usar janela **larga**. Gás **posterior** e fixo: retroperitônio.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Sinal da bola de futebol (football sign) é típico de:",
+   "enunciado": "Prematuro ventilado: grande área clara oval cobre o abdome. Além de enterocolite, uma causa possível é:",
    "opcoes": [
-    "Grande pneumoperitônio em neonato",
-    "Volvo do sigmoide",
-    "Ascite volumosa",
-    "Pneumatose cistoide"
+    "Gás vindo do tórax",
+    "Estenose do piloro",
+    "Doença de Hirschsprung sem perfuração",
+    "Refluxo",
+    "Hérnia umbilical"
    ],
    "correta": 0,
-   "explicacao": "Ex.: enterocolite necrosante perfurada.",
+   "explicacao": "**Football**: gás **maciço**. Na **ventilação** mecânica, o gás pode descer do **mediastino**. Perfuração do **estômago** também. Decidir com a clínica e punção.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "V invertido na pelve em radiografia supina representa:",
+   "enunciado": "Radiografia de costas: duas linhas que descem do umbigo para a pelve, em V de cabeça para baixo. Elas contêm:",
    "opcoes": [
-    "Ligamentos umbilicais laterais delineados por gás livre",
-    "Volvo",
-    "Bexiga distendida",
-    "Psoas"
+    "Artérias umbilicais obliteradas",
+    "Ureteres",
+    "Artérias ilíacas",
+    "Vasos epigástricos superiores",
+    "Trompas"
    ],
    "correta": 0,
-   "explicacao": "Sinal de pneumoperitônio.",
+   "explicacao": "São os ligamentos umbilicais. Só aparecem se há **gás livre** em volta. Uma linha **única** central: **úraco**. **Falciforme**: no alto, à direita.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Causa mais comum de pneumoperitônio espontâneo:",
+   "enunciado": "Homem de 45 anos, usa anti-inflamatório, dor em facada. Gás sob a cúpula e bolhas junto ao bulbo. O local provável é:",
    "opcoes": [
-    "Úlcera péptica perfurada",
-    "Apendicite",
-    "Diálise peritoneal",
-    "Pneumatose cistoide"
+    "Parede anterior do bulbo",
+    "Parede posterior do bulbo",
+    "Segunda porção do duodeno",
+    "Ângulo de Treitz",
+    "Grande curvatura"
    ],
    "correta": 0,
-   "explicacao": "Também diverticulite.",
+   "explicacao": "Úlcera **anterior** perfura para o **peritônio**; a **posterior** sangra pela **gastroduodenal** ou penetra no pâncreas. Cirurgia: sutura com **omento**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Aumento progressivo do gás livre em radiografias pós-operatórias seriadas sugere:",
+   "enunciado": "Pós-operatório de colectomia: gás livre pequeno no 3º dia e grande no 6º, com pulso de 120. A conduta é:",
    "opcoes": [
-    "Deiscência ou perfuração",
-    "Evolução normal",
-    "Íleo adinâmico",
-    "Chilaiditi"
+    "TC com contraste retal",
+    "Esperar o 10º dia",
+    "Só analgésico",
+    "Radiografia semanal",
+    "Alta com antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Gás pós-operatório deve diminuir.",
+   "explicacao": "Gás deve **diminuir**. **Aumento** com sinais clínicos: **deiscência**. Contraste **hidrossolúvel** pelo reto mostra vazamento. Reoperar ou drenar.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Pneumoperitônio sem peritonite pode ocorrer em:",
+   "enunciado": "Mulher bem, sem dor, com gás livre e múltiplos cistos de ar na parede do sigmoide. O tratamento inicial é:",
    "opcoes": [
-    "Ruptura de pneumatose cistoide intestinal",
-    "Úlcera perfurada",
-    "Diverticulite perfurada",
-    "Isquemia transmural"
+    "Conservador",
+    "Colectomia",
+    "Drenagem do peritônio",
+    "Colostomia",
+    "Laparotomia branca"
    ],
    "correta": 0,
-   "explicacao": "Pneumoperitônio benigno.",
+   "explicacao": "**Cistoide** rota: gás livre **sem peritonite**. **Oxigênio** e observação. Parede **fina** com cistos redondos. Associada a **DPOC** e imunossupressão.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Característica do gás retroperitoneal:",
+   "enunciado": "Radiografias em duas posições: gás em faixas ao lado do rim direito não se move. O paciente fez endoscopia do duodeno. O espaço é o:",
    "opcoes": [
-    "Delineia rins e psoas e não muda com o decúbito",
-    "Sobe sob o diafragma em pé",
-    "Forma a parede dupla",
-    "Delineia o ligamento falciforme"
+    "Retroperitoneal",
+    "Subfrênico direito",
+    "Intraperitoneal",
+    "Subcutâneo",
+    "Pleural"
    ],
    "correta": 0,
-   "explicacao": "Mosqueado/em faixas.",
+   "explicacao": "Gás **fixo**, mosqueado, contorna **rim** e **psoas**. Origem: **duodeno**, reto, cólon ascendente ou descendente. **Livre** muda com a posição.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Perfuração após CPRE com esfincterotomia causa tipicamente gás:",
+   "enunciado": "Dor nas costas 6 horas após esfincterotomia. TC: bolhas ao lado do rim direito, sem coleção; paciente estável. A conduta é:",
    "opcoes": [
-    "Retroperitoneal (duodenal)",
-    "Na veia porta",
-    "Na parede gástrica",
-    "No espaço pleural apenas"
+    "Jejum, antibiótico e vigiar",
+    "Whipple",
+    "Colectomia com estoma",
+    "Alta com dieta",
+    "Drenar o tórax"
    ],
    "correta": 0,
-   "explicacao": "Duodeno retroperitoneal.",
+   "explicacao": "Perfuração **retroperitoneal** do duodeno (Stapfer **II**): em geral **clínico**. Cirurgia se coleção, vazamento de contraste ou **sepse**. Amilase: ver pancreatite.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Pneumatose em cistos arredondados em paciente com DPOC e sem dor:",
+   "enunciado": "DPOC, sem dor, lactato normal. TC: cistos de ar redondos na parede do cólon, com realce normal. O laudo deve dizer:",
    "opcoes": [
-    "Pneumatose cistoide benigna",
-    "Isquemia transmural",
-    "Enterocolite necrosante",
-    "Volvo"
+    "Provável forma benigna",
+    "Infarto intestinal",
+    "Megacólon",
+    "Abscesso",
+    "Tumor viloso"
    ],
    "correta": 0,
-   "explicacao": "Contexto clínico decide.",
+   "explicacao": "**Cistoide**: bolhas **redondas**, parede com **realce**. **Linear**, com gás portal e pouco realce: **isquemia**. A teoria **pulmonar** explica a DPOC.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Pneumatose linear com gás portal e lactato elevado:",
+   "enunciado": "Pneumatose em faixa, gás portal, lactato de 6 e vasopressor. O passo é:",
    "opcoes": [
-    "Isquemia/necrose intestinal",
-    "Pneumatose cistoide benigna",
-    "Uso de corticoide",
-    "Achado normal"
+    "Cirurgia sem demora",
+    "Oxigênio em casa",
+    "Colonoscopia",
+    "Repetir TC em 48 h",
+    "Dieta líquida"
    ],
    "correta": 0,
-   "explicacao": "Indica gravidade.",
+   "explicacao": "Sinais de **necrose** somados. TC de apoio: **falta de realce**, dilatação e gordura densa. Se o vaso ocluiu: **revascularizar** também.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Sinal radiológico característico da enterocolite necrosante:",
+   "enunciado": "Prematuro com distensão. A radiografia mostra pneumatose, sem gás livre. No escore de Bell, isso é estágio:",
    "opcoes": [
-    "Pneumatose intestinal",
-    "Sinal de Chilaiditi",
-    "Calcificações peritoneais",
-    "Sinal do grão de café"
+    "II",
+    "I",
+    "IIIB",
+    "0",
+    "IV"
    ],
    "correta": 0,
-   "explicacao": "Também gás portal e pneumoperitônio.",
+   "explicacao": "**I**: suspeita. **II**: **pneumatose** ou gás **portal**. **IIIB**: **perfuração**. Tratar com jejum, sonda e antibiótico. Radiografia a cada 6 a 8 h.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Gás portal × pneumobilia: o gás portal localiza-se:",
+   "enunciado": "TC: gás ramificado a 1 cm da borda do lobo esquerdo. Por que fica mais no esquerdo?",
    "opcoes": [
-    "Na periferia do fígado",
-    "No hilo hepático",
-    "Na vesícula",
-    "No colédoco"
+    "É a parte mais alta",
+    "Tem mais bile",
+    "Tem menos veia",
+    "Fica perto do baço",
+    "Recebe só artéria"
    ],
    "correta": 0,
-   "explicacao": "Fluxo portal centrífugo.",
+   "explicacao": "De costas, o **esquerdo** é anterior, e o gás sobe. O fluxo **portal** leva à **periferia** (≤ 2 cm da cápsula). **Aerobilia** também prefere o esquerdo, mas é **central**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Causa mais comum de pneumobilia:",
+   "enunciado": "Gás nas vias biliares em paciente sem cirurgia nem endoscopia, com obstrução do delgado. A explicação é:",
    "opcoes": [
-    "Esfincterotomia ou anastomose biliodigestiva",
-    "Isquemia intestinal",
-    "Pancreatite",
-    "Hepatite"
+    "Fístula do cálculo para o duodeno",
+    "Anastomose biliar antiga larga",
+    "Papilotomia",
+    "Isquemia",
+    "Aspiração de ar"
    ],
    "correta": 0,
-   "explicacao": "Procedimento prévio.",
+   "explicacao": "Sem procedimento, pensar em **fístula** (íleo biliar), **colangite** por germe de gás, papila frouxa. A causa mais comum no geral é a **esfincterotomia**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Tríade de Rigler:",
+   "enunciado": "Idosa com obstrução. A radiografia mostra gás central no fígado e alças dilatadas. O terceiro sinal da tríade está presente em menos da metade. É o:",
    "opcoes": [
-    "Pneumobilia, obstrução do delgado e cálculo ectópico",
-    "Gás portal, pneumatose e ascite",
-    "Rigler, falciforme e V invertido",
-    "Dor, febre e icterícia"
-   ],
-   "correta": 0,
-   "explicacao": "Íleo biliar.",
-   "ref": "Gore & Levine — Alterações gasosas e de partes moles"
-  },
-  {
-   "enunciado": "Gás na parede da vesícula em diabético:",
-   "opcoes": [
-    "Colecistite enfisematosa",
-    "Pneumobilia",
-    "Vesícula de porcelana",
-    "Adenomiomatose"
-   ],
-   "correta": 0,
-   "explicacao": "Risco de gangrena e perfuração.",
-   "ref": "Gore & Levine — Alterações gasosas e de partes moles"
-  },
-  {
-   "enunciado": "Gás na bexiga sem cateterismo sugere:",
-   "opcoes": [
-    "Fístula enterovesical ou cistite enfisematosa",
-    "Pneumoperitônio",
+    "Cálculo fora do lugar",
+    "Gás livre",
     "Gás portal",
-    "Normal"
+    "Volvo",
+    "Ceco muito grande"
    ],
    "correta": 0,
-   "explicacao": "Diverticulite é causa comum de fístula.",
+   "explicacao": "**Tríade de Rigler**: **aerobilia**, obstrução, **cálculo** ectópico. Muitos cálculos não têm cálcio. **TC** mostra tudo e a fístula. Não confundir com o **sinal** de Rigler.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Coleção de pequenas bolhas mosqueadas que não seguem as alças, no espaço subfrênico:",
+   "enunciado": "Diabético com febre. A radiografia mostra anel de gás em forma de pera à direita. A conduta é:",
+   "opcoes": [
+    "Colecistectomia ou dreno já",
+    "Antiácido",
+    "Colonoscopia",
+    "US em 1 mês",
+    "Só jejum e hidratação"
+   ],
+   "correta": 0,
+   "explicacao": "**Enfisematosa**: germes como ***Clostridium***, isquemia da **cística**, homem diabético. Alto risco de **perfuração**. Pode não ter cálculo.",
+   "ref": "Gore & Levine — Alterações gasosas e de partes moles"
+  },
+  {
+   "enunciado": "Homem com infecções urinárias repetidas e ar na urina. TC: gás na bexiga e sigmoide grosso encostado. O diagnóstico é:",
+   "opcoes": [
+    "Fístula por diverticulite",
+    "Cistite por sonda",
+    "Tumor do rim",
+    "Prostatite",
+    "Cálculo"
+   ],
+   "correta": 0,
+   "explicacao": "**Colovesical**: a mais comum é por **diverticulite**, depois **câncer** e Crohn. **Cistite enfisematosa**: gás na **parede**, diabético. Colonoscopia depois.",
+   "ref": "Gore & Levine — Alterações gasosas e de partes moles"
+  },
+  {
+   "enunciado": "Sétimo dia de gastrectomia, febre. Radiografia: bolhas finas mosqueadas sob o diafragma esquerdo e derrame pleural. É:",
    "opcoes": [
     "Abscesso",
-    "Pneumatose",
-    "Fezes no cólon",
-    "Pneumobilia"
+    "Bolha do estômago",
+    "Cólon normal",
+    "Gás livre residual",
+    "Pneumatose"
    ],
    "correta": 0,
-   "explicacao": "Pode ter nível em pé.",
+   "explicacao": "**Abscesso subfrênico**: bolhas **fixas**, nível, **derrame** e cúpula alta. Material **hemostático** também tem bolhas. **TC** e **drenagem**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Pseudopneumoperitônio pode ser causado por:",
+   "enunciado": "Radiografia: faixa clara sob a cúpula direita em paciente obeso sem dor. A faixa tem densidade maior que a do ar. A explicação é:",
    "opcoes": [
-    "Interposição do cólon, gordura subdiafragmática e atelectasias",
-    "Úlcera perfurada",
-    "Diálise peritoneal",
-    "Laparoscopia recente"
+    "Gordura sob o diafragma",
+    "Gás de úlcera perfurada",
+    "Pneumotórax",
+    "Gás portal",
+    "Abscesso"
    ],
    "correta": 0,
-   "explicacao": "A TC resolve a dúvida.",
+   "explicacao": "**Pseudopneumoperitônio**: **gordura**, cólon interposto, **atelectasia** em faixa, bolha de pulmão. Ver **decúbito** ou TC antes de operar.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Calibre máximo usual pela regra 3-6-9:",
+   "enunciado": "Radiografia: delgado de 2,5 cm, cólon de 5 cm, ceco de 8 cm. Pela regra prática, o laudo é:",
    "opcoes": [
-    "Delgado 3 cm, cólon 6 cm, ceco 9 cm",
-    "Delgado 5, cólon 8, ceco 12",
-    "Delgado 2, cólon 4, ceco 6",
-    "Delgado 6, cólon 9, ceco 12"
+    "Calibres normais",
+    "Delgado dilatado",
+    "Ceco dilatado",
+    "Cólon dilatado",
+    "Megacólon"
    ],
    "correta": 0,
-   "explicacao": "Referência prática.",
+   "explicacao": "**3-6-9**. Calibre normal **não exclui** obstrução inicial ou alça com **líquido**. **Megacólon tóxico**: transverso ≥ 6 cm com toxicidade.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Sinal do colar de contas indica:",
+   "enunciado": "Idoso com vômitos; radiografia quase sem gás, com fila de bolhinhas. O residente laudou \"normal\". O erro foi não ver:",
    "opcoes": [
-    "Alças de delgado cheias de líquido com bolhas presas entre as pregas",
-    "Pneumatose cistoide",
-    "Pneumoperitônio",
-    "Gás portal"
+    "Alças cheias de líquido",
+    "Gás livre",
+    "Cálculo",
+    "Ascite",
+    "Tumor ósseo na bacia"
    ],
    "correta": 0,
-   "explicacao": "Obstrução do delgado.",
+   "explicacao": "**Colar de contas**: gás preso entre **pregas** em alça com **líquido**: **obstrução**. Pouco gás engana. Fazer **TC**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Dilatação difusa e proporcional de delgado e cólon sem ponto de transição no pós-operatório:",
+   "enunciado": "Pós-operatório de fratura de bacia: gás em todo o delgado e cólon, até o reto. O exame de sangue mais útil é:",
    "opcoes": [
-    "Íleo adinâmico",
-    "Obstrução do delgado",
-    "Volvo do ceco",
-    "Pseudo-obstrução apenas do ceco"
+    "Potássio",
+    "Amilase",
+    "Bilirrubina",
+    "CEA",
+    "Ferritina"
    ],
    "correta": 0,
-   "explicacao": "Distúrbios eletrolíticos e opioides.",
+   "explicacao": "**Íleo adinâmico**: sem ponto de transição. **Potássio** e magnésio baixos, **opioide**, infecção. **Ogilvie** se só o cólon dilata: vigiar o **ceco**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Alça muito dilatada em U invertido, sem haustrações, com ápice no quadrante superior direito:",
+   "enunciado": "Idoso acamado: alça em U invertido com três linhas que convergem para a pelve. O tratamento sem peritonite é:",
    "opcoes": [
-    "Volvo do sigmoide",
-    "Volvo do ceco",
-    "Obstrução do delgado",
-    "Megacólon tóxico"
+    "Sigmoidoscopia",
+    "Colecistectomia",
+    "Enema de bário",
+    "Gastrostomia",
+    "Observação"
    ],
    "correta": 0,
-   "explicacao": "Grão de café.",
+   "explicacao": "**Volvo do sigmoide**: **grão de café**, sem haustrações, ápice no alto. **Sonda** retal depois. Recidiva alta: **ressecção** programada. Ceco: cirurgia.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Sinal de Hellmer:",
+   "enunciado": "Radiografia: a borda direita do fígado está separada da gordura da parede por faixa cinza. O exame para confirmar é:",
    "opcoes": [
-    "Borda lateral do fígado afastada da parede por ascite",
-    "Gás livre sob o fígado",
-    "Hepatomegalia",
-    "Lobo de Riedel"
+    "US",
+    "Enema",
+    "Seriografia",
+    "Cintilografia",
+    "Urografia"
    ],
    "correta": 0,
-   "explicacao": "Sinal de ascite na radiografia.",
+   "explicacao": "**Hellmer**: **líquido** entre fígado e parede. Precisa de muito volume (> 500 mL). **US** vê 10 a 100 mL e guia a **punção**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Orelhas de cachorro na pelve representam:",
+   "enunciado": "Radiografia da pelve: duas sombras arredondadas acima e ao lado da bexiga, simétricas. São:",
    "opcoes": [
-    "Líquido nos recessos ao lado da bexiga",
-    "Ligamentos umbilicais",
-    "Ureteres dilatados",
-    "Psoas"
+    "Ascite nos recessos",
+    "Ovários",
+    "Rins pélvicos",
+    "Linfonodos",
+    "Músculos obturadores"
    ],
    "correta": 0,
-   "explicacao": "Ascite.",
+   "explicacao": "**Orelhas de cachorro**: líquido nos recessos **paravesicais**. Também alças **centrais** flutuando e abdome cinza. No trauma: **sangue**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Valor da perda do contorno do psoas:",
+   "enunciado": "O psoas esquerdo não aparece na radiografia de um atleta com escoliose e sem sintomas. A conduta é:",
    "opcoes": [
-    "Sinal pouco confiável, pode faltar em normais",
-    "Patognomônico de abscesso",
-    "Indica pneumoperitônio",
-    "Sempre indica hemorragia"
+    "Não valorizar",
+    "TC urgente",
+    "Punção",
+    "Antibiótico",
+    "RM da coluna"
    ],
    "correta": 0,
-   "explicacao": "Escoliose e rotação.",
+   "explicacao": "Sinal **pouco confiável**: falta em muitos normais. **Escoliose**, rotação e gás apagam. Se há febre e dor ao estender a coxa: **TC**.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Abdome sem gás na radiografia:",
+   "enunciado": "Vômitos em jato e dor em cólica, radiografia sem gás. O plantão quer dar alta. O argumento contra é:",
    "opcoes": [
-    "Não exclui obstrução (alças cheias de líquido)",
-    "Exclui obstrução",
-    "É sempre normal",
-    "Indica pneumoperitônio"
+    "Alças podem estar com líquido",
+    "Gás ausente é normal",
+    "O filme está invertido",
+    "A dose foi baixa",
+    "O estômago está vazio"
    ],
    "correta": 0,
-   "explicacao": "Também vômitos e ascite.",
+   "explicacao": "**Abdome sem gás**: obstrução **alta** ou alça fechada, **vômito**, ascite. Não exclui obstrução. **TC** ou US resolvem.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   },
   {
-   "enunciado": "Ceco acima de 9–12 cm em obstrução colônica indica:",
+   "enunciado": "Câncer do reto com ceco de 13 cm e dor à direita. O próximo passo é:",
    "opcoes": [
-    "Risco de perfuração",
-    "Normalidade",
-    "Íleo do delgado",
-    "Volvo do sigmoide obrigatório"
+    "Descomprimir já",
+    "Laxante",
+    "Radiografia em 3 dias",
+    "Preparo oral completo",
+    "Colonoscopia eletiva"
    ],
    "correta": 0,
-   "explicacao": "Válvula ileocecal competente.",
+   "explicacao": "Ceco **> 9 a 12 cm** com **válvula competente**: risco de **perfuração**; dor no ceco sugere sofrimento. **Prótese**, estoma ou cirurgia. **Laxante** piora.",
    "ref": "Gore & Levine — Alterações gasosas e de partes moles"
   }
  ],
