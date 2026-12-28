@@ -36,104 +36,113 @@
  ],
  "questoes": [
   {
-   "enunciado": "Na tomografia de um paciente febril, uma coleção pleural lenticular apresenta espessamento e realce das pleuras visceral e parietal, que se separam ao redor do líquido. O sinal descrito e o diagnóstico mais provável são:",
+   "enunciado": "Paciente febril: coleção pleural em lente, com as duas pleuras espessas, realçadas e separadas. Qual o sinal e o próximo passo?",
    "opcoes": [
-    "Sinal da pleura dividida, empiema",
-    "Sinal do sulco profundo, pneumotórax",
-    "Sinal da parede dupla, pneumotórax",
-    "Sinal do menisco, transudato"
+    "Pleura dividida; drenar",
+    "Halo invertido; antifúngico",
+    "Menisco; diurético",
+    "Dupla parede; bulectomia",
+    "Cauda de cometa; observar"
    ],
    "correta": 0,
-   "explicacao": "O realce das duas folhas pleurais separadas pelo líquido (split pleura) é o sinal clássico do empiema e, de modo geral, indica exsudato. O menisco é sinal de derrame livre na radiografia, sem implicação sobre a natureza do líquido."
+   "explicacao": "A **pleura dividida** indica **exsudato**, em geral **empiema**. **pH menor que 7,2**, pus ou germe: **dreno**. Derrame **maligno** e pós-pleurodese também podem ter o sinal."
   },
   {
-   "enunciado": "Qual achado favorece **abscesso pulmonar** em vez de empiema?",
+   "enunciado": "Duas lesões com nível de ar: A, esférica, com ângulo agudo e vasos que param na borda; B, em lente, que empurra vasos. Qual é o abscesso e como se trata?",
    "opcoes": [
-    "Ângulos agudos com a parede torácica e parede espessa irregular",
-    "Forma lenticular com compressão do pulmão adjacente",
-    "Nível hidroaéreo mais longo no perfil que no PA",
-    "Sinal da pleura dividida"
+    "A; antibiótico",
+    "B; antibiótico",
+    "A; dreno sempre",
+    "B; dreno",
+    "As duas; cirurgia"
    ],
    "correta": 0,
-   "explicacao": "O abscesso é intraparenquimatoso: esférico, com ângulos agudos e parede espessa. O empiema é lenticular, forma ângulos obtusos, comprime o pulmão e tem nível líquido de comprimento diferente nas duas incidências."
+   "explicacao": "O **abscesso** está **no pulmão**: parede **irregular**, ângulo **agudo**; **antibiótico** resolve a maioria. O **empiema** está **na pleura**: ângulo **obtuso**; precisa de **dreno**."
   },
   {
-   "enunciado": "Radiografia em PA mostra opacificação completa do hemitórax esquerdo com desvio do mediastino **para a esquerda**. A causa mais provável é:",
+   "enunciado": "Hemitórax esquerdo todo opaco com traqueia para a esquerda. Drenar é indicado?",
    "opcoes": [
-    "Atelectasia por obstrução do brônquio principal",
-    "Derrame pleural volumoso",
-    "Pneumotórax hipertensivo",
-    "Hérnia diafragmática pequena"
+    "Não; é colapso",
+    "Sim; é derrame",
+    "Sim; é empiema",
+    "Não; é normal",
+    "Sim; é hemotórax"
    ],
    "correta": 0,
-   "explicacao": "Desvio ipsilateral indica perda de volume (atelectasia). O derrame volumoso empurra o mediastino para o lado oposto; mediastino central sugere combinação de derrame e atelectasia ou lesão que fixa o mediastino."
+   "explicacao": "Desvio para o **mesmo** lado: **atelectasia** (tampão, tumor, tubo mal colocado), **pneumonectomia** ou agenesia. Para o **outro** lado: **derrame**. O **US** confirma antes de qualquer punção."
   },
   {
-   "enunciado": "Pelos critérios de Light, o líquido pleural é exsudato quando:",
+   "enunciado": "Líquido pleural: proteína de 2,8 (sangue 6,5) e DHL de 210 (sangue 300; limite do laboratório 240). É exsudato?",
    "opcoes": [
-    "A relação DHL pleural/sérica é maior que 0,6",
-    "A proteína pleural é menor que 3 g/dL",
-    "A glicose pleural é maior que 60 mg/dL",
-    "A relação proteína pleural/sérica é menor que 0,5"
+    "Sim; a razão da DHL é 0,7",
+    "Não; a proteína é baixa",
+    "Não; faltam dois critérios",
+    "Sim; a proteína é alta",
+    "Não; é preciso glicose"
    ],
    "correta": 0,
-   "explicacao": "Basta um critério: proteína pleural/sérica > 0,5, DHL pleural/sérica > 0,6 ou DHL pleural > 2/3 do limite superior normal sérico."
+   "explicacao": "**Light**: basta **um**: proteína **maior que 0,5** (aqui 0,43), DHL **maior que 0,6** (0,7) ou DHL acima de **2/3** do limite (160). **Diurético** pode criar falso exsudato: usar gradiente de **albumina**."
   },
   {
-   "enunciado": "Qual achado tomográfico de espessamento pleural é o **menos** sugestivo de malignidade?",
+   "enunciado": "Quatro espessamentos da pleura. Qual menos sugere câncer?",
    "opcoes": [
-    "Espessamento liso de 4 mm restrito à pleura costal posterior",
-    "Espessamento circunferencial",
-    "Espessamento nodular",
-    "Acometimento da pleura mediastinal"
+    "Liso, 4 mm, só atrás",
+    "Nodular, 8 mm",
+    "Em toda a volta, 6 mm",
+    "Mediastinal, 5 mm",
+    "Costal, 14 mm"
    ],
    "correta": 0,
-   "explicacao": "Os critérios de Leung para malignidade são espessamento circunferencial, nodular, maior que 1 cm e envolvendo a pleura mediastinal."
+   "explicacao": "Critérios de **Leung**: **circunferencial, nodular, parietal acima de 1 cm, mediastinal**. Específicos (perto de 90% ou mais), mas pouco **sensíveis**: pleura quase normal não exclui."
   },
   {
-   "enunciado": "Sobre placas pleurais relacionadas ao asbesto, é correto afirmar:",
+   "enunciado": "Pleura com placas nos dois lados. Que local poupado apoia asbesto?",
    "opcoes": [
-    "Costumam poupar os ápices e os seios costofrênicos",
-    "São tipicamente unilaterais e acometem a pleura visceral",
-    "São lesões pré-malignas que evoluem para mesotelioma",
-    "Não calcificam"
+    "Seios costofrênicos",
+    "Diafragma",
+    "Parede posterolateral",
+    "Costelas inferiores",
+    "Região paravertebral"
    ],
    "correta": 0,
-   "explicacao": "As placas são da pleura parietal, bilaterais, posterolaterais e diafragmáticas, poupando ápices e seios; calcificam com frequência. Indicam exposição e não se transformam em mesotelioma."
+   "explicacao": "As placas são da pleura **parietal**: **posterolateral**, **diafragma**; poupam **ápices e seios**. **Não** viram câncer. Latência de **20 a 30 anos**."
   },
   {
-   "enunciado": "No ultrassom de um paciente com suspeita de pneumotórax, o achado com maior especificidade para o diagnóstico é:",
+   "enunciado": "US em trauma: sem deslizamento à esquerda. Que achado, movendo o aparelho para o lado, confirma pneumotórax?",
    "opcoes": [
     "Ponto pulmonar",
-    "Ausência de linhas B",
-    "Ausência de deslizamento pleural",
-    "Linhas A"
+    "Linhas B",
+    "Sinal do quadrilátero",
+    "Pulso pulmonar",
+    "Derrame"
    ],
    "correta": 0,
-   "explicacao": "A ausência de deslizamento também ocorre em aderências, intubação seletiva e apneia. O ponto pulmonar (transição entre pulmão que desliza e que não desliza) é praticamente específico."
+   "explicacao": "O **ponto pulmonar** é onde o pulmão volta a tocar a parede: **específico**. **Sem deslizamento** também em **aderência, intubação seletiva, apneia**. **Linhas B** ou **pulso** afastam no local."
   },
   {
-   "enunciado": "Pela diretriz da British Thoracic Society de 2023, num adulto com pneumotórax espontâneo primário **pouco sintomático**, a decisão sobre a conduta deve se basear principalmente:",
+   "enunciado": "Homem de 22 anos com pneumotórax espontâneo de 3 cm, respira bem, sem dor importante. Pela diretriz britânica de 2023, qual a opção aceita?",
    "opcoes": [
-    "Nos sintomas e nos fatores de risco, podendo ser conservadora",
-    "Apenas no tamanho medido na radiografia",
-    "Na presença de bolhas apicais na TC",
-    "Na idade do paciente"
+    "Observar sem drenar",
+    "Dreno grosso obrigatório",
+    "Cirurgia imediata",
+    "Agulha em todos",
+    "Internar por 10 dias"
    ],
    "correta": 0,
-   "explicacao": "A diretriz de 2023 desloca o foco do tamanho para os sintomas e o risco; o tratamento conservador ou ambulatorial é opção nos pacientes estáveis e pouco sintomáticos.",
+   "explicacao": "A decisão vem dos **sintomas** e do **risco**, não só do **tamanho**. Pouco sintomático: **conservador**. Outros: válvula de **Heimlich** ambulatorial, agulha, dreno. Instável: **descomprimir**.",
    "novidade": "BTS 2023: manejo do pneumotórax guiado por sintomas, com opção conservadora e ambulatorial."
   },
   {
-   "enunciado": "Radiografia em PA (imagem): opacidade basal com borda côncava mais alta lateralmente. Sinal:",
+   "enunciado": "Observe a opacidade com borda curva, mais alta na lateral. O que mudaria se houvesse ar junto com o líquido?",
    "opcoes": [
-    "Menisco de derrame pleural",
-    "Sinal da silhueta",
-    "Corcova de Hampton",
-    "Sinal do sulco profundo"
+    "A borda ficaria reta",
+    "A borda subiria mais",
+    "O seio abriria",
+    "O coração sumiria",
+    "Nada"
    ],
    "correta": 0,
-   "explicacao": "Derrame.",
+   "explicacao": "O **menisco** surge pela pressão negativa. **Hidropneumotórax** tem **nível reto**. **Deitado**, o derrame vira **véu**. **Subpulmonar** eleva o diafragma aparente.",
    "ref": "Webb & Higgins — Pleura",
    "img": {
     "src": "img/torax_derrame.jpg",
@@ -144,15 +153,16 @@
    }
   },
   {
-   "enunciado": "Volume mínimo aproximado para apagar o seio costofrênico lateral na PA:",
+   "enunciado": "Observe o derrame. Para apagar o seio lateral no PA, são cerca de 200 mL. Com 20 mL, que exame ainda o mostra?",
    "opcoes": [
-    "200 mL",
-    "50 mL",
-    "1000 mL",
-    "20 mL"
+    "US",
+    "PA em pé",
+    "PA em expiração",
+    "Perfil em pé",
+    "AP deitado"
    ],
    "correta": 0,
-   "explicacao": "Clássico.",
+   "explicacao": "O **US** detecta a partir de **5 a 20 mL** e mostra **septos**. **Decúbito lateral**: cerca de 10. **Perfil**: 50 a 75. **AP deitado** pode esconder **centenas** de mL.",
    "ref": "Webb & Higgins — Pleura",
    "img": {
     "src": "img/torax_derrame.jpg",
@@ -163,15 +173,16 @@
    }
   },
   {
-   "enunciado": "Na incidência em perfil, o seio costofrênico posterior é apagado com cerca de:",
+   "enunciado": "Observe a imagem de derrame. Por que o perfil detecta menos líquido que o PA?",
    "opcoes": [
-    "50 a 75 mL",
-    "500 mL",
-    "5 mL",
-    "1 L"
+    "O recesso posterior é mais fundo",
+    "O feixe é mais forte",
+    "O coração sai da frente",
+    "O paciente inspira melhor",
+    "O pulmão é mais claro"
    ],
    "correta": 0,
-   "explicacao": "Mais sensível.",
+   "explicacao": "O líquido vai primeiro ao recesso **posterior**, o ponto mais **baixo**: **50 a 75 mL** já aparecem. No **PA**, são cerca de **200**. Seio posterior apagado crônico pode ser **aderência**.",
    "ref": "Webb & Higgins — Pleura",
    "img": {
     "src": "img/torax_derrame.jpg",
@@ -182,15 +193,16 @@
    }
   },
   {
-   "enunciado": "Derrame volumoso (imagem) com desvio do mediastino para o lado oposto: o que esperar?",
+   "enunciado": "Observe o derrame volumoso com mediastino desviado para o outro lado. O paciente é drenado de 3 litros em 30 minutos e tosse muito. O que ocorreu?",
    "opcoes": [
-    "Derrame com efeito de massa, sem atelectasia obstrutiva central",
-    "Obstrução brônquica",
-    "Pneumonectomia",
-    "Fibrotórax"
+    "Edema de reexpansão",
+    "Embolia",
+    "Hemorragia",
+    "Pneumonia",
+    "Broncoespasmo"
    ],
    "correta": 0,
-   "explicacao": "Efeito de massa.",
+   "explicacao": "Limitar a cerca de **1,5 L** ou parar com **tosse e dor**. O desvio **oposto** mostra que o brônquio está aberto. Se o pulmão não expande, há **encarceramento** ou tumor.",
    "ref": "Webb & Higgins — Pleura",
    "img": {
     "src": "img/torax_desvio.jpg",
@@ -201,15 +213,16 @@
    }
   },
   {
-   "enunciado": "Opacificação completa do hemitórax SEM desvio do mediastino sugere:",
+   "enunciado": "Observe o hemitórax opaco. Em outro paciente, a opacidade é igual, mas o mediastino está no centro. Que exame pedir?",
    "opcoes": [
-    "Derrame com atelectasia por lesão central ou mesotelioma",
-    "Derrame simples",
-    "Pneumotórax",
-    "Bolha"
+    "TC com contraste",
+    "Radiografia em 1 mês",
+    "Nova punção apenas",
+    "Cintilografia",
+    "Espirometria"
    ],
    "correta": 0,
-   "explicacao": "Equilíbrio.",
+   "explicacao": "**Derrame** empurra e **colapso** puxa: equilíbrio sugere **tumor central** com derrame. **Mesotelioma** fixa o mediastino. A TC mostra **brônquio, pleura** e linfonodos.",
    "ref": "Webb & Higgins — Pleura",
    "img": {
     "src": "img/torax_desvio.jpg",
@@ -220,15 +233,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): coleção lenticular com realce das duas pleuras. Sinal:",
+   "enunciado": "Observe a coleção em lente. O dreno saiu com pouco líquido por causa de septos. Que opção vem antes da cirurgia?",
    "opcoes": [
-    "Pleura dividida (empiema)",
-    "Crescente aéreo",
-    "Halo",
-    "Atol"
+    "Fibrinolítico com DNase",
+    "Corticoide",
+    "Diurético",
+    "Talco",
+    "Lavagem do pulmão"
    ],
    "correta": 0,
-   "explicacao": "Empiema.",
+   "explicacao": "**Alteplase com DNase** pela pleura reduz necessidade de cirurgia (MIST2). O **US** mostra os **septos** melhor que a TC. **Decorticação** se falhar.",
    "ref": "Webb & Higgins — Pleura",
    "img": {
     "src": "img/torax_empiema.jpg",
@@ -239,15 +253,16 @@
    }
   },
   {
-   "enunciado": "Empiema na TC desloca o pulmão e forma com a parede ângulo:",
+   "enunciado": "Observe a relação da coleção com a parede. Que efeito no pulmão vizinho confirma que está na pleura?",
    "opcoes": [
-    "Obtuso",
-    "Agudo",
-    "Reto",
-    "Nenhum"
+    "Vasos empurrados",
+    "Destruição com ar",
+    "Cavidade",
+    "Vidro fosco difuso",
+    "Bronquiectasia"
    ],
    "correta": 0,
-   "explicacao": "Lenticular.",
+   "explicacao": "O **empiema** forma ângulo **obtuso** e **comprime**. Parede **lisa** e regular. No **abscesso**, brônquios e vasos **terminam** na lesão. **Fístula** dá nível nos dois casos.",
    "ref": "Webb & Higgins — Pleura",
    "img": {
     "src": "img/torax_empiema.jpg",
@@ -258,15 +273,16 @@
    }
   },
   {
-   "enunciado": "Radiografia (imagem): linha pleural fina sem trama vascular lateral. Diagnóstico:",
+   "enunciado": "Observe a linha fina sem vasos por fora. Para confirmar um pneumotórax pequeno, a radiografia em expiração é necessária?",
    "opcoes": [
-    "Pneumotórax",
-    "Dobra cutânea",
-    "Bolha",
-    "Borda escapular"
+    "Não; pouco acrescenta",
+    "Sim; sempre",
+    "Sim; em jovens",
+    "Não; piora o quadro",
+    "Sim; em fumantes"
    ],
    "correta": 0,
-   "explicacao": "Linha visceral.",
+   "explicacao": "A **inspiração** em pé basta. A **linha** é a pleura **visceral**, com ar nos **dois** lados. **Borda da escápula, dobra de pele** e bolha enganam. **US ou TC** na dúvida.",
    "ref": "Webb & Higgins — Pleura",
    "img": {
     "src": "img/torax_ptx.jpg",
@@ -277,15 +293,16 @@
    }
   },
   {
-   "enunciado": "Pneumotórax hipertensivo:",
+   "enunciado": "Observe o pneumotórax. Outro paciente tem choque, veias do pescoço cheias e sem som à direita. A radiografia demora 10 minutos. O que fazer?",
    "opcoes": [
-    "Diagnóstico clínico; não deve esperar a imagem",
-    "Diagnóstico só por TC",
-    "Sempre pequeno",
-    "Sem repercussão hemodinâmica"
+    "Descomprimir já",
+    "Esperar a radiografia",
+    "TC",
+    "Diurético",
+    "Soro e observar"
    ],
    "correta": 0,
-   "explicacao": "Emergência.",
+   "explicacao": "O **hipertensivo** é diagnóstico **clínico**. Agulha no **quarto ou quinto espaço** lateral (ou segundo, na frente) e depois **dreno**. Na imagem: mediastino **desviado** e diafragma **invertido**.",
    "ref": "Webb & Higgins — Pleura",
    "img": {
     "src": "img/torax_ptx.jpg",
@@ -296,15 +313,16 @@
    }
   },
   {
-   "enunciado": "Radiografia em decúbito (imagem): seio costofrênico fundo e transparente. Sinal:",
+   "enunciado": "Observe o seio fundo e escuro no leito. Por que a TC, neste paciente, mostraria o ar na frente?",
    "opcoes": [
-    "Sulco profundo (pneumotórax)",
-    "Derrame subpulmonar",
-    "Paralisia frênica",
-    "Enfisema"
+    "O ar sobe ao ponto mais alto",
+    "O ar é mais pesado",
+    "O pulmão cai para a frente",
+    "O dreno o empurra",
+    "A pleura é maior atrás"
    ],
    "correta": 0,
-   "explicacao": "Decúbito.",
+   "explicacao": "Deitado, a parte **anterior e basal** é a mais **alta**. O **sulco profundo** e o contorno **nítido** do coração são sinais. **DPOC** pode simular dos dois lados.",
    "ref": "Webb & Higgins — Pleura",
    "img": {
     "src": "img/torax_deepsulcus.jpg",
@@ -315,15 +333,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): espessamento pleural nodular circunferencial com acometimento mediastinal. Diagnóstico mais provável:",
+   "enunciado": "Observe a pleura nodular em toda a volta, inclusive no mediastino. A citologia veio negativa. O que fazer?",
    "opcoes": [
-    "Mesotelioma ou metástase pleural",
-    "Placa pleural benigna",
-    "Fibrotórax pós-tuberculose",
-    "Empiema"
+    "Biópsia da pleura",
+    "Alta",
+    "Repetir em 1 ano",
+    "Antibiótico",
+    "Só drenar"
    ],
    "correta": 0,
-   "explicacao": "Leung.",
+   "explicacao": "A citologia do **mesotelioma** acerta em cerca de **um terço**. **Biópsia por imagem** ou **toracoscopia** com imuno-histoquímica separa de **metástase de adenocarcinoma**. O trajeto pode ser semeado.",
    "ref": "Webb & Higgins — Pleura",
    "img": {
     "src": "img/torax_mesotelioma.jpg",
@@ -334,15 +353,16 @@
    }
   },
   {
-   "enunciado": "Causa mais comum de derrame pleural maligno:",
+   "enunciado": "Observe a pleura doente. Em 100 derrames malignos, qual a origem da maioria?",
    "opcoes": [
-    "Metástases (pulmão, mama)",
-    "Mesotelioma",
-    "Linfoma primário pleural",
-    "Tumor fibroso solitário"
+    "Pulmão e mama",
+    "Pleura",
+    "Rim e bexiga",
+    "Pele",
+    "Próstata"
    ],
    "correta": 0,
-   "explicacao": "Frequência.",
+   "explicacao": "**Metástases** são muito mais comuns que **mesotelioma**: **pulmão, mama, linfoma, ovário**. Critérios de TC **não** separam. **Calretinina e WT1**: mesotelioma. **TTF-1**: pulmão.",
    "ref": "Webb & Higgins — Pleura",
    "img": {
     "src": "img/torax_mesotelioma.jpg",
@@ -353,15 +373,16 @@
    }
   },
   {
-   "enunciado": "No mesotelioma, apesar do derrame, o mediastino frequentemente:",
+   "enunciado": "Observe o tumor com derrame e hemitórax pequeno. Por que o mediastino não foi empurrado?",
    "opcoes": [
-    "Não se desvia para o lado oposto (perda de volume)",
-    "Desvia muito para o lado oposto",
-    "Fica alargado",
-    "Desaparece"
+    "A pleura rígida prende o pulmão",
+    "O derrame é pequeno",
+    "O outro pulmão está cheio",
+    "O coração é grande",
+    "O diafragma subiu"
    ],
    "correta": 0,
-   "explicacao": "Encarceramento.",
+   "explicacao": "O **mesotelioma** envolve o pulmão em **casca** e reduz o volume. **Placas** aparecem em parte. **Metástase** pode fazer o mesmo. O pulmão **não expande** ao drenar.",
    "ref": "Webb & Higgins — Pleura",
    "img": {
     "src": "img/torax_mesotelioma.jpg",
@@ -372,159 +393,172 @@
    }
   },
   {
-   "enunciado": "Hemotórax na TC:",
+   "enunciado": "Trauma: líquido pleural de 55 UH, com camada mais densa embaixo. Já saíram 1.600 mL pelo dreno. O que fazer?",
    "opcoes": [
-    "Densidade 35–70 UH, às vezes com nível hematócrito",
-    "Densidade de gordura",
-    "Densidade de água pura sempre",
-    "Gás"
+    "Cirurgia",
+    "Observar",
+    "Diurético",
+    "Antibiótico",
+    "Talco"
    ],
    "correta": 0,
-   "explicacao": "Sangue.",
+   "explicacao": "**Sangue**: **35 a 70 UH**, nível **hematócrito**. **Mais de 1.500 mL** de início ou **200 mL/h** indicam **toracotomia**. Fase arterial mostra **sangramento**. Coágulo retido vira **fibrotórax**.",
    "ref": "Webb & Higgins — Pleura"
   },
   {
-   "enunciado": "Quilotórax na TC:",
+   "enunciado": "Derrame leitoso com triglicerídeos altos. A TC mediu 4 UH. O laudo descartou quilotórax pela falta de gordura. Qual o erro?",
    "opcoes": [
-    "Densidade de água, apesar do conteúdo gorduroso",
-    "Densidade de gordura sempre",
-    "Hiperdenso",
-    "Com gás"
+    "A proteína compensa a gordura",
+    "A TC foi mal calibrada",
+    "O líquido era pus",
+    "A medida deveria ser com contraste",
+    "O quilotórax é sempre denso"
    ],
    "correta": 0,
-   "explicacao": "Armadilha.",
+   "explicacao": "Na TC, o **quilotórax** tem densidade de **água**. A **RM** ou a **linfangiografia** podem mostrar o vazamento. Causas: **linfoma, cirurgia, trauma, LAM**.",
    "ref": "Webb & Higgins — Pleura"
   },
   {
-   "enunciado": "Triglicerídeos que confirmam quilotórax:",
+   "enunciado": "Derrame após cirurgia do esôfago com triglicerídeos de 180 e depois 40, em jejum. O valor baixo afasta quilotórax?",
    "opcoes": [
-    "> 110 mg/dL",
-    "> 10 mg/dL",
-    "< 50 mg/dL",
-    "> 1000 mg/dL obrigatoriamente"
+    "Não; buscar quilomícrons",
+    "Sim; é seroso",
+    "Sim; é transudato",
+    "Não; medir amilase",
+    "Sim; é pus"
    ],
    "correta": 0,
-   "explicacao": "Laboratório.",
+   "explicacao": "**Acima de 110 mg/dL**: provável. **Abaixo de 50**: improvável, exceto em **jejum**. **Quilomícron** define. Tratar com dieta, **octreotida**, **embolização** do ducto ou ligadura.",
    "ref": "Webb & Higgins — Pleura"
   },
   {
-   "enunciado": "Pseudoquilotórax é rico em:",
+   "enunciado": "Derrame turvo há 8 anos por tuberculose antiga, com pleura espessa e cristais. O que o torna turvo?",
    "opcoes": [
     "Colesterol",
-    "Triglicerídeos",
-    "Amilase",
-    "Glicose"
+    "Quilomícron",
+    "Pus",
+    "Sangue",
+    "Proteína"
    ],
    "correta": 0,
-   "explicacao": "Crônico.",
+   "explicacao": "O **pseudoquilotórax** é **crônico**, com **colesterol acima de 200** e triglicerídeos baixos. Artrite reumatoide também. Pode ter **nível gordura-líquido** na TC.",
    "ref": "Webb & Higgins — Pleura"
   },
   {
-   "enunciado": "Derrame pleural esquerdo com amilase alta:",
+   "enunciado": "Homem com álcool e derrame à esquerda. O líquido tem amilase de 9.000. A TC do abdome mostra cisto na cauda do pâncreas. Que comunicação existe?",
    "opcoes": [
-    "Pancreatite",
-    "Insuficiência cardíaca",
-    "Cirrose",
-    "Meigs"
+    "Fístula do pâncreas",
+    "Ruptura do esôfago",
+    "Hérnia de hiato",
+    "Abscesso do fígado",
+    "Fístula do cólon"
    ],
    "correta": 0,
-   "explicacao": "Abdome.",
+   "explicacao": "**Amilase** alta: **pancreatite** (tipo pancreático), **ruptura do esôfago** (salivar) e câncer. **CPRM** mostra a **fístula**. Tratar com **stent** no ducto.",
    "ref": "Webb & Higgins — Pleura"
   },
   {
-   "enunciado": "Hidrotórax hepático é geralmente:",
+   "enunciado": "Cirrose com ascite e derrame só à direita. Por que não deixar dreno?",
    "opcoes": [
-    "À direita, por defeitos diafragmáticos",
-    "À esquerda",
-    "Bilateral simétrico",
-    "Loculado"
+    "Perda de proteína e infecção",
+    "Pneumotórax obrigatório",
+    "O líquido é sangue",
+    "O líquido volta para o fígado",
+    "A direita não aceita dreno"
    ],
    "correta": 0,
-   "explicacao": "Cirrose.",
+   "explicacao": "O **hidrotórax hepático** passa por **falhas** do diafragma, mais à **direita**. **Diurético, punção, TIPS** e transplante. Pode existir **sem** ascite visível. **Peritonite** da pleura pode ocorrer.",
    "ref": "Webb & Higgins — Pleura"
   },
   {
-   "enunciado": "Síndrome de Meigs:",
+   "enunciado": "Mulher com massa sólida do ovário, ascite e derrame à direita. A massa é fibroma. O que ocorre após a retirada?",
    "opcoes": [
-    "Tumor ovariano benigno com ascite e derrame",
-    "Derrame pós-infarto",
-    "Derrame reumatoide",
-    "Quilotórax pós-cirúrgico"
+    "Tudo some",
+    "Nada muda",
+    "O derrame aumenta",
+    "Surge metástase",
+    "É preciso quimioterapia"
    ],
    "correta": 0,
-   "explicacao": "Ovário.",
+   "explicacao": "A síndrome de **Meigs**: **fibroma** (ou tecoma) com ascite e derrame. **CA 125** pode estar alto. Com **câncer** ou outro tumor, chama-se **pseudo-Meigs**. Citologia negativa é essencial.",
    "ref": "Webb & Higgins — Pleura"
   },
   {
-   "enunciado": "Derrame com glicose muito baixa, além do empiema:",
+   "enunciado": "Derrame com glicose de 18, pH de 7,0, sem pus nem germe, em homem de 60 anos com dor nas mãos. O que é?",
    "opcoes": [
     "Artrite reumatoide",
+    "Lúpus",
     "Insuficiência cardíaca",
-    "Hipoalbuminemia",
-    "Atelectasia"
+    "Embolia",
+    "Hipotireoidismo"
    ],
    "correta": 0,
-   "explicacao": "Exsudato.",
+   "explicacao": "**Glicose muito baixa**: **empiema, artrite reumatoide, tuberculose, câncer, ruptura do esôfago**. No **lúpus**, é normal. **Fator reumatoide** alto no líquido apoia.",
    "ref": "Webb & Higgins — Pleura"
   },
   {
-   "enunciado": "Após pneumonectomia, sinal de fístula broncopleural:",
+   "enunciado": "Pneumonectomia há 12 dias: o nível de líquido, que subia, desceu 3 cm, e há tosse com líquido aguado. O que ocorreu?",
    "opcoes": [
-    "Queda do nível hidroaéreo > 2 cm",
-    "Enchimento progressivo do espaço",
-    "Desvio do mediastino para o lado operado",
-    "Elevação do diafragma"
+    "Fístula do brônquio",
+    "Absorção normal",
+    "Hemotórax",
+    "Quilotórax",
+    "Edema"
    ],
    "correta": 0,
-   "explicacao": "Esvaziamento.",
+   "explicacao": "O espaço deve **encher** aos poucos, com o mediastino **para o lado** vazio. **Queda maior que 2 cm**, ar novo ou mediastino que **volta**: **fístula**. Deitar sobre o lado **operado**.",
    "ref": "Webb & Higgins — Pleura"
   },
   {
-   "enunciado": "Placas pleurais por asbesto:",
+   "enunciado": "Trabalhador com placas bilaterais calcificadas pede aposentadoria por falta de ar. O que as placas sozinhas explicam?",
    "opcoes": [
-    "Calcificadas, bilaterais, poupando ápices e seios",
-    "Unilaterais apicais",
-    "Precursoras do mesotelioma",
-    "Sempre com derrame"
+    "Pouca ou nenhuma perda",
+    "Perda grave",
+    "Hipertensão pulmonar",
+    "Câncer",
+    "Derrame"
    ],
    "correta": 0,
-   "explicacao": "Benignas.",
+   "explicacao": "As placas são **marcador** de exposição, com efeito funcional **pequeno**. Buscar **asbestose**, espessamento **difuso**, **DPOC** ou coração. TC e função pulmonar completas.",
    "ref": "Webb & Higgins — Pleura"
   },
   {
-   "enunciado": "Critério de Leung para malignidade pleural:",
+   "enunciado": "Derrame com pleura costal quase normal e pleura junto ao pericárdio espessa e nodular. Quanto isso pesa?",
    "opcoes": [
-    "Espessamento da pleura mediastinal",
-    "Calcificação",
-    "Espessamento < 1 cm",
-    "Apenas pleura basal"
+    "Muito; sugere câncer",
+    "Pouco; é comum",
+    "Nada; é artefato",
+    "Indica empiema",
+    "Indica placa"
    ],
    "correta": 0,
-   "explicacao": "Leung.",
+   "explicacao": "A pleura **mediastinal** doente é critério de **Leung**, raro em doença benigna, exceto **tuberculose**. **Diafragma espesso acima de 7 mm** também sugere (Qureshi, 2009).",
    "ref": "Webb & Higgins — Pleura"
   },
   {
-   "enunciado": "Ultrassom: ausência de deslizamento pleural com ponto pulmonar indica:",
+   "enunciado": "US em paciente intubado: sem deslizamento à esquerda, mas há pulso pulmonar visível. O que é mais provável?",
    "opcoes": [
-    "Pneumotórax (ponto pulmonar é específico)",
+    "Tubo à direita",
+    "Pneumotórax oculto",
     "Derrame",
-    "Normal",
-    "Consolidação"
+    "Fratura",
+    "Enfisema"
    ],
    "correta": 0,
-   "explicacao": "Lung point.",
+   "explicacao": "O **pulso pulmonar** (batimento transmitido) prova que as **pleuras se tocam**: afasta pneumotórax. O pulmão **não ventila**. **Ponto pulmonar** seria a confirmação do ar.",
    "ref": "Webb & Higgins — Pleura"
   },
   {
-   "enunciado": "Pseudotumor (tumor fantasma) pleural:",
+   "enunciado": "Homem com insuficiência cardíaca: massa oval na fissura horizontal. Cinco dias depois, sumiu. O que era?",
    "opcoes": [
-    "Líquido na fissura em insuficiência cardíaca, some com diurético",
-    "Mesotelioma",
-    "Tumor fibroso",
-    "Metástase"
+    "Líquido",
+    "Tumor da pleura",
+    "Linfonodo",
+    "Abscesso",
+    "Infarto"
    ],
    "correta": 0,
-   "explicacao": "Fissura.",
+   "explicacao": "O **tumor fantasma** é **líquido loculado** na fissura, em forma de **lente**, com pontas afiladas. Some com **diurético** e pode **voltar** no mesmo lugar. Evita TC e biópsia.",
    "ref": "Webb & Higgins — Pleura"
   }
  ],

@@ -4,15 +4,16 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging: Pulmonary and Cardiovascular Radiology, 4ª ed. (2024) — Tromboembolia pulmonar.\n- Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the European Respiratory Society (ERS). Eur Heart J. 2020;41(4):543-603. doi:10.1093/eurheartj/ehz405\n- van der Hulle T, Cheung WY, Kooij S, et al. Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study. Lancet. 2017;390(10091):289-297. doi:10.1016/S0140-6736(17)30885-1\n- Humbert M, Kovacs G, Hoeper MM, et al. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. Eur Heart J. 2022;43(38):3618-3731. doi:10.1093/eurheartj/ehac237\n",
  "questoes": [
   {
-   "enunciado": "Radiografia e TC (imagem): opacidade periférica de base pleural em paciente com TEP. Sinal:",
+   "enunciado": "Observe a opacidade em cúpula junto à pleura. Que achado na TC, na mesma lesão, apoia infarto e não pneumonia?",
    "opcoes": [
-    "Corcova de Hampton (infarto)",
-    "Sinal de Westermark",
-    "Sinal da silhueta",
-    "Sinal do broncograma"
+    "Lucências no centro, sem brônquios",
+    "Broncograma aéreo amplo e nítido",
+    "Cavidade com nível de líquido",
+    "Calcificação em pipoca",
+    "Gordura no centro da lesão"
    ],
    "correta": 0,
-   "explicacao": "Infarto.",
+   "explicacao": "A **corcova de Hampton** é **infarto**. Na TC, **bolhas** centrais (pulmão poupado) **sem broncograma** sugerem infarto. Pneumonia tem broncograma. Procurar o **vaso** que entra no ápice.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/rx_tc_hampton_hump_tep.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Corcova de Hampton corresponde a:",
+   "enunciado": "Observe a lesão junto à pleura. Como ela costuma desaparecer nas semanas seguintes?",
    "opcoes": [
-    "Infarto pulmonar periférico",
-    "Oligoemia regional",
-    "Artéria central dilatada",
-    "Atelectasia"
+    "Encolhe mantendo a forma",
+    "Some em 24 horas",
+    "Apaga-se da borda ao centro",
+    "Cresce e depois calcifica",
+    "Vira cisto de parede fina"
    ],
    "correta": 0,
-   "explicacao": "Base pleural.",
+   "explicacao": "O infarto derrete como **gelo**: reduz **mantendo a forma**, em semanas. **Hemorragia** sem necrose some em cerca de 1 semana. A **pneumonia** clareia de modo irregular. Pode sobrar **cicatriz** linear.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/rx_tc_hampton_hump_tep.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Oligoemia regional distal a grande êmbolo:",
+   "enunciado": "Observe a radiografia de TEP. Outro paciente tem só uma área mais escura, com poucos vasos. Qual sinal é, e quão confiável?",
    "opcoes": [
-    "Sinal de Westermark",
-    "Corcova de Hampton",
-    "Sinal de Fleischner",
-    "Knuckle"
+    "Westermark; raro e pouco sensível",
+    "Westermark; presente na maioria",
+    "Hampton; específico de êmbolo",
+    "Fleischner; indica infarto antigo",
+    "Knuckle; aparece só na TC"
    ],
    "correta": 0,
-   "explicacao": "Clássico.",
+   "explicacao": "O sinal de **Westermark** é **oligoemia** depois do êmbolo. Aparece em **poucos** casos. **Enfisema**, mastectomia e rotação também escurecem. Não dispensa **angio-TC**.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/rx_tc_hampton_hump_tep.jpg",
@@ -61,15 +64,16 @@
    }
   },
   {
-   "enunciado": "Na maioria dos pacientes com TEP, a radiografia de tórax é:",
+   "enunciado": "Observe a radiografia. Paciente com falta de ar intensa, saturação de 86% e radiografia normal. O que concluir?",
    "opcoes": [
-    "Normal ou inespecífica",
-    "Diagnóstica",
-    "Sempre com Hampton",
-    "Com derrame volumoso"
+    "TEP fica mais provável",
+    "TEP está afastada",
+    "A causa é o coração",
+    "O exame deve ser repetido em 1 mês",
+    "A falta de ar é ansiedade"
    ],
    "correta": 0,
-   "explicacao": "Baixa sensibilidade.",
+   "explicacao": "A radiografia **não** confirma nem exclui. **Hipoxemia com radiografia normal** levanta TEP. Serve para achar **outras causas** e para escolher **cintilografia** (se normal) ou angio-TC.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/rx_tc_hampton_hump_tep.jpg",
@@ -80,15 +84,16 @@
    }
   },
   {
-   "enunciado": "Radiografia (imagem): amputação abrupta de artéria pulmonar em TEP. Sinal:",
+   "enunciado": "Observe a artéria que termina de repente. O que explica esse corte?",
    "opcoes": [
-    "Knuckle",
-    "Westermark",
-    "Hampton",
-    "Golden S"
+    "Êmbolo no vaso, que se alarga antes",
+    "Brônquio cheio de muco",
+    "Linfonodo calcificado no hilo",
+    "Veia pulmonar com estenose",
+    "Fibrose por radiação antiga"
    ],
    "correta": 0,
-   "explicacao": "Amputação.",
+   "explicacao": "O sinal do **nó do dedo** (knuckle) é artéria **larga** que **afina** de modo abrupto, com êmbolo. Acompanha **Fleischner** (central larga) e **Westermark** (periferia pobre).",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/rx_sinal_knuckle_tep.jpg",
@@ -99,15 +104,16 @@
    }
   },
   {
-   "enunciado": "Sinal de Fleischner:",
+   "enunciado": "Observe o hilo. A artéria central dilatou em poucos dias, com dor torácica. O que explica o aumento agudo?",
    "opcoes": [
-    "Artéria pulmonar central aumentada",
-    "Oligoemia",
-    "Infarto",
-    "Derrame"
+    "Êmbolo grande e pressão alta",
+    "Linfoma no hilo direito",
+    "Hipertensão de muitos anos",
+    "Edema por falência do VE",
+    "Variante normal do jovem"
    ],
    "correta": 0,
-   "explicacao": "Dilatação.",
+   "explicacao": "O sinal de **Fleischner** é **artéria central larga** por êmbolo volumoso e pressão. Comparar com exame **antigo**: se igual, é hipertensão **crônica**.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/rx_sinal_knuckle_tep.jpg",
@@ -118,15 +124,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): halo invertido em paciente com TEP. Interpretação:",
+   "enunciado": "Observe o anel denso com centro em vidro fosco, junto à pleura, em paciente com TEP. E se fosse neutropênico febril, sem TEP?",
    "opcoes": [
-    "Sinal do atol, provável infarto",
-    "Pneumonia em organização obrigatoriamente",
-    "Mucormicose",
-    "Metástase"
+    "Pensar em mucormicose",
+    "Continuar a pensar em infarto",
+    "Pensar em metástase calcificada",
+    "Pensar em edema do coração",
+    "Considerar achado normal"
    ],
    "correta": 0,
-   "explicacao": "Contexto.",
+   "explicacao": "O **halo invertido** tem muitas causas: **organização, infarto, mucormicose, tuberculose**. O **contexto** decide. No infarto, é **único**, periférico e basal. Em **neutropênico**, tratar fungo logo.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/tc_sinal_atol_tep.jpg",
@@ -137,15 +144,16 @@
    }
   },
   {
-   "enunciado": "Infarto pulmonar na TC tipicamente:",
+   "enunciado": "Observe a lesão periférica. Entre duas opacidades junto à pleura, qual conjunto indica infarto?",
    "opcoes": [
-    "Opacidade periférica em cunha com lucências centrais",
-    "Nódulo central calcificado",
-    "Cisto de parede fina",
-    "Vidro fosco difuso"
+    "Cunha, bolhas centrais e vaso no ápice",
+    "Massa com cálcio e gordura",
+    "Consolidação com broncograma largo",
+    "Nódulo com espículas e PET alto",
+    "Faixa que cruza a fissura"
    ],
    "correta": 0,
-   "explicacao": "Hemorragia.",
+   "explicacao": "A tríade **cunha, lucências centrais, vaso nutridor** separa de **pneumonia**. **Sem** realce da lesão. Pode **cavitar** se infectada ou muito grande.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/tc_sinal_atol_tep.jpg",
@@ -156,15 +164,16 @@
    }
   },
   {
-   "enunciado": "Infarto pulmonar é mais comum:",
+   "enunciado": "Observe a lesão. Por que um êmbolo segmentar infarta mais que um êmbolo central?",
    "opcoes": [
-    "Nas bases, com circulação brônquica insuficiente",
-    "Nos ápices em jovens",
-    "No mediastino",
-    "Em todos os casos de TEP"
+    "As colaterais ficam longe do ponto",
+    "O êmbolo central é mais mole",
+    "A pleura comprime a base",
+    "O brônquio fecha antes",
+    "O sangue venoso não chega"
    ],
    "correta": 0,
-   "explicacao": "Dupla circulação.",
+   "explicacao": "A **artéria brônquica** supre o pulmão por **anastomoses**. Quanto mais **distal** o êmbolo, menor a proteção. **Infarto** ocorre em cerca de **10% a 30%**, mais com **insuficiência cardíaca**.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/tc_sinal_atol_tep.jpg",
@@ -175,15 +184,16 @@
    }
   },
   {
-   "enunciado": "Angio-TC (imagem): refluxo de contraste para as veias hepáticas. Indica:",
+   "enunciado": "Observe o contraste nas veias do fígado. O exame foi feito com injeção de 6 mL/s. Que cuidado no laudo?",
    "opcoes": [
-    "Pressão elevada no átrio direito/sobrecarga do VD",
-    "TEP crônica",
-    "Cirrose",
-    "Artefato de mistura"
+    "A injeção rápida causa refluxo leve",
+    "O refluxo prova choque",
+    "O refluxo é sempre trombo na cava",
+    "A injeção lenta é que causa refluxo",
+    "O achado indica cirrose"
    ],
    "correta": 0,
-   "explicacao": "Back wash.",
+   "explicacao": "O refluxo é mais **específico** com injeção **abaixo de 3 mL/s**. Valorizar se for **intenso** e com **VD dilatado**. Indica pressão alta no **átrio direito** e **insuficiência tricúspide**.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/tc_sobrecarga_vd_refluxo_hepatico.jpg",
@@ -194,15 +204,16 @@
    }
   },
   {
-   "enunciado": "Principal marcador tomográfico de disfunção do VD:",
+   "enunciado": "Observe a angio-TC. No corte axial, o VD mede 46 mm e o VE, 38 mm. Qual a relação, e o que ela diz na TEP?",
    "opcoes": [
-    "Relação VD/VE > 1,0",
-    "Trombo em sela",
-    "Derrame pleural",
-    "Infarto"
+    "1,2; sobrecarga do VD",
+    "0,8; normal",
+    "1,2; valor normal no adulto",
+    "0,8; sobrecarga do VD",
+    "1,2; falência do VE"
    ],
    "correta": 0,
-   "explicacao": "Prognóstico.",
+   "explicacao": "46 ÷ 38 = **1,2**. **Maior ou igual a 1,0** indica **disfunção** e pior evolução. Medir a maior distância entre **septo** e **parede livre**. Comparar com exame **antigo** se houver.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/tc_sobrecarga_vd_refluxo_hepatico.jpg",
@@ -213,15 +224,16 @@
    }
   },
   {
-   "enunciado": "Outro sinal de sobrecarga do VD:",
+   "enunciado": "Observe a sobrecarga à direita. Em que fase do ciclo o septo se desvia para a esquerda na TEP grave, e o que resulta?",
    "opcoes": [
-    "Retificação/abaulamento do septo para a esquerda",
-    "Septo para a direita",
-    "VE dilatado",
-    "Pericárdio espessado"
+    "Diástole; o VE enche menos",
+    "Sístole; o VE enche mais",
+    "Diástole; o VD esvazia melhor",
+    "Sístole; a mitral se fecha antes",
+    "Nas duas; a aorta dilata"
    ],
    "correta": 0,
-   "explicacao": "Pressão.",
+   "explicacao": "A pressão do **VD** passa a do VE no fim da **diástole**: septo **reto** ou curvo para a esquerda. O **VE** enche mal e a **pressão** cai. É a **interdependência** ventricular.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/tc_sobrecarga_vd_refluxo_hepatico.jpg",
@@ -232,15 +244,16 @@
    }
   },
   {
-   "enunciado": "TEP de risco intermediário-alto (ESC):",
+   "enunciado": "Observe a angio-TC. Pressão de 128/76, VD/VE de 1,3 e troponina alta. Qual a classe pela ESC e a conduta?",
    "opcoes": [
-    "Estável, com disfunção do VD na imagem E troponina elevada",
-    "Instável",
-    "Sem disfunção do VD e PESI baixo",
-    "Apenas D-dímero elevado"
+    "Intermediário-alto; anticoagular e vigiar",
+    "Baixo; alta com comprimidos",
+    "Alto; trombólise imediata em todos",
+    "Intermediário-baixo; só observar",
+    "Alto; filtro na veia cava"
    ],
    "correta": 0,
-   "explicacao": "Estratificação.",
+   "explicacao": "**Estável, com VD alterado e troponina alta**: **intermediário-alto**. **Trombólise** só se **piorar**. Um só alterado: **intermediário-baixo**. **Choque**: **alto**.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/tc_sobrecarga_vd_refluxo_hepatico.jpg",
@@ -251,15 +264,16 @@
    }
   },
   {
-   "enunciado": "Paciente instável com TEP confirmada:",
+   "enunciado": "Observe a TEP. Pressão de 78/40 por 20 minutos, sem sangramento recente. Qual a conduta?",
    "opcoes": [
-    "Alto risco: considerar trombólise",
-    "Baixo risco",
-    "Alta precoce",
-    "Apenas observação"
+    "Trombólise na veia",
+    "Só anticoagulante oral",
+    "Filtro na veia cava",
+    "Repetir a angio-TC",
+    "Diurético em dose alta"
    ],
    "correta": 0,
-   "explicacao": "Choque.",
+   "explicacao": "**Alto risco**: pressão **abaixo de 90** por **15 minutos**, vasopressor ou parada. **Trombólise**; se proibida ou falha, **cirurgia** ou **cateter**. Cirurgia recente e AVC contraindicam.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/tc_sobrecarga_vd_refluxo_hepatico.jpg",
@@ -270,15 +284,16 @@
    }
   },
   {
-   "enunciado": "Carga de trombo (índices de obstrução) na TC:",
+   "enunciado": "Observe a angio-TC. Paciente A tem muito trombo e VD normal; B tem pouco trombo e VD/VE de 1,4. Quem tem pior prognóstico?",
    "opcoes": [
-    "Correlaciona-se mal com prognóstico e não é obrigatória",
-    "Define trombólise",
-    "Substitui VD/VE",
-    "É obrigatória no laudo"
+    "B, pelo ventrículo",
+    "A, pelo volume de trombo",
+    "Iguais, por terem TEP",
+    "A, por trombo central",
+    "Não se pode saber sem RM"
    ],
    "correta": 0,
-   "explicacao": "ESC.",
+   "explicacao": "A resposta do **VD** pesa mais que a **carga** de trombo, que não precisa de escore no laudo. **Doença prévia** do coração e pulmão faz êmbolo pequeno ser grave.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/tc_sobrecarga_vd_refluxo_hepatico.jpg",
@@ -289,15 +304,16 @@
    }
   },
   {
-   "enunciado": "Angio-TC (imagem): redes intraluminais na artéria do lobo inferior. Diagnóstico:",
+   "enunciado": "Observe as linhas dentro da artéria. O paciente nunca soube de embolia. Que pergunta orienta o próximo passo?",
    "opcoes": [
-    "TEP crônica (resíduos em rede)",
-    "TEP aguda",
-    "Artefato de mistura",
-    "Tumor intravascular"
+    "Se há falta de ar aos esforços",
+    "Se há dor nas mãos",
+    "Se há alergia a pólen",
+    "Se há perda de audição",
+    "Se há dor ao engolir"
    ],
    "correta": 0,
-   "explicacao": "Webs.",
+   "explicacao": "As **redes** são trombo **antigo** recanalizado. **Com sintomas** após 3 meses de anticoagulação: **ecocardiograma** e **cintilografia**. Vaso **pequeno** e **bandas** acompanham.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/tc_tep_cronico_redes.jpg",
@@ -308,15 +324,16 @@
    }
   },
   {
-   "enunciado": "Trombo crônico, ao contrário do agudo:",
+   "enunciado": "Observe o vaso com sequela. Dois trombos: A encosta na parede em ângulo obtuso, com vaso fino; B fica no centro, com vaso largo. Qual é o antigo?",
    "opcoes": [
-    "É excêntrico, forma ângulo obtuso e o vaso fica menor",
-    "É central com vaso dilatado",
-    "Forma ângulo agudo",
-    "Nunca calcifica"
+    "A",
+    "B",
+    "Os dois",
+    "Nenhum",
+    "Só se houver infarto"
    ],
    "correta": 0,
-   "explicacao": "Diferencial.",
+   "explicacao": "**Antigo**: excêntrico, **obtuso**, vaso **retraído**, cálcio, **rede**. **Agudo**: central, ângulo **agudo**, vaso **dilatado**. Os dois podem coexistir (**agudo sobre crônico**).",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/tc_tep_cronico_redes.jpg",
@@ -327,15 +344,16 @@
    }
   },
   {
-   "enunciado": "Achado associado à TEP crônica:",
+   "enunciado": "Observe a sequela. O mesmo paciente tem artérias brônquicas de 4 mm. Por que elas crescem?",
    "opcoes": [
-    "Artérias brônquicas dilatadas e perfusão em mosaico",
-    "Linhas B de Kerley",
-    "Broncograma",
-    "Cavitação"
+    "Suprem o pulmão sem fluxo pulmonar",
+    "Drenam o sangue do VD",
+    "Nascem do tronco pulmonar",
+    "São refluxo da veia cava",
+    "São infectadas pelo trombo"
    ],
    "correta": 0,
-   "explicacao": "Colaterais.",
+   "explicacao": "As **brônquicas** (acima de **2 mm**) mantêm o tecido após o bloqueio. Com **mosaico**, sugerem **crônico**. Causam **hemoptise**. Na hipertensão **idiopática**, crescem menos.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/tc_tep_cronico_redes.jpg",
@@ -346,15 +364,16 @@
    }
   },
   {
-   "enunciado": "HPTEC é diagnosticada após:",
+   "enunciado": "Observe a sequela. TEP há 5 semanas, ainda com falta de ar e pressão pulmonar alta. Por que não dizer ainda que é hipertensão tromboembólica crônica?",
    "opcoes": [
-    "Pelo menos 3 meses de anticoagulação eficaz",
-    "1 semana",
-    "24 horas",
-    "1 ano obrigatoriamente"
+    "Faltam 3 meses de anticoagulação",
+    "Falta a biópsia do pulmão",
+    "Falta a trombólise",
+    "Falta o filtro na veia cava",
+    "Falta 1 ano de sintomas"
    ],
    "correta": 0,
-   "explicacao": "Persistência.",
+   "explicacao": "Exige **3 meses** de anticoagulação **eficaz**, defeitos na **perfusão** e **cateterismo** pré-capilar. O trombo agudo ainda pode **dissolver**. Repetir a avaliação no prazo.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/tc_tep_cronico_redes.jpg",
@@ -365,15 +384,16 @@
    }
   },
   {
-   "enunciado": "Exame de rastreamento de escolha para HPTEC:",
+   "enunciado": "Observe a sequela na artéria. Hipertensão pulmonar nova e angio-TC lida como normal. O que ainda é preciso?",
    "opcoes": [
     "Cintilografia V/Q",
-    "Radiografia",
+    "Nada; está excluída",
+    "Radiografia em decúbito",
     "D-dímero",
-    "RM cardíaca"
+    "TC sem contraste"
    ],
    "correta": 0,
-   "explicacao": "Normal exclui.",
+   "explicacao": "A **angio-TC** perde doença **distal**. A **V/Q normal** praticamente **exclui** a forma crônica (Humbert, 2022). Se alterada: **arteriografia** e centro de referência.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar",
    "img": {
     "src": "img/tc_tep_cronico_redes.jpg",
@@ -384,264 +404,284 @@
    }
   },
   {
-   "enunciado": "HPTEC potencialmente curável por:",
+   "enunciado": "Observe a sequela. Doente com lesões lobares e segmentares, em condição de operar. Qual o tratamento de escolha, e qual o plano se fossem só distais?",
    "opcoes": [
-    "Endarterectomia pulmonar",
+    "Endarterectomia; balão",
+    "Balão; endarterectomia",
+    "Transplante; trombólise",
+    "Trombólise; filtro",
+    "Filtro; transplante"
+   ],
+   "correta": 0,
+   "explicacao": "A **endarterectomia** retira a camada **interna** do vaso e pode curar. Lesões **distais**: **angioplastia por balão** e **riociguate**. **Anticoagular** por toda a vida.",
+   "ref": "Webb & Higgins — Tromboembolia pulmonar",
+   "img": {
+    "src": "img/tc_tep_cronico_redes.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Netzartige_Residuen_nach_alter_Lungenembolie_87W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Angio-TC: resíduos em rede (webs) após tromboembolia antiga na artéria do lobo i"
+   }
+  },
+  {
+   "enunciado": "Observe a radiografia: hilos grandes e periferia pobre em paciente com DPOC. Que dado sugeriria doença além do DPOC?",
+   "opcoes": [
+    "Pressão muito alta",
+    "Diafragmas muito baixos",
+    "Bolhas nos ápices",
+    "Coração estreito",
+    "Tosse com catarro"
+   ],
+   "correta": 0,
+   "explicacao": "No **DPOC**, a pressão sobe em geral **pouco**. Valor **alto** ou queda desproporcional da **difusão** pede **V/Q**. **Poda** é o afilamento rápido dos ramos.",
+   "ref": "Webb & Higgins — Tromboembolia pulmonar",
+   "img": {
+    "src": "img/rx_hp_tromboembolica_cronica_dpoc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:COPD_und_CTEPH_79W_-_CR_pa_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia PA: DPOC e hipertensão pulmonar tromboembólica crônica (HPTEC); cúpu"
+   }
+  },
+  {
+   "enunciado": "Observe a radiografia. O cateterismo mostra média de 23 mmHg, capilar de 9 e débito de 4 L/min. Qual a resistência, e há hipertensão pré-capilar?",
+   "opcoes": [
+    "3,5 UW; sim",
+    "3,5 UW; não",
+    "5,7 UW; sim",
+    "1,5 UW; não",
+    "2,3 UW; não"
+   ],
+   "correta": 0,
+   "explicacao": "(23 - 9) ÷ 4 = **3,5**. Critérios da ESC/ERS 2022: média **acima de 20**, capilar **até 15**, resistência **acima de 2**. Antes, o corte era **25 mmHg**.",
+   "ref": "Webb & Higgins — Tromboembolia pulmonar",
+   "img": {
+    "src": "img/rx_hp_tromboembolica_cronica_dpoc.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:COPD_und_CTEPH_79W_-_CR_pa_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia PA: DPOC e hipertensão pulmonar tromboembólica crônica (HPTEC); cúpu"
+   }
+  },
+  {
+   "enunciado": "Trombo com contraste em toda a volta, em corte transversal e em corte longitudinal. Que nomes recebem?",
+   "opcoes": [
+    "Polo mint; trilho de trem",
+    "Halo; atol",
+    "Hampton; Westermark",
+    "Anel de sinete; dedo de luva",
+    "Mosaico; poda"
+   ],
+   "correta": 0,
+   "explicacao": "No corte transversal, parece **bala** com furo (**alvo**); no longo, **trilho**. Indicam trombo **agudo**, solto na luz. **Linfonodo** e muco ficam **fora** do vaso.",
+   "ref": "Webb & Higgins — Tromboembolia pulmonar"
+  },
+  {
+   "enunciado": "Angio-TC com inspiração muito profunda: tronco pulmonar pouco denso, com cava superior e aorta bem densas. O que houve, e como repetir?",
+   "opcoes": [
+    "Sangue da cava inferior; inspiração leve",
+    "Trombo em sela; trombólise",
+    "Contraste vencido; trocar o frasco",
+    "Fuga no braço; nova veia",
+    "Débito alto; injetar menos"
+   ],
+   "correta": 0,
+   "explicacao": "A inspiração **forte** puxa sangue **sem contraste** da **cava inferior**. Pedir inspiração **suave**, sem Valsalva. Comum em **gestantes**. Falha **mal definida** e com densidade alta é **mistura**.",
+   "ref": "Webb & Higgins — Tromboembolia pulmonar"
+  },
+  {
+   "enunciado": "Angio-TC: tronco pulmonar com 145 UH, movimento nas bases, sem falhas visíveis. Como concluir?",
+   "opcoes": [
+    "Exame limitado; não exclui TEP",
+    "Exame normal; exclui TEP",
+    "TEP crônica confirmada",
+    "TEP central aguda",
+    "Hipertensão pulmonar"
+   ],
+   "correta": 0,
+   "explicacao": "São desejadas cerca de **250 UH** ou mais para ver ramos **segmentares**. Dizer **até onde** foi possível avaliar. Repetir com ajuste ou usar **Doppler, V/Q**. **Baixo kV** realça o iodo.",
+   "ref": "Webb & Higgins — Tromboembolia pulmonar"
+  },
+  {
+   "enunciado": "Homem de 78 anos, probabilidade baixa, D-dímero de 720 µg/L. Pedir angio-TC?",
+   "opcoes": [
+    "Não; o corte é 780",
+    "Sim; o corte é 500",
+    "Sim; o corte é 700",
+    "Não; o corte é 1.000 sempre",
+    "Sim; idosos sempre fazem"
+   ],
+   "correta": 0,
+   "explicacao": "Acima de **50 anos**: **idade × 10**. 78 × 10 = **780**. Aumenta a exclusão segura em **idosos**. Conferir a **unidade**: em DDU, o valor é a metade.",
+   "ref": "Webb & Higgins — Tromboembolia pulmonar"
+  },
+  {
+   "enunciado": "Paciente com hemoptise e D-dímero de 740 ng/mL, sem sinais de trombose; TEP não é a primeira hipótese. Pelo YEARS, o que fazer?",
+   "opcoes": [
+    "Angio-TC",
+    "Alta sem imagem",
+    "Repetir o D-dímero",
     "Trombólise",
-    "Filtro de veia cava",
-    "Lobectomia"
+    "Cintilografia óssea"
    ],
    "correta": 0,
-   "explicacao": "Cirurgia.",
-   "ref": "Webb & Higgins — Tromboembolia pulmonar",
-   "img": {
-    "src": "img/tc_tep_cronico_redes.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Netzartige_Residuen_nach_alter_Lungenembolie_87W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Angio-TC: resíduos em rede (webs) após tromboembolia antiga na artéria do lobo i"
-   }
-  },
-  {
-   "enunciado": "Radiografia (imagem): DPOC com artérias pulmonares centrais proeminentes e redução abrupta de calibre. Sugere:",
-   "opcoes": [
-    "Hipertensão pulmonar (HPTEC)",
-    "Edema",
-    "Sarcoidose",
-    "Linfoma"
-   ],
-   "correta": 0,
-   "explicacao": "Kalibersprung.",
-   "ref": "Webb & Higgins — Tromboembolia pulmonar",
-   "img": {
-    "src": "img/rx_hp_tromboembolica_cronica_dpoc.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:COPD_und_CTEPH_79W_-_CR_pa_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia PA: DPOC e hipertensão pulmonar tromboembólica crônica (HPTEC); cúpu"
-   }
-  },
-  {
-   "enunciado": "Definição atual de hipertensão pulmonar (ESC/ERS 2022):",
-   "opcoes": [
-    "PAP média > 20 mmHg em repouso",
-    "PAP média > 25 mmHg",
-    "PAP sistólica > 40 mmHg",
-    "PAP média > 30 mmHg"
-   ],
-   "correta": 0,
-   "explicacao": "Nova.",
-   "ref": "Webb & Higgins — Tromboembolia pulmonar",
-   "img": {
-    "src": "img/rx_hp_tromboembolica_cronica_dpoc.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:COPD_und_CTEPH_79W_-_CR_pa_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia PA: DPOC e hipertensão pulmonar tromboembólica crônica (HPTEC); cúpu"
-   }
-  },
-  {
-   "enunciado": "Falha de enchimento central com contraste ao redor no corte transversal:",
-   "opcoes": [
-    "Sinal do alvo (TEP aguda)",
-    "TEP crônica",
-    "Artefato",
-    "Rede"
-   ],
-   "correta": 0,
-   "explicacao": "Agudo.",
+   "explicacao": "**Um** item presente: corte de **500**, então **fazer** a angio-TC. **Nenhum** item: corte de **1.000**. O estudo com **3.465** pacientes reduziu as TC em cerca de **14%**.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar"
   },
   {
-   "enunciado": "Artefato de mistura de fluxo na angio-TC decorre de:",
+   "enunciado": "Qual destes pacientes não pontua em nenhum item do YEARS?",
    "opcoes": [
-    "Sangue não opacificado da veia cava inferior (Valsalva)",
-    "Trombo real",
-    "Calcificação",
-    "Ruído baixo"
+    "Homem com câncer e frequência de 110",
+    "Mulher com perna inchada e dor à palpação",
+    "Homem com escarro com sangue",
+    "Mulher cuja principal hipótese é TEP",
+    "Homem com trombose visível na perna"
    ],
    "correta": 0,
-   "explicacao": "Inspiração.",
+   "explicacao": "Itens: **sinais de trombose, hemoptise, TEP mais provável**. **Câncer** e **frequência** são do **Wells**. Simples, com D-dímero pedido a **todos** ao mesmo tempo.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar"
   },
   {
-   "enunciado": "Opacificação mínima desejada das artérias pulmonares:",
+   "enunciado": "Paciente com Wells alto e D-dímero negativo. O que fazer?",
    "opcoes": [
-    "Cerca de 250 UH",
-    "50 UH",
-    "1000 UH",
-    "100 UH"
+    "Angio-TC mesmo assim",
+    "Alta; está excluída",
+    "Repetir o D-dímero",
+    "Trombólise",
+    "Radiografia em 1 semana"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "Na probabilidade **alta**, o D-dímero negativo **não** exclui: não deve ser pedido. É **sensível**, pouco **específico**: sobe em câncer, gestação, infecção e idade.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar"
   },
   {
-   "enunciado": "D-dímero ajustado pela idade (> 50 anos):",
+   "enunciado": "Homem de 34 anos, baixa suspeita clínica, frequência de 84, saturação de 98%, sem outros fatores do PERC. Conduta?",
    "opcoes": [
-    "Idade × 10 µg/L",
-    "Idade × 100",
-    "Fixo em 500",
-    "Idade ÷ 10"
+    "Nenhum exame",
+    "D-dímero",
+    "Angio-TC",
+    "Doppler",
+    "Cintilografia"
    ],
    "correta": 0,
-   "explicacao": "Idosos.",
+   "explicacao": "O **PERC** negativo (**oito** itens) em **baixa** probabilidade dispensa até o **D-dímero**. **50 anos** ou mais, frequência de **100** ou mais, saturação **abaixo de 95%** já positivam.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar"
   },
   {
-   "enunciado": "No algoritmo YEARS, sem nenhum item, o D-dímero exclui TEP até:",
+   "enunciado": "Cintilografia: dois segmentos sem perfusão, com ventilação normal e radiografia limpa. E se ventilação e perfusão faltassem juntas no mesmo local?",
    "opcoes": [
-    "1.000 ng/mL",
-    "500 ng/mL",
-    "250 ng/mL",
-    "2.000 ng/mL"
+    "Primeiro, TEP; segundo, doença do pulmão",
+    "Primeiro, DPOC; segundo, TEP",
+    "Os dois são TEP",
+    "Primeiro, pneumonia; segundo, TEP",
+    "Os dois são normais"
    ],
    "correta": 0,
-   "explicacao": "YEARS.",
+   "explicacao": "O **descasamento** é típico de **TEP**. Defeito **casado**: **DPOC, asma**, pneumonia. Exceções: **vasculite**, compressão do hilo e embolia **antiga** também descasam.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar"
   },
   {
-   "enunciado": "Itens do YEARS:",
+   "enunciado": "Gestante de 30 semanas com perna esquerda inchada e falta de ar. O Doppler mostra trombo na femoral. O que fazer?",
    "opcoes": [
-    "Sinais de TVP, hemoptise e TEP como diagnóstico mais provável",
-    "Idade, sexo e IMC",
-    "Febre, tosse, dispneia",
-    "Troponina, BNP, D-dímero"
+    "Tratar sem TC",
+    "Fazer TC para confirmar",
+    "Esperar o D-dímero",
+    "Fazer RM com gadolínio",
+    "Só observar"
    ],
    "correta": 0,
-   "explicacao": "Três itens.",
+   "explicacao": "Trombose **proximal** com sintomas **já** justifica anticoagular com **heparina**. A perna **esquerda** é a mais atingida. Doppler negativo: radiografia e **V/Q** ou **angio-TC**.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar"
   },
   {
-   "enunciado": "Função principal do D-dímero na suspeita de TEP:",
+   "enunciado": "Gestante com radiografia normal: cintilografia de perfusão ou angio-TC? Que diferença de dose explicar?",
    "opcoes": [
-    "Excluir em probabilidade não alta",
-    "Confirmar",
-    "Estratificar risco",
-    "Indicar trombólise"
+    "A TC dá mais dose à mama",
+    "A TC dá dose fatal ao feto",
+    "A cintilografia dá mais à mama",
+    "As duas são proibidas",
+    "A cintilografia não usa radiação"
    ],
    "correta": 0,
-   "explicacao": "Sensível.",
+   "explicacao": "A dose no **feto** é **baixa** nas duas, muito abaixo de **50 mGy**. A **mama** recebe mais na **TC**. Com radiografia **alterada**, a TC decide melhor. Não atrasar por medo.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar"
   },
   {
-   "enunciado": "Critérios PERC servem para:",
+   "enunciado": "TC de dupla energia: mapa de iodo com falha em faixa, junto à cava cheia de contraste. Mais tarde, outra falha em cunha até a pleura. Qual sugere TEP?",
    "opcoes": [
-    "Dispensar exames em baixa probabilidade",
-    "Indicar trombólise",
-    "Calcular VD/VE",
-    "Classificar HPTEC"
+    "A segunda",
+    "A primeira",
+    "As duas",
+    "Nenhuma",
+    "Só com enfisema"
    ],
    "correta": 0,
-   "explicacao": "Regra de exclusão.",
+   "explicacao": "TEP: falha **em cunha**, segmentar, com **êmbolo** no vaso. **Faixas** junto à cava são **artefato**. **Enfisema** e consolidação também reduzem o iodo: ver a janela de **pulmão**.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar"
   },
   {
-   "enunciado": "Cintilografia V/Q com TEP mostra:",
+   "enunciado": "Homem de 23 anos, dois dias após fratura do fêmur: confusão, pontos vermelhos no peito e vidro fosco difuso. A angio-TC não mostra trombo. O que é?",
    "opcoes": [
-    "Defeito de perfusão segmentar com ventilação preservada",
-    "Defeito de ventilação e perfusão pareados",
-    "Perfusão normal",
-    "Hiperperfusão"
+    "Embolia gordurosa",
+    "TEP comum",
+    "Contusão do pulmão",
+    "Pneumonia por aspiração",
+    "Embolia de ar"
    ],
    "correta": 0,
-   "explicacao": "Mismatch.",
+   "explicacao": "Surge em **12 a 72 horas**: **pulmão, cérebro, petéquias**. Artérias em geral **limpas**. A **contusão** aparece em **horas** no local do trauma. **RM** do crânio: pontos difusos. Suporte.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar"
   },
   {
-   "enunciado": "Gestante com suspeita de TEP e sintomas de TVP: primeiro exame:",
+   "enunciado": "Radiografia após tratamento de fratura da vértebra: linhas finas muito densas nos ramos do pulmão. Que veia levou o material?",
    "opcoes": [
-    "Doppler venoso dos membros inferiores",
-    "Angio-TC imediata",
-    "RM",
-    "Arteriografia"
+    "Veias da vértebra até a ázigos",
+    "Veia pulmonar superior",
+    "Artéria espinhal",
+    "Veia porta",
+    "Ducto torácico"
    ],
    "correta": 0,
-   "explicacao": "Sem radiação.",
+   "explicacao": "O **cimento** (**vertebroplastia**) vaza para o **plexo** da coluna, **ázigos** e cava. Em geral **sem** sintomas. Densidade de **metal**; ver em janela larga, pois o contraste o esconde.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar"
   },
   {
-   "enunciado": "Desvantagem da angio-TC na gestante em relação à cintilografia:",
+   "enunciado": "Homem com câncer gástrico: falta de ar rápida, hipertensão pulmonar e árvore em brotamento sem infecção. Que mecanismo?",
    "opcoes": [
-    "Maior dose na mama materna",
-    "Maior dose fetal sempre",
-    "Não diagnostica",
-    "Exige sedação"
+    "Tumor e trombo em arteríolas",
+    "Muco nos bronquíolos",
+    "Bactéria nos alvéolos",
+    "Linfa nos septos",
+    "Gordura nos capilares"
    ],
    "correta": 0,
-   "explicacao": "Mama.",
+   "explicacao": "A **microangiopatia trombótica tumoral** espessa as **arteríolas** centrolobulares. A **árvore em brotamento** é **vascular**. Vasos em **contas**. Quase sempre **adenocarcinoma**, com evolução ruim.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar"
   },
   {
-   "enunciado": "TC de dupla energia na TEP:",
+   "enunciado": "Trombo estendido entre as duas artérias principais. Pressão de 124/80, VD normal, troponina normal. Deve receber trombólise?",
    "opcoes": [
-    "Mapas de iodo mostram defeitos de perfusão em cunha",
-    "Substitui o contraste",
-    "Mede troponina",
-    "Detecta TVP"
+    "Não; o risco é dado pela clínica",
+    "Sim; pelo local do trombo",
+    "Sim; para evitar infarto",
+    "Não; o filtro é obrigatório",
+    "Sim; em até 1 hora"
    ],
    "correta": 0,
-   "explicacao": "Perfusão.",
+   "explicacao": "O trombo **em sela** impressiona, mas **não** define **alto risco**. Decidem **pressão, VD e troponina**. **Anticoagular** e vigiar. **Sarcoma** pode simular: preenche e **distende** a luz.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar"
   },
   {
-   "enunciado": "Embolia gordurosa:",
+   "enunciado": "Duas artérias sem contraste: A mede 14 mm, contra 9 do lado oposto; B mede 4 mm, contra 9. Qual a idade de cada oclusão?",
    "opcoes": [
-    "Após fratura de osso longo, com vidro fosco e sintomas neurológicos",
-    "Após cateter venoso com gás no VD",
-    "Após vertebroplastia",
-    "Em neoplasia renal"
+    "A aguda; B crônica",
+    "A crônica; B aguda",
+    "As duas agudas",
+    "As duas crônicas",
+    "Não é possível dizer"
    ],
    "correta": 0,
-   "explicacao": "Tríade.",
-   "ref": "Webb & Higgins — Tromboembolia pulmonar"
-  },
-  {
-   "enunciado": "Embolia de cimento ocorre após:",
-   "opcoes": [
-    "Vertebroplastia/cifoplastia",
-    "Fratura de fêmur",
-    "Parto",
-    "Cateterismo"
-   ],
-   "correta": 0,
-   "explicacao": "Hiperdensa.",
-   "ref": "Webb & Higgins — Tromboembolia pulmonar"
-  },
-  {
-   "enunciado": "Embolia tumoral com artérias em árvore em brotamento:",
-   "opcoes": [
-    "Microangiopatia tumoral (ex.: rim, fígado)",
-    "Infecção",
-    "Asma",
-    "TEP aguda"
-   ],
-   "correta": 0,
-   "explicacao": "Tumoral.",
-   "ref": "Webb & Higgins — Tromboembolia pulmonar"
-  },
-  {
-   "enunciado": "Trombo em sela localiza-se:",
-   "opcoes": [
-    "Na bifurcação do tronco pulmonar",
-    "Na veia cava",
-    "No átrio esquerdo",
-    "Na aorta"
-   ],
-   "correta": 0,
-   "explicacao": "Central.",
-   "ref": "Webb & Higgins — Tromboembolia pulmonar"
-  },
-  {
-   "enunciado": "Oclusão aguda completa de artéria pulmonar:",
-   "opcoes": [
-    "Artéria aumentada de calibre",
-    "Artéria reduzida",
-    "Calcificação",
-    "Rede"
-   ],
-   "correta": 0,
-   "explicacao": "Agudo.",
+   "explicacao": "O trombo **novo** **distende**; o **velho** **retrai**. Junto de **B**, procurar **brônquicas** grandes e **mosaico**. Agenesia da artéria também dá vaso ausente e pulmão pequeno.",
    "ref": "Webb & Higgins — Tromboembolia pulmonar"
   }
  ],

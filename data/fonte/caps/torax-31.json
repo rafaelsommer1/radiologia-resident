@@ -4,15 +4,16 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Radiografia das cardiopatias adquiridas.\n- Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA guideline for the management of heart failure. Circulation. 2022;145(18):e895-e1032. doi:10.1161/CIR.0000000000001063\n- Praz F, Borger MA, Lanz J, et al. 2025 ESC/EACTS guidelines for the management of valvular heart disease. Eur Heart J. 2025;46(44):4635-4736. doi:10.1093/eurheartj/ehaf194\n- Schulz-Menger J, Collini V, Gröschel J, et al. 2025 ESC guidelines for the management of myocarditis and pericarditis. Eur Heart J. 2025;46(40):3952-4041. doi:10.1093/eurheartj/ehaf192\n- Arbelo E, Protonotarios A, Gimeno JR, et al. 2023 ESC guidelines for the management of cardiomyopathies. Eur Heart J. 2023;44(37):3503-3626. doi:10.1093/eurheartj/ehad194\n",
  "questoes": [
   {
-   "enunciado": "A radiografia PA mostra ventrículo esquerdo proeminente com ponta arredondada e aorta saliente, compatível com configuração:",
+   "enunciado": "Observe a silhueta com ponta arredondada e aorta saliente. Que par de doenças a produz mais?",
    "opcoes": [
-    "Aórtica",
-    "Mitral",
-    "Em moringa",
-    "Em bota com hipertensão pulmonar"
+    "Hipertensão e doença da valva aórtica",
+    "Estenose mitral e fibrilação atrial",
+    "CIA e hipertensão pulmonar grave",
+    "Pericardite constritiva e derrame",
+    "Embolia crônica e DPOC avançado"
    ],
    "correta": 0,
-   "explicacao": "Estenose/insuficiência aórtica, hipertensão.",
+   "explicacao": "Configuração **aórtica**: **VE** cresce para **baixo e esquerda**, com aorta **alongada**. Na **mitral**, a cintura **some** por átrio e tronco pulmonar salientes.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas",
    "img": {
     "src": "img/rx_configuracao_aortica_estenose.jpg",
@@ -23,123 +24,133 @@
    }
   },
   {
-   "enunciado": "Índice cardiotorácico sugestivo de aumento da silhueta na PA:",
+   "enunciado": "PA em pé: coração de 15,5 cm e tórax de 29 cm. Em outro exame, expiração, 15,5 e 26. O que concluir?",
    "opcoes": [
-    "Acima de 0,5",
-    "Acima de 0,3",
-    "Acima de 0,7 apenas",
-    "Qualquer valor na AP"
+    "Primeiro aumentado; segundo não vale",
+    "Os dois normais",
+    "Primeiro normal; segundo aumentado",
+    "Os dois aumentados",
+    "Nenhum pode ser medido"
    ],
    "correta": 0,
-   "explicacao": "Não se aplica à AP no leito.",
+   "explicacao": "15,5 ÷ 29 = **0,53**, **acima de 0,5**. Na **expiração**, o tórax encolhe e o índice sobe. **AP**, inspiração ruim e **pectus** também enganam.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Na radiografia AP no leito, o coração parece:",
+   "enunciado": "Radiografia no leito mostra coração de 17 cm. No PA do dia anterior, tinha 14,5. O que explica sem doença?",
    "opcoes": [
-    "Maior, por magnificação",
-    "Menor",
-    "Do mesmo tamanho",
-    "Deslocado para a direita sempre"
+    "Coração longe do detector",
+    "Coração perto do detector",
+    "Tubo mais longe",
+    "Paciente em pé",
+    "Inspiração mais funda"
    ],
    "correta": 0,
-   "explicacao": "Coração longe do detector.",
+   "explicacao": "No **AP**, o coração fica **longe** do detector e o tubo fica **perto**: **amplia** cerca de 10% a 20%. **Deitado**, o diafragma sobe. Comparar só exames de **mesma** técnica.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Condição que simula cardiomegalia na PA:",
+   "enunciado": "Mulher magra com sopro leve: coração desviado à esquerda, borda direita apagada, costelas anteriores muito inclinadas. Que incidência resolve?",
    "opcoes": [
-    "Pectus excavatum",
-    "Hiperinsuflação pulmonar",
-    "Pneumotórax",
-    "Atelectasia do lobo superior"
+    "Perfil",
+    "Oblíqua",
+    "Ápico-lordótica",
+    "Decúbito",
+    "Expiração"
    ],
    "correta": 0,
-   "explicacao": "Também inspiração insuficiente, gordura epicárdica.",
+   "explicacao": "O **pectus excavatum** empurra o coração e imita **cardiomegalia** e doença do **lobo médio**. O **perfil** mostra o **esterno** fundo. Índice de **Haller** acima de **3,25** é grave.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Sinal radiográfico de aumento do átrio esquerdo:",
+   "enunciado": "PA: segunda curva dentro da borda direita do coração. Que medida, dali ao brônquio esquerdo, confirma aumento do átrio esquerdo?",
    "opcoes": [
-    "Dupla densidade sobre o átrio direito",
-    "Preenchimento do espaço retroesternal",
-    "Ponta deslocada para baixo",
-    "Dilatação da veia cava superior"
+    "Acima de 7 cm",
+    "Acima de 2 cm",
+    "Abaixo de 5 cm",
+    "Acima de 12 cm",
+    "Abaixo de 3 cm"
    ],
    "correta": 0,
-   "explicacao": "Também carina aberta e aurícula saliente.",
+   "explicacao": "A **dupla densidade** é o átrio **esquerdo** visto através do direito. Outros sinais: **carina** aberta, **aurícula** saliente, brônquio esquerdo para **trás** no perfil.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Abertura do ângulo da carina com elevação do brônquio principal esquerdo sugere aumento do:",
+   "enunciado": "Carina com ângulo de 105 graus e brônquio esquerdo horizontal. Além do átrio esquerdo, que massa causa isso?",
    "opcoes": [
-    "Átrio esquerdo",
-    "Ventrículo direito",
-    "Átrio direito",
-    "Ventrículo esquerdo"
+    "Linfonodo subcarinal",
+    "Timoma",
+    "Bócio",
+    "Neurinoma",
+    "Cisto do pericárdio"
    ],
    "correta": 0,
-   "explicacao": "AE fica logo abaixo da carina.",
+   "explicacao": "O **átrio esquerdo** fica logo **abaixo** da carina. **Linfonodos** e **cisto broncogênico** subcarinais também abrem. O ângulo normal varia muito (até cerca de **90 a 100**).",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "No perfil, o preenchimento do espaço retroesternal sugere aumento do:",
+   "enunciado": "Perfil: a opacidade do coração toca o esterno até a metade. Que câmara cresceu, e que massa também ocupa o local?",
    "opcoes": [
-    "Ventrículo direito",
-    "Átrio esquerdo",
-    "Ventrículo esquerdo",
-    "Átrio direito"
+    "VD; timoma",
+    "VE; neurinoma",
+    "AE; linfonodo",
+    "AD; hérnia",
+    "VE; bócio"
    ],
    "correta": 0,
-   "explicacao": "VD é a câmara mais anterior.",
+   "explicacao": "O **VD** é a câmara mais **anterior**: toca normalmente só o **terço inferior** do esterno. Massas do mediastino **anterior** preenchem **sem** hipertensão. Ver os hilos.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Ponta cardíaca deslocada para a esquerda e para baixo na PA sugere aumento do:",
+   "enunciado": "Ponta do coração: em A, desce e vai à esquerda; em B, sobe e arredonda. Que ventrículo cresceu em cada um?",
    "opcoes": [
-    "Ventrículo esquerdo",
-    "Átrio esquerdo",
-    "Ventrículo direito",
-    "Pericárdio"
+    "A, VE; B, VD",
+    "A, VD; B, VE",
+    "Os dois VE",
+    "Os dois VD",
+    "A, AE; B, AD"
    ],
    "correta": 0,
-   "explicacao": "Sobrecarga do VE.",
+   "explicacao": "**VE**: ponta para **baixo**, até abaixo do diafragma. **VD**: ponta **alta**, como na **bota** do Fallot. No perfil: **VE** cresce para **trás**, além da cava.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "No contorno esquerdo da PA, o segmento entre o tronco pulmonar e o ventrículo esquerdo corresponde à:",
+   "enunciado": "PA: saliência logo abaixo do tronco pulmonar, no contorno esquerdo. Que estrutura é e que doença sugere?",
    "opcoes": [
-    "Aurícula esquerda",
-    "Veia cava superior",
-    "Átrio direito",
-    "Aorta ascendente"
+    "Aurícula esquerda; mitral",
+    "VD; embolia aguda",
+    "Aorta; aneurisma",
+    "Aurícula direita; Ebstein",
+    "Timo; miastenia"
    ],
    "correta": 0,
-   "explicacao": "Normalmente côncava ou plana.",
+   "explicacao": "Esse trecho é **reto** ou côncavo. A **aurícula esquerda** saliente é muito ligada à **febre reumática**. **Ausência parcial do pericárdio** pode herniar a aurícula.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Primeiro sinal radiográfico da hipertensão venosa pulmonar:",
+   "enunciado": "Radiografia em pé: vasos dos ápices mais largos que os das bases. Qual a pressão capilar provável, e que radiografia invalida o sinal?",
    "opcoes": [
-    "Redistribuição do fluxo para os ápices",
-    "Edema alveolar",
-    "Derrame pleural maciço",
-    "Linhas A de Kerley"
+    "13 a 18 mmHg; a deitada",
+    "5 a 8 mmHg; a em pé",
+    "Acima de 30 mmHg; o perfil",
+    "20 a 25 mmHg; o PA",
+    "2 a 5 mmHg; a em expiração"
    ],
    "correta": 0,
-   "explicacao": "Cefalização na radiografia em pé.",
+   "explicacao": "**Cefalização**: cerca de **13 a 18**. **Edema intersticial**: **18 a 25**. **Alveolar**: **acima de 25**. **Deitado**, o fluxo se iguala. **Enfisema** nas bases também desvia.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "A radiografia mostra linhas horizontais curtas periféricas nas bases que chegam à pleura. Elas correspondem a:",
+   "enunciado": "Observe as linhas curtas junto à pleura. Que líquido e que estrutura elas mostram?",
    "opcoes": [
-    "Septos interlobulares espessados (linhas B de Kerley)",
-    "Bronquiectasias",
-    "Atelectasias laminares",
-    "Vasos normais"
+    "Edema nos septos interlobulares",
+    "Pus nos bronquíolos terminais",
+    "Sangue dentro dos alvéolos",
+    "Gordura nas artérias",
+    "Muco nos brônquios"
    ],
    "correta": 0,
-   "explicacao": "Edema intersticial.",
+   "explicacao": "As linhas **B** têm **1 a 2 cm**, perpendiculares à pleura, nas **bases**. Se **crônicas** ou de um só lado: **linfangite**. **Fibrose** dá linhas irregulares.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas",
    "img": {
     "src": "img/rx_kerley_b_congestao_cardiaca.jpg",
@@ -150,159 +161,172 @@
    }
   },
   {
-   "enunciado": "Linhas A de Kerley são:",
+   "enunciado": "Linhas finas de 5 cm que saem do hilo em direção ao ápice, sem ramificar. O que são, e o que as difere de vasos?",
    "opcoes": [
-    "Mais longas, oblíquas, em direção aos hilos",
-    "Curtas, basais, chegando à pleura",
-    "Reticulares finas",
-    "Calcificações lineares"
+    "Kerley A; não afinam nem dividem",
+    "Kerley B; tocam a pleura",
+    "Vasos; dividem",
+    "Brônquios; têm ar",
+    "Atelectasia; é larga"
    ],
    "correta": 0,
-   "explicacao": "Septos mais centrais.",
+   "explicacao": "As linhas **A** são septos **profundos**, com **2 a 6 cm**, para os hilos. Indicam edema **agudo**. **Vasos** afinam e ramificam. **Linhas B**: curtas, na periferia.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Edema alveolar cardiogênico típico na radiografia:",
+   "enunciado": "Opacidades dos dois lados junto aos hilos, em asa de borboleta, com coração grande. Que tempo de melhora confirma edema?",
    "opcoes": [
-    "Opacidades peri-hilares bilaterais em asa de borboleta",
-    "Nódulo solitário periférico",
-    "Consolidação lobar única com cavitação",
-    "Hiperinsuflação unilateral"
+    "Horas a 2 dias",
+    "3 semanas",
+    "2 meses",
+    "6 meses",
+    "Não melhora"
    ],
    "correta": 0,
-   "explicacao": "Frequentemente com derrames.",
+   "explicacao": "O edema **alveolar** muda **rápido** com diurético. **Hemorragia**, pneumocistose e **proteinose** também poupam a periferia, mas ficam. **Derrames** e septos apoiam.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Edema predominante no lobo superior direito pode ocorrer na:",
+   "enunciado": "Infarto há 3 dias, sopro novo e opacidade no lobo superior direito, com coração normal, sem febre. O que ocorreu?",
    "opcoes": [
-    "Insuficiência mitral aguda",
-    "Estenose aórtica compensada",
-    "Pericardite constritiva",
-    "Comunicação interatrial"
+    "Ruptura do músculo papilar",
+    "Pneumonia por aspiração",
+    "Embolia com infarto",
+    "Tuberculose",
+    "Ruptura da parede livre"
    ],
    "correta": 0,
-   "explicacao": "Jato dirigido à veia pulmonar superior direita.",
+   "explicacao": "Na insuficiência mitral **aguda**, o jato vai à veia **superior direita**. Átrio ainda **pequeno**. Ocorre em cerca de **9%**. **Ecocardiograma** e cirurgia urgentes.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Sinal de sobrecarga de volume na radiografia:",
+   "enunciado": "UTI, coração normal: vasos iguais no ápice e na base, pedículo de 78 mm, ázigos larga. Edema por qual causa?",
    "opcoes": [
-    "Alargamento do pedículo vascular e dilatação da ázigo",
-    "Estreitamento do mediastino",
-    "Hipertransparência basal",
-    "Elevação da carina"
+    "Excesso de volume",
+    "Aumento da permeabilidade",
+    "Falência aguda do VE",
+    "Embolia gordurosa",
+    "Reexpansão"
    ],
    "correta": 0,
-   "explicacao": "Também derrames pleurais.",
+   "explicacao": "**Volume** ou **rim**: **pedículo acima de 70 mm**, fluxo **equilibrado**. **Coração**: inversão do fluxo e coração grande. **SDRA**: pedículo normal, periférico, sem septos.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Derrames pleurais da insuficiência cardíaca costumam ser:",
+   "enunciado": "Insuficiência cardíaca com derrame só à esquerda e febre. Por que puncionar?",
    "opcoes": [
-    "Bilaterais, maiores à direita",
-    "Unilaterais à esquerda",
-    "Sempre loculados",
-    "Hemorrágicos"
+    "O usual é bilateral ou direito",
+    "O derrame esquerdo é sempre pus",
+    "O derrame do coração nunca se drena",
+    "A febre exclui o coração",
+    "O lado esquerdo não absorve"
    ],
    "correta": 0,
-   "explicacao": "Padrão clássico.",
+   "explicacao": "O derrame cardíaco é **bilateral**, **maior à direita**. **Só à esquerda**, **febre** ou dor pedem outra causa: **pericárdio**, embolia, pneumonia, câncer.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Estenose mitral típica na radiografia:",
+   "enunciado": "Radiografia: átrio esquerdo muito grande, ponta normal, linhas B e nódulos com cálcio. Que lesão valvar explica todos?",
    "opcoes": [
-    "Átrio esquerdo aumentado com ventrículo esquerdo normal",
-    "Ventrículo esquerdo muito aumentado",
-    "Silhueta normal com aorta dilatada",
-    "Ventrículo direito normal e pulmões hipertransparentes"
-   ],
-   "correta": 0,
-   "explicacao": "Sobrecarga atrial.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
-  },
-  {
-   "enunciado": "Insuficiência mitral crônica difere da estenose mitral na radiografia por:",
-   "opcoes": [
-    "Ventrículo esquerdo também aumentado",
-    "Átrio esquerdo normal",
-    "Ausência de congestão sempre",
-    "Calcificação pericárdica"
-   ],
-   "correta": 0,
-   "explicacao": "Sobrecarga de volume do VE.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
-  },
-  {
-   "enunciado": "Pequenos nódulos ossificados difusos nos pulmões são associados a:",
-   "opcoes": [
-    "Estenose mitral crônica",
+    "Estenose mitral",
+    "Insuficiência mitral",
     "Estenose aórtica",
-    "Insuficiência tricúspide",
-    "Comunicação interventricular"
+    "Insuficiência aórtica",
+    "Estenose pulmonar"
    ],
    "correta": 0,
-   "explicacao": "Hipertensão venosa crônica.",
+   "explicacao": "O **VE** é **poupado**: recebe menos sangue. Pressão crônica dá **linhas B**, **hemossiderose** e **ossificação**. Se a **ponta** cresce, há **insuficiência** junto.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Na estenose aórtica compensada, a silhueta cardíaca costuma ser:",
+   "enunciado": "Dois pacientes com átrio esquerdo grande: A tem VE normal; B tem VE grande. Quais as lesões da mitral?",
    "opcoes": [
-    "Normal, com aorta ascendente dilatada",
-    "Muito aumentada",
-    "Em moringa",
-    "Com átrio esquerdo gigante"
+    "A estenose; B insuficiência",
+    "A insuficiência; B estenose",
+    "As duas estenoses",
+    "As duas insuficiências",
+    "A prolapso; B cálcio no anel"
    ],
    "correta": 0,
-   "explicacao": "Hipertrofia concêntrica não aumenta a silhueta.",
+   "explicacao": "Na **insuficiência**, o VE recebe o volume que **voltou**: dilata. Átrio **gigante** é mais da insuficiência crônica. Na forma **aguda**, os dois são normais, com **edema**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Calcificação valvar aórtica nítida na radiografia de um adulto sugere:",
+   "enunciado": "Pontos ossificados de 2 a 5 mm nas bases, em mulher com doença mitral antiga. Que outro diagnóstico tem pontos menores, mais densos, iguais nos dois lados?",
    "opcoes": [
-    "Estenose aórtica significativa",
-    "Achado normal da idade",
-    "Insuficiência aórtica pura",
-    "Endocardite aguda"
+    "Microlitíase alveolar",
+    "Sarcoidose",
+    "Silicose",
+    "Metástase de tireoide",
+    "Varicela curada"
    ],
    "correta": 0,
-   "explicacao": "Achado clássico.",
+   "explicacao": "A **ossificação** nodular vem da pressão venosa **crônica**. **Microlitíase**: areia de **1 mm** e pleura negra. **Varicela** curada: pontos de 1 a 3 mm, sem doença mitral.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Insuficiência aórtica crônica na radiografia:",
+   "enunciado": "Estenose aórtica grave com coração de tamanho normal. Por quê, e o que indicaria aumento?",
    "opcoes": [
-    "Ventrículo esquerdo aumentado e aorta dilatada",
-    "Átrio esquerdo isolado aumentado",
-    "Silhueta pequena",
-    "Calcificação pericárdica"
+    "Parede espessa; falência",
+    "Câmara dilatada; cura",
+    "Valva fina; infecção",
+    "Aorta estreita; coarctação",
+    "Pericárdio rígido; derrame"
    ],
    "correta": 0,
-   "explicacao": "Sobrecarga de volume.",
+   "explicacao": "A **hipertrofia concêntrica** engrossa para **dentro**. Quando o VE **falha**, dilata. A **ascendente** dilata após a estenose. O **perfil** mostra o cálcio da valva.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "No perfil, a valva aórtica projeta-se em relação à linha carina-ápice:",
+   "enunciado": "Perfil de homem de 48 anos com cálcio na valva aórtica visível. Por que a idade sugere valva bicúspide?",
    "opcoes": [
-    "Acima e à frente",
-    "Abaixo e atrás",
-    "Sobre a coluna",
-    "Abaixo e à frente"
+    "A tricúspide calcifica mais tarde",
+    "A tricúspide nunca calcifica",
+    "O cálcio é da mitral",
+    "A bicúspide não estreita",
+    "O cálcio é da coronária"
    ],
    "correta": 0,
-   "explicacao": "Mitral abaixo e atrás.",
+   "explicacao": "Cálcio **visível** na radiografia indica quase sempre estenose **importante**. **Antes dos 65**: **bicúspide** ou reumática. Depois: degenerativa. Confirmar com **ecocardiograma**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "As calcificações da figura (PA e perfil) localizam-se na topografia da valva:",
+   "enunciado": "Coração muito alongado para baixo e à esquerda, aorta larga em toda a ascendente, pulmões sem congestão, pulso amplo. Qual a lesão?",
    "opcoes": [
-    "Mitral",
-    "Pulmonar",
-    "Tricúspide",
-    "Aórtica"
+    "Insuficiência aórtica crônica",
+    "Estenose mitral",
+    "Estenose aórtica compensada",
+    "Derrame pericárdico",
+    "CIA"
    ],
    "correta": 0,
-   "explicacao": "Abaixo e atrás da linha carina-ápice no perfil.",
+   "explicacao": "A sobrecarga de **volume** dilata o **VE**. Na **aguda** (dissecção, endocardite), o coração é **normal**, com **edema** grave. A **raiz** larga pode ser causa.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
+  },
+  {
+   "enunciado": "Perfil com duas próteses: A está acima e à frente da linha entre carina e ponta; B, abaixo e atrás. Quais são?",
+   "opcoes": [
+    "A aórtica; B mitral",
+    "A mitral; B aórtica",
+    "A tricúspide; B pulmonar",
+    "As duas mitrais",
+    "A mitral; B tricúspide"
+   ],
+   "correta": 0,
+   "explicacao": "A linha **carina-ápice** separa: **aórtica** **acima e à frente**; **mitral** **abaixo e atrás**. A direção do **fluxo** da prótese também ajuda. No PA, é mais difícil.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
+  },
+  {
+   "enunciado": "Observe as calcificações nas duas incidências. Que câmara fica acima e atrás delas?",
+   "opcoes": [
+    "Átrio esquerdo",
+    "Ventrículo direito",
+    "Átrio direito",
+    "Tronco pulmonar",
+    "Aorta ascendente"
+   ],
+   "correta": 0,
+   "explicacao": "O cálcio está na **mitral**: **abaixo e atrás** da linha. No **folheto**: **reumática**. No **anel**, em **C**: idade e **rim**. Ver se o **átrio esquerdo** é grande.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas",
    "img": {
     "src": "img/rx_calcificacao_valva_mitral.jpg",
@@ -313,27 +337,29 @@
    }
   },
   {
-   "enunciado": "Calcificação em 'C' ou 'J' na topografia mitral em idosa sugere:",
+   "enunciado": "Idosa em diálise com cálcio em forma de C no coração. O que é, e qual o risco se for preciso trocar a valva?",
    "opcoes": [
-    "Calcificação do anel mitral",
-    "Calcificação pericárdica",
-    "Mixoma calcificado",
-    "Aneurisma ventricular"
+    "Anel mitral; ruptura do sulco",
+    "Folheto aórtico; infecção",
+    "Pericárdio; tamponamento",
+    "Coronária; infarto",
+    "Trombo; embolia"
    ],
    "correta": 0,
-   "explicacao": "Degenerativa, frequente.",
+   "explicacao": "O cálcio do **anel mitral** é **degenerativo**, em **C, J ou U**. Marca aterosclerose e pode causar **estenose** leve. Dificulta **sutura** e prótese por cateter.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "A silhueta em forma de moringa da figura, confirmada na TC, deve-se a:",
+   "enunciado": "Observe a silhueta larga e a TC. Por que ela perde as curvas normais?",
    "opcoes": [
-    "Derrame pericárdico",
-    "Cardiomiopatia dilatada",
-    "Aneurisma ventricular",
-    "Pericardite constritiva calcificada"
+    "O líquido cobre as bordas",
+    "O VE dilatou",
+    "O átrio esquerdo cresceu",
+    "O pulmão colapsou",
+    "O timo aumentou"
    ],
    "correta": 0,
-   "explicacao": "Garrafa d'água.",
+   "explicacao": "O derrame em **moringa** **apaga** os contornos e os hilos. Aparece com cerca de **200 a 250 mL**. Na TC, medir a **densidade**: água, **sangue** acima de 35 UH, gordura.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas",
    "img": {
     "src": "img/rx_tc_derrame_pericardico_moringa.jpg",
@@ -344,39 +370,42 @@
    }
   },
   {
-   "enunciado": "Sinal do 'sanduíche' (Oreo) no perfil indica:",
+   "enunciado": "Perfil: faixa densa de 8 mm entre duas linhas escuras, atrás do esterno. O que é cada camada?",
    "opcoes": [
-    "Derrame pericárdico entre as camadas de gordura",
-    "Pneumopericárdio",
-    "Calcificação coronariana",
-    "Hérnia de Morgagni"
+    "Líquido entre duas gorduras",
+    "Gordura entre dois líquidos",
+    "Ar entre dois ossos",
+    "Músculo entre dois pulmões",
+    "Cálcio entre duas pleuras"
    ],
    "correta": 0,
-   "explicacao": "Faixa de líquido entre gordura epicárdica e pericárdica.",
+   "explicacao": "O sinal do **sanduíche**: gordura **epicárdica**, **líquido**, gordura **pericárdica**. **Acima de 2 a 4 mm** é derrame. **Específico**, mas presente em poucos casos.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Silhueta muito aumentada de instalação rápida com pulmões sem congestão sugere:",
+   "enunciado": "Coração passou de 0,48 para 0,66 em 6 dias, com pulmões limpos. Pressão de 90/70 e veias do pescoço cheias. O que fazer?",
    "opcoes": [
-    "Derrame pericárdico",
-    "Insuficiência cardíaca esquerda",
-    "Estenose mitral",
-    "Hipertensão venosa"
+    "Ecocardiograma já",
+    "Diurético em dose alta",
+    "TC em 1 semana",
+    "Antibiótico",
+    "Nova radiografia amanhã"
    ],
    "correta": 0,
-   "explicacao": "Desproporção entre silhueta e congestão.",
+   "explicacao": "Aumento **rápido** sem congestão: **derrame pericárdico**. Hipotensão com veias cheias: **tamponamento**; diurético **piora**. A velocidade do acúmulo pesa mais que o volume.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "A figura mostra calcificações pericárdicas maciças. O diagnóstico mais provável é:",
+   "enunciado": "Observe a casca de cálcio. Qual a causa clássica, e que doença sem cálcio imita a clínica?",
    "opcoes": [
-    "Pericardite constritiva",
-    "Derrame pericárdico agudo",
-    "Cisto pericárdico",
-    "Mixoma"
+    "Tuberculose; restritiva",
+    "Infarto; estenose aórtica",
+    "Uremia; embolia",
+    "Vírus; tetralogia",
+    "Trauma; asma"
    ],
    "correta": 0,
-   "explicacao": "Diagnóstico confirmado hemodinamicamente.",
+   "explicacao": "**Constrição**: enchimento limitado, **cava** larga, ascite. Causas atuais: **cirurgia, radiação**, vírus. A **RM** mostra **septo** que balança na inspiração, ausente na **restritiva**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas",
    "img": {
     "src": "img/rx_pericardite_constritiva_calcificada.jpg",
@@ -387,51 +416,55 @@
    }
   },
   {
-   "enunciado": "Sobre a calcificação pericárdica, é CORRETO:",
+   "enunciado": "Radiografia com cálcio no pericárdio em homem sem sintomas. O que dizer?",
    "opcoes": [
-    "Não é sinônimo de constrição; o diagnóstico é hemodinâmico",
-    "Sempre indica constrição",
-    "Nunca é vista no perfil",
-    "Predomina sobre o átrio esquerdo"
+    "Pode não haver constrição",
+    "Há constrição; operar",
+    "O cálcio é do VE",
+    "O cálcio exclui constrição",
+    "É infecção ativa"
    ],
    "correta": 0,
-   "explicacao": "Predomina no VD, sulcos AV e face diafragmática.",
+   "explicacao": "O diagnóstico é **funcional**: eco, RM ou **cateterismo**. Cálcio no pericárdio poupa a **ponta** esquerda e prefere **sulcos** e face do **diafragma**. Cálcio na **ponta**: aneurisma.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Opacidade arredondada lisa no ângulo cardiofrênico direito sugere:",
+   "enunciado": "Opacidade lisa de 5 cm no ângulo cardiofrênico direito. Três hipóteses e a densidade que separa cada uma na TC?",
    "opcoes": [
-    "Cisto pericárdico",
-    "Aneurisma do VE",
-    "Calcificação do anel mitral",
-    "Derrame pericárdico"
+    "Cisto 5 UH; coxim -100; linfonodo 45",
+    "Cisto -100; coxim 5; linfonodo 45",
+    "Cisto 45; coxim 5; linfonodo -100",
+    "Cisto 5; coxim 45; linfonodo -100",
+    "Todos 5"
    ],
    "correta": 0,
-   "explicacao": "Também diferencial com coxim gorduroso e hérnia de Morgagni.",
+   "explicacao": "O **cisto pericárdico** é de **água**, sem realce. **Coxim** e hérnia de **Morgagni** têm **gordura** (a hérnia, com vasos). **Linfonodo** cardiofrênico: linfoma ou **metástase**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Ausência congênita do pericárdio na radiografia:",
+   "enunciado": "Coração todo desviado para a esquerda, traqueia no centro, língua de pulmão entre a aorta e a pulmonar. Que risco há na forma parcial?",
    "opcoes": [
-    "Desvio do coração para a esquerda com pulmão entre aorta e artéria pulmonar",
-    "Coração em moringa",
-    "Calcificação pericárdica",
-    "Dextrocardia"
+    "Prender a aurícula",
+    "Romper a aorta alta",
+    "Embolia de ar",
+    "Infecção crônica",
+    "Tamponamento"
    ],
    "correta": 0,
-   "explicacao": "Interposição pulmonar.",
+   "explicacao": "A **ausência** do pericárdio é mais comum à **esquerda**. **Completa**: benigna. **Parcial**: **herniação** da aurícula ou do VE, com isquemia. **RM ou TC** mostram a falha.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "A figura mostra abaulamento do contorno do VE com calcificação parietal após infarto. Diagnóstico:",
+   "enunciado": "Observe o cálcio curvo na borda do VE. Que duas complicações o laudo deve buscar?",
    "opcoes": [
-    "Aneurisma do ventrículo esquerdo",
-    "Derrame pericárdico",
-    "Pericardite constritiva",
-    "Cisto pericárdico"
+    "Trombo e insuficiência cardíaca",
+    "Pneumotórax e derrame",
+    "Embolia e bronquiectasia",
+    "Tamponamento e pneumonia",
+    "Estenose mitral e coarctação"
    ],
    "correta": 0,
-   "explicacao": "Geralmente anterior e apical.",
+   "explicacao": "O **aneurisma** verdadeiro tem **boca larga** e parede de **cicatriz**, **anterior e apical**. Causa **trombo**, **arritmia** e falência. Ruptura tardia é **rara**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas",
    "img": {
     "src": "img/rx_tc_aneurisma_ve_calcificado.jpg",
@@ -442,87 +475,94 @@
    }
   },
   {
-   "enunciado": "Diferença entre aneurisma e pseudoaneurisma do VE:",
+   "enunciado": "Pós-infarto: A tem saco apical com boca de 5 cm; B tem saco inferior com boca de 1 cm. Qual opera logo, e por quê?",
    "opcoes": [
-    "Pseudoaneurisma é ruptura contida com colo estreito, mais inferoposterior",
-    "Aneurisma tem colo estreito",
-    "Pseudoaneurisma é sempre apical",
-    "Não há diferença prognóstica"
+    "B; é ruptura contida",
+    "A; é ruptura contida",
+    "A; tem trombo",
+    "B; é infecção",
+    "Nenhum; os dois são estáveis"
    ],
    "correta": 0,
-   "explicacao": "Pseudoaneurisma tem alto risco de ruptura.",
+   "explicacao": "No **pseudoaneurisma**, só **pericárdio** e coágulo seguram: colo **estreito**, **inferoposterior**. Razão boca/saco **abaixo de 0,5**. O **aneurisma** tem todas as camadas, com cicatriz.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Aneurisma verdadeiro do VE pós-infarto localiza-se mais frequentemente na parede:",
+   "enunciado": "Aneurisma do VE na ponta e parede anterior. Que artéria fechou?",
    "opcoes": [
-    "Anterior e apical",
-    "Inferior basal",
-    "Lateral basal",
-    "Septal basal"
+    "Descendente anterior",
+    "Coronária direita",
+    "Circunflexa",
+    "Marginal obtusa",
+    "Descendente posterior"
    ],
    "correta": 0,
-   "explicacao": "Território da descendente anterior.",
+   "explicacao": "A **descendente anterior** irriga parede **anterior, ponta** e parte do **septo**: maior chance de aneurisma. Lesão **inferior** (coronária direita) é mais ligada a **pseudoaneurisma**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Tronco pulmonar saliente, artérias centrais dilatadas e poda periférica sugerem:",
+   "enunciado": "Tronco pulmonar saliente. Que achado separa hipertensão arterial pulmonar de estenose mitral?",
    "opcoes": [
-    "Hipertensão arterial pulmonar",
-    "Hipertensão venosa pulmonar",
-    "Derrame pericárdico",
-    "Estenose aórtica"
+    "Átrio esquerdo normal",
+    "Tronco muito grande",
+    "VD aumentado",
+    "Hilos largos",
+    "Falta de ar"
    ],
    "correta": 0,
-   "explicacao": "Sem cefalização nem Kerley.",
+   "explicacao": "**Hipertensão arterial**: **poda** periférica, **sem** átrio grande, cefalização ou Kerley. Na **mitral**, há sinais **venosos**. **CIA**: vasos largos até a **periferia**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Para identificar qual valva foi trocada na radiografia, usa-se principalmente:",
+   "enunciado": "PA e perfil com prótese no centro do coração. O fluxo aponta para baixo e para a esquerda. Qual a valva?",
    "opcoes": [
-    "A posição da prótese na PA e no perfil",
-    "A densidade da prótese",
-    "O tamanho da silhueta",
-    "A presença de esternotomia"
+    "Mitral",
+    "Aórtica",
+    "Pulmonar",
+    "Tricúspide",
+    "Nenhuma"
    ],
    "correta": 0,
-   "explicacao": "Mesmas regras das calcificações.",
+   "explicacao": "A **mitral** joga sangue do átrio para a **ponta**: baixo e **esquerda**. A **aórtica** joga para **cima**. **Tricúspide**: mais à **direita**. **Pulmonar**: a mais alta e à esquerda.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Armação de stent na topografia da valva aórtica sem esternotomia sugere:",
+   "enunciado": "Armação de metal na posição aórtica, sem fios no esterno. O paciente tem agora bloqueio cardíaco. Que relação há?",
    "opcoes": [
-    "TAVI",
-    "Anuloplastia mitral",
-    "Oclusor de apêndice atrial",
-    "Marca-passo sem cabo"
+    "A prótese comprime o feixe elétrico",
+    "A prótese infectou",
+    "A prótese migrou para a mitral",
+    "O fio do marca-passo quebrou",
+    "É arritmia sem relação"
    ],
    "correta": 0,
-   "explicacao": "Implante transcateter.",
+   "explicacao": "A **TAVI** apoia-se no anel, perto do **feixe de His**: parte recebe **marca-passo**. Outras: vazamento **ao lado**, oclusão de **coronária** e **trombose** de folheto.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "Exame mais indicado para confirmar derrame pericárdico suspeito na radiografia:",
+   "enunciado": "Suspeita de derrame pericárdico na radiografia. O eco é ruim, pois o derrame está preso atrás. O que pedir?",
    "opcoes": [
-    "Ecocardiograma",
-    "Radiografia em decúbito lateral",
+    "TC ou RM",
+    "Radiografia em perfil",
     "Cintilografia",
-    "Fluoroscopia"
+    "Cateterismo das coronárias",
+    "D-dímero"
    ],
    "correta": 0,
-   "explicacao": "Primeira escolha.",
+   "explicacao": "O **eco** é o primeiro e avalia **tamponamento**. **TC e RM** mostram derrame **loculado**, posterior, espessura e **sangue**. A TC também guia a punção quando difícil.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   },
   {
-   "enunciado": "A diretriz AHA/ACC/HFSA 2022 de insuficiência cardíaca substituiu:",
+   "enunciado": "A diretriz americana de 2022 para insuficiência cardíaca mudou o tratamento. Que classe de remédio entrou com destaque?",
    "opcoes": [
-    "As diretrizes de 2013 e a atualização de 2017",
-    "A diretriz de 2020",
-    "Apenas a diretriz europeia de 2016",
-    "Nenhuma, é a primeira"
+    "Inibidores de SGLT2",
+    "Digitálicos",
+    "Nitratos",
+    "Bloqueadores de cálcio",
+    "Antiarrítmicos"
    ],
    "correta": 0,
-   "explicacao": "Heidenreich 2022.",
+   "explicacao": "A **AHA/ACC/HFSA 2022** substitui a de **2013** e a atualização de **2017** (Heidenreich, 2022). Inclui também **amiloidose** e **choque**: áreas em que a **RM** e a cintilografia ajudam.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias adquiridas"
   }
  ],
