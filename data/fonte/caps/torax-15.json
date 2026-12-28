@@ -4,39 +4,42 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Doenças do tecido conjuntivo.\n- Johnson SR, Bernstein EJ, Bolster MB, et al. 2023 American College of Rheumatology (ACR)/American College of Chest Physicians (CHEST) guideline for the screening and monitoring of interstitial lung disease in people with systemic autoimmune rheumatic diseases. Arthritis Rheumatol. 2024;76(8):1201-1213. doi:10.1002/art.42860\n- Yoo H, Hino T, Hwang J, et al. Connective tissue disease-related interstitial lung disease (CTD-ILD) and interstitial lung abnormality (ILA): evolving concept of CT findings, pathology and management. Eur J Radiol Open. 2022;9:100419. doi:10.1016/j.ejro.2022.100419\n- Yanagawa M, Han J, Wada N, et al. Advances in concept and imaging of interstitial lung disease. Radiology. 2025;315(2):e241252. doi:10.1148/radiol.241252\n- Chen X, Jiang W, Jin Q, et al. Clinical, radiological and pathological features of anti-MDA5 antibody-associated interstitial lung disease. RMD Open. 2023;9(2):e003150. doi:10.1136/rmdopen-2023-003150\n- Fischer A, Antoniou KM, Brown KK, et al. An official European Respiratory Society/American Thoracic Society research statement: interstitial pneumonia with autoimmune features. Eur Respir J. 2015;46(4):976-987. doi:10.1183/13993003.00150-2015\n",
  "questoes": [
   {
-   "enunciado": "Padrão de DPI mais comum no conjunto das doenças do tecido conjuntivo:",
+   "enunciado": "Mulher de 48 anos com doença do colágeno e falta de ar. Sem saber qual é, que padrão de TC é o mais provável no grupo todo?",
    "opcoes": [
     "PINE",
     "PIU",
-    "Pneumonia intersticial descamativa",
-    "Bronquiolite respiratória"
+    "Descamativa",
+    "Linfoide",
+    "Dano alveolar"
    ],
    "correta": 0,
-   "explicacao": "Yoo 2022.",
+   "explicacao": "A **PINE** é a mais comum no conjunto, sobretudo em **esclerose sistêmica, miopatia e doença mista** (Yoo, 2022). A exceção é a **artrite reumatoide**, em que predomina a **PIU**.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Exceção: DTC em que a PIU é o padrão mais comum:",
+   "enunciado": "Homem fumante com deformidade nas mãos e favo nas bases. Por que seu padrão pesa no prognóstico?",
    "opcoes": [
-    "Artrite reumatoide",
-    "Esclerose sistêmica",
-    "Polimiosite",
-    "Doença mista"
+    "A PIU evolui pior",
+    "A PINE evolui pior",
+    "A organização não responde",
+    "O favo regride",
+    "O padrão não importa"
    ],
    "correta": 0,
-   "explicacao": "Pior prognóstico.",
+   "explicacao": "Na **artrite reumatoide**, a **PIU** é a mais comum, com sobrevida perto da **fibrose idiopática**. **Nintedanibe** pode ser usado se progride. **Homem** e fumo aumentam o risco.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Achado de TCAR que favorece PINE sobre PIU:",
+   "enunciado": "Duas TC com fibrose basal: em A, a doença toca a pleura; em B, há faixa livre de 5 mm. Qual o padrão de cada uma?",
    "opcoes": [
-    "Preservação subpleural",
-    "Faveolamento subpleural extenso",
-    "Predomínio apical",
-    "Cistos de parede fina"
+    "A, PIU; B, PINE",
+    "A, PINE; B, PIU",
+    "As duas, PIU",
+    "As duas, PINE",
+    "A, linfoide; B, PIU"
    ],
    "correta": 0,
-   "explicacao": "Faixa poupada junto à pleura.",
+   "explicacao": "A **preservação subpleural** é o achado mais útil para **PINE**, presente em parte dos casos. **Favo** favorece **PIU**. A PINE é mais **simétrica** e segue os **brônquios**.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
@@ -60,51 +63,55 @@
    }
   },
   {
-   "enunciado": "Sinais de TC que sugerem DTC numa PIU:",
+   "enunciado": "TC com PIU: a fibrose sobe pela frente dos lobos superiores e o favo é muito extenso. O que esses sinais sugerem?",
    "opcoes": [
-    "Borda reta e lobo superior anterior",
-    "Mosaico com aprisionamento aéreo",
-    "Árvore em brotamento",
-    "Halo"
+    "Doença do colágeno",
+    "Fibrose idiopática",
+    "Asbestose",
+    "Silicose",
+    "Radiação"
    ],
    "correta": 0,
-   "explicacao": "Faveolamento exuberante.",
+   "explicacao": "Os três sinais: **borda reta, favo exuberante** e **lobo superior anterior**. Têm especificidade **alta** e sensibilidade baixa. Pedir **autoanticorpos** mesmo sem sintomas nas juntas.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Pista de DTC que deve impedir rotular uma pneumonia intersticial como idiopática:",
+   "enunciado": "TC de suposta fibrose idiopática mostra também derrame, ar preso e pericárdio espesso. O que isso indica?",
    "opcoes": [
-    "Acometimento de múltiplos compartimentos (interstício, vias aéreas, pleura, vasos)",
-    "Predomínio basal",
-    "Idade > 60 anos",
-    "Tabagismo"
+    "Doença sistêmica",
+    "Erro técnico",
+    "Exacerbação",
+    "Evolução normal",
+    "Câncer"
    ],
    "correta": 0,
-   "explicacao": "Yoo 2022.",
+   "explicacao": "Acometer **interstício, via aérea, pleura, vasos e pericárdio** ao mesmo tempo é pista de **doença do colágeno** (Yoo, 2022). **Esôfago** largo e **juntas** também devem ser vistos.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "DTC com maior prevalência de DPI:",
+   "enunciado": "Que doença do colágeno mais mata pelo pulmão, e por quais duas vias?",
    "opcoes": [
-    "Esclerose sistêmica",
-    "Lúpus",
-    "Espondilite anquilosante",
-    "Sjögren"
+    "Esclerose; fibrose e hipertensão",
+    "Lúpus; asma e bronquite crônica",
+    "Sjögren; câncer e embolia",
+    "Artrite; edema e infarto",
+    "Miosite; fratura e refluxo"
    ],
    "correta": 0,
-   "explicacao": "DPI e HP são as principais causas de morte.",
+   "explicacao": "A **esclerose sistêmica** tem a maior prevalência de doença intersticial. **Antitopoisomerase I**: fibrose. **Anticentrômero**: **hipertensão pulmonar**. A crise renal é menos comum hoje.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Imagem: esofagograma com rigidez do esôfago inferior e passagem passiva do contraste. Doença:",
+   "enunciado": "Observe o esofagograma com esôfago rígido e passagem passiva. Por que o terço de cima ainda contrai?",
    "opcoes": [
-    "Esclerose sistêmica",
-    "Acalásia clássica",
-    "Esofagite eosinofílica",
-    "Divertículo de Zenker"
+    "Tem músculo estriado",
+    "Tem mais nervos",
+    "Tem mais sangue",
+    "É mais curto",
+    "Não tem mucosa"
    ],
    "correta": 0,
-   "explicacao": "Esôfago em tubo de vidro.",
+   "explicacao": "A **esclerose sistêmica** atinge o músculo **liso** dos **dois terços inferiores**. O esfíncter fica **aberto**: **refluxo** e estenose. Na **miosite**, sofre o **estriado** do terço de cima.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo",
    "img": {
     "src": "img/ed_esclerodermia_esofago.jpg",
@@ -115,135 +122,146 @@
    }
   },
   {
-   "enunciado": "Na esclerose sistêmica, o esôfago dilatado na TC de tórax tem importância porque:",
+   "enunciado": "Esclerose sistêmica com piora da fibrose. A TC mostra esôfago cheio até o arco da aorta. Que medida pode proteger o pulmão?",
    "opcoes": [
-    "Aumenta o risco de aspiração, que pode agravar a fibrose",
-    "Indica perfuração",
-    "Exclui DPI",
-    "Indica linfoma"
+    "Controlar o refluxo",
+    "Retirar o esôfago",
+    "Dar antibiótico contínuo",
+    "Drenar a pleura",
+    "Suspender alimentos sólidos para sempre"
    ],
    "correta": 0,
-   "explicacao": "Musculatura lisa acometida.",
+   "explicacao": "O conteúdo parado é **aspirado** à noite e pode agravar. **Inibidor de bomba**, cabeceira alta e procinético. Também aumenta o risco em **anestesia**.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Padrão de DPI dominante na esclerose sistêmica:",
+   "enunciado": "Esclerose sistêmica: vidro fosco e reticulado atrás, nas bases, com faixa livre junto à pleura. Qual a primeira escolha de tratamento, se progride?",
    "opcoes": [
-    "PINE fibrótica, basal e posterior",
-    "PIU apical",
-    "Pneumonia em organização migratória",
-    "PIL cística"
+    "Micofenolato",
+    "Colchicina",
+    "Metotrexato",
+    "Hidroxicloroquina",
+    "Antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Preservação subpleural.",
+   "explicacao": "A **PINE fibrótica** é a regra. **Micofenolato**, **tocilizumabe** e **nintedanibe** retardam a perda. **Corticoide** em dose alta pode causar **crise renal**. Extensão acima de **20%** pesa.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Achado sugestivo de hipertensão pulmonar na TC:",
+   "enunciado": "Mulher com esclerose limitada, TC sem fibrose, difusão de CO de 45% e artéria pulmonar maior que a aorta. O que confirmar com cateterismo?",
    "opcoes": [
-    "Relação artéria pulmonar/aorta > 1",
-    "Aorta maior que a pulmonar",
-    "Veias pulmonares finas",
-    "Derrame pleural mínimo"
+    "Hipertensão pulmonar",
+    "Shunt intracardíaco",
+    "Estenose mitral",
+    "Tamponamento",
+    "Coronariopatia"
    ],
    "correta": 0,
-   "explicacao": "Esclerose sistêmica.",
+   "explicacao": "**Difusão** baixa sem fibrose aponta doença **vascular**. A **forma limitada** com **anticentrômero** é a de maior risco. Faz-se rastreio **anual** com eco, difusão e NT-proBNP.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Diferença entre esclerodermia e acalásia no esofagograma:",
+   "enunciado": "Dois esôfagos dilatados: em A, o contraste passa livre pela cárdia, com a pessoa em pé; em B, há bico fino e nível alto. Quais as doenças?",
    "opcoes": [
-    "Na esclerodermia a passagem pela cárdia é geralmente livre; na acalásia há estreitamento em bico",
-    "Na acalásia o esôfago é rígido sem dilatação",
-    "São idênticas",
-    "A esclerodermia acomete só o terço superior"
+    "A, esclerose; B, acalasia",
+    "A, acalasia; B, esclerose",
+    "As duas, acalasia",
+    "A, câncer; B, esclerose",
+    "As duas, esclerose"
    ],
    "correta": 0,
-   "explicacao": "Hellerhoff.",
+   "explicacao": "Na **esclerose**, o esfíncter é **frouxo**. Na **acalasia**, **não relaxa**. Com **estenose** por refluxo, a esclerose pode parecer acalasia: **manometria** decide.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Prevalência de ILA na TC de pacientes com artrite reumatoide (Yoo 2022):",
+   "enunciado": "Artrite reumatoide sem queixa respiratória: a TC mostra reticulado leve. Quão comum é isso (Yoo, 2022)?",
    "opcoes": [
-    "20 a 60%",
-    "Menos de 1%",
-    "Cerca de 90%",
-    "Exatamente 5%"
+    "20 a 60% têm",
+    "Menos de 1% têm",
+    "Quase todos têm",
+    "5% têm",
+    "90% têm"
    ],
    "correta": 0,
-   "explicacao": "DPI clínica ~10%.",
+   "explicacao": "Achados **leves** são muito comuns; a doença **clínica** fica perto de **10%**. Seguir com **função** e TC conforme o risco. **Homem, fumo** e anti-CCP alto elevam a chance.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Fatores de risco para DPI na artrite reumatoide:",
+   "enunciado": "Entre pessoas com artrite reumatoide, qual tem mais risco de fibrose?",
    "opcoes": [
-    "Sexo masculino, tabagismo, idade e anti-CCP alto",
-    "Sexo feminino jovem sem anticorpos",
-    "Uso de AINE",
-    "Obesidade isolada"
+    "Homem de 65 anos, fumante, anti-CCP alto",
+    "Mulher de 30 anos, sem fumo",
+    "Homem de 30 anos, anticorpo negativo",
+    "Mulher de 40 anos, em remissão",
+    "Mulher de 25 anos, com nódulo na mão"
    ],
    "correta": 0,
-   "explicacao": "Também fator reumatoide.",
+   "explicacao": "**Sexo masculino, idade, fumo, anti-CCP e fator reumatoide** altos, e doença **ativa** nas juntas. A variante do gene **MUC5B** também. A artrite em si é mais comum em **mulheres**.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Nódulos subpleurais que cavitam e causam pneumotórax em paciente com artrite reumatoide:",
+   "enunciado": "Artrite reumatoide de longa data: nódulos junto à pleura, um com cavidade, e pneumotórax. PET com captação leve. O que excluir por biópsia?",
    "opcoes": [
-    "Nódulos reumatoides",
-    "Metástases de tireoide",
-    "Granulomas calcificados",
-    "MAV"
+    "Câncer e infecção",
+    "Hamartoma",
+    "Linfonodo do pulmão",
+    "Asma",
+    "Edema"
    ],
    "correta": 0,
-   "explicacao": "Podem cavitar.",
+   "explicacao": "O **nódulo reumatoide** é **necrobiótico**, periférico, e pode **cavitar**, crescer e sumir. Liga-se a nódulos na **pele**. **Fumo** e imunossupressão obrigam a excluir **tumor e fungo**.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Síndrome de Caplan:",
+   "enunciado": "Mineiro com artrite reumatoide: vários nódulos de 1 a 3 cm surgem em semanas, na periferia. Como se chama?",
    "opcoes": [
-    "Nódulos pulmonares múltiplos em artrite reumatoide com exposição a carvão/sílica",
-    "Fibrose apical na espondilite",
-    "Pulmão encolhido no lúpus",
-    "DPI anti-MDA5"
+    "Síndrome de Caplan",
+    "Fibrose maciça",
+    "Síndrome de Felty",
+    "Síndrome de Löffler",
+    "Doença de Still"
    ],
    "correta": 0,
-   "explicacao": "Pneumoconiose reumatoide.",
+   "explicacao": "**Caplan**: **artrite reumatoide** com **pneumoconiose**. Surge **rápido** e pode vir **antes** da artrite. A **fibrose maciça** é lenta, central e dos lobos superiores. **Felty**: baço grande e neutrófilos baixos.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Derrame pleural da artrite reumatoide caracteriza-se por:",
+   "enunciado": "Homem com nódulos na pele do cotovelo tem derrame. O líquido tem glicose de 12 mg/dL, pH baixo e cultura negativa. Qual a causa?",
    "opcoes": [
-    "Exsudato com glicose muito baixa",
-    "Transudato com glicose normal",
+    "Artrite reumatoide",
+    "Lúpus",
+    "Insuficiência cardíaca",
+    "Cirrose",
+    "Embolia"
+   ],
+   "correta": 0,
+   "explicacao": "A **glicose muito baixa** é típica da **artrite reumatoide**; **empiema** precisa ser excluído. No **lúpus**, a glicose é **normal**. Pode virar pleura **espessa** crônica.",
+   "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
+  },
+  {
+   "enunciado": "Artrite reumatoide, falta de ar e radiografia normal. A TC em expiração mostra mosaico intenso. Qual a espirometria?",
+   "opcoes": [
+    "Obstrução sem resposta",
+    "Restrição",
+    "Normal",
+    "Obstrução que normaliza",
+    "Só difusão baixa"
+   ],
+   "correta": 0,
+   "explicacao": "A **bronquiolite constritiva** é **fibrose** do bronquíolo, muitas vezes **irreversível**. **Bronquiectasia** e bronquiolite **folicular** também ocorrem na artrite.",
+   "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
+  },
+  {
+   "enunciado": "Observe o derrame. Mulher de 25 anos com lúpus e dor ao respirar. Antes de culpar o lúpus, o que excluir se ela usa corticoide?",
+   "opcoes": [
+    "Infecção e embolia",
+    "Mesotelioma",
+    "Hérnia",
     "Quilotórax",
-    "Hemotórax"
+    "Asbesto"
    ],
    "correta": 0,
-   "explicacao": "Homens com nódulos subcutâneos.",
-   "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
-  },
-  {
-   "enunciado": "Doença de via aérea da artrite reumatoide que causa mosaico e aprisionamento aéreo:",
-   "opcoes": [
-    "Bronquiolite constritiva",
-    "Bronquiolite respiratória",
-    "Traqueobroncomalácia",
-    "Asma"
-   ],
-   "correta": 0,
-   "explicacao": "Expiração.",
-   "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
-  },
-  {
-   "enunciado": "Manifestação torácica mais comum do lúpus:",
-   "opcoes": [
-    "Pleurite/derrame pleural",
-    "PIU",
-    "Linfoma MALT",
-    "Cistos"
-   ],
-   "correta": 0,
-   "explicacao": "Bilateral pequeno.",
+   "explicacao": "A **pleurite** é a manifestação torácica **mais comum** do lúpus: derrame **pequeno e bilateral**. **Anticorpo antifosfolípide** aumenta **embolia**. **Pericardite** pode acompanhar.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo",
    "img": {
     "src": "img/torax_derrame.jpg",
@@ -254,51 +272,55 @@
    }
   },
   {
-   "enunciado": "Síndrome do pulmão encolhido no lúpus:",
+   "enunciado": "Lúpus: falta de ar ao deitar, diafragmas altos, pulmões limpos na TC e volumes baixos. Que exame mostra a causa?",
    "opcoes": [
-    "Volumes pequenos e diafragmas elevados sem doença parenquimatosa",
-    "Fibrose apical",
-    "Cistos difusos",
-    "Hiperinsuflação"
+    "US do diafragma",
+    "Broncoscopia",
+    "Lavado",
+    "PET",
+    "Angio-TC"
    ],
    "correta": 0,
-   "explicacao": "Disfunção diafragmática.",
+   "explicacao": "O **pulmão encolhido** vem de **fraqueza do diafragma** ou dor pleural. Movimento **reduzido** ou paradoxal. Responde a **corticoide** e costuma estabilizar.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Lúpus com vidro fosco difuso, queda de hemoglobina e hipoxemia. Hipótese grave:",
+   "enunciado": "Mulher com lúpus: hemoglobina cai de 11 para 7 em 2 dias, sem sangramento visível, com vidro fosco difuso. Como confirmar?",
    "opcoes": [
-    "Hemorragia alveolar difusa",
-    "Pneumonia eosinofílica crônica",
-    "Enfisema",
-    "Sarcoidose"
+    "Lavado broncoalveolar",
+    "Colonoscopia",
+    "Biópsia do rim só",
+    "Escarro",
+    "Cintilografia óssea"
    ],
    "correta": 0,
-   "explicacao": "Nem sempre há hemoptise.",
+   "explicacao": "Até **um terço** com **hemorragia alveolar** não tem **hemoptise**. O lavado **progressivamente hemático** define. Tratar com **corticoide** em pulso e imunossupressor. Excluir **infecção**.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Em comparação a outras DTC, a DPI crônica no lúpus é:",
+   "enunciado": "Paciente rotulado como lúpus tem fibrose com favo extenso. O que vale rever?",
    "opcoes": [
-    "Menos comum",
-    "Mais comum",
-    "Sempre PIU",
-    "Sempre cística"
+    "O diagnóstico de lúpus",
+    "A técnica da TC",
+    "O antibiótico",
+    "A idade",
+    "O sexo"
    ],
    "correta": 0,
-   "explicacao": "Pleura e pericárdio predominam.",
+   "explicacao": "A doença intersticial **crônica** é **pouco comum** no lúpus: predominam **pleura, pericárdio** e quadros agudos. Pensar em **sobreposição** com esclerose, miosite ou Sjögren.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Imagem: TC de pneumonia em organização. DTC em que esse padrão é típico:",
+   "enunciado": "Observe a TC com pneumonia em organização. A mulher tem CPK alta e pálpebras roxas. O que a combinação de organização com PINE indica?",
    "opcoes": [
-    "Miopatias inflamatórias (dermatomiosite/polimiosite)",
-    "Espondilite anquilosante",
-    "Lúpus discoide",
-    "Esclerose sistêmica limitada"
+    "Miosite com doença ativa",
+    "Esclerose estável",
+    "Lúpus leve",
+    "Artrite curada",
+    "Sjögren com linfoma"
    ],
    "correta": 0,
-   "explicacao": "Muitas vezes PINE + PO.",
+   "explicacao": "**Dermatomiosite**: **heliótropo**, Gottron e fraqueza. **PINE com organização** nas bases é típica das **miopatias** e responde a **imunossupressão**. A parte organizada pode virar **fibrose**.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo",
    "img": {
     "src": "img/tc_pneumonia_organizante_boop.jpg",
@@ -309,63 +331,68 @@
    }
   },
   {
-   "enunciado": "Síndrome antissintetase (anti-Jo-1) inclui:",
+   "enunciado": "Homem com dedos rachados, febre, artrite e fibrose nas bases, sem fraqueza. O FAN é negativo. O que ainda pedir?",
    "opcoes": [
-    "DPI, miosite, artrite, Raynaud e mãos de mecânico",
-    "Derrame pleural e pericardite apenas",
-    "Fibrose apical",
-    "Linfoma MALT"
+    "Painel de miosite",
+    "Apenas repetir o FAN",
+    "ANCA",
+    "Anti-DNA",
+    "Biópsia de pele só"
    ],
    "correta": 0,
-   "explicacao": "DPI pode preceder.",
+   "explicacao": "Na **síndrome antissintetase**, o FAN pode ser **negativo** (padrão no citoplasma). **Anti-Jo-1, PL-7, PL-12**. O pulmão pode ser a **única** manifestação no início.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Dermatomiosite anti-MDA5 caracteriza-se por:",
+   "enunciado": "Mulher com úlceras nos dedos e pápulas nas palmas, CPK normal, falta de ar que piora em 3 semanas. Que anticorpo e qual o risco?",
    "opcoes": [
-    "DPI rapidamente progressiva com pouca miosite",
-    "Miosite grave sem pulmão",
-    "Derrame pleural isolado",
-    "Bronquiectasias"
+    "Anti-MDA5; morte rápida",
+    "Anti-Jo-1; arritmia",
+    "Anticentrômero; crise renal",
+    "Anti-Ro; linfoma",
+    "Anti-RNP; meningite"
    ],
    "correta": 0,
-   "explicacao": "Alta mortalidade.",
+   "explicacao": "A forma **amiopática** com **anti-MDA5** causa doença **rapidamente progressiva**: em 329 pacientes, **53,8%** (Chen, 2023). **Ferritina** alta é mau sinal. Imunossupressão **tripla** precoce.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Padrões de TC mais comuns na DPI anti-MDA5 (Chen 2023):",
+   "enunciado": "Em 329 pacientes com anti-MDA5 (Chen, 2023), qual padrão isolado foi o mais comum e qual combinação marcou a forma rápida?",
    "opcoes": [
-    "PO, PINE e PINE + PO",
-    "PIU e faveolamento",
-    "Cistos e nódulos",
-    "Árvore em brotamento"
+    "Organização; PINE com organização",
+    "PINE; PIU com enfisema",
+    "PIU; PINE com organização",
+    "Linfoide; dano alveolar",
+    "Descamativa; PIU"
    ],
    "correta": 0,
-   "explicacao": "PO 43,2%.",
+   "explicacao": "**Organização**: **43,2%**; **PINE**: **26,4%**; **as duas**: **18,5%**, mais ligadas à forma **rapidamente progressiva**. **93,6%** tinham doença intersticial.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Complicação aérea espontânea descrita na dermatomiosite anti-MDA5:",
+   "enunciado": "Anti-MDA5 em tratamento: ar em volta da traqueia e sob a pele do pescoço, sem trauma nem ventilação. O que isso representa?",
    "opcoes": [
-    "Pneumomediastino",
-    "Pneumoperitônio",
-    "Enfisema subcutâneo isolado sem causa",
-    "Pneumatocele"
+    "Pneumomediastino; mau sinal",
+    "Perfuração do esôfago sempre",
+    "Infecção por gás",
+    "Achado sem valor",
+    "Erro da imagem"
    ],
    "correta": 0,
-   "explicacao": "Relatado em casos de DPI rapidamente progressiva.",
+   "explicacao": "O **pneumomediastino** espontâneo surge do pulmão **doente** que rompe (efeito **Macklin**). Marca doença **grave**. Excluir **esôfago** se houver vômito ou febre.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "A dermatomiosite do adulto associa-se a:",
+   "enunciado": "Homem de 62 anos com dermatomiosite nova. A TC do tórax não mostra câncer. O que fazer?",
    "opcoes": [
-    "Neoplasias, justificando rastreamento",
-    "Sarcoidose",
-    "Tuberculose",
-    "Fibrose cística"
+    "Rastrear outros órgãos",
+    "Encerrar a busca",
+    "Só tratar a pele",
+    "Fazer PET uma vez por mês",
+    "Retirar o baço"
    ],
    "correta": 0,
-   "explicacao": "Paraneoplásica.",
+   "explicacao": "O risco de **câncer** é maior nos **3 anos** em torno do diagnóstico: **ovário, pulmão, digestivo**. **Anti-TIF1-gama** aumenta. O **anti-Jo-1** tem risco menor.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
@@ -389,123 +416,133 @@
    }
   },
   {
-   "enunciado": "No Sjögren, cistos associados a nódulos ou consolidação devem levantar suspeita de:",
+   "enunciado": "Sjögren com cistos: novos nódulos, alguns calcificados junto à parede dos cistos. O que a biópsia pode mostrar com vermelho Congo?",
    "opcoes": [
-    "Amiloidose ou linfoma MALT",
-    "Enfisema",
-    "Silicose",
-    "Edema"
+    "Amiloide",
+    "Muco",
+    "Ferro",
+    "Gordura",
+    "Fungo"
    ],
    "correta": 0,
-   "explicacao": "Complicações.",
+   "explicacao": "**Amiloide** e **linfoma MALT** podem **coexistir** com a pneumonia **linfoide**. O amiloide **calcifica** e cresce devagar. **Aumento** da parótida e proteína monoclonal elevam a suspeita de linfoma.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Doença mista do tecido conjuntivo associa-se ao autoanticorpo:",
+   "enunciado": "Mulher com Raynaud, mãos inchadas, fraqueza leve e artrite. O anticorpo anti-RNP é muito alto. Que complicação do pulmão mais mata?",
    "opcoes": [
-    "Anti-U1-RNP",
-    "Anti-Scl-70",
-    "Anti-Jo-1",
-    "Anti-dsDNA isolado"
+    "Hipertensão pulmonar",
+    "Asma de difícil controle",
+    "Derrame",
+    "Bronquite",
+    "Enfisema"
    ],
    "correta": 0,
-   "explicacao": "Sobreposição.",
+   "explicacao": "A **doença mista** soma traços de **lúpus, esclerose e miosite**, com **anti-U1-RNP**. **PINE** é o padrão. A **hipertensão pulmonar** é a principal causa de morte: eco periódico.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Achado pulmonar típico da espondilite anquilosante:",
+   "enunciado": "Homem de 55 anos com coluna rígida: fibrose e bolhas nos ápices, com massa móvel em uma delas. Quais as duas doenças?",
    "opcoes": [
-    "Fibrose fibrobolhosa apical",
-    "Faveolamento basal",
-    "Derrame quiloso",
-    "Nódulos cavitados basais"
+    "Espondilite; aspergiloma",
+    "Tuberculose; câncer",
+    "Silicose; tuberculose",
+    "Artrite; nódulo",
+    "Sarcoidose; linfoma"
    ],
    "correta": 0,
-   "explicacao": "Às vezes aspergiloma.",
+   "explicacao": "A **espondilite anquilosante** causa fibrose **fibrobolhosa apical** tardia, que imita **tuberculose**. O **aspergiloma** coloniza. Procurar **sindesmófitos** nas mesmas imagens.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "IPAF é definida por:",
+   "enunciado": "PINE em mulher com Raynaud e FAN alto, sem critérios para doença definida. Que nome a força-tarefa ERS/ATS propôs?",
    "opcoes": [
-    "Pneumonia intersticial com achados autoimunes sem critérios de DTC definida",
-    "DPI por fármacos",
-    "Fibrose pulmonar idiopática com faveolamento",
-    "Sarcoidose com autoanticorpos"
+    "IPAF",
+    "FPI",
+    "ILA",
+    "PIA",
+    "FEPP"
    ],
    "correta": 0,
-   "explicacao": "Domínios clínico, sorológico e morfológico.",
+   "explicacao": "A **IPAF** pede achados em **2 de 3** domínios: **clínico, sorológico, morfológico**. É termo de **pesquisa**. Parte evolui para doença definida: seguir com **reumatologia**.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Pela diretriz ACR/CHEST 2023, o rastreamento de DPI em DTC de risco deve usar:",
+   "enunciado": "Esclerose sistêmica recém-diagnosticada, sem falta de ar. O que a diretriz de 2023 recomenda para rastrear o pulmão?",
    "opcoes": [
-    "Provas de função pulmonar e TCAR",
-    "Radiografia de tórax",
-    "Teste de caminhada de 6 minutos",
-    "Broncoscopia"
+    "Função pulmonar e TC fina",
+    "Radiografia",
+    "Teste de caminhada",
+    "Broncoscopia",
+    "Biópsia"
    ],
    "correta": 0,
-   "explicacao": "Johnson 2024.",
+   "explicacao": "**Radiografia, caminhada** e broncoscopia **não** servem para rastrear. **TC de alta resolução** é a mais sensível. Vale também para miopatia, mista, **Sjögren** e artrite com risco (Johnson, 2024).",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Pela diretriz ACR/CHEST 2023, a biópsia pulmonar cirúrgica para rastreamento é:",
+   "enunciado": "Residente propõe biópsia cirúrgica para rastrear doença intersticial na artrite. Qual a posição da diretriz de 2023?",
    "opcoes": [
-    "Fortemente desaconselhada",
-    "Recomendada",
-    "Primeira linha",
-    "Obrigatória em Sjögren"
+    "Fortemente contra",
+    "A favor em todos",
+    "A favor em fumantes",
+    "Neutra",
+    "A favor se TC normal"
    ],
    "correta": 0,
-   "explicacao": "Johnson 2024.",
+   "explicacao": "A **biópsia cirúrgica** traz risco **sem** mudar conduta no rastreio. Fica para dúvida real, como **câncer ou infecção**, em decisão **multidisciplinar**.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Por que adquirir TCAR em decúbito ventral na suspeita de DPI inicial?",
+   "enunciado": "TC de rastreio na esclerose: faixa clara atrás das bases. Que manobra define se já há doença?",
    "opcoes": [
-    "Para separar opacidade gravitacional de doença nas bases",
-    "Para reduzir dose",
-    "Para ver o esôfago",
-    "Para avaliar derrame"
+    "Repetir de bruços",
+    "Dar contraste",
+    "Repetir em expiração",
+    "Aumentar a dose",
+    "Repetir em pé"
    ],
    "correta": 0,
-   "explicacao": "Atelectasia dependente.",
+   "explicacao": "De **bruços**, o **colapso** some; a **fibrose** persiste. Evita iniciar **imunossupressor** sem doença. A **difusão de CO** ajuda na dúvida.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Fibrose pulmonar progressiva refere-se a:",
+   "enunciado": "Que fator da TC inicial mais prevê progressão em doença que não é a fibrose idiopática?",
    "opcoes": [
-    "DPI não-FPI com piora clínica, funcional e/ou tomográfica",
-    "Qualquer DPI estável",
-    "Apenas FPI",
-    "Pneumonia aguda"
+    "Favo e maior extensão",
+    "Um linfonodo de 11 mm",
+    "Enfisema leve",
+    "Cisto isolado",
+    "Placa na pleura"
    ],
    "correta": 0,
-   "explicacao": "Yanagawa 2025.",
+   "explicacao": "**Favo, padrão PIU, extensão** e doença do **colágeno** preveem **fibrose progressiva** (Yanagawa, 2025). A definição exige piora em **clínica, função ou TC** no último ano.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Fármaco usado na artrite reumatoide associado a pneumonite de hipersensibilidade:",
+   "enunciado": "Artrite reumatoide: 6 semanas após iniciar um remédio, febre, tosse, eosinófilos altos e vidro fosco difuso. Qual droga e a primeira medida?",
    "opcoes": [
-    "Metotrexato",
-    "Paracetamol",
-    "Insulina",
-    "Omeprazol"
+    "Metotrexato; suspender",
+    "Hidroxicloroquina; dobrar",
+    "Paracetamol; manter",
+    "Ácido fólico; suspender",
+    "Ibuprofeno; manter"
    ],
    "correta": 0,
-   "explicacao": "Toxicidade.",
+   "explicacao": "A **pneumonite por metotrexato** é **aguda**, por **hipersensibilidade**. Excluir **pneumocistose**. Não se deve reintroduzir. **Leflunomida** também pode lesar.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   },
   {
-   "enunciado": "Paciente com artrite reumatoide em uso de anti-TNF com nova cavitação apical. Hipótese a excluir:",
+   "enunciado": "Artrite em uso de adalimumabe há 5 meses: cavidade nova no lobo superior. Que passo antes do início poderia ter evitado?",
    "opcoes": [
-    "Reativação de tuberculose",
-    "Nódulo reumatoide calcificado",
-    "Edema",
-    "Atelectasia"
+    "Teste tuberculínico",
+    "Vacina contra a gripe",
+    "Densitometria",
+    "Ecocardiograma",
+    "Cintilografia"
    ],
    "correta": 0,
-   "explicacao": "Infecções oportunistas.",
+   "explicacao": "**Anti-TNF** desfaz o **granuloma**: **reativação** e formas **extrapulmonares**. Rastrear com **tuberculínico ou IGRA** e radiografia. Suspender e tratar. **Fungo** é diferencial.",
    "ref": "Webb & Higgins — Doenças do tecido conjuntivo"
   }
  ],

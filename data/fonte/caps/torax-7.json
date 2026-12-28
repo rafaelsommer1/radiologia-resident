@@ -4,15 +4,16 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Linfoma e doenças linfoproliferativas.\n- Patel KK, Moskowitz AJ. Classic Hodgkin lymphoma: a review. JAMA. 2026;336(10):868-881. doi:10.1001/jama.2026.13402\n- Cheson BD, Fisher RI, Barrington SF, et al. Recommendations for initial evaluation, staging, and response assessment of Hodgkin and non-Hodgkin lymphoma: the Lugano classification. J Clin Oncol. 2014;32(27):3059-3068. doi:10.1200/JCO.2013.54.8800\n- Alaggio R, Amador C, Anagnostopoulos I, et al. The 5th edition of the World Health Organization Classification of Haematolymphoid Tumours: lymphoid neoplasms. Leukemia. 2022;36(7):1720-1748. doi:10.1038/s41375-022-01620-2\n- Thieblemont C, Gomes Da Silva M, Leppä S, et al. Large B-cell lymphoma (LBCL): EHA Clinical Practice Guidelines for diagnosis, treatment, and follow-up. Hemasphere. 2025;9(9):e70207. doi:10.1002/hem3.70207\n- Wu T, Huang Y, Wang Z, et al. Pulmonary MALT lymphoma: imaging findings in 18 cases and the associated pathological correlations. Am J Med Sci. 2022;364(2):192-197. doi:10.1016/j.amjms.2022.02.013\n- Zaizen Y, Fukuoka J. Pathologic findings of pulmonary lymphoproliferative disorders. Semin Ultrasound CT MR. 2025;46(4):272-282. doi:10.1053/j.sult.2025.06.005\n- Franke FC, Damek A, Steglich J, et al. Differentiation between rebound thymic hyperplasia and thymic relapse after chemotherapy in pediatric Hodgkin lymphoma. Pediatr Blood Cancer. 2023;70(8):e30421. doi:10.1002/pbc.30421\n- Grenier PA, Brun AL, Longchampt E, et al. Primary immunodeficiency diseases of adults: a review of pulmonary complication imaging findings. Eur Radiol. 2024;34(6):4142-4154. doi:10.1007/s00330-023-10334-7\n",
  "questoes": [
   {
-   "enunciado": "Imagem: radiografia com alargamento do mediastino em paciente com linfoma. Compartimento mais acometido pelo linfoma de Hodgkin:",
+   "enunciado": "Observe o mediastino alargado em paciente com linfoma. No linfoma de Hodgkin do tórax, qual cadeia, se for a única acometida, faria duvidar do diagnóstico?",
    "opcoes": [
-    "Mediastino anterior (pré-vascular)",
-    "Mediastino posterior paravertebral",
-    "Retrocrural apenas",
-    "Pericárdico apenas"
+    "Paravertebral posterior isolada",
+    "Pré-vascular",
+    "Paratraqueal direita",
+    "Paratraqueal esquerda",
+    "Pré-vascular e hilar juntas"
    ],
    "correta": 0,
-   "explicacao": "Massa mediastinal anterior em adulto jovem.",
+   "explicacao": "O **Hodgkin** quase sempre acomete o **pré-vascular** e o **paratraqueal**, com extensão contígua. Linfonodos **posteriores, paracardíacos** ou isolados favorecem **não Hodgkin**. Tumor neurogênico também é paravertebral.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas",
    "img": {
     "src": "img/rx_mediastino_alargado_linfoma.jpg",
@@ -23,51 +24,55 @@
    }
   },
   {
-   "enunciado": "Subtipo de linfoma de Hodgkin clássico mais comum e que mais acomete o mediastino:",
+   "enunciado": "Mulher de 24 anos com massa mediastinal e linfonodo cervical. A biópsia mostra bandas de colágeno entre nódulos. O que esperar da massa após a cura?",
    "opcoes": [
-    "Esclerose nodular",
-    "Celularidade mista",
-    "Depleção linfocitária",
-    "Rico em linfócitos"
+    "Resíduo fibroso sem captação",
+    "Desaparecimento em dias",
+    "Calcificação em casca antes de tratar",
+    "Gordura macroscópica",
+    "Cavitação"
    ],
    "correta": 0,
-   "explicacao": "Esclerose nodular.",
+   "explicacao": "O subtipo **esclerose nodular** é o mais comum e o que mais acomete o **mediastino**. O colágeno deixa **massa residual**. O **PET** separa **fibrose** de tumor vivo. Cálcio aparece mais **após** o tratamento.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Padrão de disseminação típico do linfoma de Hodgkin:",
+   "enunciado": "Linfoma de Hodgkin no pescoço esquerdo. Qual território tem maior chance de ser o seguinte?",
    "opcoes": [
-    "Contíguo, de cadeia para cadeia vizinha",
-    "Salteado e extranodal precoce",
-    "Hematogênico pulmonar inicial",
-    "Exclusivamente infradiafragmático"
+    "Mediastino superior",
+    "Mesentério",
+    "Linfonodo poplíteo",
+    "Pele",
+    "Tubo digestivo"
    ],
    "correta": 0,
-   "explicacao": "Base do estadiamento anatômico.",
+   "explicacao": "A disseminação é **contígua**, de uma cadeia à **vizinha**. O **não Hodgkin salta** cadeias e acomete **mesentério** e órgãos. Por isso o campo de radioterapia do Hodgkin pode ser limitado.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Distribuição etária do linfoma de Hodgkin clássico:",
+   "enunciado": "Massa mediastinal em três pacientes: 8, 27 e 50 anos. Em qual a chance de linfoma de Hodgkin clássico é maior?",
    "opcoes": [
-    "Bimodal: 15-35 anos e ~70 anos",
-    "Apenas crianças < 5 anos",
-    "Apenas idosos > 80 anos",
-    "Uniforme em todas as idades"
+    "27 anos",
+    "8 anos",
+    "50 anos",
+    "Igual nas três",
+    "Só acima de 70 anos"
    ],
    "correta": 0,
-   "explicacao": "Mediana 33 anos (Patel 2026).",
+   "explicacao": "Há **dois picos**: **15 a 35** anos e cerca de **70**, com mediana de **33** (Patel, 2026). Na criança pequena, pensar em **neuroblastoma** e linfoma **linfoblástico**; aos 50, em **timoma**.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Proporção aproximada de LH clássico com doença infradiafragmática isolada:",
+   "enunciado": "Paciente com Hodgkin só no abdome, sem linfonodo acima do diafragma. Como interpretar?",
    "opcoes": [
-    "Menos de 10%",
-    "Cerca de 50%",
-    "Cerca de 75%",
-    "Mais de 90%"
+    "Forma incomum, em menos de 10%",
+    "Forma mais comum",
+    "Impossível nesse linfoma",
+    "Sempre estádio IV",
+    "Metástase de outro tumor"
    ],
    "correta": 0,
-   "explicacao": "Predomínio supradiafragmático.",
+   "explicacao": "A doença **só infradiafragmática** ocorre em **menos de 10%**. Uma ou duas cadeias do **mesmo lado** do diafragma: estádio **I ou II**. Rever o diagnóstico com patologia.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
@@ -91,123 +96,133 @@
    }
   },
   {
-   "enunciado": "Acometimento pulmonar no linfoma de Hodgkin geralmente:",
+   "enunciado": "Jovem com Hodgkin novo e sem linfonodo no mediastino ou hilo tem nódulo no pulmão. O que é mais sensato?",
    "opcoes": [
-    "Acompanha doença mediastinal e hilar",
-    "Ocorre sem linfonodomegalia",
-    "É a primeira manifestação isolada",
-    "É sempre cavitado"
+    "Buscar outra causa do nódulo",
+    "Classificar como estádio IV já",
+    "Ignorar o nódulo",
+    "Irradiar o pulmão",
+    "Iniciar antifúngico empírico"
    ],
    "correta": 0,
-   "explicacao": "Pulmão isolado sugere outra doença.",
+   "explicacao": "O pulmão é acometido em geral por **extensão** do **hilo e mediastino**. Nódulo **isolado** sem adenopatia sugere **infecção** ou outra doença. Em **recidiva** ou campo irradiado, a regra não vale.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Comparado ao LH, os linfomas não Hodgkin:",
+   "enunciado": "Dois linfomas: A em cadeias vizinhas do pescoço e tórax; B no mesentério, axila e estômago. Qual o tipo provável de cada um?",
    "opcoes": [
-    "Têm disseminação salteada e mais doença extranodal",
-    "São sempre restritos ao mediastino anterior",
-    "Nunca acometem pulmão",
-    "Têm disseminação sempre contígua"
+    "A, Hodgkin; B, não Hodgkin",
+    "A, não Hodgkin; B, Hodgkin",
+    "Os dois, Hodgkin",
+    "A, Castleman; B, Hodgkin",
+    "A, sarcoidose; B, tuberculose"
    ],
    "correta": 0,
-   "explicacao": "Linfonodos posteriores, paracardíacos.",
+   "explicacao": "O **não Hodgkin** é **salteado** e tem mais doença **extranodal**. Linfonodos **paracardíacos** e posteriores também sugerem. A definição é pela **biópsia**.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Mulher jovem com massa volumosa no mediastino anterior, derrame pericárdico e síndrome da veia cava superior. Linfoma mais provável:",
+   "enunciado": "Mulher de 32 anos com massa de 13 cm no mediastino anterior, face inchada e derrame pericárdico; sem linfonodos fora do tórax. Qual a célula de origem provável?",
    "opcoes": [
-    "Linfoma primário do mediastino de grandes células B",
+    "Linfócito B do timo",
+    "Linfócito T maduro",
+    "Célula germinativa",
+    "Célula epitelial do timo",
+    "Célula neuroendócrina"
+   ],
+   "correta": 0,
+   "explicacao": "O **linfoma primário do mediastino de grandes células B** nasce no **timo**, é **volumoso** e invade. Com resposta **completa** no PET, a **radioterapia** pode ser omitida (EHA, 2025).",
+   "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
+  },
+  {
+   "enunciado": "Menino de 12 anos com massa mediastinal que cresceu em 10 dias, falta de ar ao deitar e derrame. Qual a primeira preocupação antes da biópsia?",
+   "opcoes": [
+    "Via aérea ao sedar",
+    "Função da tireoide",
+    "Cálcio no sangue",
+    "Escoliose",
+    "Refluxo"
+   ],
+   "correta": 0,
+   "explicacao": "O **linfoma linfoblástico** T cresce em **dias** e comprime a **traqueia**. Sedar pode levar a **colapso**. Preferir **líquido pleural**, medula ou linfonodo com **anestesia local**.",
+   "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
+  },
+  {
+   "enunciado": "Mulher de 62 anos, sem sintomas, com consolidação no pulmão estável há 3 anos. A biópsia mostra linfócitos B pequenos. Qual o tipo mais provável?",
+   "opcoes": [
+    "MALT",
+    "Grandes células B",
+    "Linfoblástico",
+    "Hodgkin",
+    "Célula do manto"
+   ],
+   "correta": 0,
+   "explicacao": "O **MALT** é o linfoma **primário** do pulmão **mais comum** e é **indolente**. O segundo é o de **grandes células B**. Relaciona-se a **inflamação crônica** e doença autoimune.",
+   "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
+  },
+  {
+   "enunciado": "Consolidação crônica em que os vasos com contraste e os brônquios passam inteiros. Além do adenocarcinoma mucinoso, o que considerar?",
+   "opcoes": [
     "Linfoma MALT",
-    "Linfoma folicular",
-    "Linfoma linfocítico de pequenas células"
+    "Hamartoma",
+    "Infarto pulmonar",
+    "Carcinoide típico",
+    "Tuberculoma"
    ],
    "correta": 0,
-   "explicacao": "Origem tímica.",
+   "explicacao": "Em 18 casos, houve **broncograma** em **16** e **angiograma** em **12 de 14** com contraste (Wu, 2022). O **mucinoso** tem densidade mais baixa. **Pneumonia em organização** também é diferencial.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Linfoma com massa mediastinal volumosa em crianças/adolescentes com risco de compressão de via aérea:",
+   "enunciado": "Por que os vasos ficam abertos dentro da lesão do linfoma MALT?",
    "opcoes": [
-    "Linfoma linfoblástico",
-    "Linfoma MALT",
-    "Linfoma de zona marginal esplênico",
-    "Micose fungoide"
+    "O tumor infiltra sem destruir",
+    "O tumor contém gordura",
+    "O tumor é cístico",
+    "Os vasos são novos e tumorais",
+    "O contraste foi dado em excesso"
    ],
    "correta": 0,
-   "explicacao": "Cuidado na anestesia.",
+   "explicacao": "A patologia mostrou **infiltração broncovascular** com vias aéreas e vasos **preservados** (Wu, 2022). O **escamoso** destrói e **cavita**. Brônquios podem até estar **dilatados** dentro da lesão.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Tipo histológico mais comum de linfoma pulmonar PRIMÁRIO:",
+   "enunciado": "Mulher com olhos e boca secos tem cistos finos no pulmão. Surge consolidação que cresce devagar. O que biopsiar pensando em quê?",
    "opcoes": [
-    "MALT (zona marginal extranodal)",
-    "Hodgkin clássico",
-    "Linfoma de Burkitt",
-    "Linfoma de células do manto"
+    "Consolidação; linfoma MALT",
+    "Cisto; histiocitose",
+    "Consolidação; tuberculose apenas",
+    "Cisto; metástase",
+    "Linfonodo; silicose"
    ],
    "correta": 0,
-   "explicacao": "Seguido do difuso de grandes células B.",
+   "explicacao": "A **síndrome de Sjögren** causa **LIP** (cistos) e aumenta o risco de **MALT**. **Nódulo maior que 1 cm**, consolidação ou crescimento pedem biópsia. **Amiloide** também pode coexistir.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Achado típico do linfoma MALT pulmonar na TC:",
+   "enunciado": "Linfoma encontrado no pulmão. Em quanto tempo sem doença fora do tórax se aceita que é primário?",
    "opcoes": [
-    "Consolidação/massa com broncograma aéreo e sinal do angiograma",
-    "Nódulo espiculado com retração pleural",
-    "Cavidade de parede espessa com nível",
-    "Faveolamento basal"
+    "Pelo menos 3 meses",
+    "Pelo menos 2 semanas",
+    "Pelo menos 5 anos",
+    "No momento do diagnóstico só",
+    "Pelo menos 10 anos"
    ],
    "correta": 0,
-   "explicacao": "Wu 2022.",
+   "explicacao": "Exige-se doença **restrita ao pulmão**, com ou sem linfonodo do hilo, por **3 meses ou mais**. É raro, com **menos de 1%** dos tumores do pulmão. O **secundário** é muito mais comum.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "No linfoma MALT pulmonar, vasos e brônquios que atravessam a lesão sem destruição refletem:",
+   "enunciado": "Paciente com linfoma difuso conhecido tem nódulos múltiplos no pulmão. Antes de atribuir ao linfoma, o que excluir?",
    "opcoes": [
-    "Infiltração broncovascular sem destruição",
-    "Necrose central",
-    "Invasão vascular",
-    "Hemorragia"
+    "Infecção oportunista",
+    "Hamartomas múltiplos",
+    "Asbestose",
+    "Enfisema",
+    "Malformação arteriovenosa"
    ],
    "correta": 0,
-   "explicacao": "Correlação patológica (Wu 2022).",
-   "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
-  },
-  {
-   "enunciado": "Doença autoimune classicamente associada ao linfoma MALT e à LIP:",
-   "opcoes": [
-    "Síndrome de Sjögren",
-    "Doença de Graves",
-    "Psoríase",
-    "Espondilite anquilosante"
-   ],
-   "correta": 0,
-   "explicacao": "Também HIV e IDCV.",
-   "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
-  },
-  {
-   "enunciado": "Definição de linfoma pulmonar primário:",
-   "opcoes": [
-    "Restrito ao pulmão sem doença extratorácica por pelo menos 3 meses",
-    "Qualquer linfoma com nódulo pulmonar",
-    "Linfoma com derrame pleural",
-    "Linfoma com linfonodos hilares"
-   ],
-   "correta": 0,
-   "explicacao": "Raro (< 1% dos tumores pulmonares).",
-   "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
-  },
-  {
-   "enunciado": "Linfoma pulmonar secundário costuma apresentar-se com:",
-   "opcoes": [
-    "Nódulos/massas múltiplas, consolidação ou padrão linfangítico com linfonodomegalia",
-    "Nódulo solitário calcificado",
-    "Cistos isolados",
-    "Pneumotórax"
-   ],
-   "correta": 0,
-   "explicacao": "Muito mais comum que o primário.",
+   "explicacao": "O linfoma **secundário** dá **nódulos, consolidação** ou padrão **linfangítico**, com adenopatia. O paciente é **imunossuprimido**: **fungo, nocárdia** e tuberculose imitam. **Toxicidade** a drogas também.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
@@ -231,27 +246,29 @@
    }
   },
   {
-   "enunciado": "Granulomatose linfomatoide é:",
+   "enunciado": "Homem de 50 anos: nódulos nas bases que mudam de lugar e cavitam, lesões de pele e no cérebro. A biópsia mostra linfócitos em torno de vasos e EBV. O que é?",
    "opcoes": [
-    "Doença linfoproliferativa B associada ao EBV com nódulos que podem cavitar",
-    "Vasculite ANCA",
-    "Infecção fúngica",
-    "Sarcoidose necrosante"
+    "Granulomatose linfomatoide",
+    "Granulomatose com poliangiite",
+    "Sarcoidose",
+    "Metástase de sarcoma",
+    "Tuberculose"
    ],
    "correta": 0,
-   "explicacao": "Pele e SNC também.",
+   "explicacao": "É proliferação de **células B** com **EBV**, **angiocêntrica**. Pulmão, **pele e sistema nervoso**. Na **poliangiite**, há **ANCA**, rim e seios da face. O grau define o tratamento.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Pela classificação de Lugano, o exame padrão para estadiar linfomas ávidos por FDG é:",
+   "enunciado": "Dois linfomas: folicular e linfocítico de pequenas células. Pela classificação de Lugano, que exame estadia cada um?",
    "opcoes": [
-    "PET-CT com FDG",
-    "RM de corpo inteiro",
-    "Cintilografia com gálio-67",
-    "Radiografia de tórax"
+    "PET-CT; TC com contraste",
+    "TC com contraste; PET-CT",
+    "PET-CT nos dois",
+    "RM nos dois",
+    "Cintilografia; US"
    ],
    "correta": 0,
-   "explicacao": "Cheson 2014.",
+   "explicacao": "O **PET-CT** é o padrão nos **ávidos por FDG** (Hodgkin e a maioria). A **TC** fica para os **pouco ávidos**. No **Hodgkin**, o PET dispensa **biópsia de medula** de rotina.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
@@ -295,123 +312,133 @@
    }
   },
   {
-   "enunciado": "Acometimento extranodal não contíguo (por exemplo, pulmão ou medula óssea) define estádio:",
+   "enunciado": "Hodgkin no mediastino e pescoço, com três nódulos nos dois pulmões. Qual o estádio?",
    "opcoes": [
     "IV",
+    "IIE",
+    "III",
+    "II volumoso",
+    "I"
+   ],
+   "correta": 0,
+   "explicacao": "Doença **extranodal não contígua** é **IV**. Se o pulmão fosse atingido por **extensão direta** do hilo, seria **E** (IIE). **III**: linfonodos **dos dois lados** do diafragma ou baço.",
+   "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
+  },
+  {
+   "enunciado": "Hodgkin no mediastino e no baço, sem outro órgão. Qual o estádio?",
+   "opcoes": [
+    "III",
+    "IV",
+    "IIE",
     "II",
-    "I",
-    "IIIE"
+    "I"
    ],
    "correta": 0,
-   "explicacao": "Lugano/Ann Arbor.",
+   "explicacao": "O **baço** conta como tecido **nodal**. Acima e **abaixo** do diafragma: **III**. **Fígado ou medula**: IV. Baço **maior que 13 cm** ou captação focal sugerem acometimento.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Na classificação de Lugano, o baço é considerado:",
+   "enunciado": "Dois pacientes com perda de peso e febre: um com Hodgkin e outro com linfoma difuso. Em qual se usa o sufixo B, segundo Lugano?",
    "opcoes": [
-    "Tecido linfoide nodal",
-    "Sítio extranodal que define estádio IV",
-    "Irrelevante",
-    "Sítio E"
+    "Só no Hodgkin",
+    "Só no difuso",
+    "Nos dois",
+    "Em nenhum",
+    "Só se houver doença volumosa"
    ],
    "correta": 0,
-   "explicacao": "Baço = nodal.",
+   "explicacao": "Os sufixos **A e B** ficaram apenas para o **Hodgkin**, pois mudam o tratamento. No **não Hodgkin**, usam-se índices como o **IPI**. O sufixo **X** foi retirado: registra-se o tamanho.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Os sufixos A/B (sintomas) na classificação de Lugano são usados:",
+   "enunciado": "Radiografia: massa mediastinal de 11 cm e tórax interno de 30 cm em T5-T6. A doença é volumosa?",
    "opcoes": [
-    "Apenas no linfoma de Hodgkin",
-    "Em todos os linfomas",
-    "Apenas no LNH",
-    "Nunca"
+    "Sim; a razão é 0,37",
+    "Não; a razão é 0,37",
+    "Sim; a razão é 0,27",
+    "Não; exige 15 cm",
+    "Não se mede em radiografia"
    ],
    "correta": 0,
-   "explicacao": "Cheson 2014.",
+   "explicacao": "11 ÷ 30 = **0,37**, acima de **um terço**. Pela TC, massa única de **10 cm** ou mais também define. **Volumosa** aumenta ciclos ou indica **radioterapia** em alguns esquemas.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Definição de doença volumosa (bulky) mediastinal no LH na radiografia:",
+   "enunciado": "Qual relato caracteriza sintoma B no linfoma de Hodgkin?",
    "opcoes": [
-    "Massa > 1/3 do diâmetro transverso do tórax em T5-T6",
-    "Massa > 3 cm",
-    "Qualquer linfonodo > 1 cm",
-    "Derrame pleural"
+    "Perda de 8 kg em 70, em 5 meses",
+    "Coceira intensa",
+    "Febre de 37,5 °C por um dia",
+    "Perda de 3 kg em 70, em 6 meses",
+    "Dor no linfonodo após álcool"
    ],
    "correta": 0,
-   "explicacao": "Ou massa nodal ≥ 10 cm.",
+   "explicacao": "8 ÷ 70 = **11%**, acima de **10% em 6 meses**. Também **febre acima de 38 °C** e **suor noturno** intenso. **Coceira** e dor com **álcool** são típicas, mas **não** contam.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Sintomas B incluem:",
+   "enunciado": "Fim do tratamento: massa residual com captação maior que a do mediastino e menor que a do fígado. Qual o Deauville e a resposta?",
    "opcoes": [
-    "Febre > 38 °C, sudorese noturna intensa e perda > 10% do peso em 6 meses",
-    "Tosse e hemoptise",
-    "Prurido isolado",
-    "Dor óssea"
+    "3; completa",
+    "4; parcial",
+    "2; completa",
+    "5; progressão",
+    "3; progressão"
    ],
    "correta": 0,
-   "explicacao": "30-40% no LH.",
+   "explicacao": "**1**: sem captação; **2**: até o mediastino; **3**: até o **fígado**; **4**: moderadamente acima; **5**: muito acima ou lesão nova. **1 a 3** é resposta **metabólica completa**, mesmo com massa.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Escala de Deauville: escores que indicam resposta metabólica completa ao fim do tratamento:",
+   "enunciado": "SUV da lesão 3,1; do mediastino 1,9; do fígado 2,6. Qual a leitura?",
    "opcoes": [
-    "1, 2 e 3",
-    "Apenas 1",
-    "4 e 5",
-    "Apenas 5"
+    "Acima do fígado; Deauville 4",
+    "Abaixo do fígado; Deauville 3",
+    "Igual ao mediastino; Deauville 2",
+    "Muito acima; Deauville 5",
+    "Sem captação; Deauville 1"
    ],
    "correta": 0,
-   "explicacao": "3 = > mediastino e ≤ fígado.",
+   "explicacao": "As referências são o **sangue do mediastino** e o **fígado**. **Moderadamente** acima do fígado: **4**. **5** costuma ser **2 a 3 vezes** o fígado ou lesão **nova**. O valor 4 pede biópsia ou controle conforme o momento.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Na escala de Deauville, as referências de captação são:",
+   "enunciado": "Massa mediastinal caiu de 10 para 4 cm e não capta no PET final. A família pergunta se deve operar. O que responder?",
    "opcoes": [
-    "Pool sanguíneo do mediastino e fígado",
-    "Cérebro e músculo",
-    "Baço e rim",
-    "Medula óssea e pulmão"
+    "Não; é provável fibrose",
+    "Sim; é tumor residual",
+    "Sim; pode ser teratoma",
+    "Não; é infecção",
+    "Sim; todo resíduo é retirado"
    ],
    "correta": 0,
-   "explicacao": "Escala de 5 pontos.",
+   "explicacao": "No linfoma, o **metabolismo** vale mais que o **tamanho**: **resposta metabólica completa**. Nos **germinativos não seminomatosos**, ao contrário, o resíduo costuma ser **operado**.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Massa residual no mediastino sem captação de FDG ao fim do tratamento corresponde, em geral, a:",
+   "enunciado": "Menina tratada de Hodgkin: só o timo cresceu, com captação leve. No estudo de Franke (2023), que achado quase sempre acompanhava a recidiva no timo?",
    "opcoes": [
-    "Fibrose (resposta metabólica completa)",
-    "Tumor viável",
-    "Recidiva",
-    "Infecção"
+    "Massa em outro local",
+    "Forma triangular normal",
+    "Febre",
+    "Cálcio no timo",
+    "Derrame"
    ],
    "correta": 0,
-   "explicacao": "PET supera a morfologia.",
+   "explicacao": "Em 291 crianças, **33 de 34** recidivas tinham **outros sítios** crescendo; os **64** rebotes eram **isolados** no timo. Nenhum achado **sozinho** separou os dois. A **RM** com desvio químico ajuda.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Adolescente tratado de LH apresenta aumento isolado do timo com captação leve meses após quimioterapia, sem outros achados. Mais provável:",
+   "enunciado": "Observe os linfonodos cervicais no Hodgkin. Qual o melhor alvo para o diagnóstico?",
    "opcoes": [
-    "Hiperplasia tímica de rebote",
-    "Recidiva tímica isolada",
-    "Timoma",
-    "Teratoma"
+    "Linfonodo cervical inteiro",
+    "Punção com agulha fina do mediastino",
+    "Medula óssea",
+    "Líquor",
+    "Lavado do pulmão"
    ],
    "correta": 0,
-   "explicacao": "Franke 2023.",
-   "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
-  },
-  {
-   "enunciado": "Imagem: TC cervical com linfonodos aumentados em LH. Cadeias mais acometidas na apresentação do LH clássico:",
-   "opcoes": [
-    "Cervicais, supraclaviculares, mediastinais e axilares",
-    "Mesentéricas",
-    "Inguinais isoladas",
-    "Retroperitoneais isoladas"
-   ],
-   "correta": 0,
-   "explicacao": "Supradiafragmáticas.",
+   "explicacao": "As cadeias **cervicais, supraclaviculares, mediastinais e axilares** são as mais comuns. As células de **Reed-Sternberg** são **poucas**: precisa de **arquitetura**. Escolher o mais **acessível** e ávido.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas",
    "img": {
     "src": "img/tc_hodgkin_cervical_marcado.jpg",
@@ -422,111 +449,120 @@
    }
   },
   {
-   "enunciado": "Pneumonia intersticial linfoide (LIP) na TC:",
+   "enunciado": "Criança com HIV: vidro fosco, nódulos centrolobulares e cistos finos ao lado de vasos. Qual a doença, e que cisto difere por poupar as bases?",
    "opcoes": [
-    "Vidro fosco, nódulos centrolobulares e cistos de parede fina perivasculares",
-    "Faveolamento apical",
-    "Massa espiculada",
-    "Árvore em brotamento com cavitação"
+    "LIP; histiocitose",
+    "Histiocitose; LAM",
+    "Pneumocistose; LIP",
+    "LAM; Birt-Hogg-Dubé",
+    "Enfisema; LIP"
    ],
    "correta": 0,
-   "explicacao": "Sjögren, HIV, IDCV.",
+   "explicacao": "A **pneumonia intersticial linfoide** ocorre em **Sjögren, HIV e imunodeficiência**. Cistos **perivasculares** nas **bases**. A **histiocitose** predomina em **cima**. **Pneumocistose** também dá cistos, com vidro fosco agudo.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Doença de Castleman unicêntrica no mediastino aparece como:",
+   "enunciado": "Massa única no hilo, de 6 cm, que realça como a aorta, com vasos grossos e cálcio ramificado. Que cuidado tomar antes da cirurgia?",
    "opcoes": [
-    "Massa hipervascular com realce intenso",
-    "Cisto de parede fina",
-    "Massa com gordura e cálcio",
-    "Consolidação com broncograma"
+    "Embolização",
+    "Quimioterapia",
+    "Radioterapia",
+    "Iodo radioativo",
+    "Drenagem"
    ],
    "correta": 0,
-   "explicacao": "Hialinovascular.",
+   "explicacao": "A **doença de Castleman** hialinovascular é **hipervascular**: embolizar reduz sangramento. A forma **unicêntrica** cura com **ressecção**. A **multicêntrica** tem sintomas, HHV-8 e trata-se com drogas.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "A doença linfoproliferativa pós-transplante (PTLD) é mais frequente nos transplantes de:",
+   "enunciado": "Dois transplantados: rim e pulmão, com a mesma droga. Em qual o risco de linfoma ligado ao EBV é maior, e por quê?",
    "opcoes": [
-    "Pulmão e intestino",
-    "Rim",
-    "Córnea",
-    "Pele"
+    "Pulmão; mais tecido linfoide",
+    "Rim; mais imunossupressão",
+    "Rim; mais tecido linfoide",
+    "Pulmão; menos imunossupressão",
+    "Iguais"
    ],
    "correta": 0,
-   "explicacao": "Associada ao EBV.",
+   "explicacao": "A **PTLD** é mais comum em **pulmão e intestino**, com muito tecido **linfoide** do doador e **imunossupressão** forte. Receptor **sem anticorpos** para EBV é o de maior risco.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Achado torácico típico da PTLD:",
+   "enunciado": "Oito meses após transplante de pulmão: nódulos bem definidos e linfonodos no mediastino, com EBV alto no sangue. Qual a primeira medida após a biópsia?",
    "opcoes": [
-    "Nódulos pulmonares múltiplos bem definidos e linfonodomegalia mediastinal",
-    "Faveolamento",
-    "Bronquiectasias de tração",
-    "Placas pleurais calcificadas"
+    "Reduzir a imunossupressão",
+    "Aumentar o corticoide",
+    "Retransplante",
+    "Antifúngico isolado",
+    "Radioterapia do tórax"
    ],
    "correta": 0,
-   "explicacao": "Geralmente no 1º ano.",
+   "explicacao": "A **PTLD** surge muitas vezes no **primeiro ano**, com **nódulos** e adenopatia. **Reduzir** drogas e dar **rituximabe** são a base. **Infecção fúngica** é o principal diferencial.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Na imunodeficiência comum variável, a doença que imita linfoma MALT e justifica biópsia é:",
+   "enunciado": "Paciente com imunodeficiência comum variável: baço grande, linfonodos, nódulos e consolidações nas bases. Que doença granulomatosa e linfocítica imita linfoma?",
    "opcoes": [
     "GLILD",
+    "Sarcoidose",
     "Silicose",
-    "Sarcoidose de Löfgren",
-    "Enfisema"
+    "Histiocitose",
+    "Proteinose"
    ],
    "correta": 0,
-   "explicacao": "Grenier 2024.",
+   "explicacao": "A **GLILD** traz nódulos sólidos e semissólidos, **reticulado** e adenopatia (Grenier, 2024). A **sarcoidose** tem imunoglobulina **normal ou alta**. A **biópsia** separa de **MALT**.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Os '4 T' da massa mediastinal anterior:",
+   "enunciado": "Massa mediastinal anterior aos 45 anos, com queda da pálpebra no fim do dia. Entre as quatro causas clássicas, qual é a mais provável?",
    "opcoes": [
-    "Timoma, teratoma, 'terrível' linfoma e tireoide",
-    "Traqueia, timo, tórax e tumor",
-    "Tuberculose, timo, tireoide e trauma",
-    "Teratoma, TB, tumor neurogênico e tireoide"
-   ],
-   "correta": 0,
-   "explicacao": "Diferencial clássico.",
-   "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
-  },
-  {
-   "enunciado": "Massa mediastinal anterior com gordura, cálcio e componente cístico sugere:",
-   "opcoes": [
+    "Timoma",
     "Teratoma",
     "Linfoma",
-    "Timoma",
-    "Bócio"
+    "Bócio",
+    "Seminoma"
    ],
    "correta": 0,
-   "explicacao": "Células germinativas.",
+   "explicacao": "**Timo, teratoma, tireoide e linfoma** são os clássicos. **Miastenia**: timoma. **Gordura e dente**: teratoma. **Contínua com a tireoide**: bócio. **Sintomas B e linfonodos**: linfoma.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Para classificar linfoma em massa mediastinal, o método preferido é:",
+   "enunciado": "Moça de 20 anos com massa anterior que tem gordura, cálcio e cistos. Por que o linfoma não tratado é improvável?",
    "opcoes": [
-    "Biópsia por agulha grossa ou excisional",
-    "Punção aspirativa por agulha fina isolada",
-    "Citologia de escarro",
-    "Dosagem de LDH"
+    "Não tem gordura",
+    "Só ocorre em homens",
+    "Nunca é anterior",
+    "Só ocorre em idosos",
+    "Sempre tem ar"
    ],
    "correta": 0,
-   "explicacao": "PAAF costuma ser insuficiente.",
+   "explicacao": "O **teratoma** mistura **gordura, cálcio e líquido**. **Linfoma** é **sólido e homogêneo**; pode ter áreas de necrose. **Cálcio** antes do tratamento é raro.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   },
   {
-   "enunciado": "Antes da anestesia em paciente com massa mediastinal anterior volumosa, deve-se avaliar:",
+   "enunciado": "Massa mediastinal suspeita de linfoma. A punção com agulha fina mostrou linfócitos atípicos. Qual o próximo passo?",
    "opcoes": [
-    "Compressão de traqueia, VCS e pericárdio",
-    "Densidade óssea",
-    "Função renal apenas",
-    "Calcificação coronariana"
+    "Biópsia com agulha grossa",
+    "Quimioterapia imediata",
+    "Repetir a agulha fina",
+    "Só PET",
+    "Observação"
    ],
    "correta": 0,
-   "explicacao": "Risco de colapso de via aérea.",
+   "explicacao": "A classificação exige **arquitetura, imuno-histoquímica** e genética. A **agulha fina** é pouca. Evitar **corticoide antes** da biópsia: pode apagar o tumor. Mirar a área mais **ávida**.",
+   "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
+  },
+  {
+   "enunciado": "Jovem com massa anterior grande: que dado de imagem mais alerta o anestesista?",
+   "opcoes": [
+    "Traqueia muito estreita",
+    "Linfonodo axilar grande",
+    "Baço de 14 cm",
+    "Derrame pequeno",
+    "Cálcio na massa"
+   ],
+   "correta": 0,
+   "explicacao": "Redução da **traqueia maior que 50%**, compressão de **brônquio, cava** ou tronco pulmonar e **derrame pericárdico** aumentam o risco. **Falta de ar ao deitar** é sinal clínico. Preferir anestesia **local**.",
    "ref": "Webb & Higgins — Linfoma e doenças linfoproliferativas"
   }
  ],

@@ -4,15 +4,16 @@
  "referencias": "- Webb WR, Higgins CB (Henry TS, Ordovas KG, eds.). Thoracic Imaging, 4ª ed. (2024) — Pneumonias intersticiais idiopáticas.\n- Raghu G, Remy-Jardin M, Richeldi L, et al. Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline. Am J Respir Crit Care Med. 2022;205(9):e18-e47. doi:10.1164/rccm.202202-0399ST\n- Travis WD, Costabel U, Hansell DM, et al. An official American Thoracic Society/European Respiratory Society statement: Update of the international multidisciplinary classification of the idiopathic interstitial pneumonias. Am J Respir Crit Care Med. 2013;188(6):733-748. doi:10.1164/rccm.201308-1483ST\n",
  "questoes": [
   {
-   "enunciado": "TCAR (imagem): reticulação, distorção arquitetural, faveolamento e bronquiectasias. Padrão:",
+   "enunciado": "Observe a TC com faveolamento e distorção. Homem de 68 anos, sem exposições, autoanticorpos negativos. Qual o remédio que retarda a perda de função?",
    "opcoes": [
-    "Pneumonia intersticial usual (PIU)",
-    "PINE",
-    "Pneumonia organizante",
-    "PID"
+    "Nintedanibe",
+    "Prednisona",
+    "Azatioprina",
+    "Ciclofosfamida",
+    "Rituximabe"
    ],
    "correta": 0,
-   "explicacao": "Achados clássicos.",
+   "explicacao": "**Fibrose pulmonar idiopática**: **nintedanibe** ou **pirfenidona**. **Corticoide com azatioprina** aumentou **mortes** e não se usa. Avaliar **transplante** e oxigênio.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
    "img": {
     "src": "img/tc_piu_yale.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Distribuição típica da PIU:",
+   "enunciado": "Observe a fibrose. Que distribuição, em outro paciente, faria duvidar da PIU?",
    "opcoes": [
-    "Subpleural e basal",
-    "Peribroncovascular superior",
-    "Central perihilar",
-    "Apical"
+    "Em torno dos brônquios",
+    "Junto à pleura",
+    "Nas bases",
+    "Irregular",
+    "Assimétrica leve"
    ],
    "correta": 0,
-   "explicacao": "Padrão PIU.",
+   "explicacao": "A **PIU** é **subpleural e basal**, **irregular**, com áreas normais ao lado. **Peribroncovascular** ou nos campos **médios e superiores**: **hipersensibilidade, sarcoidose** ou PINE.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
    "img": {
     "src": "img/tc_piu_yale.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Achado que define a categoria 'PIU' (e não 'PIU provável') na TC:",
+   "enunciado": "Observe a TC. Se retirássemos apenas o faveolamento dessa imagem, em que categoria ficaria?",
    "opcoes": [
-    "Faveolamento",
-    "Vidro fosco",
-    "Micronódulos",
-    "Placas pleurais"
+    "PIU provável",
+    "PIU típica",
+    "Indeterminada",
+    "Alternativa",
+    "Normal"
    ],
    "correta": 0,
-   "explicacao": "Raghu 2022.",
+   "explicacao": "O **faveolamento** separa **PIU** de **PIU provável**. As duas podem dispensar **biópsia** no contexto certo. **Indeterminada**: fibrose sem padrão definido.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
    "img": {
     "src": "img/tc_piu_yale.jpg",
@@ -61,15 +64,16 @@
    }
   },
   {
-   "enunciado": "Faveolamento é caracterizado por:",
+   "enunciado": "Observe os cistos em favo nas bases. Como confirmar que não são bronquiectasias de tração cortadas de topo?",
    "opcoes": [
-    "Cistos subpleurais agrupados em camadas, paredes espessas",
-    "Cistos de parede fina perivasculares",
-    "Lóbulos hipoatenuantes",
-    "Nódulos centrolobulares"
+    "Ver em outros planos",
+    "Medir a densidade",
+    "Dar contraste",
+    "Fazer em expiração só",
+    "Repetir em um mês"
    ],
    "correta": 0,
-   "explicacao": "Definição.",
+   "explicacao": "A **bronquiectasia de tração** é **tubular** e se liga à árvore nos planos **coronal e sagital**. O **faveolamento** forma **camadas** de cistos junto à **pleura**. Há discordância até entre especialistas.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
    "img": {
     "src": "img/tc_piu_faveolamento_bases.jpg",
@@ -80,15 +84,16 @@
    }
   },
   {
-   "enunciado": "Diferença entre faveolamento e enfisema parasseptal:",
+   "enunciado": "Observe o favo. Fumante tem uma fila única de espaços claros de 1,5 cm sob a pleura do ápice, com parede fina. O que ele arrisca ter?",
    "opcoes": [
-    "Parasseptal: camada única, paredes finas, predomínio apical",
-    "Parasseptal: várias camadas basais",
-    "São idênticos",
-    "Faveolamento é apical"
+    "Pneumotórax",
+    "Fibrose progressiva",
+    "Câncer de pleura",
+    "Embolia",
+    "Hemorragia"
    ],
    "correta": 0,
-   "explicacao": "Diferencial.",
+   "explicacao": "É **enfisema parasseptal**: **uma camada**, parede **fina**, **apical**. **Faveolamento**: várias camadas, parede **grossa**, basal. Os dois juntos: **fibrose com enfisema**.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
    "img": {
     "src": "img/tc_piu_faveolamento_bases.jpg",
@@ -99,87 +104,94 @@
    }
   },
   {
-   "enunciado": "Categoria 'PIU provável' (2022):",
+   "enunciado": "TC: reticulado basal e periférico com brônquios tracionados, sem favo. O que, nesse mesmo exame, mudaria a categoria para diagnóstico alternativo?",
    "opcoes": [
-    "Reticulação subpleural basal com bronquiectasias de tração, sem faveolamento",
-    "Faveolamento com placas pleurais",
-    "Vidro fosco predominante",
-    "Predomínio superior"
+    "Cistos difusos",
+    "Vidro fosco leve",
+    "Um linfonodo de 12 mm",
+    "Enfisema no ápice",
+    "Assimetria leve"
    ],
    "correta": 0,
-   "explicacao": "Raghu 2022.",
+   "explicacao": "**PIU provável** aceita **vidro fosco leve**. **Cistos, mosaico** marcado, **nódulos**, **consolidação** e predomínio **central ou superior** apontam outra doença.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Achado que sugere diagnóstico alternativo à PIU:",
+   "enunciado": "Fibrose com áreas escuras em quatro lobos, que persistem na expiração. Que pergunta fazer?",
    "opcoes": [
-    "Aprisionamento aéreo extenso em três ou mais lobos",
-    "Faveolamento basal",
-    "Bronquiectasias de tração periféricas",
-    "Reticulação subpleural"
+    "Contato com aves ou mofo?",
+    "Dor nas juntas só?",
+    "Uso de anticoncepcional?",
+    "Viagem recente?",
+    "Transfusão?"
    ],
    "correta": 0,
-   "explicacao": "Pense em PH.",
+   "explicacao": "**Ar preso** em **três ou mais lobos** sugere **pneumonite de hipersensibilidade**. **Linfócitos acima de 30%** no lavado apoiam. Afastar a **exposição** melhora o prognóstico.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Exacerbação aguda de FPI na TC:",
+   "enunciado": "Paciente com fibrose idiopática: piora em 2 semanas, vidro fosco novo nos dois lados. Ecocardiograma normal. O que excluir antes de falar em exacerbação?",
    "opcoes": [
-    "Vidro fosco/consolidação bilateral nova sobre padrão PIU",
-    "Novo faveolamento isolado",
-    "Derrame pleural isolado",
-    "Nódulo único"
+    "Infecção e embolia",
+    "Asma",
+    "Refluxo só",
+    "Anemia leve",
+    "Ansiedade"
    ],
    "correta": 0,
-   "explicacao": "< 1 mês.",
+   "explicacao": "**Exacerbação aguda**: piora em **menos de 1 mês**, com opacidade **nova** bilateral, sem causa cardíaca. O padrão é de **dano alveolar difuso**. Mortalidade de cerca de **50%**.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Neoplasia com risco aumentado na FPI:",
+   "enunciado": "TC anual de fibrose idiopática: nódulo novo de 1,2 cm em meio ao favo, na base. O que ele é até prova em contrário?",
    "opcoes": [
-    "Câncer de pulmão periférico em área de fibrose",
-    "Mesotelioma",
-    "Linfoma MALT",
-    "Timoma"
+    "Câncer",
+    "Linfonodo",
+    "Muco",
+    "Vaso",
+    "Fibrose nova"
    ],
    "correta": 0,
-   "explicacao": "Complicação.",
+   "explicacao": "O risco de **câncer** é várias vezes **maior**, na **periferia e base**, no limite do **favo**. Biópsia e radioterapia podem causar **exacerbação**: decidir em grupo.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Padrão PINE na TCAR:",
+   "enunciado": "Vidro fosco nas bases, simétrico, com faixa fina junto à pleura preservada, em mulher de 45 anos. O que se espera em relação à PIU?",
    "opcoes": [
-    "Vidro fosco basal simétrico com poupança subpleural",
-    "Faveolamento subpleural extenso",
-    "Nódulos centrolobulares superiores",
-    "Cistos de parede fina"
+    "Melhor prognóstico",
+    "Pior prognóstico",
+    "Mais faveolamento",
+    "Ausência de brônquios tracionados",
+    "Mais câncer"
    ],
    "correta": 0,
-   "explicacao": "Típico.",
+   "explicacao": "A **PINE** é **homogênea** no tempo, com **preservação subpleural**. Tração é comum; faveolamento, pouco. Responde a **imunossupressão**. É o padrão típico das doenças do **colágeno**.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Padrão PINE deve levar a investigar:",
+   "enunciado": "PINE na TC em mulher com mãos rachadas e fraqueza nos ombros. Que anticorpo procurar?",
    "opcoes": [
-    "Doença do tecido conjuntivo",
-    "Tabagismo",
-    "Asbesto",
-    "Tuberculose"
+    "Anti-Jo-1",
+    "Anticentrômero",
+    "Antimitocôndria",
+    "ANCA",
+    "Antitransglutaminase"
    ],
    "correta": 0,
-   "explicacao": "Associação forte.",
+   "explicacao": "A **PINE** obriga a buscar doença do **colágeno**. **Mãos de mecânico** e miosite: **síndrome antissintetase**. O pulmão pode vir **antes** dos músculos. **Hipersensibilidade** e drogas também dão PINE.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "TC (imagem): consolidações periféricas em paciente com biópsia de pneumonia organizante. Característica clínica típica:",
+   "enunciado": "Observe as consolidações periféricas. Após corticoide, sumiram em 2 semanas; na redução, voltaram em outro lugar. O que fazer?",
    "opcoes": [
-    "Resposta a corticoide com recidiva na redução",
-    "Resposta a antibiótico em 48 h",
-    "Evolução para faveolamento em semanas",
-    "Hemoptise maciça"
+    "Aumentar a dose de novo",
+    "Iniciar antibiótico amplo",
+    "Operar",
+    "Transplantar",
+    "Quimioterapia"
    ],
    "correta": 0,
-   "explicacao": "POC.",
+   "explicacao": "A **pneumonia em organização** responde **rápido** e **recidiva** muito na retirada, sem piorar o prognóstico. Tratar por **6 a 12 meses**. **Eosinofílica crônica** tem imagem igual.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
    "img": {
     "src": "img/tc_pneumonia_organizante_boop.jpg",
@@ -190,141 +202,129 @@
    }
   },
   {
-   "enunciado": "Distribuição típica da pneumonia organizante:",
+   "enunciado": "Observe a TC. Que outra doença, com eosinófilos altos, também dá consolidação periférica que muda de lugar?",
    "opcoes": [
-    "Periférica e/ou peribroncovascular, migratória",
-    "Apical fixa",
-    "Central perihilar em asa de borboleta",
-    "Subpleural com faveolamento"
-   ],
-   "correta": 0,
-   "explicacao": "Migratória.",
-   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
-   "img": {
-    "src": "img/tc_pneumonia_organizante_boop.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:CT_BOOP.jpg",
-    "credito": "MBq · Wikimedia Commons",
-    "licenca": "CC BY-SA 3.0",
-    "alt": "TC de tórax: pneumonia organizante (bronquiolite obliterante com pneumonia em or"
-   }
-  },
-  {
-   "enunciado": "Padrão perilobular sugere:",
-   "opcoes": [
-    "Pneumonia organizante",
+    "Eosinofílica crônica",
+    "Proteinose",
     "PIU",
-    "BR-DPI",
-    "Edema"
-   ],
-   "correta": 0,
-   "explicacao": "Arcadas.",
-   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
-   "img": {
-    "src": "img/tc_pneumonia_organizante_boop.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:CT_BOOP.jpg",
-    "credito": "MBq · Wikimedia Commons",
-    "licenca": "CC BY-SA 3.0",
-    "alt": "TC de tórax: pneumonia organizante (bronquiolite obliterante com pneumonia em or"
-   }
-  },
-  {
-   "enunciado": "TC (imagem): vidro fosco central circundado por anel de consolidação. Sinal:",
-   "opcoes": [
-    "Halo invertido (atol)",
-    "Halo",
-    "Crescente aéreo",
-    "Árvore em brotamento"
-   ],
-   "correta": 0,
-   "explicacao": "Reversed halo.",
-   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
-   "img": {
-    "src": "img/tc_halo_invertido_pneumonia_organizante.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Chest_CT_with_reversed_halo_sign.jpg",
-    "credito": "Jorge Alberto Carrillo, Paulina Ojeda, Juan Mauricio Pardo · Wikimedia Commons",
-    "licenca": "CC BY 4.0",
-    "alt": "TC de tórax com sinal do halo invertido (pontas de seta) em paciente de 59 anos "
-   }
-  },
-  {
-   "enunciado": "Halo invertido em neutropênico febril deve sugerir:",
-   "opcoes": [
-    "Mucormicose",
-    "Pneumonia organizante sempre",
-    "Edema",
-    "PIU"
-   ],
-   "correta": 0,
-   "explicacao": "Fungo invasivo.",
-   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
-   "img": {
-    "src": "img/tc_halo_invertido_pneumonia_organizante.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Chest_CT_with_reversed_halo_sign.jpg",
-    "credito": "Jorge Alberto Carrillo, Paulina Ojeda, Juan Mauricio Pardo · Wikimedia Commons",
-    "licenca": "CC BY 4.0",
-    "alt": "TC de tórax com sinal do halo invertido (pontas de seta) em paciente de 59 anos "
-   }
-  },
-  {
-   "enunciado": "Halo invertido NÃO é exclusivo da pneumonia organizante; também ocorre em:",
-   "opcoes": [
-    "Infarto pulmonar e tuberculose",
-    "Enfisema",
-    "Bronquiectasias",
-    "Silicose simples"
-   ],
-   "correta": 0,
-   "explicacao": "Diferenciais.",
-   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
-   "img": {
-    "src": "img/tc_halo_invertido_pneumonia_organizante.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Chest_CT_with_reversed_halo_sign.jpg",
-    "credito": "Jorge Alberto Carrillo, Paulina Ojeda, Juan Mauricio Pardo · Wikimedia Commons",
-    "licenca": "CC BY 4.0",
-    "alt": "TC de tórax com sinal do halo invertido (pontas de seta) em paciente de 59 anos "
-   }
-  },
-  {
-   "enunciado": "Causa de pneumonia organizante secundária fora do campo de radiação:",
-   "opcoes": [
-    "Radioterapia de mama",
-    "Asbesto",
-    "Sarcoidose",
-    "Silica"
-   ],
-   "correta": 0,
-   "explicacao": "Clássica.",
-   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
-  },
-  {
-   "enunciado": "TCAR (imagem) de paciente com Sjögren: cistos de parede fina, vidro fosco e espessamento brônquico. Diagnóstico:",
-   "opcoes": [
-    "Pneumonia intersticial linfocítica",
-    "Linfangioleiomiomatose",
-    "Histiocitose de Langerhans",
-    "Enfisema"
-   ],
-   "correta": 0,
-   "explicacao": "PIL.",
-   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
-   "img": {
-    "src": "img/tc_pneumonia_intersticial_linfocitica.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:CT_of_lymphocytic_interstitial_pneumonia.jpg",
-    "credito": "Daniel Simões Oliveira, José de Arimatéia Araújo Filho et al. · Wikimedia Commons",
-    "licenca": "CC BY 4.0",
-    "alt": "Pneumonia intersticial linfocítica em mulher de 62 anos com síndrome de Sjögren:"
-   }
-  },
-  {
-   "enunciado": "Complicação a vigiar na PIL:",
-   "opcoes": [
-    "Linfoma MALT",
-    "Mesotelioma",
-    "Aspergiloma",
+    "Histiocitose",
     "Silicose"
    ],
    "correta": 0,
-   "explicacao": "Transformação.",
+   "explicacao": "A **organização** é **periférica ou peribrônquica** e **migra**. A **eosinofílica crônica** prefere os campos **superiores** e a periferia. **Lavado** com mais de **25%** de eosinófilos separa.",
+   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
+   "img": {
+    "src": "img/tc_pneumonia_organizante_boop.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:CT_BOOP.jpg",
+    "credito": "MBq · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC de tórax: pneumonia organizante (bronquiolite obliterante com pneumonia em or"
+   }
+  },
+  {
+   "enunciado": "Observe a TC. Em outro corte, há faixas curvas e grossas que contornam o lóbulo, em arcos. Por que não são septos espessos simples?",
+   "opcoes": [
+    "São mais grossas",
+    "São bem mais finas",
+    "Têm gordura",
+    "São retas",
+    "Têm cálcio"
+   ],
+   "correta": 0,
+   "explicacao": "O padrão **perilobular** é de exsudato na **periferia do lóbulo**, em **arcos**, e sugere **organização**. Septo por **edema** é fino e nítido. Visto também após **covid-19**.",
+   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
+   "img": {
+    "src": "img/tc_pneumonia_organizante_boop.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:CT_BOOP.jpg",
+    "credito": "MBq · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC de tórax: pneumonia organizante (bronquiolite obliterante com pneumonia em or"
+   }
+  },
+  {
+   "enunciado": "Observe a imagem em anel no homem de 59 anos. Se o anel tivesse nódulos na borda, qual diagnóstico subiria?",
+   "opcoes": [
+    "Tuberculose",
+    "Organização simples",
+    "Infarto",
+    "Adenocarcinoma",
+    "Edema"
+   ],
+   "correta": 0,
+   "explicacao": "O **halo invertido** (atol) tem centro em **vidro fosco** e **anel** denso. Com **nódulos** na borda ou dentro: doença **granulomatosa**. **Lisa**: **organização**. **Infarto**: centro reticulado, na base.",
+   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
+   "img": {
+    "src": "img/tc_halo_invertido_pneumonia_organizante.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Chest_CT_with_reversed_halo_sign.jpg",
+    "credito": "Jorge Alberto Carrillo, Paulina Ojeda, Juan Mauricio Pardo · Wikimedia Commons",
+    "licenca": "CC BY 4.0",
+    "alt": "TC de tórax com sinal do halo invertido (pontas de seta) em paciente de 59 anos "
+   }
+  },
+  {
+   "enunciado": "Observe o sinal. Em paciente com leucemia, neutrófilos de 50 e febre, o que fazer primeiro?",
+   "opcoes": [
+    "Antifúngico contra Mucorales",
+    "Corticoide",
+    "Observar",
+    "Anticoagular",
+    "Biópsia cirúrgica antes de tudo"
+   ],
+   "correta": 0,
+   "explicacao": "O **contexto** muda o sentido: no neutropênico, **mucormicose** (e aspergilose). Iniciar **anfotericina lipossomal** sem esperar. **Corticoide**, útil na organização, seria **danoso**.",
+   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
+   "img": {
+    "src": "img/tc_halo_invertido_pneumonia_organizante.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Chest_CT_with_reversed_halo_sign.jpg",
+    "credito": "Jorge Alberto Carrillo, Paulina Ojeda, Juan Mauricio Pardo · Wikimedia Commons",
+    "licenca": "CC BY 4.0",
+    "alt": "TC de tórax com sinal do halo invertido (pontas de seta) em paciente de 59 anos "
+   }
+  },
+  {
+   "enunciado": "Observe o sinal. Mulher após cirurgia, com dor pleurítica e halo invertido único na base. O que pedir?",
+   "opcoes": [
+    "Angio-TC",
+    "Broncoscopia",
+    "Teste do suor",
+    "ANCA",
+    "Tuberculínico"
+   ],
+   "correta": 0,
+   "explicacao": "O halo invertido também ocorre em **infarto pulmonar**, **tuberculose, paracoccidioidomicose** e sarcoidose. **Único**, basal e em contato com a pleura: **embolia**. D-dímero não ajuda no pós-operatório.",
+   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
+   "img": {
+    "src": "img/tc_halo_invertido_pneumonia_organizante.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Chest_CT_with_reversed_halo_sign.jpg",
+    "credito": "Jorge Alberto Carrillo, Paulina Ojeda, Juan Mauricio Pardo · Wikimedia Commons",
+    "licenca": "CC BY 4.0",
+    "alt": "TC de tórax com sinal do halo invertido (pontas de seta) em paciente de 59 anos "
+   }
+  },
+  {
+   "enunciado": "Mulher irradiada na mama direita há 4 meses, com consolidação que apareceu à direita e agora à esquerda. O que é?",
+   "opcoes": [
+    "Pneumonia em organização",
+    "Pneumonite por radiação",
+    "Metástase",
+    "Tuberculose",
+    "Linfangite"
+   ],
+   "correta": 0,
+   "explicacao": "A **pneumonite** fica no **campo**. **Organização** surge **fora** dele, inclusive no **outro pulmão**, e **migra**, em até **1 ano**. Responde a **corticoide**.",
+   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
+  },
+  {
+   "enunciado": "Observe os cistos em mulher de 62 anos com Sjögren. Que achado celular define essa doença?",
+   "opcoes": [
+    "Linfócitos nos septos",
+    "Eosinófilos nos alvéolos",
+    "Neutrófilos nos vasos",
+    "Músculo liso nos cistos",
+    "Surfactante nos alvéolos"
+   ],
+   "correta": 0,
+   "explicacao": "A **pneumonia intersticial linfoide** tem infiltrado **linfocitário** difuso. Os cistos vêm de **bronquíolo** estreitado. **LAM**: músculo liso. Associa-se a **HIV** e imunodeficiência.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
    "img": {
     "src": "img/tc_pneumonia_intersticial_linfocitica.jpg",
@@ -335,15 +335,16 @@
    }
   },
   {
-   "enunciado": "Cistos da PIL tipicamente são:",
+   "enunciado": "Observe os cistos. No controle, surge nódulo de 1,8 cm que cresce. Que doenças considerar?",
    "opcoes": [
-    "Poucos a moderados, perivasculares, parede fina",
-    "Bizarros nos ápices",
-    "Em camadas subpleurais",
-    "Com nível líquido"
+    "Linfoma MALT e amiloide",
+    "LAM e histiocitose",
+    "Silicose e asbestose",
+    "Embolia e infarto",
+    "Edema e hemorragia"
    ],
    "correta": 0,
-   "explicacao": "Distribuição.",
+   "explicacao": "**Nódulo**, consolidação ou **linfonodo** novos no **Sjögren** pedem **biópsia**. **Amiloide** pode **calcificar** e acompanha cistos. **PET** ajuda a escolher o alvo.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
    "img": {
     "src": "img/tc_pneumonia_intersticial_linfocitica.jpg",
@@ -354,231 +355,270 @@
    }
   },
   {
-   "enunciado": "BR-DPI na TCAR:",
+   "enunciado": "Observe os cistos. Em que sua posição difere da dos cistos da histiocitose?",
    "opcoes": [
-    "Nódulos centrolobulares em vidro fosco nos lobos superiores em tabagista",
-    "Faveolamento basal",
-    "Halo invertido",
-    "Placas pleurais"
+    "Ficam nas bases, junto a vasos",
+    "Ficam só nos ápices",
+    "Ficam na pleura apenas",
+    "Ficam nos brônquios centrais",
+    "Ficam no mediastino"
    ],
    "correta": 0,
-   "explicacao": "Tabagismo.",
+   "explicacao": "Na **linfoide**: **poucos**, finos, **perivasculares**, em **meio e base**. **Histiocitose**: **bizarros**, em **cima**, poupa seios. **LAM**: redondos, **difusos**.",
+   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas",
+   "img": {
+    "src": "img/tc_pneumonia_intersticial_linfocitica.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:CT_of_lymphocytic_interstitial_pneumonia.jpg",
+    "credito": "Daniel Simões Oliveira, José de Arimatéia Araújo Filho et al. · Wikimedia Commons",
+    "licenca": "CC BY 4.0",
+    "alt": "Pneumonia intersticial linfocítica em mulher de 62 anos com síndrome de Sjögren:"
+   }
+  },
+  {
+   "enunciado": "Fumante de 38 anos com tosse leve e nódulos em vidro fosco no centro dos lóbulos, em cima. Não tem aves nem mofo. O que é?",
+   "opcoes": [
+    "Bronquiolite do fumante",
+    "Hipersensibilidade",
+    "Tuberculose",
+    "Sarcoidose",
+    "Silicose"
+   ],
+   "correta": 0,
+   "explicacao": "A **bronquiolite respiratória** (com doença intersticial se há sintomas) tem **macrófagos** pigmentados. A **hipersensibilidade** tem a mesma imagem, mas é **rara em fumantes**.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "PID na TCAR:",
+   "enunciado": "Fumante de 45 anos: vidro fosco extenso nas bases, com cistos pequenos dentro dele, sem favo. O que o lavado mostra?",
    "opcoes": [
-    "Vidro fosco difuso basal e periférico, às vezes com pequenos cistos",
-    "Nódulos superiores",
-    "Faveolamento extenso",
-    "Consolidação migratória"
+    "Macrófagos",
+    "Eosinófilos altos",
+    "Linfócitos",
+    "Neutrófilos",
+    "Hemácias"
    ],
    "correta": 0,
-   "explicacao": "Tabagismo.",
+   "explicacao": "A **pneumonia intersticial descamativa** enche os alvéolos de **macrófagos**. Melhora ao **parar de fumar**, às vezes com corticoide. **Pneumocistose** e PINE são diferenciais.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Tratamento principal da BR-DPI:",
+   "enunciado": "Bronquiolite respiratória com doença intersticial confirmada. O que esperar se parar de fumar?",
    "opcoes": [
-    "Cessação do tabagismo",
-    "Antifibrótico",
-    "Antibiótico",
-    "Cirurgia"
+    "Melhora em meses",
+    "Evolução para favo",
+    "Nenhuma mudança",
+    "Piora imediata",
+    "Necessidade de transplante"
    ],
    "correta": 0,
-   "explicacao": "Causa.",
+   "explicacao": "**Parar de fumar** é o tratamento. **Corticoide** ajuda pouco. O diagnóstico em geral **dispensa biópsia**: TC e **lavado** com macrófagos. Vigiar **câncer** e enfisema.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "PIA corresponde histologicamente a:",
+   "enunciado": "Homem de 50 anos, sadio, com insuficiência respiratória em 10 dias e imagem de SDRA, sem causa achada. O que é?",
    "opcoes": [
-    "Dano alveolar difuso",
+    "Pneumonia intersticial aguda",
+    "Exacerbação de fibrose",
+    "PINE",
+    "Eosinofílica crônica",
+    "Organização"
+   ],
+   "correta": 0,
+   "explicacao": "A **PIA** é a SDRA **sem causa**, com **dano alveolar difuso**. Mortalidade de **50%** ou mais. Se já havia **fibrose**, é **exacerbação**. **Eosinofílica aguda** precisa ser excluída: responde a corticoide.",
+   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
+  },
+  {
+   "enunciado": "Duas pessoas com dano alveolar difuso e vidro fosco extenso. Em A, os brônquios estão dilatados e tortuosos dentro dele. Qual tem maior risco de morte?",
+   "opcoes": [
+    "A",
+    "B",
+    "Iguais",
+    "Nenhuma",
+    "Só depende da idade"
+   ],
+   "correta": 0,
+   "explicacao": "**Bronquiectasia de tração** indica fase **proliferativa ou fibrótica**: pior resposta e maior **mortalidade**. A extensão das áreas com **distorção** também pesa.",
+   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
+  },
+  {
+   "enunciado": "Mulher magra, com pleura espessa e irregular nos dois ápices, hilos altos e lobos superiores reduzidos. Não teve tuberculose. O que é?",
+   "opcoes": [
+    "Fibroelastose",
     "PIU",
-    "Granulomas",
-    "Pneumonia organizante"
+    "Sarcoidose",
+    "Silicose",
+    "Tumor de Pancoast"
    ],
    "correta": 0,
-   "explicacao": "SDRA idiopática.",
+   "explicacao": "A **fibroelastose pleuroparenquimatosa** deposita **elastina** na pleura e no pulmão **superiores**. Associa-se a **transplante** e quimioterapia. O tórax fica **achatado**. É rara e progressiva.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Achado na PIA que indica pior prognóstico:",
+   "enunciado": "Paciente com fibroelastose tem dor súbita. Por que é melhor evitar biópsia cirúrgica nessa doença?",
    "opcoes": [
-    "Bronquiectasias de tração na fase organizante",
-    "Vidro fosco isolado",
-    "Derrame pequeno",
-    "Linfonodo reativo"
+    "Risco de fístula aérea longa",
+    "Risco de sangramento",
+    "Risco de semear tumor",
+    "O material é sempre insuficiente",
+    "A anestesia é proibida"
    ],
    "correta": 0,
-   "explicacao": "Fibrose.",
+   "explicacao": "O pulmão é **rígido** e não fecha: **pneumotórax** repetido, espontâneo ou após procedimento. O diagnóstico é, em geral, por **TC**. A **radiografia** mostra o ar.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "FEPP:",
+   "enunciado": "Fibrose em campos médios, com três densidades e nódulos centrolobulares. A PIU foi proposta. Que achado mais pesa contra?",
    "opcoes": [
-    "Espessamento pleural apical e fibrose subpleural nos lobos superiores",
-    "Fibrose basal com faveolamento",
-    "Cistos difusos",
-    "Nódulos miliares"
+    "Três densidades",
+    "Reticulado",
+    "Tração dos brônquios",
+    "Idade de 65 anos",
+    "Tosse seca"
    ],
    "correta": 0,
-   "explicacao": "Rara.",
+   "explicacao": "**Hipersensibilidade fibrótica**: **médio-superior** ou aleatória, poupa as **bases**, com **ar preso** e **três densidades**. **Mofo e aves**. Afastar a causa e tratar inflamação muda a evolução.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Na FEPP é comum:",
+   "enunciado": "Homem que trabalhou com isolamento térmico, com fibrose nas bases igual à PIU. Que achado aponta a causa?",
    "opcoes": [
-    "Pneumotórax recorrente",
-    "Hemoptise maciça",
-    "Calcificação em casca de ovo",
-    "Derrame quiloso"
+    "Placas na pleura",
+    "Linfonodo no mediastino",
+    "Enfisema",
+    "Bronquiectasia",
+    "Hérnia de hiato"
    ],
    "correta": 0,
-   "explicacao": "Clínica.",
+   "explicacao": "A **asbestose** dá fibrose **basal**, com **linhas subpleurais curvas** e faixas. As **placas** quase sempre acompanham. Tem efeito em **indenização** e em risco de **mesotelioma**.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Pneumonite de hipersensibilidade fibrótica difere da PIU por:",
+   "enunciado": "Fibrose com favo nas bases que termina em linha reta no plano coronal, sem subir pelas laterais. Que exame de sangue pedir?",
    "opcoes": [
-    "Predomínio médio-superior e aprisionamento aéreo (queijo de cabeça)",
-    "Predomínio basal subpleural",
-    "Faveolamento sempre",
-    "Placas pleurais"
+    "Anti-CCP",
+    "Troponina",
+    "IgE",
+    "Ferritina",
+    "CEA"
    ],
    "correta": 0,
-   "explicacao": "Diferencial.",
+   "explicacao": "O sinal da **borda reta**, o **favo exuberante** (mais de 70% da fibrose) e a doença no lobo superior **anterior** sugerem **colágeno**, sobretudo **artrite reumatoide**. A PIU idiopática **sobe** pelas laterais.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Asbestose difere da FPI por:",
+   "enunciado": "Paciente com suspeita de fibrose inicial tem opacidade atrás das bases. O exame foi só deitado de costas. O que falta?",
    "opcoes": [
-    "Placas pleurais e linhas subpleurais curvilíneas",
-    "Predomínio apical",
-    "Cistos de parede fina",
-    "Halo invertido"
+    "Cortes de bruços",
+    "Contraste",
+    "Expiração forçada só",
+    "Dose maior",
+    "Filtro mole"
    ],
    "correta": 0,
-   "explicacao": "Exposição.",
+   "explicacao": "Em **prono**, o **colapso** dependente some; a **fibrose** fica. Sem isso, superestima-se **ILA**. Se há fibrose clara, o prono é dispensável.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Artrite reumatoide com fibrose: sinal descrito:",
+   "enunciado": "Fibrose nas bases. Os cortes em expiração mostram lóbulos escuros espalhados. Quantos lobos são necessários para valorizar?",
    "opcoes": [
-    "Borda reta (straight-edge)",
-    "Halo invertido",
-    "Queijo de cabeça",
-    "Crescente aéreo"
+    "Três ou mais",
+    "Um",
+    "Dois segmentos",
+    "Todos os cinco",
+    "Nenhum"
    ],
    "correta": 0,
-   "explicacao": "PIU em colagenose.",
+   "explicacao": "Um ou outro lóbulo com **ar preso** é **normal**. **Três ou mais lobos** sugere **hipersensibilidade** ou bronquiolite. O **mosaico** pode ser visto já na inspiração.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Por que usar decúbito ventral na TCAR?",
+   "enunciado": "Sarcoidose com fibrose: em um ano, a capacidade vital caiu de 70 para 64% do previsto, com mais favo na TC e sem piora dos sintomas. É fibrose pulmonar progressiva?",
    "opcoes": [
-    "Diferenciar atelectasia gravitacional de fibrose basal",
-    "Ver derrame",
-    "Reduzir dose",
-    "Ver o mediastino"
+    "Sim; dois critérios",
+    "Não; faltam sintomas",
+    "Não; é sarcoidose",
+    "Sim; basta um critério",
+    "Não; a queda exigida é de 20 pontos"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "São **2 de 3** em 1 ano: **sintomas, imagem, função** (queda absoluta de **5 pontos** ou mais na capacidade vital, ou **10** na difusão). Vale para doença que **não** é a idiopática (Raghu, 2022).",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Por que adquirir em expiração?",
+   "enunciado": "Quatro doenças fibrosantes pioraram em um ano. Para qual o termo fibrose pulmonar progressiva não se usa?",
    "opcoes": [
-    "Detectar aprisionamento aéreo",
-    "Ver faveolamento",
-    "Medir a aorta",
-    "Ver nódulos"
+    "Fibrose idiopática",
+    "Hipersensibilidade",
+    "Artrite reumatoide",
+    "Asbestose",
+    "PINE"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "A **idiopática** já é progressiva por **definição**. O termo é para as **outras** e define quem pode receber **nintedanibe** apesar do tratamento de base.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Fibrose pulmonar progressiva (2022): definição:",
+   "enunciado": "TC indeterminada e reunião sem consenso. O paciente é frágil. Que biópsia a diretriz de 2022 aceita em lugar da cirúrgica?",
    "opcoes": [
-    "≥2 de 3 critérios em 1 ano: sintomas, radiologia, função",
-    "Qualquer faveolamento",
-    "Declínio isolado da DLCO",
-    "Exacerbação aguda única"
+    "Criobiópsia",
+    "Agulha fina",
+    "Biópsia da pleura",
+    "Escovado",
+    "Biópsia do linfonodo"
    ],
    "correta": 0,
-   "explicacao": "Raghu 2022.",
+   "explicacao": "A **criobiópsia transbrônquica** em centro **experiente** tem menos dor e internação; riscos: **sangramento e pneumotórax**. **Hipertensão pulmonar** e função muito baixa contraindicam.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "A FPP aplica-se a pacientes com:",
+   "enunciado": "Na classificação de 2013, qual doença entrou como rara, ao lado da linfoide?",
    "opcoes": [
-    "Doença intersticial que não é FPI",
-    "Somente FPI",
-    "Somente sarcoidose",
-    "Enfisema"
-   ],
-   "correta": 0,
-   "explicacao": "Raghu 2022.",
-   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
-  },
-  {
-   "enunciado": "Alternativa à biópsia cirúrgica aceita em centros experientes (2022):",
-   "opcoes": [
-    "Criobiópsia transbrônquica",
-    "Punção aspirativa transtorácica",
-    "Lavado broncoalveolar isolado",
-    "PET"
-   ],
-   "correta": 0,
-   "explicacao": "Raghu 2022.",
-   "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
-  },
-  {
-   "enunciado": "Classificação ATS/ERS 2013 incluiu entre as formas raras:",
-   "opcoes": [
-    "Fibroelastose pleuroparenquimatosa",
+    "Fibroelastose",
     "PIU",
-    "BR-DPI",
-    "Pneumonia organizante"
+    "PINE",
+    "Descamativa",
+    "Organização"
    ],
    "correta": 0,
-   "explicacao": "Travis 2013.",
+   "explicacao": "Grupos: **crônicas** (fibrose idiopática, PINE), do **fumo** (bronquiolite, descamativa), **agudas** (organização, PIA) e **raras** (linfoide, **fibroelastose**). Há ainda as **não classificáveis**.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Sinal tomográfico de hipertensão pulmonar a descrever na DPI:",
+   "enunciado": "Fibrose estável na TC, mas falta de ar pior. A artéria pulmonar mede 33 mm e a aorta, 30. O que pedir?",
    "opcoes": [
-    "Tronco da artéria pulmonar maior que a aorta ascendente",
-    "Derrame pericárdico mínimo",
-    "Calcificação coronária",
-    "Atelectasia"
+    "Ecocardiograma",
+    "Broncoscopia",
+    "Biópsia",
+    "PET",
+    "Cintilografia óssea"
    ],
    "correta": 0,
-   "explicacao": "Laudo.",
+   "explicacao": "**Razão acima de 1** sugere **hipertensão pulmonar**, comum e de pior prognóstico. Na **fibrose**, a artéria pode **dilatar** por tração: confirmar. Excluir **embolia**.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Anormalidades intersticiais pulmonares (AIP) são:",
+   "enunciado": "TC de abdome mostra reticulado nas bases, em pessoa sem sintomas. O que o laudo deve fazer?",
    "opcoes": [
-    "Achados intersticiais incidentais em paciente sem suspeita de DPI",
-    "Sinônimo de FPI",
-    "Achados só em decúbito",
-    "Atelectasias"
+    "Descrever como ILA e sugerir avaliação",
+    "Ignorar",
+    "Dar diagnóstico de fibrose idiopática",
+    "Pedir biópsia",
+    "Chamar de normal"
    ],
    "correta": 0,
-   "explicacao": "Descrever.",
+   "explicacao": "**ILA** é achado **casual**. Descrever se é **subpleural** e **fibrótica**. Indicar **clínica, função** e TC de tórax completa. Nem toda evolui.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   },
   {
-   "enunciado": "Padrão diagnóstico em PII é definido por:",
+   "enunciado": "Radiologista diz PIU, patologista diz PINE e o clínico encontra artrite. Como se fecha o diagnóstico?",
    "opcoes": [
-    "Discussão multidisciplinar",
-    "Apenas histologia",
-    "Apenas TC",
-    "Apenas espirometria"
+    "Em reunião dos três",
+    "Pela patologia",
+    "Pela TC",
+    "Pelo clínico sozinho",
+    "Por nova biópsia"
    ],
    "correta": 0,
-   "explicacao": "Multidisciplinar.",
+   "explicacao": "A **discussão multidisciplinar** é o padrão de referência. Aqui, a **artrite** pode explicar tudo como doença do **colágeno**. O diagnóstico pode **mudar** com o tempo.",
    "ref": "Webb & Higgins — Pneumonias intersticiais idiopáticas"
   }
  ],
