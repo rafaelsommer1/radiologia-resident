@@ -56,15 +56,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Paciente cirrótico com nódulo hepático. RM em T1 gradiente-eco: na imagem da direita (com artefato de 'tinta nanquim' nas interfaces), a lesão perde sinal em relação à da esquerda. Esse achado indica:",
+   "enunciado": "Observe a RM em T1. A lesão do cirrótico perde sinal na imagem fora de fase, à direita. Se perdesse sinal na imagem EM fase, qual substância explicaria?",
    "opcoes": [
-    "Gordura intracelular, achado auxiliar que favorece CHC",
-    "Hemorragia aguda",
-    "Depósito de ferro (sobrecarga)",
-    "Calcificação"
+    "Ferro",
+    "Gordura",
+    "Água",
+    "Glicogênio",
+    "Cobre"
    ],
    "correta": 0,
-   "explicacao": "Queda de sinal na sequência **fora de fase** (reconhecida pelo artefato de tinta nanquim) = **gordura intracelular**. Em nódulo de paciente cirrótico, é achado auxiliar que favorece **CHC**. O ferro, ao contrário, perde sinal na sequência **em fase** (TE mais longo).",
+   "explicacao": "**Gordura** e água no mesmo voxel se anulam **fora de fase**. **Ferro** escurece **em fase**, que tem TE mais longo a 1,5 T. Gordura **dentro** do nódulo, mais que no fígado, é achado auxiliar que favorece **CHC**.",
    "ref": "Gore & Levine — Tumores hepáticos malignos",
    "img": {
     "src": "img/abd_chc_rm_fase.jpg",
@@ -95,15 +96,16 @@
    }
   },
   {
-   "enunciado": "Paciente com câncer colorretal operado. TC na fase portal mostra as lesões abaixo, no fígado e no baço. O diagnóstico mais provável é:",
+   "enunciado": "Observe a TC de paciente operado de câncer colorretal. Há lesões hipodensas no fígado e no baço. Qual exame é o melhor para contar as lesões do fígado antes de cirurgia?",
    "opcoes": [
-    "Metástases hipovasculares",
-    "Hemangiomas múltiplos",
-    "Abscessos piogênicos",
-    "Hiperplasia nodular focal"
+    "RM com difusão e gadoxetato",
+    "US sem contraste",
+    "PET-CT isolado",
+    "TC sem contraste",
+    "Cintilografia com coloide"
    ],
    "correta": 0,
-   "explicacao": "Lesões **hipodensas** múltiplas na fase portal em paciente com câncer colorretal: **metástases hipovasculares**. Metástases esplênicas são incomuns e indicam doença avançada.",
+   "explicacao": "As metástases **colorretais** são **hipovasculares**, mais visíveis na fase **portal**. A **RM** com difusão e fase **hepatobiliar** acha mais lesões **< 1 cm** que TC e PET, sobretudo em fígado com **esteatose** pós-quimioterapia.",
    "ref": "Gore & Levine — Tumores hepáticos malignos",
    "img": {
     "src": "img/abd_meta_colorretal.jpg",
@@ -114,207 +116,224 @@
    }
   },
   {
-   "enunciado": "Paciente cirrótico com nódulo de 15 mm com hiper-realce arterial não periférico e lavagem não periférica na fase portal. A categoria LI-RADS v2018 é:",
+   "enunciado": "Cirrótico com nódulo de 15 mm, realce arterial não periférico e lavagem não periférica na fase portal. Se o mesmo nódulo medisse 8 mm, qual seria a categoria?",
    "opcoes": [
+    "LR-4",
     "LR-5",
     "LR-3",
-    "LR-4",
+    "LR-2",
     "LR-M"
    ],
    "correta": 0,
-   "explicacao": "Observação **10 a 19 mm** com **APHE** e **lavagem não periférica**: **LR-5**, diagnóstico de CHC sem biópsia.",
+   "explicacao": "Com **10 a 19 mm**, realce arterial mais **lavagem** não periférica dá **LR-5**, sem biópsia. Abaixo de **10 mm**, o máximo é **LR-4**. **Cápsula** só, nessa faixa de 10 a 19 mm, dá LR-4.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Nódulo de 25 mm em fígado cirrótico com realce arterial em anel periférico, lavagem periférica e realce central progressivo. A categoria LI-RADS e a hipótese são:",
+   "enunciado": "Cirrótico com nódulo de 25 mm: anel de realce na fase arterial, lavagem na borda e centro que realça tarde. Alfafetoproteína normal. O próximo passo é:",
    "opcoes": [
-    "LR-M; considerar colangiocarcinoma ou tumor misto, com biópsia",
-    "LR-5; CHC clássico",
-    "LR-3; provável nódulo displásico",
-    "LR-1; hemangioma"
+    "Biópsia da lesão",
+    "Ablação sem biópsia",
+    "Transplante direto",
+    "RM em 6 meses",
+    "Classificar como LR-5"
    ],
    "correta": 0,
-   "explicacao": "Achados **em alvo** (realce em anel, lavagem periférica, realce central tardio) definem **LR-M**: malignidade não específica de CHC, em geral **colangiocarcinoma**. Pede biópsia.",
+   "explicacao": "O padrão em **alvo** define **LR-M**: maligno, sem ser específico de CHC. A dúvida é com **colangiocarcinoma** e tumor **misto**, que mudam a cirurgia e o **transplante**. CHC atípico também pode cair aqui.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Em qual destes pacientes o LI-RADS NÃO deve ser aplicado?",
+   "enunciado": "Quatro pacientes têm nódulo de 2 cm com realce arterial e lavagem. Em qual o LI-RADS NÃO permite dizer que é CHC?",
    "opcoes": [
-    "Cirrose por síndrome de Budd-Chiari",
+    "Budd-Chiari com fígado cirrótico",
     "Hepatite B crônica sem cirrose",
-    "Cirrose alcoólica",
-    "Paciente com CHC tratado previamente"
+    "Cirrose por álcool",
+    "Cirrose por esteatohepatite",
+    "CHC prévio já tratado"
    ],
    "correta": 0,
-   "explicacao": "LI-RADS não se aplica à cirrose de causa **vascular** (Budd-Chiari), à **fibrose hepática congênita** e a menores de 18 anos, em que nódulos hipervasculares benignos são frequentes.",
+   "explicacao": "O LI-RADS vale em **cirrose**, **hepatite B** crônica e CHC atual ou prévio. Não vale em **< 18 anos**, **fibrose hepática congênita** e doença **vascular** (Budd-Chiari), em que nódulos **benignos** hipervasculares são comuns.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Trombo na veia porta de paciente com CHC, que expande a veia e realça na fase arterial. O significado é:",
+   "enunciado": "Cirrótico com CHC de 4 cm. A porta direita está larga, com material que realça na fase arterial. O hepatologista pergunta sobre transplante. O laudo deve dizer:",
    "opcoes": [
-    "Invasão tumoral (LR-TIV), estádio BCLC C",
-    "Trombo brando, sem impacto no estádio",
-    "Artefato de mistura de fluxo",
-    "Indicação de transplante imediato"
+    "Tumor na veia, LR-TIV",
+    "Trombo brando, sem impacto",
+    "Trombo séptico",
+    "Fluxo lento, sem trombo",
+    "Colateral no hilo"
    ],
    "correta": 0,
-   "explicacao": "Trombo que **realça** e **expande** a veia = **tumor em veia (LR-TIV)**. A invasão portal classifica o CHC como **BCLC C** (terapia sistêmica).",
+   "explicacao": "Trombo que **realça** é **tumor na veia**: BCLC **C** e contraindicação ao transplante direto. **Alargamento**, contato com a massa e difusão restrita ajudam. **Trombo brando** pode ser anticoagulado e não impede.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Pelo BCLC 2022, paciente com CHC multinodular, sem invasão vascular nem doença extra-hepática, função hepática preservada e assintomático, está no estádio:",
+   "enunciado": "CHC com cinco nódulos nos dois lobos, porta aberta, sem metástase, Child A, sem sintomas. Qual dado mudaria a escolha de quimioembolização para tratamento sistêmico?",
    "opcoes": [
-    "B (intermediário); TACE é a opção usual",
-    "A (precoce); ressecção",
-    "C (avançado); terapia sistêmica",
-    "0 (muito precoce); ablação"
+    "Padrão difuso e infiltrativo",
+    "Idade de 72 anos",
+    "Hepatite C curada",
+    "Nódulos bem definidos",
+    "Alfafetoproteína normal"
    ],
    "correta": 0,
-   "explicacao": "Multinodular sem invasão vascular ou extra-hepática = **BCLC B**, tratamento usual com **quimioembolização (TACE)**.",
+   "explicacao": "O estágio **B** do BCLC 2022 tem três grupos: **transplante** por critérios ampliados, **TACE** se há nódulos definidos e fluxo portal preservado, e **sistêmico** se é **difuso**, infiltrativo e extenso.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Pelo BCLC 2022, um nódulo único de 1,8 cm em paciente com função hepática preservada e assintomático é estádio:",
+   "enunciado": "Cirrótico Child A sem sintomas, com nódulo LR-5 único de 1,8 cm, longe de vasos. Estágio BCLC e chance do tratamento:",
    "opcoes": [
-    "0 (muito precoce)",
-    "A (precoce)",
-    "B (intermediário)",
-    "C (avançado)"
+    "0; tratamento curativo",
+    "A; só paliativo",
+    "B; quimioembolização",
+    "C; sistêmico",
+    "D; suporte"
    ],
    "correta": 0,
-   "explicacao": "**Nódulo único ≤ 2 cm**, função preservada, PS 0 = **BCLC 0**: ablação ou ressecção.",
+   "explicacao": "**BCLC 0**: único, **≤ 2 cm**, função preservada, PS 0. **Ablação** ou ressecção têm intenção **curativa**. Mesmo curado, o fígado segue em risco: vigilância com imagem a cada 3 a 6 meses.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Pelo LI-RADS v2018, o crescimento limiar é definido como:",
+   "enunciado": "Nódulo de 10 mm em janeiro mede 16 mm em junho. Outro passou de 20 para 26 mm no mesmo período. Pelo LI-RADS v2018, qual tem crescimento limiar?",
    "opcoes": [
-    "Aumento ≥ 50% do tamanho em ≤ 6 meses",
-    "Aumento ≥ 100% em 12 meses",
-    "Qualquer aumento em 3 meses",
-    "Aumento ≥ 5 mm em qualquer intervalo"
+    "Só o primeiro",
+    "Só o segundo",
+    "Os dois",
+    "Nenhum",
+    "Só com biópsia se define"
    ],
    "correta": 0,
-   "explicacao": "**Crescimento limiar**: aumento ≥ 50% em ≤ 6 meses. É achado maior.",
+   "explicacao": "O critério é aumento **≥ 50%** em **≤ 6 meses**. O primeiro cresceu **60%**; o segundo, **30%**. O limiar por nódulo **novo** saiu na v2018. É achado **maior**, como lavagem e cápsula.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Adolescente de 17 anos, sem hepatopatia, com massa hepática grande e lobulada, cicatriz central hipointensa em T2 e calcificações. A hipótese principal é:",
+   "enunciado": "Rapaz de 17 anos sem doença hepática: massa de 12 cm, cicatriz central escura em T2, com cálcio, e linfonodos no hilo. Que achado afasta hiperplasia nodular focal?",
    "opcoes": [
-    "Carcinoma fibrolamelar",
-    "Hiperplasia nodular focal",
-    "Hepatoblastoma",
-    "Adenoma hepatocelular"
+    "Cicatriz escura e com cálcio",
+    "Realce arterial intenso",
+    "Contorno lobulado",
+    "Idade jovem",
+    "Fígado sem cirrose"
    ],
    "correta": 0,
-   "explicacao": "Jovem sem cirrose, massa grande com **cicatriz hipointensa em T2 e calcificada**: **fibrolamelar**. Na HNF a cicatriz é hiperintensa em T2 e não calcifica.",
+   "explicacao": "Na **hiperplasia nodular focal**, a cicatriz é **clara** em T2, realça tarde e quase não calcifica. O **fibrolamelar** tem cicatriz **fibrosa**, cálcio e **linfonodos**. A alfafetoproteína costuma ser **normal**.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Massa hepática com realce periférico na fase arterial, realce central progressivo na fase tardia, retração capsular e dilatação biliar a montante. A hipótese mais provável é:",
+   "enunciado": "Massa de 6 cm com realce em anel, que se preenche aos poucos, com cápsula do fígado puxada e ductos dilatados atrás. Não há cirrose. Por que não é hemangioma?",
    "opcoes": [
-    "Colangiocarcinoma intra-hepático formador de massa",
-    "Hemangioma",
-    "CHC clássico",
-    "Abscesso hepático"
+    "O hemangioma não retrai nem obstrui ductos",
+    "O hemangioma não realça em nenhuma fase",
+    "O hemangioma é escuro em T2",
+    "O hemangioma sempre calcifica",
+    "O hemangioma só ocorre em crianças"
    ],
    "correta": 0,
-   "explicacao": "Realce **central tardio** (estroma fibroso), **retração capsular** e **dilatação biliar**: **colangiocarcinoma** formador de massa.",
+   "explicacao": "O **colangiocarcinoma** formador de massa tem centro **fibroso**, de realce **tardio**, **retração** capsular e ductos dilatados. O hemangioma segue a **aorta** em nódulos periféricos e é muito **claro** em T2.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Qual tumor primário costuma causar metástases hepáticas hipervasculares?",
+   "enunciado": "Paciente com lesões hepáticas vistas só na fase arterial. Entre os tumores abaixo, qual primário é o mais provável?",
    "opcoes": [
-    "Tumor neuroendócrino",
-    "Adenocarcinoma de cólon",
-    "Adenocarcinoma gástrico",
-    "Adenocarcinoma de pâncreas"
+    "Neuroendócrino do pâncreas",
+    "Adenocarcinoma do cólon",
+    "Adenocarcinoma do estômago",
+    "Carcinoma de esôfago",
+    "Adenocarcinoma do pâncreas"
    ],
    "correta": 0,
-   "explicacao": "Hipervasculares: **neuroendócrinos**, células renais, melanoma, tireoide, coriocarcinoma. Adenocarcinomas digestivos dão metástases hipovasculares.",
+   "explicacao": "Metástases **hipervasculares**: **neuroendócrino**, **rim** (células claras), melanoma, tireoide, coriocarcinoma e parte das de mama. Podem ficar **iguais** ao fígado na fase portal: incluir a fase **arterial** nesses pacientes.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Metástases hepáticas com calcificações sugerem principalmente:",
+   "enunciado": "TC sem contraste de paciente com câncer: vários nódulos hepáticos com cálcio fino e granular. Nunca fez tratamento. Qual primário procurar primeiro?",
    "opcoes": [
-    "Adenocarcinoma mucinoso (cólon, estômago, ovário)",
-    "Melanoma",
+    "Carcinoma mucinoso do cólon",
     "Carcinoma de células renais",
+    "Melanoma",
+    "Carcinoma de pulmão de pequenas células",
     "Linfoma"
    ],
    "correta": 0,
-   "explicacao": "Metástases calcificadas: **adenocarcinoma mucinoso** (cólon, estômago, ovário) e, mais raramente, osteossarcoma.",
+   "explicacao": "Tumores **mucinosos** de **cólon**, estômago e **ovário** são a principal causa. **Osteossarcoma**, tireoide medular e neuroendócrino também calcificam. Cálcio **após** quimioterapia pode indicar resposta.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Paciente com metástases hepáticas difusas de câncer de mama em quimioterapia desenvolve contorno hepático nodular e retração. Esse aspecto é chamado de:",
+   "enunciado": "Mulher tratada de metástases hepáticas de mama: fígado antes liso agora é nodular, retraído, com caudado grande e varizes. Nunca bebeu e tem sorologias negativas. O que houve?",
    "opcoes": [
     "Pseudocirrose",
-    "Cirrose alcoólica",
-    "Síndrome de Budd-Chiari",
-    "Hiperplasia nodular regenerativa"
+    "Hepatite autoimune",
+    "Cirrose biliar",
+    "Hemocromatose",
+    "Budd-Chiari agudo"
    ],
    "correta": 0,
-   "explicacao": "**Pseudocirrose**: retração e contorno nodular após tratamento de metástases difusas, classicamente de **mama**.",
+   "explicacao": "A **pseudocirrose** vem de cicatriz e **regeneração** após quimioterapia, sobretudo no câncer de **mama**. Pode causar hipertensão **portal** real. O quadro dificulta medir resposta e pode ser lido como **progressão**.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Trabalhador exposto a cloreto de vinila com massas hepáticas múltiplas, heterogêneas, com hemorragia e realce progressivo. A hipótese é:",
+   "enunciado": "Homem que trabalhou com resina de PVC tem várias massas hepáticas, com sangue e realce periférico irregular que avança. Dor súbita e queda da pressão. Que cuidado tomar?",
    "opcoes": [
-    "Angiossarcoma",
-    "Hemangioma gigante",
+    "Evitar biópsia sem preparo",
+    "Dar alta, por ser hemangioma",
+    "Fazer punção para drenar",
+    "Tratar como abscesso",
+    "Classificar como LR-5"
+   ],
+   "correta": 0,
+   "explicacao": "**Cloreto de vinila**, **Thorotrast** e **arsênio** ligam-se ao **angiossarcoma**, que imita hemangioma. Tem risco de **sangrar** e romper. Realce não acompanha a **aorta**, há sangue e cresce rápido.",
+   "ref": "Gore & Levine — Tumores hepáticos malignos"
+  },
+  {
+   "enunciado": "Mulher de 40 anos com nódulos na periferia do fígado, que se juntam, puxam a cápsula e têm uma veia que termina na borda. O estado geral é bom. O diagnóstico é:",
+   "opcoes": [
     "Hemangioendotelioma epitelioide",
-    "Hepatoblastoma"
+    "Metástases de cólon",
+    "Hemangiomas múltiplos",
+    "Abscessos por fungos",
+    "Hiperplasia nodular focal múltipla"
    ],
    "correta": 0,
-   "explicacao": "**Cloreto de vinila, Thorotrast e arsênio** associam-se ao **angiossarcoma**: massas hemorrágicas com realce heterogêneo progressivo.",
+   "explicacao": "O sinal do **pirulito** é a veia que para na lesão. Lesões **periféricas** que coalescem, com alvo em T2 e **retração** capsular, completam o quadro. Tem curso **variável**; o **transplante** é opção mesmo com muitas lesões.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Nódulos hepáticos periféricos, subcapsulares, que coalescem, com retração capsular e uma veia terminando na borda da lesão (sinal do pirulito). O diagnóstico é:",
+   "enunciado": "Menino de 2 anos, nascido prematuro com 900 g, tem massa hepática com cálcio e alfafetoproteína de 200.000. Qual sistema define a extensão antes da quimioterapia?",
    "opcoes": [
-    "Hemangioendotelioma epitelioide",
-    "Metástases de mama",
-    "Linfoma",
-    "Colangiocarcinoma hilar"
+    "PRETEXT",
+    "LI-RADS",
+    "Couinaud-Bismuth",
+    "Barcelona (BCLC)",
+    "Milão"
    ],
    "correta": 0,
-   "explicacao": "Nódulos **periféricos coalescentes**, **retração capsular** e **sinal do pirulito**: **hemangioendotelioma epitelioide**.",
+   "explicacao": "O **hepatoblastoma** surge em geral **antes dos 3 anos**; **baixo peso** ao nascer e Beckwith-Wiedemann elevam o risco. O **PRETEXT** conta seções do fígado livres. Alfafetoproteína **muito baixa** (< 100) indica pior prognóstico.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Criança de 2 anos com massa hepática volumosa, heterogênea, com calcificações e alfafetoproteína muito elevada. A hipótese mais provável é:",
+   "enunciado": "Menina de 8 anos com massa hepática de 14 cm. A TC mostra densidade de água; a US mostra tecido sólido. Alfafetoproteína normal. O que evitar?",
    "opcoes": [
-    "Hepatoblastoma",
-    "Sarcoma embrionário indiferenciado",
-    "Hemangioendotelioma infantil",
-    "Carcinoma fibrolamelar"
+    "Tratar como cisto",
+    "Fazer RM",
+    "Fazer biópsia",
+    "Pedir TC de tórax",
+    "Encaminhar à oncologia"
    ],
    "correta": 0,
-   "explicacao": "Criança pequena (em geral < 3 anos), **AFP muito alta** e calcificações: **hepatoblastoma**.",
+   "explicacao": "A **discordância** (cisto na TC e RM, **sólido** na US) é típica do **sarcoma embrionário indiferenciado**, pelo tecido **mixoide**. Idade de **6 a 10 anos**. Diferencial: cisto hidático e hamartoma mesenquimal.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   },
   {
-   "enunciado": "Criança de 8 anos com massa hepática que parece cística na TC e na RM, mas sólida no US. A hipótese é:",
+   "enunciado": "RM com gadoxetato em cirrótico: nódulo com realce arterial, igual ao fígado na fase portal e escuro aos 3 minutos. O residente marca lavagem. O erro é:",
    "opcoes": [
-    "Sarcoma embrionário indiferenciado",
-    "Hepatoblastoma",
-    "Cisto hidático",
-    "Hamartoma mesenquimal"
+    "A lavagem só vale na fase portal",
+    "A lavagem só vale na fase arterial",
+    "A lavagem só vale aos 20 minutos",
+    "O gadoxetato não mostra lavagem",
+    "A lavagem exige difusão"
    ],
    "correta": 0,
-   "explicacao": "A **discordância** (cístico na TC/RM, sólido no US), pelo estroma mixoide, é típica do **sarcoma embrionário indiferenciado**, em crianças de 6 a 10 anos.",
-   "ref": "Gore & Levine — Tumores hepáticos malignos"
-  },
-  {
-   "enunciado": "Na RM com gadoxetato (contraste hepatobiliar), a lavagem do CHC para fins de LI-RADS deve ser avaliada:",
-   "opcoes": [
-    "Somente na fase portal",
-    "Na fase transicional",
-    "Na fase hepatobiliar",
-    "Em qualquer fase após a arterial"
-   ],
-   "correta": 0,
-   "explicacao": "Com gadoxetato, o parênquima começa a captar na fase **transicional**; por isso a **lavagem** só conta na **fase portal**. A hipointensidade na fase hepatobiliar é achado **auxiliar**.",
+   "explicacao": "Com **gadoxetato**, o fígado já capta na fase de **transição** (2 a 5 minutos), e o nódulo parece lavar. Só a fase **portal** conta. Escuro na transição ou na fase **hepatobiliar** é achado **auxiliar**.",
    "ref": "Gore & Levine — Tumores hepáticos malignos"
   }
  ],

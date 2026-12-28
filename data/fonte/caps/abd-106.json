@@ -31,63 +31,68 @@
  ],
  "questoes": [
   {
-   "enunciado": "Órgão sólido mais frequentemente lesado no trauma abdominal fechado:",
+   "enunciado": "Queda de bicicleta com dor no ombro esquerdo e fratura da 10ª costela esquerda. Qual órgão investigar primeiro e o que explica a dor no ombro?",
    "opcoes": [
-    "Baço",
-    "Pâncreas",
-    "Rim",
-    "Adrenal"
+    "Baço; irritação do diafragma",
+    "Rim; compressão do ureter",
+    "Estômago; refluxo ácido",
+    "Pâncreas; irritação do celíaco",
+    "Cólon; distensão por gás"
    ],
    "correta": 0,
-   "explicacao": "O baço é o órgão sólido mais lesado no trauma fechado (às vezes empatado com o fígado).",
+   "explicacao": "O **baço** é o órgão sólido mais lesado no trauma **fechado**, junto com o fígado. O sangue sob o diafragma dá dor referida no ombro (sinal de **Kehr**), via nervo **frênico**. Costelas 9 a 12 são marco.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Paciente politraumatizado instável com FAST mostrando líquido no espaço esplenorrenal. Conduta:",
+   "enunciado": "Trauma fechado, pressão de 75/40 mmHg sem resposta ao volume. FAST com líquido entre o baço e o rim. O próximo passo é:",
    "opcoes": [
-    "Laparotomia sem TC",
-    "TC com três fases antes de qualquer decisão",
-    "RM de abdome",
-    "Observação com hemoglobina seriada"
+    "Laparotomia",
+    "TC de corpo inteiro",
+    "Embolização esplênica",
+    "Repetir o FAST em 6 horas",
+    "Lavado peritoneal"
    ],
    "correta": 0,
-   "explicacao": "No instável com FAST positivo, a conduta é cirúrgica; a TC é reservada ao paciente estável.",
+   "explicacao": "**Instável** com FAST **positivo** vai à cirurgia. A **TC** é para quem está estável ou responde. A **embolização** não é opção em quem não responde. FAST **negativo** em instável pede buscar pelve, tórax e retroperitônio.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Fase de TC mais confiável para avaliar o parênquima esplênico no trauma:",
+   "enunciado": "TC de trauma com fase arterial e portal. Que papel cabe a cada fase no baço?",
    "opcoes": [
-    "Venosa portal",
-    "Arterial precoce",
-    "Sem contraste",
-    "Excretora de 10 minutos"
+    "Arterial, vasos; portal, parênquima",
+    "Arterial, parênquima; portal, vasos",
+    "As duas só para parênquima",
+    "Arterial, urina; portal, bile",
+    "Portal, só osso"
    ],
    "correta": 0,
-   "explicacao": "Na fase arterial o baço normal tem realce heterogêneo, que pode simular lesão.",
+   "explicacao": "A fase **portal** (cerca de 70 s) mostra **laceração** e hematoma. A **arterial** mostra melhor **pseudoaneurisma**, que some na portal ao igualar o baço. Usar só a arterial cria **falsas** lacerações.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "TC em fase arterial mostra realce esplênico heterogêneo em faixas alternadas, sem líquido livre; na fase portal o baço é homogêneo. Interpretação:",
+   "enunciado": "TC só em fase arterial, após queda leve: baço com faixas claras e escuras, sem líquido. O residente laudou laceração grau III. O que faltou?",
    "opcoes": [
-    "Padrão normal da fase arterial",
-    "Laceração grau III",
-    "Infarto múltiplo",
-    "Baço fragmentado"
+    "Fase portal",
+    "Contraste oral",
+    "Corte em expiração",
+    "Contraste retal",
+    "Reconstrução óssea"
    ],
    "correta": 0,
-   "explicacao": "O padrão em zebra ou moiré da fase arterial reflete diferenças de fluxo na polpa vermelha.",
+   "explicacao": "O realce em **zebra** é normal na fase **arterial** e some na portal. Laceração verdadeira **persiste** e quase sempre tem líquido ou hematoma. Baixo débito cardíaco **prolonga** o padrão.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "TC axial na fase portal (imagem) em trauma fechado. O achado no polo inferior do baço corresponde a:",
+   "enunciado": "Observe a TC da laceração no polo inferior do baço. Pressão e pulso normais. Qual conduta é a preferida?",
    "opcoes": [
-    "Laceração parenquimatosa com líquido ou sangue junto ao contorno",
-    "Baço acessório",
-    "Fenda congênita lisa",
-    "Infarto embólico antigo"
+    "Tratamento não operatório",
+    "Esplenectomia imediata",
+    "Drenagem percutânea",
+    "Laparoscopia diagnóstica",
+    "Alta no mesmo dia"
    ],
    "correta": 0,
-   "explicacao": "Irregularidade hipodensa do parênquima com faixa de líquido junto à borda: ruptura esplênica.",
+   "explicacao": "No paciente **estável**, sem peritonite, preserva-se o baço, com vigilância e repouso. O **grau** e a lesão **vascular** definem se há embolização. Preservar evita **sepse** por germes encapsulados.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço",
    "img": {
     "src": "img/tc_ruptura_esplenica_axial.jpg",
@@ -98,27 +103,29 @@
    }
   },
   {
-   "enunciado": "Hematoma subcapsular se diferencia do líquido perisplênico livre porque:",
+   "enunciado": "TC: líquido denso junto ao baço. Em um caso, a borda do baço está achatada; em outro, está normal, com líquido ao redor. O primeiro caso é:",
    "opcoes": [
-    "Comprime e aplaina o contorno do parênquima",
-    "Tem sempre gás",
-    "Nunca é hiperdenso",
-    "Só aparece na fase arterial"
+    "Hematoma subcapsular",
+    "Hemoperitônio livre",
+    "Ascite loculada",
+    "Derrame pleural",
+    "Abscesso"
    ],
    "correta": 0,
-   "explicacao": "O hematoma subcapsular, contido pela cápsula, deforma o contorno do baço.",
+   "explicacao": "O hematoma **subcapsular** fica preso e **deforma** o baço, em crescente. O sangue **livre** contorna sem apertar. A percentagem da **superfície** dá o grau: < 10%, I; 10 a 50%, II; > 50%, III.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "TC (imagem) mostra coleção em crescente envolvendo o baço, com deformidade do contorno, e sangue intraperitoneal. Achados:",
+   "enunciado": "Observe a TC com coleção em crescente ao redor do baço e sangue no peritônio. O que a presença de sangue no peritônio mostra sobre a cápsula?",
    "opcoes": [
-    "Hematoma subcapsular e hemoperitônio",
-    "Ascite simples",
-    "Esplenose",
-    "Baço errante"
+    "Que ela se rompeu",
+    "Que está intacta",
+    "Que está calcificada",
+    "Que não existe nessa área",
+    "Que está inflamada"
    ],
    "correta": 0,
-   "explicacao": "Hematoma subcapsular por ruptura traumática, associado a hemoperitônio.",
+   "explicacao": "Sangue **fora** do baço prova ruptura da **cápsula**. Pela AAST 2018, hematoma subcapsular **roto** ou > 50% é grau **III**. Hematoma contido pode **romper** dias depois.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço",
    "img": {
     "src": "img/abd_trauma_baco_hematoma.jpg",
@@ -129,135 +136,146 @@
    }
   },
   {
-   "enunciado": "Atenuação típica do coágulo no hemoperitônio:",
+   "enunciado": "TC de trauma: líquido de 38 UH na goteira esquerda e de 60 UH junto ao baço. Hematócrito normal. Em paciente com anemia grave, o que mudaria?",
    "opcoes": [
-    "45-70 UH",
-    "0-10 UH",
-    "-100 UH",
-    "Acima de 300 UH"
+    "Os valores seriam menores",
+    "Os valores seriam maiores",
+    "Os valores não mudariam",
+    "O sangue ficaria negativo",
+    "O coágulo ficaria invisível em toda TC"
    ],
    "correta": 0,
-   "explicacao": "Sangue não coagulado mede cerca de 30-45 UH e coágulo 45-70 UH.",
+   "explicacao": "A densidade vem da **hemoglobina**. Sangue **solto**: 30 a 45 UH; **coágulo**: 45 a 70. Em **anemia**, sangue agudo pode medir menos de 30 UH e parecer ascite ou urina.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "O sinal do coágulo sentinela indica:",
+   "enunciado": "Politrauma com sangue ao redor do fígado, do baço e na pelve. O mais denso está na loja esplênica, mas o baço parece normal na fase arterial. O que concluir?",
    "opcoes": [
-    "A fonte do sangramento, onde o hematoma é mais denso",
-    "Sangramento ativo sempre arterial",
-    "Ruptura de víscera oca",
-    "Infecção da coleção"
+    "A origem provável é o baço",
+    "A origem é a pelve",
+    "A origem é o fígado",
+    "O sangue veio do tórax",
+    "Não há sangramento"
    ],
    "correta": 0,
-   "explicacao": "O hematoma de maior atenuação fica junto ao órgão que sangrou.",
+   "explicacao": "O **coágulo sentinela** fica junto à **origem**. Rever o baço na fase **portal**, com janela estreita. Lesão pequena de **mesentério** ou alça também pode ter o coágulo como única pista.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Foco hiperdenso no baço que aumenta e muda de forma na fase tardia, espalhando-se no peritônio. Diagnóstico e grau AAST 2018:",
-   "opcoes": [
-    "Sangramento ativo intraperitoneal; grau V",
-    "Pseudoaneurisma; grau II",
-    "Hematoma intraparenquimatoso; grau I",
-    "Fenda congênita; sem lesão"
-   ],
-   "correta": 0,
-   "explicacao": "Sangramento ativo além do baço, para o peritônio, é grau V.",
-   "ref": "Gore & Levine — Trauma e cirurgia do baço"
-  },
-  {
-   "enunciado": "Foco arredondado no baço que acompanha a atenuação da aorta em todas as fases e não muda de forma na fase tardia:",
-   "opcoes": [
-    "Pseudoaneurisma (lesão vascular contida)",
-    "Sangramento ativo livre",
-    "Calcificação",
-    "Hematoma subcapsular"
-   ],
-   "correta": 0,
-   "explicacao": "A lesão vascular contida não cresce nem se dispersa; na AAST 2018 eleva o grau a IV.",
-   "ref": "Gore & Levine — Trauma e cirurgia do baço"
-  },
-  {
-   "enunciado": "Laceração esplênica de 1,5 cm com pseudoaneurisma intraparenquimatoso. Grau AAST 2018:",
-   "opcoes": [
-    "IV",
-    "I",
-    "II",
-    "III"
-   ],
-   "correta": 0,
-   "explicacao": "Qualquer lesão vascular (pseudoaneurisma ou fístula AV) eleva o grau para pelo menos IV.",
-   "ref": "Gore & Levine — Trauma e cirurgia do baço"
-  },
-  {
-   "enunciado": "Laceração esplênica de 4 cm de profundidade sem lesão vascular. Grau AAST 2018:",
-   "opcoes": [
-    "III",
-    "I",
-    "II",
-    "V"
-   ],
-   "correta": 0,
-   "explicacao": "Laceração > 3 cm é grau III.",
-   "ref": "Gore & Levine — Trauma e cirurgia do baço"
-  },
-  {
-   "enunciado": "Hematoma subcapsular envolvendo 30% da superfície esplênica, sem outras lesões. Grau AAST:",
-   "opcoes": [
-    "II",
-    "I",
-    "III",
-    "IV"
-   ],
-   "correta": 0,
-   "explicacao": "Hematoma subcapsular de 10-50% da superfície é grau II.",
-   "ref": "Gore & Levine — Trauma e cirurgia do baço"
-  },
-  {
-   "enunciado": "Baço fragmentado em múltiplos pedaços. Grau AAST:",
+   "enunciado": "Foco de contraste no baço, na fase arterial, cresce e escorre para o peritônio na portal. Pela AAST 2018, o grau é:",
    "opcoes": [
     "V",
-    "III",
     "IV",
-    "II"
+    "III",
+    "II",
+    "I"
    ],
    "correta": 0,
-   "explicacao": "O baço fragmentado (shattered spleen) é grau V.",
+   "explicacao": "Sangramento **ativo** que passa do baço para o **peritônio** é grau **V**, mesmo com laceração pequena. Se ficar **contido** no baço, é **IV**. No **fígado**, o mesmo achado é IV: as escalas diferem.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Hematoma intraparenquimatoso de 6 cm sem lesão vascular. Grau AAST:",
+   "enunciado": "Foco redondo no baço: 280 UH na fase arterial, igual à aorta; na portal, 140 UH, igual à aorta, sem mudar de forma. A conduta no paciente estável é:",
    "opcoes": [
+    "Embolização",
+    "Observar sem nova imagem",
+    "Drenagem",
+    "Biópsia",
+    "Alta em 24 horas"
+   ],
+   "correta": 0,
+   "explicacao": "É **pseudoaneurisma** ou **fístula**: segue a **aorta** e não se espalha. Eleva o grau a **IV** e tem risco de **ruptura tardia**. Muitos aparecem só na TC de controle, em **48 a 72 horas**.",
+   "ref": "Gore & Levine — Trauma e cirurgia do baço"
+  },
+  {
+   "enunciado": "Laceração esplênica de 1,5 cm de profundidade com pseudoaneurisma de 8 mm. O residente deu grau II pela profundidade. O grau correto na AAST 2018 é:",
+   "opcoes": [
+    "IV",
+    "II",
     "III",
     "I",
-    "II",
     "V"
    ],
    "correta": 0,
-   "explicacao": "Hematoma intraparenquimatoso ≥ 5 cm é grau III.",
+   "explicacao": "Vale o **maior** critério. Qualquer **lesão vascular** contida leva a **IV**. A versão antiga ignorava esse achado, que prevê **falha** do tratamento sem cirurgia. Sem ele, 1 a 3 cm seria **II**.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Na classificação da WSES, a classe IV corresponde a:",
+   "enunciado": "TC na fase portal: laceração esplênica de 4 cm de profundidade, sem lesão vascular nem perda de perfusão. Qual é o grau, e o que o elevaria a IV?",
    "opcoes": [
-    "Qualquer grau anatômico com instabilidade hemodinâmica",
-    "AAST IV estável",
-    "AAST I-II",
-    "Lesão esplênica em criança"
+    "III; perda de mais de 25% da perfusão",
+    "II; laceração de 5 cm",
+    "III; hematoma subcapsular de 60%",
+    "IV; já é o máximo",
+    "II; líquido na pelve"
    ],
    "correta": 0,
-   "explicacao": "A WSES combina anatomia e fisiologia; a instabilidade define a classe IV e indica cirurgia.",
+   "explicacao": "Laceração **> 3 cm** é **III**. O **IV** exige lesão vascular **contida** ou laceração que atinge vasos do hilo com **desvascularização > 25%**. Hematoma subcapsular > 50% ainda é III.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "TC coronal com protocolo de duplo bolus (imagem) em trauma. O achado mais marcante é:",
+   "enunciado": "Hematoma subcapsular cobre 30% do baço, não roto. Há laceração de 0,8 cm. Pela AAST, o grau é:",
    "opcoes": [
-    "Ruptura esplênica com abundante líquido livre intraperitoneal",
-    "Pneumoperitônio",
-    "Esplenose",
-    "Baço normal"
+    "II",
+    "I",
+    "III",
+    "IV",
+    "V"
    ],
    "correta": 0,
-   "explicacao": "Ruptura aguda com hemoperitônio volumoso.",
+   "explicacao": "Subcapsular: **< 10%** I; **10 a 50%** II; **> 50%** ou roto III. Intraparenquimatoso: **< 5 cm** II; **≥ 5 cm** III. Laceração **< 1 cm** é I. Usa-se o **maior** grau encontrado.",
+   "ref": "Gore & Levine — Trauma e cirurgia do baço"
+  },
+  {
+   "enunciado": "TC de politrauma: baço dividido em vários fragmentos, alguns sem realce. O paciente está com pressão normal após um litro de soro. Qual é o grau e a conduta inicial?",
+   "opcoes": [
+    "V; embolizar ou operar",
+    "V; observar em enfermaria",
+    "IV; só repouso em enfermaria",
+    "V; observar sem monitorar",
+    "II; TC em 1 mês"
+   ],
+   "correta": 0,
+   "explicacao": "O baço **estilhaçado** é grau **V**. A decisão depende da **hemodinâmica**: quem fica estável pode ser embolizado e vigiado em unidade **intensiva**, com alta taxa de **falha**. Instável vai à cirurgia.",
+   "ref": "Gore & Levine — Trauma e cirurgia do baço"
+  },
+  {
+   "enunciado": "Hematoma de 6 cm no interior do baço, sem lesão vascular e com cápsula intacta. Pela AAST, o grau e o motivo são:",
+   "opcoes": [
+    "III; hematoma de 5 cm ou mais",
+    "II; cápsula intacta",
+    "IV; tamanho acima de 5 cm",
+    "I; sem hemoperitônio",
+    "V; risco de ruptura"
+   ],
+   "correta": 0,
+   "explicacao": "Hematoma **intraparenquimatoso ≥ 5 cm** é **III**; menor, **II**. Hematomas grandes merecem **reimagem**, pois podem crescer ou esconder **pseudoaneurisma**.",
+   "ref": "Gore & Levine — Trauma e cirurgia do baço"
+  },
+  {
+   "enunciado": "Dois pacientes têm laceração esplênica grau II. Um está com 120/80 mmHg; o outro, com 70/40 mmHg. Na classificação da WSES, eles são:",
+   "opcoes": [
+    "Classe I e classe IV",
+    "Classe II nos dois",
+    "Classe I nos dois",
+    "Classe II e classe III",
+    "Classe IV nos dois"
+   ],
+   "correta": 0,
+   "explicacao": "A **WSES** junta anatomia e **fisiologia**. Classe **I**: AAST I e II estável; **II**: III estável; **III**: IV e V estável; **IV**: qualquer grau **instável**, que vai à cirurgia.",
+   "ref": "Gore & Levine — Trauma e cirurgia do baço"
+  },
+  {
+   "enunciado": "Observe a TC coronal com ruptura do baço e muito líquido livre. A pressão está em 125/80 mmHg. O volume de sangue, sozinho, obriga a operar?",
+   "opcoes": [
+    "Não; decide a estabilidade",
+    "Sim; acima de 500 mL",
+    "Sim; em qualquer volume",
+    "Não; o sangue some em 1 dia",
+    "Sim; se chegar à pelve"
+   ],
+   "correta": 0,
+   "explicacao": "**Hemoperitônio** grande aumenta a chance de **falha**, mas não obriga à cirurgia no estável. Procurar lesão **vascular** e considerar **embolização**. O **duplo bolus** junta vasos e parênquima em uma só aquisição.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço",
    "img": {
     "src": "img/abd_trauma_baco_coronal.jpg",
@@ -268,99 +286,107 @@
    }
   },
   {
-   "enunciado": "Paciente estável com lesão esplênica e blush arterial na TC. Segundo o consenso WSES 2022, a primeira intervenção é:",
+   "enunciado": "Trauma esplênico grau III, estável, com blush na TC. A arteriografia não mostra o blush. Pelo consenso WSES 2022, a melhor opção é:",
    "opcoes": [
-    "Embolização da artéria esplênica",
-    "Esplenectomia imediata",
-    "Observação sem intervenção",
-    "Repetir TC em 7 dias"
+    "Embolizar mesmo assim",
+    "Retirar o cateter e dar alta",
+    "Esplenectomia",
+    "Repetir só o FAST",
+    "Heparina"
    ],
    "correta": 0,
-   "explicacao": "A embolização é a primeira linha no estável com blush, em qualquer grau (Podda et al., 2022).",
+   "explicacao": "No estável com **blush** na TC, a **embolização** é a primeira linha em qualquer grau, mesmo se o achado não se repete: o espasmo **esconde** a lesão. A via é proximal, distal ou combinada.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Momento de reimagem sugerido pelo consenso WSES 2022 nas lesões AAST III ou maiores tratadas sem cirurgia:",
+   "enunciado": "Lesão esplênica AAST III em tratamento sem cirurgia, sem sintomas. Pelo consenso WSES 2022, quando repetir a imagem e o que buscar?",
    "opcoes": [
-    "48-72 horas",
-    "2 semanas",
-    "3 meses",
-    "Não há reimagem"
+    "48 a 72 horas; lesão vascular",
+    "7 dias; cicatriz",
+    "12 horas; sangue livre",
+    "30 dias; tamanho do baço",
+    "Nunca; só com sintomas"
    ],
    "correta": 0,
-   "explicacao": "CEUS ou TC em 48-72 h detecta complicações vasculares, como pseudoaneurisma.",
+   "explicacao": "**TC** ou US com contraste em **48 a 72 horas** nas lesões **≥ III** mostra **pseudoaneurisma** que não havia antes. No **fígado**, a rotina é menos apoiada. Em **crianças**, o risco tardio é menor.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Na embolização proximal da artéria esplênica, a perfusão do baço é mantida por:",
+   "enunciado": "Embolização proximal da artéria esplênica com tampão. A TC seguinte mostra o baço todo irrigado. Por qual caminho?",
    "opcoes": [
-    "Colaterais (gástricas curtas, gastroepiploica, pancreáticas)",
-    "Veia esplênica",
-    "Artéria renal",
-    "Artéria frênica inferior direita"
+    "Gástricas curtas",
+    "Mesentérica inferior",
+    "Renal esquerda",
+    "Lombares",
+    "Veia esplênica"
    ],
    "correta": 0,
-   "explicacao": "A oclusão do tronco reduz a pressão de perfusão; as colaterais mantêm o baço viável.",
+   "explicacao": "A oclusão **proximal** só **reduz a pressão** e deixa a lesão coagular. As **colaterais** (gástricas curtas, gastroepiploica esquerda, pancreáticas) mantêm o baço. O tampão fica depois da **pancreática dorsal**.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Comparada à embolização proximal, a embolização distal (seletiva) associa-se mais a:",
+   "enunciado": "Após embolização seletiva de pseudoaneurisma no polo superior, a TC mostra área em cunha sem realce, com bolhas de gás, sem febre. Como interpretar?",
    "opcoes": [
-    "Infartos segmentares",
-    "Ausência total de infarto",
-    "Trombose portal obrigatória",
-    "OPSI"
+    "Infarto esperado da técnica",
+    "Abscesso certo; operar",
+    "Ruptura do baço",
+    "Embolia gasosa",
+    "Recidiva do pseudoaneurisma"
    ],
    "correta": 0,
-   "explicacao": "A embolização seletiva é mais precisa, porém causa mais infartos e risco de abscesso.",
+   "explicacao": "A embolização **distal** causa mais **infartos** segmentares; a proximal, menos. **Gás** precoce pode vir do material. **Febre**, coleção com parede e gás que aumenta indicam **abscesso**.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Metanálise de 2025 sobre embolização profilática versus observação em lesões grau 3-5 mostrou:",
+   "enunciado": "Trauma esplênico grau IV, estável, sem blush. O cirurgião pergunta se embolizar de forma preventiva tem apoio. O que mostrou a metanálise de 2025?",
    "opcoes": [
-    "Redução de falha do tratamento e de mortalidade com a embolização",
-    "Aumento de mortalidade com a embolização",
-    "Nenhuma diferença em qualquer desfecho",
-    "Maior tempo de internação com a observação"
+    "Menos falha e menos morte",
+    "Mais falha e mais morte",
+    "Nenhuma diferença",
+    "Só menos dias de internação",
+    "Benefício só no grau I"
    ],
    "correta": 0,
-   "explicacao": "OR 0,43 para falha e 0,63 para mortalidade (Nann et al., 2025).",
+   "explicacao": "Nas lesões graus **3 a 5**, a embolização **profilática** teve menos **falha** (OR 0,43) e menor **mortalidade** (OR 0,63) que só observar (**Nann**, 2025). São sobretudo estudos **observacionais**: há risco de viés.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Registro alemão de 2024 sobre trauma esplênico fechado mostrou que a angioembolização foi:",
+   "enunciado": "Um registro alemão de 2024 comparou a prática com as diretrizes no trauma esplênico fechado. Qual foi o principal desvio encontrado?",
    "opcoes": [
-    "Pouco usada (cerca de 1%), com muitas esplenectomias nas lesões AAST ≥ 3",
-    "Usada em mais da metade dos casos",
-    "Associada a mortalidade de 50%",
-    "Proibida pelas diretrizes"
+    "Pouco uso de embolização",
+    "Excesso de embolização",
+    "Falta de TC no estável",
+    "Excesso de drenagem",
+    "Pouca cirurgia no instável"
    ],
    "correta": 0,
-   "explicacao": "A prática real se afastou das diretrizes (Kölbel et al., 2024).",
+   "explicacao": "A embolização foi usada em cerca de **1%**, com muitas **esplenectomias** nas lesões **≥ III** (**Kölbel**, 2024). Mostra que faltam **acesso** e equipe, e não evidência. O laudo que descreve lesão **vascular** ajuda a mudar isso.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Ruptura esplênica tardia (dias após o trauma) é explicada com frequência por:",
+   "enunciado": "Homem recebeu alta com laceração esplênica e volta no 8º dia, em choque. A primeira TC não tinha lesão vascular. O que mais explica a ruptura tardia?",
    "opcoes": [
-    "Crescimento de hematoma subcapsular ou ruptura de pseudoaneurisma",
-    "Esplenose",
-    "Fenda congênita",
-    "Baço acessório"
+    "Pseudoaneurisma formado depois",
+    "Trombose da veia esplênica",
+    "Linfoma oculto",
+    "Infecção por pneumococo",
+    "Hérnia do diafragma"
    ],
    "correta": 0,
-   "explicacao": "Por isso a reimagem das lesões de alto grau.",
+   "explicacao": "A ruptura **tardia** ocorre após **48 horas** por **pseudoaneurisma** que se forma ou por hematoma **subcapsular** que cresce. A **reimagem** nas lesões altas e a orientação de repouso reduzem o risco.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Imagem (US à esquerda e TC à direita) em paciente com suspeita de hematoma esplênico. A TC mostrou que a 'lesão' era:",
+   "enunciado": "Observe a US e a TC. A US sugeria hematoma ao redor do baço, mas a TC mostrou o lobo esquerdo do fígado. Que manobra na US teria evitado o erro?",
    "opcoes": [
-    "Lobo hepático esquerdo estendendo-se para a esquerda",
-    "Hematoma subcapsular",
-    "Esplenose",
-    "Pseudocisto"
+    "Seguir a lesão até o fígado",
+    "Usar só modo M",
+    "Comprimir a parede",
+    "Reduzir a frequência para 1 MHz",
+    "Deitar o paciente de bruços"
    ],
    "correta": 0,
-   "explicacao": "O lobo esquerdo alongado pode envolver o baço e imitar hematoma na US.",
+   "explicacao": "O lobo esquerdo **alongado** (em cauda de castor) pode **envolver** o baço e parece coleção **hipoecoica**. Mostrar continuidade com o **fígado**, vasos hepáticos no Doppler e deslize na **respiração** resolve.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço",
    "img": {
     "src": "img/us_tc_lobo_esquerdo_simula_hematoma.jpg",
@@ -371,27 +397,29 @@
    }
   },
   {
-   "enunciado": "Fenda esplênica congênita se diferencia de laceração por:",
+   "enunciado": "TC de trauma leve: corte profundo de 2 cm na borda superior do baço, com margens lisas e gordura dentro. Sem líquido. O laudo deve dizer:",
    "opcoes": [
-    "Margens lisas e arredondadas, sem líquido ou hematoma adjacente",
-    "Gás no interior",
-    "Realce tardio",
-    "Ser sempre múltipla e irregular"
+    "Fenda congênita",
+    "Laceração grau II",
+    "Infarto antigo",
+    "Hematoma subcapsular",
+    "Lesão vascular"
    ],
    "correta": 0,
-   "explicacao": "A laceração é irregular e acompanha-se de hemorragia.",
+   "explicacao": "As **fendas** são restos da lobulação **fetal**, na borda **superior**, com bordas lisas e **arredondadas** e gordura. A **laceração** é irregular, com hematoma. Em dúvida, comparar com exame **anterior**.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "TC (imagem) com nódulo de tecido com o mesmo realce do baço junto ao hilo esplênico, em homem sem trauma. Diagnóstico mais provável:",
+   "enunciado": "Observe a TC de homem sem trauma. O nódulo junto ao hilo tem o mesmo realce do baço. Se o nódulo estivesse dentro da cauda do pâncreas, qual tumor imitaria?",
    "opcoes": [
-    "Baço acessório (variante normal)",
-    "Metástase",
-    "Hematoma",
-    "Linfonodo necrótico"
+    "Neuroendócrino",
+    "Adenocarcinoma ductal",
+    "Cistoadenoma seroso",
+    "Tumor mucinoso papilífero",
+    "Lipoma"
    ],
    "correta": 0,
-   "explicacao": "Nódulo com comportamento idêntico ao baço junto ao hilo é baço acessório.",
+   "explicacao": "O baço acessório **intrapancreático** é redondo, realça muito e imita tumor **neuroendócrino**. Acompanha o baço em **todas** as fases, com zebra na arterial. **Hemácias desnaturadas** ou RM com ferro confirmam.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço",
    "img": {
     "src": "img/abd_baco_acessorio.jpg",
@@ -402,39 +430,42 @@
    }
   },
   {
-   "enunciado": "Paciente com PTI recidivada anos após esplenectomia. Achado de imagem a procurar:",
+   "enunciado": "Púrpura trombocitopênica imune com recidiva 4 anos após esplenectomia. A TC mostra nódulo de 3 cm no leito, com realce homogêneo. Qual medida confirma e qual trata?",
    "opcoes": [
-    "Baço acessório hipertrofiado",
-    "Pseudoaneurisma esplênico",
-    "Litíase biliar",
-    "Linfonodomegalia mediastinal"
+    "Cintilografia; ressecção",
+    "PET-CT; quimioterapia",
+    "Biópsia; radioterapia",
+    "US; punção com álcool",
+    "RM; antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Um baço acessório não retirado pode hipertrofiar e manter a destruição plaquetária.",
+   "explicacao": "O **baço acessório** deixado cresce e volta a destruir **plaquetas**. A **cintilografia** com hemácias desnaturadas pelo calor é específica. Procurar também no **ligamento gastroesplênico**, omento e pelve.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Múltiplos nódulos peritoneais em paciente com esplenectomia por trauma anos antes. Exame para confirmar esplenose:",
+   "enunciado": "Homem de 48 anos com nódulos no peritônio e na pleura esquerda. Foi baleado no abdome há 20 anos e perdeu o baço. Antes de biopsiar, qual exame pedir?",
    "opcoes": [
-    "Cintilografia com hemácias desnaturadas pelo calor marcadas com Tc-99m",
-    "PET com FDG",
-    "Mamografia",
-    "Cintilografia óssea"
+    "Cintilografia com hemácias",
+    "PET-CT com contraste venoso",
+    "Cintilografia óssea",
+    "Dosagem de CA-125",
+    "Broncoscopia"
    ],
    "correta": 0,
-   "explicacao": "As hemácias desnaturadas são captadas por tecido esplênico funcionante.",
+   "explicacao": "A **esplenose** imita **carcinomatose** e metástase pleural. O traçador é retido só por **tecido esplênico**. A biópsia é evitável e pode **sangrar**. O PET-CT pode captar um pouco e confundir.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "TC (imagem) em paciente esplenectomizado mostra nódulos realçados marcados em vermelho no leito esplênico. Diagnóstico:",
+   "enunciado": "Observe a TC de paciente sem baço, com nódulos realçados no leito. No sangue, não há corpúsculos de Howell-Jolly. O que isso significa?",
    "opcoes": [
-    "Baços regenerados (esplenose)",
-    "Carcinomatose peritoneal",
-    "Abscessos",
-    "Hematomas"
+    "Há tecido esplênico que funciona",
+    "Há recidiva de linfoma",
+    "Há infecção crônica",
+    "Há metástase de pâncreas",
+    "Há erro na cirurgia do rim"
    ],
    "correta": 0,
-   "explicacao": "Tecido esplênico que cresce após esplenectomia.",
+   "explicacao": "Os nódulos são **esplenose** ou baços regenerados. A falta de **Howell-Jolly** mostra que há **filtração**. A proteção contra **encapsulados**, porém, é incerta: manter **vacinas**.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço",
    "img": {
     "src": "img/tc_esplenose_regeneracao.jpg",
@@ -445,51 +476,55 @@
    }
   },
   {
-   "enunciado": "Esplenose torácica ocorre tipicamente quando houve:",
+   "enunciado": "Tiro na região toracoabdominal esquerda há 15 anos. Hoje, vários nódulos pleurais à esquerda, sem crescer em 5 anos. Que lesão antiga explica o quadro?",
    "opcoes": [
-    "Lesão diafragmática associada ao trauma esplênico",
-    "Pneumonia",
-    "Cirurgia cardíaca",
-    "Embolia pulmonar"
+    "Ruptura do diafragma",
+    "Ruptura do esôfago",
+    "Lesão do ducto torácico",
+    "Contusão do coração",
+    "Fratura do esterno"
    ],
    "correta": 0,
-   "explicacao": "Fragmentos de baço passam ao tórax pelo diafragma roto.",
+   "explicacao": "A **esplenose torácica** exige lesão do **baço** e do **diafragma** ao mesmo tempo. Os nódulos ficam na pleura **esquerda**, estáveis. O diferencial é com mesotelioma, metástase e **timoma** invasivo.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Agentes da infecção fulminante pós-esplenectomia (OPSI):",
+   "enunciado": "Jovem sem baço chega com febre de 40 °C e choque em 8 horas. Qual grupo de germes cobrir já e por quê?",
    "opcoes": [
-    "Germes encapsulados: pneumococo, meningococo, Haemophilus",
-    "Anaeróbios intestinais",
-    "Fungos filamentosos",
-    "Micobactérias atípicas"
+    "Encapsulados; falta o filtro do baço",
+    "Anaeróbios; falta o fígado",
+    "Fungos; falta neutrófilo",
+    "Micobactérias; falta linfócito T",
+    "Vírus; falta interferon"
    ],
    "correta": 0,
-   "explicacao": "Daí a vacinação e a preferência pela preservação esplênica.",
+   "explicacao": "O baço **remove** bactérias com cápsula e produz IgM. **Pneumococo** é o principal; seguem **meningococo** e hemófilo. A mortalidade passa de **50%**. Vacinar e orientar **antibiótico** imediato na febre.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Complicação vascular do pós-operatório de esplenectomia, mais frequente com baços volumosos:",
+   "enunciado": "Sétimo dia após esplenectomia por mielofibrose, baço de 3 kg: dor, febre baixa e 900 mil plaquetas. Qual complicação a TC deve procurar?",
    "opcoes": [
-    "Trombose da veia esplênica ou porta",
-    "Dissecção da aorta",
-    "Trombose da veia renal direita",
-    "Aneurisma da carótida"
+    "Trombose da veia porta",
+    "Volvo gástrico",
+    "Aneurisma da aorta",
+    "Colecistite",
+    "Hérnia interna"
    ],
    "correta": 0,
-   "explicacao": "A trombose esplenoportal é complicação conhecida da esplenectomia.",
+   "explicacao": "A **trombose esplenoportal** é mais frequente em baço **grande** e doença **mieloproliferativa**, por estase no coto e **plaquetas** altas. Fase **portal** ou Doppler. **Anticoagular** cedo evita cavernoma.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Coleção subfrênica esquerda com alto teor de amilase após esplenectomia sugere:",
+   "enunciado": "Coleção abaixo do diafragma esquerdo no 6º dia após esplenectomia. O líquido drenado tem amilase de 12.000. A estrutura lesada foi:",
    "opcoes": [
-    "Lesão da cauda do pâncreas (fístula pancreática)",
-    "Lesão ureteral",
-    "Fístula biliar",
-    "Ascite quilosa"
+    "Cauda do pâncreas",
+    "Curvatura do estômago",
+    "Flexura esplênica",
+    "Polo do rim",
+    "Lobo esquerdo do fígado"
    ],
    "correta": 0,
-   "explicacao": "A cauda do pâncreas fica junto ao hilo esplênico.",
+   "explicacao": "A **cauda** do pâncreas chega ao **hilo** pelo ligamento esplenorrenal. **Amilase** alta define a fístula. Lesão do **estômago** daria contraste oral e gás na coleção. **Drenagem** percutânea costuma bastar.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
@@ -513,15 +548,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem) com área periférica hipodensa sem realce no baço, com base capsular. Diagnóstico:",
+   "enunciado": "Observe a TC com área periférica sem realce no baço. O paciente não teve trauma. Que evolução é a habitual?",
    "opcoes": [
-    "Infarto esplênico",
-    "Laceração grau V",
-    "Baço acessório",
-    "Hemangioma"
+    "Cicatriz com retração da borda",
+    "Crescimento progressivo",
+    "Transformação em linfoma",
+    "Ruptura em quase todos",
+    "Calcificação da aorta"
    ],
    "correta": 0,
-   "explicacao": "Infarto: área periférica em cunha sem realce.",
+   "explicacao": "O **infarto** evolui para **cicatriz** e entalhe no contorno. Complicações raras: **abscesso**, ruptura e pseudocisto. A causa deve ser buscada: **embolia**, doença hematológica, **torção**, pancreatite.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço",
    "img": {
     "src": "img/abd_baco_infarto.jpg",
@@ -532,39 +568,42 @@
    }
   },
   {
-   "enunciado": "Causa típica de infartos esplênicos repetidos levando à autoesplenectomia:",
+   "enunciado": "TC de adulto com anemia hemolítica: baço de 4 cm, com cálcio difuso, e vesícula com cálculos. Qual é a doença de base?",
    "opcoes": [
     "Anemia falciforme",
-    "Esferocitose hereditária",
-    "Mononucleose",
+    "Esferocitose",
+    "Talassemia maior",
+    "Mielofibrose",
     "Doença de Gaucher"
    ],
    "correta": 0,
-   "explicacao": "Os infartos repetidos levam a baço pequeno, fibrótico e calcificado.",
+   "explicacao": "Na forma **SS**, infartos repetidos levam à **autoesplenectomia**. **Esferocitose** e talassemia dão baço **grande**. Os **cálculos** vêm da hemólise. Na forma **SC**, o baço pode seguir grande e infartar no adulto.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Infartos esplênicos múltiplos em jovem febril com sopro cardíaco sugerem:",
+   "enunciado": "Jovem com febre há 2 semanas e sopro novo. TC: três infartos no baço, um com centro líquido e parede que realça. O que o último sugere?",
    "opcoes": [
-    "Endocardite com embolia séptica",
-    "Trauma oculto",
-    "Baço acessório",
-    "Esplenose"
+    "Abscesso séptico",
+    "Hemangioma",
+    "Cisto congênito",
+    "Pseudocisto antigo",
+    "Linfoma"
    ],
    "correta": 0,
-   "explicacao": "Infartos múltiplos exigem procurar fonte embólica, como endocardite.",
+   "explicacao": "Na **endocardite**, o infarto pode virar **abscesso** ou **aneurisma micótico**. Abscesso no baço pode exigir drenagem ou cirurgia **antes** da troca de valva. Buscar êmbolos em **cérebro** e rins.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   },
   {
-   "enunciado": "Ruptura esplênica com trauma mínimo ocorre mais em pacientes com:",
+   "enunciado": "Adolescente com mononucleose há 2 semanas pergunta quando pode voltar ao futebol. O risco principal e a orientação são:",
    "opcoes": [
-    "Esplenomegalia (por exemplo, mononucleose)",
-    "Baço de tamanho normal",
-    "Situs inversus",
-    "Baço acessório"
+    "Ruptura; esperar 3 semanas ou mais",
+    "Infarto; anticoagular por 3 meses",
+    "Sepse; vacinar e jogar",
+    "Hepatite; dieta sem gordura",
+    "Torção do baço; operar"
    ],
    "correta": 0,
-   "explicacao": "O baço aumentado é mais vulnerável e pode romper até sem trauma.",
+   "explicacao": "O baço **infiltrado** por linfócitos rompe com trauma **mínimo** ou sem trauma, mais nas primeiras **3 a 4 semanas**. Malária, linfoma e leucemia também causam ruptura **espontânea**.",
    "ref": "Gore & Levine — Trauma e cirurgia do baço"
   }
  ],
