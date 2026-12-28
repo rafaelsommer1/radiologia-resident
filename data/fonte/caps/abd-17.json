@@ -4,75 +4,81 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Estudos baritados do trato GI alto.\n- Levine MS, Rubesin SE. Diseases of the esophagus: diagnosis with esophagography. Radiology. 2005;237(2):414-427. doi:10.1148/radiol.2372050199\n- Yadlapati R, Kahrilas PJ, Fox MR, et al. Esophageal motility disorders on high-resolution manometry: Chicago classification version 4.0. Neurogastroenterol Motil. 2021;33(1):e14058. doi:10.1111/nmo.14058\n- Khan A, Yadlapati R, Gonlachanvit S, et al. Chicago Classification update (version 4.0): technical review on diagnostic criteria for achalasia. Neurogastroenterol Motil. 2021;33(7):e14182. doi:10.1111/nmo.14182\n- Fass OZ, Pandolfino JE, Schauer JM, et al. Diagnostic accuracy of timed barium esophagram for achalasia. Gastroenterology. 2025;169(1):63-72. doi:10.1053/j.gastro.2025.02.013\n- Dayma K, David A, Omer A, et al. Routine upper gastrointestinal series post-bariatric surgery: predictors, usage, and utility. Obes Surg. 2024;34(5):1552-1560. doi:10.1007/s11695-024-07125-4\n- Eroğlu H, Taha A, Demirbaş İE, İbiş Ö. Clinical relevance of preoperative upper gastrointestinal endoscopy before sleeve gastrectomy: a retrospective cohort study of 30-day outcomes. J Laparoendosc Adv Surg Tech A. 2026. doi:10.1177/10926429261486299\n",
  "questoes": [
   {
-   "enunciado": "Fase do esofagograma multifásico mais sensível para esofagite e tumor:",
+   "enunciado": "Fumante com disfagia recente. A melhor imagem para tumor pequeno do esôfago é:",
    "opcoes": [
-    "Duplo contraste em pé",
-    "Simples contraste em decúbito ventral",
-    "Relevo mucoso",
-    "Videofluoroscopia"
+    "Em pé, com gás e bário denso",
+    "De bruços, bário fino",
+    "De costas, gole único",
+    "Só relevo da mucosa",
+    "Filme de 5 minutos"
    ],
    "correta": 0,
-   "explicacao": "Levine 2005.",
+   "explicacao": "**Duplo contraste**: placas e **nódulos** pequenos. Não substitui **endoscopia** com biópsia em sinal de alarme.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Fase mais sensível para hérnia de hiato, anéis e estenoses:",
+   "enunciado": "Disfagia intermitente a carne. O anel só apareceu quando o paciente bebeu depressa, de bruços. Isso ocorre porque:",
    "opcoes": [
-    "Simples contraste em decúbito ventral",
-    "Duplo contraste em pé",
-    "Relevo mucoso",
-    "Radiografia simples"
+    "A junção se distende ao máximo",
+    "A gravidade ajuda a descida",
+    "O gás abre o anel",
+    "O bário é mais denso",
+    "A peristalse para"
    ],
    "correta": 0,
-   "explicacao": "Distensão máxima.",
+   "explicacao": "**Anel**, hérnia e estenose precisam de **distensão** acima do calibre do anel. Em pé, passam. Somar **comprimido** de 12,5 mm.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Relevo mucoso do esôfago é útil sobretudo para:",
+   "enunciado": "Cirrótico: pregas grossas e sinuosas no esôfago colabado, que somem na distensão. A melhor fase para vê-las é:",
    "opcoes": [
-    "Varizes",
-    "Anel de Schatzki",
-    "Hérnia paraesofágica",
-    "Divertículo de Zenker"
+    "Relevo da mucosa",
+    "Duplo contraste cheio",
+    "Goles contínuos",
+    "Comprimido",
+    "Filme tardio"
    ],
    "correta": 0,
-   "explicacao": "Pregas colabadas.",
+   "explicacao": "**Varizes** achatam com a **distensão**. **Varicoide** (carcinoma): **rígido** e não muda. **Endoscopia** gradua e trata.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Avaliação da peristalse primária no esofagograma:",
+   "enunciado": "Goles repetidos rápidos mostraram \"falta de peristalse\". O erro foi:",
    "opcoes": [
-    "Deglutições únicas separadas em decúbito",
-    "Ingestão contínua em pé",
-    "Duplo contraste",
-    "Valsalva"
+    "Um gole inibe a onda do outro",
+    "Pouco bário",
+    "Posição de bruços no exame",
+    "Bário frio",
+    "Falta de gás"
    ],
    "correta": 0,
-   "explicacao": "Sem gravidade.",
+   "explicacao": "Usar **5 goles** isolados, a cada 20 a 30 s, **deitado**. Alteração em **2 ou mais**: dismotilidade. **Manometria** confirma.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Comprimido de bário de 12,5 mm é usado para:",
+   "enunciado": "Esofagograma normal com líquido. O comprimido de 12,5 mm para por 2 minutos na junção e reproduz o sintoma. Isso indica luz de:",
    "opcoes": [
-    "Detectar estenoses e anéis sutis que causam disfagia a sólidos",
-    "Avaliar varizes",
-    "Avaliar refluxo",
-    "Opacificar o cólon"
+    "Menos de 13 mm",
+    "Mais de 20 mm",
+    "Exatos 25 mm",
+    "Mais de 30 mm",
+    "Diâmetro normal"
    ],
    "correta": 0,
-   "explicacao": "Bolo sólido.",
+   "explicacao": "Acha **anel** ou estenose que o líquido não mostra. **> 20 mm** quase nunca dá disfagia; **< 13 mm**, quase sempre. **Dilatar**.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Esofagograma (imagem): estreitamento anular fino na junção esofagogástrica. Diagnóstico:",
+   "enunciado": "Observe o esofagograma com estreito anular fino. O tratamento de escolha com sintoma é:",
    "opcoes": [
-    "Anel de Schatzki (anel B)",
-    "Acalasia",
-    "Carcinoma",
-    "Membrana cervical"
+    "Dilatação",
+    "Cirurgia de Heller",
+    "Corticoide engolido",
+    "Quimioterapia",
+    "Prótese"
    ],
    "correta": 0,
-   "explicacao": "Anel B.",
+   "explicacao": "**Schatzki** (anel B): **2 a 4 mm** de espessura, com **hérnia**. Causa **impactação** súbita de carne. **Antiácido** após dilatar reduz recidiva.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto",
    "img": {
     "src": "img/rx_anel_schatzki.jpg",
@@ -83,39 +89,42 @@
    }
   },
   {
-   "enunciado": "Anel de Schatzki localiza-se:",
+   "enunciado": "Biópsia do anel B: em cima, epitélio escamoso; embaixo, colunar. O anel muscular, 2 cm acima e que varia, é o:",
    "opcoes": [
-    "Na junção escamocolunar",
-    "No esôfago cervical",
-    "No terço médio",
-    "No piloro"
+    "A",
+    "B",
+    "C",
+    "Z",
+    "Cricofaríngeo"
    ],
    "correta": 0,
-   "explicacao": "Anel B.",
+   "explicacao": "**A**: **muscular**, alto, muda. **B**: **mucoso**, na junção **escamocolunar**, fixo. **C**: marca do **diafragma**. B < 13 mm: disfagia.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Membrana esofágica cervical associa-se classicamente a:",
+   "enunciado": "Mulher de 50 anos com ferritina de 4 e prega fina anterior em C6. O seguimento por endoscopia é indicado pelo risco de:",
    "opcoes": [
-    "Plummer-Vinson",
-    "Esclerodermia",
+    "Carcinoma da faringe e esôfago",
+    "Varizes do esôfago baixo",
+    "Barrett",
     "Acalasia",
-    "Barrett"
+    "GIST"
    ],
    "correta": 0,
-   "explicacao": "Plummer-Vinson.",
+   "explicacao": "**Plummer-Vinson**: ferro melhora, **dilatar** se preciso. Vigiar carcinoma **epidermoide**. Membrana isolada sem anemia é comum.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Esofagograma (imagem): cárdia acima do diafragma. Tipo de hérnia:",
+   "enunciado": "Observe a hérnia de hiato. O dado que define o tipo I é:",
    "opcoes": [
-    "Tipo I (deslizamento/axial)",
-    "Tipo II (paraesofágica pura)",
-    "Tipo III",
-    "Tipo IV"
+    "Junção acima do hiato",
+    "Fundo ao lado do esôfago",
+    "Cólon no tórax",
+    "Junção no lugar",
+    "Estômago torcido"
    ],
    "correta": 0,
-   "explicacao": "Junção acima do hiato.",
+   "explicacao": "**I**: a **junção** sobe (95%). **II**: só o **fundo**. **III**: os dois. **IV**: outro **órgão**. Pregas gástricas acima do diafragma confirmam.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto",
    "img": {
     "src": "img/rx_hernia_hiato_deslizamento.jpg",
@@ -126,87 +135,94 @@
    }
   },
   {
-   "enunciado": "Hérnia paraesofágica pura (tipo II):",
+   "enunciado": "Esofagograma: junção no lugar e fundo gástrico ao lado do esôfago, no tórax. A complicação mais temida é:",
    "opcoes": [
-    "Fundo ao lado do esôfago com junção no lugar",
-    "Junção acima do hiato",
-    "Herniação de cólon",
-    "Estômago normal"
+    "Estrangulamento",
+    "Refluxo leve",
+    "Barrett",
+    "Eosinofílica",
+    "Candida"
    ],
    "correta": 0,
-   "explicacao": "Tipo II.",
+   "explicacao": "**Tipo II**: raro. Risco de **volvo** e isquemia. Sintomas: dor após comer, falta de ar, **anemia** por úlcera de Cameron. Operar se há sintoma.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Hérnia tipo III:",
+   "enunciado": "Hérnia com junção 4 cm acima do hiato e fundo ainda mais alto, ao lado do esôfago. Se o cólon também subisse, o tipo seria:",
    "opcoes": [
-    "Junção acima do hiato e fundo herniado ao lado do esôfago",
-    "Só junção acima",
-    "Só fundo",
-    "Outros órgãos"
+    "IV",
+    "II",
+    "I",
+    "III",
+    "V"
    ],
    "correta": 0,
-   "explicacao": "Mista.",
+   "explicacao": "**III**: mista, a mais comum das **paraesofágicas**. **IV**: com **cólon**, baço ou delgado. TC para planejar.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Estômago intratorácico invertido pode complicar com:",
+   "enunciado": "Idosa com estômago no tórax, dor súbita, ânsia sem vômito e sonda que não passa. A urgência é por:",
    "opcoes": [
-    "Volvo organoaxial",
+    "Isquemia do estômago",
+    "Refluxo",
+    "Aspiração leve",
+    "Úlcera pequena",
+    "Hérnia tipo I"
+   ],
+   "correta": 0,
+   "explicacao": "Tríade de **Borchardt**: **volvo**. **TC**: torção, falta de realce, **gás na parede**. Descomprimir e **operar**.",
+   "ref": "Gore & Levine — Estudos baritados do trato GI alto"
+  },
+  {
+   "enunciado": "Jovem asmático: esôfago fino em toda a extensão com anéis fixos. Ao dilatar, o risco é maior de:",
+   "opcoes": [
+    "Laceração",
+    "Aspiração",
+    "Hemólise",
+    "Pneumonia",
+    "Refluxo"
+   ],
+   "correta": 0,
+   "explicacao": "**Eosinofílica**: ≥ 15 eosinófilos por campo. Tratar com **bomba de prótons**, corticoide **engolido**, dieta, dupilumabe. Anéis **passageiros**: felino.",
+   "ref": "Gore & Levine — Estudos baritados do trato GI alto"
+  },
+  {
+   "enunciado": "Estenose lisa e curta logo acima da junção, com hérnia. Outra, no terço médio, com mucosa em rede abaixo. A segunda sugere:",
+   "opcoes": [
+    "Barrett",
+    "Péptica comum",
+    "Schatzki",
     "Acalasia",
-    "Esofagite eosinofílica",
-    "Zenker"
+    "Membrana"
    ],
    "correta": 0,
-   "explicacao": "Volvo.",
+   "explicacao": "**Péptica**: distal, sobre **hérnia**. Estenose **alta** com refluxo: **Barrett**. **Biópsia** nas duas. Segmento longo: sonda ou cáustico.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Esôfago com anéis múltiplos fixos e de pequeno calibre:",
+   "enunciado": "Moça toma doxiciclina sem água ao deitar. Dor ao engolir. As úlceras devem estar:",
    "opcoes": [
-    "Esofagite eosinofílica",
-    "Candidíase",
-    "Refluxo simples",
-    "Acalasia"
+    "Perto do arco da aorta",
+    "No cárdia",
+    "No esfíncter superior",
+    "Em todo o esôfago",
+    "No fundo gástrico"
    ],
    "correta": 0,
-   "explicacao": "EoE.",
+   "explicacao": "O comprimido para onde a **aorta** ou o **brônquio esquerdo** apertam. Úlceras rasas, cura em **7 a 10 dias**. **Alendronato**: graves, estenose.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Estenose péptica típica:",
+   "enunciado": "Observe o esofagograma com coluna até o arco da aorta. O estudo antes e depois do tratamento deve comparar:",
    "opcoes": [
-    "Distal, curta, lisa, acima de hérnia",
-    "Longa no terço médio",
-    "Cervical anterior",
-    "Com ombros abruptos"
+    "Altura da coluna em 5 minutos",
+    "Número de pregas",
+    "Cor da mucosa",
+    "Densidade do bário no fundo",
+    "Tamanho do fundo"
    ],
    "correta": 0,
-   "explicacao": "Péptica.",
-   "ref": "Gore & Levine — Estudos baritados do trato GI alto"
-  },
-  {
-   "enunciado": "Úlcera por comprimido (medicamentosa) localiza-se tipicamente:",
-   "opcoes": [
-    "Terço médio, perto do arco aórtico ou do brônquio esquerdo",
-    "Esôfago cervical",
-    "Junção esofagogástrica sempre",
-    "Fundo gástrico"
-   ],
-   "correta": 0,
-   "explicacao": "Onde os comprimidos param.",
-   "ref": "Gore & Levine — Estudos baritados do trato GI alto"
-  },
-  {
-   "enunciado": "Esofagograma (imagem): coluna de contraste até o arco aórtico com afilamento distal. Diagnóstico mais provável:",
-   "opcoes": [
-    "Acalasia",
-    "Esclerodermia",
-    "Esofagite por Candida",
-    "Anel de Schatzki"
-   ],
-   "correta": 0,
-   "explicacao": "Bico de pássaro.",
+   "explicacao": "**Acalasia**: **bico** e sem onda primária. **Bário cronometrado**: altura e largura em 1, 2 e 5 min. **Heller**, POEM ou balão.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto",
    "img": {
     "src": "img/rf_acalasia_esofagograma.jpg",
@@ -217,111 +233,120 @@
    }
   },
   {
-   "enunciado": "Sinal que sugere pseudoacalasia em vez de acalasia:",
+   "enunciado": "Homem de 74 anos, 4 meses de disfagia, perdeu 14 kg. Bico longo de 5 cm, torto. A endoscopia foi normal. O próximo exame é:",
    "opcoes": [
-    "Segmento estreitado longo, assimétrico ou irregular em idoso com emagrecimento",
-    "Afilamento liso curto em jovem",
-    "Esvaziamento lento",
-    "Ausência de bolha gástrica"
+    "TC ou ecoendoscopia",
+    "Manometria só",
+    "Balão",
+    "Toxina",
+    "Bário em 6 meses"
    ],
    "correta": 0,
-   "explicacao": "Pseudoacalasia.",
+   "explicacao": "**Pseudoacalasia**: segmento **> 3,5 cm**, assimétrico, idoso. Tumor do **cárdia**, pâncreas, pulmão. Pode estar **sob** a mucosa.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Esclerodermia no esofagograma:",
+   "enunciado": "Mulher com pele dura nos dedos: esôfago largo, sem onda no terço baixo, junção sempre aberta. A complicação por isso é:",
    "opcoes": [
-    "Esôfago distal hipotônico com junção aberta e refluxo livre",
-    "Bico de pássaro",
-    "Saca-rolhas",
-    "Anéis múltiplos"
-   ],
-   "correta": 0,
-   "explicacao": "Esclerodermia.",
-   "ref": "Gore & Levine — Estudos baritados do trato GI alto"
-  },
-  {
-   "enunciado": "Contrações simultâneas segmentando a coluna (saca-rolhas):",
-   "opcoes": [
-    "Espasmo esofágico distal",
-    "Acalasia tipo I",
-    "Esclerodermia",
-    "Presbiesôfago com estase"
-   ],
-   "correta": 0,
-   "explicacao": "Espasmo.",
-   "ref": "Gore & Levine — Estudos baritados do trato GI alto"
-  },
-  {
-   "enunciado": "Esofagograma cronometrado: tempos das radiografias:",
-   "opcoes": [
-    "1, 2 e 5 minutos",
-    "10, 20 e 30 segundos",
-    "Só aos 30 minutos",
-    "1 e 24 horas"
-   ],
-   "correta": 0,
-   "explicacao": "TBE.",
-   "ref": "Gore & Levine — Estudos baritados do trato GI alto"
-  },
-  {
-   "enunciado": "Uso principal do esofagograma cronometrado:",
-   "opcoes": [
-    "Diagnóstico e seguimento da acalasia após dilatação, Heller ou POEM",
-    "Rastreamento de câncer",
+    "Estenose péptica",
+    "Zenker",
+    "Volvo",
     "Varizes",
-    "Hérnia paraesofágica"
+    "Membrana"
    ],
    "correta": 0,
-   "explicacao": "TBE.",
+   "explicacao": "**Esclerodermia**: músculo **liso** perdido, **refluxo** livre, **Barrett**. **Acalasia**: junção **fechada**. Ver delgado e **pulmão**.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Chicago 4.0: quando recomenda esofagograma com comprimido e/ou FLIP?",
+   "enunciado": "Dor no peito com coração normal. O esôfago mostra saca-rolhas em alguns goles. O exame que confirma é:",
    "opcoes": [
-    "Quando a manometria é inconclusiva",
-    "Sempre antes da manometria",
-    "Nunca",
-    "Só em crianças"
+    "Manometria",
+    "TC",
+    "pHmetria só",
+    "PET",
+    "Eletromiografia"
    ],
    "correta": 0,
-   "explicacao": "Yadlapati 2021.",
+   "explicacao": "**Espasmo distal**: ondas **prematuras** em ≥ 20% (Chicago 4.0). O aspecto pode faltar no exame ou aparecer em **sadios** idosos.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Fass 2025: critério tradicional do esofagograma cronometrado:",
+   "enunciado": "No bário cronometrado, a coluna mede 14 cm em 1 minuto e 13 cm em 5. Isso mostra:",
    "opcoes": [
-    "Coluna > 2 cm em 5 minutos ou comprimido retido",
-    "Coluna > 10 cm em 1 minuto",
-    "Largura < 1 cm",
-    "Esvaziamento em 30 s"
+    "Quase nenhum esvaziamento",
+    "Esvaziamento normal",
+    "Refluxo",
+    "Hérnia",
+    "Hipermotilidade"
    ],
    "correta": 0,
-   "explicacao": "Fass 2025.",
+   "explicacao": "Fotos em **1, 2 e 5 min**, em pé, com 100 a 250 mL. **> 5 cm** em 1 min e **> 2 cm** em 5: sugere acalasia ou obstrução da saída.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Fass 2025: acurácia do modelo em árvore do esofagograma cronometrado:",
+   "enunciado": "Um ano após POEM o paciente está sem sintomas, mas a coluna em 5 minutos segue com 9 cm. O significado é:",
    "opcoes": [
-    "88,3%",
-    "50%",
-    "99%",
-    "65%"
+    "Risco de recaída",
+    "Cura",
+    "Câncer",
+    "Refluxo",
+    "Erro de técnica certo"
    ],
    "correta": 0,
-   "explicacao": "Fass 2025.",
+   "explicacao": "Sintoma e **esvaziamento** nem sempre andam juntos. Coluna que persiste prevê **falha**. Comparar com o exame **antes** do tratamento.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Esofagograma (imagem): esferas de gelatina com bário retidas numa estenose curta. Função desse bolo:",
+   "enunciado": "Manometria com pressão da junção no limite e disfagia. Pela Chicago 4.0, o exame de apoio pode ser:",
    "opcoes": [
-    "Revelar estenose que só obstrui sólidos",
-    "Avaliar varizes",
-    "Medir refluxo",
-    "Avaliar o duodeno"
+    "Esofagograma com comprimido",
+    "TC de tórax",
+    "Cápsula",
+    "PET-CT",
+    "Radiografia simples"
    ],
    "correta": 0,
-   "explicacao": "Bolo sólido.",
+   "explicacao": "Obstrução da saída com dúvida: **esofagograma cronometrado** com comprimido ou **FLIP** antes de tratar (Yadlapati, 2021).",
+   "ref": "Gore & Levine — Estudos baritados do trato GI alto"
+  },
+  {
+   "enunciado": "Coluna de 1,5 cm aos 5 minutos, mas o comprimido ficou retido. Pelo critério tradicional citado por Fass (2025), o exame é:",
+   "opcoes": [
+    "Alterado",
+    "Normal",
+    "Inválido",
+    "Duvidoso",
+    "Sem valor"
+   ],
+   "correta": 0,
+   "explicacao": "Basta **um**: coluna **> 2 cm** em 5 min **ou** comprimido **retido**. O comprimido acha estreitos que o líquido vence.",
+   "ref": "Gore & Levine — Estudos baritados do trato GI alto"
+  },
+  {
+   "enunciado": "O modelo de Fass (2025) somou largura do esôfago, abertura da junção, coluna e comprimido. Com especificidade de 92,1%, em 100 pessoas sem a doença, dariam positivo cerca de:",
+   "opcoes": [
+    "8",
+    "16",
+    "88",
+    "92",
+    "12"
+   ],
+   "correta": 0,
+   "explicacao": "100 - **92,1** = 8. **Sensibilidade**: 84,2% (16 perdidos em 100 doentes). **Acurácia**: 88,3%. Falta validar fora do centro.",
+   "ref": "Gore & Levine — Estudos baritados do trato GI alto"
+  },
+  {
+   "enunciado": "Observe as esferas paradas na estenose. O bolo sólido tem maior valor quando o paciente:",
+   "opcoes": [
+    "Só tem queixa com sólido",
+    "Aspira líquido",
+    "Tem suspeita de perfuração",
+    "Vomita sangue",
+    "Não engole nada"
+   ],
+   "correta": 0,
+   "explicacao": "Reproduz a **disfagia** e mede o calibre. **Não** usar com suspeita de **perfuração**, obstrução total ou risco de aspiração.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto",
    "img": {
     "src": "img/rf_esferas_gelatina_bario_estenose.jpg",
@@ -332,63 +357,68 @@
    }
   },
   {
-   "enunciado": "Posição normal da junção duodenojejunal (Treitz) na SEED:",
+   "enunciado": "Seriografia de bebê: a junção do duodeno com o jejuno está à esquerda da coluna, mas bem abaixo do bulbo. O laudo deve:",
    "opcoes": [
-    "À esquerda da coluna, na altura do bulbo",
-    "À direita da coluna",
-    "Na pelve",
-    "Atrás do estômago, abaixo de L4"
+    "Suspeitar de má rotação",
+    "Dizer normal",
+    "Indicar piloro",
+    "Indicar Hirschsprung",
+    "Sugerir refluxo"
    ],
    "correta": 0,
-   "explicacao": "Treitz.",
+   "explicacao": "Normal: **à esquerda** do pedículo e na **altura do bulbo**. Perfil: atrás. Na dúvida, ver o **ceco** e vasos pelo US.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Criança com vômito bilioso e Treitz à direita da coluna:",
+   "enunciado": "Neonato com vômito verde: o jejuno desce em espiral à direita da coluna. A conduta é:",
    "opcoes": [
-    "Má rotação",
-    "Estenose hipertrófica do piloro",
-    "Atresia esofágica",
-    "Hérnia de hiato"
+    "Cirurgia agora",
+    "Repetir amanhã",
+    "Dieta especial",
+    "Enema com ar",
+    "Observar"
    ],
    "correta": 0,
-   "explicacao": "Má rotação.",
+   "explicacao": "**Volvo do intestino médio**: **saca-rolhas**. Isquemia de todo o delgado em **horas**. **Ladd**. US: **redemoinho** horário.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Volvo gástrico organoaxial:",
+   "enunciado": "Estômago no tórax com a grande curvatura para cima e a cárdia no lugar. O eixo da torção liga:",
    "opcoes": [
-    "Rotação no eixo longo, grande curvatura acima da pequena",
-    "Antro acima da junção",
-    "Rotação do duodeno",
-    "Torção do cólon"
+    "Cárdia ao piloro",
+    "As duas curvaturas",
+    "Baço ao fígado",
+    "Aorta ao cólon",
+    "Fundo ao rim"
    ],
    "correta": 0,
-   "explicacao": "Organoaxial.",
+   "explicacao": "**Organoaxial**: eixo **longo**; o mais comum no adulto, com **hérnia**. **Mesenteroaxial**: eixo **curto**, antro acima.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Volvo gástrico mesenteroaxial:",
+   "enunciado": "Criança com dor e vômitos: antro acima e na frente da junção do esôfago. Esse volvo, em relação ao organoaxial:",
    "opcoes": [
-    "Antro acima da junção esofagogástrica",
-    "Grande curvatura acima da pequena",
-    "Sempre com hérnia tipo I",
-    "Sem rotação"
+    "Obstrui mais e recidiva",
+    "É sempre assintomático",
+    "Só ocorre em hérnia",
+    "É o mais comum no idoso",
+    "Nunca isquemia"
    ],
    "correta": 0,
-   "explicacao": "Mesenteroaxial.",
+   "explicacao": "**Mesenteroaxial**: torce no eixo das **curvaturas**. Comum em **criança**, ligamentos frouxos. **Gastropexia**.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Esofagograma (imagem): extravasamento de contraste após endoscopia. Na suspeita de perfuração, iniciar com:",
+   "enunciado": "Observe o extravasamento após endoscopia. O paciente está estável, com vazamento pequeno e contido. Uma opção é:",
    "opcoes": [
-    "Contraste iodado hidrossolúvel",
-    "Bário de alta densidade",
-    "Bário com efervescente",
-    "Nada"
+    "Clipe ou prótese e antibiótico",
+    "Bário diário",
+    "Alta com dieta pastosa e soro",
+    "Só antiácido",
+    "Radioterapia"
    ],
    "correta": 0,
-   "explicacao": "Perfuração.",
+   "explicacao": "Iniciar com **hidrossolúvel**. **Contido** e estável: endoscópico ou clínico. **Sepse** ou derrame: cirurgia e dreno. **TC** acompanha.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto",
    "img": {
     "src": "img/abd_esofago_perfuracao.jpg",
@@ -399,111 +429,120 @@
    }
   },
   {
-   "enunciado": "Se o estudo hidrossolúvel for negativo na suspeita de perfuração:",
+   "enunciado": "Dor após dilatação, hidrossolúvel normal. Pular o bário e dar dieta é arriscado porque o hidrossolúvel:",
    "opcoes": [
-    "Complementar com bário, mais sensível para pequenos vazamentos",
-    "Encerrar o exame",
-    "Repetir em 1 semana",
-    "Fazer enema"
+    "Perde vazamentos pequenos",
+    "Causa granuloma",
+    "Mostra vazamento a mais",
+    "É mais denso",
+    "Fecha o furo"
    ],
    "correta": 0,
-   "explicacao": "Bário complementa.",
+   "explicacao": "Falso-negativo de **10 a 25%** ou mais. O **bário** adere e é mais denso. **TC** com contraste oral é boa alternativa.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Contraste a evitar em paciente com risco de aspiração:",
+   "enunciado": "Paciente com câncer de laringe engasga com saliva. Suspeita-se de perfuração. O contraste deve ser:",
    "opcoes": [
-    "Iodado hiperosmolar",
-    "Iodado não iônico de baixa osmolalidade",
-    "Bário diluído",
-    "Água"
+    "Não iônico isosmolar",
+    "Diatrizoato puro",
+    "Bário denso",
+    "Água oxigenada",
+    "Efervescente"
    ],
    "correta": 0,
-   "explicacao": "Edema pulmonar.",
+   "explicacao": "Dois riscos: **aspirar** (proíbe hiperosmolar) e **vazar** (evita bário no início). Volume **pequeno**, em perfil.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Fundoplicatura de Nissen no esofagograma:",
+   "enunciado": "Esofagograma após cirurgia do refluxo: massa lisa de 3 cm no fundo, com o esôfago pelo meio. O laudo é:",
    "opcoes": [
-    "Pseudomassa lisa no fundo, com o esôfago passando por ela",
-    "Estenose em bico",
-    "Anel de Schatzki",
-    "Divertículo"
+    "Válvula normal",
+    "GIST",
+    "Hérnia",
+    "Carcinoma",
+    "Bezoar"
    ],
    "correta": 0,
-   "explicacao": "Nissen.",
+   "explicacao": "**Nissen**: volta **360°** do fundo. O canal deve ser **curto**, central e estreito, abaixo do diafragma. Ver **antes** a cirurgia.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Complicação de Nissen em que o estômago sobe através da válvula:",
+   "enunciado": "Anos após Nissen, azia de volta. O estômago aparece em ampulheta, com parte acima da válvula, que segue no abdome. É:",
    "opcoes": [
     "Deslizamento",
-    "Válvula apertada",
-    "Desfeita",
-    "Perfuração"
+    "Válvula no tórax",
+    "Válvula solta",
+    "Acalasia",
+    "Paraesofágica"
    ],
    "correta": 0,
-   "explicacao": "Deslizamento.",
+   "explicacao": "**Deslizou**: estômago **através** da válvula. **Migração**: válvula **sobe** ao tórax. **Desfeita**: sem massa no fundo. Muito **justa**: disfagia.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Vazamento após gastrectomia vertical ocorre tipicamente:",
+   "enunciado": "Nove dias após gastrectomia vertical: febre e pulso de 125. A TC deve olhar com mais cuidado a região:",
    "opcoes": [
-    "Na linha de grampos proximal, perto do ângulo de His",
-    "No piloro",
-    "No duodeno distal",
-    "No cólon"
+    "Junto ao ângulo de His",
+    "Do piloro",
+    "Do antro",
+    "Do bulbo",
+    "Do ângulo de Treitz"
    ],
    "correta": 0,
-   "explicacao": "Sleeve.",
+   "explicacao": "Linha de grampos **proximal**: parede fina, menos sangue e **pressão** alta. **Coleção** e gás. **Pulso** alto é o sinal mais precoce.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Ângulo phi normal da banda gástrica (radiografia frontal):",
+   "enunciado": "Banda gástrica com ângulo phi de 75° e sinal do \"O\" na radiografia frontal. O achado sugere:",
    "opcoes": [
-    "Entre 4° e 58°",
-    "Acima de 90°",
-    "Zero",
-    "Acima de 120°"
+    "Deslizamento da banda",
+    "Posição normal",
+    "Erosão certa",
+    "Ruptura do tubo",
+    "Banda aberta"
    ],
    "correta": 0,
-   "explicacao": "Banda.",
+   "explicacao": "Normal: **4 a 58°**, em retângulo. **> 58°** e sinal do **O**: escorregou. Bolsa grande com nível. **Erosão**: contraste em volta da banda.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Dayma 2024: SEED de rotina após bypass gástrico para vazamento:",
+   "enunciado": "Exame de rotina após bypass: sensibilidade de 100%, valor preditivo positivo de 20% (Dayma, 2024). De 10 exames positivos, quantos são vazamento?",
    "opcoes": [
-    "Sensibilidade alta, mas VPP de só 20%",
-    "VPP de 100%",
-    "Sensibilidade de 20%",
-    "Substitui a TC"
+    "2",
+    "10",
+    "8",
+    "5",
+    "1"
    ],
    "correta": 0,
-   "explicacao": "Dayma 2024.",
+   "explicacao": "**2 em 10**: a doença é **rara**, e sobram falsos-positivos. Por isso, imagem por **critério clínico**. Negativo vale muito.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Eroğlu 2026: estudos contrastados de rotina no 1º dia pós-sleeve nos pacientes com vazamento:",
+   "enunciado": "Pós-sleeve de 1 dia, exame contrastado normal. Pelo estudo de Eroğlu (2026), isso:",
    "opcoes": [
-    "Foram normais em todos",
-    "Detectaram todos",
-    "Detectaram metade",
-    "Não foram feitos"
+    "Não garante ausência de vazamento",
+    "Exclui vazamento",
+    "Indica reoperação",
+    "Permite dispensar retorno",
+    "Prova boa cicatrização"
    ],
    "correta": 0,
-   "explicacao": "Eroğlu 2026.",
+   "explicacao": "Todos os que **vazaram** tiveram exame **normal** no 1º dia (315 pacientes). Vazamento surge após a **dieta**: clínica, **PCR** e **TC**.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   },
   {
-   "enunciado": "Esofagograma (imagem): refluxo de contraste a partir de uma hérnia. Sobre a pesquisa de refluxo no esofagograma:",
+   "enunciado": "Observe o refluxo a partir da hérnia. O paciente não teve refluxo no exame anterior, mas tem azia diária. O exame que mede ácido é:",
    "opcoes": [
-    "Sensibilidade limitada; refluxo é achado comum",
-    "É o padrão-ouro da DRGE",
-    "Sempre negativo na DRGE",
-    "Substitui a pHmetria"
+    "pHmetria",
+    "Novo esofagograma",
+    "TC",
+    "Manometria só",
+    "US"
    ],
    "correta": 0,
-   "explicacao": "Limitação.",
+   "explicacao": "O esofagograma vê refluxo em cerca de **metade** dos doentes e em **sadios**. Serve para **anatomia**: hérnia, estenose. **Endoscopia** para esofagite.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto",
    "img": {
     "src": "img/rx_refluxo_hernia.jpg",
@@ -514,15 +553,16 @@
    }
   },
   {
-   "enunciado": "Esofagite por Candida no estudo baritado:",
+   "enunciado": "HIV com CD4 de 60 e odinofagia. Placas alinhadas no eixo do esôfago. O manejo aceito é:",
    "opcoes": [
-    "Placas",
-    "Úlceras pequenas e discretas",
-    "Úlcera grande e plana",
-    "Anéis"
+    "Tratar com fluconazol e reavaliar",
+    "Biópsia antes de qualquer droga",
+    "Aciclovir",
+    "Dilatação",
+    "Corticoide"
    ],
    "correta": 0,
-   "explicacao": "Candida.",
+   "explicacao": "***Candida***: **placas** longitudinais. Sem melhora em **3 a 7 dias**: endoscopia para **CMV**, herpes. Acantose: placas menores, idoso, sem dor.",
    "ref": "Gore & Levine — Estudos baritados do trato GI alto"
   }
  ],

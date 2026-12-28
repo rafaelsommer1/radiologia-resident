@@ -4,111 +4,120 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Faringe: anatomia normal e técnicas de exame.\n- Rosenbek JC, Robbins JA, Roecker EB, et al. A penetration-aspiration scale. Dysphagia. 1996;11(2):93-98. doi:10.1007/BF00417897\n- Burdick R, Peña-Chávez R, Namasivayam-MacDonald A, Rogus-Pulia N. Deglutologist practices and perceptions of the Penetration-Aspiration Scale: a survey study. Dysphagia. 2024;39(3):522-533. doi:10.1007/s00455-023-10637-3\n- Borders JC, Brates D. Use of the Penetration-Aspiration Scale in dysphagia research: a systematic review. Dysphagia. 2020;35(4):583-597. doi:10.1007/s00455-019-10064-3\n- Alkhuwaiter M, Davidson K, Hopkins-Rossabi T, Martin-Harris B. Scoring the Penetration-Aspiration Scale (PAS) in two conditions: a reliability study. Dysphagia. 2022;37(2):407-416. doi:10.1007/s00455-021-10292-6\n- Masuda H, Ueha R, Sato T, et al. Risk factors for aspiration pneumonia after receiving liquid-thickening recommendations. Otolaryngol Head Neck Surg. 2022;167(1):125-132. doi:10.1177/01945998211049114\n- Werden Abrams S, Petersen C, Beall J, et al. Factors influencing laryngeal vestibular closure in healthy adults. J Speech Lang Hear Res. 2023;66(10):3844-3855. doi:10.1044/2023_JSLHR-22-00741\n- Clark HM, Stierwalt JAG, Tosakulwong N, et al. Dysphagia in progressive supranuclear palsy. Dysphagia. 2020;35(4):667-676. doi:10.1007/s00455-019-10073-2\n",
  "questoes": [
   {
-   "enunciado": "Limite inferior da hipofaringe:",
+   "enunciado": "Tumor que atinge a borda de baixo da cricoide, em C6, passa da hipofaringe para:",
    "opcoes": [
-    "Borda inferior da cartilagem cricoide (~C6)",
-    "Osso hioide",
-    "Palato mole",
-    "Carina"
+    "Esôfago cervical",
+    "Orofaringe",
+    "Laringe subglótica",
+    "Traqueia intratorácica",
+    "Nasofaringe"
    ],
    "correta": 0,
-   "explicacao": "Continua com o esôfago.",
+   "explicacao": "**Hipofaringe**: do **hioide** à borda inferior da **cricoide**. O **esôfago** começa ali. Tumor que invade o esôfago muda a cirurgia (**faringolaringectomia**).",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Limites da orofaringe:",
+   "enunciado": "Tumor da base da língua com linfonodo cístico. A região de origem e o vírus são:",
    "opcoes": [
-    "Do palato mole ao hioide (ou ponta da epiglote)",
-    "Da base do crânio ao palato",
-    "Do hioide à cricoide",
-    "Da cricoide à carina"
+    "Orofaringe; HPV",
+    "Hipofaringe; EBV",
+    "Nasofaringe; HPV",
+    "Boca; HIV",
+    "Laringe; EBV"
    ],
    "correta": 0,
-   "explicacao": "Inclui base da língua e valéculas.",
+   "explicacao": "**Orofaringe**: do **palato mole** ao hioide: base da língua, **tonsila**, valéculas. **Nasofaringe**: EBV. A língua **móvel** é cavidade oral.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Estruturas que pertencem à hipofaringe:",
+   "enunciado": "Homem com rouquidão, dor no ouvido e massa que apaga o seio piriforme. O local é a:",
    "opcoes": [
-    "Seios piriformes, região pós-cricóidea e parede posterior",
-    "Valéculas e tonsilas",
-    "Adenoides",
-    "Base da língua"
-   ],
-   "correta": 0,
-   "explicacao": "Hipofaringe.",
-   "ref": "Gore & Levine — Faringe: anatomia e técnicas"
-  },
-  {
-   "enunciado": "Valéculas ficam entre:",
-   "opcoes": [
-    "Base da língua e epiglote",
-    "Pregas vocais e cricoide",
-    "Palato e úvula",
-    "Seios piriformes e esôfago"
-   ],
-   "correta": 0,
-   "explicacao": "Separadas pela prega glossoepiglótica mediana.",
-   "ref": "Gore & Levine — Faringe: anatomia e técnicas"
-  },
-  {
-   "enunciado": "Principal componente do esfíncter esofágico superior:",
-   "opcoes": [
-    "Músculo cricofaríngeo",
-    "Constritor superior",
-    "Palatofaríngeo",
-    "Esternotireóideo"
-   ],
-   "correta": 0,
-   "explicacao": "C5–C6.",
-   "ref": "Gore & Levine — Faringe: anatomia e técnicas"
-  },
-  {
-   "enunciado": "Local de origem do divertículo de Zenker:",
-   "opcoes": [
-    "Triângulo de Killian, posterior, acima do cricofaríngeo",
-    "Área de Killian-Jamieson, abaixo do cricofaríngeo",
-    "Membrana tíreo-hióidea",
-    "Seio piriforme"
-   ],
-   "correta": 0,
-   "explicacao": "Deiscência posterior.",
-   "ref": "Gore & Levine — Faringe: anatomia e técnicas"
-  },
-  {
-   "enunciado": "Divertículo de Killian-Jamieson origina-se:",
-   "opcoes": [
-    "Anterolateral, abaixo do cricofaríngeo",
-    "Posterior, acima do cricofaríngeo",
-    "No seio piriforme",
-    "Na valécula"
-   ],
-   "correta": 0,
-   "explicacao": "Esôfago cervical proximal.",
-   "ref": "Gore & Levine — Faringe: anatomia e técnicas"
-  },
-  {
-   "enunciado": "Bolsas faríngeas laterais ocorrem na região da:",
-   "opcoes": [
-    "Membrana tíreo-hióidea",
-    "Cricoide",
+    "Hipofaringe",
+    "Orofaringe",
     "Nasofaringe",
-    "Base da língua"
+    "Cavidade oral",
+    "Traqueia"
    ],
    "correta": 0,
-   "explicacao": "Orelhas faríngeas.",
+   "explicacao": "**Hipofaringe**: seio **piriforme** (o mais comum), **pós-cricoide**, parede posterior. Diagnóstico **tardio**, linfonodos cedo. **Otalgia** reflexa.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Na imagem abaixo (frontal), a saculação lateral à direita na hipofaringe é:",
+   "enunciado": "Na incidência frontal, resíduo em duas bolsas centrais altas, separadas por uma prega. Ele fica entre epiglote e:",
    "opcoes": [
-    "Bolsa hipofaríngea lateral",
-    "Zenker",
-    "Tumor",
-    "Seio piriforme normal"
+    "Base da língua",
+    "Aritenoides",
+    "Cricoide",
+    "Palato mole",
+    "Pregas vocais"
    ],
    "correta": 0,
-   "explicacao": "Bolsa lateral.",
+   "explicacao": "**Valéculas**, divididas pela prega **glossoepiglótica**. Resíduo ali: **língua** fraca. Resíduo mais baixo e lateral: seios **piriformes**.",
+   "ref": "Gore & Levine — Faringe: anatomia e técnicas"
+  },
+  {
+   "enunciado": "Barra posterior em C5-C6 no estudo da deglutição. O músculo que não relaxa é inervado sobretudo pelo:",
+   "opcoes": [
+    "Vago",
+    "Facial",
+    "Hipoglosso",
+    "Trigêmeo",
+    "Frênico"
+   ],
+   "correta": 0,
+   "explicacao": "O **cricofaríngeo** é o principal do **esfíncter superior**. **Miotomia** ou toxina tratam. A abertura também depende da **subida** da laringe.",
+   "ref": "Gore & Levine — Faringe: anatomia e técnicas"
+  },
+  {
+   "enunciado": "Bolsa que cresce para trás e para a esquerda, acima do cricofaríngeo. A área fraca fica entre esse músculo e o:",
+   "opcoes": [
+    "Tireofaríngeo",
+    "Milo-hióideo",
+    "Esternotireóideo",
+    "Digástrico",
+    "Longitudinal do esôfago"
+   ],
+   "correta": 0,
+   "explicacao": "**Killian**: entre fibras **oblíquas** (tireofaríngeo) e **transversas**. É de **pulsão** e falso. Abaixo do cricofaríngeo e lateral: **Killian-Jamieson**.",
+   "ref": "Gore & Levine — Faringe: anatomia e técnicas"
+  },
+  {
+   "enunciado": "Bolsa de 1,5 cm na parede anterolateral esquerda, abaixo do cricofaríngeo. O US da tireoide pode confundi-la com:",
+   "opcoes": [
+    "Nódulo com cálcio",
+    "Cisto do ducto tireoglosso",
+    "Aneurisma",
+    "Linfonodo cístico",
+    "Timo"
+   ],
+   "correta": 0,
+   "explicacao": "**Killian-Jamieson**: gás e resíduo imitam **microcalcificações**. Pedir para **engolir**. Evita punção. Fica perto do nervo **laríngeo recorrente**.",
+   "ref": "Gore & Levine — Faringe: anatomia e técnicas"
+  },
+  {
+   "enunciado": "Trompetista com saliências nos dois lados da faringe na Valsalva, que esvaziam. Elas passam pela membrana:",
+   "opcoes": [
+    "Tíreo-hióidea",
+    "Cricotireóidea",
+    "Quadrangular",
+    "Atlanto-occipital",
+    "Interóssea"
+   ],
+   "correta": 0,
+   "explicacao": "**Orelhas** faríngeas: área onde entram o nervo e vaso **laríngeos superiores**. **Bolsa**: some. **Divertículo**: persiste e retém. Em geral sem sintomas.",
+   "ref": "Gore & Levine — Faringe: anatomia e técnicas"
+  },
+  {
+   "enunciado": "Observe o estudo frontal com saculação lateral. Quando ela esvazia depois de engolir, a queixa possível é:",
+   "opcoes": [
+    "Tosse após a deglutição",
+    "Icterícia",
+    "Refluxo nasal",
+    "Rouquidão súbita",
+    "Dor no peito"
+   ],
+   "correta": 0,
+   "explicacao": "O conteúdo da **bolsa** cai na laringe já reaberta: aspiração **pós-deglutição**. A maioria **não** tem sintomas. Ver em **frontal**.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas",
    "img": {
     "src": "img/rf_bolsa_hipofaringea_lateral.jpg",
@@ -119,87 +128,94 @@
    }
   },
   {
-   "enunciado": "Fase da deglutição que é involuntária e dura menos de um segundo:",
+   "enunciado": "Paciente com AVC segura o bolo na boca, mas depois que o reflexo dispara tudo corre em menos de um segundo. A fase alterada é a:",
    "opcoes": [
+    "Oral",
     "Faríngea",
-    "Oral preparatória",
-    "Oral propulsiva",
-    "Esofágica"
+    "Esofágica",
+    "Gástrica",
+    "Nenhuma"
    ],
    "correta": 0,
-   "explicacao": "Por isso gravar.",
+   "explicacao": "**Oral**: **voluntária**. **Faríngea**: involuntária, **< 1 s**. **Esofágica**: 8 a 20 s. Filmar a **15 a 30 quadros** por segundo.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Na fase faríngea normal ocorre:",
+   "enunciado": "Após radioterapia, o hioide quase não sobe. A consequência direta é:",
    "opcoes": [
-    "Elevação e anteriorização do hioide e da laringe com inversão da epiglote",
-    "Abertura das pregas vocais",
-    "Relaxamento velofaríngeo",
-    "Fechamento do esfíncter superior"
+    "Laringe aberta e esfíncter fechado",
+    "Palato mole caído",
+    "Mais saliva",
+    "Peristalse mais forte no esôfago",
+    "Língua mais móvel"
    ],
    "correta": 0,
-   "explicacao": "Proteção da via aérea.",
+   "explicacao": "**Subir** e ir à **frente** inverte a **epiglote**, fecha a laringe e puxa o **esfíncter** superior. Sem isso: **penetração** e resíduo nos piriformes.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Regurgitação nasal na videofluoroscopia indica:",
+   "enunciado": "Criança operada de fenda palatina: líquido sai pelo nariz ao beber. Na videofluoroscopia, o defeito está no:",
    "opcoes": [
-    "Falha do fechamento velofaríngeo",
-    "Zenker",
-    "Acalasia",
-    "Penetração"
+    "Palato mole com a parede posterior",
+    "Esfíncter superior",
+    "Fechamento da glote no gole",
+    "Piloro",
+    "Seio piriforme"
    ],
    "correta": 0,
-   "explicacao": "Palato mole.",
+   "explicacao": "**Velofaríngeo** incompleto. Também **miastenia**, bulbar, AVC. Fala **anasalada**. Ver de **perfil** durante \"ka-ka\" e deglutição.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Manobra que distende os seios piriformes no duplo contraste:",
+   "enunciado": "Duplo contraste da faringe com piriformes fechados. Pedir ao paciente para dizer \"iii\" serve para:",
    "opcoes": [
-    "Fonação ('iii')",
-    "Valsalva clássica",
-    "Hiperventilação",
-    "Decúbito ventral"
+    "Abrir os piriformes",
+    "Fechar a boca",
+    "Aumentar a saliva",
+    "Parar a peristalse",
+    "Descer a laringe"
    ],
    "correta": 0,
-   "explicacao": "Também Valsalva modificada.",
+   "explicacao": "A **fonação** ou **Valsalva** modificada distende. Área que não abre: **tumor** ou paralisia. **Endoscopia** completa o exame.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Valsalva modificada (bochechas infladas) serve para:",
+   "enunciado": "TC do pescoço por suspeita de tumor pós-cricoide: paredes coladas. A manobra que ajuda a separar é:",
    "opcoes": [
-    "Distender a hipofaringe",
-    "Fechar a glote",
-    "Estimular o peristaltismo",
-    "Reduzir a dose"
+    "Encher as bochechas",
+    "Inspirar fundo",
+    "Engolir em seco",
+    "Pôr a língua para fora",
+    "Virar a cabeça"
    ],
    "correta": 0,
-   "explicacao": "Mucosa da hipofaringe.",
+   "explicacao": "**Valsalva modificada**: soprar com lábios **fechados** abre hipofaringe. **Fonação** abre ventrículo da laringe. Deglutir borra a imagem.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Impressão anterior na região pós-cricóidea que muda de forma durante a deglutição:",
+   "enunciado": "Ondulação na parede anterior atrás da cricoide que muda a cada gole. A conduta é:",
    "opcoes": [
-    "Plexo venoso pós-cricóideo",
-    "Carcinoma",
-    "Membrana",
-    "Zenker"
+    "Descrever como normal",
+    "Endoscopia com biópsia",
+    "TC",
+    "Radioterapia",
+    "Miotomia"
    ],
    "correta": 0,
-   "explicacao": "Variante normal.",
+   "explicacao": "**Plexo venoso**: **muda** de forma. **Tumor**: rígido, irregular, fixo. **Membrana**: fina, **anterior**, constante.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Na imagem abaixo, a proeminência posterior do segmento faringoesofágico corresponde a:",
+   "enunciado": "Observe a proeminência posterior no segmento faringoesofágico. Quando ela ocupa mais de metade da luz, tende a causar:",
    "opcoes": [
-    "Cricofaríngeo proeminente",
-    "Tumor da parede posterior",
-    "Osteófito",
-    "Corpo estranho"
+    "Resíduo acima dela",
+    "Refluxo nasal",
+    "Rouquidão",
+    "Hérnia de hiato",
+    "Engasgo antes de engolir"
    ],
    "correta": 0,
-   "explicacao": "Segmento faringoesofágico.",
+   "explicacao": "**Cricofaríngeo** proeminente: comum em **idoso** e muitas vezes sem sintoma. Grande: disfagia e **Zenker**. Procurar **refluxo**.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas",
    "img": {
     "src": "img/rf_segmento_faringoesofagico_proeminente.jpg",
@@ -210,51 +226,55 @@
    }
   },
   {
-   "enunciado": "Incidência principal para detectar penetração e aspiração:",
+   "enunciado": "Só há tempo para uma incidência em paciente com suspeita de aspiração. A escolha e o que ela perde são:",
    "opcoes": [
-    "Perfil",
-    "Frontal",
-    "Oblíqua",
-    "Axial"
+    "Perfil; o lado do resíduo",
+    "Frontal; a traqueia",
+    "Oblíqua; a língua",
+    "Frontal; o perfil do palato",
+    "Perfil; a traqueia"
    ],
    "correta": 0,
-   "explicacao": "Perfil.",
+   "explicacao": "**Perfil**: laringe e **traqueia** separadas do esôfago. **Frontal**: **assimetria** e pregas vocais. Fazer as duas, se possível.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Por que a videofluoroscopia deve ser gravada?",
+   "enunciado": "O serviço grava a deglutição a 4 quadros por segundo para cortar dose. O risco é:",
    "opcoes": [
-    "A fase faríngea dura menos de um segundo",
-    "Para reduzir dose",
-    "Para cobrança",
-    "Não é necessário"
+    "Perder aspiração breve",
+    "Borrar o osso",
+    "Aumentar a dose",
+    "Ver só a fase oral",
+    "Superestimar resíduo"
    ],
    "correta": 0,
-   "explicacao": "Revisão quadro a quadro.",
+   "explicacao": "A fase **faríngea** dura **< 1 s**: usar **≥ 15**, de preferência **30**. Reduzir dose com **colimação** e menos tempo de exame.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Contraste que não deve ser usado se houver risco de aspiração:",
+   "enunciado": "Para quem engasga com água, qual frasco deve ser retirado da sala?",
    "opcoes": [
-    "Iodado hiperosmolar",
-    "Bário",
-    "Iodado iso-osmolar",
-    "Água"
+    "Diatrizoato",
+    "Iohexol",
+    "Iodixanol",
+    "Bário diluído",
+    "Iopamidol"
    ],
    "correta": 0,
-   "explicacao": "Edema pulmonar.",
+   "explicacao": "**Diatrizoato**: **hiperosmolar**, causa **edema** pulmonar. **Não iônicos** e **bário** em pouca quantidade são tolerados.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Na imagem abaixo (perfil), o contraste que entra na laringe que não se eleva caracteriza:",
+   "enunciado": "Observe a videofluoroscopia de perfil. O contraste está acima das pregas vocais e sai com o esforço. A pontuação PAS é:",
    "opcoes": [
-    "Penetração laríngea",
-    "Zenker",
-    "Regurgitação nasal",
-    "Normalidade"
+    "2",
+    "6",
+    "7",
+    "8",
+    "1"
    ],
    "correta": 0,
-   "explicacao": "Penetração.",
+   "explicacao": "**2**: entra, fica **acima** das pregas e é **expulso**. **3**: não sai. **4 e 5**: toca as pregas. **6 a 8**: passa **abaixo**. O **2** é comum em idosos sadios.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas",
    "img": {
     "src": "img/rf_penetracao_laringea.jpg",
@@ -265,75 +285,81 @@
    }
   },
   {
-   "enunciado": "Penetração laríngea é definida como material:",
+   "enunciado": "Contraste no vestíbulo da laringe tocando as pregas vocais, sem passar e sem sair. O PAS é:",
    "opcoes": [
-    "No vestíbulo laríngeo, acima das pregas vocais",
-    "Abaixo das pregas vocais",
-    "Na nasofaringe",
-    "No esôfago"
+    "5",
+    "3",
+    "7",
+    "2",
+    "8"
    ],
    "correta": 0,
-   "explicacao": "PAS 2–5.",
+   "explicacao": "**4**: toca e é expulso. **5**: toca e **fica**. **3**: acima e fica. Todos são **penetração** (2 a 5).",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Aspiração é definida como material:",
+   "enunciado": "Contraste passa abaixo das pregas, o paciente tosse, mas não consegue tirar. O PAS é:",
    "opcoes": [
-    "Abaixo das pregas vocais",
-    "Nas valéculas",
-    "Nos seios piriformes",
-    "Na nasofaringe"
+    "7",
+    "6",
+    "8",
+    "5",
+    "4"
    ],
    "correta": 0,
-   "explicacao": "PAS 6–8.",
+   "explicacao": "**6**: passa e é **expulso**. **7**: passa, há **esforço**, mas fica. **8**: **sem** esforço (silenciosa). Todos são **aspiração**.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "PAS 8 corresponde a:",
+   "enunciado": "Paciente com Parkinson: contraste na traqueia, sem tosse. O exame clínico à beira do leito havia sido normal. O PAS e o risco são:",
    "opcoes": [
-    "Aspiração sem esforço para expulsar (silenciosa)",
-    "Sem entrada na via aérea",
-    "Penetração expulsa",
-    "Aspiração expulsa"
+    "8; pneumonia",
+    "1; nenhum",
+    "3; rouquidão",
+    "5; refluxo",
+    "6; asma"
    ],
    "correta": 0,
-   "explicacao": "Rosenbek 1996.",
+   "explicacao": "**Silenciosa**: até metade dos que aspiram após **AVC**. Só imagem ou **FEES** mostram. Adaptar consistência e postura.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "PAS 1 corresponde a:",
+   "enunciado": "Resíduo grande nos piriformes, mas nada entra na laringe. O PAS deve ser:",
    "opcoes": [
-    "Material não entra na via aérea",
-    "Aspiração silenciosa",
-    "Penetração até as pregas",
-    "Aspiração expulsa"
+    "1",
+    "2",
+    "4",
+    "6",
+    "8"
    ],
    "correta": 0,
-   "explicacao": "Normal.",
+   "explicacao": "O PAS mede só **via aérea**: **1** é normal. **Resíduo** precisa de outra escala e descrição, pois prevê aspiração **depois**.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "A escala PAS se baseia em:",
+   "enunciado": "Dois exames com contraste na traqueia: um recebeu 6 e o outro, 8. A diferença está na:",
    "opcoes": [
-    "Profundidade na via aérea e expulsão do material",
-    "Volume do resíduo",
-    "Tempo de trânsito oral",
-    "Número de deglutições"
+    "Reação do paciente",
+    "Quantidade aspirada",
+    "Consistência",
+    "Idade",
+    "Posição do corpo"
    ],
    "correta": 0,
-   "explicacao": "8 pontos.",
+   "explicacao": "O PAS une **profundidade** e **expulsão**. Não mede **volume** nem frequência. Por isso a nota sozinha não basta no laudo.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Na imagem abaixo, o bolo retido na hipofaringe que transborda para a laringe após o fim da deglutição caracteriza aspiração:",
+   "enunciado": "Observe a videofluoroscopia: o resíduo transborda após engolir. A medida que ataca a causa é:",
    "opcoes": [
-    "Pós-deglutição",
-    "Pré-deglutição",
-    "Intradeglutição",
-    "Ausente"
+    "Deglutições repetidas",
+    "Deitar de costas",
+    "Goles maiores",
+    "Prender a língua",
+    "Usar canudo longo"
    ],
    "correta": 0,
-   "explicacao": "Transbordamento de resíduos.",
+   "explicacao": "**Pós-deglutição**: **resíduo** cai quando a laringe reabre. **Engolir** de novo, alternar líquido, tratar **esfíncter**. Pré: atraso do reflexo.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas",
    "img": {
     "src": "img/rf_aspiracao_pos_degluticao.jpg",
@@ -344,39 +370,42 @@
    }
   },
   {
-   "enunciado": "Aspiração antes da deglutição costuma decorrer de:",
+   "enunciado": "O bolo escorre para a valécula e a laringe antes de o reflexo começar, após AVC. A consistência que costuma piorar é:",
    "opcoes": [
-    "Escape precoce e atraso do disparo",
-    "Resíduo nos seios piriformes",
-    "Zenker",
-    "Estenose esofágica"
+    "Líquido fino",
+    "Pudim",
+    "Mel",
+    "Purê",
+    "Sólido macio"
    ],
    "correta": 0,
-   "explicacao": "Pré-deglutição.",
+   "explicacao": "**Pré-deglutição**: **atraso** ou escape. Líquido **fino** corre rápido. Espessar e **queixo baixo** ajudam. Conferir no exame.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Aspiração durante a deglutição decorre de:",
+   "enunciado": "Paralisia da prega vocal esquerda após tireoidectomia. A aspiração mais esperada acontece:",
    "opcoes": [
-    "Fechamento laríngeo insuficiente",
-    "Resíduo valecular",
-    "Refluxo",
-    "Acalasia"
+    "Durante a deglutição",
+    "Antes da deglutição",
+    "Horas depois",
+    "Só dormindo",
+    "Nunca"
    ],
    "correta": 0,
-   "explicacao": "Intradeglutição.",
+   "explicacao": "**Intra**: a glote **não fecha**. Tratar com **medialização** da prega. Causas: nervo **recorrente**, tumor, intubação.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Na imagem abaixo, a aspiração com glote que não fecha por mobilidade laríngea reduzida usou contraste:",
+   "enunciado": "Observe a videofluoroscopia com aspiração. O contraste não causou dano porque sua osmolaridade era:",
    "opcoes": [
-    "Hidrossolúvel iso-osmolar",
-    "Iodado hiperosmolar",
-    "Bário de alta densidade",
-    "Gadolínio"
+    "Igual à do sangue",
+    "Cinco vezes a do sangue",
+    "Metade da água",
+    "Igual à do bário sólido",
+    "Zero"
    ],
    "correta": 0,
-   "explicacao": "Iso-osmolar se aspiração.",
+   "explicacao": "**Iso-osmolar** (290 mOsm). **Hiperosmolar** (até 1.900) puxa água para o alvéolo. Escolher antes, se há risco.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas",
    "img": {
     "src": "img/rf_aspiracao_contraste_hidrossoluvel.jpg",
@@ -387,51 +416,55 @@
    }
   },
   {
-   "enunciado": "Manobra postural que pode reduzir aspiração e é testada na videofluoroscopia:",
+   "enunciado": "Durante o exame, o paciente aspira com a cabeça ereta e não aspira com o queixo baixo. Isso permite:",
    "opcoes": [
-    "Queixo para baixo (chin tuck)",
-    "Hiperextensão do pescoço",
-    "Trendelenburg",
-    "Decúbito ventral"
+    "Orientar a postura em casa",
+    "Dar alta sem dieta",
+    "Indicar gastrostomia",
+    "Suspender a terapia",
+    "Repetir em 1 semana"
    ],
    "correta": 0,
-   "explicacao": "Estratégias compensatórias.",
+   "explicacao": "O exame **testa** a manobra: útil no **atraso** do reflexo. Se há **resíduo** nos piriformes, queixo baixo pode **piorar**.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Vantagem da videofluoroscopia sobre a FEES:",
+   "enunciado": "A FEES viu resíduo, mas não o momento em que a aspiração ocorreu. A causa é que ela:",
    "opcoes": [
-    "Mostra a fase oral e o momento da aspiração",
-    "Sem radiação",
-    "À beira do leito",
-    "Mais barata"
+    "Fica cega durante a contração",
+    "Usa contraste denso",
+    "Não vê a laringe",
+    "Precisa de sedação profunda",
+    "Só grava som"
    ],
    "correta": 0,
-   "explicacao": "FEES fica cega na contração.",
+   "explicacao": "No auge, a faringe **fecha** sobre a câmera (white-out). **Videofluoroscopia**: fases **oral**, faríngea e **esôfago**.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Vantagem da FEES:",
+   "enunciado": "Paciente em UTI, traqueostomia, suspeita de aspiração de saliva. O melhor exame é:",
    "opcoes": [
-    "Sem radiação e à beira do leito",
-    "Mostra a fase oral",
-    "Mostra o esôfago",
-    "Mostra o hioide"
+    "FEES",
+    "Videofluoroscopia",
+    "TC",
+    "Esofagograma",
+    "Manometria"
    ],
    "correta": 0,
-   "explicacao": "Nasofibroscopia.",
+   "explicacao": "**À beira do leito**, sem radiação, vê **secreção** e testa sensibilidade. Não mostra a fase **oral** nem o esôfago.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Na imagem abaixo (TC), as carótidas que se tocam na linha média atrás da faringe:",
+   "enunciado": "Observe a TC com as carótidas atrás da faringe. Quem precisa saber disso com urgência?",
    "opcoes": [
-    "Kissing carotids, importantes antes de biópsia",
-    "Aneurisma",
-    "Tumor",
-    "Linfonodo"
+    "Quem vai intubar ou biopsiar",
+    "Quem mede a tireoide",
+    "Quem trata a gastrite",
+    "Quem faz fisioterapia",
+    "Quem prescreve óculos"
    ],
    "correta": 0,
-   "explicacao": "Variante.",
+   "explicacao": "**Kissing carotids**: massa **pulsátil** na parede posterior. Risco em biópsia, **tonsila**, coluna. Hipertensão e idade alongam o vaso.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas",
    "img": {
     "src": "img/tc_carotidas_retrofaringeas.jpg",
@@ -442,87 +475,94 @@
    }
   },
   {
-   "enunciado": "Protocolo padronizado de videofluoroscopia com tarefas definidas:",
+   "enunciado": "Dois hospitais querem comparar exames de deglutição. O protocolo com volumes, consistências e notas fixas é o:",
    "opcoes": [
     "MBSImP",
+    "PAS",
+    "TI-RADS",
     "BI-RADS",
-    "LI-RADS",
-    "RECIST"
+    "FLIP"
    ],
    "correta": 0,
-   "explicacao": "Modified Barium Swallow Impairment Profile.",
+   "explicacao": "**MBSImP**: **17 componentes** da fisiologia, oral, faríngea e esofágica. **PAS**: só via aérea. **FLIP**: esfíncter.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Na pesquisa de Burdick et al. (2024), a concordância das pontuações PAS com avaliadores treinados foi de:",
+   "enunciado": "Na pesquisa com 335 profissionais (Burdick, 2024), só 25% das notas PAS bateram com avaliadores treinados. Quem se dizia mais confiante era:",
    "opcoes": [
-    "25%",
-    "90%",
-    "75%",
-    "100%"
+    "Quem não tinha treino",
+    "Quem tinha treino",
+    "Quem não usava a escala",
+    "O avaliador de referência",
+    "Ninguém"
    ],
    "correta": 0,
-   "explicacao": "Necessidade de treinamento.",
+   "explicacao": "Paradoxo: mais **confiança** sem treino. O laudo deve **descrever** o achado, e não só dar a nota. Treinar a equipe.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Segundo Masuda et al. (2022), espessar líquidos:",
+   "enunciado": "Paciente aspira líquido fino. A família pergunta se espessar resolve a pneumonia. A resposta com base em Masuda (2022) é:",
    "opcoes": [
-    "Reduziu a penetração-aspiração",
-    "Aumentou a aspiração",
-    "Não teve efeito",
-    "Causou obstrução"
+    "Reduz aspiração, mas o risco segue",
+    "Elimina a pneumonia",
+    "Não muda nada",
+    "Aumenta a aspiração",
+    "Só funciona em crianças pequenas"
    ],
    "correta": 0,
-   "explicacao": "PAS ≥ 3 associou-se a pneumonia.",
+   "explicacao": "Em **483** pacientes, espessar **reduziu** penetração e aspiração. Pneumonia ainda ocorre se **PAS ≥ 3**, mau estado ou pneumonia prévia. Cuidar da **boca** e hidratação.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Fator associado a pneumonia aspirativa mesmo com espessamento (Masuda 2022):",
+   "enunciado": "Dois idosos usam líquido espessado: A com PAS de 2; B com PAS de 6 e pneumonia no ano passado. Quem precisa de mais vigilância?",
    "opcoes": [
-    "PAS ≥ 3",
-    "PAS 1",
-    "Idade jovem",
-    "Uso de bário"
+    "B",
+    "A",
+    "Os dois igual",
+    "Nenhum",
+    "Depende do sexo"
    ],
    "correta": 0,
-   "explicacao": "OR 4,03.",
+   "explicacao": "**PAS ≥ 3** com espessamento: razão de chances de **4,03** para pneumonia (Masuda, 2022). Pneumonia **prévia** e fragilidade somam.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Duração do fechamento do vestíbulo laríngeo em adultos saudáveis (Werden Abrams 2023):",
+   "enunciado": "Em mulher sadia de 78 anos, a laringe fica fechada por mais tempo que em jovem. Pelo estudo de 2023, isso é:",
    "opcoes": [
-    "Aumenta com a idade",
-    "Diminui com a idade",
-    "Não varia",
-    "É maior com pudim"
+    "Esperado com a idade",
+    "Sinal de AVC",
+    "Prova de aspiração",
+    "Erro de medida",
+    "Sinal de miastenia"
    ],
    "correta": 0,
-   "explicacao": "Mais nas mulheres.",
+   "explicacao": "Em **195** sadios, a duração **aumentou** com a idade, mais em **mulheres**; foi maior no gole do **copo** e menor no pudim. Usar referência por idade.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Por que examinar o esôfago na videofluoroscopia de disfagia alta?",
+   "enunciado": "Queixa de \"comida presa no pescoço\", faringe normal no exame. O passo que muda o diagnóstico é:",
    "opcoes": [
-    "Doença esofágica pode causar sintoma referido à garganta",
-    "Não é necessário",
-    "Para medir o estômago",
-    "Para ver o diafragma"
+    "Estudar o esôfago todo",
+    "Dar alta",
+    "Repetir em 1 ano",
+    "TC do crânio",
+    "Endoscopia do nariz"
    ],
    "correta": 0,
-   "explicacao": "Sintoma referido.",
+   "explicacao": "Lesão **baixa** (anel, câncer da junção) pode ser sentida no **pescoço**. O contrário é raro. Incluir **bolo sólido**.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   },
   {
-   "enunciado": "Resíduo bilateral nos seios piriformes sugere:",
+   "enunciado": "Frontal: contraste parado nos dois piriformes, valéculas limpas. A causa mais provável é:",
    "opcoes": [
-    "Fraqueza da contração faríngea ou abertura reduzida do esfíncter superior",
-    "Normalidade sempre",
-    "Zenker",
-    "Tumor da base da língua"
+    "Esfíncter que abre pouco",
+    "Língua fraca",
+    "Palato mole que não sobe",
+    "Escape oral",
+    "Laringe normal"
    ],
    "correta": 0,
-   "explicacao": "Resíduos.",
+   "explicacao": "**Piriformes**: constritor fraco ou **esfíncter**. **Valéculas**: **base da língua**. Só de **um** lado: paresia daquele lado.",
    "ref": "Gore & Levine — Faringe: anatomia e técnicas"
   }
  ],

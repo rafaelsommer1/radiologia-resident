@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Alterações estruturais da faringe.\n- Weusten BLAM, Barret M, Bredenoord AJ, et al. Endoscopic management of gastrointestinal motility disorders — part 2: European Society of Gastrointestinal Endoscopy (ESGE) Guideline. Endoscopy. 2020;52(7):600-614. doi:10.1055/a-1171-3174\n- Lydiatt WM, Patel SG, O'Sullivan B, et al. Head and Neck cancers — major changes in the American Joint Committee on Cancer eighth edition cancer staging manual. CA Cancer J Clin. 2017;67(2):122-137. doi:10.3322/caac.21389\n",
  "questoes": [
   {
-   "enunciado": "Estudo da deglutição (imagem): saculação posterior transitória na hipofaringe. Diagnóstico:",
+   "enunciado": "Observe a saculação posterior passageira na hipofaringe. Pela classificação de Brombart, o grau aumenta quando a bolsa:",
    "opcoes": [
-    "Zenker grau 1 de Brombart",
-    "Killian-Jamieson",
-    "Bolsa lateral",
-    "Membrana"
+    "Persiste e comprime o esôfago",
+    "Some mais rápido após o gole",
+    "Muda para a frente",
+    "Fica menor",
+    "Tem ar"
    ],
    "correta": 0,
-   "explicacao": "Espículo posterior transitório.",
+   "explicacao": "**1**: espículo de 2 a 3 mm, **passageiro**. **2**: em clava, 7 a 8 mm. **3**: saco > 1 cm. **4**: **comprime** o esôfago.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/rf_zenker_grau1.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "O divertículo de Zenker nasce:",
+   "enunciado": "Observe o divertículo de Zenker inicial. Quando cresce, ele desce para trás do esôfago, em geral para:",
    "opcoes": [
-    "No triângulo de Killian, posterior, acima do cricofaríngeo",
-    "Anterolateral, abaixo do cricofaríngeo",
-    "Na membrana tíreo-hióidea",
-    "No ventrículo laríngeo"
+    "A esquerda",
+    "A direita",
+    "A frente",
+    "O mediastino direito",
+    "A traqueia"
    ],
    "correta": 0,
-   "explicacao": "Anatomia.",
+   "explicacao": "Nasce em **Killian**, na linha média **posterior**, e desvia à **esquerda**. A cirurgia usa esse lado. Boca do saco acima do **cricofaríngeo**.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/rf_zenker_grau1.jpg",
@@ -62,15 +64,16 @@
    }
   },
   {
-   "enunciado": "Estudo (imagem): Zenker maior. Complicação clínica importante:",
+   "enunciado": "Observe o Zenker maior. Antes de uma endoscopia por outro motivo, avisar porque há risco de:",
    "opcoes": [
-    "Aspiração e regurgitação de alimento não digerido",
-    "Hemorragia maciça",
-    "Obstrução intestinal",
-    "Icterícia"
+    "Perfurar o saco",
+    "Sangrar varizes",
+    "Reação ao iodo",
+    "Volvo",
+    "Embolia"
    ],
    "correta": 0,
-   "explicacao": "Retenção.",
+   "explicacao": "O aparelho entra no **saco** e pode **perfurar**. Também sonda e **eco transesofágico**. Clínica: **regurgitação** de alimento velho, mau hálito, **aspiração**.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/rf_zenker_brombart2.jpg",
@@ -81,53 +84,56 @@
    }
   },
   {
-   "enunciado": "Zenker associa-se a:",
+   "enunciado": "Observe o Zenker. Tirar só o saco, sem tratar o músculo abaixo, leva a:",
    "opcoes": [
-    "Barra cricofaríngea",
+    "Recidiva",
+    "Cura",
     "Acalasia",
-    "Varizes",
-    "Plummer-Vinson"
-   ],
-   "correta": 0,
-   "explicacao": "Disfunção do EES.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe",
-   "img": {
-    "src": "img/rf_zenker_brombart2.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Zenker-Pouch_Grad_2_nach_Brombart_87M_-_RF_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Esofagograma (perfil): divertículo de Zenker grau 2 de Brombart."
-   }
-  },
-  {
-   "enunciado": "Tratamento de primeira linha sugerido pela ESGE para Zenker sintomático:",
-   "opcoes": [
-    "Septotomia endoscópica flexível",
-    "Cirurgia aberta sempre",
-    "Z-POEM fora de pesquisa",
-    "Observação"
-   ],
-   "correta": 0,
-   "explicacao": "Weusten 2020.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe",
-   "img": {
-    "src": "img/rf_zenker_brombart2.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Zenker-Pouch_Grad_2_nach_Brombart_87M_-_RF_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Esofagograma (perfil): divertículo de Zenker grau 2 de Brombart."
-   }
-  },
-  {
-   "enunciado": "Estudo (imagem): divertículo do esôfago cervical anterolateral abaixo do cricofaríngeo. Diagnóstico:",
-   "opcoes": [
-    "Killian-Jamieson",
-    "Zenker",
-    "Bolsa lateral",
+    "Câncer",
     "Laringocele"
    ],
    "correta": 0,
-   "explicacao": "Anterolateral.",
+   "explicacao": "A causa é o **cricofaríngeo** que abre mal. O corte do **septo** contém o músculo: trata a causa. **Miotomia** é a chave.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe",
+   "img": {
+    "src": "img/rf_zenker_brombart2.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Zenker-Pouch_Grad_2_nach_Brombart_87M_-_RF_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Esofagograma (perfil): divertículo de Zenker grau 2 de Brombart."
+   }
+  },
+  {
+   "enunciado": "Observe o Zenker. Homem de 81 anos com sintomas. A ESGE sugere como primeira linha:",
+   "opcoes": [
+    "Septotomia flexível",
+    "Cirurgia aberta",
+    "Z-POEM de rotina",
+    "Gastrostomia",
+    "Dilatar com balão"
+   ],
+   "correta": 0,
+   "explicacao": "**Septotomia** endoscópica para o **sintomático** de qualquer tamanho (Weusten, 2020). **Z-POEM** era visto como **experimental**. Sem sintoma: não tratar.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe",
+   "img": {
+    "src": "img/rf_zenker_brombart2.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Zenker-Pouch_Grad_2_nach_Brombart_87M_-_RF_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Esofagograma (perfil): divertículo de Zenker grau 2 de Brombart."
+   }
+  },
+  {
+   "enunciado": "Observe a incidência frontal e a lateral. O que coloca esse divertículo abaixo do cricofaríngeo e não acima?",
+   "opcoes": [
+    "Posição anterolateral no esôfago",
+    "Posição posterior mediana",
+    "Boca larga",
+    "Contato com a língua",
+    "Presença de ar"
+   ],
+   "correta": 0,
+   "explicacao": "**Killian-Jamieson**: lateral, sob a **barra** do cricofaríngeo. **Zenker**: **posterior**, acima. A incidência **frontal** é essencial.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/rf_killian_jamieson.jpg",
@@ -138,15 +144,16 @@
    }
   },
   {
-   "enunciado": "Estrutura próxima ao divertículo de Killian-Jamieson relevante para cirurgia:",
+   "enunciado": "Observe o Killian-Jamieson. O corte endoscópico do septo é mais perigoso aqui do que no Zenker por causa do nervo:",
    "opcoes": [
-    "Nervo laríngeo recorrente",
-    "Artéria carótida externa",
-    "Nervo facial",
-    "Ducto torácico"
+    "Laríngeo recorrente",
+    "Frênico",
+    "Glossofaríngeo",
+    "Acessório",
+    "Facial"
    ],
    "correta": 0,
-   "explicacao": "Recorrente.",
+   "explicacao": "O **recorrente** passa na base do saco **anterolateral**. Rouquidão se lesado. Muitos são pequenos e **sem** sintoma: não operar.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/rf_killian_jamieson.jpg",
@@ -157,15 +164,16 @@
    }
   },
   {
-   "enunciado": "Estudo frontal (imagem): bolsa lateral na hipofaringe. Ponto fraco por onde ela se forma:",
+   "enunciado": "Observe o estudo com bolsa lateral. Que atividade favorece essa formação?",
    "opcoes": [
-    "Membrana tíreo-hióidea",
-    "Triângulo de Killian",
-    "Ventrículo laríngeo",
-    "Membrana cricotireóidea"
+    "Tocar instrumento de sopro",
+    "Correr",
+    "Mergulhar em piscina rasa",
+    "Digitar",
+    "Dirigir"
    ],
    "correta": 0,
-   "explicacao": "Lateral.",
+   "explicacao": "**Pressão** repetida empurra a membrana **tíreo-hióidea**. Também **idade**. Bolsa: aparece e some. **Laringocele** externa sai pelo mesmo ponto, mas vem da laringe.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/rf_bolsa_hipofaringea_lateral.jpg",
@@ -176,15 +184,16 @@
    }
   },
   {
-   "enunciado": "Bolsas faríngeas laterais são vistas melhor na incidência:",
+   "enunciado": "Observe a bolsa lateral. No perfil, ela passou sem ser vista porque:",
    "opcoes": [
-    "Frontal durante a deglutição",
-    "Perfil em repouso",
-    "Oblíqua posterior",
-    "Axial na TC apenas"
+    "Fica sobreposta à faringe",
+    "O bário é fino",
+    "O perfil não mostra a língua",
+    "Ela é posterior",
+    "Ela fica na traqueia"
    ],
    "correta": 0,
-   "explicacao": "Frontal.",
+   "explicacao": "De **perfil**, a bolsa **lateral** se soma à luz. **Frontal** durante o gole mostra. **Zenker** é o oposto: melhor no **perfil**.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/rf_bolsa_hipofaringea_lateral.jpg",
@@ -195,15 +204,16 @@
    }
   },
   {
-   "enunciado": "Estudo da deglutição (imagem): bolsa lateral em idosa. Significado habitual:",
+   "enunciado": "Observe a bolsa em mulher idosa sem engasgo. O tratamento indicado é:",
    "opcoes": [
-    "Achado comum, geralmente assintomático",
-    "Neoplasia",
-    "Fístula",
-    "Perfuração"
+    "Nenhum",
+    "Cirurgia aberta",
+    "Septotomia",
+    "Toxina",
+    "Radioterapia"
    ],
    "correta": 0,
-   "explicacao": "Idosos.",
+   "explicacao": "**Comum** no idoso. Tratar só se há **retenção** com aspiração ou disfagia. Registrar se esvazia **depois** do gole.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/rf_bolsa_faringea_lateral_dl.jpg",
@@ -214,51 +224,55 @@
    }
   },
   {
-   "enunciado": "Laringocele é dilatação do:",
+   "enunciado": "TC de homem rouco: bolsa de ar que nasce no ventrículo da laringe e fica dentro da cartilagem. O tipo é:",
    "opcoes": [
-    "Sáculo do ventrículo laríngeo",
-    "Recesso piriforme",
-    "Valécula",
-    "Ducto tireoglosso"
-   ],
-   "correta": 0,
-   "explicacao": "Ventrículo.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe"
-  },
-  {
-   "enunciado": "Laringocele mista atravessa:",
-   "opcoes": [
-    "Membrana tíreo-hióidea",
-    "Cartilagem cricoide",
-    "Hioide",
-    "Epiglote"
-   ],
-   "correta": 0,
-   "explicacao": "Externa.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe"
-  },
-  {
-   "enunciado": "Laringocele pode raramente associar-se a:",
-   "opcoes": [
-    "Carcinoma obstruindo o ventrículo",
+    "Interna",
+    "Externa",
+    "Mista",
     "Zenker",
-    "Acalasia",
-    "Tireoide lingual"
+    "Traqueocele"
    ],
    "correta": 0,
-   "explicacao": "Investigar.",
+   "explicacao": "**Laringocele** é o **sáculo** dilatado. **Interna**: dentro da tireoide. **Mista**: passa a **membrana**. **Traqueocele**: à direita, junto ao ápice.",
    "ref": "Gore & Levine — Alterações estruturais da faringe"
   },
   {
-   "enunciado": "Estudo (imagem): membrana no esôfago cervical. Localização típica:",
+   "enunciado": "Massa no pescoço que cresce ao soprar. A TC mostra ar ligado à laringe por um colo. O colo atravessa a membrana:",
    "opcoes": [
-    "Anterior, logo abaixo do cricofaríngeo",
-    "Posterior, acima do cricofaríngeo",
-    "Junção esofagogástrica",
-    "Valécula"
+    "Tíreo-hióidea",
+    "Cricotireóidea",
+    "Hioepiglótica",
+    "Cricotraqueal",
+    "Atlantoaxial"
    ],
    "correta": 0,
-   "explicacao": "Anterior.",
+   "explicacao": "**Mista**: componente interno e **externo**. Se infecta: **laringopiocele**, massa com líquido e febre: urgência de via aérea.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe"
+  },
+  {
+   "enunciado": "Fumante de 62 anos com laringocele nova à esquerda. Antes de tratar, deve-se procurar:",
+   "opcoes": [
+    "Tumor no ventrículo",
+    "Cálculo salivar",
+    "Bócio",
+    "Zenker",
+    "Tuberculose óssea"
+   ],
+   "correta": 0,
+   "explicacao": "O **carcinoma** pode fechar a saída do **sáculo** e reter ar. **Laringoscopia** e TC com contraste. Trompetistas: por pressão.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe"
+  },
+  {
+   "enunciado": "Observe as membranas do esôfago cervical. Membrana isolada costuma ser vista em perfil como prega fina que sai da parede:",
+   "opcoes": [
+    "Anterior",
+    "Posterior",
+    "Direita",
+    "Esquerda",
+    "Toda, sempre"
+   ],
+   "correta": 0,
+   "explicacao": "**1 a 2 mm**, logo abaixo do **cricofaríngeo**. **Cricofaríngeo**: posterior, grosso. Jato abaixo indica **estreitamento**. **Dilatar**.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/rf_membrana_esofago_cervical.jpg",
@@ -269,27 +283,29 @@
    }
   },
   {
-   "enunciado": "Síndrome de Plummer-Vinson:",
+   "enunciado": "Mulher com membrana cervical, unhas em colher e língua lisa. O tratamento que pode melhorar a disfagia sem dilatar é:",
    "opcoes": [
-    "Membrana pós-cricoide, anemia ferropriva e risco de carcinoma",
-    "Zenker e refluxo",
-    "Laringocele e tosse",
-    "Acalasia e megaesôfago"
+    "Ferro",
+    "Vitamina C",
+    "Antiácido",
+    "Corticoide",
+    "Iodo"
    ],
    "correta": 0,
-   "explicacao": "Clássica.",
+   "explicacao": "**Plummer-Vinson**: **anemia** ferropriva. Risco de carcinoma da **hipofaringe** e esôfago cervical: **endoscopia** de controle.",
    "ref": "Gore & Levine — Alterações estruturais da faringe"
   },
   {
-   "enunciado": "TC (imagem): tecido muito vascularizado acima do hioide e na base da língua. Diagnóstico:",
+   "enunciado": "Observe a TC. O tecido denso na base da língua é tireoide. Sem contraste, ele já aparece claro porque:",
    "opcoes": [
-    "Tireoide ectópica/bócio da base da língua",
-    "Carcinoma",
-    "Linfoma",
-    "Tonsilolito"
+    "Contém iodo",
+    "Tem cálcio",
+    "Tem sangue",
+    "Tem gordura",
+    "Tem ferro"
    ],
    "correta": 0,
-   "explicacao": "Ducto tireoglosso.",
+   "explicacao": "A **tireoide** é densa (80 a 100 UH) e realça muito. Parou na **descida** desde o **forame cego**. Cintilografia confirma.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/tc_tireoide_lingual.jpg",
@@ -300,15 +316,16 @@
    }
   },
   {
-   "enunciado": "Antes de ressecar tireoide lingual deve-se verificar:",
+   "enunciado": "Observe a tireoide lingual. A TC deve incluir o pescoço todo porque a retirada pode causar:",
    "opcoes": [
-    "Se existe tireoide tópica funcionante",
-    "O HPV",
-    "A função renal",
-    "O nível de cálcio"
+    "Hipotireoidismo definitivo",
+    "Hipercalcemia",
+    "Diabetes",
+    "Acromegalia",
+    "Hipertensão de difícil controle"
    ],
    "correta": 0,
-   "explicacao": "Pode ser a única.",
+   "explicacao": "Em cerca de **70%**, é a **única** tireoide. Ver o leito normal por **US** ou cintilografia. Se pequena: **levotiroxina** reduz.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/tc_tireoide_lingual.jpg",
@@ -319,15 +336,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): calcificações nas tonsilas palatinas. Diagnóstico:",
+   "enunciado": "Observe a TC com calcificações nas tonsilas. A queixa que elas explicam é:",
    "opcoes": [
-    "Tonsilolitos",
-    "Carcinoma calcificado",
-    "Sialolitíase",
-    "Corpo estranho"
+    "Mau hálito",
+    "Rouquidão",
+    "Refluxo nasal",
+    "Surdez",
+    "Perda de peso"
    ],
    "correta": 0,
-   "explicacao": "Comum.",
+   "explicacao": "**Tonsilolitos**: restos calcificados nas **criptas**. Comuns e benignos. Diferencial: ligamento **estilo-hióideo**, corpo estranho.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/tc_tonsilolitos.jpg",
@@ -338,15 +356,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): carótidas no espaço retrofaríngeo encontrando-se na linha média. Importância:",
+   "enunciado": "Observe as carótidas na linha média atrás da faringe. Qual procedimento tem maior risco nesse paciente?",
    "opcoes": [
-    "Risco em biópsia/cirurgia da parede posterior",
-    "Indica dissecção",
-    "Causa AVC sempre",
-    "Sem relevância"
+    "Drenar abscesso pela boca",
+    "Punção da tireoide",
+    "Colonoscopia",
+    "US do pescoço",
+    "Gastrostomia"
    ],
    "correta": 0,
-   "explicacao": "Kissing carotids.",
+   "explicacao": "A artéria fica sob a **mucosa**. Também tonsilectomia, cirurgia da **coluna** e intubação. Relatar no laudo, mesmo como **achado**.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/tc_carotidas_retrofaringeas.jpg",
@@ -357,15 +376,16 @@
    }
   },
   {
-   "enunciado": "Carótida retrofaríngea pode simular no estudo contrastado:",
+   "enunciado": "Observe as carótidas. Um exame com bário mostrou abaulamento liso na parede de trás. Antes da biópsia, qual dado simples sugere vaso?",
    "opcoes": [
-    "Massa submucosa pulsátil na parede posterior",
-    "Zenker",
-    "Membrana",
-    "Bolsa lateral"
+    "Pulsação",
+    "Dor",
+    "Febre",
+    "Cor branca",
+    "Sangue na saliva"
    ],
    "correta": 0,
-   "explicacao": "Pseudomassa.",
+   "explicacao": "**Pseudomassa** pulsátil. Doppler ou TC com contraste. Outras massas lisas ali: **osteófito**, abscesso, lipoma.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/tc_carotidas_retrofaringeas.jpg",
@@ -376,15 +396,16 @@
    }
   },
   {
-   "enunciado": "TC sagital (imagem): DISH cervical. Repercussão faríngea:",
+   "enunciado": "Observe a TC da coluna com ossificação volumosa. A disfagia é maior com sólido e melhora com a cabeça para a frente. A doença é:",
    "opcoes": [
-    "Impressão posterior com disfagia/aspiração",
-    "Zenker obrigatório",
-    "Membrana",
-    "Laringocele"
+    "DISH",
+    "Espondilodiscite",
+    "Metástase",
+    "Artrite reumatoide",
+    "Mieloma"
    ],
    "correta": 0,
-   "explicacao": "Osteófitos anteriores.",
+   "explicacao": "**DISH**: ossificação **anterior** em ≥ 4 vértebras, discos **preservados**. Ligamento **posterior** ossificado pode comprimir a **medula**.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/tc_dish_cervical.jpg",
@@ -395,15 +416,16 @@
    }
   },
   {
-   "enunciado": "Osteófitos cervicais anteriores volumosos causam:",
+   "enunciado": "Observe a coluna. O osteófito em C5 empurra o esôfago. Antes de operar, é preciso excluir:",
    "opcoes": [
-    "Impressão posterior lisa no esôfago cervical",
-    "Falha anterior",
-    "Úlcera",
-    "Fístula"
+    "Outra causa de disfagia",
+    "Fratura do fêmur",
+    "Hérnia inguinal",
+    "Escoliose",
+    "Gota"
    ],
    "correta": 0,
-   "explicacao": "Extrínseca.",
+   "explicacao": "**Osteófito** é comum e muitas vezes **inocente**. Esofagograma e **endoscopia**: tumor, anel, dismotilidade. Impressão **lisa** e extrínseca.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/tc_dish_cervical.jpg",
@@ -414,221 +436,238 @@
    }
   },
   {
-   "enunciado": "Tumor maligno mais comum da faringe:",
+   "enunciado": "Homem de 60 anos, fuma e bebe, úlcera na parede da hipofaringe. O tipo histológico em mais de 90% é:",
    "opcoes": [
-    "Carcinoma epidermoide",
-    "Linfoma",
+    "Epidermoide",
     "Adenocarcinoma",
-    "Sarcoma"
+    "Linfoma",
+    "Sarcoma",
+    "Melanoma"
    ],
    "correta": 0,
-   "explicacao": "Epidermoide.",
+   "explicacao": "**Epidermoide**: cigarro e **álcool**. Procurar **segundo** tumor em esôfago e pulmão. **PET-CT** ajuda no estadiamento.",
    "ref": "Gore & Levine — Alterações estruturais da faringe"
   },
   {
-   "enunciado": "Carcinoma de orofaringe HPV positivo caracteriza-se por:",
+   "enunciado": "Homem de 48 anos, não fuma, linfonodo cístico em nível II. O exame do material deve incluir:",
    "opcoes": [
-    "Pacientes mais jovens, linfonodos císticos e melhor prognóstico",
-    "Idosos tabagistas e pior prognóstico",
+    "p16",
+    "EBV só",
+    "PSA",
+    "TTF-1 só",
+    "Calcitonina"
+   ],
+   "correta": 0,
+   "explicacao": "**HPV**: tonsila ou base da língua, primário **pequeno**. Cisto cervical novo em **adulto** é metástase até prova em contrário. Melhor **prognóstico**.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe"
+  },
+  {
+   "enunciado": "Dois tumores iguais da tonsila, com linfonodos do mesmo lado até 5 cm. O p16 positivo é N1; o negativo é N2b. Isso se deve a:",
+   "opcoes": [
+    "Tabelas separadas no AJCC 8",
+    "Erro de medida",
+    "Idade",
+    "Lado do tumor na tonsila",
+    "Uso de PET"
+   ],
+   "correta": 0,
+   "explicacao": "A **8ª edição** separou **orofaringe p16+**: prognóstico **melhor**. p16+: **N1** é ipsilateral ≤ 6 cm. **Sempre** informar p16.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe"
+  },
+  {
+   "enunciado": "Linfonodo cervical de 2 cm com borda irregular e gordura invadida, tumor de laringe. Pelo AJCC 8, a extensão para fora do linfonodo:",
+   "opcoes": [
+    "Sobe a categoria N",
+    "Não conta",
+    "Muda só o T",
+    "Vira M1",
+    "Só conta no HPV"
+   ],
+   "correta": 0,
+   "explicacao": "Clínica: **N3b** nos **não virais**. A imagem **sugere**: borda, invasão de músculo, gordura; o exame físico deve apoiar. Indica **quimiorradiação** mais intensa.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe"
+  },
+  {
+   "enunciado": "Homem de origem chinesa com linfonodo no nível V. O recesso lateral da nasofaringe está apagado. O vírus é:",
+   "opcoes": [
+    "EBV",
+    "HPV",
+    "CMV",
+    "HIV",
+    "HTLV"
+   ],
+   "correta": 0,
+   "explicacao": "**Rosenmüller**: origem típica. Linfonodo **retrofaríngeo** e nível V. **RM** para base do crânio e **nervos**. Trata com radioterapia.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe"
+  },
+  {
+   "enunciado": "Adulto de 50 anos com ouvido cheio de líquido só à direita há 2 meses. A área a examinar é a:",
+   "opcoes": [
     "Nasofaringe",
-    "Sem linfonodos"
-   ],
-   "correta": 0,
-   "explicacao": "HPV.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe"
-  },
-  {
-   "enunciado": "Mudança da 8ª edição do AJCC para orofaringe:",
-   "opcoes": [
-    "Estadiamento separado para HPV/p16 positivo",
-    "Fim do estadiamento N",
-    "Inclusão do EBV",
-    "Fusão com laringe"
-   ],
-   "correta": 0,
-   "explicacao": "Lydiatt 2017.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe"
-  },
-  {
-   "enunciado": "Extensão extranodal foi incluída na categoria N (AJCC 8):",
-   "opcoes": [
-    "Na maioria dos tumores não virais",
-    "Só no HPV positivo",
-    "Em nenhum",
-    "Só no melanoma"
-   ],
-   "correta": 0,
-   "explicacao": "Lydiatt 2017.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe"
-  },
-  {
-   "enunciado": "Carcinoma da nasofaringe nasce tipicamente na:",
-   "opcoes": [
-    "Fosseta de Rosenmüller",
-    "Valécula",
-    "Recesso piriforme",
-    "Epiglote"
-   ],
-   "correta": 0,
-   "explicacao": "Recesso lateral.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe"
-  },
-  {
-   "enunciado": "Otite média serosa unilateral em adulto deve levar a investigar:",
-   "opcoes": [
-    "Carcinoma da nasofaringe",
-    "Zenker",
-    "Tireoide lingual",
-    "DISH"
-   ],
-   "correta": 0,
-   "explicacao": "Obstrução da tuba.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe"
-  },
-  {
-   "enunciado": "Sinal de carcinoma da hipofaringe no estudo contrastado:",
-   "opcoes": [
-    "Amputação do recesso piriforme e mucosa irregular",
-    "Bolsa lateral bilateral",
-    "Impressão venosa pós-cricoide",
-    "Barra"
-   ],
-   "correta": 0,
-   "explicacao": "Maligno.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe"
-  },
-  {
-   "enunciado": "Impressão ondulada na área pós-cricoide em perfil:",
-   "opcoes": [
-    "Plexo venoso submucoso (normal)",
-    "Carcinoma",
-    "Membrana",
-    "Corpo estranho"
-   ],
-   "correta": 0,
-   "explicacao": "Normal.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe"
-  },
-  {
-   "enunciado": "Linfoma do anel de Waldeyer:",
-   "opcoes": [
-    "Massa homogênea volumosa com linfonodos sem necrose",
-    "Lesão calcificada",
-    "Divertículo",
-    "Membrana"
-   ],
-   "correta": 0,
-   "explicacao": "Linfoma.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe"
-  },
-  {
-   "enunciado": "Partes moles pré-vertebrais espessadas em C2 na radiografia de perfil sugerem:",
-   "opcoes": [
-    "Abscesso retrofaríngeo",
-    "Zenker",
-    "Tonsilolito",
-    "Membrana"
-   ],
-   "correta": 0,
-   "explicacao": "Acima de ~7 mm.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe"
-  },
-  {
-   "enunciado": "Complicação grave do abscesso retrofaríngeo:",
-   "opcoes": [
-    "Mediastinite",
-    "Zenker",
-    "Acalasia",
-    "Plummer-Vinson"
-   ],
-   "correta": 0,
-   "explicacao": "Disseminação.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe"
-  },
-  {
-   "enunciado": "Locais de impactação de corpo estranho na faringe:",
-   "opcoes": [
-    "Valéculas, recessos piriformes e esôfago cervical",
-    "Nasofaringe",
-    "Traqueia",
-    "Estômago"
-   ],
-   "correta": 0,
-   "explicacao": "Clássicos.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe",
-   "img": {
-    "src": "img/rf_corpo_estranho_osso_esofago.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Fremdkoerper_im_Oesophagus_Huehnerknochen_-_60m_-_RF_-_001_-_Annotation.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Esofagograma: osso de galinha deglutido e impactado no esôfago superior, visto como falha de enchimento oblíqua (setas)."
-   }
-  },
-  {
-   "enunciado": "Espinha de peixe não vista na radiografia: exame mais sensível:",
-   "opcoes": [
-    "TC",
-    "US",
-    "Nova radiografia frontal",
-    "RM"
-   ],
-   "correta": 0,
-   "explicacao": "TC.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe",
-   "img": {
-    "src": "img/rf_corpo_estranho_osso_esofago.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Fremdkoerper_im_Oesophagus_Huehnerknochen_-_60m_-_RF_-_001_-_Annotation.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Esofagograma: osso de galinha deglutido e impactado no esôfago superior, visto como falha de enchimento oblíqua (setas)."
-   }
-  },
-  {
-   "enunciado": "Pseudovalécula após laringectomia:",
-   "opcoes": [
-    "Bolsa anterior na base da língua da neofaringe",
-    "Recidiva tumoral",
-    "Fístula",
-    "Zenker"
-   ],
-   "correta": 0,
-   "explicacao": "Pós-operatório.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe"
-  },
-  {
-   "enunciado": "Fístula faringocutânea é complicação de:",
-   "opcoes": [
-    "Laringectomia total",
-    "Tonsilectomia",
-    "Septotomia",
-    "Tireoidectomia"
-   ],
-   "correta": 0,
-   "explicacao": "Pós-operatória.",
-   "ref": "Gore & Levine — Alterações estruturais da faringe"
-  },
-  {
-   "enunciado": "Adenoide proeminente em adulto merece atenção porque pode ser:",
-   "opcoes": [
-    "Linfoma, HIV ou carcinoma",
-    "Sempre normal",
-    "Zenker",
+    "Tonsila",
+    "Laringe",
+    "Parótida",
     "Tireoide"
    ],
    "correta": 0,
-   "explicacao": "Não regrediu.",
+   "explicacao": "Tumor fecha a **tuba**. **Nasofibroscopia** e **RM**. Na TC, mastoide opaca de um lado é **pista**. Em criança: adenoide.",
    "ref": "Gore & Levine — Alterações estruturais da faringe"
   },
   {
-   "enunciado": "Após septotomia de Zenker, o estudo contrastado procura:",
+   "enunciado": "Estudo frontal: piriforme direito não enche e tem borda irregular. O próximo passo é:",
    "opcoes": [
-    "Saco residual, retenção e vazamento",
-    "Varizes",
-    "Barra nova",
-    "Membrana"
+    "Endoscopia e TC",
+    "Fonoterapia",
+    "Repetir em 6 meses",
+    "Antiácido",
+    "Toxina"
    ],
    "correta": 0,
-   "explicacao": "Controle.",
+   "explicacao": "**Carcinoma**: **amputação** e mucosa irregular. **Paresia**: borda lisa, distende menos. TC para **cartilagem** e linfonodos.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe"
+  },
+  {
+   "enunciado": "Perfil: contorno ondulado na região pós-cricoide que some no gole seguinte. Se fosse tumor, ele seria:",
+   "opcoes": [
+    "Rígido em todos os goles",
+    "Mais alto na inspiração",
+    "Visto só no frontal",
+    "Maior no idoso",
+    "Cheio de ar"
+   ],
+   "correta": 0,
+   "explicacao": "**Plexo venoso**: varia. **Pós-cricoide** maligno: fixo, irregular, comum em **Plummer-Vinson**. Na dúvida, **endoscopia**.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe"
+  },
+  {
+   "enunciado": "Massa grande e lisa na tonsila, com linfonodos dos dois lados, todos homogêneos, sem necrose. A amostra deve ir para:",
+   "opcoes": [
+    "Imunofenotipagem",
+    "Cultura só",
+    "PCR de tuberculose só",
+    "Dosagem de tireoglobulina",
+    "Exame de fungo só"
+   ],
+   "correta": 0,
+   "explicacao": "**Linfoma** de **Waldeyer**: homogêneo e volumoso. **Epidermoide**: **necrose**, invade. Pedir **core biopsy**; estadiar com PET.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe"
+  },
+  {
+   "enunciado": "Criança de 3 anos com febre e torcicolo. Perfil: 12 mm de partes moles em C2. Antes da TC, repetir a radiografia com:",
+   "opcoes": [
+    "Inspiração e pescoço estendido",
+    "Expiração e pescoço reto",
+    "Pescoço fletido",
+    "Contraste oral",
+    "Boca aberta"
+   ],
+   "correta": 0,
+   "explicacao": "**Flexão** e expiração engrossam falsamente. Limite: **7 mm** em C2; em C6, 14 (criança) e 22 (adulto). **TC**: pus ou edema.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe"
+  },
+  {
+   "enunciado": "Abscesso retrofaríngeo com dor torácica nova. A infecção desce ao mediastino pelo espaço:",
+   "opcoes": [
+    "Perigoso",
+    "Submandibular",
+    "Parotídeo",
+    "Mastigador",
+    "Sublingual"
+   ],
+   "correta": 0,
+   "explicacao": "O **danger space**, atrás do retrofaríngeo, vai até o **diafragma**. **Mediastinite**: alta mortalidade. TC do pescoço **com tórax**.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe"
+  },
+  {
+   "enunciado": "Observe o osso parado no esôfago superior. O ponto mais comum de parada fica no nível do:",
+   "opcoes": [
+    "Cricofaríngeo",
+    "Arco da aorta",
+    "Brônquio esquerdo",
+    "Hiato",
+    "Cárdia"
+   ],
+   "correta": 0,
+   "explicacao": "O **esfíncter superior** é o ponto mais **estreito**. Depois: **aorta**, brônquio, hiato. Osso **pontudo**: retirar em até 24 h, melhor logo.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe",
+   "img": {
+    "src": "img/rf_corpo_estranho_osso_esofago.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fremdkoerper_im_Oesophagus_Huehnerknochen_-_60m_-_RF_-_001_-_Annotation.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Esofagograma: osso de galinha deglutido e impactado no esôfago superior, visto como falha de enchimento oblíqua (setas)."
+   }
+  },
+  {
+   "enunciado": "Observe o esofagograma. Hoje, para espinha de peixe com dor há 1 dia, evita-se bário porque ele:",
+   "opcoes": [
+    "Atrapalha a endoscopia",
+    "Dissolve a espinha",
+    "É radioativo",
+    "Causa alergia",
+    "Empurra a espinha"
+   ],
+   "correta": 0,
+   "explicacao": "**TC sem contraste**: sensibilidade > 95% e mostra **perfuração** e abscesso. Radiografia perde a maioria das espinhas.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe",
+   "img": {
+    "src": "img/rf_corpo_estranho_osso_esofago.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fremdkoerper_im_Oesophagus_Huehnerknochen_-_60m_-_RF_-_001_-_Annotation.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Esofagograma: osso de galinha deglutido e impactado no esôfago superior, visto como falha de enchimento oblíqua (setas)."
+   }
+  },
+  {
+   "enunciado": "Laringectomia total: prega vertical atrás da língua, com bolsa à frente dela. A importância é:",
+   "opcoes": [
+    "Normal; não é recidiva",
+    "Fístula com a pele",
+    "Tumor certo",
+    "Abscesso",
+    "Zenker"
+   ],
+   "correta": 0,
+   "explicacao": "**Pseudovalécula** e pseudoepiglote: resultado da **sutura**. Pode reter alimento. **Recidiva**: massa e úlcera.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe"
+  },
+  {
+   "enunciado": "Dez dias após laringectomia total, saída de saliva pela pele. O estudo contrastado deve usar primeiro:",
+   "opcoes": [
+    "Hidrossolúvel",
+    "Bário denso",
+    "Ar",
+    "Gadolínio",
+    "Nada, só TC sem contraste"
+   ],
+   "correta": 0,
+   "explicacao": "**Fístula faringocutânea**: mais comum após **radioterapia**. Ver trajeto e coleção. **Dieta** só depois de fechar.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe"
+  },
+  {
+   "enunciado": "Homem de 35 anos: tecido adenoide de 2 cm, simétrico. O exame de sangue a pedir é:",
+   "opcoes": [
+    "HIV",
+    "TSH",
+    "PSA",
+    "CEA",
+    "Ferritina"
+   ],
+   "correta": 0,
+   "explicacao": "Adenoide **regride** no adulto. **HIV**, fumo, **linfoma**, carcinoma. **Assimetria**, invasão ou linfonodo: **biópsia**.",
+   "ref": "Gore & Levine — Alterações estruturais da faringe"
+  },
+  {
+   "enunciado": "Observe o Zenker antes do tratamento. Um dia após a septotomia, há febre e gás no pescoço. O exame é:",
+   "opcoes": [
+    "TC com contraste oral",
+    "Bário denso",
+    "Endoscopia de rotina",
+    "US da tireoide",
+    "Radiografia em 1 mês"
+   ],
+   "correta": 0,
+   "explicacao": "Pesquisar **vazamento** e **mediastinite**. Pouco gás sem febre pode ser esperado. Tardio: **saco residual** e retenção.",
    "ref": "Gore & Levine — Alterações estruturais da faringe",
    "img": {
     "src": "img/rf_zenker_brombart2.jpg",
