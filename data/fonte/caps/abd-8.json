@@ -4,111 +4,120 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Angiografia e intervenção nas vísceras ocas.\n- Gralnek IM, Morris J, Laursen SB, et al. Endoscopic diagnosis and management of peptic ulcer bleeding: ESGE Guideline—Update 2026. Endoscopy. 2026;58(8):899-924. doi:10.1055/a-2863-8314\n- Yu Q, Funaki B, Ahmed O. Twenty years of embolization for acute lower gastrointestinal bleeding: a meta-analysis of rebleeding and ischaemia rates. Br J Radiol. 2024;97(1157):920-932. doi:10.1093/bjr/tqae037\n- Sengupta N, Feuerstein JD, Jairath V, et al. Management of patients with acute lower gastrointestinal bleeding: an updated ACG guideline. Am J Gastroenterol. 2023;118(2):208-231. doi:10.14309/ajg.0000000000002130\n- Triantafyllou K, Gkolfakis P, Gralnek IM, et al. Diagnosis and management of acute lower gastrointestinal bleeding: ESGE Guideline. Endoscopy. 2021;53(8):850-868. doi:10.1055/a-1496-8969\n",
  "questoes": [
   {
-   "enunciado": "Marco anatômico que separa sangramento GI alto de baixo:",
+   "enunciado": "Sangramento com fonte em úlcera na terceira porção do duodeno. Ele é classificado como:",
    "opcoes": [
-    "Ângulo de Treitz",
-    "Piloro",
-    "Válvula ileocecal",
-    "Junção esofagogástrica"
+    "Alto",
+    "Baixo",
+    "Médio",
+    "Oculto",
+    "Colônico"
    ],
    "correta": 0,
-   "explicacao": "Treitz.",
+   "explicacao": "O marco é o **ângulo de Treitz**: antes dele, **alto**. Hoje, **médio** é do Treitz à válvula ileocecal; **baixo**, cólon e reto. Alto maciço pode dar sangue **vivo** no reto.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Causa mais comum de sangramento GI alto:",
+   "enunciado": "Homem de 60 anos com melena. A TC mostra líquido denso no duodeno. A causa mais provável é:",
    "opcoes": [
     "Úlcera péptica",
-    "Varizes",
+    "Varizes de esôfago",
     "Mallory-Weiss",
-    "Câncer gástrico"
+    "Angiodisplasia",
+    "Dieulafoy"
    ],
    "correta": 0,
-   "explicacao": "Úlcera.",
+   "explicacao": "**Úlcera** é a causa mais comum do sangramento **alto**. **Cirrose**: pensar em varizes. **Endoscopia** em até **24 h** após estabilizar.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Causa mais comum de sangramento GI baixo volumoso:",
+   "enunciado": "Homem de 74 anos com sangue vivo em grande volume, sem dor. A colonoscopia prévia era quase normal. A causa mais provável é:",
    "opcoes": [
-    "Doença diverticular",
-    "Hemorroidas",
-    "Câncer",
-    "Colite ulcerativa"
+    "Divertículo",
+    "Hemorroida",
+    "Câncer de reto",
+    "Colite isquêmica",
+    "Pólipo de 5 mm"
    ],
    "correta": 0,
-   "explicacao": "Divertículos.",
+   "explicacao": "O sangramento **diverticular** é súbito, **indolor** e para sozinho em cerca de **80%**. **Isquemia**: dor antes, volume pequeno. **Angiodisplasia**: recorrente.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Método mais sensível para sangramento lento:",
+   "enunciado": "Sangramento intermitente e lento, angio-TC negativa. O exame mais sensível para achar atividade é:",
    "opcoes": [
-    "Cintilografia com hemácias marcadas (0,1-0,2 mL/min)",
-    "Angiografia",
-    "Radiografia",
-    "US"
+    "Cintilografia com hemácias",
+    "Arteriografia da mesentérica",
+    "TC sem contraste",
+    "Enema com bário",
+    "US com Doppler"
    ],
    "correta": 0,
-   "explicacao": "Sensibilidade.",
+   "explicacao": "Detecta a partir de **0,1 a 0,2 mL/min** e permite imagens por **horas**. Limite: **localiza** mal. TC: cerca de 0,3. Angiografia: **0,5 a 1**.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Taxa mínima aproximada detectável pela angiografia:",
+   "enunciado": "Cintilografia positiva, mas arteriografia normal 40 minutos depois. Fora a intermitência, a explicação é:",
    "opcoes": [
-    "0,5-1 mL/min",
-    "0,01 mL/min",
-    "5 mL/min",
-    "10 mL/min"
+    "Fluxo abaixo do limite",
+    "Dose baixa de radiação",
+    "Cateter muito seletivo",
+    "Excesso de contraste",
+    "Peristalse parada"
    ],
    "correta": 0,
-   "explicacao": "Angiografia.",
+   "explicacao": "A angiografia precisa de **0,5 a 1 mL/min**. O sangramento também **para** e volta. Ir **logo** após exame positivo. Guiar pelo território da **TC**.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "ESGE 2021: paciente instável com sangramento baixo ativo deve fazer:",
+   "enunciado": "Hematoquezia, pressão de 80 x 50 após 2 bolsas. Pela ESGE (2021), o primeiro exame é:",
    "opcoes": [
-    "Angio-TC antes do tratamento endoscópico ou radiológico",
-    "Colonoscopia sem preparo imediata sempre",
-    "Cirurgia direta",
-    "Observação"
+    "Angio-TC",
+    "Colonoscopia com preparo",
+    "Cintilografia",
+    "Cápsula",
+    "Enema"
    ],
    "correta": 0,
-   "explicacao": "Triantafyllou 2021.",
+   "explicacao": "No **instável** com sangramento ativo: **angio-TC** antes de tratar por endoscopia ou radiologia. Lembrar de fonte **alta** em cerca de 10 a 15%.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "ESGE 2021: escore de Oakland para alta com investigação ambulatorial:",
+   "enunciado": "Mulher de 42 anos, sangue no papel e no vaso, estável, Oakland de 6. Segundo a ESGE:",
    "opcoes": [
-    "≤ 8 pontos",
-    "≥ 20 pontos",
-    "≤ 2 pontos",
-    "Não se usa"
+    "Alta e investigação fora",
+    "UTI",
+    "Angio-TC já",
+    "Colonoscopia em 6 h",
+    "Transfusão"
    ],
    "correta": 0,
-   "explicacao": "Triantafyllou 2021.",
+   "explicacao": "**Oakland ≤ 8**, sem outro motivo de internação: seguro para **ambulatório**. Usa idade, sexo, internação prévia, toque, pulso, pressão e **hemoglobina**.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "ACG 2023: colonoscopia urgente (< 24 h) no sangramento baixo:",
+   "enunciado": "Sangramento baixo que parou, paciente estável. O chefe quer colonoscopia em 6 horas. A evidência citada pela ACG (2023) diz que:",
    "opcoes": [
-    "Não mostrou melhorar desfechos como ressangramento",
+    "Não reduz ressangramento",
+    "Reduz a mortalidade",
+    "Reduz pela metade a internação",
     "É obrigatória",
-    "Reduz mortalidade",
-    "Substitui angio-TC"
+    "Dispensa preparo"
    ],
    "correta": 0,
-   "explicacao": "Sengupta 2023.",
+   "explicacao": "Colonoscopia **< 24 h** não melhorou **ressangramento** nem morte. Pode ser feita na internação, com bom **preparo**. A **angio-TC** ganhou espaço no grave.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "TC (imagem): sangramento diverticular com jato de contraste que aumenta da fase arterial para a portal. Esse padrão indica:",
+   "enunciado": "Observe a TC do sangramento diverticular. O tempo entre este exame e a arteriografia deve ser curto porque:",
    "opcoes": [
-    "Sangramento ativo",
-    "Contraste oral",
-    "Calcificação",
-    "Hematoma antigo"
+    "O sangramento é intermitente",
+    "O contraste estraga",
+    "A dose expira",
+    "O divertículo se fecha sozinho",
+    "O cólon perfura"
    ],
    "correta": 0,
-   "explicacao": "Extravasamento.",
+   "explicacao": "O jato que **cresce** entre as fases é sangramento **ativo**. Quanto menor o **intervalo** (de preferência < 90 min), maior a chance de achar e **embolizar**.",
    "ref": "Gore & Levine — Angiografia e intervenção GI",
    "img": {
     "src": "img/tc_sangramento_diverticular_ativo.jpg",
@@ -119,51 +128,55 @@
    }
   },
   {
-   "enunciado": "Sinal angiográfico direto de sangramento:",
+   "enunciado": "Arteriografia: mancha de contraste no ceco que segue visível na fase venosa, fora de vaso. Um foco que some com a veia seria:",
    "opcoes": [
-    "Extravasamento que persiste e se acumula na fase venosa",
-    "Veia de drenagem precoce",
-    "Vaso irregular",
-    "Blush tumoral"
+    "Vaso normal ou tumor",
+    "Sangramento ativo",
+    "Hematoma",
+    "Perfuração",
+    "Fístula"
    ],
    "correta": 0,
-   "explicacao": "Direto.",
+   "explicacao": "**Extravasamento** **persiste** e se acumula, desenha a luz (**pseudoveia**). Sinais **indiretos**: pseudoaneurisma, tufo, veia precoce, espasmo.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Veia de drenagem precoce na angiografia sugere:",
+   "enunciado": "Arteriografia de idoso com anemia: tufo no ceco e veia que enche antes das outras. O diagnóstico é:",
    "opcoes": [
     "Angiodisplasia",
-    "Diverticulose",
-    "Úlcera",
-    "Varizes"
+    "Divertículo",
+    "Carcinoma",
+    "Hemangioma",
+    "Pólipo"
    ],
    "correta": 0,
-   "explicacao": "Angiodisplasia.",
+   "explicacao": "**Veia** precoce, densa e lenta, com **tufo** na borda antimesentérica. **Ceco** e ascendente. Associa-se a **estenose aórtica** e doença renal. Coagulação por **argônio**.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Angiografia negativa no sangramento:",
+   "enunciado": "Arteriografia negativa das três artérias em sangramento maciço que parou. O laudo deve concluir:",
    "opcoes": [
-    "Não exclui, pois o sangramento é intermitente",
-    "Exclui sangramento",
-    "Indica cirurgia",
-    "Indica cintilografia nunca"
+    "Não exclui a fonte",
+    "Fonte excluída",
+    "Fonte é venosa certa",
+    "Fonte é o reto",
+    "Exame inválido"
    ],
    "correta": 0,
-   "explicacao": "Intermitente.",
+   "explicacao": "O sangramento **vai e volta**. Conferir as três, incluindo ramos **retais** e variantes. Fonte **venosa** não aparece. Repetir se voltar, talvez com **angio-TC** antes.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Angiografia (imagem): divertículo de Meckel. Vaso nutridor característico:",
+   "enunciado": "Observe a angiografia. Artéria longa sem ramos, que sai da mesentérica superior até a fossa ilíaca direita. O sangramento vem de:",
    "opcoes": [
-    "Artéria vitelina persistente, ramo da AMS",
-    "Artéria gástrica esquerda",
-    "AMI",
-    "Artéria esplênica"
+    "Úlcera por mucosa gástrica",
+    "Tumor",
+    "Varizes",
+    "Isquemia de ramo do íleo",
+    "Invaginação"
    ],
    "correta": 0,
-   "explicacao": "Meckel.",
+   "explicacao": "**Vitelina** persistente indica **Meckel**. **Mucosa gástrica** ectópica úlcera o íleo ao lado. Cintilografia com **pertecnetato**. Trata-se com ressecção.",
    "ref": "Gore & Levine — Angiografia e intervenção GI",
    "img": {
     "src": "img/abd_meckel_angio.jpg",
@@ -174,219 +187,237 @@
    }
   },
   {
-   "enunciado": "Embolização no sangramento alto é relativamente segura porque:",
+   "enunciado": "Embolizou-se a gastroduodenal sem necrose. No cólon, o mesmo volume de material daria isquemia. A diferença está na:",
    "opcoes": [
-    "Estômago e duodeno têm circulação colateral rica",
-    "Não há colaterais",
-    "Usa só partículas",
-    "Não há risco"
+    "Rede de colaterais",
+    "Espessura da parede",
+    "Acidez",
+    "Peristalse",
+    "Veia porta"
    ],
    "correta": 0,
-   "explicacao": "Colaterais.",
+   "explicacao": "Estômago e duodeno recebem do **celíaco** e da **mesentérica**. No **cólon**, vasos **retos** são terminais. Risco sobe após **cirurgia** gástrica ou radioterapia.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Artéria mais embolizada na úlcera duodenal posterior:",
+   "enunciado": "Úlcera na parede de trás do bulbo ainda sangra após dois tratamentos por endoscopia. O alvo da embolização é a:",
    "opcoes": [
     "Gastroduodenal",
     "Gástrica esquerda",
     "Esplênica",
-    "AMI"
+    "Cólica média",
+    "Hepática esquerda"
    ],
    "correta": 0,
-   "explicacao": "GDA.",
+   "explicacao": "A **gastroduodenal** passa atrás do **bulbo**. Úlcera do **corpo** e fundo: **gástrica esquerda**. Mesmo sem extravasamento, a embolização **empírica** é aceita ali.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Técnica em 'sanduíche' na embolização:",
+   "enunciado": "Embolizou-se a gastroduodenal só acima do ponto. Horas depois, voltou a sangrar pela:",
    "opcoes": [
-    "Embolizar antes e depois do ponto de sangramento",
-    "Usar só gelfoam",
-    "Embolizar só proximal",
-    "Usar trombólise"
+    "Pancreatoduodenal inferior",
+    "Gástrica esquerda",
+    "Renal direita",
+    "Mesentérica inferior",
+    "Lombar"
    ],
    "correta": 0,
-   "explicacao": "Sanduíche.",
+   "explicacao": "O fluxo **retrógrado** vem da **mesentérica superior**. **Sanduíche**: fechar **além** e **aquém** do ponto. Sempre conferir a mesentérica no fim.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Embolização no sangramento baixo exige superseletividade por causa de:",
+   "enunciado": "Sangramento do cólon ascendente. O ponto ideal para soltar a micromola é:",
    "opcoes": [
-    "Circulação terminal (vasa recta) com risco de isquemia",
-    "Colaterais ricas",
-    "Fluxo venoso",
-    "Calibre grande"
+    "O vaso reto",
+    "O tronco da ileocólica",
+    "A mesentérica superior",
+    "A cólica direita na origem",
+    "A aorta"
    ],
    "correta": 0,
-   "explicacao": "Isquemia.",
+   "explicacao": "Quanto mais **perto** do ponto, menos parede perde fluxo. **Vaso reto** ou marginal. Mais de **3 vasos** retos: risco maior de isquemia.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Metanálise 2024: taxa de isquemia pós-embolização no sangramento baixo:",
+   "enunciado": "Informar o risco de isquemia após embolização do sangramento baixo. Pela metanálise de Yu (2024), em 200 pacientes:",
    "opcoes": [
-    "7,5%",
-    "50%",
-    "0%",
-    "30%"
+    "15 casos",
+    "2 casos",
+    "41 casos",
+    "70 casos",
+    "100 casos"
    ],
    "correta": 0,
-   "explicacao": "Yu 2024.",
+   "explicacao": "**7,5%** de 200 = **15**. **Ressangramento**: 20,7% (cerca de 41). A maioria das isquemias é leve. Resultados melhores após **2010**.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Metanálise 2024: sucesso técnico da embolização no sangramento baixo:",
+   "enunciado": "Metanálise de Yu (2024): sucesso técnico de 97% e ressangramento de 20,7%. O que isso ensina?",
    "opcoes": [
-    "97%",
-    "50%",
-    "70%",
-    "30%"
+    "Fechar o vaso não garante cura",
+    "A técnica falha em 1 de 5",
+    "Metade precisa de cirurgia",
+    "O exame é inútil",
+    "A isquemia é de 20%"
    ],
    "correta": 0,
-   "explicacao": "Yu 2024.",
+   "explicacao": "**Técnico** é parar o jato; **clínico** é não voltar a sangrar. Explicações: outro foco, **coagulopatia**, colaterais. Vigiar por **30 dias**.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Metanálise 2024: NBCA comparado a microcoils:",
+   "enunciado": "Paciente com coagulopatia e sangramento do cólon. Pela metanálise de 2024, escolher NBCA em vez de micromolas troca:",
    "opcoes": [
-    "Menos ressangramento e mais isquemia",
-    "Mais ressangramento e menos isquemia",
-    "Iguais",
-    "NBCA sem isquemia"
+    "Menos ressangramento por mais isquemia",
+    "Menos isquemia por mais ressangramento",
+    "Mais custo por mais radiação",
+    "Mais falha por menos dor",
+    "Nada, são iguais"
    ],
    "correta": 0,
-   "explicacao": "Yu 2024.",
+   "explicacao": "**NBCA**: ressangramento **9,3%** x 20,8%; isquemia **9,7%** x 4,0%. A cola não depende da **coagulação**. Exige experiência.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Metanálise 2024: embolização empírica comparada à dirigida:",
+   "enunciado": "Cólon sem extravasamento na arteriografia. Embolizar \"às cegas\" eleva o risco de isquemia, segundo Yu (2024), de 4,7% para:",
    "opcoes": [
-    "Risco de isquemia maior",
-    "Menor risco de isquemia",
-    "Sem diferença em isquemia",
-    "Contraindicada sempre"
+    "14,3%",
+    "5%",
+    "40%",
+    "1%",
+    "70%"
    ],
    "correta": 0,
-   "explicacao": "Yu 2024.",
+   "explicacao": "A **empírica** no cólon tem cerca de **3 vezes** mais isquemia. No **duodeno**, é aceita. Alternativa: **teste** provocativo, vigilância ou nova angio-TC.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Metanálise 2024: endoscopia de rotina após embolização para avaliar isquemia:",
+   "enunciado": "Paciente bem 2 dias após embolização do cólon. A equipe quer colonoscopia para ver isquemia. A conduta apoiada em 2024 é:",
    "opcoes": [
-    "Não é indicada",
-    "Obrigatória",
-    "Recomendada em 24 h",
-    "Substitui TC"
+    "Só se houver sintomas",
+    "Em todos no dia 2",
+    "Em todos no dia 30",
+    "TC diária",
+    "Colectomia"
    ],
    "correta": 0,
-   "explicacao": "Yu 2024.",
+   "explicacao": "Rotina **não é indicada**. Dor, febre, **lactato** alto ou sangue novo: **TC** ou colonoscopia. A fonte ainda precisa ser **vista** depois (tumor?).",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Agente embólico temporário:",
+   "enunciado": "Trauma: o plano é ocluir o vaso por semanas e deixar que reabra. O material é:",
    "opcoes": [
-    "Gelfoam",
-    "Coils",
+    "Gelatina",
+    "Mola",
     "NBCA",
-    "Plug"
+    "Plugue",
+    "Onyx"
    ],
    "correta": 0,
-   "explicacao": "Agentes.",
+   "explicacao": "A **esponja de gelatina** é absorvida em **2 a 6 semanas**. **Mola**, plugue, cola e partícula são duradouros. **Pó** de gelatina é fino e aumenta isquemia.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Agente embólico líquido útil em coagulopatia:",
+   "enunciado": "INR de 3 que não corrige, sangramento ativo. As micromolas não fecharam o vaso. A opção que não depende de coágulo é:",
    "opcoes": [
-    "NBCA (cianoacrilato)",
-    "Gelfoam",
-    "PVA grande",
-    "Coils"
+    "NBCA",
+    "Mais molas soltas",
+    "Gelatina",
+    "Vasopressina",
+    "Coágulo do paciente"
    ],
    "correta": 0,
-   "explicacao": "NBCA.",
+   "explicacao": "O **cianoacrilato** endurece em contato com o **sangue**. Misturar com óleo iodado. Riscos: colar o **cateter** e refluxo. Mola precisa de **trombo**.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "ESGE 2026: quando considerar TAE na úlcera péptica:",
+   "enunciado": "Úlcera que sangra após clipe comum, pó e clipe grande. Pela ESGE (2026), o próximo passo é:",
    "opcoes": [
-    "Sangramento refratário a todas as modalidades endoscópicas",
-    "Sempre antes da endoscopia",
-    "Nunca",
-    "Só em varizes"
-   ],
-   "correta": 0,
-   "explicacao": "Gralnek 2026.",
-   "ref": "Gore & Levine — Angiografia e intervenção GI"
-  },
-  {
-   "enunciado": "ESGE 2026: TAE profilática pode ser considerada em:",
-   "opcoes": [
-    "Úlcera duodenal posterior ou > 2 cm, instabilidade ou hemostasia incerta",
-    "Todas as úlceras",
-    "Úlceras < 5 mm sem estigmas",
-    "Gastrite"
-   ],
-   "correta": 0,
-   "explicacao": "Gralnek 2026.",
-   "ref": "Gore & Levine — Angiografia e intervenção GI"
-  },
-  {
-   "enunciado": "ESGE 2026: clipes over-the-scope:",
-   "opcoes": [
-    "Monoterapia alternativa de primeira linha em Forrest Ia/Ib",
-    "Proibidos",
-    "Só em varizes",
-    "Só após cirurgia"
-   ],
-   "correta": 0,
-   "explicacao": "Gralnek 2026.",
-   "ref": "Gore & Levine — Angiografia e intervenção GI"
-  },
-  {
-   "enunciado": "ESGE 2026: endoscopia emergente (≤ 6 h) ou urgente (≤ 12 h):",
-   "opcoes": [
-    "Só se o paciente seguir instável após ressuscitação",
-    "Sempre",
-    "Nunca",
-    "Só em idosos"
-   ],
-   "correta": 0,
-   "explicacao": "Gralnek 2026.",
-   "ref": "Gore & Levine — Angiografia e intervenção GI"
-  },
-  {
-   "enunciado": "Tratamento endovascular da isquemia não oclusiva:",
-   "opcoes": [
-    "Vasodilatador intra-arterial (papaverina) pela AMS",
-    "Stent na AMI",
     "Embolização",
-    "Trombólise venosa"
+    "Nova dose de pó",
+    "Cirurgia sempre antes",
+    "Observar",
+    "Radioterapia"
    ],
    "correta": 0,
-   "explicacao": "NOMI.",
+   "explicacao": "**Embolização** se refratário a **todas** as opções endoscópicas. **Cirurgia** se ela não está disponível ou falha.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Primeira linha em muitos centros na isquemia mesentérica crônica:",
+   "enunciado": "Quem é o melhor candidato à embolização profilática, segundo a ESGE (2026)?",
    "opcoes": [
-    "Angioplastia com stent",
-    "Cirurgia aberta sempre",
-    "Anticoagulação isolada",
-    "Observação"
+    "Úlcera posterior de 2,5 cm, com choque",
+    "Úlcera antral de 5 mm, base limpa",
+    "Gastrite erosiva",
+    "Mallory-Weiss parado",
+    "Varizes esofágicas"
    ],
    "correta": 0,
-   "explicacao": "Crônica.",
+   "explicacao": "Alto risco: úlcera **duodenal posterior**, **> 2 cm**, **instabilidade** ou hemostasia **incerta**. É opção em casos **selecionados**, não rotina.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "TC (imagem): trombose da VMS. Base do tratamento:",
+   "enunciado": "Úlcera com vaso em jato (Forrest Ia). Que novidade da ESGE (2026) vale já no primeiro tratamento?",
    "opcoes": [
-    "Anticoagulação",
-    "Embolização arterial",
-    "Stent arterial",
-    "Cirurgia sempre"
+    "Clipe over-the-scope sozinho",
+    "Só adrenalina",
+    "Embolização em todos",
+    "Radioterapia",
+    "Cirurgia precoce"
    ],
    "correta": 0,
-   "explicacao": "Venosa.",
+   "explicacao": "É **alternativa** de primeira linha em **Ia** e **Ib**. **Adrenalina** nunca sozinha: somar método **térmico** ou mecânico.",
+   "ref": "Gore & Levine — Angiografia e intervenção GI"
+  },
+  {
+   "enunciado": "Melena, estável após 1 L de soro. O plantão quer endoscopia em 4 horas. Pela ESGE (2026):",
+   "opcoes": [
+    "Fazer em até 24 h",
+    "Fazer em até 6 h sempre",
+    "Fazer em 72 h",
+    "Trocar por angio-TC",
+    "Não fazer"
+   ],
+   "correta": 0,
+   "explicacao": "**≤ 6 h** ou ≤ 12 h só se segue **instável** após ressuscitar. Antecipar não melhora desfecho e pode piorar. **Bomba de prótons** antes não deve atrasar.",
+   "ref": "Gore & Levine — Angiografia e intervenção GI"
+  },
+  {
+   "enunciado": "UTI, vasopressor, dor abdominal. Angio: ramos da mesentérica finos, em rosário, sem oclusão. O tratamento pelo cateter é:",
+   "opcoes": [
+    "Papaverina",
+    "Trombolítico",
+    "Stent",
+    "Mola",
+    "NBCA"
+   ],
+   "correta": 0,
+   "explicacao": "**NOMI**: vasoespasmo. **Papaverina** ou prostaglandina na **mesentérica superior** e tratar a causa. **Peritonite**: cirurgia.",
+   "ref": "Gore & Levine — Angiografia e intervenção GI"
+  },
+  {
+   "enunciado": "Fumante com dor após comer e perda de 12 kg. Estenose de 85% na origem da mesentérica superior e celíaco ocluído. A primeira opção usual é:",
+   "opcoes": [
+    "Stent na mesentérica",
+    "Papaverina",
+    "Só dieta",
+    "Trombectomia",
+    "Embolização"
+   ],
+   "correta": 0,
+   "explicacao": "**Isquemia crônica** aterosclerótica: **stent**, melhor o **recoberto**. **Cirurgia**: jovem, lesão longa ou falha. Sem tratar, risco de **infarto**.",
+   "ref": "Gore & Levine — Angiografia e intervenção GI"
+  },
+  {
+   "enunciado": "Observe a TC da trombose da mesentérica superior. Não há peritonite. O tratamento e a pesquisa são:",
+   "opcoes": [
+    "Anticoagular; trombofilia e câncer",
+    "Operar; hepatite",
+    "Stent; colesterol",
+    "Aspirina; gota",
+    "Embolizar; pesquisar vasculite"
+   ],
+   "correta": 0,
+   "explicacao": "**Heparina** logo. Causas: **JAK2**, trombofilia, **cirrose**, pancreatite, câncer. **Trombólise** se piora. Cirurgia se há **necrose**.",
    "ref": "Gore & Levine — Angiografia e intervenção GI",
    "img": {
     "src": "img/abd_trombose_vms.jpg",
@@ -397,27 +428,29 @@
    }
   },
   {
-   "enunciado": "Pseudoaneurisma da artéria esplênica pós-pancreatite: tratamento:",
+   "enunciado": "Pancreatite há 1 mês; pseudoaneurisma na esplênica. Mola só antes do saco falhou. O erro foi não:",
    "opcoes": [
-    "Embolização com coils isolando entrada e saída",
-    "Observação",
-    "Anticoagulação",
-    "Radioterapia"
+    "Fechar também depois dele",
+    "Usar gelatina",
+    "Pôr stent biliar",
+    "Drenar o cisto antes",
+    "Esperar 6 semanas"
    ],
    "correta": 0,
-   "explicacao": "Pseudoaneurisma.",
+   "explicacao": "Sangue volta pela **colateral** gástrica: isolar **entrada e saída**. Preencher só o saco é arriscado, pois a parede é **frágil**. **Stent recoberto** se há rota boa.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Angio-TC (imagem): fístula aortoentérica. Contexto típico:",
+   "enunciado": "Observe a angio-TC da fístula. Homem com enxerto na aorta teve melena pequena que parou. A atitude é:",
    "opcoes": [
-    "Pós-enxerto aórtico com sangramento sentinela",
-    "Apendicite",
-    "Diverticulose",
-    "Úlcera gástrica"
+    "Tratar como emergência",
+    "Colonoscopia em 1 mês",
+    "Só ferro oral",
+    "Endoscopia eletiva",
+    "Cápsula"
    ],
    "correta": 0,
-   "explicacao": "Fístula.",
+   "explicacao": "Sangramento **sentinela** precede o maciço. Sinais: **gás** junto ao enxerto, perda de gordura, contraste na alça. **Terceira porção** do duodeno. Cirurgia ou endoprótese.",
    "ref": "Gore & Levine — Angiografia e intervenção GI",
    "img": {
     "src": "img/abd_fistula_aortoenterica.jpg",
@@ -428,39 +461,42 @@
    }
   },
   {
-   "enunciado": "Gastrostomia radiológica é preferida à endoscópica quando:",
+   "enunciado": "Tumor de hipofaringe que fecha a passagem; precisa de nutrição por meses. A via de escolha é:",
    "opcoes": [
-    "Obstrução de orofaringe ou esôfago impede o endoscópio",
-    "Paciente sem obstrução",
-    "Ascite volumosa",
-    "Interposição colônica"
+    "Gastrostomia radiológica",
+    "Gastrostomia endoscópica",
+    "Sonda nasal definitiva",
+    "Nutrição venosa",
+    "Jejunostomia aberta sempre"
    ],
    "correta": 0,
-   "explicacao": "Gastrostomia.",
+   "explicacao": "Não precisa de **endoscópio** e evita levar células do **tumor** à parede. Insuflar, puncionar e ver o **cólon**. Contra: ascite grande e coagulopatia.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Gastropexia na gastrostomia radiológica usa:",
+   "enunciado": "Durante a gastrostomia, o estômago se afasta da parede ao passar o dilatador. O que evita isso?",
    "opcoes": [
     "Âncoras em T",
-    "Clipes endoscópicos",
-    "Cola",
-    "Balão de Bakri"
+    "Balão no esôfago",
+    "Gelatina",
+    "Mais ar no cólon",
+    "Stent no piloro"
    ],
    "correta": 0,
-   "explicacao": "Gastropexia.",
+   "explicacao": "A **gastropexia** prende o estômago à parede, reduz **vazamento** e ajuda se o tubo sai cedo. Fios caem ou são cortados em **1 a 2 semanas**.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Radiografia (imagem): ar livre após PEG com sinal de Rigler. Interpretação:",
+   "enunciado": "Observe a radiografia após PEG. O paciente está bem, sem dor. A conduta é:",
    "opcoes": [
-    "Comum após o procedimento; importa se houver peritonite ou extravasamento",
-    "Sempre cirurgia",
-    "Indica perfuração de cólon sempre",
-    "Artefato"
+    "Observar e seguir a dieta",
+    "Laparotomia",
+    "Retirar o tubo",
+    "Drenar o ar",
+    "Antibiótico por 14 dias"
    ],
    "correta": 0,
-   "explicacao": "Pneumoperitônio pós-PEG.",
+   "explicacao": "Ar após **PEG** é comum e pode durar **dias**. **Dor**, febre, peritonite ou vazamento no contraste pelo tubo muda tudo: **TC**.",
    "ref": "Gore & Levine — Angiografia e intervenção GI",
    "img": {
     "src": "img/rx_pneumoperitonio_pos_peg.jpg",
@@ -471,27 +507,29 @@
    }
   },
   {
-   "enunciado": "Sinal de Rigler:",
+   "enunciado": "Radiografia de costas: as duas faces da parede da alça estão nítidas. Isso sugere pelo menos:",
    "opcoes": [
-    "Parede intestinal delineada por gás dos dois lados",
-    "Gás na veia porta",
-    "Nível hidroaéreo",
-    "Alça sentinela"
+    "Grande volume de gás livre",
+    "Alça com pouco líquido",
+    "Gás na parede",
+    "Gás na porta",
+    "Ascite"
    ],
    "correta": 0,
-   "explicacao": "Rigler.",
+   "explicacao": "**Rigler**: gás **dentro** e **fora** da alça, em geral **> 1.000 mL**. Alças encostadas imitam (**pseudo-Rigler**): procurar triângulos e o **falciforme**.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Radiografia (imagem): prótese no esôfago inferior por carcinoma. Indicação das próteses esofágicas:",
+   "enunciado": "Observe a prótese no esôfago baixo. Se ela cruza a junção, uma orientação útil é:",
    "opcoes": [
-    "Disfagia maligna e fístula traqueoesofágica",
-    "Acalasia de rotina",
-    "Esofagite",
-    "Hérnia de hiato"
+    "Cabeceira alta e antiácido",
+    "Deitar após comer",
+    "Dieta sólida já",
+    "Retirar em 3 dias",
+    "Radioterapia sempre antes"
    ],
    "correta": 0,
-   "explicacao": "Prótese.",
+   "explicacao": "Prótese através da **junção** permite **refluxo** e aspiração. Indicações: disfagia **maligna** e **fístula** (recoberta). Migra mais nessa posição.",
    "ref": "Gore & Levine — Angiografia e intervenção GI",
    "img": {
     "src": "img/rx_stent_esofago.jpg",
@@ -502,27 +540,29 @@
    }
   },
   {
-   "enunciado": "Complicações das próteses metálicas GI:",
+   "enunciado": "Prótese do esôfago há 4 meses, disfagia de novo. O esofagograma mostra prótese no lugar e luz fina no topo. É:",
    "opcoes": [
-    "Migração, perfuração, oclusão tumoral e sangramento",
-    "Nenhuma",
-    "Só infecção",
-    "Calcificação"
+    "Crescimento do tumor",
+    "Migração",
+    "Perfuração",
+    "Fístula aórtica",
+    "Alimento no estômago"
    ],
    "correta": 0,
-   "explicacao": "Próteses.",
+   "explicacao": "**Oclusão** por tumor ou tecido: **nova prótese** ou ablação. **Migração**: prótese baixa. **Dor** e gás: perfuração. **Impactação** de alimento: endoscopia.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   },
   {
-   "enunciado": "Prótese colônica na obstrução maligna serve como:",
+   "enunciado": "Câncer do sigmoide com obstrução, sem metástase, paciente sem condição de cirurgia hoje. A prótese permite:",
    "opcoes": [
-    "Ponte para cirurgia ou paliação",
-    "Tratamento curativo",
-    "Rastreamento",
-    "Diagnóstico"
+    "Operar depois, com preparo",
+    "Curar o tumor",
+    "Evitar a colectomia",
+    "Dispensar estadiamento",
+    "Tratar a perfuração"
    ],
    "correta": 0,
-   "explicacao": "Prótese colônica.",
+   "explicacao": "**Ponte** para cirurgia eletiva, com menos **estoma**; ou **paliação**. Risco: **perfuração** (cerca de 5%), pior com **bevacizumabe**. Perfuração já presente contraindica.",
    "ref": "Gore & Levine — Angiografia e intervenção GI"
   }
  ],

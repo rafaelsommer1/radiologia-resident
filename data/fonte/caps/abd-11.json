@@ -4,87 +4,94 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Abdome: anatomia normal e técnicas de exame.\n- Pinto A, Miele V, Schillirò ML, et al. Spectrum of signs of pneumoperitoneum. Semin Ultrasound CT MR. 2016;37(1):3-9. doi:10.1053/j.sult.2015.10.008\n- Geng WZM, Fuller M, Osborne B, Thoirs K. The value of the erect abdominal radiograph for the diagnosis of mechanical bowel obstruction and paralytic ileus in adults presenting with acute abdominal pain. J Med Radiat Sci. 2018;65(4):259-266. doi:10.1002/jmrs.299\n- Kim DH, Wit H, Thurston M, et al. An artificial intelligence deep learning model for identification of small bowel obstruction on plain abdominal radiographs. Br J Radiol. 2021;94(1122):20201407. doi:10.1259/bjr.20201407\n- Li Y, Zhu S, Wang Y, et al. Development and validation of deep learning models for bowel obstruction on plain abdominal radiograph. J Int Med Res. 2024;52(9):3000605241271844. doi:10.1177/03000605241271844\n- Ayaz E, Güçlü H, Oktay AB. Diagnostic accuracy of convolutional neural network algorithms to distinguish gastrointestinal obstruction on conventional radiographs in a pediatric population. Diagn Interv Radiol. 2026;32(2):233-241. doi:10.4274/dir.2025.242950\n- Patel DM, Loewen JM, Braithwaite KA, et al. Radiographic findings predictive of irreducibility and surgical resection in ileocolic intussusception. Pediatr Radiol. 2020;50(9):1249-1254. doi:10.1007/s00247-020-04695-0\n- Singh RB, Ahmed AK, Virador GM, et al. Exploring the role of CT scouts in expediting MRI in acute stroke. Emerg Radiol. 2025;32(1):41-50. doi:10.1007/s10140-024-02282-6\n",
  "questoes": [
   {
-   "enunciado": "Incidência mais sensível para pequenas quantidades de gás livre:",
+   "enunciado": "Suspeita de úlcera perfurada, sem TC disponível. A radiografia mais sensível para pouco gás é a de:",
    "opcoes": [
-    "Radiografia de tórax em pé",
-    "Abdome supino",
-    "Decúbito ventral",
-    "Oblíqua"
+    "Tórax em pé",
+    "Abdome deitado",
+    "Abdome em pé",
+    "Tórax deitado",
+    "Pelve"
    ],
    "correta": 0,
-   "explicacao": "Gás sob as cúpulas.",
+   "explicacao": "Raio **tangente** às cúpulas acha 1 a 2 mL. Ficar em pé **5 a 10 min** antes. Normal **não exclui**: até 30% das perfurações. **TC** é melhor.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Quando o paciente não fica em pé, a alternativa para pesquisar gás livre é:",
+   "enunciado": "Paciente intubado, suspeita de perfuração. Sem TC, pedir radiografia em:",
    "opcoes": [
-    "Decúbito lateral esquerdo com raios horizontais",
-    "Decúbito lateral direito",
-    "Supina com raios verticais",
-    "Trendelenburg"
+    "Decúbito esquerdo, raio horizontal",
+    "Decúbito direito, raio vertical",
+    "De costas, raio vertical",
+    "De bruços",
+    "Só pelve"
    ],
    "correta": 0,
-   "explicacao": "Gás sobe entre fígado e parede.",
+   "explicacao": "O gás sobe e aparece entre o **fígado** e a parede. Manter a posição por **10 min**. Incluir a parede **lateral** direita no filme.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Por que o decúbito lateral esquerdo e não o direito?",
+   "enunciado": "O técnico fez o decúbito direito em vez do esquerdo. O gás visto no alto pode ser confundido com:",
    "opcoes": [
-    "Evita a superposição da bolha gástrica",
-    "Reduz a dose",
-    "É mais confortável",
-    "Mostra melhor o baço"
+    "Bolha do estômago",
+    "Gás no ceco",
+    "Gás na porta",
+    "Gás no reto",
+    "Aerobilia"
    ],
    "correta": 0,
-   "explicacao": "Gás livre entre fígado e parede direita.",
+   "explicacao": "Com o lado **esquerdo** para cima, ficam ali **estômago** e flexura esplênica, com gás normal. Com o **direito** para cima, o **fígado** dá fundo uniforme.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Regra do 3-6-9 refere-se a:",
+   "enunciado": "Radiografia: delgado de 2,8 cm, transverso de 5,5 cm e ceco de 11 cm. Pela regra 3-6-9, está dilatado o:",
    "opcoes": [
-    "Diâmetros máximos de delgado, cólon e ceco",
-    "Número de incidências",
-    "Tempo de exposição",
-    "Fases da TC"
+    "Ceco",
+    "Delgado",
+    "Transverso",
+    "Todos",
+    "Nenhum"
    ],
    "correta": 0,
-   "explicacao": "3, 6 e 9 cm.",
+   "explicacao": "Limites: delgado **3**, cólon **6**, ceco **9 cm**. Ceco **> 10 a 12**: risco de **perfuração**, sobretudo se rápido ou por mais de 2 dias.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Diâmetro acima do qual o delgado é considerado dilatado:",
+   "enunciado": "Pós-operatório: alças centrais de 3,9 cm e cólon sem gás. O próximo exame é:",
    "opcoes": [
-    "3 cm",
-    "1 cm",
-    "6 cm",
-    "9 cm"
+    "TC",
+    "Colonoscopia",
+    "Enema de bário",
+    "US de tireoide",
+    "Radiografia em 7 dias"
    ],
    "correta": 0,
-   "explicacao": "Regra do 3-6-9.",
+   "explicacao": "**> 3 cm** com cólon vazio: **obstrução** do delgado. A **TC** mostra ponto, causa e **isquemia**. Íleo: gás em **tudo**.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Pregas que cruzam toda a largura da alça:",
+   "enunciado": "Alça dilatada com linhas finas que vão de um lado ao outro, próximas. Pela posição central, é:",
    "opcoes": [
-    "Válvulas coniventes (delgado)",
-    "Haustrações (cólon)",
-    "Pregas gástricas",
-    "Tênias"
+    "Jejuno",
+    "Sigmoide",
+    "Ceco",
+    "Estômago",
+    "Reto"
    ],
    "correta": 0,
-   "explicacao": "Haustrações não cruzam toda a luz.",
+   "explicacao": "**Válvulas coniventes** cruzam **toda** a luz. **Haustrações** não cruzam e são grossas; cólon na **periferia**. O íleo tem poucas pregas.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Na radiografia abaixo, alças de delgado dilatadas com níveis hidroaéreos no decúbito lateral indicam:",
+   "enunciado": "Observe as radiografias com níveis. Que dado a TC acrescenta e muda a conduta?",
    "opcoes": [
-    "Obstrução do delgado",
-    "Pneumoperitônio",
-    "Volvo de sigmoide",
-    "Normalidade"
+    "Sinais de isquemia",
+    "Presença de gás",
+    "Número de níveis",
+    "Lado do fígado",
+    "Tamanho do estômago"
    ],
    "correta": 0,
-   "explicacao": "Obstrução mecânica.",
+   "explicacao": "**Obstrução** do delgado. Níveis em **alturas** diferentes e **> 2,5 cm** favorecem mecânica. TC: ponto, **causa**, **alça fechada**, realce.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas",
    "img": {
     "src": "img/abd_obstrucao_rx_decubito.jpg",
@@ -95,39 +102,42 @@
    }
   },
   {
-   "enunciado": "Pequenas bolhas de gás presas entre as válvulas coniventes em alças cheias de líquido:",
+   "enunciado": "Radiografia em pé com fileira de bolhas pequenas em linha oblíqua, abdome sem muito gás. O achado indica alças:",
    "opcoes": [
-    "Sinal do colar de contas",
-    "Sinal de Rigler",
-    "Sinal do grão de café",
-    "Sinal de Chilaiditi"
+    "Cheias de líquido e obstruídas",
+    "Normais",
+    "Com gás dentro da parede",
+    "Fora do abdome",
+    "Com fezes"
    ],
    "correta": 0,
-   "explicacao": "Obstrução do delgado.",
+   "explicacao": "**Colar de contas**: gás preso sob as pregas em alça com **líquido**. Muito sugestivo de **obstrução**. Abdome **sem gás** pode ser obstrução grave.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Dilatação difusa do delgado e do cólon com gás até o reto, sem ponto de transição:",
+   "enunciado": "Dois dias após cirurgia da coluna: delgado e cólon com gás até o reto, distensão, sem cólica. A conduta inicial é:",
    "opcoes": [
-    "Íleo adinâmico",
-    "Obstrução do delgado",
-    "Volvo",
-    "Intussuscepção"
+    "Corrigir potássio e aguardar",
+    "Laparotomia",
+    "Destorcer o sigmoide",
+    "Enema com bário",
+    "Colostomia"
    ],
    "correta": 0,
-   "explicacao": "Íleo paralítico.",
+   "explicacao": "**Íleo**: dilatação **difusa**, sem ponto. Causas: cirurgia, **opioide**, **potássio** baixo, infecção. Dor contínua ou > 5 dias: **TC**.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Em obstrução do cólon com válvula ileocecal competente, o segmento com maior risco de perfuração é:",
+   "enunciado": "Obstrução por câncer do sigmoide. O delgado não tem gás. O ceco mede 12 cm. Essa combinação é urgente porque:",
    "opcoes": [
-    "Ceco",
-    "Sigmoide",
-    "Reto",
-    "Transverso"
+    "A válvula não deixa o gás voltar",
+    "O tumor sangra",
+    "O delgado rompeu",
+    "O reto está cheio",
+    "O apêndice inflamou e rompeu"
    ],
    "correta": 0,
-   "explicacao": "Lei de Laplace.",
+   "explicacao": "**Válvula competente**: **alça fechada**. Pela lei de **Laplace**, o **ceco**, mais largo, rompe primeiro. Descomprimir: **prótese** ou cirurgia.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
@@ -151,39 +161,42 @@
    }
   },
   {
-   "enunciado": "Alça cólica dilatada deslocada para o quadrante superior esquerdo sugere:",
+   "enunciado": "Alça grande em vírgula no alto à esquerda, com um só nível, e delgado dilatado. A fossa ilíaca direita está vazia. O tratamento é:",
    "opcoes": [
-    "Volvo do ceco",
-    "Volvo do sigmoide",
-    "Íleo biliar",
-    "Apendicite"
+    "Cirurgia",
+    "Sonda retal",
+    "Enema de bário",
+    "Colonoscopia e alta",
+    "Observação"
    ],
    "correta": 0,
-   "explicacao": "Volvo cecal.",
+   "explicacao": "**Volvo do ceco**: haustrações presentes, uma alça. **Sigmoide**: U invertido, sem haustrações, da **pelve** ao quadrante **direito**; destorce por endoscopia.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Cólon transverso dilatado sem haustrações em colite grave:",
+   "enunciado": "Retocolite grave: transverso de 7,5 cm sem haustrações, com nódulos na borda. O exame a evitar é:",
    "opcoes": [
-    "Megacólon tóxico",
-    "Volvo",
-    "Pseudo-obstrução",
-    "Íleo biliar"
+    "Colonoscopia completa",
+    "TC",
+    "Hemograma",
+    "US",
+    "Radiografia diária"
    ],
    "correta": 0,
-   "explicacao": "Retocolite ou colite infecciosa.",
+   "explicacao": "**Megacólon tóxico**: **≥ 6 cm** com toxicidade. Colonoscopia e **enema** podem **perfurar**. Corticoide, antibiótico; **colectomia** se não melhora em 24 a 72 h.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Na radiografia de tórax abaixo, o gás sob as cúpulas indica:",
+   "enunciado": "Observe a radiografia de tórax com gás nas cúpulas. Sem cirurgia recente, com dor, a causa mais comum é:",
    "opcoes": [
-    "Pneumoperitônio",
+    "Úlcera perfurada",
     "Pneumotórax",
-    "Chilaiditi",
-    "Bolha gástrica normal"
+    "Gastrostomia",
+    "Gás na parede",
+    "Gás pela vagina"
    ],
    "correta": 0,
-   "explicacao": "Gás livre.",
+   "explicacao": "**Víscera oca** rompida: úlcera, **divertículo**, câncer. **TC** acha o local. Gás em dobra de gordura ou **Chilaiditi** imitam. Tratar já.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas",
    "img": {
     "src": "img/abd_pneumoperitonio_rx_torax.jpg",
@@ -194,15 +207,16 @@
    }
   },
   {
-   "enunciado": "Na radiografia supina abaixo, as duas faces da parede das alças visíveis indicam:",
+   "enunciado": "Observe a radiografia de costas com as duas faces da alça visíveis. Para não confundir com alças encostadas, procurar:",
    "opcoes": [
-    "Sinal de Rigler (pneumoperitônio)",
-    "Pneumatose",
-    "Obstrução",
-    "Normalidade"
+    "Gás em triângulo entre alças",
+    "Mais de três níveis",
+    "Fezes no reto",
+    "Gás no estômago e no reto",
+    "Sombra do rim"
    ],
    "correta": 0,
-   "explicacao": "Parede dupla.",
+   "explicacao": "**Rigler** verdadeiro: parede **fina** com gás dos dois lados, e **triângulos** de gás fora das alças. **Falciforme** visível reforça. Dúvida: decúbito ou **TC**.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas",
    "img": {
     "src": "img/abd_rigler_parede_dupla.jpg",
@@ -213,39 +227,42 @@
    }
   },
   {
-   "enunciado": "Grande coleção de gás anterior oval na criança em supino:",
-   "opcoes": [
-    "Sinal da bola de futebol americano",
-    "Sinal de Chilaiditi",
-    "Sinal do grão de café",
-    "Sinal do alvo"
-   ],
-   "correta": 0,
-   "explicacao": "Pneumoperitônio maciço.",
-   "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
-  },
-  {
-   "enunciado": "Estrutura que pode ser delineada por gás livre na supina:",
+   "enunciado": "Recém-nascido deitado: grande área clara oval no abdome, com uma linha vertical no meio, no alto. A linha é o:",
    "opcoes": [
     "Ligamento falciforme",
-    "Ligamento de Treitz",
-    "Tênia cólica",
-    "Válvula ileocecal"
+    "Estômago",
+    "Baço",
+    "Cordão umbilical",
+    "Fígado"
    ],
    "correta": 0,
-   "explicacao": "Sinal do ligamento falciforme.",
+   "explicacao": "**Bola de futebol americano**: gás **maciço** na frente. Falciforme faz a **costura**. Na UTI neonatal, **enterocolite** ou perfuração do estômago.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Na radiografia abaixo, o cólon interposto entre o fígado e o diafragma com haustrações visíveis é:",
+   "enunciado": "Radiografia deitada: linha densa oblíqua à direita da coluna, do umbigo ao fígado, com gás dos dois lados. Isso significa:",
    "opcoes": [
-    "Sinal de Chilaiditi (pseudopneumoperitônio)",
-    "Pneumoperitônio",
-    "Abscesso subfrênico",
-    "Hérnia de Bochdalek"
+    "Gás livre",
+    "Vaso calcificado",
+    "Prega de pele",
+    "Cateter",
+    "Costela"
    ],
    "correta": 0,
-   "explicacao": "Haustrações diferenciam.",
+   "explicacao": "O **falciforme** só aparece se há **gás livre** em volta. Outros sinais em supino: **Rigler**, **V invertido** (umbilicais), gás de **Morison**.",
+   "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
+  },
+  {
+   "enunciado": "Observe a radiografia com cólon entre fígado e diafragma. O dado que evita cirurgia inútil é:",
+   "opcoes": [
+    "Haustrações no gás",
+    "Dor leve",
+    "Gás no estômago",
+    "Fígado alto",
+    "Idade avançada"
+   ],
+   "correta": 0,
+   "explicacao": "**Chilaiditi**: **haustrações** dentro do gás, que não muda com a posição. **Síndrome** se causa dor. Atenção em **biópsia** de fígado e colonoscopia.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas",
    "img": {
     "src": "img/rx_chilaiditi.jpg",
@@ -256,39 +273,42 @@
    }
   },
   {
-   "enunciado": "Causa benigna de pneumoperitônio:",
+   "enunciado": "Gás livre pequeno, sem dor, abdome mole. Em qual paciente isso é esperado?",
    "opcoes": [
-    "Pós-operatório recente ou gastrostomia percutânea",
-    "Úlcera perfurada",
-    "Diverticulite perfurada",
-    "Isquemia"
+    "Laparoscopia há 2 dias",
+    "Dor em barra há 3 horas",
+    "Diverticulite com febre",
+    "Corticoide com peritonite",
+    "Trauma com cinto"
    ],
    "correta": 0,
-   "explicacao": "Iatrogênica.",
+   "explicacao": "**Pós-operatório**: some em até **1 a 2 semanas** (CO₂, em 3 dias). Também **PEG**, diálise peritoneal, ventilação. **Aumento** do gás é sinal ruim.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Segundo Pinto et al. (2016), comparada à radiografia, a TC para gás livre é:",
+   "enunciado": "Radiografia normal em dor súbita com rigidez. O cirurgião pergunta se exclui perfuração. A resposta é:",
    "opcoes": [
-    "Mais sensível",
-    "Menos sensível",
-    "Igual",
-    "Inútil"
+    "Não; pedir TC",
+    "Sim",
+    "Não; repetir em 24 horas",
+    "Não; pedir US renal",
+    "Não; pedir enema"
    ],
    "correta": 0,
-   "explicacao": "TC mais sensível.",
+   "explicacao": "A **TC** é mais sensível (Pinto, 2016) e mostra **bolhas** pequenas, **local** e causa. Usar janela de **pulmão**.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Na radiografia abaixo, as calcificações pélvicas arredondadas com centro claro são:",
+   "enunciado": "Observe a pelve com calcificações de centro claro. Em paciente com cólica renal, o melhor modo de separar de cálculo é:",
    "opcoes": [
-    "Flebólitos",
-    "Cálculos ureterais",
-    "Miomas",
-    "Linfonodos"
+    "TC sem contraste",
+    "Nova radiografia em pé",
+    "US da vesícula",
+    "Cistografia",
+    "Enema"
    ],
    "correta": 0,
-   "explicacao": "Flebólitos.",
+   "explicacao": "**Flebólito**: redondo, centro **claro**, abaixo das espinhas, **cauda** de vaso na TC. **Cálculo**: no **ureter**, com **anel** de tecido e dilatação acima.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas",
    "img": {
     "src": "img/rx_flebolitos_pelve.jpg",
@@ -299,231 +319,250 @@
    }
   },
   {
-   "enunciado": "Cálculo urinário tipicamente radiotransparente:",
+   "enunciado": "Cólica com US mostrando cálculo no ureter, mas radiografia normal. pH da urina de 5,2. O cálculo é de:",
    "opcoes": [
     "Ácido úrico",
     "Oxalato de cálcio",
     "Fosfato de cálcio",
-    "Estruvita"
+    "Estruvita",
+    "Carbonato de cálcio"
    ],
    "correta": 0,
-   "explicacao": "Ácido úrico não aparece.",
+   "explicacao": "**Ácido úrico** é **radiotransparente**; aparece na **TC** (300 a 500 UH). **Alcalinizar** a urina dissolve. **Indinavir** não aparece nem na TC.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Proporção de cálculos biliares radiopacos:",
+   "enunciado": "Radiografia normal em suspeita de cálculo na vesícula. O valor desse resultado é:",
    "opcoes": [
-    "Minoria",
-    "Maioria",
-    "Todos",
-    "Nenhum"
+    "Quase nenhum",
+    "Exclui cálculo",
+    "Exclui colecistite",
+    "Indica cálculo de cálcio",
+    "Indica pólipo"
    ],
    "correta": 0,
-   "explicacao": "A maioria não aparece.",
+   "explicacao": "Só **15 a 20%** dos biliares têm cálcio. **US** é o exame. **Urinários**: cerca de 60 a 90% visíveis conforme o método. **Mercedes**: gás no cálculo.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Calcificações ao longo do pâncreas sugerem:",
+   "enunciado": "Homem alcoolista, fezes com gordura. Radiografia: pontos densos em faixa oblíqua em L1-L2. O próximo passo é ver:",
    "opcoes": [
-    "Pancreatite crônica",
-    "Pancreatite aguda",
-    "Insulinoma",
-    "Pâncreas divisum"
+    "Ducto e complicações por TC ou RM",
+    "Função da tireoide e do cálcio",
+    "Só o fígado",
+    "Ureteres",
+    "Aorta torácica"
    ],
    "correta": 0,
-   "explicacao": "Pancreatite crônica.",
+   "explicacao": "**Pancreatite crônica**: cálculos no **ducto**. Buscar **estenose**, pseudocisto, câncer. Diferencial: **artéria esplênica** (trilho sinuoso).",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Calcificação circunferencial da parede da vesícula:",
+   "enunciado": "Anel calcificado em forma de pera no hipocôndrio direito. O risco de câncer é maior quando o cálcio é:",
    "opcoes": [
-    "Vesícula de porcelana",
-    "Colelitíase",
-    "Colecistite aguda",
-    "Adenomiomatose"
+    "Falhado, na mucosa",
+    "Completo na parede",
+    "Só no ducto",
+    "Dentro da bile",
+    "Na cápsula do fígado"
    ],
    "correta": 0,
-   "explicacao": "Porcelana.",
+   "explicacao": "**Porcelana**: risco menor que o descrito antes (cerca de 2 a 6%), maior no padrão **seletivo** da mucosa. **Colecistectomia** se apto. TC confirma.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Massa pélvica com dentes e gordura na radiografia:",
+   "enunciado": "Moça de 23 anos: dente na pelve cercado de área mais clara na radiografia. A área clara é:",
    "opcoes": [
-    "Teratoma maduro",
-    "Mioma",
-    "Cisto simples",
-    "Linfoma"
+    "Gordura",
+    "Gás de abscesso",
+    "Urina",
+    "Sangue",
+    "Osso poroso"
    ],
    "correta": 0,
-   "explicacao": "Teratoma.",
+   "explicacao": "**Teratoma maduro**: **dente** e **gordura**. US com nódulo claro e sombra. Risco: **torção**. TC ou RM provam gordura.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Gás na parede intestinal (pneumatose) no recém-nascido sugere:",
+   "enunciado": "Prematuro de 29 semanas com distensão e sangue nas fezes. Radiografia: linhas claras na parede. Que novo achado indica cirurgia?",
    "opcoes": [
-    "Enterocolite necrosante",
-    "Normalidade",
-    "Volvo",
-    "Atresia"
+    "Gás livre",
+    "Alça de 1 cm",
+    "Gás no reto",
+    "Sonda alta",
+    "Rim visível"
    ],
    "correta": 0,
-   "explicacao": "ECN.",
+   "explicacao": "**Enterocolite necrosante**: **pneumatose** e gás **portal** tratam-se com clínica. **Gás livre** ou piora: cirurgia ou dreno. Alça **fixa** preocupa.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Gás ramificado periférico no fígado em adulto com isquemia mesentérica:",
+   "enunciado": "Idoso com dor intensa. Radiografia: ramos claros que vão até a borda do fígado. O exame e a suspeita são:",
    "opcoes": [
-    "Gás portal",
-    "Pneumobilia",
-    "Pneumoperitônio",
-    "Calcificação vascular"
+    "Angio-TC; isquemia",
+    "Colangio-RM; cálculo",
+    "US; hepatite",
+    "Endoscopia; úlcera",
+    "Enema; câncer"
    ],
    "correta": 0,
-   "explicacao": "Portal: periférico; pneumobilia: central.",
+   "explicacao": "**Gás portal**: **periferia**. Em adulto com dor: **infarto** intestinal, alta mortalidade. **Aerobilia**: centro. Causas benignas existem, sem sintomas.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Pneumobilia tem distribuição tipicamente:",
+   "enunciado": "Idosa com obstrução do delgado, gás no centro do fígado e imagem densa na fossa ilíaca direita. O diagnóstico é:",
    "opcoes": [
-    "Central (hilar)",
-    "Periférica subcapsular",
-    "Esplênica",
-    "Pélvica"
+    "Íleo biliar",
+    "Volvo do ceco",
+    "Apendicite",
+    "Isquemia",
+    "Hérnia"
    ],
    "correta": 0,
-   "explicacao": "Fluxo biliar.",
+   "explicacao": "**Rigler**, tríade: **aerobilia** (central), obstrução e **cálculo** fora do lugar. Fístula da vesícula ao **duodeno**. O cálculo para no **íleo**.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Segundo Geng et al. (2018), acrescentar a radiografia em pé à supina na suspeita de obstrução:",
+   "enunciado": "Suspeita de obstrução: além da radiografia deitada, vale fazer a em pé? Pelo estudo de Geng (2018):",
    "opcoes": [
-    "Não melhorou a acurácia de forma significativa",
-    "Dobrou a sensibilidade",
-    "É obrigatório",
-    "Reduziu a dose"
+    "Não aumentou a acurácia",
+    "Dobrou a acurácia",
+    "Reduziu a dose",
+    "Substituiu a TC",
+    "Piorou a concordância"
    ],
    "correta": 0,
-   "explicacao": "Melhorou só a concordância.",
+   "explicacao": "Melhorou só a **concordância** entre leitores. Em suspeita forte, ir direto à **TC**. Em pé ainda serve para **gás livre** se TC não há.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Na leitura sistemática, além do gás e das calcificações, deve-se avaliar:",
+   "enunciado": "Radiografia de abdome por dor: alças normais. O achado decisivo estava fora do intestino. O lugar mais esquecido é:",
    "opcoes": [
-    "Ossos, bases pulmonares e tubos",
-    "Apenas o estômago",
-    "Apenas o cólon",
-    "Nada mais"
+    "Base do pulmão",
+    "Bolha do estômago",
+    "Reto",
+    "Ceco",
+    "Flexura esquerda"
    ],
    "correta": 0,
-   "explicacao": "Leitura completa.",
+   "explicacao": "**Pneumonia** da base dá dor no abdome, sobretudo em **criança**. Roteiro: gás, calcificações, órgãos, **ossos**, bases, **tubos**.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Corpo estranho com sinal do duplo contorno no esôfago de criança:",
+   "enunciado": "Criança com moeda no esôfago na radiografia. Que detalhe transforma o caso em emergência de 2 horas?",
    "opcoes": [
-    "Bateria em disco (urgência)",
-    "Moeda",
-    "Clipe",
-    "Osso de peixe"
+    "Duplo contorno na borda",
+    "Diâmetro de 18 mm",
+    "Plano frontal",
+    "Local no terço médio",
+    "Falta de tosse"
    ],
    "correta": 0,
-   "explicacao": "Retirada urgente.",
+   "explicacao": "**Bateria em disco**: duplo **halo** de frente e **degrau** de perfil. Queima em **2 h**: fístula, até na **aorta**. **Mel** no caminho pode ajudar em > 1 ano.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Posição correta da ponta da sonda nasogástrica:",
+   "enunciado": "Antes de dar dieta pela sonda, a radiografia mostra a ponta 2 cm acima do diafragma. A conduta é:",
    "opcoes": [
-    "No estômago, abaixo do diafragma",
-    "No esôfago médio",
-    "Na traqueia",
-    "No duodeno distal obrigatoriamente"
+    "Avançar e repetir a imagem",
+    "Liberar a dieta",
+    "Retirar e desistir",
+    "Testar com ar e liberar",
+    "Injetar bário"
    ],
    "correta": 0,
-   "explicacao": "Conferir sempre.",
+   "explicacao": "Ponta e **furos laterais** devem estar **abaixo** do diafragma: 10 cm além da junção. No **brônquio**: segue o hilo. Ausculta com ar **não** é confiável.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Indicação atual adequada da radiografia de abdome:",
+   "enunciado": "Em qual situação a radiografia do abdome ainda ajuda como primeiro exame?",
    "opcoes": [
-    "Suspeita de obstrução ou perfuração",
-    "Suspeita de apendicite em adulto",
-    "Pancreatite",
-    "Colecistite"
+    "Corpo estranho engolido",
+    "Dor inespecífica",
+    "Apendicite",
+    "Colecistite",
+    "Sangramento digestivo"
    ],
    "correta": 0,
-   "explicacao": "TC ou US nas demais.",
+   "explicacao": "Também **obstrução**, perfuração (com tórax), **tubos** e megacólon. Em dor sem pista, muda pouco: **US** ou **TC**.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Modelo de IA de Kim et al. (2021) para obstrução do delgado teve:",
+   "enunciado": "IA para obstrução do delgado: sensibilidade 91% e especificidade 93% (Kim, 2021). Em 1.000 exames com 100 obstruções, quantos falso-positivos?",
    "opcoes": [
-    "Sensibilidade 91% e especificidade 93%",
-    "Sensibilidade 50%",
-    "Especificidade 40%",
-    "Desempenho inferior ao acaso"
+    "63",
+    "9",
+    "91",
+    "7",
+    "837"
    ],
    "correta": 0,
-   "explicacao": "AUC 0,961.",
+   "explicacao": "900 sem doença x **7%** = **63**; verdadeiros: **91**. Valor preditivo de 59%. Com doença **rara**, alarmes falsos pesam. Treino com **990** radiografias.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "No estudo de Li et al. (2024), o apoio da IA:",
+   "enunciado": "Li (2024): a IA sozinha acertou 0,807; o sênior, 0,840; o sênior com IA, 0,913. A conclusão é:",
    "opcoes": [
-    "Melhorou a acurácia de radiologistas júnior e sênior",
-    "Piorou a acurácia",
-    "Não mudou",
-    "Substituiu os radiologistas"
+    "A soma foi melhor que cada um",
+    "A IA superou o sênior",
+    "A IA atrapalhou",
+    "Só o júnior ganhou",
+    "O sênior é dispensável"
    ],
    "correta": 0,
-   "explicacao": "0,887 e 0,913.",
+   "explicacao": "A IA venceu o **júnior** (0,780), não o **sênior**. **Júnior com IA**: 0,887. 2.082 radiografias em pé de **4 hospitais**.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Em intussuscepção pediátrica, obstrução na radiografia associou-se a:",
+   "enunciado": "Criança com intussuscepção e padrão de obstrução na radiografia. Segundo Patel (2020), a chance de o enema resolver é de cerca de:",
    "opcoes": [
-    "Menor sucesso do enema e mais ressecção",
-    "Maior sucesso do enema",
-    "Nenhuma diferença",
-    "Diagnóstico de apendicite"
+    "21%",
+    "83%",
+    "50%",
+    "95%",
+    "2%"
    ],
    "correta": 0,
-   "explicacao": "Patel 2020.",
+   "explicacao": "**21%** com obstrução, contra **83%** com gás normal. **Ressecção**: 42% x 4%. Não proíbe tentar: **avisar** a cirurgia antes.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Apagamento da linha do psoas na radiografia:",
+   "enunciado": "Radiografia: linha do psoas direito não vista. O plantonista laudou \"abscesso\". O problema é que:",
    "opcoes": [
-    "Achado inespecífico, às vezes posicional",
-    "Sempre indica abscesso",
-    "Sempre indica hemorragia",
-    "Diagnóstico de apendicite"
+    "O achado é inespecífico",
+    "O psoas nunca aparece",
+    "O abscesso fica à esquerda",
+    "A linha indica gás",
+    "Falta contraste"
    ],
    "correta": 0,
-   "explicacao": "Inespecífico.",
+   "explicacao": "Some com **escoliose**, gás, posição ou pouca gordura, mesmo em **normais**. Só dirige a dúvida para **TC** ou US.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Gás no quadrante superior direito no espaço hepatorrenal na supina:",
+   "enunciado": "Paciente deitado na UTI: área clara triangular sobre o rim direito, sob o fígado. O gás está no espaço:",
    "opcoes": [
-    "Sinal de pneumoperitônio (Morison)",
-    "Pneumobilia",
-    "Gás portal",
-    "Normal"
+    "Hepatorrenal",
+    "Entre as pleuras",
+    "Retroperitônio esquerdo",
+    "Subcutâneo",
+    "Dentro do ceco"
    ],
    "correta": 0,
-   "explicacao": "Gás livre.",
+   "explicacao": "**Morison** recebe gás em supino: sinal **precoce** de gás livre. Outros: **Rigler**, falciforme. **Duodeno** com gás imita. TC.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   },
   {
-   "enunciado": "Incidência que deve cobrir do diafragma à sínfise:",
+   "enunciado": "Radiografia de abdome em homem de 1,95 m cortou a pelve. O que pode ficar sem ver?",
    "opcoes": [
-    "Abdome supino",
-    "Tórax PA",
-    "Perfil lombar",
-    "Oblíqua do quadril"
+    "Hérnia encarcerada",
+    "Bolha do estômago",
+    "Vesícula",
+    "Baço",
+    "Rins"
    ],
    "correta": 0,
-   "explicacao": "Em pacientes altos, duas imagens.",
+   "explicacao": "Cobrir do **diafragma** à **sínfise**; em altos, **duas** imagens. Alça na **região inguinal** abaixo do ligamento explica a obstrução. **Gás no reto** também conta.",
    "ref": "Gore & Levine — Abdome: anatomia normal e técnicas"
   }
  ],

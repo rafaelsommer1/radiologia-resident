@@ -4,27 +4,29 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Angio-TC do abdome.\n- Koelemay MJ, Geelkerken RH, Kärkkäinen J, et al. European Society for Vascular Surgery (ESVS) 2025 clinical practice guidelines on the management of diseases of the mesenteric and renal arteries and veins. Eur J Vasc Endovasc Surg. 2025;70(2):153-218. doi:10.1016/j.ejvs.2025.06.010\n- Björck M, Koelemay M, Acosta S, et al. Management of the diseases of mesenteric arteries and veins: clinical practice guidelines of the European Society of Vascular Surgery (ESVS). Eur J Vasc Endovasc Surg. 2017;53(4):460-510. doi:10.1016/j.ejvs.2017.01.010\n- Yu H, Kirkpatrick IDC. An update on acute mesenteric ischemia. Can Assoc Radiol J. 2023;74(1):160-171. doi:10.1177/08465371221094280\n- Chaer RA, Abularrage CJ, Coleman DM, et al. The Society for Vascular Surgery clinical practice guidelines on the management of visceral aneurysms. J Vasc Surg. 2020;72(1S):3S-39S. doi:10.1016/j.jvs.2020.01.039\n- Trabzonlu TA, Mozaffary A, Kim D, Yaghmai V. Dual-energy CT evaluation of gastrointestinal bleeding. Abdom Radiol (NY). 2020;45(1):1-14. doi:10.1007/s00261-019-02226-6\n",
  "questoes": [
   {
-   "enunciado": "Nível usual de origem da AMS:",
+   "enunciado": "Angio-TC em perfil: o primeiro vaso anterior sai em T12, e o segundo, em L1. O segundo é a:",
    "opcoes": [
-    "L1",
-    "T10",
-    "L4",
-    "S1"
+    "Mesentérica superior",
+    "Artéria celíaca",
+    "Mesentérica inferior",
+    "Renal esquerda",
+    "Gonadal"
    ],
    "correta": 0,
-   "explicacao": "Anatomia.",
+   "explicacao": "**Celíaco**: T12-L1. **Mesentérica superior**: **L1**, cerca de 1 cm abaixo. **Renais**: L1-L2. **Mesentérica inferior**: **L3**. Bifurcação: L4.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Nível usual de origem da AMI:",
+   "enunciado": "Endoprótese da aorta abaixo das renais cobre um ramo anterior esquerdo em L3. O território em risco é o:",
    "opcoes": [
-    "L3",
-    "T12",
-    "L1",
-    "S2"
+    "Sigmoide",
+    "Jejuno",
+    "Ceco",
+    "Fígado",
+    "Estômago"
    ],
    "correta": 0,
-   "explicacao": "Anatomia.",
+   "explicacao": "A **mesentérica inferior** irriga da flexura **esquerda** ao reto alto. Quase sempre as **colaterais** bastam. Também é fonte de **endoleak tipo II**.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
@@ -48,171 +50,185 @@
    }
   },
   {
-   "enunciado": "Colateral entre tronco celíaco e AMS:",
+   "enunciado": "Celíaco ocluído em paciente sem sintomas. O fígado recebe sangue da mesentérica superior por:",
    "opcoes": [
     "Arcadas pancreatoduodenais",
     "Arco de Riolan",
-    "Artérias lombares",
-    "Retais médias"
+    "Marginal de Drummond",
+    "Hemorroidárias",
+    "Lombares"
    ],
    "correta": 0,
-   "explicacao": "Colaterais.",
+   "explicacao": "O sangue sobe pela **gastroduodenal** ao contrário. Fluxo alto gera **aneurisma** nas arcadas. **Ligar** a gastroduodenal na Whipple pode matar o **fígado**.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Colateral entre AMS e AMI:",
+   "enunciado": "TC: artéria calibrosa e tortuosa no mesocólon, entre a cólica média e a esquerda. A oclusão deve ser procurada em:",
    "opcoes": [
-    "Arco de Riolan e artéria marginal de Drummond",
-    "Pancreatoduodenais",
+    "Uma das mesentéricas",
+    "Artéria renal",
+    "Artéria esplênica",
+    "Artéria hepática",
+    "Ilíaca externa"
+   ],
+   "correta": 0,
+   "explicacao": "**Riolan** (central) e **Drummond** (junto ao cólon) ligam as **mesentéricas**. O **sentido** do fluxo diz qual ocluiu. Avisar o cirurgião de aorta.",
+   "ref": "Gore & Levine — Angio-TC do abdome"
+  },
+  {
+   "enunciado": "Antes da Whipple, a TC mostra uma artéria atrás da porta e da cabeça do pâncreas, rumo ao fígado. Ela sai da:",
+   "opcoes": [
+    "Mesentérica superior",
     "Gástrica esquerda",
-    "Frênica"
+    "Esplênica",
+    "Aorta",
+    "Gastroduodenal"
    ],
    "correta": 0,
-   "explicacao": "Colaterais.",
+   "explicacao": "**Hepática direita substituta**: 10 a 15%. Se cortada: isquemia do lobo direito e do **ducto**. A **esquerda** substituta vem da **gástrica esquerda**.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Variante hepática frequente que deve constar no laudo:",
+   "enunciado": "Trombo na veia que passa atrás do corpo do pâncreas, antes de encontrar a mesentérica. A veia é a:",
    "opcoes": [
-    "Hepática direita substituta da AMS",
-    "Hepática da renal",
-    "Hepática da ilíaca",
-    "Hepática da frênica"
+    "Esplênica",
+    "Porta",
+    "Renal esquerda",
+    "Gástrica esquerda",
+    "Cava"
    ],
    "correta": 0,
-   "explicacao": "Variantes.",
+   "explicacao": "A **porta** nasce atrás do **colo** do pâncreas: **esplênica** com mesentérica superior. Trombo da esplênica: **varizes** só no fundo gástrico.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "A veia porta forma-se pela confluência de:",
+   "enunciado": "Angio-TC mesentérica marcada. O técnico deu 1 L de contraste oral positivo. O prejuízo maior é:",
    "opcoes": [
-    "Veia mesentérica superior e veia esplênica",
-    "Veias renais",
-    "Veia cava e esplênica",
-    "Veias gonadais"
+    "Não ver realce da parede",
+    "Mais reação alérgica",
+    "Vaso mais escuro",
+    "Menor cobertura",
+    "Fase portal perdida"
    ],
    "correta": 0,
-   "explicacao": "Porta.",
+   "explicacao": "O **positivo** esconde o **realce** da mucosa e o sangramento e atrapalha o **3D**. Usar **água** ou nada. Na urgência, não esperar.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Contraste oral na angio-TC:",
+   "enunciado": "Homem com fração de ejeção de 20%. Angio-TC com atraso fixo de 25 s saiu sem contraste na aorta. O que teria evitado?",
    "opcoes": [
-    "Evitar positivo; usar água ou nada",
-    "Positivo obrigatório",
-    "Bário denso",
-    "Gastrografina pura"
+    "Disparo por medida na aorta",
+    "Mais kV",
+    "Menos iodo",
+    "Injeção em veia da mão",
+    "Cortes grossos"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "O **bolus tracking** dispara a **100 a 150 UH**. Em **baixo débito**, o contraste demora. **Bolo teste** é a outra opção.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Sincronização da fase arterial:",
+   "enunciado": "Angio-TC feita com acesso fino, a 1,5 mL/s. Os ramos distais não aparecem. O ajuste é:",
    "opcoes": [
-    "Bolus tracking com ROI na aorta",
-    "Tempo fixo de 3 minutos",
-    "Sem contraste",
-    "Pela frequência cardíaca"
+    "Subir para 4 a 5 mL/s",
+    "Baixar para 1 mL/s",
+    "Trocar por gadolínio",
+    "Só aumentar o volume",
+    "Atrasar 2 minutos"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "O pico arterial depende da **taxa de iodo** por segundo. Cateter **18 a 20**. Se o acesso é fino: **kV baixo** e contraste concentrado.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Vazão típica de injeção na angio-TC:",
-   "opcoes": [
-    "4-5 mL/s",
-    "0,5 mL/s",
-    "15 mL/s",
-    "Infusão lenta"
-   ],
-   "correta": 0,
-   "explicacao": "Técnica.",
-   "ref": "Gore & Levine — Angio-TC do abdome"
-  },
-  {
-   "enunciado": "Reconstrução que 'desenrola' um vaso tortuoso:",
+   "enunciado": "Artéria esplênica muito tortuosa com aneurisma. Que reconstrução mostra todo o vaso em uma imagem para medir?",
    "opcoes": [
     "MPR curva",
-    "MinIP",
+    "MIP coronal",
     "Volume rendering",
-    "Topograma"
+    "Axial de 5 mm",
+    "MinIP"
    ],
    "correta": 0,
-   "explicacao": "Pós-processamento.",
+   "explicacao": "A **MPR curva** segue o **centro** do vaso. Erro no traçado cria **falsa estenose**. **MIP** esconde trombo e luz sob cálcio. **VR** é para visão geral.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Vantagem do kV baixo na angio-TC:",
+   "enunciado": "Paciente de 58 kg com TFG de 34. Angio-TC a 80 kV permite:",
    "opcoes": [
-    "Maior realce do iodo, permitindo menos contraste",
-    "Menos realce",
-    "Menos ruído",
-    "Dispensa contraste"
+    "Usar menos contraste",
+    "Dispensar contraste",
+    "Ver menos ruído",
+    "Penetrar melhor o metal",
+    "Fazer só uma imagem"
    ],
    "correta": 0,
-   "explicacao": "kV.",
+   "explicacao": "A 80 kV, o **iodo** absorve mais (borda **K** de 33 keV): cerca de 30 a 50% menos contraste. Mais **ruído**: reconstrução iterativa. Obeso: 100 a 120.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Localização típica da embolia na AMS:",
+   "enunciado": "Fibrilação atrial, dor súbita. Falha na mesentérica superior a 5 cm da origem; jejuno alto realça bem. A causa é:",
    "opcoes": [
-    "Alguns cm da origem, poupando os primeiros jejunais",
-    "Na origem ostial",
-    "Na AMI",
-    "Na veia porta"
+    "Êmbolo",
+    "Trombose de placa",
+    "Dissecção",
+    "Vasoespasmo",
+    "Vasculite"
    ],
    "correta": 0,
-   "explicacao": "Embolia.",
+   "explicacao": "O **êmbolo** para após a **cólica média**, poupando os primeiros jejunais. **Trombose**: na **origem**, sobre placa, com tudo isquêmico. Buscar outros infartos (**rim**, baço).",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Trombose aterosclerótica da AMS ocorre tipicamente:",
+   "enunciado": "Homem com angina abdominal há 1 ano e dor contínua hoje. A oclusão da mesentérica superior fica:",
    "opcoes": [
-    "Na origem (ostial)",
-    "No íleo terminal",
-    "Nos vasa recta",
+    "Na origem, com cálcio",
+    "A 6 cm, sem placa",
+    "Nos ramos do íleo",
+    "Na cólica média",
     "Na veia"
    ],
    "correta": 0,
-   "explicacao": "Trombose.",
+   "explicacao": "**Trombose** sobre **placa** do óstio, com **colaterais** já formadas. Extensão grande de alça. Tratar com **revascularização**: stent ou ponte.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Isquemia não oclusiva (NOMI) na angio-TC:",
+   "enunciado": "Choque cardiogênico, noradrenalina alta. Angio-TC: troncos abertos, ramos finos e irregulares, alças sem realce em áreas salteadas. É:",
    "opcoes": [
-    "Afilamento difuso e irregular dos ramos sem oclusão",
-    "Trombo na AMS",
-    "Trombo na porta",
-    "Aneurisma"
+    "Isquemia não oclusiva",
+    "Embolia",
+    "Trombose da veia",
+    "Poliarterite",
+    "Ligamento arqueado"
    ],
    "correta": 0,
-   "explicacao": "NOMI.",
+   "explicacao": "**NOMI**: vasos **pérvios** e finos, arcadas mal cheias. Até **25%** das isquemias agudas. Melhorar **débito**, reduzir vasopressor, **vasodilatador** local.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Protocolo na suspeita de isquemia mesentérica aguda:",
+   "enunciado": "Suspeita de isquemia aguda. Se só a fase arterial for feita, o que pode passar?",
    "opcoes": [
-    "Bifásico (arterial + venoso)",
-    "Só tardio",
-    "Só sem contraste",
-    "Só portal com contraste oral positivo"
+    "Trombose venosa",
+    "Êmbolo na origem",
+    "Placa calcificada",
+    "Dissecção da aorta",
+    "Estenose do celíaco"
    ],
    "correta": 0,
-   "explicacao": "Yu 2023.",
+   "explicacao": "A **portal** mostra **veias**, realce da **parede** e outras causas de dor. Por isso o protocolo é **bifásico** (Yu, 2023). Sem contraste é opcional.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "TC (imagem): trombose da VMS com isquemia intestinal. Aspecto da parede na isquemia venosa:",
+   "enunciado": "Observe a TC da trombose da mesentérica superior com isquemia. Diferente da oclusão arterial, a parede fica:",
    "opcoes": [
-    "Espessa e edemaciada",
+    "Grossa, com edema",
     "Fina como papel",
-    "Normal",
-    "Calcificada"
+    "Normal sempre",
+    "Calcificada",
+    "Só com gás"
    ],
    "correta": 0,
-   "explicacao": "Venosa.",
+   "explicacao": "O sangue **entra e não sai**: parede **grossa**, em alvo, mesentério borrado e **ascite**. Início **lento** (dias). Risco: trombofilia, cirrose.",
    "ref": "Gore & Levine — Angio-TC do abdome",
    "img": {
     "src": "img/abd_trombose_vms.jpg",
@@ -223,51 +239,55 @@
    }
   },
   {
-   "enunciado": "Parede intestinal fina 'em papel' e sem realce sugere:",
+   "enunciado": "Alças dilatadas com parede quase invisível e sem realce, em oclusão arterial. Isso significa:",
    "opcoes": [
-    "Isquemia arterial oclusiva",
-    "Trombose venosa",
-    "Crohn",
-    "Linfoma"
+    "Infarto transmural",
+    "Edema venoso",
+    "Reperfusão",
+    "Alça normal",
+    "Crohn"
    ],
    "correta": 0,
-   "explicacao": "Arterial.",
+   "explicacao": "**Parede em papel**: perda de tônus e de sangue, já **necrótica**. Após **reperfusão**, engrossa e pode sangrar. Conduta: **cirurgia**.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Diretriz ESVS 2017 sobre suspeita de IMA:",
+   "enunciado": "Suspeita de isquemia aguda; o laboratório mostra lactato normal. Pela diretriz ESVS (2017), a angio-TC:",
    "opcoes": [
-    "Angio-TC como exame de escolha",
-    "US como exame de escolha",
-    "Esperar evolução",
-    "Radiografia simples"
+    "Deve ser feita já",
+    "Espera o lactato subir",
+    "É trocada por US",
+    "Só após colonoscopia",
+    "Está contraindicada"
    ],
    "correta": 0,
-   "explicacao": "Björck 2017.",
+   "explicacao": "**Lactato** normal não exclui, e quando sobe já pode haver necrose. **D-dímero** normal torna improvável. Fazer mesmo com **creatinina** alta.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Isquemia mesentérica crônica geralmente exige:",
+   "enunciado": "TC de rotina: estenose de 70% só do celíaco em mulher sem dor. A chance de isso causar isquemia crônica é:",
    "opcoes": [
-    "Doença de pelo menos dois dos três troncos",
-    "Doença só da AMI",
-    "Doença venosa",
-    "Doença renal"
+    "Baixa, há colaterais",
+    "Alta, operar",
+    "Certa em 1 ano",
+    "Nula em qualquer caso",
+    "Alta só se há cálcio"
    ],
    "correta": 0,
-   "explicacao": "Colaterais.",
+   "explicacao": "Em geral, **2 dos 3** troncos doentes. Doença só da **mesentérica superior** pode bastar se há poucas colaterais. A **clínica** decide: dor após comer e perda de peso.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Angio-TC (imagem): compressão do tronco celíaco pelo ligamento arqueado. Aspecto típico:",
+   "enunciado": "Observe a angio-TC em perfil com o celíaco em gancho. Para separar de placa, repetir em:",
    "opcoes": [
-    "Gancho/anzol na reformatação sagital, acentuado na expiração",
-    "Estenose concêntrica calcificada",
-    "Aneurisma",
-    "Dissecção"
+    "Inspiração",
+    "Expiração forçada",
+    "De pé",
+    "Com contraste oral",
+    "Com 140 kV"
    ],
    "correta": 0,
-   "explicacao": "MALS.",
+   "explicacao": "O **ligamento** aperta por **cima** e piora na **expiração**; alivia na **inspiração**. **Placa**: na origem, com cálcio, **fixa**. Dilatação depois do estreito.",
    "ref": "Gore & Levine — Angio-TC do abdome",
    "img": {
     "src": "img/abd_ligamento_arqueado.jpg",
@@ -278,87 +298,94 @@
    }
   },
   {
-   "enunciado": "Compressão pelo ligamento arqueado associa-se a:",
+   "enunciado": "Hematoma no retroperitônio em torno do duodeno. A TC mostra compressão do celíaco e saco de 9 mm na arcada pancreática. O saco se formou por:",
    "opcoes": [
-    "Aneurismas das arcadas pancreatoduodenais",
-    "Aneurisma da AMI",
-    "Trombose portal",
-    "Nutcracker"
+    "Fluxo aumentado",
+    "Infecção",
+    "Trauma",
+    "Pancreatite",
+    "Vasculite"
    ],
    "correta": 0,
-   "explicacao": "Fluxo colateral.",
+   "explicacao": "O sangue passa da **mesentérica superior** ao celíaco pelas **arcadas**. Esses aneurismas **rompem** com qualquer tamanho: **embolizar** sempre. Discutir liberar o ligamento.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Aneurisma visceral verdadeiro mais comum:",
+   "enunciado": "Radiografia: anel calcificado de 2 cm no hipocôndrio esquerdo, junto ao hilo do baço. O mais provável é aneurisma da:",
    "opcoes": [
-    "Artéria esplênica",
-    "Artéria renal",
-    "AMI",
-    "Gástrica esquerda"
+    "Esplênica",
+    "Hepática",
+    "Renal esquerda",
+    "Celíaca",
+    "Mesentérica superior"
    ],
    "correta": 0,
-   "explicacao": "Esplênica.",
+   "explicacao": "A **esplênica** responde por cerca de **60%**. Mulheres, **multíparas**, hipertensão **portal**. Terço distal. **Hepática**: segunda, mais em homens.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Grupo com maior risco de ruptura de aneurisma esplênico:",
+   "enunciado": "Mulher de 29 anos com aneurisma esplênico de 1,6 cm quer engravidar. O tratamento é indicado porque na gestação:",
    "opcoes": [
-    "Gestantes",
-    "Crianças",
-    "Idosos sem fatores",
-    "Atletas"
+    "A ruptura é muito grave",
+    "O saco trombosa",
+    "O contraste é proibido",
+    "A placenta o irriga",
+    "O baço diminui"
    ],
    "correta": 0,
-   "explicacao": "Gestação.",
+   "explicacao": "Ruptura na **gestação**: morte materna alta e fetal maior ainda. Tratar com **qualquer tamanho** em idade fértil (SVS, 2020). **Embolização**.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "SVS 2020: tratar aneurisma de artéria esplênica:",
+   "enunciado": "Pela SVS (2020), qual aneurisma verdadeiro da esplênica pode ser só observado?",
    "opcoes": [
-    "Sintomático, em gestante/idade fértil ou > 3 cm",
-    "Somente > 10 cm",
-    "Nunca",
-    "Só em homens"
+    "2 cm, homem de 70, sem dor",
+    "1 cm, gestante",
+    "3,5 cm, homem de 50",
+    "2 cm com dor",
+    "2 cm, mulher de 30"
    ],
    "correta": 0,
-   "explicacao": "Chaer 2020.",
+   "explicacao": "Tratar: **sintoma**, idade **fértil** ou gestação, **> 3 cm**, crescimento. **Pseudoaneurisma**: qualquer tamanho. Controle por TC ou RM **anual**.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Pseudoaneurisma pós-pancreatite: tratamento de escolha:",
+   "enunciado": "Pancreatite; TC mostra saco de 1 cm na gastroduodenal dentro de uma coleção. O tamanho pequeno permite:",
    "opcoes": [
-    "Embolização",
-    "Observação",
-    "Anticoagulação",
-    "Radioterapia"
+    "Nada; tratar já",
+    "Observar 1 ano",
+    "Repetir em 6 meses",
+    "Só antibiótico",
+    "Anticoagular"
    ],
    "correta": 0,
-   "explicacao": "Pseudoaneurisma.",
+   "explicacao": "**Pseudoaneurisma** não tem parede: rompe com **qualquer** tamanho. **Embolização** antes de drenar a coleção. Causa: **enzimas**.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Dissecção espontânea isolada da AMS: manejo mais comum:",
+   "enunciado": "Homem de 52 anos, dor súbita; linha dentro da mesentérica superior, luz verdadeira aberta e alças normais. O tratamento é:",
    "opcoes": [
-    "Clínico",
-    "Cirurgia de urgência sempre",
-    "Embolização sempre",
-    "Transplante"
+    "Clínico, com controle",
+    "Stent imediato",
+    "Ponte com safena",
+    "Ressecção de alça",
+    "Embolização"
    ],
    "correta": 0,
-   "explicacao": "Dissecção.",
+   "explicacao": "A maioria melhora com controle da **pressão** e da dor; antiagregante em muitos. **Intervir**: isquemia, aneurisma ou dor que não cede. TC em semanas.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "TC (imagem): falha de enchimento na veia porta. Diagnóstico:",
+   "enunciado": "Observe a TC da falha na porta. Na fase arterial tardia, a \"falha\" pode ser falsa porque:",
    "opcoes": [
-    "Trombose da veia porta",
-    "Aneurisma",
-    "Gás portal",
-    "Shunt"
+    "O sangue ainda não misturou",
+    "O trombo se dissolve",
+    "A porta colapsa",
+    "O fígado realça demais",
+    "O baço rouba contraste"
    ],
    "correta": 0,
-   "explicacao": "Trombose.",
+   "explicacao": "Sangue da **esplênica** com contraste e da mesentérica sem: **mistura**. Confirmar na **portal** plena. **Trombo**: persiste e dilata a veia.",
    "ref": "Gore & Levine — Angio-TC do abdome",
    "img": {
     "src": "img/abd_trombose_porta.jpg",
@@ -369,15 +396,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): múltiplas colaterais periportais tortuosas. Indica:",
+   "enunciado": "Observe a TC das colaterais no hilo. Icterícia nesse paciente seria explicada por:",
    "opcoes": [
-    "Transformação cavernomatosa (trombose crônica)",
-    "Trombose aguda",
-    "Tumor",
-    "Normal"
+    "Compressão do ducto",
+    "Hepatite viral",
+    "Hemólise",
+    "Cálculo certo",
+    "Tumor da papila"
    ],
    "correta": 0,
-   "explicacao": "Cavernoma.",
+   "explicacao": "**Cavernoma** é trombose **crônica**. As veias comprimem a via biliar: **biliopatia portal**. Varizes com fígado muitas vezes **normal**. RM com colangio.",
    "ref": "Gore & Levine — Angio-TC do abdome",
    "img": {
     "src": "img/abd_cavernoma_portal.jpg",
@@ -388,99 +416,107 @@
    }
   },
   {
-   "enunciado": "Trombo tumoral na veia porta (CHC):",
+   "enunciado": "Cirrose e nódulo de 5 cm. A porta mede 20 mm e tem vasos dentro da falha na fase arterial. No LI-RADS, isso é:",
    "opcoes": [
-    "Realça na fase arterial e expande a veia",
-    "Não realça",
-    "É sempre gasoso",
-    "Calcifica"
+    "TIV",
+    "LR-3",
+    "LR-4",
+    "LR-2",
+    "Trombo simples"
    ],
    "correta": 0,
-   "explicacao": "Trombo tumoral.",
+   "explicacao": "**Tumor em veia**: realce do conteúdo, expansão, contato com a massa. Muda para estádio **avançado** e contraindica transplante. **Trombo simples**: sem realce.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Budd-Chiari na TC:",
+   "enunciado": "Mulher com anticoncepcional, ascite súbita. TC: fígado em mosaico e lobo caudado grande. O caudado é poupado porque:",
    "opcoes": [
-    "Veias hepáticas não opacificadas, realce em mosaico, caudado hipertrofiado",
-    "Porta com gás",
-    "AMS ocluída",
-    "Baço infartado"
+    "Drena direto na cava",
+    "Não tem sinusoide",
+    "Recebe só artéria",
+    "É maior desde sempre",
+    "Drena na esplênica"
    ],
    "correta": 0,
-   "explicacao": "Budd-Chiari.",
+   "explicacao": "**Budd-Chiari**. O caudado tem **veias próprias** para a cava e **cresce**. Agudo: periferia realça pouco. **Anticoagular**, angioplastia, TIPS.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Síndrome do quebra-nozes:",
+   "enunciado": "Jovem com sangue na urina. TC: veia renal esquerda achatada entre aorta e mesentérica superior. Outro achado que apoia:",
    "opcoes": [
-    "Compressão da veia renal esquerda entre aorta e AMS",
-    "Compressão do duodeno",
-    "Compressão do celíaco",
-    "Compressão da cava"
+    "Varicocele à esquerda",
+    "Varicocele à direita",
+    "Cálculo no ureter",
+    "Rim direito pequeno",
+    "Trombo na cava"
    ],
    "correta": 0,
-   "explicacao": "Nutcracker.",
+   "explicacao": "**Quebra-nozes**: relação de diâmetro **> 4 a 5**, ângulo pequeno, veia **gonadal** cheia. Achatamento **sem** sintomas é comum. Dor pélvica na mulher.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Síndrome da AMS (Wilkie):",
+   "enunciado": "Moça perdeu 15 kg e vomita após comer. TC: duodeno dilatado até a linha média. As medidas que apoiam são:",
    "opcoes": [
-    "Compressão do duodeno no ângulo aortomesentérico",
-    "Compressão da veia renal",
-    "Compressão do celíaco",
-    "Trombose da AMS"
+    "Ângulo de 15° e distância de 5 mm",
+    "Ângulo de 60° e distância de 20 mm",
+    "Ângulo de 90° e 30 mm",
+    "Só peso baixo",
+    "Duodeno de 2 cm"
    ],
    "correta": 0,
-   "explicacao": "Wilkie.",
+   "explicacao": "**Wilkie**: ângulo **< 22 a 25°**, distância **< 8 mm**. Terceira porção. Perda da **gordura**. Tratar com **nutrição**, posição, sonda; cirurgia se falha.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Sangramento ativo na angio-TC multifásica:",
+   "enunciado": "TC trifásica: foco denso no jejuno na arterial, igual em forma e tamanho na portal e já presente sem contraste. É:",
    "opcoes": [
-    "Foco hiperdenso arterial que cresce e muda na fase portal",
-    "Hiperdensidade igual em todas as fases",
-    "Gás",
-    "Calcificação"
+    "Comprimido ou clipe",
+    "Sangramento ativo",
+    "Angiodisplasia",
+    "Varizes",
+    "Tumor vascular"
    ],
    "correta": 0,
-   "explicacao": "Sangramento.",
+   "explicacao": "**Sangramento** não está na fase **sem contraste** e **cresce** na portal. Material **denso** já está lá. Por isso as três fases, ou **dupla energia**.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Taxa mínima de sangramento detectável na angio-TC (aproximada):",
+   "enunciado": "Sangramento de cerca de 0,1 mL/min. A angio-TC normal nesse caso:",
    "opcoes": [
-    "0,3-0,5 mL/min",
-    "5 mL/min",
-    "10 mL/min",
-    "0,001 mL/min"
+    "É esperada",
+    "Indica fonte alta",
+    "Exclui sangramento",
+    "Indica erro de kV",
+    "Obriga cirurgia"
    ],
    "correta": 0,
-   "explicacao": "Sensibilidade.",
+   "explicacao": "O limite é cerca de **0,3 a 0,5 mL/min**. Abaixo disso, **cintilografia** (0,1). O exame normal tem bom sinal: menor chance de precisar de **embolizar**.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Dupla energia no sangramento GI:",
+   "enunciado": "Serviço usa dupla energia em sangramento digestivo. Que mudança reduz a dose sem perder a resposta?",
    "opcoes": [
-    "Imagem sem contraste virtual pode substituir a fase sem contraste",
-    "Dispensa contraste IV",
-    "Mede ADC",
-    "Substitui endoscopia"
+    "Tirar a fase sem contraste",
+    "Tirar a fase arterial",
+    "Tirar a fase portal",
+    "Tirar o contraste",
+    "Dobrar o atraso"
    ],
    "correta": 0,
-   "explicacao": "Trabzonlu 2020.",
+   "explicacao": "A imagem **sem contraste virtual** a substitui (Trabzonlu, 2020). **Mapa de iodo** destaca o jato. Cálcio pequeno pode sumir na virtual.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "TC (imagem): varizes esofágicas na fase portal. Indicam:",
+   "enunciado": "Observe a TC com varizes no esôfago. Se elas estivessem só no terço alto, a causa seria:",
    "opcoes": [
-    "Hipertensão portal",
-    "Isquemia",
-    "Nutcracker",
-    "Dissecção"
+    "Obstrução da cava superior",
+    "Cirrose",
+    "Trombose da esplênica",
+    "Budd-Chiari",
+    "Esquistossomose"
    ],
    "correta": 0,
-   "explicacao": "Portal.",
+   "explicacao": "**Subida** (baixas): hipertensão **portal**. **Descida** (altas): **cava superior**. **Fundo** isolado: veia **esplênica**. Não puncionar às cegas.",
    "ref": "Gore & Levine — Angio-TC do abdome",
    "img": {
     "src": "img/abd_varizes_esofago.jpg",
@@ -491,39 +527,42 @@
    }
   },
   {
-   "enunciado": "Diretriz ESVS 2025 abrange:",
+   "enunciado": "A diretriz ESVS de 2025 ampliou a de 2017. Que grupo de vasos passou a ser incluído?",
    "opcoes": [
-    "Doenças mesentéricas e renais, arteriais e venosas (102 recomendações)",
-    "Só aorta torácica",
-    "Só varizes de membros",
-    "Só carótidas"
+    "Renais",
+    "Carótidas",
+    "Ilíacas",
+    "Poplíteas",
+    "Pulmonares"
    ],
    "correta": 0,
-   "explicacao": "Koelemay 2025.",
+   "explicacao": "Agora cobre artérias e veias **mesentéricas e renais**, com **102** recomendações, inclusive **ligamento arqueado**, aneurismas e **dissecção** visceral.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Fase útil para hematoma intramural e calcificação:",
+   "enunciado": "Anticoagulado com dor; parede do jejuno densa em todas as fases. Qual fase prova sangue na parede?",
    "opcoes": [
     "Sem contraste",
     "Arterial",
     "Portal",
-    "Excretora"
+    "Tardia",
+    "Nenhuma"
    ],
    "correta": 0,
-   "explicacao": "Fases.",
+   "explicacao": "Densidade **alta antes** do contraste: **hematoma**. Serve ainda para **cálcio** da placa e clipe. Na dupla energia, a **virtual** pode substituir.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   },
   {
-   "enunciado": "Papel atual da angiografia por cateter:",
+   "enunciado": "Para qual paciente a arteriografia por cateter vem hoje como passo útil?",
    "opcoes": [
-    "Tratamento (embolização, stent) e casos selecionados",
-    "Diagnóstico de rotina",
-    "Rastreamento",
-    "Nenhum"
+    "Jato ativo na TC, instável",
+    "Dor crônica sem TC",
+    "Suspeita de trombose da porta",
+    "Controle de aneurisma pequeno",
+    "Rastreio de colaterais"
    ],
    "correta": 0,
-   "explicacao": "Angiografia.",
+   "explicacao": "O papel é **tratar**: embolizar, stent, **vasodilatador**. O diagnóstico é da **angio-TC**. Exceções: ramos muito finos, como na **poliarterite**.",
    "ref": "Gore & Levine — Angio-TC do abdome"
   }
  ],
