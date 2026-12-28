@@ -16,15 +16,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Idoso em uso de antibiótico com diarreia. A TC mostra espessamento acentuado das pregas haustrais com contraste oral entre elas (imagem). O diagnóstico mais provável é:",
+   "enunciado": "Observe a TC coronal de idoso com diarreia após antibiótico. O teste de antígeno (GDH) é positivo e a toxina é negativa. O que fazer?",
    "opcoes": [
-    "Colite pseudomembranosa por C. difficile",
-    "Retocolite ulcerativa",
-    "Colite isquêmica",
-    "Diverticulite"
+    "Fazer teste molecular",
+    "Descartar a infecção",
+    "Fazer biópsia por agulha",
+    "Iniciar corticoide",
+    "Fazer enema baritado"
    ],
    "correta": 0,
-   "explicacao": "**Sinal do acordeão** na colite por *C. difficile*.",
+   "explicacao": "O **acordeão** com quadro clínico sugere colite por **C. difficile**. O **GDH** indica a bactéria, não a toxina. Com resultados **discordantes**, o teste **molecular** (NAAT) decide. A TC avalia **gravidade** e complicações.",
    "ref": "Gore & Levine — Outras colites",
    "img": {
     "src": "img/abd_colite_pseudomembranosa_cor.jpg",
@@ -35,75 +36,81 @@
    }
   },
   {
-   "enunciado": "O sinal do acordeão resulta de:",
+   "enunciado": "No sinal do acordeão, a TC mostra faixas brancas e cinza alternadas no cólon. O que é a faixa branca e o que é a cinza?",
    "opcoes": [
-    "Contraste oral preso entre pregas haustrais muito espessadas",
-    "Gás intramural",
-    "Hiperemia dos vasos retos",
-    "Divertículos inflamados"
+    "Contraste na luz; pregas espessas",
+    "Mucosa que realça; gás na luz",
+    "Sangue na parede; gordura",
+    "Cálcio na parede; fezes",
+    "Vasos retos; músculo"
    ],
    "correta": 0,
-   "explicacao": "Contraste entre pregas edemaciadas.",
+   "explicacao": "O contraste oral fica preso entre **haustrações inchadas**. Sem contraste oral, o realce da mucosa contra a submucosa pálida dá aspecto parecido. O sinal indica **edema acentuado**, e não só **C. difficile**.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "Nas colites não neoplásicas, o espessamento parietal mais acentuado é típico de:",
+   "enunciado": "TC de quatro pacientes com colite. Em qual a parede do cólon deve ser a mais espessa?",
    "opcoes": [
     "Colite por C. difficile",
-    "Colite isquêmica",
-    "RCU",
-    "Colite actínica"
+    "Colite isquêmica transitória",
+    "Retocolite ulcerativa leve",
+    "Colite microscópica",
+    "Colite de desvio"
    ],
    "correta": 0,
-   "explicacao": "*C. difficile*: frequentemente > 10 mm.",
+   "explicacao": "Na colite por **C. difficile**, a parede passa muitas vezes de **10 mm**. Na **retocolite** e na isquemia, costuma ficar abaixo disso. O **Crohn** fica entre as duas. A colite **microscópica** tem TC normal.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "Espessamento parietal colônico muito acentuado com densificação pericólica relativamente discreta sugere:",
+   "enunciado": "TC: parede do cólon com 15 mm e gordura ao redor quase limpa. Em outro paciente, parede de 5 mm e gordura muito borrada ao redor de um saco. Como interpretar?",
    "opcoes": [
-    "Colite pseudomembranosa",
-    "Diverticulite",
-    "Apendagite epiploica",
-    "Apendicite"
+    "C. difficile; diverticulite",
+    "Diverticulite; C. difficile",
+    "Os dois são isquemia",
+    "Apendagite; C. difficile",
+    "Crohn; retocolite"
    ],
    "correta": 0,
-   "explicacao": "Densificação desproporcional sugere diverticulite/apendagite; o inverso, *C. difficile*.",
+   "explicacao": "Nas colites da **mucosa**, a parede engrossa mais que a **gordura** inflama. O inverso, gordura **desproporcional**, aponta foco **ao lado** do cólon: diverticulite, **apendagite**, apendicite ou infarto do omento.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "A distribuição mais comum da colite por C. difficile é:",
+   "enunciado": "Colite por C. difficile na TC. Qual distribuição NÃO afasta esse diagnóstico, embora não seja a mais comum?",
    "opcoes": [
-    "Pancolite",
-    "Apenas ceco",
-    "Apenas reto",
-    "Apenas flexura esplênica"
+    "Só no cólon direito",
+    "Só no jejuno proximal",
+    "Só no esôfago",
+    "Só no antro gástrico",
+    "Só no canal anal"
    ],
    "correta": 0,
-   "explicacao": "Pancolite na maioria.",
+   "explicacao": "A maioria tem **pancolite**, mas a doença pode ser **segmentar**: só no cólon **direito** ou poupando o **reto**. Sigmoidoscopia normal, portanto, não afasta. O **delgado** é raro e ocorre mais após colectomia.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "A TC na suspeita de colite por C. difficile:",
+   "enunciado": "Homem com diarreia leve e toxina de C. difficile positiva. A TC é normal. Como conduzir?",
    "opcoes": [
-    "Pode ser normal na doença leve; o diagnóstico é laboratorial",
-    "É obrigatória para o diagnóstico",
-    "Substitui o teste de toxina",
-    "É sempre anormal"
+    "Tratar; a TC normal não afasta",
+    "Não tratar; a TC afasta a doença",
+    "Repetir a TC em 24 horas",
+    "Colonoscopia para confirmar",
+    "Fazer enema baritado"
    ],
    "correta": 0,
-   "explicacao": "Diagnóstico por **teste nas fezes**.",
+   "explicacao": "O diagnóstico é **clínico e laboratorial**. Na doença **leve**, a TC pode ser **normal**. Usa-se a TC para suspeita de megacólon, **perfuração** ou outro diagnóstico. **Fidaxomicina** ou vancomicina oral são a primeira linha.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "As saliências polipoides na luz do cólon transverso desta TC (imagem) correspondem a:",
+   "enunciado": "Observe a TC. As saliências na luz do transverso surgiram em uma semana, após antibiótico. O que as diferencia de pólipos verdadeiros?",
    "opcoes": [
-    "Pseudomembranas e edema mucoso na colite por Clostridioides",
-    "Pólipos adenomatosos",
-    "Metástases",
-    "Divertículos"
+    "Somem com o tratamento",
+    "Têm calcificação central",
+    "Têm densidade de gordura",
+    "Realçam como a aorta",
+    "Aparecem só no ceco"
    ],
    "correta": 0,
-   "explicacao": "Placas pseudomembranosas.",
+   "explicacao": "São **pseudomembranas** e mucosa **inchada**, que regridem com o tratamento. Pólipos não surgem em dias. Na TC, procurar também **ascite** e dilatação, que marcam gravidade.",
    "ref": "Gore & Levine — Outras colites",
    "img": {
     "src": "img/abd_colite_cdiff_pseudopolipos.jpg",
@@ -114,15 +121,16 @@
    }
   },
   {
-   "enunciado": "Placas amareladas confluentes sobre a mucosa colônica nesta peça (imagem) caracterizam:",
+   "enunciado": "Observe a peça. As placas amareladas se destacam ao toque. De que são formadas?",
    "opcoes": [
-    "Colite pseudomembranosa",
-    "Polipose adenomatosa familiar",
-    "Melanose colônica",
-    "Colite colágena"
+    "Fibrina, muco e neutrófilos",
+    "Lipídio em macrófagos",
+    "Pigmento de laxantes",
+    "Colágeno sob o epitélio",
+    "Células neoplásicas"
    ],
    "correta": 0,
-   "explicacao": "**Pseudomembranas**.",
+   "explicacao": "As **pseudomembranas** são exsudato que sai em **vulcão** das criptas. Laxantes com antraquinona dão **melanose**. **Colágeno** sob o epitélio define a colite **colágena**. Isquemia também pode formar pseudomembranas.",
    "ref": "Gore & Levine — Outras colites",
    "img": {
     "src": "img/abd_colite_pseudomembranas_macro.jpg",
@@ -133,27 +141,29 @@
    }
   },
   {
-   "enunciado": "O megacólon tóxico é definido por dilatação do cólon transverso acima de:",
+   "enunciado": "Paciente com colite por C. difficile, pressão de 85/50 mmHg e transverso de 7,5 cm. Como classificar e o que acionar?",
    "opcoes": [
-    "6 cm com toxicidade sistêmica",
-    "3 cm",
-    "9 cm sem sintomas",
-    "12 cm com obstrução mecânica"
+    "Fulminante; equipe cirúrgica",
+    "Leve; alta com antibiótico",
+    "Grave; colonoscopia diária",
+    "Leve; enema com bário",
+    "Recorrente; transplante de fezes"
    ],
    "correta": 0,
-   "explicacao": "> **6 cm** + toxicidade.",
+   "explicacao": "**Hipotensão**, íleo ou **megacólon** definem doença **fulminante**. Vancomicina oral em dose alta com **metronidazol** venoso e avaliação **cirúrgica** precoce. Lactato alto e disfunção de órgãos pioram o prognóstico.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "Radiografia de paciente com RCU grave, febre e taquicardia (imagem). Conduta contraindicada:",
+   "enunciado": "Observe a radiografia de paciente com retocolite, febre e taquicardia. Qual exame é útil e seguro nesse momento?",
    "opcoes": [
-    "Enema baritado ou colonoscopia",
-    "TC",
-    "Radiografia seriada",
-    "Avaliação cirúrgica"
+    "TC com contraste venoso",
+    "Enema baritado",
+    "Colonoscopia até o ceco",
+    "Trânsito com bário",
+    "Defecografia"
    ],
    "correta": 0,
-   "explicacao": "Risco de **perfuração** no megacólon tóxico.",
+   "explicacao": "A **TC** mostra perfuração contida, abscesso e **gás na parede** que a radiografia não vê. **Enema** e colonoscopia completa podem **perfurar**. Sigmoidoscopia curta, sem insuflar muito, pode ser usada para biópsia de **CMV**.",
    "ref": "Gore & Levine — Outras colites",
    "img": {
     "src": "img/abd_megacolon_toxico.jpg",
@@ -164,135 +174,146 @@
    }
   },
   {
-   "enunciado": "A causa clássica do megacólon tóxico é:",
+   "enunciado": "Radiografia: ceco de 11 cm e transverso de 8 cm em idoso após artroplastia, sem febre, sem diarreia e com parede fina. Por que não é megacólon tóxico?",
    "opcoes": [
-    "Retocolite ulcerativa",
-    "Diverticulose",
-    "Síndrome do intestino irritável",
-    "Colite microscópica"
+    "Não há colite nem toxicidade",
+    "O ceco está maior que o transverso",
+    "A dilatação deveria passar de 15 cm",
+    "O paciente é idoso",
+    "O megacólon tóxico só ocorre no reto"
    ],
    "correta": 0,
-   "explicacao": "RCU (também *C. difficile*).",
+   "explicacao": "O **megacólon tóxico** exige **inflamação** da parede e sinais sistêmicos; vem sobretudo de **retocolite** e **C. difficile**. Aqui é **pseudo-obstrução** aguda (**Ogilvie**): parede fina e pregas mantidas. A **neostigmina** é opção.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "Paciente com leucemia em quimioterapia, neutropênico, com dor em fossa ilíaca direita e espessamento parietal do ceco e íleo terminal. Diagnóstico:",
+   "enunciado": "Homem com leucemia, 200 neutrófilos, febre e dor na fossa ilíaca direita. TC: ceco com parede de 14 mm, íleo final espesso, apêndice normal. O tratamento inicial é:",
    "opcoes": [
-    "Enterocolite neutropênica (tiflite)",
-    "Colite isquêmica do sigmoide",
-    "Diverticulite do sigmoide",
-    "Colite actínica"
+    "Antibiótico e repouso intestinal",
+    "Apendicectomia de urgência",
+    "Colectomia direita imediata",
+    "Corticoide em dose alta",
+    "Drenagem percutânea do ceco"
    ],
    "correta": 0,
-   "explicacao": "**Tiflite**.",
+   "explicacao": "É a **enterocolite neutropênica** (tiflite). O **ceco** sofre mais por ser distensível e ter menos fluxo. Cirurgia só com **perfuração**, hemorragia ou piora. A recuperação dos **neutrófilos** define a evolução.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "Na tiflite, deve-se evitar:",
+   "enunciado": "Na suspeita de tiflite em criança com leucemia e 50 neutrófilos, a família teme radiação. Qual exame seguro permite medir a parede do ceco e seguir a evolução?",
    "opcoes": [
-    "Enema baritado e colonoscopia",
-    "TC com contraste",
-    "Ultrassonografia",
-    "Radiografia"
-   ],
-   "correta": 0,
-   "explicacao": "Risco de **perfuração**.",
-   "ref": "Gore & Levine — Outras colites"
-  },
-  {
-   "enunciado": "Pneumatose cecal em paciente com tiflite indica:",
-   "opcoes": [
-    "Necrose e risco de perfuração",
-    "Evolução favorável",
-    "Diagnóstico alternativo de apendicite",
-    "Achado irrelevante"
-   ],
-   "correta": 0,
-   "explicacao": "Pneumatose = necrose.",
-   "ref": "Gore & Levine — Outras colites"
-  },
-  {
-   "enunciado": "O ponto de Griffiths, área de divisor de águas, localiza-se na:",
-   "opcoes": [
-    "Flexura esplênica",
-    "Flexura hepática",
-    "Junção retossigmoide",
-    "Válvula ileocecal"
-   ],
-   "correta": 0,
-   "explicacao": "**Griffiths** = flexura esplênica (AMS/AMI).",
-   "ref": "Gore & Levine — Outras colites"
-  },
-  {
-   "enunciado": "O ponto de Sudeck localiza-se na:",
-   "opcoes": [
-    "Junção retossigmoide",
-    "Flexura esplênica",
-    "Ceco",
-    "Transverso proximal"
-   ],
-   "correta": 0,
-   "explicacao": "**Sudeck** = retossigmoide.",
-   "ref": "Gore & Levine — Outras colites"
-  },
-  {
-   "enunciado": "Na colite isquêmica, o reto costuma ser:",
-   "opcoes": [
-    "Poupado pelo duplo suprimento arterial",
-    "O segmento mais acometido",
-    "Sempre estenosado",
-    "Perfurado"
-   ],
-   "correta": 0,
-   "explicacao": "Duplo suprimento.",
-   "ref": "Gore & Levine — Outras colites"
-  },
-  {
-   "enunciado": "Colite isquêmica isolada do cólon direito deve motivar:",
-   "opcoes": [
-    "Angio-TC para doença oclusiva da AMS",
-    "Apenas observação",
+    "US à beira do leito",
     "Enema baritado",
-    "Biópsia percutânea"
+    "Colonoscopia",
+    "Clister com ar",
+    "Trânsito intestinal"
    ],
    "correta": 0,
-   "explicacao": "Pior prognóstico; pode ser oclusão da AMS (ACG 2015).",
+   "explicacao": "A **US** mede a parede sem radiação; espessura **> 10 mm** associa-se a maior mortalidade. **Enema** e colonoscopia podem **perfurar** e causar sepse. A **TC** fica para dúvida ou complicação.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "A colite isquêmica é mais frequentemente:",
+   "enunciado": "Tiflite em tratamento: a nova TC mostra gás na parede do ceco e bolhas fora da alça. Qual é o significado?",
    "opcoes": [
-    "Não oclusiva e transitória",
-    "Por embolia da AMI",
-    "Sempre gangrenosa",
-    "Pediátrica"
+    "Necrose com perfuração",
+    "Boa resposta ao tratamento",
+    "Fermentação normal",
+    "Efeito do contraste oral",
+    "Apendicite associada"
    ],
    "correta": 0,
-   "explicacao": "Baixo fluxo transitório.",
+   "explicacao": "A **pneumatose** indica dano grave da parede; **gás fora** da alça é **perfuração** e leva à cirurgia. A decisão considera plaquetas e neutrófilos baixos. Quimioterapia também causa pneumatose **benigna**, sem dor.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "Impressões digitais (thumbprinting) no cólon correspondem a:",
+   "enunciado": "Colite isquêmica na flexura esplênica após hipotensão. Que particularidade dos vasos explica essa preferência?",
    "opcoes": [
-    "Edema/hemorragia submucosa",
-    "Pólipos",
-    "Divertículos",
-    "Fezes"
+    "Encontro das mesentéricas",
+    "Falta de drenagem venosa",
+    "Irrigação só pelas ilíacas",
+    "Trajeto dentro do pâncreas",
+    "Compressão pelo baço"
    ],
    "correta": 0,
-   "explicacao": "Típico de isquemia.",
+   "explicacao": "No ponto de **Griffiths**, a artéria **marginal** é fina ou falta em parte das pessoas, na união dos territórios da mesentérica **superior** e **inferior**. É zona **limítrofe**, sensível ao **baixo fluxo**.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "Espessamento segmentar do cólon transverso em idoso com dor súbita e hematoquezia (imagem). Hipótese principal:",
+   "enunciado": "Após cirurgia de aneurisma da aorta com ligadura da mesentérica inferior, o paciente tem sangue nas fezes no 2º dia. Onde a isquemia é mais esperada?",
    "opcoes": [
-    "Colite isquêmica",
-    "Colite amebiana",
-    "Tuberculose",
-    "Colite actínica"
+    "Sigmoide",
+    "Ceco",
+    "Jejuno",
+    "Transverso proximal",
+    "Duodeno"
    ],
    "correta": 0,
-   "explicacao": "Isquemia segmentar.",
+   "explicacao": "A perda da **mesentérica inferior** atinge o cólon **esquerdo**, sobretudo o **sigmoide**, perto do ponto de **Sudeck**. **Sigmoidoscopia** precoce confirma. Isquemia transmural exige ressecção; o enxerto corre risco de infecção.",
+   "ref": "Gore & Levine — Outras colites"
+  },
+  {
+   "enunciado": "Idoso com sangue nas fezes: colite do descendente e do sigmoide. Qual achado no reto favorece isquemia e não retocolite?",
+   "opcoes": [
+    "Reto normal",
+    "Reto com úlceras contínuas",
+    "Reto com pseudopólipos",
+    "Reto encurtado com gordura ao redor",
+    "Reto com granularidade fina"
+   ],
+   "correta": 0,
+   "explicacao": "O reto recebe sangue da **retal superior** (mesentérica inferior) e das **médias** e inferiores (ilíacas internas). Por isso é **poupado** na isquemia. Na **retocolite** sem tratamento, está quase sempre doente.",
+   "ref": "Gore & Levine — Outras colites"
+  },
+  {
+   "enunciado": "TC de homem de 72 anos com dor e pouco sangramento: isquemia só do ceco e do ascendente. O que não pode faltar na avaliação?",
+   "opcoes": [
+    "Estudo da artéria mesentérica superior",
+    "Pesquisa de toxina bacteriana isolada",
+    "Enema com contraste",
+    "Medida da pressão portal",
+    "Biópsia do íleo"
+   ],
+   "correta": 0,
+   "explicacao": "A isquemia **isolada do cólon direito** tem **pior** prognóstico e pode ser o início de oclusão da **mesentérica superior**, com risco para o delgado. A diretriz **ACG 2015** recomenda estudo **vascular** nesse padrão.",
+   "ref": "Gore & Levine — Outras colites"
+  },
+  {
+   "enunciado": "Mulher de 70 anos com colite isquêmica leve do descendente, sem peritonite. A família pergunta se precisa de cateterismo. A melhor resposta é:",
+   "opcoes": [
+    "Não; a maioria regride sozinha",
+    "Sim; há sempre êmbolo a retirar",
+    "Sim; o stent evita recidiva",
+    "Não; a cirurgia é sempre melhor",
+    "Sim; antes de iniciar hidratação"
+   ],
+   "correta": 0,
+   "explicacao": "Ao contrário da isquemia **mesentérica** aguda, a do cólon costuma ser **não oclusiva** e transitória. Trata-se com **hidratação**, jejum e retirada de vasoconstritores. Pode deixar **estenose**, a rever por colonoscopia.",
+   "ref": "Gore & Levine — Outras colites"
+  },
+  {
+   "enunciado": "Radiografia de idosa com dor súbita: indentações arredondadas no transverso. Três dias depois, elas sumiram. O que esse comportamento indica?",
+   "opcoes": [
+    "Edema ou sangue que regrediu",
+    "Pólipos que caíram",
+    "Perfuração bloqueada",
+    "Tumor infiltrante",
+    "Divertículos ocluídos"
+   ],
+   "correta": 0,
+   "explicacao": "As **impressões digitais** por isquemia são **fugazes**: mudam em dias. As da **colite infecciosa** ou inflamatória duram mais, e as de **linfoma** ou metástase persistem. O comportamento no tempo ajuda no diagnóstico.",
+   "ref": "Gore & Levine — Outras colites"
+  },
+  {
+   "enunciado": "Observe a TC de idoso com dor súbita e sangue nas fezes. O laboratório mostra lactato normal e não há peritonite. O exame que confirma, com pouca insuflação, é:",
+   "opcoes": [
+    "Colonoscopia em até 48 horas",
+    "Enema com bário",
+    "Cintilografia com hemácias",
+    "Arteriografia da mesentérica inferior",
+    "PET-CT"
+   ],
+   "correta": 0,
+   "explicacao": "A **colonoscopia** precoce, com cuidado, mostra mucosa pálida, petéquias e transição **nítida**, e permite biópsia. **Peritonite**, gangrena ou perfuração a contraindicam e pedem **cirurgia**.",
    "ref": "Gore & Levine — Outras colites",
    "img": {
     "src": "img/abd_colite_isquemica.jpg",
@@ -303,207 +324,224 @@
    }
   },
   {
-   "enunciado": "Na colite isquêmica, sinal de infarto transmural:",
+   "enunciado": "Colite isquêmica na TC. Qual combinação muda o tratamento de clínico para cirúrgico?",
    "opcoes": [
-    "Pneumatose com gás portal e ausência de realce parietal",
-    "Sinal do alvo",
-    "Discreto líquido pericólico",
-    "Espessamento < 5 mm"
+    "Parede sem realce, com gás portal",
+    "Parede em alvo, com realce",
+    "Líquido em pequena quantidade",
+    "Parede de 9 mm no descendente",
+    "Gordura borrada ao redor"
    ],
    "correta": 0,
-   "explicacao": "Gangrena → cirurgia.",
+   "explicacao": "**Falta de realce**, pneumatose e **gás portal** apontam infarto **transmural**. **Alvo**, parede espessa e pouco líquido são comuns na forma **reversível**. A clínica (peritonite, acidose) decide junto.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "Válvula ileocecal espessada e aberta com íleo terminal estreito (sinal de Fleischner) sugere:",
+   "enunciado": "Imigrante com febre baixa e emagrecimento. Enema: válvula ileocecal larga e aberta, com íleo terminal estreito. O ceco está retraído. O que apoiaria tuberculose contra Crohn?",
    "opcoes": [
-    "Tuberculose intestinal",
-    "Amebíase",
-    "Colite pseudomembranosa",
-    "Colite actínica"
+    "Linfonodos com centro hipodenso",
+    "Fístula perianal",
+    "Lesões salteadas no jejuno",
+    "Úlceras aftosas",
+    "Proliferação da gordura mesentérica"
    ],
    "correta": 0,
-   "explicacao": "**Fleischner** na TB.",
+   "explicacao": "A **válvula** grossa com íleo estreito é o sinal de **Fleischner**. Na **tuberculose**, há úlceras **transversais**, ceco retraído, **linfonodos necróticos** e ascite. No **Crohn**, úlceras longitudinais, gordura fibrosa e doença perianal.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "Linfonodos mesentéricos com centro hipodenso e ceco cônico sugerem:",
+   "enunciado": "TC: ceco pequeno e puxado para cima, parede assimétrica e linfonodos de 2 cm com centro escuro. A radiografia de tórax é normal. Isso afasta tuberculose intestinal?",
    "opcoes": [
-    "Tuberculose",
-    "Doença de Crohn",
-    "Linfoma",
-    "Yersiniose"
+    "Não; o tórax é normal em boa parte",
+    "Sim; sempre há lesão pulmonar",
+    "Sim; linfonodo necrótico é linfoma",
+    "Não; mas o ceco nunca é acometido",
+    "Sim, se não houver ascite"
    ],
    "correta": 0,
-   "explicacao": "Necrose caseosa.",
+   "explicacao": "Mais da metade dos casos de **tuberculose** abdominal tem radiografia de tórax **normal**. A **necrose caseosa** explica o centro escuro. **Biópsia** com cultura e teste molecular confirma, antes de dar **imunossupressor**.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "Ceco cônico com íleo terminal POUPADO sugere:",
+   "enunciado": "Homem com disenteria e abscesso hepático único. O ceco está cônico e o íleo terminal é normal. Qual é o agente?",
    "opcoes": [
-    "Amebíase",
-    "Tuberculose",
-    "Crohn",
-    "Yersiniose"
+    "Entamoeba histolytica",
+    "Mycobacterium tuberculosis",
+    "Yersinia enterocolitica",
+    "Schistosoma mansoni",
+    "Clostridioides difficile"
    ],
    "correta": 0,
-   "explicacao": "Amebíase poupa o íleo.",
+   "explicacao": "A **amebíase** atinge o **ceco** e poupa o **íleo**, ao contrário da **tuberculose** e do Crohn. O parasita chega ao fígado pela **porta**, com abscesso em geral no lobo **direito**. A **sorologia** é útil.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "Massa inflamatória colônica que simula carcinoma, na amebíase, denomina-se:",
+   "enunciado": "Colonoscopia de homem com diarreia crônica: massa no ceco que parece câncer. A biópsia mostra necrose e trofozoítos. A conduta é:",
    "opcoes": [
-    "Ameboma",
-    "Tuberculoma",
-    "Granuloma piogênico",
-    "Pseudomixoma"
-   ],
-   "correta": 0,
-   "explicacao": "**Ameboma**.",
-   "ref": "Gore & Levine — Outras colites"
-  },
-  {
-   "enunciado": "Ileíte terminal com linfonodos mesentéricos simulando apendicite é típica de:",
-   "opcoes": [
-    "Yersinia",
-    "Shigella",
-    "C. difficile",
-    "Esquistossomose"
-   ],
-   "correta": 0,
-   "explicacao": "*Yersinia*.",
-   "ref": "Gore & Levine — Outras colites"
-  },
-  {
-   "enunciado": "Colite com espessamento muito acentuado do cólon direito/transverso e risco de síndrome hemolítico-urêmica:",
-   "opcoes": [
-    "E. coli O157:H7",
-    "Campylobacter",
-    "Amebíase",
-    "Herpes"
-   ],
-   "correta": 0,
-   "explicacao": "**Êntero-hemorrágica**.",
-   "ref": "Gore & Levine — Outras colites"
-  },
-  {
-   "enunciado": "Colite com úlceras profundas no ceco/cólon direito em paciente com aids e CD4 muito baixo:",
-   "opcoes": [
-    "Citomegalovírus",
-    "Shigella",
-    "Colite colágena",
-    "Colite de desvio"
-   ],
-   "correta": 0,
-   "explicacao": "**CMV**.",
-   "ref": "Gore & Levine — Outras colites"
-  },
-  {
-   "enunciado": "Proctite isolada em paciente com prática sexual anal receptiva sugere:",
-   "opcoes": [
-    "Proctite sexualmente transmissível (gonorreia, clamídia, herpes)",
-    "Colite isquêmica",
-    "Tiflite",
-    "Colite por AINE"
-   ],
-   "correta": 0,
-   "explicacao": "Reto isolado.",
-   "ref": "Gore & Levine — Outras colites"
-  },
-  {
-   "enunciado": "Alargamento do espaço pré-sacral e estenose retal longa e lisa após radioterapia pélvica sugerem:",
-   "opcoes": [
-    "Proctite actínica crônica",
-    "Colite pseudomembranosa",
-    "Tiflite",
-    "Amebíase"
-   ],
-   "correta": 0,
-   "explicacao": "Endarterite obliterante.",
-   "ref": "Gore & Levine — Outras colites"
-  },
-  {
-   "enunciado": "A chave para colite actínica na imagem é:",
-   "opcoes": [
-    "Acometimento limitado ao campo de radiação",
-    "Pancolite",
-    "Poupança do reto",
-    "Ceco cônico"
-   ],
-   "correta": 0,
-   "explicacao": "Limites do campo.",
-   "ref": "Gore & Levine — Outras colites"
-  },
-  {
-   "enunciado": "Estenoses em diafragma (membranas circunferenciais finas) no cólon associam-se a:",
-   "opcoes": [
-    "AINEs",
-    "Inibidores de checkpoint",
-    "Antibióticos",
+    "Tratar com metronidazol e reavaliar",
+    "Colectomia direita imediata",
+    "Quimioterapia",
+    "Corticoide",
     "Radioterapia"
    ],
    "correta": 0,
-   "explicacao": "**AINEs**.",
+   "explicacao": "O **ameboma** é tecido de granulação que imita **carcinoma**. Regride com **antiparasitário**. Em região endêmica, pensar nele quando a biópsia **não mostra câncer**. **Corticoide** pode levar a perfuração.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "Pancolite com ingurgitamento dos vasos retos em paciente oncológico em anti-PD-1 sugere:",
+   "enunciado": "Jovem com dor na fossa ilíaca direita e febre. TC: íleo terminal espesso, linfonodos aumentados e apêndice de 5 mm com gás. A conduta é:",
    "opcoes": [
-    "Colite por inibidor de checkpoint imunológico",
-    "Colite actínica",
-    "Colite de desvio",
-    "Colite microscópica"
+    "Não operar; provável infecção",
+    "Apendicectomia de urgência",
+    "Colectomia direita",
+    "Iniciar biológico para Crohn",
+    "Drenagem percutânea"
    ],
    "correta": 0,
-   "explicacao": "Contexto imunoterapia.",
+   "explicacao": "A **ileíte infecciosa** (Yersinia, Campylobacter, Salmonella) imita apendicite. O **apêndice normal** é a chave. Costuma durar poucas semanas; se persistir, investigar **Crohn** com calprotectina e colonoscopia.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "Diarreia aquosa crônica com TC e colonoscopia normais sugere:",
+   "enunciado": "Criança com diarreia com sangue, sem febre, após comer hambúrguer. TC: ascendente com parede muito espessa. Que medida deve ser evitada pelo risco de complicação renal?",
    "opcoes": [
-    "Colite microscópica",
-    "Colite pseudomembranosa",
+    "Antibiótico e antidiarreico",
+    "Hidratação venosa",
+    "Controle da creatinina",
+    "Cultura de fezes",
+    "Contagem de plaquetas"
+   ],
+   "correta": 0,
+   "explicacao": "A **E. coli O157:H7** produz toxina **Shiga**. **Antibiótico** e antidiarreico podem elevar o risco de **síndrome hemolítico-urêmica**. Vigiar **plaquetas**, hemoglobina e creatinina. O espessamento predomina no cólon **direito**.",
+   "ref": "Gore & Levine — Outras colites"
+  },
+  {
+   "enunciado": "Homem com HIV, CD4 de 20 e sangue nas fezes. TC: parede do ceco de 18 mm, em alvo, com úlceras profundas. A biópsia mostra inclusões em olho de coruja. O principal risco é:",
+   "opcoes": [
+    "Perfuração e hemorragia",
+    "Transformação em linfoma",
+    "Estenose do esôfago",
+    "Colangiocarcinoma",
+    "Volvo do sigmoide"
+   ],
+   "correta": 0,
+   "explicacao": "O **citomegalovírus** infecta o **endotélio** e causa isquemia, com úlceras **profundas**. Ocorre com CD4 **< 50** e em transplantados. Trata-se com **ganciclovir**. Também complica **retocolite** refratária.",
+   "ref": "Gore & Levine — Outras colites"
+  },
+  {
+   "enunciado": "Homem de 29 anos com dor anal, secreção e tenesmo. RM: parede do reto espessa e linfonodos inguinais e do mesorreto. Cólon normal. Que diagnóstico evita erro com câncer de reto?",
+   "opcoes": [
+    "Proctite por infecção sexual",
+    "Colite isquêmica",
+    "Retite actínica",
+    "Endometriose retal",
+    "Colite por antibiótico"
+   ],
+   "correta": 0,
+   "explicacao": "**Linfogranuloma venéreo** (clamídia L1 a L3), gonorreia, **sífilis** e herpes causam proctite que imita **câncer** ou Crohn. Fazer teste **molecular** no reto antes de planejar cirurgia.",
+   "ref": "Gore & Levine — Outras colites"
+  },
+  {
+   "enunciado": "Mulher tratada de câncer do colo do útero há 5 anos tem sangue nas fezes. RM: reto com parede espessa, luz estreita e lisa, e gordura pré-sacral aumentada. Sem massa. A causa é:",
+   "opcoes": [
+    "Endarterite pela radioterapia",
+    "Recidiva do tumor",
+    "Colite por C. difficile",
+    "Retocolite ulcerativa",
+    "Proctite gonocócica"
+   ],
+   "correta": 0,
+   "explicacao": "A forma **crônica** surge meses a anos depois, por **endarterite obliterante** e fibrose. A **recidiva** forma **nódulo**, com sinal intermediário em T2 e restrição à difusão. Biópsia da parede **anterior** pode causar fístula.",
+   "ref": "Gore & Levine — Outras colites"
+  },
+  {
+   "enunciado": "Homem com colite no reto e no sigmoide após radioterapia de próstata. Que padrão na TC mais apoia a causa actínica?",
+   "opcoes": [
+    "Limite nítido no campo tratado",
+    "Pancolite contínua",
+    "Lesões salteadas no íleo",
+    "Doença só no ceco",
+    "Espessamento só na flexura esplênica"
+   ],
+   "correta": 0,
+   "explicacao": "A lesão termina onde o **campo** termina, cruzando órgãos: **reto**, sigmoide, **bexiga** e alças pélvicas do íleo. Também procurar **medula óssea** com gordura e fratura de **sacro** por insuficiência.",
+   "ref": "Gore & Levine — Outras colites"
+  },
+  {
+   "enunciado": "Mulher com artrose há 15 anos usa diclofenaco. Tem anemia e obstrução parcial. Enterografia: várias estenoses finas, de 2 a 3 mm, como anéis. Qual é o tratamento mais importante?",
+   "opcoes": [
+    "Suspender o anti-inflamatório",
+    "Iniciar biológico",
+    "Ressecar todo o delgado",
+    "Esquema para tuberculose",
+    "Dieta sem glúten"
+   ],
+   "correta": 0,
+   "explicacao": "Os **diafragmas** são quase exclusivos do uso crônico de **anti-inflamatório**. São finos, concêntricos e fáceis de **perder** na TC. A **cápsula** pode ficar presa. No **Crohn**, a estenose é longa e irregular.",
+   "ref": "Gore & Levine — Outras colites"
+  },
+  {
+   "enunciado": "Homem com melanoma em uso de ipilimumabe e nivolumabe tem 8 evacuações por dia. TC: parede do cólon espessa, vasos retos cheios, mucosa que realça. Testes de infecção negativos. A conduta é:",
+   "opcoes": [
+    "Suspender a droga e dar corticoide",
+    "Aumentar a dose da imunoterapia",
+    "Dar vancomicina oral por 30 dias",
+    "Colectomia total",
+    "Observar por 1 mês"
+   ],
+   "correta": 0,
+   "explicacao": "A colite por **inibidor de checkpoint** é mais comum com **anti-CTLA-4**. A TC mostra **pancolite** ou forma segmentar. Sem resposta ao **corticoide**, usa-se infliximabe ou **vedolizumabe**. Afastar infecção antes.",
+   "ref": "Gore & Levine — Outras colites"
+  },
+  {
+   "enunciado": "Mulher de 66 anos com diarreia aquosa há 6 meses. TC e colonoscopia normais. Usa sertralina e omeprazol. Como chegar ao diagnóstico?",
+   "opcoes": [
+    "Biópsias da mucosa normal do cólon",
+    "Repetir a TC com contraste oral",
+    "Arteriografia mesentérica",
+    "PET-CT",
+    "Cápsula do esôfago"
+   ],
+   "correta": 0,
+   "explicacao": "A colite **microscópica** (linfocítica ou **colágena**) só aparece na **histologia**. Associa-se a mulher **idosa**, inibidor de bomba e de serotonina e **anti-inflamatório**. Trata-se com **budesonida** e revisão dos remédios.",
+   "ref": "Gore & Levine — Outras colites"
+  },
+  {
+   "enunciado": "Homem com colostomia há 1 ano elimina muco com sangue pelo ânus. O reto fora do trânsito está inflamado; o cólon em uso é normal. O que cura o quadro?",
+   "opcoes": [
+    "Refazer o trânsito intestinal",
+    "Antibiótico por 30 dias",
+    "Radioterapia do reto",
+    "Biológico contínuo",
+    "Dilatação da colostomia"
+   ],
+   "correta": 0,
+   "explicacao": "A colite de **desvio** ocorre por falta de **ácidos graxos de cadeia curta**, combustível do epitélio, no segmento **excluso**. A **reconstrução** resolve. Enemas com ácidos graxos podem ajudar. Afastar doença inflamatória prévia.",
+   "ref": "Gore & Levine — Outras colites"
+  },
+  {
+   "enunciado": "Trinta dias após transplante de medula de doador: exantema, bilirrubina alta e diarreia volumosa. TC: mucosa brilhante do duodeno ao reto, alças cheias de líquido. O diagnóstico é:",
+   "opcoes": [
+    "Doença do enxerto",
+    "Colite por C. difficile",
     "Tiflite",
-    "Colite isquêmica"
+    "Isquemia mesentérica",
+    "Enterite actínica"
    ],
    "correta": 0,
-   "explicacao": "Diagnóstico **histológico**.",
+   "explicacao": "O acometimento **difuso** de delgado e cólon, com pele e **fígado**, é típico. A mucosa vira tecido de **granulação** e realça. A **tiflite** fica no ceco e ocorre na **neutropenia**. **CMV** pode coexistir: biopsiar.",
    "ref": "Gore & Levine — Outras colites"
   },
   {
-   "enunciado": "Inflamação do segmento colorretal excluso após ostomia denomina-se:",
+   "enunciado": "Observe a US de paciente grave na UTI, com diarreia após antibiótico. Que vantagem prática a US tem nesse caso?",
    "opcoes": [
-    "Colite de desvio",
-    "Colite actínica",
-    "Pouchite",
-    "Colite cística profunda"
+    "Ver o cólon à beira do leito",
+    "Mostrar a toxina bacteriana",
+    "Substituir o teste de fezes",
+    "Detectar todo pneumoperitônio",
+    "Medir a pressão portal"
    ],
    "correta": 0,
-   "explicacao": "Falta de ácidos graxos de cadeia curta.",
-   "ref": "Gore & Levine — Outras colites"
-  },
-  {
-   "enunciado": "Realce mucoso intenso de delgado e cólon, alças cheias de líquido e aspecto em fita após transplante de medula sugerem:",
-   "opcoes": [
-    "Doença do enxerto contra o hospedeiro",
-    "Colite actínica",
-    "Tuberculose",
-    "Amebíase"
-   ],
-   "correta": 0,
-   "explicacao": "**DECH**.",
-   "ref": "Gore & Levine — Outras colites"
-  },
-  {
-   "enunciado": "Na colite por C. difficile, a ultrassonografia (imagem) tipicamente mostra:",
-   "opcoes": [
-    "Parede colônica espessada e hipoecoica",
-    "Parede normal",
-    "Massa calcificada",
-    "Gás portal sempre"
-   ],
-   "correta": 0,
-   "explicacao": "Espessamento hipoecoico.",
+   "explicacao": "A US mostra parede **espessa**, submucosa **hipoecoica** ou ecogênica, luz fechada e **ascite**, sem transporte. Não define o **agente**. **Gás** limita o exame; na suspeita de perfuração, usar **TC**.",
    "ref": "Gore & Levine — Outras colites",
    "img": {
     "src": "img/abd_colite_pseudomembranosa_us.jpg",
