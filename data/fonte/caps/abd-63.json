@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Cólon pós-operatório.\n- Chierici A, Granieri S, Frontali A. Diagnostic accuracy of water-soluble contrast enema, contrast-enema computed tomography and endoscopy in detecting anastomotic leakage after (colo)proctectomy: a meta-analysis. Colorectal Dis. 2023;25(7):1371-1380. doi:10.1111/codi.16591\n- Śmietański M, Szczepkowski M, Alexandre JA, et al. European Hernia Society classification of parastomal hernias. Hernia. 2014;18(1):1-6. doi:10.1007/s10029-013-1162-z\n- Antoniou SA, Agresta F, Garcia Alamino JM, et al. European Hernia Society guidelines on prevention and treatment of parastomal hernias. Hernia. 2018;22(1):183-198. doi:10.1007/s10029-017-1697-5\n",
  "questoes": [
   {
-   "enunciado": "Esquema (imagem): hemicolectomia direita. A anastomose resultante é:",
+   "enunciado": "Observe o esquema da hemicolectomia direita. Em TC de controle, onde procurar a linha de grampos da anastomose?",
    "opcoes": [
-    "Ileocólica (íleo-transverso)",
-    "Colorretal",
-    "Coloanal",
-    "Ileoanal"
+    "Entre íleo e transverso",
+    "Entre íleo e reto",
+    "Entre íleo e sigmoide",
+    "Entre jejuno e ascendente",
+    "Entre transverso e reto"
    ],
    "correta": 0,
-   "explicacao": "Hemicolectomia direita.",
+   "explicacao": "A anastomose é **ileocólica**, entre íleo e **transverso**, no abdome direito ou central. A ausência de ceco e válvula é esperada. Ali também surge a recidiva da doença de Crohn.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/dg_hemicolectomia_direita.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Hemicolectomia direita retira também:",
+   "enunciado": "Observe o esquema da hemicolectomia direita. Paciente tem diarreia crônica após a cirurgia. Que parte ressecada ajuda a explicar?",
    "opcoes": [
-    "O íleo terminal",
-    "O reto",
-    "O estômago",
-    "O sigmoide"
+    "Íleo terminal e válvula ileocecal",
+    "Jejuno proximal e ângulo de Treitz",
+    "Sigmoide e reto superior",
+    "Duodeno distal e papila",
+    "Transverso e flexura esplênica"
    ],
    "correta": 0,
-   "explicacao": "Inclui íleo terminal.",
+   "explicacao": "A cirurgia retira **íleo terminal e válvula**: perde-se absorção de **sais biliares** e a barreira ao refluxo, com diarreia e supercrescimento bacteriano. A colelitíase também é mais comum.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/dg_hemicolectomia_direita.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Esquema (imagem): sigmoidectomia. Indicação benigna frequente:",
+   "enunciado": "Observe o esquema da sigmoidectomia. Na indicação por doença diverticular, até onde a ressecção distal deve ir para reduzir recidiva?",
    "opcoes": [
-    "Doença diverticular",
-    "Retocolite",
-    "Hirschsprung",
-    "Apendicite"
+    "Até o reto superior",
+    "Até o fim dos divertículos visíveis",
+    "Até o canal anal",
+    "Até a flexura esplênica",
+    "Até o reto distal"
    ],
    "correta": 0,
-   "explicacao": "Diverticulite.",
+   "explicacao": "A anastomose deve ser no **reto superior**, onde as tênias se unem; deixar **sigmoide distal** aumenta a **recidiva da diverticulite**. Não é necessário retirar todos os divertículos proximais.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/dg_sigmoidectomia.jpg",
@@ -61,15 +64,16 @@
    }
   },
   {
-   "enunciado": "Operação de Hartmann:",
+   "enunciado": "Observe o esquema da sigmoidectomia. Em peritonite fecal com choque, o cirurgião evita a anastomose. O que a TC posterior mostrará?",
    "opcoes": [
-    "Ressecção do sigmoide com colostomia terminal e coto retal fechado",
-    "Anastomose ileoanal",
-    "Amputação do reto e ânus",
-    "Hemicolectomia direita"
+    "Colostomia terminal e coto retal fechado",
+    "Ileostomia em alça e anastomose pélvica",
+    "Colostomia definitiva sem reto",
+    "Bolsa ileal unida ao canal anal",
+    "Íleo unido ao transverso"
    ],
    "correta": 0,
-   "explicacao": "Hartmann.",
+   "explicacao": "Na **operação de Hartmann**, retira-se o sigmoide, com **colostomia terminal** e **coto retal fechado**. O trânsito pode ser refeito meses depois. Na amputação abdominoperineal, não há reto.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/dg_sigmoidectomia.jpg",
@@ -80,15 +84,16 @@
    }
   },
   {
-   "enunciado": "Coto retal em fundo cego na pelve com colostomia terminal sugere:",
+   "enunciado": "Observe o esquema da sigmoidectomia. Dez dias após um Hartmann, há coleção com gás junto à ponta do reto. O que considerar?",
    "opcoes": [
-    "Hartmann",
-    "Amputação abdominoperineal",
-    "IPAA",
-    "Hemicolectomia"
+    "Deiscência do coto retal",
+    "Pouchite aguda da bolsa ileal",
+    "Vazamento da anastomose colorretal",
+    "Fístula da ponta do J",
+    "Hérnia paraestomal estrangulada"
    ],
    "correta": 0,
-   "explicacao": "Coto.",
+   "explicacao": "O **coto em fundo cego** pode abrir na linha de grampos, com **abscesso pélvico**. Não existe **anastomose** colorretal no Hartmann. Estudo pelo reto com contraste hidrossolúvel, em baixa pressão, confirma.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/dg_sigmoidectomia.jpg",
@@ -99,15 +104,16 @@
    }
   },
   {
-   "enunciado": "Esquema (imagem): proctocolectomia total. Reconstrução para preservar a continência:",
+   "enunciado": "Observe o esquema da proctocolectomia total. Como o paciente pode evacuar pelo ânus depois dessa cirurgia?",
    "opcoes": [
-    "Bolsa ileal com anastomose ileoanal (J)",
-    "Ileorretoanastomose",
-    "Colostomia",
-    "Hartmann"
+    "Com bolsa de íleo unida ao canal anal",
+    "Com o ceco unido ao reto superior",
+    "Com jejuno unido ao sigmoide",
+    "Com ileostomia terminal definitiva",
+    "Com transverso unido ao canal anal"
    ],
    "correta": 0,
-   "explicacao": "IPAA.",
+   "explicacao": "A **bolsa ileal em J** com **anastomose ileoanal** serve de reservatório e preserva a **continência**. Uma ileostomia em alça protege a anastomose nas primeiras semanas.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/dg_proctocolectomia_total.jpg",
@@ -118,15 +124,16 @@
    }
   },
   {
-   "enunciado": "Indicações de proctocolectomia com bolsa ileal:",
+   "enunciado": "Observe o esquema da proctocolectomia total. Por que a bolsa ileal é usada na retocolite e na polipose familiar, mas evitada no Crohn?",
    "opcoes": [
-    "Retocolite ulcerativa e polipose adenomatosa familiar",
-    "Diverticulite",
-    "Apendicite",
-    "Volvo"
+    "O Crohn pode acometer a bolsa e fistulizar",
+    "O Crohn cura-se com colectomia parcial",
+    "O Crohn não acomete cólon nem reto",
+    "O Crohn impede qualquer anastomose",
+    "O Crohn exige retirar todo o íleo"
    ],
    "correta": 0,
-   "explicacao": "Indicações.",
+   "explicacao": "**Retocolite e PAF** ficam restritas ao **cólon e reto**. O **Crohn** pode atingir a bolsa, com **fístula, estenose e perda do reservatório**.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/dg_proctocolectomia_total.jpg",
@@ -137,15 +144,16 @@
    }
   },
   {
-   "enunciado": "Inflamação da bolsa ileal:",
+   "enunciado": "Observe o esquema da proctocolectomia. Paciente com bolsa ileal tem urgência e febre baixa; a TC mostra bolsa de parede espessa, sem coleção. Qual a hipótese?",
    "opcoes": [
     "Pouchite",
-    "Cuffite",
-    "Tiflite",
-    "Proctite actínica"
+    "Deiscência da ponta do J",
+    "Cuffite isolada",
+    "Torção da bolsa",
+    "Desmoide pélvico"
    ],
    "correta": 0,
-   "explicacao": "Pouchite.",
+   "explicacao": "A **pouchite** é a complicação tardia **mais comum** da bolsa, com melhora com antibiótico. **Coleção** sugere vazamento ou Crohn. Na **cuffite**, a inflamação fica no manguito retal.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/dg_proctocolectomia_total.jpg",
@@ -156,15 +164,16 @@
    }
   },
   {
-   "enunciado": "Local típico de vazamento na bolsa em J além da anastomose ileoanal:",
+   "enunciado": "Observe o esquema da proctocolectomia. TC de paciente com bolsa em J mostra coleção na pelve alta, longe do ânus. De onde vem o vazamento?",
    "opcoes": [
-    "Ponta do J (extremidade cega)",
-    "Íleo proximal",
-    "Estoma",
-    "Cólon"
+    "Da extremidade cega do J",
+    "Da anastomose ileoanal",
+    "Do coto do apêndice",
+    "Do reto superior",
+    "Da ileocólica"
    ],
    "correta": 0,
-   "explicacao": "Ponta do J.",
+   "explicacao": "Os sítios típicos são a **anastomose ileoanal** (pelve baixa, pré-sacral) e a **ponta do J**, cega e mais **alta**. A ponta do J pode não ser vista no estudo pelo ânus.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/dg_proctocolectomia_total.jpg",
@@ -175,15 +184,16 @@
    }
   },
   {
-   "enunciado": "Enema (imagem): contraste saindo do lúmen na anastomose após sigmoidectomia. Diagnóstico:",
+   "enunciado": "Observe o enema com contraste fora do lúmen após ressecção do sigmoide. Por que se usou contraste hidrossolúvel e não bário?",
    "opcoes": [
-    "Deiscência de anastomose",
-    "Estenose",
-    "Recidiva",
-    "Normal"
+    "O bário causa peritonite se vazar",
+    "O bário não aparece na radiografia",
+    "O bário dissolve os grampos",
+    "O bário é absorvido pelo peritônio",
+    "O bário impede a colonoscopia por anos"
    ],
    "correta": 0,
-   "explicacao": "Vazamento.",
+   "explicacao": "O **bário no peritônio** causa **peritonite grave e granulomas**. Na suspeita de **deiscência**, usa-se sempre contraste **hidrossolúvel**, também na TC com contraste retal.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/rf_deiscencia_sigmoidectomia.jpg",
@@ -194,15 +204,16 @@
    }
   },
   {
-   "enunciado": "Intervalo típico de surgimento da deiscência:",
+   "enunciado": "Observe o enema com deiscência. Em paciente com febre e taquicardia, em qual dia após a cirurgia esse diagnóstico é mais provável?",
    "opcoes": [
-    "5º ao 10º dia",
-    "Primeiras 6 horas",
-    "Após 1 ano",
-    "Nunca"
+    "7º dia",
+    "1º dia",
+    "30º dia",
+    "60º dia",
+    "90º dia"
    ],
    "correta": 0,
-   "explicacao": "Precoce.",
+   "explicacao": "A **deiscência** surge em geral entre o **5º e o 10º dia**. No primeiro dia, a febre costuma ser reação inflamatória ou atelectasia. Há formas **tardias**, após um mês, sobretudo em anastomose baixa.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/rf_deiscencia_sigmoidectomia.jpg",
@@ -213,15 +224,16 @@
    }
   },
   {
-   "enunciado": "Fator que aumenta o risco de deiscência:",
+   "enunciado": "Observe o enema com vazamento da anastomose. Entre estes pacientes, qual tem o maior risco dessa complicação?",
    "opcoes": [
-    "Anastomose baixa e radioterapia neoadjuvante",
-    "Anastomose alta",
-    "Idade jovem",
-    "Uso de antibiótico"
+    "Anastomose a 4 cm do ânus, com radioterapia",
+    "Anastomose ileocólica, sem radioterapia",
+    "Colectomia esquerda, com anastomose alta",
+    "Sigmoidectomia eletiva, sem comorbidade",
+    "Hemicolectomia direita por pólipo"
    ],
    "correta": 0,
-   "explicacao": "Risco.",
+   "explicacao": "**Anastomose baixa e radioterapia neoadjuvante** são os principais fatores, ao lado de sexo masculino, tabagismo e desnutrição. Por isso se faz a **ileostomia de proteção**.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/rf_deiscencia_sigmoidectomia.jpg",
@@ -232,15 +244,16 @@
    }
   },
   {
-   "enunciado": "Pela metanálise de Chierici, exame mais sensível para deiscência após proctectomia:",
+   "enunciado": "Observe o enema com deiscência. Em paciente com suspeita clínica após proctectomia, qual exame tem maior sensibilidade, pela metanálise de Chierici et al. (2023)?",
    "opcoes": [
     "TC com contraste retal",
     "Enema hidrossolúvel",
+    "Endoscopia flexível",
     "Radiografia simples",
-    "US"
+    "TC sem contraste"
    ],
    "correta": 0,
-   "explicacao": "89% × 50%.",
+   "explicacao": "A **TC com contraste retal** teve **89%**, a endoscopia **69%** e o enema **50%**. A especificidade foi de 99 a 100% em todos. A TC ainda mostra coleção e permite planejar a drenagem.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/rf_deiscencia_sigmoidectomia.jpg",
@@ -251,15 +264,16 @@
    }
   },
   {
-   "enunciado": "Sensibilidade aproximada do enema hidrossolúvel para deiscência (Chierici):",
+   "enunciado": "Observe o enema. Se o exame fosse normal em paciente com forte suspeita de deiscência, qual leitura cabe, com sensibilidade de 50% e especificidade de cerca de 99%?",
    "opcoes": [
-    "50%",
-    "95%",
-    "10%",
-    "100%"
+    "Normal não exclui; positivo confirma",
+    "Normal exclui; positivo não confirma",
+    "Normal exclui; positivo confirma",
+    "Normal e positivo têm o mesmo peso",
+    "Normal sugere isquemia do cólon"
    ],
    "correta": 0,
-   "explicacao": "Limitada.",
+   "explicacao": "Com **sensibilidade de 50%**, o enema perde metade dos vazamentos (Chierici, 2023), e a TC com contraste retal deve seguir. A **especificidade alta** torna o resultado positivo confiável.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/rf_deiscencia_sigmoidectomia.jpg",
@@ -290,15 +304,16 @@
    }
   },
   {
-   "enunciado": "Achado na TC que sugere deiscência após os primeiros dias:",
+   "enunciado": "Observe a TC com clipe endoscópico em deiscência. No 8º dia, que evolução indica novo vazamento, e não gás residual da cirurgia?",
    "opcoes": [
-    "Gás extraluminal crescente e coleção junto à anastomose",
-    "Gás livre diminuindo",
-    "Clipes",
-    "Grampos"
+    "Gás e coleção que aumentam junto à linha",
+    "Gás sob o diafragma que diminui",
+    "Líquido livre fino que diminui",
+    "Gordura mesentérica discretamente densa",
+    "Gás no subcutâneo das incisões"
    ],
    "correta": 0,
-   "explicacao": "Crescente.",
+   "explicacao": "**Gás que cresce ou persiste junto à anastomose, com coleção**, sugere **deiscência**. O pneumoperitônio cirúrgico **diminui** a cada dia e é raro após uma semana na laparoscopia.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/tc_otsc_deiscencia_pelve.jpg",
@@ -309,15 +324,16 @@
    }
   },
   {
-   "enunciado": "Cavidade persistente atrás de anastomose colorretal baixa:",
+   "enunciado": "Observe a TC com clipe em deiscência. Meses depois de um vazamento colorretal baixo, há cavidade com gás diante do sacro ligada ao reto. O que é?",
    "opcoes": [
     "Seio pré-sacral crônico",
-    "Bolsa em J",
-    "Hartmann",
-    "Pouchite"
+    "Cisto de duplicação retal",
+    "Meningocele sacral anterior",
+    "Pneumatose do reto",
+    "Recidiva com necrose central"
    ],
    "correta": 0,
-   "explicacao": "Seio.",
+   "explicacao": "O **seio pré-sacral crônico** é cavidade **persistente** atrás da anastomose. Atrasa o fechamento da ileostomia. **Realce nodular e crescimento** obrigam a afastar **recidiva**.",
    "ref": "Gore & Levine — Cólon pós-operatório",
    "img": {
     "src": "img/tc_otsc_deiscencia_pelve.jpg",
@@ -368,255 +384,276 @@
    }
   },
   {
-   "enunciado": "Amputação abdominoperineal deixa:",
+   "enunciado": "TC mostra colostomia esquerda, ausência de reto e ânus e útero caído sobre o sacro. Qual cirurgia foi feita?",
    "opcoes": [
-    "Colostomia definitiva e leito pré-sacral sem reto",
-    "Ileostomia em alça temporária",
-    "Coto retal",
-    "Bolsa ileal"
+    "Amputação abdominoperineal",
+    "Operação de Hartmann",
+    "Ressecção anterior baixa",
+    "Proctocolectomia com bolsa ileal",
+    "Hemicolectomia esquerda"
    ],
    "correta": 0,
-   "explicacao": "Sem reto e ânus.",
+   "explicacao": "Na **amputação abdominoperineal**, retiram-se **reto e ânus**; bexiga, útero ou alças ocupam o **leito pré-sacral** e podem simular massa. No **Hartmann**, o coto retal permanece.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Ileostomia de proteção em alça é feita para:",
+   "enunciado": "Após ressecção anterior baixa, o paciente recebe ileostomia em alça. O que ela reduz de fato?",
    "opcoes": [
-    "Proteger anastomose colorretal baixa",
-    "Tratar volvo",
-    "Drenar abscesso hepático",
-    "Pouchite"
+    "A gravidade clínica do vazamento",
+    "A chance de recidiva do tumor",
+    "A incidência de hérnia na linha média",
+    "A necessidade de quimioterapia",
+    "A formação de aderências"
    ],
    "correta": 0,
-   "explicacao": "Desvio temporário.",
+   "explicacao": "O **desvio** reduz a **consequência** da deiscência (sepse e reoperação) em anastomose **baixa**. É temporária e fechada após confirmar a integridade. Traz risco de desidratação.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Antes do fechamento da ileostomia de proteção, avalia-se:",
+   "enunciado": "Paciente com ileostomia de proteção vai fechá-la. Que estudo contrastado se faz e o que se procura?",
    "opcoes": [
-    "Integridade da anastomose baixa (estudo pela alça distal ou enema)",
-    "Vesícula",
-    "Estômago",
-    "Esôfago"
+    "Enema hidrossolúvel; vazamento ou estenose",
+    "Trânsito com bário; ponto de transição",
+    "Fistulografia da pele; trajeto oculto",
+    "Defecografia; prolapso retal",
+    "Colangiografia; fístula biliar"
    ],
    "correta": 0,
-   "explicacao": "Controle.",
+   "explicacao": "O contraste pelo **reto ou pela alça distal** verifica a **anastomose**: **vazamento, seio e estenose**. Fechar com vazamento presente leva à sepse pélvica.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Complicação mais comum do estoma:",
+   "enunciado": "Paciente com colostomia há três anos tem abaulamento ao lado do estoma, que aumenta ao tossir. O que a TC deve informar?",
    "opcoes": [
-    "Hérnia paraestomal",
-    "Varizes",
-    "Câncer",
-    "Volvo"
+    "Defeito, conteúdo e hérnia incisional",
+    "Grau histológico e margem do tumor",
+    "Pressão no estoma e motilidade",
+    "Tipo de tela e ano de colocação",
+    "Volume de fezes e trânsito colônico"
    ],
    "correta": 0,
-   "explicacao": "EHS.",
+   "explicacao": "A **hérnia paraestomal** é a complicação tardia mais comum. Registram-se **tamanho do defeito, conteúdo, sinais de obstrução** e **hérnia incisional** associada, base da classificação da EHS.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Estoma com maior incidência de hérnia paraestomal (EHS):",
+   "enunciado": "Comparando os estomas, em qual a hérnia paraestomal é mais frequente segundo a EHS (Antoniou, 2018)?",
    "opcoes": [
     "Colostomia terminal",
     "Ileostomia em alça",
-    "Urostomia",
-    "Gastrostomia"
+    "Ileostomia terminal",
+    "Colostomia em alça temporária",
+    "Conduto ileal recente"
    ],
    "correta": 0,
-   "explicacao": "Antoniou 2018.",
+   "explicacao": "A **colostomia terminal** tem a maior incidência, por ter abertura maior e ser **permanente**. Por isso a tela profilática é recomendada nela.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Pela EHS, o diagnóstico de hérnia paraestomal é:",
+   "enunciado": "Paciente obeso tem dor junto ao estoma e exame físico duvidoso. Qual o papel da imagem para a EHS (Antoniou, 2018)?",
    "opcoes": [
-    "Clínico, com TC ou US na dúvida",
-    "Sempre por TC",
-    "Por enema",
-    "Por colonoscopia"
+    "TC ou US na dúvida diagnóstica",
+    "TC obrigatória em todo ostomizado",
+    "RM como primeiro exame",
+    "Enema pelo estoma de rotina",
+    "Nenhum, pois só a cirurgia confirma"
    ],
    "correta": 0,
-   "explicacao": "Antoniou 2018.",
+   "explicacao": "O diagnóstico é **clínico**; **TC ou US** entram na **dúvida**. A TC com manobra de **Valsalva** ajuda em defeitos pequenos e mostra o conteúdo do saco.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Classificação EHS de hérnia paraestomal: tipo IV corresponde a:",
+   "enunciado": "TC de hérnia paraestomal: defeito de 7 cm e hérnia incisional na linha média. Qual o tipo na classificação da EHS?",
    "opcoes": [
-    "Defeito >5 cm com hérnia incisional concomitante",
-    "≤5 cm sem hérnia incisional",
-    "≤5 cm com hérnia incisional",
-    "Recidiva apenas"
+    "IV",
+    "I",
+    "II",
+    "III",
+    "V"
    ],
    "correta": 0,
-   "explicacao": "Śmietański 2014.",
+   "explicacao": "**I** é pequena sem incisional, **II** pequena com, **III** grande sem e **IV** grande **com** incisional. O limite é de **5 cm**. A classificação não tem tipo V.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Limite de tamanho do defeito 'pequeno' na classificação EHS:",
+   "enunciado": "Hérnia paraestomal com defeito de 4 cm, sem hérnia incisional, já operada uma vez. Como descrever pela EHS?",
    "opcoes": [
-    "Até 5 cm",
-    "Até 1 cm",
-    "Até 10 cm",
-    "Até 2 cm"
+    "Tipo I, recidivada",
+    "Tipo I, primária",
+    "Tipo II, recidivada",
+    "Tipo III, recidivada",
+    "Tipo IV, primária"
    ],
    "correta": 0,
-   "explicacao": "Śmietański 2014.",
+   "explicacao": "Defeito **até 5 cm** é pequeno; **sem incisional**, tipo **I**. Registra-se à parte se é **primária ou recidivada** (Śmietański, 2014).",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Recomendação forte da EHS ao construir colostomia terminal:",
+   "enunciado": "Paciente fará amputação do reto com colostomia definitiva. O que a EHS (Antoniou, 2018) recomenda fortemente para prevenir hérnia?",
    "opcoes": [
-    "Tela profilática sintética não absorvível",
-    "Nenhuma tela",
-    "Sutura simples",
-    "Estoma em alça sempre"
+    "Tela sintética não absorvível",
+    "Tela biológica em todos os casos",
+    "Cinta abdominal por seis meses",
+    "Irrigação diária da colostomia",
+    "Ileostomia no lugar da colostomia"
    ],
    "correta": 0,
-   "explicacao": "Prevenção.",
+   "explicacao": "A **tela profilática sintética não absorvível** é recomendação **forte** ao construir **colostomia terminal eletiva**. Na TC, é linha fina junto ao estoma, que não deve ser lida como coleção.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Estoma sem realce e escurecido no pós-operatório:",
+   "enunciado": "No segundo dia, o estoma está escuro. A TC mostra ausência de realce até abaixo da aponeurose. Por que a profundidade muda a conduta?",
    "opcoes": [
-    "Isquemia/necrose do estoma",
-    "Prolapso",
-    "Hérnia",
-    "Normal"
+    "Abaixo da aponeurose, há risco de peritonite",
+    "Abaixo da aponeurose, a cura é espontânea",
+    "Acima da aponeurose, a cirurgia é imediata",
+    "Acima da aponeurose, há risco de fístula vesical",
+    "Abaixo da aponeurose, basta trocar a bolsa"
    ],
    "correta": 0,
-   "explicacao": "Isquemia.",
+   "explicacao": "A **necrose do estoma** acima da aponeurose pode ser observada, com risco de estenose. **Abaixo dela**, a alça pode **perfurar na cavidade** e requer revisão urgente.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Sangramento por varizes do estoma ocorre em:",
+   "enunciado": "Paciente com colangite esclerosante e ileostomia sangra na junção entre pele e mucosa. Qual a causa provável na TC portal?",
    "opcoes": [
-    "Hipertensão portal",
-    "Pouchite",
-    "Hérnia",
-    "Deiscência"
+    "Varizes ao redor do estoma",
+    "Recidiva da doença de Crohn",
+    "Pseudoaneurisma da gastroduodenal",
+    "Úlcera por bolsa mal ajustada",
+    "Angiodisplasia do íleo distal"
    ],
    "correta": 0,
-   "explicacao": "Portal.",
+   "explicacao": "A **hipertensão portal** abre colaterais entre **veias mesentéricas e da parede abdominal** no estoma. O tratamento da hipertensão (TIPS, embolização) controla melhor que suturas.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Estenose de anastomose curta e lisa na linha de grampos:",
+   "enunciado": "Estreitamento de 1 cm, liso e concêntrico, na linha de grampos seis meses após sigmoidectomia. Qual a causa mais provável?",
    "opcoes": [
-    "Geralmente benigna (isquemia, deiscência prévia)",
-    "Sempre recidiva",
-    "Pouchite",
-    "Hérnia"
+    "Isquemia ou vazamento prévio",
+    "Recidiva do carcinoma na anastomose",
+    "Metástase na serosa do cólon",
+    "Doença diverticular recorrente",
+    "Linfoma da linha de sutura"
    ],
    "correta": 0,
-   "explicacao": "Benigna.",
+   "explicacao": "**Curto, liso e regular** indica estenose **benigna**, por **isquemia ou deiscência prévia**, tratável com dilatação. **Irregular, excêntrico ou com massa** sugere recidiva. A colonoscopia confirma.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Recidiva local × fibrose pós-operatória: favorece recidiva",
+   "enunciado": "Tecido pré-sacral visto um ano após cirurgia de câncer do reto. Qual comportamento na RM favorece fibrose?",
    "opcoes": [
-    "Crescimento, nodularidade, realce e restrição à difusão",
-    "Redução progressiva",
-    "Baixo sinal em T2 estável",
-    "Bordas lisas estáveis"
+    "T2 escuro, estável e sem restrição",
+    "T2 intermediário, nodular e com restrição",
+    "T2 claro, crescente e com realce em anel",
+    "T2 intermediário, com invasão do sacro",
+    "T2 claro, lobulado e com septos"
    ],
    "correta": 0,
-   "explicacao": "Recidiva.",
+   "explicacao": "**Fibrose** é **escura em T2**, plana, **estável** e sem restrição. **Recidiva** é nodular, de sinal **intermediário**, com **restrição**, realce e crescimento. Tumor mucinoso é claro em T2.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Íleo pós-operatório difere de obstrução por:",
+   "enunciado": "No quarto dia, o paciente tem distensão. A TC mostra delgado e cólon dilatados por igual, sem mudança brusca de calibre. O que indica?",
    "opcoes": [
-    "Dilatação difusa sem ponto de transição",
-    "Ponto de transição",
-    "Alças distais colabadas",
-    "Redemoinho"
+    "Íleo pós-operatório",
+    "Obstrução por aderência",
+    "Hérnia em portal",
+    "Volvo do delgado",
+    "Estenose da anastomose"
    ],
    "correta": 0,
-   "explicacao": "Funcional.",
+   "explicacao": "Dilatação **difusa sem ponto de transição** é **íleo funcional**. Na **obstrução**, há transição de calibre e alças distais vazias. Deiscência pode causar íleo prolongado e deve ser buscada.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Gás e líquido livres nos primeiros dias após colectomia:",
+   "enunciado": "Terceiro dia após colectomia aberta, paciente bem. A TC pedida por outro motivo mostra pouco gás livre e líquido na pelve. O que escrever?",
    "opcoes": [
-    "Esperados, devem diminuir",
-    "Sempre deiscência",
-    "Indicam isquemia",
-    "Indicam hérnia"
+    "Achados esperados neste período",
+    "Deiscência, com cirurgia urgente",
+    "Peritonite, com drenagem imediata",
+    "Perfuração de úlcera gástrica",
+    "Lesão de bexiga não percebida"
    ],
    "correta": 0,
-   "explicacao": "Normal precoce.",
+   "explicacao": "**Gás e líquido** em pequena quantidade são **esperados** nos primeiros dias e devem **diminuir**. **Aumento**, gás junto à anastomose, coleção com realce e piora clínica mudam a leitura.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Lesão ureteral após cirurgia pélvica: achado na TC",
+   "enunciado": "Após ressecção do reto, há coleção pélvica com 5 UH e creatinina elevada no dreno. Que fase da TC é indispensável?",
    "opcoes": [
-    "Urinoma/extravasamento na fase excretora",
-    "Pneumobilia",
-    "Gás portal",
-    "Hérnia"
+    "Excretora",
+    "Arterial precoce",
+    "Portal",
+    "Nefrográfica",
+    "Sem contraste"
    ],
    "correta": 0,
-   "explicacao": "Fase excretora.",
+   "explicacao": "A **fase excretora** (5 a 15 minutos) mostra o **contraste na coleção**, o que prova **lesão ureteral ou vesical**. Nas outras fases, o urinoma parece seroma. O ureter esquerdo é o mais lesado.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Gossipiboma:",
+   "enunciado": "Anos após laparotomia, TC mostra massa com padrão espiralado, bolhas de gás e cápsula. O que confirma rapidamente a hipótese?",
    "opcoes": [
-    "Compressa retida (massa com padrão espiralado e gás)",
-    "Abscesso",
-    "Hérnia",
-    "Pouchite"
+    "Fio radiopaco na radiografia",
+    "Gordura macroscópica na RM",
+    "Captação no PET-CT",
+    "Elevação do CEA sérico",
+    "Contraste oral no interior"
    ],
    "correta": 0,
-   "explicacao": "Corpo estranho.",
+   "explicacao": "**Gossipiboma** é **compressa retida**: textura **espiralada, com gás preso** nas fibras, sem infecção obrigatória. O **marcador radiopaco** confirma, mas nem sempre é visível.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Cuffite:",
+   "enunciado": "Paciente com bolsa ileal por retocolite sangra. A endoscopia mostra bolsa normal e inflamação na faixa logo abaixo dela. O que foi acometido?",
    "opcoes": [
-    "Inflamação do manguito retal residual após IPAA",
-    "Inflamação do estoma",
-    "Pouchite",
+    "Mucosa retal deixada na anastomose",
+    "Mucosa ileal da ponta do J",
+    "Mucosa ileal acima da bolsa",
+    "Mucosa do canal anal escamoso",
+    "Mucosa do cólon sigmoide"
+   ],
+   "correta": 0,
+   "explicacao": "**Cuffite** é retocolite no **manguito retal residual**, após anastomose com grampos. Trata-se como **proctite** (mesalazina tópica). Na **pouchite**, a inflamação é da bolsa.",
+   "ref": "Gore & Levine — Cólon pós-operatório"
+  },
+  {
+   "enunciado": "Mulher com bolsa ileal elimina fezes pela vagina um ano após a cirurgia. Além de vazamento da anastomose, qual doença reconsiderar?",
+   "opcoes": [
+    "Doença de Crohn",
+    "Polipose familiar",
+    "Colite microscópica",
+    "Doença celíaca",
     "Colite isquêmica"
    ],
    "correta": 0,
-   "explicacao": "Manguito.",
+   "explicacao": "A **fístula bolsa-vaginal** precoce vem de **sepse pélvica**; a **tardia** deve levantar **Crohn** não reconhecido. A RM pélvica mostra o trajeto e a relação com o esfíncter.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Fístula bolsa-vaginal é complicação de:",
+   "enunciado": "Após correção de aneurisma da aorta com ligadura da mesentérica inferior, o paciente tem diarreia com sangue. Qual segmento é o mais afetado?",
    "opcoes": [
-    "Bolsa ileal com anastomose ileoanal",
-    "Hemicolectomia direita",
-    "Hartmann",
-    "Gastrectomia"
+    "Sigmoide",
+    "Ceco",
+    "Ascendente",
+    "Reto distal",
+    "Flexura hepática"
    ],
    "correta": 0,
-   "explicacao": "IPAA.",
+   "explicacao": "O **sigmoide e o descendente** dependem da **mesentérica inferior**. Com colaterais insuficientes (arcada de Drummond, ilíacas internas), surge **isquemia**. O reto distal é protegido pelas ilíacas.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   },
   {
-   "enunciado": "Isquemia do cólon remanescente após ligadura da:",
+   "enunciado": "Cinco dias após colectomia laparoscópica, há vômitos e alça de delgado presa na parede lateral, com transição ali. Qual a causa?",
    "opcoes": [
-    "Artéria mesentérica inferior",
-    "Artéria hepática",
-    "Artéria renal",
-    "Artéria esplênica"
+    "Hérnia em sítio de portal",
+    "Íleo adinâmico pós-operatório",
+    "Hérnia de Spiegel antiga",
+    "Aderência na linha média",
+    "Hematoma do músculo reto"
    ],
    "correta": 0,
-   "explicacao": "Vascularização.",
-   "ref": "Gore & Levine — Cólon pós-operatório"
-  },
-  {
-   "enunciado": "Hérnia em portal de laparoscopia pode causar:",
-   "opcoes": [
-    "Obstrução do delgado",
-    "Pouchite",
-    "Deiscência",
-    "Estenose"
-   ],
-   "correta": 0,
-   "explicacao": "Portal.",
+   "explicacao": "A **hérnia em portal**, sobretudo de **10 mm ou mais**, causa **obstrução precoce** e pode ser só de parte da parede da alça (**Richter**). Exige reoperação. O íleo não tem ponto de transição.",
    "ref": "Gore & Levine — Cólon pós-operatório"
   }
  ],

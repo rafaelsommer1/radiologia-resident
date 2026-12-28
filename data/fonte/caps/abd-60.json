@@ -31,15 +31,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Homem de 75 anos, TC por outro motivo: lesão intraluminal no cólon ascendente (contorno) com densidade de cerca de −100 UH. Diagnóstico mais provável:",
+   "enunciado": "Homem de 75 anos, assintomático, com TC feita por outro motivo: lesão intraluminal de 3 cm no cólon ascendente, com cerca de -100 UH. Qual a conduta?",
    "opcoes": [
-    "Lipoma",
-    "Adenocarcinoma",
-    "Linfoma",
-    "GIST"
+    "Acompanhar; biópsia é desnecessária",
+    "Biopsiar; pode ser lipossarcoma",
+    "Biopsiar; pode ser adenoma viloso",
+    "Operar; pode ser linfoma ileocecal",
+    "Repetir a TC com contraste oral positivo"
    ],
    "correta": 0,
-   "explicacao": "A densidade de gordura dá o diagnóstico de lipoma sem necessidade de biópsia.",
+   "explicacao": "**Densidade de gordura** (-80 a -120 UH) em lesão lisa fecha **lipoma**. Só se trata se houver sintomas, como sangramento ou intussuscepção. Lipossarcoma do cólon é excepcional.",
    "ref": "Gore & Levine — Outros tumores do cólon",
    "img": {
     "src": "img/tc_lipoma_colon_coronal.jpg",
@@ -50,15 +51,16 @@
    }
   },
   {
-   "enunciado": "A lesão contornada nesta TC, com densidade de gordura, corresponde ao tumor submucoso mais comum do cólon. Sua localização preferencial é:",
+   "enunciado": "Observe a TC com lesão gordurosa no cólon ascendente. Qual camada costuma dar origem a ela, e onde mais se espera encontrá-la?",
    "opcoes": [
-    "Cólon direito (ceco e ascendente)",
-    "Reto",
-    "Sigmoide",
-    "Canal anal"
+    "Submucosa; cólon direito",
+    "Submucosa; reto distal",
+    "Subserosa; sigmoide",
+    "Mucosa; cólon esquerdo",
+    "Muscular própria; ceco"
    ],
    "correta": 0,
-   "explicacao": "Os lipomas predominam no ceco e no cólon ascendente.",
+   "explicacao": "O **lipoma** é o tumor **submucoso** mais comum do cólon e predomina no **ceco e ascendente**. A minoria é subserosa. No reto, pense antes em tumor neuroendócrino.",
    "ref": "Gore & Levine — Outros tumores do cólon",
    "img": {
     "src": "img/tc_lipoma_colon_axial.jpg",
@@ -89,15 +91,16 @@
    }
   },
   {
-   "enunciado": "Massa pediculada com densidade de gordura projetando-se na luz a partir da válvula ileocecal. Diagnóstico:",
+   "enunciado": "Observe a TC da região ileocecal com massa pediculada de gordura na válvula. O que a separa da hipertrofia lipomatosa?",
    "opcoes": [
-    "Lipoma da válvula ileocecal",
-    "Hipertrofia lipomatosa difusa da válvula",
-    "Linfoma ileocecal",
-    "Adenocarcinoma do ceco"
+    "É focal e projeta-se na luz",
+    "É difusa e simétrica nos lábios",
+    "Tem partes moles no interior",
+    "Tem realce intenso na fase arterial",
+    "Tem calcificação na periferia"
    ],
    "correta": 0,
-   "explicacao": "Lesão focal e pediculada = lipoma; a hipertrofia lipomatosa é difusa e simétrica.",
+   "explicacao": "O **lipoma** é massa **focal e encapsulada**; a **hipertrofia lipomatosa** alarga os dois lábios de forma **difusa e simétrica**. A distinção importa porque o lipoma pode invaginar.",
    "ref": "Gore & Levine — Outros tumores do cólon",
    "img": {
     "src": "img/tc_lipoma_valvula_ileocecal.jpg",
@@ -108,15 +111,16 @@
    }
   },
   {
-   "enunciado": "Espessamento circunferencial homogêneo do íleo terminal, com alargamento da luz e captação intensa de FDG. Hipótese principal:",
+   "enunciado": "Observe a TC e o PET-CT com íleo terminal de parede espessa e luz alargada. Que mecanismo explica a luz alargada em vez de estreita?",
    "opcoes": [
-    "Linfoma",
-    "Doença de Crohn em remissão",
-    "Adenocarcinoma estenosante",
-    "Lipoma"
+    "Destruição do plexo mioentérico",
+    "Reação desmoplásica da parede",
+    "Obstrução a jusante da lesão",
+    "Isquemia da mucosa ileal",
+    "Fibrose por radioterapia"
    ],
    "correta": 0,
-   "explicacao": "Parede espessa homogênea com dilatação aneurismática e FDG intenso: linfoma (aqui de células B).",
+   "explicacao": "O **linfoma** infiltra a muscular própria e o **plexo mioentérico**, sem desmoplasia: é a **dilatação aneurismática**. O adenocarcinoma estreita e obstrui. O FDG é intenso nos linfomas agressivos.",
    "ref": "Gore & Levine — Outros tumores do cólon",
    "img": {
     "src": "img/tc_pet_linfoma_ileo_terminal.jpg",
@@ -127,423 +131,458 @@
    }
   },
   {
-   "enunciado": "No enema opaco, o 'squeeze sign' (mudança de forma com a compressão) é característico de:",
+   "enunciado": "No enema opaco, falha de enchimento lisa do ceco muda de forma quando se comprime o abdome. O que isso indica sobre a lesão?",
    "opcoes": [
-    "Lipoma",
-    "Adenocarcinoma",
-    "Carcinoma epidermoide anal",
-    "Metástase de melanoma"
+    "É macia, como o lipoma",
+    "É rígida, como o carcinoma",
+    "É pediculada, como o adenoma",
+    "É vascular, como o hemangioma",
+    "É móvel, como o fecalito"
    ],
    "correta": 0,
-   "explicacao": "O lipoma é macio e se deforma com a compressão e a peristalse.",
+   "explicacao": "O **sinal da compressão (squeeze sign)** mostra lesão **deformável**, típica de **lipoma**. O GIST é firme. O fecalito muda de lugar, não de forma. A TC confirma pela gordura.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Faixa de densidade na TC que permite o diagnóstico de lipoma colônico:",
+   "enunciado": "Lesão submucosa do transverso tem -95 UH na maior parte, com traves finas. Qual é a interpretação?",
    "opcoes": [
-    "−80 a −120 UH",
-    "0 a 20 UH",
-    "40 a 60 UH",
-    "Acima de 200 UH"
+    "Lipoma, mesmo com traves finas",
+    "Lipossarcoma, por causa das traves",
+    "GIST com necrose central recente",
+    "Linfangioma com conteúdo seroso",
+    "Teratoma com componente cístico"
    ],
    "correta": 0,
-   "explicacao": "Densidade de gordura.",
+   "explicacao": "A faixa de **-80 a -120 UH** é de gordura e diagnostica **lipoma**. **Traves finas** podem refletir ulceração ou trauma da peristalse. Linfangioma e necrose têm densidade de líquido.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Complicações dos lipomas colônicos maiores (geralmente > 2 cm):",
+   "enunciado": "Lipoma do cólon de 5 cm em paciente com anemia e cólicas. Quais complicações explicam o quadro?",
    "opcoes": [
-    "Ulceração com sangramento e intussuscepção",
-    "Perfuração livre obrigatória",
-    "Transformação maligna frequente em lipossarcoma",
-    "Metástases hepáticas"
+    "Ulceração e intussuscepção",
+    "Metástase e invasão vascular",
+    "Perfuração e fístula vesical",
+    "Degeneração maligna e ascite",
+    "Volvo e isquemia mesentérica"
    ],
    "correta": 0,
-   "explicacao": "Os sintomas aparecem nos maiores.",
+   "explicacao": "Lipomas **maiores que 2 cm** podem **ulcerar e sangrar**, e servir de **cabeça de invaginação**, com cólica intermitente. A transformação maligna praticamente não ocorre.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Diferença entre hipertrofia lipomatosa da válvula ileocecal e lipoma da válvula:",
+   "enunciado": "TC mostra os dois lábios da válvula ileocecal alargados por gordura, simétricos, em paciente obeso. Qual a conduta?",
    "opcoes": [
-    "Hipertrofia é difusa e simétrica; lipoma é focal e encapsulado",
-    "Hipertrofia tem densidade de partes moles",
-    "Lipoma sempre é bilateral",
-    "Não há diferença na TC"
+    "Nenhuma; é hipertrofia lipomatosa",
+    "Ressecar; é lipoma da válvula",
+    "Colonoscopia; é linfoma ileocecal",
+    "Entero-RM; é doença de Crohn",
+    "PET-CT; é tumor neuroendócrino"
    ],
    "correta": 0,
-   "explicacao": "Ambos são gordurosos; difere a forma.",
+   "explicacao": "**Gordura difusa e simétrica** é **hipertrofia lipomatosa**, variante sem conduta. O **lipoma** é focal. Só o aumento por **partes moles** requer investigação.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Válvula ileocecal aumentada, com partes moles e sem gordura, deve levantar a suspeita de:",
+   "enunciado": "Válvula ileocecal com 4 cm, assimétrica e de partes moles, sem gordura. Que hipótese pode ser afastada?",
    "opcoes": [
-    "Linfoma, carcinoma, Crohn ou TNE",
     "Hipertrofia lipomatosa",
-    "Variação normal sempre",
-    "Lipoma"
+    "Linfoma não Hodgkin",
+    "Adenocarcinoma cecal",
+    "Doença de Crohn",
+    "Tumor neuroendócrino"
    ],
    "correta": 0,
-   "explicacao": "A ausência de gordura exclui a hipertrofia lipomatosa.",
+   "explicacao": "A **falta de gordura** afasta **hipertrofia lipomatosa**. Restam **linfoma, carcinoma, Crohn e tumor neuroendócrino**, que pedem colonoscopia com biópsia. Linfonodos, mesentério e fígado orientam a ordem.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "No adulto, a intussuscepção colocólica:",
+   "enunciado": "Homem de 68 anos com intussuscepção colocólica na TC. Por que não basta reduzir com enema, como na criança?",
    "opcoes": [
-    "Tem com frequência causa neoplásica, muitas vezes maligna",
-    "É idiopática na maioria dos casos",
-    "Deve ser sempre reduzida por enema",
-    "Não precisa de investigação"
+    "Há causa orgânica, muitas vezes maligna",
+    "A redução espontânea é a regra",
+    "A redução é impossível no cólon",
+    "A causa habitual é infecção viral",
+    "O contraste retal causa necrose"
    ],
    "correta": 0,
-   "explicacao": "Diferente da criança, há cabeça de invaginação orgânica na maioria.",
+   "explicacao": "No adulto, a intussuscepção **colocólica** tem **cabeça orgânica** na maioria, muitas vezes **carcinoma**, e o tratamento é ressecção. Na criança, é em geral idiopática e ileocólica.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Causa benigna mais frequente de intussuscepção colocólica no adulto:",
+   "enunciado": "Na TC, a cabeça de uma intussuscepção colocólica tem -90 UH e contorno liso. Qual a causa, e por que é preciso diferenciá-la da gordura mesentérica invaginada?",
    "opcoes": [
-    "Lipoma",
-    "Hemangioma",
-    "Linfangioma",
-    "Leiomioma"
+    "Lipoma; a gordura mesentérica contém vasos",
+    "Lipoma; a gordura mesentérica tem 0 UH",
+    "Adenoma; a gordura mesentérica realça",
+    "Carcinoma; a gordura mesentérica calcifica",
+    "GIST; a gordura mesentérica é central"
    ],
    "correta": 0,
-   "explicacao": "O lipoma é a cabeça benigna clássica.",
+   "explicacao": "O **lipoma** é a causa **benigna** mais frequente no adulto. É massa **redonda na ponta**; a **gordura mesentérica** é alongada, excêntrica e **tem vasos**, e acompanha qualquer invaginação.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "No enema opaco, lesão submucosa caracteriza-se por:",
+   "enunciado": "No enema, falha do cólon tem superfície lisa e bordas que formam ângulos obtusos com a parede. Onde está a lesão?",
    "opcoes": [
-    "Falha lisa com ângulos obtusos e mucosa preservada",
-    "Ângulos agudos e superfície irregular",
-    "Pregueamento com efeito extrínseco",
-    "Úlceras aftoides"
+    "Na submucosa",
+    "Na mucosa",
+    "Na luz, solta",
+    "Na serosa",
+    "Fora do cólon, distante"
    ],
    "correta": 0,
-   "explicacao": "Ângulos agudos sugerem lesão mucosa; pregueamento, lesão extrínseca/serosa.",
+   "explicacao": "**Ângulos obtusos com mucosa preservada** indicam lesão **submucosa** (lipoma, GIST, neuroendócrino). **Ângulos agudos** sugerem mucosa; **pregueamento e fixação** sugerem serosa.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Entre os sítios colorretais de GIST, o mais comum é:",
+   "enunciado": "Massa de 7 cm, exofítica e heterogênea, sem linfonodos, cresce para fora da parede do intestino grosso e é KIT positiva. Em qual segmento é mais provável?",
    "opcoes": [
     "Reto",
     "Ceco",
-    "Cólon transverso",
-    "Apêndice"
+    "Transverso",
+    "Descendente",
+    "Sigmoide"
    ],
    "correta": 0,
-   "explicacao": "GIST colônico é raro; o reto predomina entre os colorretais.",
+   "explicacao": "O **GIST** colorretal é mais comum no **reto**. Cresce para fora, com necrose, e **raramente dá linfonodos**, o que o separa do adenocarcinoma. O leiomiossarcoma é KIT negativo.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Pequeno pólipo séssil no cólon esquerdo originado da muscular da mucosa, KIT e DOG1 negativos:",
+   "enunciado": "Pólipo séssil de 5 mm do sigmoide é formado por músculo liso contínuo com a muscular da mucosa, KIT e DOG1 negativos. O que é e qual o significado?",
    "opcoes": [
-    "Leiomioma",
-    "GIST",
-    "Lipoma",
-    "TNE"
+    "Leiomioma; benigno, sem seguimento",
+    "GIST; maligno, com imatinibe",
+    "Schwannoma; benigno, com cirurgia",
+    "Leiomiossarcoma; maligno, com cirurgia",
+    "Neuroendócrino; indolente, com PET"
    ],
    "correta": 0,
-   "explicacao": "Leiomiomas colônicos são em geral pequenos e originados da muscular da mucosa.",
+   "explicacao": "O **leiomioma da muscular da mucosa** é pequeno, no cólon **esquerdo e reto**, e curado pela polipectomia. **KIT e DOG1** negativos afastam **GIST**. O schwannoma é S100 positivo.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Sangramento retal desde a juventude, flebólitos pélvicos e espessamento do retossigmoide com hipersinal em T2:",
+   "enunciado": "Jovem com sangramento retal desde a infância: TC com flebólitos agrupados ao redor de um reto espesso e RM com hipersinal difuso em T2 na parede e no mesorreto. Qual o risco de biopsiar?",
    "opcoes": [
-    "Hemangioma cavernoso difuso",
-    "Linfoma",
-    "Endometriose",
-    "Retite actínica"
+    "Hemorragia de hemangioma cavernoso",
+    "Disseminação de linfoma do reto",
+    "Perfuração por colite isquêmica",
+    "Implante de carcinoma mucinoso",
+    "Infecção de cisto de duplicação"
    ],
    "correta": 0,
-   "explicacao": "Flebólitos são a pista; associa-se a Klippel-Trenaunay.",
+   "explicacao": "**Flebólitos em jovem** com **parede espessa e hipersinal em T2** indicam **hemangioma cavernoso difuso**, ligado a Klippel-Trenaunay. A biópsia pode causar **sangramento grave**.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Ganglioneuromatose intestinal associa-se a:",
+   "enunciado": "Colonoscopia de jovem alto, com neuromas labiais e nódulo tireoidiano, revela ganglioneuromatose difusa. Que exame é prioritário?",
    "opcoes": [
-    "NEM 2B e síndrome de Cowden",
-    "NEM 1",
-    "Doença de von Hippel-Lindau",
-    "Síndrome de Peutz-Jeghers"
+    "Calcitonina e estudo do RET",
+    "Pesquisa de mutação do APC",
+    "Pesquisa de mutação do STK11",
+    "Dosagem de TSH e anticorpos",
+    "Pesquisa de mutação do NF2"
    ],
    "correta": 0,
-   "explicacao": "Associação clássica.",
+   "explicacao": "**Ganglioneuromatose, neuromas mucosos e hábito marfanoide** indicam **NEM 2B** (RET), com **carcinoma medular** precoce. Ganglioneuromas também ocorrem em **Cowden** (PTEN) e NF1.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Sítio mais comum do linfoma primário do cólon:",
+   "enunciado": "Por que o ceco e a região ileocecal concentram os linfomas primários do cólon?",
    "opcoes": [
-    "Ceco e região ileocecal",
-    "Sigmoide",
-    "Flexura esplênica",
-    "Canal anal"
+    "Têm mais tecido linfoide",
+    "Têm mais flora anaeróbia",
+    "Têm parede muscular mais fina",
+    "Têm fluxo venoso mais lento",
+    "Têm trânsito mais demorado"
    ],
    "correta": 0,
-   "explicacao": "O ceco e a região ileocecal concentram a maioria dos casos.",
+   "explicacao": "O **tecido linfoide** é abundante no íleo terminal e **ceco**. Por isso, massa cecal que passa ao íleo sem obstruir deve levantar **linfoma**. O reto é o segundo sítio.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Achado que favorece linfoma sobre adenocarcinoma colônico:",
+   "enunciado": "Massa cecal de 9 cm, homogênea, com extensão ao íleo terminal, sem obstrução. O que apontaria, ao contrário, para adenocarcinoma?",
    "opcoes": [
-    "Parede muito espessa e homogênea sem obstrução, com extensão ao íleo terminal",
-    "Estenose curta em 'maçã mordida' com obstrução",
-    "Calcificações mucinosas",
-    "Implante na face anterior do reto"
+    "Estenose curta com bordas em ombro",
+    "Luz alargada dentro da massa",
+    "Linfonodos volumosos e homogêneos",
+    "Planos de gordura preservados",
+    "Baço aumentado e homogêneo"
    ],
    "correta": 0,
-   "explicacao": "O linfoma raramente obstrui, apesar do volume.",
+   "explicacao": "**Estenose curta, ombros e obstrução** são de **adenocarcinoma**. **Massa homogênea, luz alargada, gordura preservada, linfonodos grandes e extensão ao íleo** favorecem **linfoma**.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Dilatação aneurismática da luz no linfoma decorre de:",
+   "enunciado": "Segmento do cólon com linfoma tem 7 cm de luz. O que diferencia essa dilatação da que ocorre antes de um tumor obstrutivo?",
    "opcoes": [
-    "Destruição do plexo mioentérico pela infiltração",
-    "Obstrução distal",
-    "Isquemia",
-    "Fibrose"
+    "Está no próprio segmento espesso",
+    "Está a montante da parede espessa",
+    "Está a jusante da parede espessa",
+    "Tem parede fina e realce normal",
+    "Desaparece após enema evacuador"
    ],
    "correta": 0,
-   "explicacao": "Por isso a luz se alarga em vez de estreitar.",
+   "explicacao": "Na **dilatação aneurismática**, a luz se alarga **dentro do tumor**, por destruição do **plexo mioentérico**. Na obstrução, dilata o segmento **a montante**, de parede fina.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Inúmeros pequenos pólipos no cólon e no delgado em adulto idoso, com linfonodomegalias: polipose linfomatosa múltipla, típica do linfoma:",
+   "enunciado": "Homem de 70 anos com centenas de pequenos pólipos do íleo ao reto, linfonodos e esplenomegalia. A biópsia mostra ciclina D1 positiva. Qual o diagnóstico?",
    "opcoes": [
-    "Do manto",
-    "De Hodgkin",
-    "De Burkitt",
-    "MALT gástrico"
+    "Linfoma do manto",
+    "Polipose familiar atenuada",
+    "Linfoma folicular duodenal",
+    "Polipose juvenil tardia",
+    "Linfoma de células T"
    ],
    "correta": 0,
-   "explicacao": "Diferencial das síndromes polipoides.",
+   "explicacao": "A **polipose linfomatosa múltipla** é típica do **linfoma do manto** (**ciclina D1**). **Linfonodos, baço grande e idade avançada** a afastam das poliposes hereditárias.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Criança de 8 anos com massa ileocecal de crescimento rápido e intussuscepção:",
+   "enunciado": "Menino de 8 anos tem intussuscepção ileocólica com massa homogênea na ponta e linfonodos grandes. Por que a idade muda a hipótese?",
    "opcoes": [
-    "Linfoma de Burkitt",
-    "Lipoma",
-    "Adenocarcinoma",
-    "Hemangioma"
+    "Após 5 anos, cresce a chance de linfoma",
+    "Após 5 anos, a causa viral predomina",
+    "Após 5 anos, o lipoma predomina",
+    "Após 5 anos, o adenocarcinoma predomina",
+    "Após 5 anos, não ocorre invaginação"
    ],
    "correta": 0,
-   "explicacao": "Burkitt é causa de intussuscepção com cabeça patológica na criança mais velha.",
+   "explicacao": "Na criança **maior**, procura-se **cabeça patológica**: **linfoma de Burkitt**, Meckel, pólipo, duplicação. Entre 3 meses e 3 anos, a causa habitual é hiperplasia linfoide.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Fatores de risco para linfoma colorretal:",
+   "enunciado": "Transplantado renal com massa colônica homogênea e ulcerada, EBV positivo. Qual fator une esse caso aos linfomas colorretais da retocolite tratada?",
    "opcoes": [
-    "Imunossupressão (HIV, transplante) e doença inflamatória intestinal",
-    "Dieta rica em fibras",
-    "Diverticulose",
-    "Hemorroidas"
+    "Imunossupressão",
+    "Mutação no APC",
+    "Dieta pobre em fibras",
+    "Infecção por HPV",
+    "Tabagismo pesado"
    ],
    "correta": 0,
-   "explicacao": "Imunodeficiência é o principal.",
+   "explicacao": "**Imunossupressão** (HIV, transplante, imunossupressores na doença inflamatória) é o principal fator para **linfoma colorretal**, muitas vezes ligado ao **EBV**. HPV se liga ao canal anal.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "O TNE retal típico é:",
+   "enunciado": "Colonoscopia de rastreio acha nódulo submucoso amarelado de 7 mm no reto, G1. Segundo a ENETS (2023), qual o tratamento?",
    "opcoes": [
-    "Pequeno (< 1 cm), G1, submucoso, achado incidental",
-    "Grande e com síndrome carcinoide",
-    "Sempre metastático ao diagnóstico",
-    "Ulcerado e estenosante"
+    "Ressecção endoscópica com margem livre",
+    "Amputação abdominoperineal do reto",
+    "Quimiorradioterapia com mitomicina",
+    "Análogo de somatostatina por toda a vida",
+    "Observação sem retirada da lesão"
    ],
    "correta": 0,
-   "explicacao": "Pode ser ressecado por endoscopia quando pequeno e G1.",
+   "explicacao": "O **neuroendócrino retal** pequeno e **G1** é curável por **ressecção endoscópica avançada**. A polipectomia com alça simples deixa margem comprometida, pois a lesão é **submucosa**.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Fatores associados a maior risco de metástase no TNE retal:",
+   "enunciado": "Qual destes tumores neuroendócrinos do reto exige RM pélvica e estadiamento à distância antes da conduta?",
    "opcoes": [
-    "Tamanho > 2 cm, grau alto, invasão da muscular própria e angiolinfática",
-    "Cor amarelada",
-    "Localização submucosa",
-    "Achado incidental"
+    "24 mm, com invasão da muscular própria",
+    "6 mm, G1, restrito à submucosa",
+    "8 mm, G1, com margens livres",
+    "5 mm, G1, sem invasão vascular",
+    "9 mm, G1, móvel à palpação"
    ],
    "correta": 0,
-   "explicacao": "Esses fatores indicam estadiamento e cirurgia.",
+   "explicacao": "**Mais de 20 mm, grau alto, invasão da muscular própria ou angiolinfática** aumentam o risco de **metástase**. Pequenos G1 submucosos raramente disseminam.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Exame funcional de escolha no estadiamento de TNE bem diferenciado:",
+   "enunciado": "Tumor neuroendócrino do cólon, Ki-67 de 2%. O FDG-PET é negativo. O que o exame não exclui e qual o próximo passo?",
    "opcoes": [
-    "PET com análogo de somatostatina (68Ga-DOTA)",
-    "PET com FDG",
-    "Cintilografia óssea",
-    "Cintilografia com hemácias marcadas"
+    "Metástase bem diferenciada; 68Ga-DOTA",
+    "Metástase bem diferenciada; novo FDG",
+    "Metástase óssea; radiografia simples",
+    "Primário no pulmão; broncoscopia",
+    "Doença de alto grau; cintilografia óssea"
    ],
    "correta": 0,
-   "explicacao": "O FDG é mais útil nos tumores de alto grau.",
+   "explicacao": "Tumores **bem diferenciados** captam pouco FDG e expressam receptores: **68Ga-DOTA** é o exame de escolha. O **FDG** é melhor nos de **alto grau**.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Os TNE do cólon (fora do reto e apêndice), em comparação aos retais:",
+   "enunciado": "Dois pacientes têm tumor neuroendócrino, um no ceco e outro no reto. O que se espera em relação ao estádio?",
    "opcoes": [
-    "São diagnosticados maiores e mais avançados",
-    "São menores",
-    "São sempre benignos",
-    "Nunca metastatizam"
+    "O do ceco é maior e mais avançado",
+    "O do reto é maior e mais avançado",
+    "Os dois são achados incidentais",
+    "Os dois têm metástase ao diagnóstico",
+    "O do ceco é curado por endoscopia"
    ],
    "correta": 0,
-   "explicacao": "O ceco é o sítio colônico mais comum.",
+   "explicacao": "Os do **cólon**, sobretudo do **ceco**, são diagnosticados **maiores e tardiamente**. Os **retais** são achados pequenos na colonoscopia, com prognóstico excelente.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Metástases hepáticas de TNE são mais bem vistas na:",
+   "enunciado": "TC só em fase portal de paciente com neuroendócrino do ceco mostra fígado normal. Por que isso não basta?",
    "opcoes": [
-    "Fase arterial (hipervasculares)",
-    "Fase de equilíbrio apenas",
-    "TC sem contraste apenas",
-    "Fase excretora"
+    "Lesões arteriais podem ficar isodensas",
+    "Lesões císticas ficam hipodensas",
+    "Lesões císticas aparecem só em T1",
+    "Lesões gordurosas perdem o realce",
+    "Lesões calcificadas ficam escondidas"
    ],
    "correta": 0,
-   "explicacao": "São hipervasculares.",
+   "explicacao": "As metástases são **hipervasculares** e se destacam na **fase arterial**; no portal podem ficar **isodensas**. Protocolo multifásico, RM com difusão ou PET-DOTA completam.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Implante peritoneal na face anterior do retossigmoide, no fundo de saco (prateleira de Blumer), resulta de:",
+   "enunciado": "Homem com carcinoma gástrico tem massa na parede anterior do retossigmoide, com ascite. Por que o implante cresceu ali?",
    "opcoes": [
-    "Disseminação intraperitoneal pelo fluxo de líquido ascítico",
-    "Disseminação hematogênica",
-    "Invasão linfática retrógrada",
-    "Invasão direta do rim"
+    "É o recesso mais baixo do peritônio",
+    "É o ponto de maior fluxo arterial",
+    "É o destino da drenagem portal",
+    "É a inserção do ligamento gastrocólico",
+    "É o segmento com mais tecido linfoide"
    ],
    "correta": 0,
-   "explicacao": "O fundo de saco é o ponto mais declive.",
+   "explicacao": "O líquido se acumula no **fundo de saco**, o ponto mais **declive**, e as células formam a **prateleira de Blumer**. Outros sítios: goteira direita, íleo terminal e mesossigmoide.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Carcinoma gástrico invade o cólon transverso pelo:",
+   "enunciado": "Tumor do estômago distal atinge a borda superior do transverso por contiguidade, com pregas espiculadas. Por qual estrutura ele passou?",
    "opcoes": [
     "Ligamento gastrocólico",
-    "Ligamento hepatoduodenal",
     "Ligamento falciforme",
-    "Ligamento esplenorrenal"
+    "Ligamento hepatoduodenal",
+    "Mesossigmoide",
+    "Raiz do mesentério"
    ],
    "correta": 0,
-   "explicacao": "Via direta pelas reflexões peritoneais.",
+   "explicacao": "O **ligamento gastrocólico** une a **grande curvatura** ao **transverso** e atinge sua borda **superior**. O câncer de pâncreas chega pelo **mesocólon transverso**, à borda inferior.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Neoplasia/inflamação pancreática acomete o cólon transverso e a flexura esplênica pelo:",
+   "enunciado": "Pancreatite aguda grave evolui com estreitamento da flexura esplênica. Qual a via anatômica do processo inflamatório?",
    "opcoes": [
-    "Mesocólon transverso",
-    "Ligamento gastroesplênico",
-    "Ligamento redondo",
-    "Mesentério do delgado"
+    "Mesocólon transverso e lig. frenocólico",
+    "Ligamento gastrocólico e omento menor",
+    "Raiz do mesentério e goteira direita",
+    "Ligamento falciforme e lig. redondo",
+    "Mesossigmoide e fundo de saco"
    ],
    "correta": 0,
-   "explicacao": "O mesocólon transverso cruza a cabeça e o corpo do pâncreas.",
+   "explicacao": "Enzimas da cauda seguem o **mesocólon transverso** e o **ligamento frenocólico** até o cólon, causando espasmo, estenose e até fístula. O **corte abrupto do cólon** é a versão radiográfica.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Metástase hematogênica que pode causar estreitamento difuso do cólon semelhante à linite plástica:",
+   "enunciado": "Mulher com câncer de mama há nove anos tem estenose longa e concêntrica do cólon, com realce em alvo. Que subtipo histológico é provável?",
    "opcoes": [
-    "Carcinoma lobular de mama",
-    "Carcinoma de células renais",
-    "Seminoma",
-    "Carcinoma papilífero da tireoide"
+    "Lobular",
+    "Ductal in situ",
+    "Medular",
+    "Mucinoso",
+    "Papilífero"
    ],
    "correta": 0,
-   "explicacao": "O lobular infiltra difusamente a parede.",
+   "explicacao": "O **carcinoma lobular** infiltra em células isoladas e causa **linite plástica** do estômago e cólon, muitas vezes **anos depois**. Simula Crohn, e a biópsia superficial pode ser negativa.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Nódulos submucosos em 'alvo' no cólon e no delgado em paciente com neoplasia cutânea pigmentada:",
+   "enunciado": "Paciente com melanoma tem vários nódulos intestinais com ulceração central e cólica recente. Qual complicação procurar na TC?",
    "opcoes": [
-    "Metástases de melanoma",
-    "Lipomas",
-    "TNE retal",
-    "Hemangiomas"
+    "Intussuscepção",
+    "Volvo do sigmoide",
+    "Isquemia venosa",
+    "Megacólon tóxico",
+    "Íleo biliar"
    ],
    "correta": 0,
-   "explicacao": "O melanoma dá lesões em alvo e pode ser cabeça de intussuscepção.",
+   "explicacao": "Metástases de **melanoma** são **submucosas**, em **alvo**, no delgado e cólon, e servem de **cabeça de intussuscepção**. Também sangram. Mama e pulmão são outros primários.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Endometriose intestinal na RM aparece tipicamente como:",
+   "enunciado": "Mulher de 33 anos com dor à evacuação: nódulo da parede anterior do retossigmoide, escuro em T2, com pontos claros em T1 com supressão. Por que a colonoscopia foi normal?",
    "opcoes": [
-    "Nódulo hipointenso em T2 na parede anterior do retossigmoide, com mucosa preservada",
-    "Massa com densidade de gordura",
-    "Espessamento difuso hiperintenso em T2 do ceco",
-    "Lesão cística do apêndice"
+    "A doença invade de fora para dentro",
+    "A doença atinge só a mucosa retal",
+    "A doença some fora da menstruação",
+    "A lesão fica no cólon direito",
+    "A lesão é um lipoma submucoso"
    ],
    "correta": 0,
-   "explicacao": "Fibrose com glândulas; pode ter focos hemorrágicos em T1.",
+   "explicacao": "A **endometriose** parte da **serosa** e atinge a **muscular própria**, com **mucosa preservada**. O **baixo sinal em T2** é fibrose e hipertrofia muscular; os **pontos em T1**, sangue.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Sarcoma de Kaposi gastrointestinal ocorre principalmente em:",
+   "enunciado": "Paciente com HIV e CD4 de 40 tem nódulos submucosos no cólon e linfonodos que realçam muito na TC. Qual a hipótese e o achado clínico associado?",
    "opcoes": [
-    "AIDS com imunossupressão avançada",
-    "Doença celíaca",
-    "Polipose adenomatosa familiar",
-    "Diverticulose"
+    "Kaposi; lesões violáceas na pele",
+    "Linfoma; prurido e eosinofilia",
+    "Micobactéria; calcificação hepática",
+    "Citomegalovírus; retinite isolada",
+    "Histoplasmose; úlceras no palato"
    ],
    "correta": 0,
-   "explicacao": "Nódulos submucosos, às vezes umbilicados, e linfonodos com realce.",
+   "explicacao": "O **sarcoma de Kaposi** (HHV-8) dá **nódulos submucosos** e **linfonodos hipervasculares**, em geral com lesões cutâneas. Micobactéria dá linfonodos de **centro hipodenso**.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Tumor maligno mais comum do canal anal e sua associação principal:",
+   "enunciado": "Homem com HIV e lesão ulcerada do canal anal. Por que a biópsia deve mostrar carcinoma epidermoide, e não adenocarcinoma?",
    "opcoes": [
-    "Carcinoma epidermoide; HPV",
-    "Adenocarcinoma; colite ulcerativa",
-    "Melanoma; exposição solar",
-    "Linfoma; H. pylori"
+    "O HPV infecta o epitélio escamoso",
+    "O HIV infecta o epitélio glandular",
+    "O HPV infecta o epitélio glandular",
+    "O tabaco atinge apenas glândulas",
+    "O EBV infecta a linha pectínea"
    ],
    "correta": 0,
-   "explicacao": "Também associado a HIV e tabagismo.",
+   "explicacao": "O **HPV**, sobretudo o **16**, causa o **carcinoma epidermoide** na zona de transição e no canal **escamoso**. HIV e tabagismo aumentam o risco. Fístula crônica se liga a adenocarcinoma.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Tratamento padrão do carcinoma epidermoide do canal anal:",
+   "enunciado": "Carcinoma epidermoide do canal anal de 4 cm sem metástase. Qual o tratamento inicial e quando se opera?",
    "opcoes": [
-    "Quimiorradioterapia (5-FU/capecitabina + mitomicina) com preservação esfincteriana",
-    "Amputação abdominoperineal primária",
-    "Excisão local sempre",
-    "Apenas quimioterapia"
+    "Quimiorradioterapia; na falha ou recidiva",
+    "Quimiorradioterapia; sempre após 6 semanas",
+    "Amputação do reto; de imediato",
+    "Excisão local; na recidiva inguinal",
+    "Imunoterapia; após resposta completa"
    ],
    "correta": 0,
-   "explicacao": "A cirurgia fica para persistência ou recidiva.",
+   "explicacao": "**5-FU ou capecitabina, mitomicina e radioterapia** curam a maioria e **preservam o esfíncter**. A **amputação abdominoperineal** é resgate. Excisão local serve a lesões pequenas selecionadas.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "No TNM do câncer do canal anal, tumor de 3 cm que invade a vagina é:",
+   "enunciado": "Dois tumores do canal anal: um de 3 cm que invade a vagina e outro de 6 cm sem invadir órgãos. Como ficam no T?",
    "opcoes": [
-    "T4",
-    "T2",
-    "T3",
-    "T1"
+    "T4 e T3",
+    "T2 e T3",
+    "T3 e T4",
+    "T2 e T2",
+    "T4 e T4"
    ],
    "correta": 0,
-   "explicacao": "T4 = invasão de órgão adjacente, qualquer tamanho.",
+   "explicacao": "**T1** até 2 cm, **T2** de 2 a 5 cm, **T3** acima de 5 cm e **T4** com **invasão de órgão** (vagina, uretra, bexiga), qualquer que seja o tamanho. Invasão do esfíncter não é T4.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Exame de escolha para o estadiamento locorregional (T e N) do câncer do canal anal:",
+   "enunciado": "Câncer do canal anal: a ESMO (2021) recomenda RM pélvica e PET-CT. O que cada um responde melhor?",
    "opcoes": [
-    "RM pélvica de alta resolução",
-    "Enema opaco",
-    "US transabdominal",
-    "Colonografia por TC"
+    "RM, extensão local; PET-CT, linfonodos",
+    "RM, linfonodos à distância; PET-CT, esfíncter",
+    "RM, grau histológico; PET-CT, HPV",
+    "RM, função do esfíncter; PET-CT, tamanho",
+    "RM, resposta em 7 dias; PET-CT, margens"
    ],
    "correta": 0,
-   "explicacao": "PET-CT complementa para linfonodos e planejamento da radioterapia.",
+   "explicacao": "A **RM** define **tamanho, esfíncteres e órgãos vizinhos**. O **PET-CT** ajuda em **linfonodos inguinais e pélvicos** e no planejamento da radioterapia (Rao, 2021).",
    "ref": "Gore & Levine — Outros tumores do cólon"
   },
   {
-   "enunciado": "Após quimiorradioterapia do carcinoma epidermoide anal, a avaliação definitiva da resposta:",
+   "enunciado": "Dez semanas após quimiorradioterapia por câncer anal, a RM mostra lesão residual menor, sem progressão. Qual a conduta?",
    "opcoes": [
-    "Deve aguardar, pois a regressão é lenta (até cerca de 26 semanas)",
-    "Deve ser feita com 2 semanas",
-    "É impossível por imagem",
-    "Dispensa exame clínico"
+    "Aguardar; reavaliar até 26 semanas",
+    "Amputar; há tumor residual",
+    "Repetir a radioterapia em dose plena",
+    "Biopsiar todas as semanas até negativar",
+    "Encerrar o seguimento por imagem"
    ],
    "correta": 0,
-   "explicacao": "Regressão lenta e cicatriz de baixo sinal em T2 são esperadas.",
+   "explicacao": "A regressão do **carcinoma epidermoide** é **lenta**, até cerca de **26 semanas**. Operar cedo retira o reto de quem teria resposta completa. **Progressão** antecipa a biópsia.",
    "ref": "Gore & Levine — Outros tumores do cólon"
   }
  ],
