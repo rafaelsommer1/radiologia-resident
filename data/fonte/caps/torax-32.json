@@ -4,15 +4,16 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Radiografia das cardiopatias congênitas.\n- Gurvitz M, Krieger EV, Fuller S, et al. 2025 ACC/AHA/HRS/ISACHD/SCAI guideline for the management of adults with congenital heart disease. Circulation. 2026;153(8):e115-e251. doi:10.1161/CIR.0000000000001402\n- Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554\n",
  "questoes": [
   {
-   "enunciado": "Criança cianótica com a radiografia da figura (silhueta em bota, hipofluxo). Diagnóstico mais provável:",
+   "enunciado": "Observe o coração em bota. O bebê melhora ao agachar ou dobrar os joelhos. Por quê?",
    "opcoes": [
-    "Tetralogia de Fallot",
-    "Transposição das grandes artérias",
-    "Comunicação interatrial",
-    "Persistência do canal arterial"
+    "Sobe a resistência do corpo",
+    "Cai a pressão do pulmão",
+    "Fecha a CIV",
+    "Abre o canal",
+    "Sobe a frequência"
    ],
    "correta": 0,
-   "explicacao": "Coeur en sabot.",
+   "explicacao": "Na **tetralogia de Fallot**, resistência **sistêmica** alta empurra sangue ao **pulmão**. Componentes: **CIV, estenose** do trato de saída, **aorta** a cavaleiro, **hipertrofia do VD**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas",
    "img": {
     "src": "img/rx_coracao_em_bota.jpg",
@@ -23,39 +24,42 @@
    }
   },
   {
-   "enunciado": "O aspecto de coração em bota na tetralogia de Fallot decorre de:",
+   "enunciado": "Por que a silhueta do Fallot tem cintura funda à esquerda?",
    "opcoes": [
-    "Ápice elevado por hipertrofia do VD e tronco pulmonar pequeno",
-    "Aumento do átrio esquerdo",
-    "Derrame pericárdico",
-    "Dilatação da aorta descendente"
+    "O tronco pulmonar é pequeno",
+    "A aorta é pequena",
+    "O átrio esquerdo é grande",
+    "O VE é grande",
+    "O timo é grande"
    ],
    "correta": 0,
-   "explicacao": "Concavidade no segmento do tronco.",
+   "explicacao": "O **VD** grosso **eleva** a ponta, e o tronco **pequeno** cava a borda. Pulmões com **pouco** vaso. **Atresia pulmonar com CIV** tem forma igual e mais grave.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "Arco aórtico à direita ocorre na tetralogia de Fallot em cerca de:",
+   "enunciado": "Fallot com arco à direita. Em 80 pacientes, quantos terão isso, e por que importa ao cirurgião?",
    "opcoes": [
-    "25% dos casos",
-    "1% dos casos",
-    "75% dos casos",
-    "100% dos casos"
+    "20; lado do shunt",
+    "2; posição do fígado",
+    "60; lado do coração",
+    "8; tipo de valva",
+    "40; lado do estômago"
    ],
    "correta": 0,
-   "explicacao": "Cerca de um quarto.",
+   "explicacao": "Cerca de **25%** (80 × 0,25 = **20**), em **espelho**. Muda o **lado** do acesso e do **shunt**. Também avisar **coronária** que cruza o trato de saída.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "Complicação tardia mais frequente após correção da tetralogia de Fallot, acompanhada por RM:",
+   "enunciado": "Fallot corrigido há 22 anos: RM com fração regurgitante pulmonar de 48% e VD de 170 mL/m². O que está em discussão?",
    "opcoes": [
-    "Insuficiência pulmonar com dilatação do VD",
-    "Estenose mitral",
-    "Coarctação",
-    "Pericardite constritiva"
+    "Trocar a valva pulmonar",
+    "Fechar a CIA",
+    "Colocar stent na aorta",
+    "Transplantar o pulmão",
+    "Dar alta"
    ],
    "correta": 0,
-   "explicacao": "Volumes do VD na RM.",
+   "explicacao": "O remendo deixa a **valva pulmonar** aberta: o **VD** dilata em **anos**. Volume diastólico perto de **150 a 160 mL/m²** ou sintomas orientam a troca. **Realce tardio**: arritmia.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
@@ -79,111 +83,120 @@
    }
   },
   {
-   "enunciado": "Coração ovoide com pedículo vascular estreito e hiperfluxo no recém-nascido cianótico sugere:",
+   "enunciado": "Recém-nascido azul nas primeiras horas, sem melhorar com oxigênio. Coração em ovo e mediastino estreito. O que o mantém vivo até a cirurgia?",
    "opcoes": [
-    "Transposição das grandes artérias (D-TGA)",
-    "Tetralogia de Fallot",
-    "Anomalia de Ebstein",
+    "Mistura entre os lados",
+    "Valva pulmonar aberta",
+    "Colaterais das costelas",
+    "Veia ázigos larga",
+    "Timo grande"
+   ],
+   "correta": 0,
+   "explicacao": "Na **transposição (D-TGA)**, há **dois** circuitos em paralelo. **Prostaglandina** mantém o **canal**; o **balão** alarga o **forame**. Correção: troca das **artérias**.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
+  },
+  {
+   "enunciado": "Na D-TGA, o mediastino é estreito. Como estão os vasos no axial da RM?",
+   "opcoes": [
+    "Aorta à frente da pulmonar",
+    "Pulmonar à frente da aorta",
+    "Lado a lado, aorta à direita",
+    "Um só vaso",
+    "Aorta atrás da traqueia"
+   ],
+   "correta": 0,
+   "explicacao": "A **aorta** nasce do **VD**, à **frente** e um pouco à direita; a pulmonar atrás: sobrepostas no PA. O **timo** encolhe por estresse. No normal, a **pulmonar** fica à frente.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
+  },
+  {
+   "enunciado": "Criança com silhueta em boneco de neve. Que vaso forma o lado esquerdo da cabeça do boneco?",
+   "opcoes": [
+    "Veia vertical",
+    "Aorta",
+    "Veia cava superior",
+    "Tronco pulmonar",
+    "Ázigos"
+   ],
+   "correta": 0,
+   "explicacao": "Na drenagem anômala **total supracardíaca**, as veias sobem pela **vertical**, passam pela **inominada** e descem pela **cava** (lado direito). Só aparece **depois** de meses. **CIA** é obrigatória.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
+  },
+  {
+   "enunciado": "Recém-nascido azul com edema grave e coração pequeno. Pai pergunta por que os remédios de prematuridade não funcionam. Qual a causa?",
+   "opcoes": [
+    "Veias pulmonares obstruídas",
+    "Falta de surfactante",
+    "Infecção congênita",
+    "Aspiração de mecônio",
+    "Taquipneia transitória"
+   ],
+   "correta": 0,
+   "explicacao": "Drenagem anômala **infradiafragmática**: a veia passa pelo **diafragma** e estreita no fígado. Emergência **cirúrgica**. **Coração pequeno** a separa de cardiopatias com falência.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
+  },
+  {
+   "enunciado": "Recém-nascido com coração que ocupa quase todo o tórax e pulmões escuros. Qual a anomalia, e o que a mãe pode ter usado?",
+   "opcoes": [
+    "Ebstein; lítio",
+    "Fallot; talidomida",
+    "Transposição; insulina",
+    "Truncus; aspirina",
+    "CIV; antibiótico"
+   ],
+   "correta": 0,
+   "explicacao": "O **átrio direito** gigante dá forma de **caixa**. **Pouco** fluxo ao pulmão. A ligação com **lítio** existe, com risco **pequeno**. Atresia pulmonar com septo íntegro é diferencial.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
+  },
+  {
+   "enunciado": "RM: o folheto septal da tricúspide fica 14 mm/m² abaixo da mitral. O que isso define, e que arritmia acompanha?",
+   "opcoes": [
+    "Ebstein; pré-excitação",
+    "Normal; nenhuma",
+    "Endocardite; bloqueio",
+    "Prolapso; flutter",
+    "Atresia; bradicardia"
+   ],
+   "correta": 0,
+   "explicacao": "Desnível **maior que 8 mm/m²** define **Ebstein**. Parte do **VD** vira **átrio**. **CIA** ou forame oval na maioria: **cianose** e êmbolo. **RM** mede o VD que funciona.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
+  },
+  {
+   "enunciado": "Recém-nascido cianótico com muito fluxo no pulmão e arco à direita. Que doença combina os dois mais que o Fallot?",
+   "opcoes": [
+    "Truncus arteriosus",
+    "Ebstein",
+    "Atresia tricúspide",
+    "Estenose pulmonar",
     "Coarctação"
    ],
    "correta": 0,
-   "explicacao": "Ovo deitado em um fio.",
+   "explicacao": "Arco à direita: **truncus** em cerca de **um terço**; **Fallot**, **25%**, mas com **pouco** fluxo. Uma só valva e **CIV**. Síndrome de **DiGeorge** (22q11) é associada.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "O pedículo estreito da D-TGA deve-se a:",
+   "enunciado": "Mulher de 38 anos: tronco pulmonar e VD grandes, muitos vasos, aorta pequena, átrio esquerdo normal. Por que o átrio esquerdo não cresce?",
    "opcoes": [
-    "Grandes artérias superpostas no sentido anteroposterior e timo involuído",
-    "Hipoplasia da aorta",
-    "Derrame pericárdico",
-    "Ausência de artéria pulmonar"
+    "O sangue sai à direita",
+    "A mitral é estreita",
+    "O VE é forte",
+    "A veia pulmonar é fina",
+    "O canal desvia"
    ],
    "correta": 0,
-   "explicacao": "Mais estresse com involução tímica.",
+   "explicacao": "Na **CIA**, o átrio esquerdo **esvazia** no direito. Na **CIV** e no **canal**, o sangue volta e o **dilata**. Relação de fluxo acima de **1,5** com VD grande: fechar.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "Silhueta em 'boneco de neve' sugere:",
+   "enunciado": "Observe o oclusor. Por que não usar o mesmo aparelho em defeito junto à cava superior?",
    "opcoes": [
-    "Drenagem venosa pulmonar anômala total supracardíaca",
-    "Tetralogia de Fallot",
-    "CIV",
-    "Ebstein"
+    "Falta borda para apoiar",
+    "O defeito é pequeno",
+    "O sangue flui ao contrário",
+    "A valva mitral impede",
+    "O aparelho é magnético"
    ],
    "correta": 0,
-   "explicacao": "Veia vertical, inominada e VCS dilatadas.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
-  },
-  {
-   "enunciado": "Recém-nascido com coração pequeno e edema pulmonar intenso sugere drenagem anômala total:",
-   "opcoes": [
-    "Infradiafragmática (obstruída)",
-    "Supracardíaca",
-    "Cardíaca no seio coronário",
-    "Parcial"
-   ],
-   "correta": 0,
-   "explicacao": "Obstrução venosa.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
-  },
-  {
-   "enunciado": "Cardiomegalia acentuada em forma de caixa com hipofluxo pulmonar sugere:",
-   "opcoes": [
-    "Anomalia de Ebstein",
-    "CIV",
-    "D-TGA",
-    "Persistência do canal arterial"
-   ],
-   "correta": 0,
-   "explicacao": "Átrio direito gigante.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
-  },
-  {
-   "enunciado": "Na anomalia de Ebstein há:",
-   "opcoes": [
-    "Implantação baixa da valva tricúspide com atrialização do VD",
-    "Estenose da valva mitral",
-    "Coarctação",
-    "Cavalgamento aórtico"
-   ],
-   "correta": 0,
-   "explicacao": "Apicalização tricúspide.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
-  },
-  {
-   "enunciado": "Truncus arteriosus associa-se a arco aórtico à direita em cerca de:",
-   "opcoes": [
-    "Um terço dos casos",
-    "Nunca",
-    "Todos os casos",
-    "5% dos casos"
-   ],
-   "correta": 0,
-   "explicacao": "Mais que no Fallot.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
-  },
-  {
-   "enunciado": "Comunicação interatrial típica na radiografia:",
-   "opcoes": [
-    "AD, VD e tronco pulmonar aumentados, AE normal, botão aórtico pequeno",
-    "AE e VE aumentados, aorta grande",
-    "Hipofluxo com coração em bota",
-    "Coração em caixa"
-   ],
-   "correta": 0,
-   "explicacao": "AE descomprime no AD.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
-  },
-  {
-   "enunciado": "A figura mostra oclusor de CIA, cardiomegalia e hipertensão pulmonar. O tipo de CIA passível de oclusão percutânea é o:",
-   "opcoes": [
-    "Ostium secundum",
-    "Ostium primum",
-    "Seio venoso",
-    "Seio coronário sem teto"
-   ],
-   "correta": 0,
-   "explicacao": "Os demais exigem cirurgia.",
+   "explicacao": "Só o **ostium secundum**, no meio do septo, com **bordas de 5 mm**, fecha por cateter. **Seio venoso**, **primum** e **seio coronário**: em geral **cirurgia**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas",
    "img": {
     "src": "img/rx_cia_oclusor_hipertensao_pulmonar.jpg",
@@ -194,159 +207,172 @@
    }
   },
   {
-   "enunciado": "CIA do tipo seio venoso associa-se a:",
+   "enunciado": "Angio-TC: defeito alto do septo, junto à cava superior, com VD grande. O que mais procurar?",
    "opcoes": [
-    "Drenagem venosa anômala parcial das veias pulmonares superiores direitas",
-    "Síndrome de Down",
+    "Veia pulmonar direita na cava",
+    "Canal arterial aberto",
+    "Fenda na mitral",
     "Coarctação",
-    "Ebstein"
+    "Coronária na pulmonar"
    ],
    "correta": 0,
-   "explicacao": "Associação clássica.",
+   "explicacao": "A CIA **seio venoso** vem com **drenagem anômala parcial** da veia **superior direita**. O **eco** pelo tórax muitas vezes **não** vê. Fenda na **mitral**: ostium **primum**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "Cardiopatia congênita mais comum:",
+   "enunciado": "Qual a cardiopatia congênita mais comum na criança, sem contar a valva bicúspide, e o que ocorre com as pequenas?",
    "opcoes": [
-    "Comunicação interventricular",
+    "CIV; muitas fecham sozinhas",
+    "CIA; viram Eisenmenger",
+    "Canal; calcificam",
+    "Fallot; regridem",
+    "Coarctação; somem"
+   ],
+   "correta": 0,
+   "explicacao": "A **CIV** pequena do **músculo** e muitas perimembranosas fecham na infância. A **grande** dá insuficiência cardíaca com **6 a 8 semanas**, quando a resistência pulmonar cai.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
+  },
+  {
+   "enunciado": "Homem de 45 anos com dilatação do VD sem causa. Que shunt é o mais provável, e que exame o confirma se o eco não vê?",
+   "opcoes": [
+    "CIA; RM ou eco pelo esôfago",
+    "CIV; radiografia",
+    "Canal; cintilografia óssea",
+    "Truncus; US do pescoço",
+    "Fallot; TC sem contraste"
+   ],
+   "correta": 0,
+   "explicacao": "A **CIA** passa anos sem sintomas. Pode surgir com **fibrilação atrial** ou AVC. A **RM** mede **Qp:Qs** e volumes. Procurar **drenagem anômala** parcial.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
+  },
+  {
+   "enunciado": "Shunt com átrio e ventrículo esquerdos grandes e aorta pequena. Em outro, a aorta é grande. Quais são?",
+   "opcoes": [
+    "CIV; canal arterial",
+    "Canal arterial; CIV",
+    "CIA; CIV",
+    "Canal arterial; CIA",
+    "CIA; Fallot"
+   ],
+   "correta": 0,
+   "explicacao": "O sangue **a mais** volta ao **lado esquerdo** nas duas. No **canal**, ele passa também pela **aorta** antes de desviar. Na **CIV**, desvia antes da aorta.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
+  },
+  {
+   "enunciado": "Adulto com sopro contínuo, tronco pulmonar grande e botão aórtico saliente com cálcio. Qual a lesão, e onde o contraste mostra o jato?",
+   "opcoes": [
+    "Canal arterial; pulmonar esquerda",
+    "CIV; ventrículo direito",
+    "CIA; átrio direito",
+    "Coarctação; descendente",
+    "Fístula coronária; seio coronário"
+   ],
+   "correta": 0,
+   "explicacao": "O **canal** liga a **aorta** (depois da subclávia) à **pulmonar esquerda**. Pode **calcificar**. Fecha-se por **cateter**, exceto se **Eisenmenger**.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
+  },
+  {
+   "enunciado": "Muitos vasos no pulmão com átrio esquerdo normal: que duas hipóteses, e o que as difere?",
+   "opcoes": [
+    "CIA e veia anômala; local do retorno",
+    "CIV e canal; tamanho da aorta",
+    "Fallot e Ebstein; ponta",
+    "Truncus e transposição; arco",
+    "Mitral e aórtica; sopro"
+   ],
+   "correta": 0,
+   "explicacao": "Nos shunts **antes** da mitral, o átrio esquerdo não recebe a sobrecarga. A **TC ou RM** mostra se há **veia** na cava ou **vertical**. As duas podem coexistir.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
+  },
+  {
+   "enunciado": "RM: fluxo na pulmonar de 9 L/min e na aorta de 5,8. Qual Qp:Qs, e a radiografia pode ser normal?",
+   "opcoes": [
+    "1,55; sim",
+    "0,64; sim",
+    "1,55; não",
+    "3,2; não",
+    "14,8; não"
+   ],
+   "correta": 0,
+   "explicacao": "9 ÷ 5,8 = **1,55**. O **hiperfluxo** só aparece com cerca de **2:1**. **Contraste de fase** nas duas artérias dá o valor. Acima de **1,5** com VD grande pesa no fechamento.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
+  },
+  {
+   "enunciado": "Criança com síndrome de Down e hiperfluxo pulmonar. Que defeito é o mais ligado, e que forma tem a via de saída do VE?",
+   "opcoes": [
+    "Septo AV; pescoço de ganso",
+    "CIA alta; ovo",
+    "Coarctação; número 3",
+    "Ebstein; caixa",
+    "Transposição; boneco de neve"
+   ],
+   "correta": 0,
+   "explicacao": "O defeito do **septo atrioventricular** tem **valva comum** e via de saída **alongada** (**pescoço de ganso**). No Down, a hipertensão pulmonar vem **cedo**: operar antes de 6 meses.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
+  },
+  {
+   "enunciado": "CIV antiga: agora a criança cresceu, está azul, e os vasos da periferia ficaram finos. O que significa a mudança?",
+   "opcoes": [
+    "Shunt invertido",
+    "CIV fechada",
+    "Fallot adquirido",
+    "Pneumonia crônica",
+    "Embolia"
+   ],
+   "correta": 0,
+   "explicacao": "Na síndrome de **Eisenmenger**, a resistência pulmonar supera a **sistêmica**. A radiografia passa de **hiperfluxo** a centro **grande** com **poda**. Fechar o defeito é **contraindicado**.",
+   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
+  },
+  {
+   "enunciado": "Adulto sem sintomas: tronco e pulmonar esquerda grandes, direita normal, periferia normal. Qual a causa?",
+   "opcoes": [
+    "Jato da estenose pulmonar",
+    "Hipertensão pulmonar",
     "CIA",
-    "Tetralogia de Fallot",
-    "Coarctação"
+    "Embolia crônica",
+    "Ausência do pericárdio"
    ],
    "correta": 0,
-   "explicacao": "CIV.",
+   "explicacao": "O jato segue para a **esquerda** e a dilata. Na **hipertensão**, as **duas** crescem, com poda. No **shunt**, a periferia cresce. **Dilatação idiopática**: sem gradiente.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "Shunt mais comum diagnosticado no adulto:",
+   "enunciado": "Coarctação: em que idade os entalhes nas costelas costumam aparecer, e em que costelas?",
    "opcoes": [
-    "Comunicação interatrial",
-    "CIV",
-    "Persistência do canal arterial",
-    "Truncus"
+    "Após os 5 anos; 3ª a 8ª",
+    "Ao nascer; 1ª e 2ª",
+    "Após os 60 anos; 9ª a 12ª",
+    "No feto; todas",
+    "Após os 5 anos; 1ª e 2ª"
    ],
    "correta": 0,
-   "explicacao": "CIA.",
+   "explicacao": "As **intercostais** precisam de **anos** para crescer. Borda **inferior**, parte **posterior**. Só à **direita**: estreitamento antes da **subclávia esquerda**. **Neurofibromatose** também corrói.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "CIV grande na radiografia:",
+   "enunciado": "Por que as duas primeiras costelas não têm entalhe na coarctação?",
    "opcoes": [
-    "AE, VE e tronco pulmonar aumentados com aorta normal",
-    "AE normal",
-    "Botão aórtico grande",
-    "Hipofluxo"
+    "O sangue vem da subclávia",
+    "A aorta passa longe",
+    "O osso é mais duro",
+    "A pleura protege",
+    "O músculo comprime"
    ],
    "correta": 0,
-   "explicacao": "Shunt distal à mitral.",
+   "explicacao": "As duas primeiras **intercostais** vêm do tronco **costocervical**, ramo da **subclávia**, **antes** do estreitamento: o fluxo não **inverte**. Da 3ª em diante, nascem da **aorta** baixa.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "Diferença radiográfica entre PCA e CIV:",
+   "enunciado": "Observe a RM e a TC. Que medida da RM diz se o estreitamento é importante?",
    "opcoes": [
-    "Na PCA a aorta (botão aórtico) também está aumentada",
-    "Na PCA o AE é normal",
-    "Na CIV há hipofluxo",
-    "Não há diferença possível"
+    "Fluxo de colaterais e gradiente",
+    "Espessura do VE isolada",
+    "Tamanho do fígado",
+    "Volume do átrio direito",
+    "Diâmetro da cava"
    ],
    "correta": 0,
-   "explicacao": "Fluxo extra passa pelo arco.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
-  },
-  {
-   "enunciado": "Hiperfluxo pulmonar com átrio esquerdo normal sugere shunt:",
-   "opcoes": [
-    "Atrial (CIA) ou drenagem venosa anômala",
-    "CIV",
-    "PCA",
-    "Janela aortopulmonar"
-   ],
-   "correta": 0,
-   "explicacao": "AE aumentado = shunt distal à mitral.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
-  },
-  {
-   "enunciado": "Hiperfluxo na radiografia costuma aparecer quando a relação Qp:Qs é de pelo menos cerca de:",
-   "opcoes": [
-    "2:1",
-    "1,1:1",
-    "5:1",
-    "0,5:1"
-   ],
-   "correta": 0,
-   "explicacao": "Shunts pequenos têm radiografia normal.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
-  },
-  {
-   "enunciado": "Defeito do septo atrioventricular (canal AV) associa-se a:",
-   "opcoes": [
-    "Síndrome de Down",
-    "Síndrome de Turner",
-    "Marfan",
-    "Williams"
-   ],
-   "correta": 0,
-   "explicacao": "Associação clássica.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
-  },
-  {
-   "enunciado": "Síndrome de Eisenmenger caracteriza-se por:",
-   "opcoes": [
-    "Hipertensão pulmonar com inversão do shunt e cianose",
-    "Hiperfluxo sem hipertensão",
-    "Coarctação crítica",
-    "Ebstein"
-   ],
-   "correta": 0,
-   "explicacao": "Artérias centrais dilatadas e poda.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
-  },
-  {
-   "enunciado": "Dilatação do tronco e da artéria pulmonar esquerda com vascularização periférica normal sugere:",
-   "opcoes": [
-    "Estenose valvar pulmonar",
-    "Tetralogia de Fallot",
-    "CIA",
-    "Hipertensão venosa"
-   ],
-   "correta": 0,
-   "explicacao": "Jato dirigido à esquerda.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
-  },
-  {
-   "enunciado": "Erosões costais na coarctação são tipicamente:",
-   "opcoes": [
-    "Nas bordas inferiores da 3ª à 8ª costelas",
-    "Nas bordas superiores das costelas 1 e 2",
-    "Difusas em todas as costelas",
-    "Apenas nas costelas flutuantes"
-   ],
-   "correta": 0,
-   "explicacao": "Colaterais intercostais; 1ª e 2ª poupadas.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
-  },
-  {
-   "enunciado": "A 1ª e a 2ª costelas são poupadas na coarctação porque:",
-   "opcoes": [
-    "Suas artérias intercostais não nascem da aorta",
-    "São mais calcificadas",
-    "Não têm sulco costal",
-    "Ficam acima do arco"
-   ],
-   "correta": 0,
-   "explicacao": "Nascem do tronco costocervical.",
-   "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
-  },
-  {
-   "enunciado": "Na figura (RM e angio-TC), o achado típico da coarctação no painel A localiza-se:",
-   "opcoes": [
-    "No istmo aórtico",
-    "Na raiz aórtica",
-    "Na aorta abdominal",
-    "No tronco braquiocefálico"
-   ],
-   "correta": 0,
-   "explicacao": "Estreitamento justaductal.",
+   "explicacao": "O estreitamento fica no **istmo**. **Contraste de fase** mostra **aumento** de fluxo na descendente **baixa** (colaterais) e estima o **gradiente**. Avaliar arco e **valva**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas",
    "img": {
     "src": "img/rm_tc_coarctacao_aorta.jpg",
@@ -357,15 +383,16 @@
    }
   },
   {
-   "enunciado": "Complicação após correção de coarctação visível no painel D da figura anterior e na angiografia desta figura:",
+   "enunciado": "Observe a angiografia após correção. Que exame de rotina acha essas complicações antes dos sintomas?",
    "opcoes": [
-    "Recoarctação e pseudoaneurisma",
-    "Dissecção tipo A obrigatória",
-    "Estenose mitral",
-    "Derrame pericárdico"
+    "RM ou TC periódica",
+    "Radiografia a cada 10 anos",
+    "Só medir a pressão",
+    "Cintilografia óssea",
+    "US do abdome"
    ],
    "correta": 0,
-   "explicacao": "Seguimento por RM ou TC.",
+   "explicacao": "**Recoarctação** e **aneurisma** ou pseudoaneurisma no local, sobretudo com **remendo**. RM ou TC a cada **3 a 5 anos**. Pressão alta pode **persistir** mesmo sem estreitamento.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas",
    "img": {
     "src": "img/x_recoarctacao.jpg",
@@ -376,39 +403,42 @@
    }
   },
   {
-   "enunciado": "Sinal do '3 invertido' (ou 'E') aparece na coarctação:",
+   "enunciado": "Radiografia: borda esquerda do arco com três curvas. O que é cada parte do número 3?",
    "opcoes": [
-    "No esofagograma",
-    "Na RM",
-    "Na ultrassonografia",
-    "No ECG"
+    "Antes, estreitamento, depois",
+    "Aorta, coração, fígado",
+    "Subclávia, veia, timo",
+    "Traqueia, hilo, ponta",
+    "Arco, tronco, aurícula"
    ],
    "correta": 0,
-   "explicacao": "Impressões no esôfago.",
+   "explicacao": "A curva de cima é a **aorta/subclávia** dilatada; o entalhe, a **coarctação**; a de baixo, a dilatação **após**. No **esofagograma**, a marca é invertida: **E**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "A coarctação associa-se a:",
+   "enunciado": "Coarctação corrigida, dor de cabeça súbita. Que complicação associada, fora do tórax, pensar?",
    "opcoes": [
-    "Valva aórtica bicúspide, Turner e aneurismas cerebrais",
-    "Down e canal AV",
-    "Marfan e ectasia anuloaórtica",
-    "Kartagener"
+    "Aneurisma cerebral roto",
+    "Tumor da hipófise",
+    "Sinusite",
+    "Enxaqueca",
+    "Trombose do seio"
    ],
    "correta": 0,
-   "explicacao": "Associações clássicas.",
+   "explicacao": "**Aneurismas** cerebrais em cerca de **10%**. Associam-se **valva bicúspide**, **Turner** e **CIV**. Pressão alta persistente aumenta o risco. **Angio-RM** do crânio é opção.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "A radiografia da figura mostra aorta descendente à direita. O arco à direita com ramificação em imagem em espelho associa-se a:",
+   "enunciado": "Observe a aorta que desce à direita. Se os ramos forem em espelho, o que procurar no coração?",
    "opcoes": [
-    "Cardiopatia congênita cianótica (Fallot, truncus)",
-    "Nenhuma doença",
-    "Coarctação",
-    "Sequestro pulmonar"
+    "Fallot",
+    "Estenose mitral",
+    "Pericardite",
+    "Mixoma",
+    "Amiloidose"
    ],
    "correta": 0,
-   "explicacao": "Já com subclávia aberrante é geralmente isolado.",
+   "explicacao": "Arco à direita em **espelho**: cardiopatia em mais de **90%** (**Fallot**, truncus). Com subclávia **aberrante**: poucas, mas risco de **anel**. Descrever sempre os **ramos**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas",
    "img": {
     "src": "img/rx_aorta_descendente_direita.jpg",
@@ -419,111 +449,120 @@
    }
   },
   {
-   "enunciado": "Anel vascular completo mais comum:",
+   "enunciado": "Bebê com estridor e engasgos: marcas nos dois lados do esôfago e traqueia estreita. Que anel é, e que lado costuma ser maior?",
    "opcoes": [
-    "Duplo arco aórtico",
-    "Subclávia direita aberrante",
-    "Arco à direita em espelho",
-    "Sling da pulmonar"
+    "Duplo arco; direito",
+    "Duplo arco; esquerdo",
+    "Arco direito; esquerdo",
+    "Pulmonar aberrante; direito",
+    "Ducto; esquerdo"
    ],
    "correta": 0,
-   "explicacao": "Estridor e disfagia.",
+   "explicacao": "O **duplo arco** é o anel **completo** mais comum. Corta-se o arco **menor**, em geral o **esquerdo**. **TC** mostra os dois arcos e **quatro** ramos simétricos.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "Anomalia do arco aórtico mais comum:",
+   "enunciado": "Variante do arco em 1 de cada 100 pessoas, quase sempre sem sintomas, com subclávia atrás do esôfago. Que nervo muda de trajeto?",
    "opcoes": [
-    "Subclávia direita aberrante com arco à esquerda",
-    "Duplo arco",
-    "Arco à direita em espelho",
-    "Arco cervical"
+    "Laríngeo direito",
+    "Frênico esquerdo",
+    "Vago esquerdo",
+    "Laríngeo esquerdo",
+    "Simpático"
    ],
    "correta": 0,
-   "explicacao": "Geralmente assintomática.",
+   "explicacao": "Na **subclávia direita aberrante**, o laríngeo direito vai **direto** à laringe (**não recorrente**): risco em cirurgia da **tireoide**. **Down** é mais comum. Disfagia é rara.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "Dilatação na origem de subclávia aberrante é chamada de:",
+   "enunciado": "Saliência de 28 mm na origem de subclávia aberrante em adulto. Como se chama e que risco tem?",
    "opcoes": [
-    "Divertículo de Kommerell",
-    "Divertículo ductal",
-    "Sinal do 3",
-    "Kerley"
+    "Kommerell; ruptura e dissecção",
+    "Zenker; aspiração",
+    "Divertículo do ducto; nenhum",
+    "Meckel; sangramento",
+    "Pseudoaneurisma; infecção"
    ],
    "correta": 0,
-   "explicacao": "Pode comprimir esôfago.",
+   "explicacao": "O divertículo de **Kommerell** é resto do **quarto arco** dorsal. Pode comprimir **esôfago** e traqueia. Acima de cerca de **30 mm** na origem, discutir **cirurgia**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "O lado do arco aórtico na radiografia é inferido principalmente por:",
+   "enunciado": "Radiografia de criança: a traqueia tem marca à direita e se desvia à esquerda. De que lado está o arco?",
    "opcoes": [
-    "Desvio da traqueia para o lado oposto ao do arco",
-    "Posição do estômago",
-    "Tamanho do coração",
-    "Posição da ponta cardíaca"
+    "Direito",
+    "Esquerdo",
+    "Dos dois lados",
+    "Não há arco",
+    "Não se pode dizer"
    ],
    "correta": 0,
-   "explicacao": "Também posição da aorta descendente.",
+   "explicacao": "O arco **empurra** a traqueia para o **outro** lado e deixa **marca**. A **aorta descendente** costuma acompanhar o lado. Traqueia reta com marca dos **dois** lados: **duplo arco**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "Dextrocardia com situs solitus (dextroversão isolada):",
+   "enunciado": "Dois pacientes com ponta do coração à direita: A tem estômago à direita; B, à esquerda. Em qual a cardiopatia é mais provável?",
    "opcoes": [
-    "Tem alta associação com cardiopatia congênita",
-    "Nunca tem cardiopatia",
-    "É a forma da síndrome de Kartagener",
-    "Associa-se a asplenia sempre"
+    "B",
+    "A",
+    "Igual",
+    "Nenhum",
+    "Só com asplenia"
    ],
    "correta": 0,
-   "explicacao": "Situs inversus totalis tem baixa associação.",
+   "explicacao": "**A**: *situs inversus* **total**: cerca de **3% a 5%**; pensar em **Kartagener**. **B**: dextrocardia com abdome **normal**: cardiopatia na **maioria**. Conferir se não é erro de **lado**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "Interrupção da veia cava inferior com continuação pela ázigo associa-se a:",
+   "enunciado": "TC: cava inferior some acima dos rins e a ázigos é larga. Há vários baços. Que conjunto é, e o que confere no pulmão?",
    "opcoes": [
-    "Isomerismo esquerdo (poliesplenia)",
-    "Isomerismo direito (asplenia)",
-    "Tetralogia de Fallot",
-    "Coarctação"
+    "Isomerismo esquerdo; dois lobos de cada lado",
+    "Isomerismo direito; três lobos de cada lado",
+    "Situs normal; três e dois",
+    "Situs inverso; dois e três",
+    "Cimitarra; um lobo"
    ],
    "correta": 0,
-   "explicacao": "Ázigo dilatada.",
+   "explicacao": "**Poliesplenia**: brônquios **longos** dos dois lados, **ázigos** que substitui a cava. **Asplenia**: três lobos, cardiopatia **grave** e infecções. Ázigos larga pode simular **linfonodo**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "Shunt de Blalock-Taussig clássico pode deixar na radiografia:",
+   "enunciado": "Adulto com Fallot corrigido tem entalhes só nas costelas direitas, da 3ª à 6ª. Que cirurgia antiga explica?",
    "opcoes": [
-    "Toracotomia lateral e erosão costal unilateral",
-    "Calcificação pericárdica",
-    "Coração em caixa",
-    "Hiperfluxo unilateral obrigatório"
+    "Subclávia usada como ponte",
+    "Remendo no trato de saída",
+    "Troca da valva aórtica",
+    "Marca-passo",
+    "Fechamento do canal"
    ],
    "correta": 0,
-   "explicacao": "Subclávia usada no shunt.",
+   "explicacao": "No **Blalock-Taussig clássico**, a **subclávia** é ligada à **pulmonar**: o braço vive de **colaterais** das intercostais. O **modificado** usa **tubo** e não corta a artéria.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "Padrão de referência para volumes e função do VD e quantificação de shunt no adulto congênito:",
+   "enunciado": "Adulto com CIA, regurgitação pulmonar e VD grande. Que exame único mede fluxo, regurgitação e volumes sem radiação?",
    "opcoes": [
-    "RM cardíaca",
+    "RM",
+    "TC",
     "Radiografia",
-    "Cintilografia óssea",
-    "Ultrassonografia abdominal"
+    "Cintilografia",
+    "Cateterismo"
    ],
    "correta": 0,
-   "explicacao": "Também regurgitação pulmonar.",
+   "explicacao": "**Cine** dá volumes; **contraste de fase** dá **Qp:Qs** e fração **regurgitante**; **realce tardio** dá fibrose. **TC** para **stent**, coronária e quem não pode fazer RM.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   },
   {
-   "enunciado": "A diretriz ACC/AHA 2025 para adultos com cardiopatia congênita substituiu a diretriz de:",
+   "enunciado": "Um serviço usa a diretriz de 2018 para cardiopatia congênita no adulto. O que a substituiu, e que evidências ela reúne?",
    "opcoes": [
-    "2018",
-    "2008",
-    "2020 da ESC",
-    "2023"
+    "ACC/AHA 2025; de 2017 a 2024",
+    "ESC 2020; de 2000 a 2010",
+    "ACC/AHA 2022; de 2010 a 2015",
+    "ESC 2015; de 1990 a 2014",
+    "ACC/AHA 2020; de 2015 a 2019"
    ],
    "correta": 0,
-   "explicacao": "Gurvitz 2025.",
+   "explicacao": "A diretriz **2025** (Gurvitz) atualiza **imagem**, seguimento e **reintervenção** em Fallot, transposição, coarctação e Ebstein. A europeia vigente citada é a **ESC 2020**.",
    "ref": "Webb & Higgins — Radiografia das cardiopatias congênitas"
   }
  ],

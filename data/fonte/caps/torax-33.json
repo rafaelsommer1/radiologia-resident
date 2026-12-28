@@ -4,171 +4,185 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Valvopatias.\n- Praz F, Borger MA, Lanz J, et al. 2025 ESC/EACTS guidelines for the management of valvular heart disease. Eur Heart J. 2025;46(44):4635-4736. doi:10.1093/eurheartj/ehaf194\n- Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 ESC guidelines for the management of endocarditis. Eur Heart J. 2023;44(39):3948-4042. doi:10.1093/eurheartj/ehad193\n- Fowler VG, Durack DT, Selton-Suty C, et al. The 2023 Duke-International Society for Cardiovascular Infectious Diseases criteria for infective endocarditis: updating the modified Duke criteria. Clin Infect Dis. 2023;77(4):518-526. doi:10.1093/cid/ciad271\n",
  "questoes": [
   {
-   "enunciado": "Exame de primeira linha na avaliação das valvopatias:",
+   "enunciado": "Sopro novo em idoso. O eco é ruim por enfisema. Que exame mede a regurgitação, e qual mede o cálcio?",
    "opcoes": [
-    "Ecocardiograma",
-    "TC cardíaca",
-    "RM cardíaca",
-    "Radiografia de tórax"
+    "RM; TC",
+    "TC; RM",
+    "RM; radiografia",
+    "PET; TC",
+    "TC; PET"
    ],
    "correta": 0,
-   "explicacao": "TC e RM complementam.",
+   "explicacao": "O **eco** é a **primeira** linha. **RM**: volumes, **fluxo** e fibrose. **TC**: **cálcio**, anel e plano de **cateter**. Usar quando o eco é **limitado** ou **discorda** da clínica.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Papel principal do escore de cálcio da valva aórtica na TC:",
+   "enunciado": "Mulher: área aórtica de 0,8 cm², gradiente médio de 28 mmHg, fluxo baixo. O escore de cálcio é 1.750. O que concluir?",
    "opcoes": [
-    "Confirmar estenose grave na discordância do eco (baixo fluxo, baixo gradiente)",
-    "Medir a fração de ejeção",
-    "Quantificar insuficiência mitral",
-    "Avaliar o pericárdio"
+    "Estenose grave",
+    "Estenose moderada",
+    "Estenose leve",
+    "Erro de área; repetir em 5 anos",
+    "Só insuficiência"
    ],
    "correta": 0,
-   "explicacao": "Agatston sem contraste.",
+   "explicacao": "**Mulher**: grave **provável** com **1.200** ou mais; homem, **2.000**. Resolve a **discordância** entre área e gradiente. TC **sem contraste**, sincronizada, método **Agatston**.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Os limiares de escore de cálcio aórtico para estenose grave são:",
+   "enunciado": "Homem e mulher têm escore de cálcio aórtico de 1.500 e mesma dúvida no eco. Em quem a estenose grave é provável?",
    "opcoes": [
-    "Mais baixos em mulheres que em homens",
-    "Iguais nos dois sexos",
-    "Mais altos em mulheres",
-    "Independentes do sexo e da idade"
+    "Na mulher",
+    "No homem",
+    "Nos dois",
+    "Em nenhum",
+    "Só se houver sintomas"
    ],
    "correta": 0,
-   "explicacao": "Ex.: cerca de 2.000 UA em homens e 1.200 UA em mulheres.",
+   "explicacao": "A mulher tem mais **fibrose** e menos **cálcio** para a mesma obstrução. Cortes: **1.200** e **2.000 UA**. Pouco cálcio não exclui em **jovem** com bicúspide ou **reumática**.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "A planimetria da área valvar aórtica na TC, comparada com a área efetiva do eco:",
+   "enunciado": "Área da valva aórtica: 1,15 cm² na TC e 0,95 no eco. Por que diferem?",
    "opcoes": [
-    "Tende a superestimá-la",
-    "É sempre idêntica",
-    "Tende a subestimá-la muito",
-    "Não pode ser feita"
+    "O jato se contrai",
+    "Erro de um dos métodos",
+    "A TC mede na diástole",
+    "O eco mede o anel",
+    "A TC inclui a aorta"
    ],
    "correta": 0,
-   "explicacao": "Área anatômica maior que a efetiva.",
+   "explicacao": "O jato **contrai** após a valva: área **efetiva** (eco) é **menor** que a **anatômica** (TC). Além disso, o eco supõe via de saída **redonda**. Não aplicar o corte de **1,0** direto na TC.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Na estenose aórtica, o realce tardio na RM indica:",
+   "enunciado": "Estenose aórtica: RM com realce tardio no meio da parede. O que isso acrescenta?",
    "opcoes": [
-    "Fibrose miocárdica de substituição e pior prognóstico",
-    "Edema agudo",
-    "Trombo",
-    "Achado normal"
+    "Fibrose e pior evolução",
+    "Infarto por placa na coronária",
+    "Miocardite ativa",
+    "Trombo na parede",
+    "Amiloidose certa"
    ],
    "correta": 0,
-   "explicacao": "Prognóstico.",
+   "explicacao": "O realce **no meio** da parede marca **fibrose** de substituição e mais **mortalidade**, mesmo após a troca. **Subendocárdico**: infarto. **Difuso** com T1 alto: **amiloidose**, comum em idosos.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Cardiopatia congênita mais comum do adulto:",
+   "enunciado": "Jovem com valva aórtica que abre em boca de peixe. O que examinar além da valva, e em quem mais?",
    "opcoes": [
-    "Valva aórtica bicúspide",
-    "CIA",
+    "Aorta; parentes de primeiro grau",
+    "Rins; vizinhos",
+    "Fígado; só os filhos homens",
+    "Tireoide; ninguém",
+    "Pulmões; cônjuge"
+   ],
+   "correta": 0,
+   "explicacao": "A **bicúspide** ocorre em cerca de **1% a 2%**. **Aortopatia** pode crescer mesmo com valva **boa**. Rastrear **familiares** com **eco**. **Coarctação** deve ser excluída.",
+   "ref": "Webb & Higgins — Valvopatias"
+  },
+  {
+   "enunciado": "Bicúspide com fusão entre as cúspides coronarianas direita e esquerda. Que lesão do arco está mais ligada a esse tipo?",
+   "opcoes": [
     "Coarctação",
-    "Tetralogia de Fallot"
+    "Duplo arco",
+    "Subclávia aberrante",
+    "Takayasu",
+    "Canal arterial"
    ],
    "correta": 0,
-   "explicacao": "Com aortopatia associada.",
+   "explicacao": "Fusão **direita com esquerda**: cerca de **70% a 80%**; ligada à **coarctação**. **Direita com não coronariana**: mais **estenose** ou insuficiência cedo. Ver em **sístole**: a rafe simula três.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Padrão de fusão mais comum na valva bicúspide:",
+   "enunciado": "Menina com Turner e valva bicúspide tem ascendente de 32 mm. Por que esse valor preocupa?",
    "opcoes": [
-    "Coronariana direita com coronariana esquerda",
-    "Coronariana direita com não coronariana",
-    "Coronariana esquerda com não coronariana",
-    "Fusão das três"
+    "Ela tem corpo pequeno",
+    "É o corte geral para cirurgia",
+    "É normal em qualquer adulto",
+    "Indica infecção",
+    "Indica coarctação"
    ],
    "correta": 0,
-   "explicacao": "Rafe entre as coronarianas.",
+   "explicacao": "Na síndrome de **Turner**, usar o valor **indexado**: acima de **25 mm/m²** é alto risco de **dissecção**. **Bicúspide** e **coarctação** somam. Seguir com RM.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "A valva aórtica bicúspide associa-se a:",
+   "enunciado": "RM na raiz da aorta: 110 mL para a frente e 44 mL para trás. Qual a fração regurgitante?",
    "opcoes": [
-    "Aortopatia da ascendente, coarctação e Turner",
-    "Prolapso tricúspide",
-    "Doença carcinoide",
-    "Calcificação caseosa"
+    "40%",
+    "29%",
+    "60%",
+    "44%",
+    "2,5%"
    ],
    "correta": 0,
-   "explicacao": "Rastrear aorta e familiares.",
+   "explicacao": "44 ÷ 110 = **40%**. **Contraste de fase** perpendicular ao vaso, logo acima da valva. Cerca de **30%** já se liga a pior evolução; **50%** ou mais: grave.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Método de RM para quantificar a fração regurgitante aórtica:",
+   "enunciado": "Insuficiência aórtica com fração de 52% na RM, sem sintomas. Que outro dado da RM pesa para operar?",
    "opcoes": [
-    "Contraste de fase na aorta ascendente",
-    "Realce tardio",
-    "T2 STIR",
-    "Difusão"
+    "Volume sistólico final do VE",
+    "Volume do átrio direito",
+    "Espessura do pericárdio",
+    "Diâmetro da cava",
+    "Cálcio coronário"
    ],
    "correta": 0,
-   "explicacao": "Fluxo retrógrado diastólico.",
+   "explicacao": "**50%** ou mais costuma indicar **grave**. VE que **não esvazia** e **ejeção** em queda (55% ou menos) pesam. Medir também a **aorta**. O corte exato varia com o método.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Fração regurgitante aórtica pela RM que costuma indicar insuficiência grave:",
+   "enunciado": "Insuficiência aórtica com folhetos normais na TC. Onde está a causa, e que três doenças lembrar?",
    "opcoes": [
-    "50% ou mais",
-    "5%",
-    "10%",
-    "Qualquer valor acima de zero"
+    "Raiz; Marfan, dissecção, aortite",
+    "Folheto; reumática, infecção, cálcio",
+    "Mitral; prolapso, corda, infarto",
+    "Coronária; placa, trombo, fístula",
+    "Septo; hipertrofia, CIV, abscesso"
    ],
    "correta": 0,
-   "explicacao": "Junto com volumes do VE.",
+   "explicacao": "A raiz **larga** afasta os folhetos: jato **central**. **Ectasia anuloaórtica** é típica de Marfan. **Aortite**: células gigantes, sífilis, **espondilite**. Pode-se poupar a valva.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Causa de insuficiência aórtica pela raiz:",
+   "enunciado": "Mulher de 40 anos com mitral que abre como boca de peixe e comissuras fundidas. O que na TC afasta a forma degenerativa?",
    "opcoes": [
-    "Ectasia anuloaórtica (Marfan)",
-    "Estenose mitral",
-    "Carcinoide",
-    "Prolapso mitral"
+    "Fusão das comissuras",
+    "Cálcio no anel",
+    "Átrio grande",
+    "Idade alta",
+    "Sopro"
    ],
    "correta": 0,
-   "explicacao": "Também dissecção e aortite.",
+   "explicacao": "A **reumática** funde **comissuras**, engrossa folhetos e **cordas**: serve o **balão**. A **degenerativa** é cálcio do **anel** que avança, sem fusão: balão **não** ajuda.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Causa mais comum de estenose mitral:",
+   "enunciado": "Estenose mitral: falha na aurícula esquerda na fase arterial; após 60 segundos, ela enche. O que era?",
    "opcoes": [
-    "Febre reumática",
-    "Calcificação do anel",
-    "Prolapso",
-    "Endocardite"
+    "Fluxo lento",
+    "Trombo",
+    "Mixoma",
+    "Músculo pectíneo",
+    "Metástase"
    ],
    "correta": 0,
-   "explicacao": "Fusão comissural.",
+   "explicacao": "O sangue **parado** enche **tarde**. **Trombo**: falha **nas duas** fases. A segunda fase leva a especificidade perto de **100%**. **Mixoma**: no **septo**, pedículo.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Na angio-TC de paciente com estenose mitral, falha de enchimento no apêndice atrial esquerdo deve ser diferenciada de mistura incompleta por:",
+   "enunciado": "Observe o cálcio na TC sem contraste. Que dado diz se é do anel ou do folheto?",
    "opcoes": [
-    "Imagens tardias",
-    "Escore de cálcio",
-    "Contraste de fase",
-    "Difusão"
+    "Forma em C na periferia",
+    "Quantidade total",
+    "Densidade em UH",
+    "Idade do paciente",
+    "Tamanho do coração"
    ],
    "correta": 0,
-   "explicacao": "Trombo persiste na fase tardia.",
-   "ref": "Webb & Higgins — Valvopatias"
-  },
-  {
-   "enunciado": "A TC sem contraste da figura mostra calcificação na topografia:",
-   "opcoes": [
-    "Da valva/anel mitral",
-    "Pericárdica",
-    "Coronariana",
-    "Da aorta ascendente"
-   ],
-   "correta": 0,
-   "explicacao": "Calcificação mitral.",
+   "explicacao": "No **anel**: **C** na base, junto à parede **posterior**. No **folheto**: linhas que se movem na luz, da **reumática**. Muito cálcio complica a **prótese** por cateter.",
    "ref": "Webb & Higgins — Valvopatias",
    "img": {
     "src": "img/tc_calcificacao_anel_mitral.jpg",
@@ -179,111 +193,120 @@
    }
   },
   {
-   "enunciado": "Calcificação caseosa do anel mitral:",
+   "enunciado": "Massa oval na base da parede posterior do VE: borda de cálcio, centro denso, sem realce, em idosa. O que fazer?",
    "opcoes": [
-    "Simula tumor ou abscesso, mas é benigna",
-    "É maligna",
-    "Exige biópsia sempre",
-    "Ocorre só em crianças"
+    "Seguir; é benigna",
+    "Operar já",
+    "Antibiótico",
+    "Quimioterapia",
+    "Biópsia"
    ],
    "correta": 0,
-   "explicacao": "Centro liquefeito com borda calcificada.",
+   "explicacao": "A calcificação **caseosa** do anel simula **tumor** e **abscesso**. TC **sem** contraste resolve. Na RM, centro **escuro** e borda que pode realçar. Sem febre, sem crescimento.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "A calcificação do anel mitral é mais comum em:",
+   "enunciado": "Dois pacientes com cálcio no anel mitral: um de 82 anos; outro de 38. O que procurar no segundo?",
    "opcoes": [
-    "Idosos e doença renal crônica",
-    "Crianças",
-    "Atletas jovens",
-    "Gestantes"
+    "Doença do rim",
+    "Febre reumática",
+    "Endocardite",
+    "Marfan sem rim doente",
+    "Tumor"
    ],
    "correta": 0,
-   "explicacao": "Degenerativa.",
+   "explicacao": "O cálcio do anel é da **idade**. No **jovem**, pensar em **rim crônico**, com **hiperparatireoidismo**, ou radiação. Marca aterosclerose e **AVC**.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Insuficiência mitral secundária (funcional) caracteriza-se por:",
+   "enunciado": "VE dilatado com folhetos finos e insuficiência mitral. Qual o mecanismo, e que tratamento vem antes do reparo?",
    "opcoes": [
-    "Folhetos normais com dilatação do VE ou do AE",
-    "Ruptura de cordas",
-    "Prolapso mixomatoso",
-    "Vegetação"
+    "Papilar afastado; remédio",
+    "Corda rota; antibiótico",
+    "Cálcio; balão",
+    "Fusão; penicilina",
+    "Perfuração; anticoagulante"
    ],
    "correta": 0,
-   "explicacao": "Cardiomiopatia isquêmica ou dilatada.",
+   "explicacao": "A **secundária** puxa os folhetos para **baixo**. Forma **atrial**: anel largo por **fibrilação**. Remédios e **ressincronização** antes do reparo **borda a borda**. **Primária**: folheto doente.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Prolapso mitral é definido por:",
+   "enunciado": "RM em eixo longo: folheto posterior passa 3 mm do anel na sístole. É prolapso? Por que não usar quatro câmaras isolado?",
    "opcoes": [
-    "Deslocamento do folheto além do plano do anel para o AE na sístole",
-    "Espessamento sem movimento",
-    "Fusão comissural",
-    "Calcificação do anel"
+    "Sim; o anel em sela engana",
+    "Não; exige 10 mm",
+    "Sim; as câmaras são iguais",
+    "Não; só na diástole",
+    "Sim; falta contraste"
    ],
    "correta": 0,
-   "explicacao": "Avaliar em eixo longo.",
+   "explicacao": "**2 mm** ou mais além do **anel**, no eixo longo de **três câmaras**. O anel tem forma de **sela**: em quatro câmaras, há falso prolapso. **Flail**: a ponta vira ao átrio.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Disjunção do anel mitral associa-se na RM a:",
+   "enunciado": "Mulher de 32 anos com prolapso dos dois folhetos e arritmia. A RM mostra espaço entre o anel e a parede. Que realce aumenta o risco?",
    "opcoes": [
-    "Realce tardio nos papilares e parede inferolateral basal, e arritmias",
-    "Derrame pericárdico",
-    "Trombo apical",
-    "Estenose aórtica"
+    "Nos papilares",
+    "Na ponta do VE",
+    "No pericárdio",
+    "No VD livre",
+    "No átrio direito"
    ],
    "correta": 0,
-   "explicacao": "Associação com prolapso.",
+   "explicacao": "A **disjunção** do anel **estica** papilares e parede basal: **fibrose** e **arritmia ventricular**. Descrever a **distância** em sístole. Pode existir **sem** prolapso.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Na RM, o volume regurgitante mitral pode ser calculado por:",
+   "enunciado": "RM: VE ejeta 120 mL na cine; o fluxo para a frente na aorta é 78 mL. Qual o volume regurgitante mitral e a fração?",
    "opcoes": [
-    "Volume sistólico do VE (cine) menos fluxo anterógrado aórtico (contraste de fase)",
-    "Realce tardio",
-    "Escore de cálcio",
-    "Perfusão de primeira passagem"
+    "42 mL; 35%",
+    "42 mL; 54%",
+    "78 mL; 65%",
+    "198 mL; 60%",
+    "42 mL; 12%"
    ],
    "correta": 0,
-   "explicacao": "Método indireto.",
+   "explicacao": "120 - 78 = **42 mL**; 42 ÷ 120 = **35%**. Vale se não há **CIV**. Método **indireto**, bom para jatos **excêntricos** e múltiplos, difíceis no **eco**.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Refluxo de contraste para a VCI e veias hepáticas na angio-TC sugere:",
+   "enunciado": "Angio-TC a 5 mL/s pelo braço: contraste nas veias do fígado, VD e átrio direito normais. O que é provável?",
    "opcoes": [
-    "Insuficiência tricúspide",
-    "Estenose aórtica",
-    "Estenose mitral",
-    "Prolapso mitral"
+    "Efeito da injeção",
+    "Insuficiência tricúspide grave",
+    "Tamponamento",
+    "Trombo na cava",
+    "Cirrose"
    ],
    "correta": 0,
-   "explicacao": "Também depende da via e da velocidade de injeção.",
+   "explicacao": "O **refluxo** sugere **insuficiência tricúspide** quando a injeção é **lenta** e as câmaras direitas são **grandes**. Injeção **rápida** gera refluxo leve. Confirmar com **eco**.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Doença carcinoide acomete tipicamente as valvas:",
+   "enunciado": "Homem com diarreia e rubor: folhetos da tricúspide espessos, abertos e fixos. O que há no abdome, e por que a mitral é normal?",
    "opcoes": [
-    "Tricúspide e pulmonar",
-    "Aórtica e mitral",
-    "Só aórtica",
-    "Só mitral"
+    "Metástase; o pulmão inativa",
+    "Cálculo no rim; o VE protege",
+    "Cirrose; a mitral é grossa",
+    "Cisto; o sangue é rápido",
+    "Linfoma; a aorta filtra"
    ],
    "correta": 0,
-   "explicacao": "Lado direito.",
+   "explicacao": "O **carcinoide** produz **serotonina**, destruída no **pulmão**: poupa a esquerda. Exceções: **forame oval** ou tumor do **pulmão**. Atinge também a **pulmonar**.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "A radiografia da figura mostra prótese aórtica do tipo:",
+   "enunciado": "Observe a prótese. Os dois discos deveriam abrir. Que exame mede o ângulo de cada disco?",
    "opcoes": [
-    "Mecânica de duplo folheto",
-    "Bola em gaiola",
-    "Biológica sem suporte",
-    "TAVI"
+    "Fluoroscopia ou TC",
+    "RM com contraste",
+    "Cintilografia",
+    "US do abdome",
+    "Radiografia única"
    ],
    "correta": 0,
-   "explicacao": "As mecânicas mais usadas.",
+   "explicacao": "A prótese é mecânica de **dois discos**. Disco que **não** abre: **trombo** ou **pannus**. A **TC** mostra o motivo; a **fluoroscopia** é rápida e com pouca dose.",
    "ref": "Webb & Higgins — Valvopatias",
    "img": {
     "src": "img/rx_protese_aortica_mecanica_duplo_folheto.jpg",
@@ -294,27 +317,29 @@
    }
   },
   {
-   "enunciado": "Prótese que exige anticoagulação por toda a vida:",
+   "enunciado": "Mulher de 28 anos quer engravidar e precisa trocar a valva. Que problema tem a mecânica, e qual o da biológica?",
    "opcoes": [
-    "Mecânica",
-    "Biológica sem suporte",
-    "Homoenxerto",
-    "Autoenxerto pulmonar"
+    "Anticoagulante; desgaste",
+    "Desgaste; anticoagulante",
+    "Infecção; rejeição",
+    "Ruído; alergia",
+    "Peso; infecção"
    ],
    "correta": 0,
-   "explicacao": "Biológicas degeneram com o tempo.",
+   "explicacao": "**Mecânica**: **varfarina** por toda a vida, com risco ao feto e à mãe. **Biológica**: **degenera** em 10 a 15 anos, mais rápido no **jovem**; depois, **valva na valva**.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Na radiografia de perfil da figura há prótese mitral mecânica e TAVI. A prótese mitral projeta-se em relação à linha carina-ápice:",
+   "enunciado": "Observe o perfil com prótese mitral, TAVI e marca-passo. Qual está acima da linha entre carina e ponta?",
    "opcoes": [
-    "Abaixo e atrás",
-    "Acima e à frente",
-    "Sobre o arco aórtico",
-    "No espaço retroesternal"
+    "TAVI",
+    "Prótese mitral",
+    "As duas",
+    "Nenhuma",
+    "Só o eletrodo"
    ],
    "correta": 0,
-   "explicacao": "Aórtica acima e à frente.",
+   "explicacao": "A **aórtica** (TAVI, em **armação** de stent) fica **acima e à frente**. A **mitral**, **abaixo e atrás**. O eletrodo do **VD** aponta para a frente e para baixo.",
    "ref": "Webb & Higgins — Valvopatias",
    "img": {
     "src": "img/rx_protese_mitral_mecanica_tavi_perfil.jpg",
@@ -345,27 +370,29 @@
    }
   },
   {
-   "enunciado": "Tecido hipoatenuante sobre os folhetos de prótese, restringindo a mobilidade, sugere:",
+   "enunciado": "Prótese mecânica com gradiente alto. TC: massa junto ao disco de 60 UH em A; tecido de 180 UH na borda do anel em B. O que são?",
    "opcoes": [
-    "Trombose da prótese",
-    "Pannus",
-    "Calcificação normal",
-    "Vazamento paravalvar"
+    "A trombo; B pannus",
+    "A pannus; B trombo",
+    "Os dois trombos",
+    "Os dois pannus",
+    "A vegetação; B cálcio"
    ],
    "correta": 0,
-   "explicacao": "Pannus é mais denso e na borda do anel.",
+   "explicacao": "**Trombo**: **menos denso** (abaixo de cerca de **90 UH**), sintomas novos, anticoagulação ruim. **Pannus**: tecido **fibroso**, mais **denso**, no anel, após **anos**: não dissolve.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Na figura, a TAVI foi implantada dentro de uma bioprótese degenerada. Esse procedimento chama-se:",
+   "enunciado": "Observe a TAVI dentro da bioprótese. Que medida na TC antes prevê a complicação mais temida?",
    "opcoes": [
-    "Valve-in-valve",
-    "Ross",
-    "Bentall",
-    "Anuloplastia"
+    "Distância à coronária",
+    "Volume do átrio esquerdo",
+    "Cálcio do anel mitral",
+    "Tamanho do fígado",
+    "Espessura do septo"
    ],
    "correta": 0,
-   "explicacao": "Para reestenose de bioprótese.",
+   "explicacao": "Na **valva na valva**, o folheto antigo é **empurrado** contra os seios e pode fechar a **coronária**: risco se distância **abaixo de 4 mm**. Outro problema: gradiente **alto**.",
    "ref": "Webb & Higgins — Valvopatias",
    "img": {
     "src": "img/rx_tc_tavi_valve_in_valve.jpg",
@@ -376,63 +403,68 @@
    }
   },
   {
-   "enunciado": "Na TC para TAVI, o anel aórtico é medido:",
+   "enunciado": "TC antes de TAVI: anel de 28 por 21 mm. O eco mediu 21. Que erro o eco causaria?",
    "opcoes": [
-    "Em sístole, no anel virtual basal, por perímetro e área",
-    "Em diástole, na junção sinotubular",
-    "Apenas pelo diâmetro axial",
-    "No arco aórtico"
+    "Prótese pequena, com vazamento",
+    "Prótese grande, com ruptura",
+    "Nenhum; a medida é igual",
+    "Prótese na mitral",
+    "Escolha de acesso errado"
    ],
    "correta": 0,
-   "explicacao": "Anel oval.",
+   "explicacao": "O anel é **oval**: usar **área e perímetro** no plano **virtual**, em **sístole**. **Pequena**: vazamento e migração. **Grande**: **ruptura** do anel, pior se há cálcio.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "A medida da altura dos óstios coronarianos na TC pré-TAVI serve para estimar risco de:",
+   "enunciado": "TC pré-TAVI: óstio da coronária esquerda a 9 mm do anel e seio de 27 mm. O que comunicar?",
    "opcoes": [
-    "Oclusão coronariana",
-    "Dissecção tipo B",
-    "Endocardite",
-    "Bloqueio AV apenas"
+    "Risco de oclusão da coronária",
+    "Risco de AVC",
+    "Risco de bloqueio",
+    "Acesso pela perna impossível",
+    "Anel pequeno"
    ],
    "correta": 0,
-   "explicacao": "Também seios e junção sinotubular.",
+   "explicacao": "Altura **abaixo de 10 a 12 mm** e seio **abaixo de 30 mm** elevam o risco. Mais em **mulher** e na **valva na valva**. O **septo membranoso** curto prevê **bloqueio**.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "A avaliação iliofemoral na TC pré-TAVI define:",
+   "enunciado": "TC pré-TAVI: ilíacas com 4,2 mm, cálcio em anel. O que muda?",
    "opcoes": [
-    "A viabilidade do acesso transfemoral",
-    "O tamanho da prótese",
-    "A fração de ejeção",
-    "O gradiente valvar"
+    "Buscar outro acesso",
+    "Usar prótese maior",
+    "Cancelar para sempre",
+    "Trocar a mitral",
+    "Nada"
    ],
    "correta": 0,
-   "explicacao": "Diâmetro mínimo, cálcio, tortuosidade.",
+   "explicacao": "O acesso **femoral** exige cerca de **5 a 6 mm** ou mais, conforme o aparelho. Avaliar **tortuosidade** e **cálcio**. Alternativas: **subclávia, carótida**, via cava ou apical.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "HALT após TAVI significa:",
+   "enunciado": "Trinta dias após TAVI, TC mostra folheto espesso e escuro na base, em meia-lua. O paciente está bem. Como se chama e o que o remédio faz?",
    "opcoes": [
-    "Espessamento hipoatenuante dos folhetos (trombose subclínica)",
-    "Vazamento paravalvar",
-    "Deslocamento da prótese",
-    "Ruptura do anel"
+    "HALT; anticoagulante regride",
+    "Pannus; antibiótico regride",
+    "Vegetação; corticoide regride",
+    "Ruptura; cirurgia",
+    "Artefato; nada"
    ],
    "correta": 0,
-   "explicacao": "Hypoattenuated leaflet thickening.",
+   "explicacao": "**HALT**: espessamento **hipodenso**, ou trombose **subclínica**. Pode **limitar** o movimento. Ver em **diástole**, com TC em **4D**. Anticoagular **todos** de rotina não é indicado.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Na substituição mitral transcateter, a TC estima o risco de:",
+   "enunciado": "Plano de prótese mitral por cateter: TC prevê área de saída do VE de 1,3 cm². O que pode ocorrer?",
    "opcoes": [
-    "Obstrução do trato de saída do VE (neo-trato de saída)",
-    "Coarctação",
-    "Insuficiência pulmonar",
-    "Pericardite"
+    "Obstrução da saída do VE",
+    "Oclusão da coronária direita",
+    "Ruptura da tricúspide",
+    "Embolia pulmonar",
+    "Bloqueio do nervo frênico"
    ],
    "correta": 0,
-   "explicacao": "Planejamento.",
+   "explicacao": "A prótese empurra o folheto **anterior** ao **septo**. **Neo-trato de saída abaixo de 1,7 a 1,9 cm²** é alto risco. **Septo** grosso e VE pequeno pioram.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
@@ -456,75 +488,81 @@
    }
   },
   {
-   "enunciado": "Melhor método para complicações perivalvares da endocardite (abscesso, pseudoaneurisma):",
+   "enunciado": "Prótese aórtica com febre e bloqueio novo no ECG. O eco pelo esôfago é limitado por sombra. O que pedir, e o que buscar?",
    "opcoes": [
-    "TC cardíaca",
-    "Radiografia",
-    "Cintilografia óssea",
-    "Ultrassonografia abdominal"
+    "TC; abscesso junto ao anel",
+    "Radiografia; pneumonia",
+    "US; trombo na perna",
+    "RM; tumor",
+    "Cintilografia; fratura"
    ],
    "correta": 0,
-   "explicacao": "Superior ao eco para extensão perivalvar.",
+   "explicacao": "O **bloqueio** sugere extensão ao sistema **elétrico**. A **TC** com ECG vê melhor o **entorno**; o eco, **vegetações** pequenas. Abscesso indica **cirurgia**. **PET** após 3 meses.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Cavidade perivalvar que se enche de contraste na endocardite corresponde a:",
+   "enunciado": "Endocardite: ao lado do anel, A é escura sem contraste, com borda que realça; B enche como a aorta e pulsa. O que são?",
    "opcoes": [
-    "Pseudoaneurisma",
-    "Abscesso não drenado",
-    "Calcificação caseosa",
-    "Fibroelastoma"
+    "A abscesso; B pseudoaneurisma",
+    "A pseudoaneurisma; B abscesso",
+    "Os dois abscessos",
+    "A trombo; B vegetação",
+    "A gordura; B coronária"
    ],
    "correta": 0,
-   "explicacao": "Abscesso é hipoatenuante sem enchimento.",
+   "explicacao": "O **abscesso** que se **abre** na luz vira **pseudoaneurisma**. Se liga **duas** câmaras: **fístula**. Os dois são complicação **grave** e critério de imagem.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Pelos critérios Duke-ISCVID 2023, foram incorporados como critério de imagem:",
+   "enunciado": "Prótese valvar com febre: eco normal, PET com captação no anel, 5 meses após a cirurgia. Pelo Duke-ISCVID (2023), como conta?",
    "opcoes": [
-    "PET/CT com FDG e TC cardíaca",
-    "Radiografia de tórax",
-    "Cintilografia com gálio apenas",
-    "Ultrassonografia de carótidas"
+    "Critério maior",
+    "Critério menor",
+    "Não conta",
+    "Só conta com biópsia",
+    "Só conta em valva nativa"
    ],
    "correta": 0,
-   "explicacao": "Fowler 2023.",
+   "explicacao": "O **PET com FDG** e a **TC** contam como critério de **imagem** (Fowler, 2023). Captação antes de **3 meses** pode ser inflamação da **cirurgia**: conta como menor. Preparar com **dieta** sem açúcar.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Pequeno tumor pediculado móvel na face aórtica da valva aórtica, com risco embólico:",
+   "enunciado": "Paciente com AVC, sem febre: nódulo de 9 mm, móvel, preso por haste à face aórtica da valva. O que é?",
    "opcoes": [
-    "Fibroelastoma papilar",
+    "Fibroelastoma",
+    "Vegetação",
     "Mixoma",
-    "Rabdomioma",
-    "Lipoma"
+    "Trombo de folheto",
+    "Metástase"
    ],
    "correta": 0,
-   "explicacao": "Diferencial de vegetação.",
+   "explicacao": "O **fibroelastoma** é o tumor mais comum das **valvas**: **pequeno**, no meio do folheto, valva **boa**. **Vegetação**: febre, face **ventricular** e destruição. **Mixoma**: átrio esquerdo.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Doença valvar actínica acomete principalmente:",
+   "enunciado": "Mulher de 55 anos, tratada de linfoma aos 28 com radiação: aorta com cálcio, estenose aórtica e mitral. Que outra doença do coração, silenciosa, buscar?",
    "opcoes": [
-    "Valvas esquerdas e cortina mitroaórtica, anos após radioterapia mediastinal",
-    "Valvas direitas logo após radioterapia",
-    "Apenas a pulmonar",
-    "Nenhuma valva"
+    "Coronária",
+    "Amiloidose",
+    "Chagas",
+    "Ebstein",
+    "Mixoma"
    ],
    "correta": 0,
-   "explicacao": "Associada a doença coronariana e pericárdica.",
+   "explicacao": "Surge **10 a 20 anos** depois. Cálcio na **cortina** entre aórtica e mitral, **coronárias** proximais, **pericárdio** e miocárdio. **Aorta em porcelana** muda a via cirúrgica.",
    "ref": "Webb & Higgins — Valvopatias"
   },
   {
-   "enunciado": "Endocardite de Libman-Sacks associa-se a:",
+   "enunciado": "Mulher de 30 anos com lúpus, três abortos e AVC: vegetações pequenas nas duas faces da mitral. Culturas negativas. Qual o tratamento principal?",
    "opcoes": [
-    "Lúpus e síndrome antifosfolípide",
-    "Carcinoide",
-    "Marfan",
-    "Febre reumática aguda"
+    "Anticoagulante",
+    "Antibiótico por 6 semanas",
+    "Cirurgia imediata",
+    "Antifúngico",
+    "Quimioterapia"
    ],
    "correta": 0,
-   "explicacao": "Endocardite não infecciosa.",
+   "explicacao": "A endocardite de **Libman-Sacks** é **estéril**, ligada a **lúpus** e **síndrome antifosfolípide**. A do **câncer** (marântica) é semelhante. Sempre excluir **infecção** com culturas.",
    "ref": "Webb & Higgins — Valvopatias"
   }
  ],

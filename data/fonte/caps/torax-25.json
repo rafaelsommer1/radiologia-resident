@@ -4,51 +4,55 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Doenças pulmonares císticas difusas.\n- Webb WR, Müller NL, Naidich DP. High-Resolution CT of the Lung — doenças com cistos.\n- McCormack FX, Gupta N, Finlay GR, et al. Official American Thoracic Society/Japanese Respiratory Society clinical practice guidelines: lymphangioleiomyomatosis diagnosis and management. Am J Respir Crit Care Med. 2016;194(6):748-761. doi:10.1164/rccm.201607-1384ST\n- Benattia A, Jouenne F, Tazi A. Pulmonary Langerhans cell histiocytosis. Clin Chest Med. 2025;46(4):605-618. doi:10.1016/j.ccm.2025.07.003\n- Baqir M, Moua T, Ryu JH. Amyloid and light chain deposition disorders. Clin Chest Med. 2025;46(4):711-725. doi:10.1016/j.ccm.2025.07.010\n- Charokopos A, Baqir M, Roden AC, et al. Multifaceted pulmonary manifestations of amyloidosis: state-of-the-art update. Expert Rev Respir Med. 2025;19(2):107-120. doi:10.1080/17476348.2025.2457374\n- Chirila SM. Diffuse cystic lung disease [em alemão]. Ther Umsch. 2024;81(1):16-20. PMID 38655829\n",
  "questoes": [
   {
-   "enunciado": "Cisto pulmonar na TC é definido como:",
+   "enunciado": "Espaço de ar redondo de 1,5 cm, com parede de 1 mm bem definida e pulmão normal em volta. Que nome usar, e que espessura mudaria para cavidade?",
    "opcoes": [
-    "Espaço aéreo arredondado com parede fina e bem definida",
-    "Lucência sem parede com artéria central",
-    "Espaço de parede espessa dentro de consolidação",
-    "Brônquio dilatado"
+    "Cisto; mais de 4 mm",
+    "Bolha; mais de 1 mm",
+    "Enfisema; mais de 2 mm",
+    "Cavidade; menos de 2 mm",
+    "Favo; mais de 3 mm"
    ],
    "correta": 0,
-   "explicacao": "Parede geralmente < 2 mm.",
+   "explicacao": "**Cisto**: parede **fina** (em geral menor que **2 mm**) e nítida. **Cavidade**: parede mais grossa, em nódulo ou consolidação. **Bolha**: em meio a enfisema. **Poucos** cistos no idoso podem ser normais.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Os quatro diagnósticos principais de doença cística difusa são:",
+   "enunciado": "Quatro pacientes com cistos difusos: mulher de 35 anos; fumante de 28; homem com pápulas no rosto; mulher com boca seca. Quais as doenças, na ordem?",
    "opcoes": [
-    "LAM, HCLP, Birt-Hogg-Dubé e PIL",
-    "Enfisema, asma, DPOC e bronquite",
-    "TB, sarcoidose, silicose e asbestose",
-    "PIU, PINE, PO e PID"
+    "LAM, histiocitose, Birt-Hogg-Dubé, linfoide",
+    "Histiocitose, LAM, linfoide, Birt-Hogg-Dubé",
+    "LAM, enfisema, sarcoidose, amiloide",
+    "Linfoide, histiocitose, LAM, Birt-Hogg-Dubé",
+    "LAM, linfoide, histiocitose, enfisema"
    ],
    "correta": 0,
-   "explicacao": "Chirila 2024.",
+   "explicacao": "São as **quatro** principais (Chirila, 2024). O **contexto** e o **abdome** ajudam tanto quanto a forma. Primeiro, afastar **enfisema, favo e bronquiectasia**.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Lucência sem parede visível com ponto central (artéria) corresponde a:",
+   "enunciado": "TC com muitos espaços escuros. Que detalhe permite dizer que não são cistos?",
    "opcoes": [
-    "Enfisema centrolobular",
-    "Cisto de LAM",
-    "Faveolamento",
-    "Pneumatocele"
+    "Ponto no centro, sem parede",
+    "Parede de 1 mm",
+    "Forma redonda",
+    "Distribuição difusa",
+    "Pulmão normal entre eles"
    ],
    "correta": 0,
-   "explicacao": "Diferencial com cistos.",
+   "explicacao": "O ponto é a **artéria centrolobular** do **enfisema**. No cisto, o vaso fica na **borda**. **MinIP** ajuda. Os dois podem coexistir no fumante com **histiocitose**.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Imagem: TC com cistos subpleurais agrupados em camadas nas bases, com reticulação. Trata-se de:",
+   "enunciado": "Observe os cistos junto à pleura nas bases. Que dois sinais em volta deles afastam doença cística primária?",
    "opcoes": [
-    "Faveolamento (fibrose, PIU)",
-    "LAM",
-    "HCLP",
-    "Birt-Hogg-Dubé"
+    "Reticulado e tração",
+    "Nódulos e derrame",
+    "Vidro fosco e linfonodos",
+    "Gordura e cálcio",
+    "Bolhas e pneumotórax"
    ],
    "correta": 0,
-   "explicacao": "Cistos em camadas com fibrose.",
+   "explicacao": "É **favo de mel**, da **PIU**: camadas de cistos que dividem **paredes**, com **fibrose** e perda de volume. Na doença **cística**, o pulmão entre os cistos é **normal**.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas",
    "img": {
     "src": "img/tc_piu_faveolamento_bases.jpg",
@@ -59,63 +63,68 @@
    }
   },
   {
-   "enunciado": "Cavidade difere de cisto por:",
+   "enunciado": "Nódulo com ar dentro: parede de 7 mm, irregular. Mudou em 10 dias, com febre. O que pensar?",
    "opcoes": [
-    "Parede espessa (> 4 mm) e irregular, dentro de nódulo ou consolidação",
-    "Ser sempre menor que 1 cm",
-    "Conter apenas ar",
-    "Ser congênita"
+    "Cavidade por infecção",
+    "Cisto da LAM",
+    "Bolha",
+    "Pneumatocele estável",
+    "Bronquiectasia"
    ],
    "correta": 0,
-   "explicacao": "Definição Fleischner.",
+   "explicacao": "**Cavidade** é **necrose** esvaziada. **Dias**: infecção ou êmbolo séptico. **Semanas a meses**: tuberculose, fungo. **Meses**: câncer. A **histiocitose** inicial também tem nódulos cavitados.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Pneumatocele:",
+   "enunciado": "Cisto de parede fina surgiu após trauma do tórax, com nível de sangue. O que esperar?",
    "opcoes": [
-    "Espaço aéreo de parede fina transitório após pneumonia ou trauma",
-    "Cisto congênito permanente",
-    "Bolha de enfisema",
-    "Bronquiectasia cística"
+    "Somir em semanas a meses",
+    "Crescer sempre",
+    "Virar câncer",
+    "Persistir por toda a vida",
+    "Infectar sempre"
    ],
    "correta": 0,
-   "explicacao": "Estafilococo, Pneumocystis.",
+   "explicacao": "A **pneumatocele** traumática é **laceração** que ficou redonda. A infecciosa vem de **estafilococo** e **Pneumocystis**. **Transitória**: a sequência no tempo a separa dos cistos genéticos.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "LAM resulta de mutações em:",
+   "enunciado": "Na LAM, mutação em TSC2 deixa uma via sempre ligada. Que droga a bloqueia?",
    "opcoes": [
-    "TSC1/TSC2, com ativação da via mTOR",
-    "FLCN",
-    "BRAF V600E",
-    "CFTR"
+    "Sirolimo",
+    "Rituximabe",
+    "Nintedanibe",
+    "Imatinibe",
+    "Infliximabe"
    ],
    "correta": 0,
-   "explicacao": "Células LAM HMB-45 positivas.",
+   "explicacao": "**TSC1/TSC2** freiam **mTOR**. Sem freio, as células **LAM** (parecidas com músculo, **HMB-45** positivas) proliferam, formam cistos e **angiomiolipoma**. O **sirolimo** estabiliza, não cura.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Perfil típico da paciente com LAM:",
+   "enunciado": "Homem de 30 anos com cistos redondos difusos. Por que LAM é improvável, e que doença abriria exceção?",
    "opcoes": [
-    "Mulher em idade fértil",
-    "Homem idoso fumante",
-    "Criança com imunodeficiência",
-    "Homem jovem fumante"
+    "É de mulher; TSC",
+    "É só de idoso; tuberculose",
+    "É só de fumante; asma",
+    "É só de criança; HIV",
+    "É só de atleta; Marfan"
    ],
    "correta": 0,
-   "explicacao": "Quase exclusivamente mulheres.",
+   "explicacao": "A **LAM** esporádica ocorre em **mulheres em idade fértil**. Homem com **esclerose tuberosa (TSC)** pode tê-la, raramente. No homem, pensar em **Birt-Hogg-Dubé** e histiocitose.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Imagem: TC axial com múltiplos cistos de paredes finas e distribuição uniforme em mulher. Diagnóstico mais provável:",
+   "enunciado": "Observe os cistos finos e uniformes. A paciente nunca fumou. Que orientação de saúde é específica?",
    "opcoes": [
-    "Linfangioleiomiomatose",
-    "Histiocitose de células de Langerhans",
-    "Enfisema centrolobular",
-    "Faveolamento"
+    "Evitar estrogênio",
+    "Evitar cálcio",
+    "Evitar vacinas",
+    "Evitar exercício leve",
+    "Evitar lactose"
    ],
    "correta": 0,
-   "explicacao": "Cistos redondos uniformes difusos.",
+   "explicacao": "A **LAM** pode piorar com **estrogênio** e **gestação**. Orientar sobre **pneumotórax** em voo e altitude. Pesquisar **esclerose tuberosa**. **Progesterona** não é mais recomendada.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas",
    "img": {
     "src": "img/tc_lam_axial.jpg",
@@ -126,15 +135,16 @@
    }
   },
   {
-   "enunciado": "Imagem: TC coronal de LAM. Quanto à distribuição craniocaudal, a LAM:",
+   "enunciado": "Observe o plano coronal da LAM. Que doença cística teria os seios costofrênicos livres?",
    "opcoes": [
-    "Acomete do ápice à base, incluindo os ângulos costofrênicos",
-    "Poupa as bases",
-    "Predomina nos ápices",
-    "É exclusivamente subpleural"
+    "Histiocitose",
+    "Birt-Hogg-Dubé",
+    "Linfoide",
+    "Pneumatoceles",
+    "Amiloide"
    ],
    "correta": 0,
-   "explicacao": "Diferencial com HCLP.",
+   "explicacao": "A **LAM** vai do **ápice à base**, sem poupar. A **histiocitose** poupa **bases e seios**. **Birt-Hogg-Dubé** predomina **embaixo e no meio**. O **coronal** é o melhor plano para isso.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas",
    "img": {
     "src": "img/tc_lam_coronal.jpg",
@@ -145,15 +155,16 @@
    }
   },
   {
-   "enunciado": "Derrame pleural típico da LAM:",
+   "enunciado": "Mulher com cistos no pulmão e derrame branco como leite. Triglicerídeos de 1.200. De onde vem o líquido?",
    "opcoes": [
-    "Quilotórax",
-    "Hemotórax",
-    "Empiema",
-    "Transudato cardíaco"
+    "Linfa",
+    "Pus de abscesso",
+    "Sangue",
+    "Líquor",
+    "Cisto roto"
    ],
    "correta": 0,
-   "explicacao": "Obstrução linfática.",
+   "explicacao": "As células **LAM** obstruem **linfáticos**: **quilotórax** e **ascite quilosa**. Na TC, a densidade é de **água**, às vezes menor. **Sirolimo** pode resolver sem cirurgia.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
@@ -177,219 +188,237 @@
    }
   },
   {
-   "enunciado": "Lesão renal associada à LAM:",
+   "enunciado": "Mulher de 33 anos com dor no flanco, choque e massa do rim com gordura. A base do pulmão no mesmo exame mostra cistos. O que ocorreu?",
    "opcoes": [
-    "Angiomiolipoma (gordura macroscópica)",
-    "Oncocitoma",
-    "Carcinoma de células claras",
-    "Cisto hemorrágico"
+    "Angiomiolipoma sangrou",
+    "Carcinoma rompeu",
+    "Cisto infectou",
+    "Cálculo obstruiu",
+    "Infarto do rim"
    ],
    "correta": 0,
-   "explicacao": "Também no CET.",
+   "explicacao": "O **angiomiolipoma** ocorre em cerca de **um terço** da LAM esporádica e na maioria com **esclerose tuberosa**. Acima de **4 cm** ou aneurisma de **5 mm**: risco. **Embolizar**.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Segundo a diretriz ATS/JRS, dispensa biópsia em TC característica de LAM:",
+   "enunciado": "Cistos típicos em mulher jovem, sem outros achados. Que exame de sangue pode evitar a biópsia, e com que valor?",
    "opcoes": [
-    "VEGF-D sérico ≥ 800 pg/mL",
-    "PCR elevada",
-    "ANCA positivo",
-    "Eosinofilia"
+    "VEGF-D; 800 pg/mL ou mais",
+    "IgE; 500 UI/mL ou mais",
+    "ANCA; qualquer valor",
+    "Alfa-1; menos de 57",
+    "ECA; 80 ou mais"
    ],
    "correta": 0,
-   "explicacao": "McCormack 2016.",
+   "explicacao": "O **VEGF-D** alto com TC **característica** basta (McCormack, 2016). Também bastam: **esclerose tuberosa, angiomiolipoma, quilotórax, linfangioleiomioma**. Valor normal **não** exclui.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Tratamento recomendado na LAM com função pulmonar em declínio:",
+   "enunciado": "LAM com VEF1 de 62% e perda de 150 mL por ano. O que a diretriz ATS/JRS recomenda, e o que recomenda não usar?",
    "opcoes": [
-    "Sirolimo (inibidor de mTOR)",
-    "Doxiciclina",
-    "Terapia hormonal",
-    "Corticoide em dose alta"
+    "Sirolimo; não usar doxiciclina",
+    "Doxiciclina; não usar sirolimo",
+    "Progesterona; não usar oxigênio",
+    "Corticoide; não usar vacina",
+    "Observar; não usar exercício"
    ],
    "correta": 0,
-   "explicacao": "Diretriz ATS/JRS.",
+   "explicacao": "**Sirolimo** com função **anormal** ou em queda. **Contra** **doxiciclina** e terapia **hormonal**. Ao parar, a perda volta. **Transplante** no fim.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Hiperplasia micronodular multifocal de pneumócitos associa-se a:",
+   "enunciado": "Mulher com esclerose tuberosa: além dos cistos, vários nódulos de 5 mm em vidro fosco, estáveis há anos. O que são?",
    "opcoes": [
-    "Complexo esclerose tuberosa",
-    "Birt-Hogg-Dubé",
-    "Tabagismo",
-    "HIV"
+    "Hiperplasia de pneumócitos",
+    "Metástases",
+    "Adenocarcinomas múltiplos",
+    "Tuberculose",
+    "Hemorragia"
    ],
    "correta": 0,
-   "explicacao": "Nódulos em vidro fosco.",
+   "explicacao": "A **hiperplasia micronodular multifocal** é **benigna** e marca **esclerose tuberosa**. Pode ocorrer **sem** LAM e em homens. Evita biópsias. Captação no PET é ausente.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Massas císticas retroperitoneais com densidade de líquido em paciente com LAM:",
+   "enunciado": "LAM: massa cística atrás do peritônio que aumenta ao longo do dia e reduz à noite. O que é?",
    "opcoes": [
-    "Linfangioleiomiomas",
-    "Pseudocistos pancreáticos",
+    "Linfangioleiomioma",
     "Linfoma",
-    "Teratomas"
+    "Sarcoma",
+    "Abscesso",
+    "Hidronefrose"
    ],
    "correta": 0,
-   "explicacao": "Procurar no abdome.",
+   "explicacao": "O **linfangioleiomioma** acumula **linfa** com a pessoa em pé: **varia** de tamanho. Densidade de **líquido**. Confirma LAM. Biópsia por erro causa **vazamento** de linfa.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "HCLP acomete tipicamente:",
+   "enunciado": "TC com nódulos e cistos em cima. Que dado da história é quase obrigatório para histiocitose no adulto?",
    "opcoes": [
-    "Adultos jovens fumantes",
-    "Mulheres não fumantes em idade fértil",
-    "Crianças com HIV",
-    "Idosos com DPOC"
+    "Fumo",
+    "Uso de estrogênio",
+    "Criação de aves",
+    "Imunossupressão",
+    "Trabalho com pedra"
    ],
    "correta": 0,
-   "explicacao": "Mais de 90% fumantes.",
+   "explicacao": "Mais de **90%** fumam; homens e mulheres de **20 a 40** anos. **Maconha** também. Na **criança**, a doença é diferente, muitas vezes de **vários** órgãos.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Evolução temporal característica da HCLP na TC:",
+   "enunciado": "Mesmo paciente em três TC ao longo de 2 anos: nódulos, nódulos com furo, cistos irregulares. Qual a doença, e em que fase há mais chance de reversão?",
    "opcoes": [
-    "Nódulos → nódulos cavitados → cistos de parede espessa → cistos bizarros de parede fina",
-    "Cistos → nódulos → fibrose basal",
-    "Vidro fosco → consolidação → faveolamento",
-    "Bolhas → pneumotórax → fibrose"
+    "Histiocitose; nódulos",
+    "LAM; cistos",
+    "Metástase; nódulos com furo",
+    "Tuberculose; cistos",
+    "Birt-Hogg-Dubé; nódulos"
    ],
    "correta": 0,
-   "explicacao": "Nódulos e cistos coexistem.",
+   "explicacao": "Os granulomas destroem o **bronquíolo** e **cavitam**. **Nódulos** indicam doença **ativa** e reversível; **cistos** finos, cicatriz. As duas formas coexistem na mesma TC.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Distribuição da HCLP:",
+   "enunciado": "Dois conjuntos de cistos: A termina antes das bases; B chega aos seios costofrênicos. Qual é de fumante com histiocitose?",
    "opcoes": [
-    "Lobos superiores e médios, poupando os ângulos costofrênicos",
-    "Difusa incluindo bases",
-    "Basal subpleural",
-    "Perivascular inferior"
+    "A",
+    "B",
+    "Os dois",
+    "Nenhum",
+    "Só com derrame"
    ],
    "correta": 0,
-   "explicacao": "Clássico diferencial com LAM.",
+   "explicacao": "A **histiocitose** fica em campos **superiores e médios** e **poupa** seios, língula e lobo médio. A **LAM** é **difusa**. O achado orienta sem biópsia em fumante jovem.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Cistos de formas bizarras (bilobados, em trevo) sugerem:",
+   "enunciado": "Cistos em forma de trevo, com paredes desiguais. Como se formam?",
    "opcoes": [
-    "HCLP",
-    "LAM",
-    "PIL",
-    "Pneumatocele"
+    "Pela união de cistos",
+    "Por hemorragia no septo",
+    "Por ar na pleura",
+    "Por gordura",
+    "Por infarto"
    ],
    "correta": 0,
-   "explicacao": "Coalescência de cistos.",
+   "explicacao": "A forma **bizarra** vem de **coalescência** e de brônquios dilatados pelo granuloma. **LAM**: redondos. **Birt-Hogg-Dubé**: **lentes**. A forma é pista de segunda linha após a distribuição.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Mutações mais frequentes nas lesões de HCLP (Benattia 2025):",
+   "enunciado": "Lesão de histiocitose pulmonar com BRAF V600E. Como isso mudou a ideia sobre a doença?",
    "opcoes": [
-    "Via RAS-RAF-MEK (BRAF V600E e outras), > 85%",
-    "TSC2",
-    "FLCN",
-    "EGFR"
+    "É neoplasia com inflamação",
+    "É infecção",
+    "É alergia",
+    "É herdada dos pais",
+    "É cicatriz"
    ],
    "correta": 0,
-   "explicacao": "Neoplasia mieloide.",
+   "explicacao": "Mais de **85%** têm mutação na via **RAS-RAF-MEK** (Benattia, 2025). É **neoplasia mieloide** disparada pelo **fumo**. **Inibidores** da via são opção na forma progressiva.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Manifestação extrapulmonar da histiocitose de Langerhans relacionada à hipófise:",
+   "enunciado": "Homem com histiocitose do pulmão urina 7 litros por dia, com glicose normal. Que exame de imagem?",
    "opcoes": [
-    "Diabetes insípido",
-    "Acromegalia",
-    "Hipotireoidismo primário",
-    "Síndrome de Cushing"
+    "RM da hipófise",
+    "US dos rins",
+    "TC da bexiga",
+    "Cintilografia da tireoide",
+    "Urografia"
    ],
    "correta": 0,
-   "explicacao": "Infiltração hipofisária.",
+   "explicacao": "O **diabetes insípido** vem da infiltração da **haste hipofisária**: espessa, sem o brilho normal da **neuro-hipófise** em T1. Osso (**lesões líticas**) e pele também.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Primeira medida terapêutica na HCLP:",
+   "enunciado": "Histiocitose com função leve reduzida em fumante. Qual o primeiro tratamento, e quanto pode mudar?",
    "opcoes": [
-    "Cessação do tabagismo",
-    "Sirolimo",
-    "Pleurodese",
-    "Transplante imediato"
+    "Não fumar; regride",
+    "Corticoide; cura",
+    "Cladribina; sempre",
+    "Sirolimo; estabiliza",
+    "Transplante; cedo"
    ],
    "correta": 0,
-   "explicacao": "Pode estabilizar ou regredir.",
+   "explicacao": "**Parar de fumar** estabiliza ou faz **regredir** em grande parte. **Cladribina** ou inibidores na progressão. Vigiar **hipertensão pulmonar**, **pneumotórax** e câncer.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Birt-Hogg-Dubé é causada por mutação em:",
+   "enunciado": "Pai e filha com pneumotórax repetido. Qual o gene e a chance de outro filho herdar?",
    "opcoes": [
-    "FLCN (foliculina)",
-    "TSC1",
-    "BRAF",
-    "SERPINA1"
+    "FLCN; 50%",
+    "TSC1; 25%",
+    "CFTR; 25%",
+    "SERPINA1; 100%",
+    "SLC34A2; 50%"
    ],
    "correta": 0,
-   "explicacao": "Autossômica dominante.",
+   "explicacao": "**Birt-Hogg-Dubé** é **autossômica dominante**, com mutação na **foliculina**. Cerca de **um terço** tem pneumotórax. Testar a **família**, mesmo sem lesões na pele.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Tríade da síndrome de Birt-Hogg-Dubé:",
+   "enunciado": "Pápulas esbranquiçadas no nariz e bochechas desde os 30 anos, cistos nas bases e história familiar. O que a biópsia da pele mostra?",
    "opcoes": [
-    "Fibrofoliculomas, cistos pulmonares e tumores renais",
-    "Situs inversus, sinusite e bronquiectasias",
-    "Angiomiolipomas, LAM e túberes",
-    "Diabetes insípido, lesões ósseas e cistos"
+    "Fibrofoliculoma",
+    "Angiofibroma",
+    "Granuloma",
+    "Neurofibroma",
+    "Melanoma"
    ],
    "correta": 0,
-   "explicacao": "FLCN.",
+   "explicacao": "Tríade: **fibrofoliculoma, cistos, tumor renal**. O **angiofibroma** da **esclerose tuberosa** é avermelhado e surge na infância. As lesões da pele podem **faltar** aos 25 anos.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Cistos lentiformes, basais, paramediastinais e junto às veias pulmonares sugerem:",
+   "enunciado": "Poucos cistos em forma de lente, junto ao mediastino e às veias pulmonares, nas bases. Em que isso difere da LAM?",
    "opcoes": [
-    "Birt-Hogg-Dubé",
-    "LAM",
-    "HCLP",
-    "PIL"
+    "São poucos e baixos",
+    "São muitos e redondos",
+    "Ficam nos ápices",
+    "Têm parede grossa",
+    "Têm nódulos em volta"
    ],
    "correta": 0,
-   "explicacao": "Pneumotórax familiar.",
+   "explicacao": "Em **Birt-Hogg-Dubé**, os cistos são **basais e mediais**, alguns grandes, tocando **veias** ou septos. **Pulmão** entre eles é normal e a função se mantém. **LAM**: difusos e iguais.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Ao sugerir Birt-Hogg-Dubé, o radiologista deve recomendar:",
+   "enunciado": "TC sugere Birt-Hogg-Dubé em mulher de 32 anos. O que o laudo deve recomendar para a vida toda?",
    "opcoes": [
-    "Rastreamento renal periódico",
-    "Biópsia de pele imediata",
-    "Dosagem de VEGF-D",
-    "Broncoscopia"
+    "Imagem dos rins periódica",
+    "TC anual do tórax",
+    "Mamografia semestral",
+    "Colonoscopia anual",
+    "Cintilografia óssea"
    ],
    "correta": 0,
-   "explicacao": "Risco de tumores renais.",
+   "explicacao": "O risco de **tumor renal** é cerca de **7 vezes** maior. **RM** a cada **1 a 3 anos** desde os 20. Operar quando chega a **3 cm**, poupando rim. **TC** repetida do tórax não é necessária.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Tumores renais típicos da BHD:",
+   "enunciado": "Birt-Hogg-Dubé com três tumores renais nos dois rins. Qual o tipo histológico mais típico?",
    "opcoes": [
-    "Cromófobos, oncocitomas e tumores híbridos",
-    "Angiomiolipomas",
-    "Nefroblastomas",
-    "Carcinoma urotelial"
+    "Híbrido de oncocitoma e cromófobo",
+    "Células claras de alto grau",
+    "Papilar tipo 2",
+    "Medular",
+    "Urotelial"
    ],
    "correta": 0,
-   "explicacao": "FLCN.",
+   "explicacao": "Os tumores são **múltiplos e bilaterais**, em geral de crescimento **lento**: **híbridos, cromófobos, oncocitomas**. **von Hippel-Lindau**: células **claras**, com cistos do rim, não do pulmão.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "PIL associa-se principalmente a:",
+   "enunciado": "Mulher com cistos poucos e vidro fosco nas bases, sem fumar. Que três causas de base perguntar?",
    "opcoes": [
-    "Síndrome de Sjögren, imunodeficiências e HIV em crianças",
-    "Tabagismo",
-    "Exposição a aves",
-    "Asbesto"
+    "Sjögren, HIV, imunodeficiência",
+    "Asma, atopia, refluxo",
+    "Diabetes, gota, obesidade",
+    "Tuberculose, malária, dengue",
+    "Sílica, asbesto, berílio"
    ],
    "correta": 0,
-   "explicacao": "Infiltrado linfocítico.",
+   "explicacao": "A **pneumonia linfoide** raramente é **idiopática**. Pedir **anti-Ro/La**, **HIV** e **imunoglobulinas**. Na **criança**, HIV. **Castleman** multicêntrico dá imagem parecida.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
@@ -413,63 +442,68 @@
    }
   },
   {
-   "enunciado": "Distribuição típica dos cistos na PIL:",
+   "enunciado": "Cistos encostados em vasos, com vidro fosco em volta, na metade de baixo. Que doença, e que cisto teria vaso na borda por ficar junto à veia?",
    "opcoes": [
-    "Perivasculares, nos lobos inferiores",
-    "Apicais, poupando bases",
-    "Somente subpleurais em camadas",
-    "Centrais peri-hilares"
+    "Linfoide; Birt-Hogg-Dubé",
+    "LAM; histiocitose",
+    "Histiocitose; linfoide",
+    "Enfisema; LAM",
+    "Pneumatocele; enfisema"
    ],
    "correta": 0,
-   "explicacao": "Associados a vidro fosco.",
+   "explicacao": "Na **linfoide**, os cistos são **perivasculares**, por aprisionamento em **bronquíolo** comprimido. O **vidro fosco** e nódulos ajudam. Em **Birt-Hogg-Dubé**, sem vidro fosco.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Cistos com nódulos calcificados em paciente com Sjögren sugerem:",
+   "enunciado": "Cistos e nódulos com cálcio em mulher com Sjögren. A biópsia tem depósito que não cora com vermelho Congo, e há proteína na urina. O que é?",
    "opcoes": [
-    "Amiloidose ou doença de depósito de cadeias leves",
+    "Cadeias leves",
+    "Amiloidose nodular",
+    "Linfoma",
     "LAM",
-    "HCLP",
-    "Birt-Hogg-Dubé"
+    "Sarcoidose"
    ],
    "correta": 0,
-   "explicacao": "Baqir 2025.",
+   "explicacao": "A **doença de depósito de cadeias leves** atinge sobretudo o **rim** e pode dar cistos no pulmão. **Amiloide** cora. As duas podem vir de **linfoma** ou mieloma: pedir **eletroforese** (Baqir, 2025).",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Fenótipos da amiloidose pulmonar (Charokopos 2025):",
+   "enunciado": "Amiloidose no pulmão: qual das quatro formas costuma ser parte de doença sistêmica com pior prognóstico?",
    "opcoes": [
-    "Nodular, cístico, alveolosseptal difuso e traqueobrônquico",
-    "Apenas nodular",
-    "Apenas traqueal",
-    "Somente pleural"
+    "Septal difusa",
+    "Nodular",
+    "Cística",
+    "Traqueobrônquica",
+    "Nenhuma"
    ],
    "correta": 0,
-   "explicacao": "Revisão 2025.",
+   "explicacao": "Formas (Charokopos, 2025): **nodular, cística, alveolosseptal difusa, traqueobrônquica**. A **septal** acompanha amiloidose **AL** com coração doente: septos espessos, linfonodos e derrame. As outras são em geral **locais**.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Pneumocystis em paciente com HIV pode causar:",
+   "enunciado": "HIV com CD4 de 60: vidro fosco e cistos em cima. O que dizer sobre a evolução dos cistos?",
    "opcoes": [
-    "Pneumatoceles sobre vidro fosco, com risco de pneumotórax",
-    "Cistos de LAM",
-    "Faveolamento basal",
-    "Bronquiectasias centrais"
+    "Podem regredir ou romper",
+    "São para sempre",
+    "Viram câncer",
+    "Só aparecem após a cura",
+    "Indicam LAM"
    ],
    "correta": 0,
-   "explicacao": "Diferencial infeccioso.",
+   "explicacao": "As **pneumatoceles** da **pneumocistose** surgem em até **um terço**, em cima, sobre **vidro fosco**. Podem **romper**: **pneumotórax** difícil. Tratar a infecção reduz.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Imagem: pneumotórax em enfisema parasseptal. Por que o parasseptal pode simular doença cística?",
+   "enunciado": "Observe o pneumotórax com lucências junto à pleura. Que detalhe mostra que é enfisema e não cisto difuso?",
    "opcoes": [
-    "Forma lucências subpleurais em camada única com paredes finas compartilhadas",
-    "Porque tem nível líquido",
-    "Porque é sempre basal",
-    "Porque realça com contraste"
+    "Fila única sob a pleura",
+    "Parede de 1 mm",
+    "Forma redonda",
+    "Falta de nódulos",
+    "Lado direito"
    ],
    "correta": 0,
-   "explicacao": "Mimetizador de cistos.",
+   "explicacao": "O **parasseptal** segue **pleura, fissuras e septos**, em **uma camada**, com paredes que são **septos** normais. **Cistos** estão também no **interior** do pulmão. Ver o resto dos cortes.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas",
    "img": {
     "src": "img/rx_tc_enfisema_parasseptal_pneumotorax.jpg",
@@ -480,51 +514,55 @@
    }
   },
   {
-   "enunciado": "Complicação mais comum das doenças pulmonares císticas:",
+   "enunciado": "LAM com primeiro pneumotórax. Por que indicar pleurodese já no primeiro episódio?",
    "opcoes": [
-    "Pneumotórax",
-    "Hemoptise maciça",
-    "Embolia pulmonar",
-    "Empiema"
+    "A recidiva passa de 70%",
+    "O pulmão não expande",
+    "O dreno é proibido",
+    "Trata a LAM",
+    "Evita o transplante"
    ],
    "correta": 0,
-   "explicacao": "Frequentemente recorrente.",
+   "explicacao": "O **pneumotórax** é a complicação mais comum das doenças císticas e **repete** muito em **LAM** e **Birt-Hogg-Dubé**. **Pleurodese** não impede transplante, mas dificulta. Preferir centro com experiência.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Em mulher jovem com pneumotórax espontâneo, a TC deve ser revisada para:",
+   "enunciado": "Mulher de 27 anos, não fumante, com primeiro pneumotórax, já expandido. Que exame muda a vida dela se positivo?",
    "opcoes": [
-    "Cistos difusos (LAM, BHD)",
-    "Linfonodos calcificados",
-    "Placas pleurais",
-    "Nódulo solitário"
+    "TC de alta resolução",
+    "Radiografia em 1 ano",
+    "Espirometria",
+    "Ecocardiograma",
+    "D-dímero"
    ],
    "correta": 0,
-   "explicacao": "Muda a conduta.",
+   "explicacao": "A **TC** acha **LAM, Birt-Hogg-Dubé** ou histiocitose. É custo-efetiva em mulher **não fumante de 25 a 54 anos**. Também pensar em pneumotórax da **menstruação** (endometriose).",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "No protocolo de TC para suspeita de LAM ou BHD, incluir:",
+   "enunciado": "Cistos difusos em mulher jovem. O técnico pergunta até onde levar a TC. O que responder?",
    "opcoes": [
-    "O abdome superior (rins, retroperitônio)",
-    "A pelve inteira com contraste",
-    "O crânio",
-    "Os membros inferiores"
+    "Incluir os rins",
+    "Parar no diafragma",
+    "Incluir o crânio",
+    "Incluir os joelhos",
+    "Parar na carina"
    ],
    "correta": 0,
-   "explicacao": "Angiomiolipomas e tumores renais.",
+   "explicacao": "O abdome mostra **angiomiolipoma** e **linfangioleiomioma** (LAM) ou **tumor renal** (Birt-Hogg-Dubé). Pode dispensar **biópsia** do pulmão. **RM** é alternativa sem radiação.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   },
   {
-   "enunciado": "Cistos isolados, pequenos e esparsos em idoso podem ser:",
+   "enunciado": "Homem de 82 anos com quatro cistos de 6 mm, espalhados, sem sintomas nem história familiar. O que dizer?",
    "opcoes": [
-    "Achado do envelhecimento",
-    "Sempre LAM",
-    "Sempre metástase",
-    "Sempre HCLP"
+    "Provável idade; sem seguimento",
+    "LAM; biópsia",
+    "Histiocitose; tratar",
+    "Birt-Hogg-Dubé; teste genético",
+    "Metástase; PET"
    ],
    "correta": 0,
-   "explicacao": "Valorizar quantidade e contexto.",
+   "explicacao": "**Poucos** cistos (até cerca de 4 ou 5) aparecem em parte dos **idosos** e não mudam a função. **Muitos**, em **jovem**, ou com **pneumotórax**: investigar. Parede que **engrossa**: câncer.",
    "ref": "Webb & Higgins — Doenças pulmonares císticas difusas"
   }
  ],

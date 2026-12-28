@@ -4,99 +4,107 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Hipertensão pulmonar.\n- Humbert M, Kovacs G, Hoeper MM, et al. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. Eur Heart J. 2022;43(38):3618-3731. doi:10.1093/eurheartj/ehac237\n- Remy-Jardin M, Ryerson CJ, Schiebler ML, et al. Imaging of pulmonary hypertension in adults: a position paper from the Fleischner Society. Eur Respir J. 2021;57(1):2004455. doi:10.1183/13993003.04455-2020\n- Hoeper MM, Badesch DB, Ghofrani HA, et al. Phase 3 trial of sotatercept for treatment of pulmonary arterial hypertension. N Engl J Med. 2023;388(16):1478-1490. doi:10.1056/NEJMoa2213558\n",
  "questoes": [
   {
-   "enunciado": "Definição hemodinâmica atual de hipertensão pulmonar (ESC/ERS 2022):",
+   "enunciado": "Cateterismo: média da artéria pulmonar de 22 mmHg em repouso. Como classificar em 2015 e hoje?",
    "opcoes": [
-    "PAPm > 20 mmHg em repouso",
-    "PAPm > 25 mmHg",
-    "PAPm > 35 mmHg",
-    "PAS sistólica > 40 mmHg no eco"
+    "Normal antes; hipertensão hoje",
+    "Hipertensão antes; normal hoje",
+    "Hipertensão nas duas",
+    "Normal nas duas",
+    "Só o eco pode dizer"
    ],
    "correta": 0,
-   "explicacao": "Humbert 2022.",
+   "explicacao": "O corte caiu de **25** para **20 mmHg** (Humbert, 2022). Depois, **capilar** e **resistência** definem o tipo. O **eco** estima; o **cateterismo** confirma.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "HP pré-capilar exige, além de PAPm > 20 mmHg:",
+   "enunciado": "Média de 38, capilar de 22, débito de 5 L/min. Que tipo de hipertensão pulmonar é?",
    "opcoes": [
-    "POAP ≤ 15 mmHg e RVP > 2 UW",
-    "POAP > 15 mmHg",
-    "RVP < 1 UW",
-    "Débito cardíaco elevado"
+    "Pós-capilar com componente pré",
+    "Pré-capilar isolada",
+    "Pós-capilar isolada",
+    "Não há hipertensão",
+    "Pré-capilar por embolia"
    ],
    "correta": 0,
-   "explicacao": "Diretriz 2022.",
+   "explicacao": "Capilar **acima de 15**: **pós-capilar**. Resistência (38 - 22) ÷ 5 = **3,2**, **acima de 2**: **combinada**. Se fosse até 2: **isolada**. Pré-capilar: capilar **até 15**.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Causa mais comum de hipertensão pulmonar:",
+   "enunciado": "Idosa com hipertensão pulmonar, átrio esquerdo grande e linhas septais. Que grupo é, e por que não dar vasodilatador do grupo 1?",
    "opcoes": [
-    "Doença do coração esquerdo (grupo 2)",
-    "HAP idiopática",
-    "HPTEC",
-    "Esquistossomose"
+    "Grupo 2; pode piorar o edema",
+    "Grupo 1; é muito caro",
+    "Grupo 3; causa asma",
+    "Grupo 4; dissolve trombo",
+    "Grupo 5; faltam estudos"
    ],
    "correta": 0,
-   "explicacao": "Grupo 2.",
+   "explicacao": "O **coração esquerdo** é a causa mais **comum**. Mais fluxo contra pressão **alta** no átrio esquerdo gera **edema**. Tratar o **coração**. Grupo **3**: pulmão. Grupo **4**: êmbolos.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "A hipertensão tromboembólica crônica pertence ao grupo:",
+   "enunciado": "Que hipertensão pulmonar pode ser curada por cirurgia, e qual seu grupo?",
    "opcoes": [
-    "4",
-    "1",
-    "2",
-    "5"
+    "Tromboembólica crônica; 4",
+    "Idiopática; 1",
+    "Por DPOC; 3",
+    "Por sarcoidose; 5",
+    "Veno-oclusiva; 1"
    ],
    "correta": 0,
-   "explicacao": "Obstrução das artérias pulmonares.",
+   "explicacao": "O **grupo 4** reúne **obstruções**: trombo **antigo**, **sarcoma**, estenoses. Por isso, toda hipertensão sem causa clara faz **cintilografia**. **Endarterectomia** é a escolha.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "A esquistossomose mansônica causa HP do grupo:",
+   "enunciado": "Homem do interior de Minas com hipertensão pulmonar, baço grande e fibrose ao redor da veia porta. Qual a causa e o grupo?",
    "opcoes": [
-    "1 (HAP)",
-    "3",
-    "4",
-    "2"
+    "Esquistossomose; 1",
+    "Esquistossomose; 5",
+    "Cirrose por álcool; 3",
+    "Leishmaniose; 5",
+    "Embolia crônica; 4"
    ],
    "correta": 0,
-   "explicacao": "HAP associada.",
+   "explicacao": "A **esquistossomose** é causa frequente no **Brasil** e fica no **grupo 1** (hipertensão **arterial** pulmonar). O tronco pulmonar costuma ser **muito** dilatado. Ovos e pressão portal participam.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Doença veno-oclusiva pulmonar é classificada no grupo:",
+   "enunciado": "Doença veno-oclusiva atinge vênulas, mas fica no grupo 1 e não no 2. O que o cateterismo mostra?",
    "opcoes": [
-    "1",
-    "2",
-    "3",
-    "5"
+    "Capilar normal",
+    "Capilar de 28",
+    "Média de 12",
+    "Resistência de 0,5",
+    "Débito muito alto"
    ],
    "correta": 0,
-   "explicacao": "Subgrupo da HAP.",
+   "explicacao": "O capilar medido reflete a veia **grande** e o átrio, que são **normais**. O bloqueio está **antes**, nas vênulas. A TC mostra **septos** e **vidro fosco**: pista essencial.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Sarcoidose e anemia falciforme causam HP do grupo:",
+   "enunciado": "Três pacientes com hipertensão pulmonar: sarcoidose, enfisema, esclerose sistêmica sem fibrose. Quais os grupos?",
    "opcoes": [
-    "5",
-    "1",
-    "2",
-    "4"
+    "5, 3, 1",
+    "3, 5, 1",
+    "1, 3, 5",
+    "5, 1, 3",
+    "3, 3, 5"
    ],
    "correta": 0,
-   "explicacao": "Multifatorial.",
+   "explicacao": "**Grupo 5**: vários mecanismos: **sarcoidose, anemia falciforme**, doença renal. **Grupo 3**: pulmão. **Grupo 1**: idiopática, **tecido conjuntivo**, HIV, portal, congênita, esquistossomose.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Na radiografia, artéria interlobar direita aumentada mede mais de:",
+   "enunciado": "PA de homem: artéria ao lado do brônquio intermédio mede 21 mm. O que é e o que significa?",
    "opcoes": [
-    "16 mm (homem)",
-    "8 mm",
-    "30 mm",
-    "5 mm"
+    "Interlobar direita; dilatada",
+    "Interlobar direita; normal",
+    "Veia ázigos; dilatada",
+    "Tronco pulmonar; normal",
+    "Lobar inferior esquerda; dilatada"
    ],
    "correta": 0,
-   "explicacao": "Medida junto ao brônquio intermédio.",
+   "explicacao": "A **interlobar direita** é **maior que 16 mm** no homem (14 a 15 na mulher) quando dilatada. Sugere hipertensão, mas também **shunt**. O brônquio **intermédio** é a referência.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
@@ -120,27 +128,29 @@
    }
   },
   {
-   "enunciado": "Calcificação das paredes das artérias pulmonares centrais indica:",
+   "enunciado": "Radiografia: artérias centrais enormes com cálcio na parede. Que doença congênita sugere, e por que não fechar o defeito?",
    "opcoes": [
-    "HP grave de longa duração (ex.: Eisenmenger)",
-    "Embolia aguda",
-    "Pneumonia",
-    "Normalidade"
+    "Eisenmenger; o shunt alivia o VD",
+    "Fallot; o fluxo é baixo",
+    "Coarctação; a aorta é estreita",
+    "Ebstein; a valva é baixa",
+    "Transposição; falta mistura"
    ],
    "correta": 0,
-   "explicacao": "Sinal tardio.",
+   "explicacao": "O **cálcio** nas pulmonares é sinal de pressão **muito alta** por **anos**. Com fluxo **invertido**, fechar leva à **falência** do VD. **Trombo** na parede é comum.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Uma radiografia normal:",
+   "enunciado": "Mulher com falta de ar há 1 ano e radiografia normal. Que exame deve vir a seguir para hipertensão pulmonar?",
    "opcoes": [
-    "Não exclui hipertensão pulmonar",
-    "Exclui hipertensão pulmonar",
-    "Confirma HPTEC",
-    "Indica HAP"
+    "Ecocardiograma",
+    "Nenhum",
+    "Repetir em 5 anos",
+    "Cateterismo direto em todos",
+    "PET"
    ],
    "correta": 0,
-   "explicacao": "Baixa sensibilidade.",
+   "explicacao": "A radiografia **normal** não exclui, sobretudo no **início**. O **eco** estima a **probabilidade**; depois vêm TC, **V/Q**, função pulmonar e **cateterismo** para confirmar.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
@@ -164,27 +174,29 @@
    }
   },
   {
-   "enunciado": "A relação tronco pulmonar/aorta > 1 é mais útil em pacientes:",
+   "enunciado": "Tronco de 31 mm e aorta de 27 em mulher de 35 anos; tronco de 31 e aorta de 38 em mulher de 80. Em qual a razão é mais útil?",
    "opcoes": [
-    "Com menos de 50 anos",
-    "Com mais de 80 anos",
-    "Somente crianças",
-    "Com aneurisma de aorta"
+    "Na de 35 anos",
+    "Na de 80 anos",
+    "Nas duas igualmente",
+    "Em nenhuma",
+    "Só se houver enfisema"
    ],
    "correta": 0,
-   "explicacao": "A aorta aumenta com a idade.",
+   "explicacao": "A **aorta** cresce com a **idade** e com a **pressão**: a razão cai sem excluir. Abaixo de **50 anos**, razão **acima de 1** é boa pista. Tronco: **29 mm** no homem e **27** na mulher.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Imagem: HAP com dilatação importante das artérias pulmonares centrais. Sinal de TC de sobrecarga direita:",
+   "enunciado": "Observe as artérias centrais. Que conjunto na TC mostra que o coração direito já sofre?",
    "opcoes": [
-    "Desvio do septo interventricular para a esquerda",
-    "Átrio esquerdo aumentado",
-    "Derrame pleural bilateral apenas",
-    "Calcificação coronariana"
+    "VD largo, septo reto e parede grossa",
+    "Átrio esquerdo largo e septos",
+    "VE grande e aorta dilatada",
+    "Coração pequeno e estreito",
+    "Pericárdio com cálcio"
    ],
    "correta": 0,
-   "explicacao": "Septo retificado.",
+   "explicacao": "**VD/VE maior que 1**, **septo** reto ou curvo à esquerda, **parede do VD acima de 6 mm**: sobrecarga **crônica**. Átrio direito grande e **cava** com refluxo acompanham.",
    "ref": "Webb & Higgins — Hipertensão pulmonar",
    "img": {
     "src": "img/rx_tc_hipertensao_arterial_pulmonar.jpg",
@@ -195,123 +207,133 @@
    }
   },
   {
-   "enunciado": "Refluxo de contraste para a veia cava inferior e veias hepáticas na angio-TC sugere:",
+   "enunciado": "Angio-TC a 3 mL/s: contraste até as veias do fígado, átrio direito grande. Que valva provavelmente falha?",
    "opcoes": [
-    "Disfunção do coração direito/insuficiência tricúspide",
-    "Normalidade",
-    "Obstrução biliar",
-    "Trombose portal"
+    "Tricúspide",
+    "Mitral",
+    "Aórtica",
+    "Nenhuma; é da injeção",
+    "Pulmonar com estenose"
    ],
    "correta": 0,
-   "explicacao": "Sinal de sobrecarga direita.",
+   "explicacao": "A dilatação do **VD** abre o **anel tricúspide** e o contraste volta. Injeção **rápida** pode causar refluxo leve sem doença. **Fígado** com realce em mosaico sugere congestão.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Derrame pericárdico na HP é:",
+   "enunciado": "Duas mulheres com hipertensão arterial pulmonar igual; uma tem derrame pericárdico. O que ele indica?",
    "opcoes": [
-    "Marcador de pior prognóstico",
-    "Achado sem importância",
-    "Sinal de pericardite tuberculosa",
-    "Típico de grupo 3"
+    "Pior prognóstico",
+    "Infecção",
+    "Tamponamento em todos",
+    "Cura pelo remédio",
+    "Erro da TC"
    ],
    "correta": 0,
-   "explicacao": "Prognóstico.",
+   "explicacao": "O **derrame** reflete **pressão alta no átrio direito** e drenagem ruim. É marcador de **risco**. **Drenar** pode ser perigoso. Também pensar em **tecido conjuntivo**.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Relação artéria segmentar/brônquio > 1 em vários lobos:",
+   "enunciado": "TC: em quatro lobos, as artérias segmentares são maiores que os brônquios. Em outro paciente, ocorre o contrário. O que cada um sugere?",
    "opcoes": [
-    "Sugere HP",
-    "Sugere bronquiectasia",
-    "É normal",
-    "Indica edema"
+    "Hipertensão pulmonar; bronquiectasia",
+    "Bronquiectasia; hipertensão pulmonar",
+    "Enfisema; embolia",
+    "Edema; asma",
+    "Normal; hipertensão"
    ],
    "correta": 0,
-   "explicacao": "Sinal de TC.",
+   "explicacao": "Razão **artéria/brônquio acima de 1** em **três** ou mais lobos, com tronco largo, é bem específica. **Brônquio maior** que a artéria: **bronquiectasia**.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Complicação da artéria pulmonar muito dilatada:",
+   "enunciado": "Hipertensão arterial pulmonar com tronco de 52 mm e dor ao esforço tipo angina. Que TC pedir, e o que buscar?",
    "opcoes": [
-    "Compressão do tronco da coronária esquerda e dissecção",
-    "Pneumotórax",
-    "Atelectasia redonda",
-    "Derrame quiloso"
+    "Coronária; compressão",
+    "Abdome; cálculo na vesícula",
+    "Sem contraste; cálcio na aorta",
+    "Seios da face; sinusite",
+    "Baixa dose; nódulo"
    ],
    "correta": 0,
-   "explicacao": "Raras mas graves.",
+   "explicacao": "O tronco **acima de 40 mm** pode **comprimir** o **tronco da coronária esquerda**: tratável com **stent**. **Dissecção** da artéria e compressão do nervo **recorrente** são outras.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Nódulos centrolobulares em vidro fosco, espessamento septal liso e linfonodos em paciente com HP sugerem:",
+   "enunciado": "Hipertensão pulmonar com capilar normal, difusão muito baixa, septos lisos e nódulos em vidro fosco. Que doença, e que gene?",
    "opcoes": [
-    "Doença veno-oclusiva pulmonar",
-    "HPTEC",
-    "HP do grupo 3 por DPOC",
+    "Veno-oclusiva; EIF2AK4",
+    "Idiopática; FLCN",
+    "Tromboembólica; TSC2",
+    "Sarcoidose; CFTR",
+    "Edema; FBN1"
+   ],
+   "correta": 0,
+   "explicacao": "Tríade da TC: **septos, vidro fosco centrolobular, linfonodos**. O gene **EIF2AK4** marca a forma **herdada** (com hemangiomatose capilar). Evitar **biópsia**. Encaminhar a **transplante**.",
+   "ref": "Webb & Higgins — Hipertensão pulmonar"
+  },
+  {
+   "enunciado": "Dois dias após iniciar vasodilatador, mulher com hipertensão pulmonar tem edema grave, com átrio esquerdo normal. O que rever na TC anterior?",
+   "opcoes": [
+    "Septos espessos e linfonodos",
+    "Trombo na parede",
+    "Calcificação das coronárias",
+    "Bolhas nos ápices",
+    "Placas na pleura"
+   ],
+   "correta": 0,
+   "explicacao": "O remédio abre as **arteríolas**, mas a **vênula** segue fechada: sobe a pressão no **capilar**. Sugere **veno-oclusiva**. Rever antes de tratar evita o **edema**.",
+   "ref": "Webb & Higgins — Hipertensão pulmonar"
+  },
+  {
+   "enunciado": "Mulher com hipertensão pulmonar, dedos brancos no frio e esôfago cheio de ar na TC. Qual a doença de base?",
+   "opcoes": [
+    "Esclerose sistêmica",
+    "Artrite reumatoide",
+    "Sarcoidose",
+    "Lúpus",
+    "Acalasia"
+   ],
+   "correta": 0,
+   "explicacao": "**Esôfago dilatado**, **fibrose** basal (NSIP) e **Raynaud**. Hipertensão ocorre em cerca de **10%**: rastrear **todo ano** com eco e **difusão**. Com muita fibrose, pode ser grupo **3**.",
+   "ref": "Webb & Higgins — Hipertensão pulmonar"
+  },
+  {
+   "enunciado": "Hipertensão pulmonar sem causa. A cintilografia V/Q é normal. O que ela afasta?",
+   "opcoes": [
+    "Tromboembolia",
+    "Doença veno-oclusiva",
+    "Forma idiopática",
+    "Shunt do coração",
     "Esquistossomose"
    ],
    "correta": 0,
-   "explicacao": "Risco de edema com vasodilatador.",
+   "explicacao": "V/Q **normal** praticamente **exclui** o grupo **4**. Na **idiopática**, é normal ou com pequenas falhas. Se há falhas **segmentares**: angio-TC e **arteriografia**.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Na doença veno-oclusiva pulmonar, vasodilatadores podem:",
+   "enunciado": "Trombo com cálcio, colado à parede em ângulo obtuso. O residente sugere trombólise. Por que não?",
    "opcoes": [
-    "Precipitar edema pulmonar",
-    "Curar a doença",
-    "Causar pneumotórax",
-    "Reduzir os linfonodos"
+    "O trombo é fibroso e antigo",
+    "O trombo é infectado",
+    "O cálcio impede o cateter",
+    "A trombólise só age em veia",
+    "O trombo é tumor"
    ],
    "correta": 0,
-   "explicacao": "Obstrução pós-capilar.",
+   "explicacao": "O trombo **crônico** está **organizado** e faz parte da **parede**: não dissolve. **Endarterectomia**, **balão** ou **riociguate**. **Agudo**: central, ângulo **agudo**.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Pista de esclerose sistêmica como causa de HAP na TC:",
+   "enunciado": "Observe as redes na artéria. Além delas, que achado no pulmão torna provável hipertensão por embolia antiga?",
    "opcoes": [
-    "Esôfago dilatado e doença intersticial",
-    "Cistos apicais",
-    "Bronquiectasias centrais",
-    "Placas pleurais"
+    "Mosaico com vasos finos nas áreas escuras",
+    "Nódulos centrolobulares com cálcio",
+    "Favo de mel nas bases",
+    "Cistos difusos de parede fina",
+    "Vidro fosco com halo"
    ],
    "correta": 0,
-   "explicacao": "Grupo 1 associado a DTC.",
-   "ref": "Webb & Higgins — Hipertensão pulmonar"
-  },
-  {
-   "enunciado": "Exame de rastreamento de escolha para HPTEC:",
-   "opcoes": [
-    "Cintilografia de ventilação-perfusão",
-    "Radiografia de tórax",
-    "Ecocardiograma de estresse",
-    "PET-FDG"
-   ],
-   "correta": 0,
-   "explicacao": "V/Q normal praticamente exclui.",
-   "ref": "Webb & Higgins — Hipertensão pulmonar"
-  },
-  {
-   "enunciado": "Trombo crônico na angio-TC caracteriza-se por:",
-   "opcoes": [
-    "Excêntrico, aderido à parede, ângulo obtuso, às vezes calcificado",
-    "Central na luz, dilatando a artéria",
-    "Sinal da rosquinha",
-    "Sempre com artéria aumentada distalmente"
-   ],
-   "correta": 0,
-   "explicacao": "Diferencial com agudo.",
-   "ref": "Webb & Higgins — Hipertensão pulmonar"
-  },
-  {
-   "enunciado": "Imagem: angio-TC com resíduos em rede na artéria do lobo inferior direito após embolia antiga. Achado típico de:",
-   "opcoes": [
-    "Tromboembolismo crônico",
-    "Embolia aguda",
-    "Sarcoma intimal",
-    "Vasculite"
-   ],
-   "correta": 0,
-   "explicacao": "Webs e bandas.",
+   "explicacao": "**Redes, bandas**, vaso que **afina** de modo abrupto e **mosaico**. As **brônquicas** crescem. **Cicatrizes** na periferia são infartos antigos. Seguir com **V/Q** e cateterismo.",
    "ref": "Webb & Higgins — Hipertensão pulmonar",
    "img": {
     "src": "img/tc_tep_cronico_redes.jpg",
@@ -322,27 +344,29 @@
    }
   },
   {
-   "enunciado": "Padrão em mosaico na HPTEC deve-se a:",
+   "enunciado": "Mosaico na TC: nas áreas escuras os vasos são finos, e na expiração tudo clareia por igual. Qual a causa?",
    "opcoes": [
-    "Perfusão heterogênea (vasos menores nas áreas escuras)",
-    "Aprisionamento aéreo",
-    "Vidro fosco inflamatório",
-    "Edema"
+    "Doença dos vasos",
+    "Doença das vias aéreas pequenas",
+    "Vidro fosco",
+    "Enfisema",
+    "Exame normal"
    ],
    "correta": 0,
-   "explicacao": "Mosaico de perfusão.",
+   "explicacao": "Sem **aprisionamento**: **vascular**, como na embolia **crônica**. **Vias aéreas**: áreas escuras **continuam** escuras. **Vidro fosco**: vasos **iguais** nas duas áreas.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Imagem: radiografia com DPOC e HPTEC: artérias centrais proeminentes com redução abrupta de calibre. Esse afilamento abrupto é chamado de:",
+   "enunciado": "Observe a radiografia de DPOC com vasos periféricos que somem. O que separa a poda da perda de vasos do enfisema?",
    "opcoes": [
-    "Poda vascular (pruning)",
-    "Sinal da silhueta",
-    "Broncograma aéreo",
-    "Sinal do halo"
+    "Hilos muito largos",
+    "Pulmão mais escuro",
+    "Diafragma mais baixo",
+    "Tosse crônica",
+    "Coração estreito"
    ],
    "correta": 0,
-   "explicacao": "Oligoemia periférica.",
+   "explicacao": "Na **poda**, o centro é **largo** e **afina** de repente. No **enfisema** só, faltam vasos com centro normal. Os dois podem coexistir. **V/Q** no DPOC tem falhas **casadas**.",
    "ref": "Webb & Higgins — Hipertensão pulmonar",
    "img": {
     "src": "img/rx_hp_tromboembolica_cronica_dpoc.jpg",
@@ -353,15 +377,16 @@
    }
   },
   {
-   "enunciado": "Imagem: arteriografia pulmonar seletiva em HPTEC. Utilidade principal hoje:",
+   "enunciado": "Observe a arteriografia. O que ela decide que a cintilografia não consegue?",
    "opcoes": [
-    "Planejar endarterectomia ou angioplastia por balão",
-    "Diagnosticar pneumonia",
-    "Medir fração de ejeção",
-    "Rastrear câncer"
+    "Se a lesão é operável",
+    "Se há enfisema",
+    "Se há fibrose",
+    "Se o coração esquerdo falha",
+    "Se há infecção"
    ],
    "correta": 0,
-   "explicacao": "Arteriografia orienta tratamento.",
+   "explicacao": "Mostra **onde** estão bandas, redes e oclusões: **proximal** (cirurgia) ou **distal** (balão). No mesmo ato, mede-se a **pressão**. **TC** com cone também ajuda.",
    "ref": "Webb & Higgins — Hipertensão pulmonar",
    "img": {
     "src": "img/angio_hptec_arteriografia.jpg",
@@ -372,159 +397,172 @@
    }
   },
   {
-   "enunciado": "Tratamento potencialmente curativo da HPTEC com lesões proximais:",
+   "enunciado": "Hipertensão tromboembólica crônica com doença proximal e resistência alta. O paciente melhora com riociguate. Deve deixar de operar?",
    "opcoes": [
-    "Endarterectomia pulmonar",
-    "Anticoagulação isolada",
-    "Transplante hepático",
-    "Sildenafil isolado"
+    "Não; a cirurgia é a escolha",
+    "Sim; o remédio cura",
+    "Sim; a cirurgia só vale na aguda",
+    "Não; mas só após trombólise",
+    "Sim; se tiver mais de 60 anos"
    ],
    "correta": 0,
-   "explicacao": "Lesões acessíveis.",
+   "explicacao": "A **endarterectomia** pode **normalizar** a pressão. O remédio é para **inoperável** ou resto **após** a cirurgia. Decide **equipe** de referência; idade isolada não impede.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Lesões distais de HPTEC não operáveis podem ser tratadas com:",
+   "enunciado": "Após angioplastia por balão das pulmonares, tosse com sangue e vidro fosco no segmento tratado. O que ocorreu?",
    "opcoes": [
-    "Angioplastia pulmonar por balão",
-    "Filtro de veia cava isolado",
-    "Lobectomia",
-    "Pleurodese"
+    "Lesão do vaso",
+    "Nova embolia",
+    "Pneumonia",
+    "Reação ao contraste",
+    "Edema do coração"
    ],
    "correta": 0,
-   "explicacao": "BPA.",
+   "explicacao": "A **lesão vascular** é a complicação principal: hemorragia no **território** tratado. Fazem-se **várias** sessões curtas. Indicada em lesões **distais** ou resto após cirurgia.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Massa que preenche e distende o tronco pulmonar com extensão retrógrada à valva pulmonar e captação no PET:",
+   "enunciado": "Massa única que enche e alarga o tronco pulmonar, realça e capta no PET, sem trombose nas pernas. O que evitar?",
    "opcoes": [
-    "Sarcoma da artéria pulmonar",
-    "Trombo crônico",
-    "Embolia gordurosa",
-    "Aneurisma"
+    "Tratar como TEP por meses",
+    "Pedir RM",
+    "Encaminhar à cirurgia",
+    "Medir o PET",
+    "Discutir em equipe"
    ],
    "correta": 0,
-   "explicacao": "Diferencial com HPTEC.",
+   "explicacao": "O **sarcoma** da artéria **distende**, cresce para **trás** até a valva e **não** melhora com anticoagulante. Borda proximal **abaulada**. A demora piora muito o prognóstico.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Mediastinite fibrosante causa HP por:",
+   "enunciado": "Massa no mediastino com cálcio que estreita artéria e veia do pulmão direito. Que sinais no pulmão vêm da veia?",
    "opcoes": [
-    "Estreitamento de artérias e veias pulmonares",
-    "Shunt esquerda-direita",
-    "Destruição alveolar",
-    "Hipóxia de altitude"
+    "Septos espessos do mesmo lado",
+    "Mosaico nos dois lados",
+    "Bolhas no ápice",
+    "Cistos finos",
+    "Nódulos na pleura"
    ],
    "correta": 0,
-   "explicacao": "Histoplasmose, TB.",
+   "explicacao": "A **mediastinite fibrosante** fecha **artéria** (pouco vaso), **veia** (**septos**, edema local, infarto) e **brônquio**. Após **histoplasmose** ou tuberculose. **Stent** é opção.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Padrão de referência para volumes e fração de ejeção do ventrículo direito:",
+   "enunciado": "Que medida da RM, repetida no seguimento da hipertensão arterial pulmonar, melhor prevê a evolução?",
    "opcoes": [
-    "RM cardíaca",
-    "Radiografia",
-    "TC sem contraste",
-    "Cintilografia óssea"
+    "Volume e fração de ejeção do VD",
+    "Cálcio das coronárias",
+    "Espessura do VE",
+    "Volume do átrio esquerdo",
+    "Diâmetro da aorta"
    ],
    "correta": 0,
-   "explicacao": "Prognóstico.",
+   "explicacao": "A **RM** é a referência para o **VD**, de forma complexa e difícil no eco. **Volume** que cresce e **ejeção** que cai indicam **falha** do tratamento, mesmo com pressão estável.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Realce tardio típico na RM cardíaca da HP:",
+   "enunciado": "RM na hipertensão pulmonar: realce tardio nos pontos onde o VD se une ao septo. O que significa?",
    "opcoes": [
-    "Pontos de inserção do VD no septo",
-    "Subendocárdico do VE difuso",
-    "Epicárdico lateral",
-    "Ausente sempre"
+    "Tensão mecânica do VD",
+    "Infarto da descendente anterior",
+    "Miocardite viral",
+    "Amiloidose",
+    "Trombo no VD"
    ],
    "correta": 0,
-   "explicacao": "Sobrecarga direita.",
+   "explicacao": "O realce nos pontos de **inserção** vem da **sobrecarga** e fibrose local. **Infarto**: **subendocárdico** em território. **Miocardite**: **subepicárdico** lateral. Aparece também na **hipertrófica**.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Síndrome de Eisenmenger:",
+   "enunciado": "Mulher de 30 anos com CIV não tratada, saturação de 82% e hemoglobina de 20. Ecocardiograma: fluxo da direita para a esquerda. Que conduta é errada?",
    "opcoes": [
-    "Shunt esquerda-direita que evolui para HP com inversão do shunt",
-    "HP por DPOC",
-    "HP tromboembólica",
-    "Doença veno-oclusiva"
+    "Fechar a CIV",
+    "Evitar gestação",
+    "Usar filtro de ar na veia",
+    "Dar remédio do grupo 1",
+    "Encaminhar a centro de referência"
    ],
    "correta": 0,
-   "explicacao": "Cianose.",
+   "explicacao": "Na síndrome de **Eisenmenger**, a CIV é **válvula de escape**. Riscos: **êmbolo** paradoxal, hemoptise, **trombo** nas pulmonares e **gestação** (mortalidade alta).",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Na esquistossomose com HAP, achados abdominais esperados:",
+   "enunciado": "Tronco pulmonar de 55 mm em paciente do Nordeste. Que achado no US do abdome apoia a hipótese?",
    "opcoes": [
-    "Fibrose periportal e esplenomegalia",
-    "Cistos renais",
-    "Pâncreas atrófico",
-    "Adrenais aumentadas"
+    "Fibrose em torno da porta",
+    "Nódulos no pâncreas",
+    "Cistos nos rins",
+    "Cálculos na bexiga",
+    "Fígado gorduroso"
    ],
    "correta": 0,
-   "explicacao": "Forma hepatoesplênica.",
+   "explicacao": "A **esquistossomose** hepatoesplênica dá **fibrose periportal**, **baço** grande e colaterais. A função do fígado é **preservada**. **Portopulmonar** por cirrose é o diferencial.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "HP desproporcional à doença pulmonar em DPOC deve levar a:",
+   "enunciado": "DPOC com VEF1 de 68% e pressão pulmonar média de 48 mmHg. O grupo 3 explica?",
    "opcoes": [
-    "Buscar outra causa (HPTEC, HAP)",
-    "Encerrar investigação",
-    "Diagnosticar asma",
-    "Indicar bulectomia"
+    "Não; buscar outra causa",
+    "Sim; é o esperado",
+    "Sim; todo DPOC chega a isso",
+    "Não; o eco é falso",
+    "Sim; por causa do fumo"
    ],
    "correta": 0,
-   "explicacao": "Grupo 3 é leve a moderado.",
+   "explicacao": "No **DPOC**, a hipertensão costuma ser **leve a moderada**. Desproporção pede **V/Q**, apneia, coração **esquerdo** e grupo **1**. **Resistência acima de 5** define forma grave.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Na fibrose pulmonar, a medida do tronco pulmonar é menos específica porque:",
+   "enunciado": "Fibrose pulmonar com tronco de 32 mm. O cateterismo é normal. O que explica?",
    "opcoes": [
-    "Pode aumentar por tração mesmo sem HP",
-    "A fibrose reduz o tronco",
-    "Não é possível medir",
-    "O contraste não chega"
+    "Tração pela fibrose",
+    "Erro de cateter",
+    "Embolia recente",
+    "Shunt",
+    "Infecção"
    ],
    "correta": 0,
-   "explicacao": "Armadilha.",
+   "explicacao": "Na fibrose, a **tração** do pulmão rígido dilata o tronco **sem** hipertensão. O **diâmetro** perde especificidade. Somar sinais do **VD**. **Difusão** muito baixa é outra pista.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Sotatercepte (STELLAR, 2023) aumentou o teste de caminhada de 6 minutos em relação ao placebo em cerca de:",
+   "enunciado": "STELLAR (2023): sotatercepte mais terapia de base contra placebo. A caminhada melhorou 41 m entre os grupos. Que via ele corrige?",
    "opcoes": [
-    "41 m",
-    "5 m",
-    "150 m",
-    "300 m"
+    "Ativinas",
+    "Óxido nítrico",
+    "Endotelina",
+    "Prostaciclina",
+    "Canal de cálcio"
    ],
    "correta": 0,
-   "explicacao": "Hoeper 2023.",
+   "explicacao": "O **sotatercepte** captura **ativinas** e reequilibra a proliferação da parede do vaso. Em **323** adultos, classe **II ou III** (Hoeper, 2023). As outras três vias são de remédios **anteriores**.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Efeitos adversos mais frequentes com sotatercepte:",
+   "enunciado": "Paciente usa sotatercepte. Que exame de sangue deve ser vigiado, e por quê?",
    "opcoes": [
-    "Epistaxe, telangiectasias, aumento da hemoglobina e trombocitopenia",
-    "Fibrose pulmonar",
-    "Hiperqueratose",
-    "Pneumotórax"
+    "Hemograma; sobe a hemoglobina e caem plaquetas",
+    "Creatinina; causa cálculo nos rins",
+    "Amilase; causa pancreatite aguda grave",
+    "TSH; causa bócio e nódulos na tireoide",
+    "Glicose; causa diabetes tipo 1 no adulto"
    ],
    "correta": 0,
-   "explicacao": "STELLAR.",
+   "explicacao": "Efeitos no **STELLAR**: **epistaxe, telangiectasias, hemoglobina alta, trombocitopenia**. Pode exigir pausa ou dose menor. O achado de sangue no pulmão deve levantar o remédio.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   },
   {
-   "enunciado": "Posicionamento da Sociedade Fleischner (2021) sobre HP:",
+   "enunciado": "Um serviço quer protocolo de imagem para hipertensão pulmonar. Que papel o documento da Fleischner (2021) dá à imagem?",
    "opcoes": [
-    "Revisa o papel de TC, RM e medicina nuclear no diagnóstico, causa, gravidade, HPTEC e seguimento",
-    "Recomenda biópsia pulmonar de rotina",
-    "Contraindica TC",
-    "Trata apenas de crianças"
+    "Da suspeita ao seguimento",
+    "Só excluir câncer",
+    "Só substituir o cateterismo",
+    "Só planejar cirurgia",
+    "Só avaliar crianças"
    ],
    "correta": 0,
-   "explicacao": "Remy-Jardin 2021.",
+   "explicacao": "TC, **RM** e **medicina nuclear** ajudam a **suspeitar**, achar a **causa**, a **gravidade**, avaliar a forma **tromboembólica** e **seguir** (Remy-Jardin, 2021). O **cateterismo** segue obrigatório.",
    "ref": "Webb & Higgins — Hipertensão pulmonar"
   }
  ],
