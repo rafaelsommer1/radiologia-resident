@@ -31,87 +31,94 @@
  ],
  "questoes": [
   {
-   "enunciado": "Lactente de 5 semanas com icterícia, bilirrubina direta elevada e acolia. Diagnóstico que exige investigação urgente:",
+   "enunciado": "Bebê de 5 semanas com icterícia e fezes brancas. O pediatra propõe rever em 30 dias. Por que não?",
+   "opcoes": [
+    "A cirurgia perde resultado com a idade",
+    "A bilirrubina some antes",
+    "O fígado cresce demais",
+    "A US só funciona até 6 semanas",
+    "O leite precisa ser suspenso"
+   ],
+   "correta": 0,
+   "explicacao": "Na **atresia biliar**, a cirurgia de **Kasai** drena melhor **antes de 60 dias**. **Bilirrubina direta** alta após **2 semanas** já exige investigação. A **colangiografia** confirma.",
+   "ref": "Rumack — Fígado e baço pediátricos"
+  },
+  {
+   "enunciado": "Faixa clara de 5 mm à frente da bifurcação da veia porta, em lactente com colestase. O que ela representa e que erro pode imitá-la?",
+   "opcoes": [
+    "Via biliar fibrosada; edema",
+    "Artéria hepática dilatada; trombo",
+    "Linfonodo; gordura",
+    "Vesícula; gás",
+    "Pâncreas; alça"
+   ],
+   "correta": 0,
+   "explicacao": "O **cordão triangular** é o **resto fibroso** da via biliar, com **4 mm ou mais** (ou 3). **Edema e fibrose** periportal difusos imitam. Usar **linear** de alta frequência.",
+   "ref": "Rumack — Fígado e baço pediátricos"
+  },
+  {
+   "enunciado": "Lactente com colestase tem vesícula de 28 mm, parede lisa, que esvazia após mamar. O que dizer da atresia biliar?",
+   "opcoes": [
+    "É menos provável, mas possível",
+    "Está excluída",
+    "Está confirmada",
+    "Depende do sexo",
+    "Só ocorre sem vesícula"
+   ],
+   "correta": 0,
+   "explicacao": "Vesícula **menor que 15 a 19 mm**, **irregular** ou **ausente** sugere atresia. Cerca de **10 a 20%** têm vesícula de aspecto normal. Se a suspeita segue, **biópsia** ou colangiografia.",
+   "ref": "Rumack — Fígado e baço pediátricos"
+  },
+  {
+   "enunciado": "Cordão triangular: sensibilidade de 74% e especificidade de 97% (Zhou, 2016). O que sua ausência permite?",
+   "opcoes": [
+    "Pouco; ainda é possível",
+    "Excluir a doença",
+    "Confirmar hepatite",
+    "Dispensar a vesícula",
+    "Adiar por três meses"
+   ],
+   "correta": 0,
+   "explicacao": "A **presença** quase confirma; a **ausência** não exclui. Somando a **vesícula**, a sensibilidade sobe para **95%**. Por isso, os dois sinais são sempre avaliados.",
+   "ref": "Rumack — Fígado e baço pediátricos"
+  },
+  {
+   "enunciado": "Artéria hepática direita mais larga que o habitual, com sinal de cor que chega à cápsula do fígado, em bebê ictérico. Que doença isso apoia?",
    "opcoes": [
     "Atresia biliar",
-    "Icterícia fisiológica",
+    "Hepatite neonatal",
     "Icterícia do leite materno",
-    "Hemólise ABO"
+    "Doença de Gilbert",
+    "Hemólise"
    ],
    "correta": 0,
-   "explicacao": "Kasai precoce, idealmente antes de 60 dias.",
+   "explicacao": "Na **atresia**, a **artéria hipertrofia**, com razão artéria/veia porta **acima de 0,45**, e há **fluxo subcapsular**. Na **hepatite**, a cor em geral não chega à cápsula.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Sinal do cordão triangular corresponde a:",
+   "enunciado": "Bebê com atresia biliar, vários baços e cava inferior interrompida. O que muda para o cirurgião?",
    "opcoes": [
-    "Remanescente fibroso ecogênico anterior à bifurcação portal",
-    "Vesícula distendida",
-    "Ducto colédoco dilatado",
-    "Artéria hepática trombosada"
+    "Vasos têm trajeto anormal",
+    "Nada",
+    "A cirurgia é proibida",
+    "O fígado é normal",
+    "A vesícula é dupla"
    ],
    "correta": 0,
-   "explicacao": "Espessura ≥ 4 mm (alguns usam 3 mm).",
+   "explicacao": "A forma **sindrômica** (cerca de **10%**) tem **poliesplenia, porta pré-duodenal, má rotação** e cardiopatia. Pior prognóstico. O **Doppler** mapeia antes do Kasai ou transplante.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Achado da vesícula que sugere atresia biliar:",
+   "enunciado": "Elastografia de lactente com colestase mostra fígado rígido. Pela metanálise de 2022, a área sob a curva foi 0,90. Como usar?",
    "opcoes": [
-    "Ausente ou pequena, de contorno irregular, sem contração após mamada",
-    "Distendida com parede fina",
-    "Com cálculos",
-    "Com barro biliar"
+    "Somar à US e à clínica",
+    "Substituir a colangiografia",
+    "Indicar transplante",
+    "Excluir hepatite sempre",
+    "Dispensar a biópsia em todos"
    ],
    "correta": 0,
-   "explicacao": "Vesícula normal não exclui.",
-   "ref": "Rumack — Fígado e baço pediátricos"
-  },
-  {
-   "enunciado": "Especificidade do sinal do cordão triangular para atresia biliar (Zhou 2016):",
-   "opcoes": [
-    "Cerca de 97%",
-    "Cerca de 50%",
-    "Cerca de 30%",
-    "100% sempre"
-   ],
-   "correta": 0,
-   "explicacao": "Sensibilidade 74%.",
-   "ref": "Rumack — Fígado e baço pediátricos"
-  },
-  {
-   "enunciado": "Outros achados Doppler associados à atresia biliar:",
-   "opcoes": [
-    "Artéria hepática aumentada e fluxo subcapsular",
-    "Fluxo portal hepatofugal sempre",
-    "Veias hepáticas trombosadas",
-    "Aorta afilada"
-   ],
-   "correta": 0,
-   "explicacao": "Relação artéria/veia porta elevada.",
-   "ref": "Rumack — Fígado e baço pediátricos"
-  },
-  {
-   "enunciado": "Síndrome associada à forma sindrômica de atresia biliar:",
-   "opcoes": [
-    "Poliesplenia/heterotaxia",
-    "Beckwith-Wiedemann",
-    "Turner",
-    "Down"
-   ],
-   "correta": 0,
-   "explicacao": "Cava interrompida, veia porta pré-duodenal.",
-   "ref": "Rumack — Fígado e baço pediátricos"
-  },
-  {
-   "enunciado": "Elastografia na atresia biliar (Dong 2022):",
-   "opcoes": [
-    "Fígado mais rígido; AUC cerca de 0,90",
-    "Fígado mais macio",
-    "Sem utilidade",
-    "Só em adultos"
-   ],
-   "correta": 0,
-   "explicacao": "Sens. 85%, esp. 82%.",
+   "explicacao": "Sensibilidade de **85%** e especificidade de **82%** (Dong, 2022). A **rigidez** aumenta com a **idade** e a fibrose de qualquer causa. O corte varia com o **aparelho**.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
@@ -135,63 +142,68 @@
    }
   },
   {
-   "enunciado": "Coledococele corresponde ao tipo de Todani:",
+   "enunciado": "Criança com pancreatite: dilatação em saco do fim do colédoco dentro da parede do duodeno. Qual o tipo de Todani e o tratamento habitual?",
    "opcoes": [
-    "III",
-    "I",
-    "II",
-    "V"
+    "III; abertura por endoscopia",
+    "I; retirada do colédoco",
+    "V; transplante",
+    "II; retirada do divertículo",
+    "IV; hepatectomia"
    ],
    "correta": 0,
-   "explicacao": "Colédoco intraduodenal.",
+   "explicacao": "**III** é a **coledococele**, com risco **menor** de câncer. **I**: colédoco (mais comum). **II**: divertículo. **IV**: múltiplos. **V**: só intra-hepáticos (**Caroli**).",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Dilatações císticas apenas intra-hepáticas correspondem a:",
+   "enunciado": "Cistos no fígado que se ligam aos ductos, com colédoco normal, em jovem com colangite. Como provar que não são cistos simples?",
    "opcoes": [
-    "Todani V (doença de Caroli)",
-    "Todani I",
-    "Todani II",
-    "Todani III"
+    "Colangiorressonância",
+    "TC sem contraste",
+    "Radiografia",
+    "Cintilografia óssea",
+    "US do baço"
    ],
    "correta": 0,
-   "explicacao": "Comunicam-se com a via biliar.",
+   "explicacao": "Na **doença de Caroli** (**Todani V**), os sacos **comunicam-se** com os ductos. O **contraste hepatobiliar** os enche. **Cisto simples** e fígado policístico não se comunicam.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Anomalia associada à gênese do cisto de colédoco:",
+   "enunciado": "Menina com cisto de colédoco: a bile tem amilase alta. Que anatomia explica?",
    "opcoes": [
-    "Junção pancreatobiliar anômala (canal comum longo)",
-    "Atresia duodenal",
-    "Pâncreas anular obrigatório",
-    "Má rotação"
+    "União alta dos ductos",
+    "Pâncreas dividido",
+    "Vesícula dupla",
+    "Pâncreas anular",
+    "Duodeno invertido"
    ],
    "correta": 0,
-   "explicacao": "Refluxo de enzimas.",
+   "explicacao": "A **junção pancreatobiliar anômala**, fora da parede, forma **canal comum longo**. O suco **reflui** e danifica o ducto. Também causa **câncer de vesícula**, mesmo sem cisto.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Risco a longo prazo do cisto de colédoco não ressecado:",
+   "enunciado": "Cisto de colédoco tipo I sem sintomas em criança. Por que operar?",
    "opcoes": [
-    "Colangiocarcinoma",
-    "Hepatoblastoma",
-    "Hemangioma",
-    "Linfoma"
+    "Risco de câncer com a idade",
+    "Risco de ruptura em dias",
+    "Dor certa na adolescência",
+    "Falta de crescimento",
+    "Contágio"
    ],
    "correta": 0,
-   "explicacao": "Também colangite, litíase e pancreatite.",
+   "explicacao": "O **colangiocarcinoma** cresce com a **idade**. Também **cálculo, colangite, pancreatite**. **Retira-se** o ducto e faz-se derivação; só drenar o cisto **não** elimina o risco.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Recém-nascido com cisto no hilo hepático. Achado que favorece cisto de colédoco em vez de atresia biliar cística:",
+   "enunciado": "Dois bebês com cisto no hilo: A, de 6 mm, que não cresce, com vesícula irregular; B, de 35 mm, com ductos dilatados. Quem precisa de cirurgia mais urgente?",
    "opcoes": [
-    "Cisto grande, ductos intra-hepáticos dilatados e vesícula normal",
-    "Cisto pequeno e vesícula ausente",
-    "Cordão triangular",
-    "Fluxo subcapsular"
+    "A; atresia biliar cística",
+    "B; cisto de colédoco",
+    "Os dois no mesmo dia",
+    "Nenhum",
+    "B; Caroli"
    ],
    "correta": 0,
-   "explicacao": "Diferencial difícil.",
+   "explicacao": "Na **atresia**, os ductos intra-hepáticos **não dilatam** por estarem fibrosados. O atraso leva a **cirrose**. No **cisto de colédoco** sem obstrução, a cirurgia pode ser programada.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
@@ -215,27 +227,29 @@
    }
   },
   {
-   "enunciado": "Sinal do ponto central na doença de Caroli:",
+   "enunciado": "Saco sem ecos no fígado com um ponto central que tem cor. O que é o ponto?",
    "opcoes": [
-    "Ramo portal envolto pelo ducto biliar dilatado",
-    "Cálculo no colédoco",
-    "Cicatriz central",
-    "Calcificação puntiforme"
+    "Ramo portal",
+    "Cálculo biliar",
+    "Verme",
+    "Trombo",
+    "Cateter"
    ],
    "correta": 0,
-   "explicacao": "Fluxo ao Doppler no ponto.",
+   "explicacao": "No **sinal do ponto central**, o ducto dilatado **envolve** o ramo **portal** e a artéria. É típico de **Caroli**. **Cálculo** não tem fluxo e faz sombra.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "RM T2 (imagem) com lesões císticas no lobo esquerdo em paciente com doença de Caroli. Associação quando há fibrose hepática congênita:",
+   "enunciado": "Observe a RM com cistos do fígado na doença de Caroli. Se houver fibrose hepática congênita, que sinal clínico surge primeiro?",
    "opcoes": [
-    "Doença renal policística autossômica recessiva",
-    "Esclerose tuberosa",
-    "Von Hippel-Lindau",
-    "Síndrome de Alagille"
+    "Sangramento de varizes",
+    "Icterícia intensa",
+    "Falência da síntese",
+    "Ascite com infecção",
+    "Coma"
    ],
    "correta": 0,
-   "explicacao": "Síndrome de Caroli; gene PKHD1.",
+   "explicacao": "É a **síndrome de Caroli**: **hipertensão portal** com função **preservada**. Liga-se a **doença renal policística recessiva**. Examinar os **rins** de todos.",
    "ref": "Rumack — Fígado e baço pediátricos",
    "img": {
     "src": "img/rm_caroli.jpg",
@@ -246,207 +260,224 @@
    }
   },
   {
-   "enunciado": "Doença hepática crônica mais comum em crianças e adolescentes obesos:",
+   "enunciado": "Adolescente obeso com fígado mais claro que o rim e enzimas altas. Que limite da US deve constar?",
    "opcoes": [
-    "Esteatose hepática metabólica",
-    "Cirrose biliar primária",
-    "Hemocromatose",
-    "Budd-Chiari"
+    "Não mede bem gordura leve nem fibrose",
+    "Não vê o fígado em obesos",
+    "Não separa rim de fígado",
+    "Só funciona com contraste",
+    "Confunde gordura com ferro sempre"
    ],
    "correta": 0,
-   "explicacao": "Fígado hiperecogênico.",
+   "explicacao": "A **esteatose metabólica** é a doença hepática **mais comum** da infância obesa. A US tem baixa sensibilidade abaixo de **20 a 30%** de gordura. **Elastografia** e **RM** ajudam.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Causa mais comum de hipertensão portal pré-hepática na criança:",
+   "enunciado": "Criança de 4 anos vomita sangue; fígado normal, baço grande e vários vasos tortuosos no hilo. Que fato neonatal perguntar?",
    "opcoes": [
-    "Trombose da veia porta com cavernoma",
-    "Cirrose",
-    "Budd-Chiari",
-    "Esquistossomose"
+    "Cateter na veia umbilical",
+    "Uso de oxigênio",
+    "Icterícia por leite",
+    "Parto pélvico",
+    "Transfusão"
    ],
    "correta": 0,
-   "explicacao": "Fígado normal.",
+   "explicacao": "O **cavernoma** substitui a **porta** trombosada. O **cateter umbilical** e a **onfalite** são causas. A cirurgia de **Rex** restaura o fluxo. O fígado funciona bem.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Abscesso hepático estafilocócico em criança deve lembrar:",
+   "enunciado": "Menino de 3 anos com terceiro abscesso no fígado por estafilococo. Que defeito das células investigar?",
    "opcoes": [
-    "Doença granulomatosa crônica",
-    "Fibrose cística",
-    "Doença de Wilson",
-    "Atresia biliar"
+    "Função dos neutrófilos",
+    "Produção de anticorpos",
+    "Falta de plaquetas",
+    "Falta de complemento",
+    "Excesso de eosinófilos"
    ],
    "correta": 0,
-   "explicacao": "Imunodeficiência.",
+   "explicacao": "Na **doença granulomatosa crônica**, o neutrófilo **ingere** mas não **mata** germes. Abscessos **septados**, **calcificados**, linfonodos supurados e pneumonia fúngica. Teste da **di-hidrorrodamina**.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Lesões em olho de boi no fígado e no baço de criança neutropênica:",
+   "enunciado": "Criança com leucemia: febre persiste após a recuperação dos neutrófilos, com nódulos em alvo no fígado e no baço. Por que surgem só agora?",
    "opcoes": [
-    "Candidíase hepatoesplênica",
+    "A inflamação volta com os neutrófilos",
+    "O fungo entrou depois",
+    "O remédio causou necrose",
+    "A leucemia voltou",
+    "A US não funciona na neutropenia"
+   ],
+   "correta": 0,
+   "explicacao": "Na **candidíase**, a lesão fica visível quando há **resposta** inflamatória. **Roda dentro de roda** e **alvo** são fases iniciais; depois, focos **escuros** e **calcificados**.",
+   "ref": "Rumack — Fígado e baço pediátricos"
+  },
+  {
+   "enunciado": "Menino de 18 meses, massa hepática grande, plaquetas altas e alfafetoproteína de 200.000. Qual o tumor e por que plaquetas altas?",
+   "opcoes": [
+    "Hepatoblastoma; trombopoetina",
+    "Hepatocarcinoma; ferro",
+    "Hemangioma; consumo",
+    "Neuroblastoma; medula",
+    "Hamartoma; infecção"
+   ],
+   "correta": 0,
+   "explicacao": "O **hepatoblastoma** predomina antes de **3 a 5 anos**. **Alfafetoproteína muito baixa** (menos de 100) indica **pior** prognóstico. O **hemangioma** pode ter alfafetoproteína normal para a idade.",
+   "ref": "Rumack — Fígado e baço pediátricos"
+  },
+  {
+   "enunciado": "Que criança deve fazer US do abdome e alfafetoproteína a cada 3 meses?",
+   "opcoes": [
+    "Com Beckwith-Wiedemann",
+    "Com asma",
+    "Com anemia por falta de ferro",
+    "Com refluxo",
+    "Com síndrome de Marfan"
+   ],
+   "correta": 0,
+   "explicacao": "**Beckwith-Wiedemann**: risco de **hepatoblastoma** (até cerca de 4 anos) e **Wilms** (até 7). **Prematuro de muito baixo peso** e **polipose familiar** também têm risco.",
+   "ref": "Rumack — Fígado e baço pediátricos"
+  },
+  {
+   "enunciado": "Hepatoblastoma ocupa as duas seções da direita; as duas da esquerda, lado a lado, estão livres. Qual o grupo PRETEXT?",
+   "opcoes": [
+    "II",
+    "I",
+    "III",
+    "IV",
+    "V"
+   ],
+   "correta": 0,
+   "explicacao": "O fígado tem **quatro seções**. **Livres e contíguas**: três = **I**; duas = **II**; uma = **III**; nenhuma = **IV**. É feito **antes** da quimioterapia; depois, chama-se **POSTTEXT**.",
+   "ref": "Rumack — Fígado e baço pediátricos"
+  },
+  {
+   "enunciado": "Laudo: PRETEXT III, V+, R+, M+. O que as letras informam?",
+   "opcoes": [
+    "Veias hepáticas, ruptura e metástase",
+    "Porta, extensão e linfonodo",
+    "Volume, rim e medula",
+    "Vesícula, reto e músculo",
+    "Vascular, resistência e margem"
+   ],
+   "correta": 0,
+   "explicacao": "**P**: porta; **V**: veias hepáticas/cava; **E**: extra-hepático; **F**: multifocal; **R**: ruptura; **M**: metástase; **N**: linfonodo (Towbin, 2018). Definem **risco** e transplante.",
+   "ref": "Rumack — Fígado e baço pediátricos"
+  },
+  {
+   "enunciado": "Jovem de 17 anos, massa hepática com cicatriz central que é escura em T2 e tem cálcio. Que diferencial benigno tem cicatriz clara em T2?",
+   "opcoes": [
+    "Hiperplasia nodular focal",
+    "Adenoma com hemorragia",
     "Hemangioma",
-    "Hepatoblastoma",
-    "Hamartoma"
+    "Abscesso",
+    "Cisto hidático"
    ],
    "correta": 0,
-   "explicacao": "Roda dentro de roda.",
+   "explicacao": "O **fibrolamelar** tem cicatriz **escura em T2**, com **cálcio**, linfonodos e **alfafetoproteína normal**. Na **hiperplasia nodular focal**, é **clara** e realça tarde. Fígado sem cirrose nos dois.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Tumor hepático maligno primário mais comum na criança:",
+   "enunciado": "Lactente de 2 meses com cinco hemangiomas na pele. O que rastrear e o que esperar das lesões?",
    "opcoes": [
-    "Hepatoblastoma",
-    "Carcinoma hepatocelular",
-    "Sarcoma embrionário",
-    "Angiossarcoma"
+    "Fígado; crescer e regredir",
+    "Pulmão; virar câncer",
+    "Baço; permanecer iguais",
+    "Rins; sangrar sempre",
+    "Cérebro; calcificar"
    ],
    "correta": 0,
-   "explicacao": "< 3-5 anos, AFP alta.",
+   "explicacao": "**Cinco ou mais** na pele indicam **US hepática**. O **infantil** é **GLUT-1 positivo** e **multifocal** ou **difuso**. **Propranolol** trata os sintomáticos.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Fatores de risco para hepatoblastoma:",
+   "enunciado": "Hemangiomas difusos no fígado, TSH muito alto e doses crescentes de hormônio sem resposta. O que o tumor faz?",
    "opcoes": [
-    "Prematuridade, Beckwith-Wiedemann e polipose adenomatosa familiar",
-    "Obesidade e diabetes",
-    "Hepatite C",
-    "Anemia falciforme"
+    "Destrói o hormônio da tireoide",
+    "Bloqueia a absorção de iodo",
+    "Produz TSH",
+    "Produz anticorpos",
+    "Comprime a tireoide"
    ],
    "correta": 0,
-   "explicacao": "Rastrear Beckwith-Wiedemann com US e AFP.",
+   "explicacao": "A **deiodinase tipo 3** do tumor **inativa** T4 e T3: hipotireoidismo de **consumo**. Há risco para o **desenvolvimento**. Melhora quando o tumor regride.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "No sistema PRETEXT, o grupo (I a IV) indica:",
+   "enunciado": "Aorta larga acima do tronco celíaco e fina abaixo, em bebê com massa no fígado. O que indica?",
    "opcoes": [
-    "Quantas seções hepáticas contíguas ficam livres de tumor",
-    "O tamanho do tumor em cm",
-    "O nível de AFP",
-    "A histologia"
+    "Alto fluxo na massa",
+    "Coarctação abdominal",
+    "Trombose da aorta",
+    "Aneurisma",
+    "Variação normal"
    ],
    "correta": 0,
-   "explicacao": "Towbin 2018.",
+   "explicacao": "A mudança de **calibre** mostra **alto fluxo** para o **hemangioma**, com **insuficiência cardíaca**. **Artéria e veias hepáticas** também são largas. **Ecocardiograma** é indicado.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Fatores de anotação do PRETEXT 2017 incluem:",
+   "enunciado": "Laudo antigo diz hemangioendotelioma do fígado em bebê. Por que o termo confunde?",
    "opcoes": [
-    "P, V, E, F, R, M e N",
-    "Apenas T e N",
-    "A, B e C",
-    "Graus 1 a 5"
+    "Nomeia lesões diferentes",
+    "Nomeia só lesões venosas",
+    "É usado apenas em adultos",
+    "Significa abscesso",
+    "Indica cirrose"
    ],
    "correta": 0,
-   "explicacao": "Multifocalidade, ruptura, metástases, linfonodos.",
+   "explicacao": "O consenso (Iacobas, 2018) pede **hemangioma infantil** ou **congênito**. **Hemangioendotelioma epitelioide** é tumor **maligno** de adulto; o **kaposiforme** causa consumo de plaquetas.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Adolescente sem cirrose, AFP normal, massa hepática com cicatriz central calcificada:",
+   "enunciado": "Massa hepática única vista no pré-natal, grande ao nascer, que reduz à metade em dois meses sem tratamento. Qual a lesão e o marcador?",
    "opcoes": [
-    "Carcinoma hepatocelular fibrolamelar",
-    "Hepatoblastoma",
-    "Hemangioma infantil",
-    "Hamartoma mesenquimal"
+    "Hemangioma congênito; GLUT-1 negativo",
+    "Hemangioma infantil; GLUT-1 positivo",
+    "Hepatoblastoma; alfafetoproteína alta",
+    "Hamartoma; GLUT-1 positivo",
+    "Neuroblastoma; catecolaminas"
    ],
    "correta": 0,
-   "explicacao": "Adolescentes e adultos jovens.",
+   "explicacao": "O **congênito** já está **pronto ao nascer**. **RICH** regride rápido; **PICH**, em parte; **NICH**, não. Pode ter **necrose e cálcio** e consumo leve de plaquetas.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Hemangioma hepático infantil é:",
+   "enunciado": "Menino de 14 meses, bem, com abdome grande; massa hepática com muitos cistos e septos. Alfafetoproteína normal. Que tratamento evita recidiva e risco raro de transformação?",
    "opcoes": [
-    "GLUT-1 positivo, prolifera e depois involui",
-    "GLUT-1 negativo e pronto ao nascer",
-    "Maligno",
-    "Malformação vascular"
+    "Retirada completa",
+    "Só punção",
+    "Quimioterapia",
+    "Propranolol",
+    "Observação sem controle"
    ],
    "correta": 0,
-   "explicacao": "Focal, multifocal ou difuso.",
+   "explicacao": "O **hamartoma mesenquimal** é o segundo tumor **benigno** mais comum. Pode evoluir raramente para **sarcoma embrionário**. **Hidático** e abscesso têm clínica diferente.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Hemangioma hepático difuso causando hipotireoidismo. Mecanismo:",
+   "enunciado": "Massa hepática em criança de 8 anos: sólida na US e parecendo cheia de água na TC. O que explica a contradição?",
    "opcoes": [
-    "Deiodinase tipo 3 produzida pelo tumor",
-    "Tireoidite autoimune",
-    "Deficiência de iodo",
-    "Agenesia tireoidiana"
+    "Matriz mixoide",
+    "Gás",
+    "Gordura",
+    "Sangue recente",
+    "Cálcio"
    ],
    "correta": 0,
-   "explicacao": "Dosar TSH.",
+   "explicacao": "O **sarcoma embrionário indiferenciado** tem matriz **rica em água**: baixa densidade, mas com **interfaces** na US. Ocorre entre **6 e 10 anos**, com alfafetoproteína **normal**.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "Sinal indireto de shunt de alto débito no hemangioma hepático infantil:",
+   "enunciado": "Bebê de 2 meses com fígado enorme e heterogêneo e massa pequena na suprarrenal. A medula tem 5% de células tumorais. O que esperar?",
    "opcoes": [
-    "Aorta afilada abaixo do tronco celíaco",
-    "Aorta dilatada abaixo das renais",
-    "Veia porta trombosada",
-    "Baço pequeno"
+    "Boa chance de regressão",
+    "Morte em semanas em todos",
+    "Necessidade de transplante",
+    "Resistência total",
+    "Transformação em hepatoblastoma"
    ],
    "correta": 0,
-   "explicacao": "Insuficiência cardíaca de alto débito.",
-   "ref": "Rumack — Fígado e baço pediátricos"
-  },
-  {
-   "enunciado": "Termo que o consenso de 2018 recomenda abandonar para hemangiomas hepáticos infantis/congênitos:",
-   "opcoes": [
-    "Hemangioendotelioma",
-    "Hemangioma",
-    "RICH",
-    "NICH"
-   ],
-   "correta": 0,
-   "explicacao": "Iacobas 2018.",
-   "ref": "Rumack — Fígado e baço pediátricos"
-  },
-  {
-   "enunciado": "Hemangioma hepático congênito:",
-   "opcoes": [
-    "GLUT-1 negativo, já formado ao nascer; RICH, PICH ou NICH",
-    "GLUT-1 positivo e proliferativo",
-    "Sempre multifocal",
-    "Responde só a propranolol"
-   ],
-   "correta": 0,
-   "explicacao": "Pode involuir rapidamente.",
-   "ref": "Rumack — Fígado e baço pediátricos"
-  },
-  {
-   "enunciado": "Lactente de 1 ano com massa hepática grande multicística com septos e AFP normal:",
-   "opcoes": [
-    "Hamartoma mesenquimal",
-    "Hepatoblastoma",
-    "Carcinoma fibrolamelar",
-    "Abscesso amebiano"
-   ],
-   "correta": 0,
-   "explicacao": "Queijo suíço.",
-   "ref": "Rumack — Fígado e baço pediátricos"
-  },
-  {
-   "enunciado": "Massa hepática em criança de 8 anos, sólida ao US e cística na TC:",
-   "opcoes": [
-    "Sarcoma embrionário indiferenciado",
-    "Hamartoma mesenquimal",
-    "Hemangioma",
-    "Cisto simples"
-   ],
-   "correta": 0,
-   "explicacao": "Matriz mixoide.",
-   "ref": "Rumack — Fígado e baço pediátricos"
-  },
-  {
-   "enunciado": "Lactente com hepatomegalia maciça por infiltração metastática difusa:",
-   "opcoes": [
-    "Neuroblastoma estádio MS (4S), síndrome de Pepper",
-    "Wilms estádio I",
-    "Linfoma de Hodgkin",
-    "Hepatoblastoma"
-   ],
-   "correta": 0,
-   "explicacao": "Prognóstico geralmente bom.",
+   "explicacao": "O **neuroblastoma MS** tem metástase só em **pele, fígado e medula (menos de 10%)**, em menores de **18 meses**. A **compressão** do pulmão pelo fígado pode exigir tratamento. **MYCN** amplificado muda tudo.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
@@ -470,63 +501,68 @@
    }
   },
   {
-   "enunciado": "Baço fora do hipocôndrio esquerdo, com dor abdominal e ausência de fluxo no pedículo:",
+   "enunciado": "Menina com dor súbita; massa na pelve com forma de baço, sem cor, e loja esplênica vazia. O que causou?",
    "opcoes": [
-    "Torção de baço errante",
-    "Esplenomegalia",
-    "Infarto por anemia falciforme",
-    "Baço acessório"
-   ],
-   "correta": 0,
-   "explicacao": "Ligamentos frouxos.",
-   "ref": "Rumack — Fígado e baço pediátricos"
-  },
-  {
-   "enunciado": "Múltiplos baços pequenos, cava inferior interrompida com continuação ázigos e má rotação:",
-   "opcoes": [
-    "Poliesplenia (isomerismo esquerdo)",
-    "Asplenia",
-    "Situs solitus",
-    "Baço errante"
-   ],
-   "correta": 0,
-   "explicacao": "Associação com atresia biliar.",
-   "ref": "Rumack — Fígado e baço pediátricos"
-  },
-  {
-   "enunciado": "Criança com cardiopatia complexa grave, fígado simétrico na linha média e risco de sepse por encapsulados:",
-   "opcoes": [
-    "Asplenia (isomerismo direito)",
-    "Poliesplenia",
-    "Baço acessório",
-    "Esferocitose"
-   ],
-   "correta": 0,
-   "explicacao": "Profilaxia antibiótica.",
-   "ref": "Rumack — Fígado e baço pediátricos"
-  },
-  {
-   "enunciado": "Baço pequeno, ecogênico e calcificado em adolescente com anemia falciforme:",
-   "opcoes": [
-    "Autoesplenectomia",
-    "Sequestro esplênico",
+    "Falta dos ligamentos do baço",
+    "Trauma antigo",
+    "Baço acessório normal",
     "Linfoma",
-    "Baço acessório"
+    "Infarto por falciforme"
    ],
    "correta": 0,
-   "explicacao": "Infartos de repetição.",
+   "explicacao": "No **baço errante**, o pedículo **longo** torce. **Redemoinho** e falta de fluxo indicam **torção**. **Fixação** se viável; **retirada** se infartado.",
    "ref": "Rumack — Fígado e baço pediátricos"
   },
   {
-   "enunciado": "TC (imagem) com ruptura esplênica e hematoma subcapsular. Na criança hemodinamicamente estável, conduta habitual:",
+   "enunciado": "Lactente com vários baços e veia ázigos larga. Que doença hepática e que arritmia são mais comuns nesse isomerismo?",
    "opcoes": [
-    "Tratamento não operatório",
-    "Esplenectomia sempre",
-    "Drenagem percutânea",
-    "Nada a fazer"
+    "Atresia biliar; bloqueio",
+    "Hepatite; flutter",
+    "Cirrose; fibrilação",
+    "Caroli; taquicardia",
+    "Hemangioma; extrassístole"
    ],
    "correta": 0,
-   "explicacao": "Decisão pela estabilidade, não pelo grau.",
+   "explicacao": "No **isomerismo esquerdo**: dois pulmões **esquerdos**, **cava interrompida**, **poliesplenia** e **bloqueio** por falta do nó sinusal. **Má rotação** precisa ser lembrada em vômito bilioso.",
+   "ref": "Rumack — Fígado e baço pediátricos"
+  },
+  {
+   "enunciado": "Recém-nascido cianótico, fígado na linha média, aorta e cava do mesmo lado e sem baço. Que medida protege a vida depois?",
+   "opcoes": [
+    "Vacinas e penicilina",
+    "Ferro",
+    "Corticoide",
+    "Dieta sem glúten",
+    "Vitamina K diária"
+   ],
+   "correta": 0,
+   "explicacao": "No **isomerismo direito**, há **asplenia**: risco de **sepse** por **pneumococo**. **Corpúsculos de Howell-Jolly** no sangue. Cardiopatia grave e **drenagem anômala** são comuns.",
+   "ref": "Rumack — Fígado e baço pediátricos"
+  },
+  {
+   "enunciado": "Jovem com HbSS tem baço de 4 cm e calcificado. Aos 2 anos, o baço era grande. O que ocorreu?",
+   "opcoes": [
+    "Infartos repetidos",
+    "Retirada parcial",
+    "Tuberculose",
+    "Linfoma tratado",
+    "Trauma"
+   ],
+   "correta": 0,
+   "explicacao": "Na **HbSS**, o baço cresce e depois sofre **autoesplenectomia** até cerca de **5 a 8 anos**. Na **HbSC**, pode seguir grande, com risco de **sequestro**.",
+   "ref": "Rumack — Fígado e baço pediátricos"
+  },
+  {
+   "enunciado": "Observe a TC com ruptura do baço e hematoma. A criança está estável, e há extravasamento de contraste. O que guia a decisão?",
+   "opcoes": [
+    "Estado hemodinâmico",
+    "Grau da lesão isolado",
+    "Tamanho do hematoma",
+    "Idade",
+    "Volume do baço"
+   ],
+   "correta": 0,
+   "explicacao": "Na criança, o tratamento **não operatório** dá certo em mais de **90%**, mesmo em grau alto. **Extravasamento** não obriga embolização. **Instabilidade** após sangue é o que leva à cirurgia.",
    "ref": "Rumack — Fígado e baço pediátricos",
    "img": {
     "src": "img/abd_trauma_baco_hematoma.jpg",
@@ -537,15 +573,16 @@
    }
   },
   {
-   "enunciado": "FAST negativo em criança com trauma fechado:",
+   "enunciado": "FAST sem líquido em criança com marca do cinto no abdome e dor. O que fazer?",
    "opcoes": [
-    "Não exclui lesão de órgão sólido",
-    "Exclui qualquer lesão",
-    "Dispensa TC sempre",
-    "Indica laparotomia"
+    "TC ou observação com exames",
+    "Alta",
+    "Repetir em um mês",
+    "Laparotomia",
+    "Suspender dieta apenas"
    ],
    "correta": 0,
-   "explicacao": "Sensibilidade limitada.",
+   "explicacao": "Até **um terço** das lesões de órgãos sólidos em crianças **não** tem líquido livre. A sensibilidade do FAST é **baixa**. A marca do **cinto** sugere lesão de **alça e coluna**.",
    "ref": "Rumack — Fígado e baço pediátricos"
   }
  ],
