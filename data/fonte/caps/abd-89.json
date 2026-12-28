@@ -16,27 +16,29 @@
  ],
  "questoes": [
   {
-   "enunciado": "Na TC sem contraste, qual critério indica esteatose pelo menos moderada?",
+   "enunciado": "TC sem contraste: fígado com 38 UH e baço com 52 UH. Os vasos do fígado aparecem mais claros que o parênquima. O que se pode afirmar?",
    "opcoes": [
-    "Fígado < 40 UH ou pelo menos 10 UH abaixo do baço",
-    "Fígado 10 UH acima do baço",
-    "Fígado > 70 UH",
-    "Fígado igual ao baço"
+    "Há esteatose pelo menos moderada",
+    "Há sobrecarga de ferro",
+    "O fígado é normal",
+    "Há esteatose mínima, abaixo de 5%",
+    "Há contraste residual nos vasos"
    ],
    "correta": 0,
-   "explicacao": "Esteatose: fígado **< 40 UH** ou **≥ 10 UH abaixo do baço** (normalmente o fígado é mais denso que o baço).",
+   "explicacao": "Fígado **< 40 UH** ou **≥ 10 UH abaixo do baço** indica esteatose **moderada ou acentuada** (cerca de 30% de gordura). A TC **não exclui** a forma leve. **Ferro** e amiodarona aumentam a densidade e podem **mascarar** a gordura.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "A imagem mostra US do fígado e do rim direito. O achado é compatível com:",
+   "enunciado": "Homem de 36 anos com enzimas hepáticas um pouco altas. Observe o US. Qual é a principal limitação do método nesse diagnóstico?",
    "opcoes": [
-    "Esteatose hepática",
-    "Fígado normal",
-    "Hemocromatose",
-    "Hepatite aguda com céu estrelado"
+    "Baixa sensibilidade para esteatose leve",
+    "Baixa sensibilidade para esteatose acentuada",
+    "Impossibilidade de comparar com o rim",
+    "Necessidade de contraste de microbolhas",
+    "Exigência de jejum de 24 horas"
    ],
    "correta": 0,
-   "explicacao": "Fígado **mais ecogênico que o córtex renal**, com atenuação posterior: **esteatose**.",
+   "explicacao": "O fígado **mais ecogênico que o córtex renal** indica **esteatose**. O US acerta bem a forma moderada e acentuada, mas falha abaixo de cerca de **20 a 30%** de gordura. **Fibrose** e doença renal também alteram a comparação. O **PDFF** quantifica.",
    "ref": "Gore & Levine — Doença hepática difusa",
    "img": {
     "src": "img/abd_esteatose_us.jpg",
@@ -47,51 +49,55 @@
    }
   },
   {
-   "enunciado": "Na RM com desvio químico, a esteatose se manifesta por:",
+   "enunciado": "RM a 1,5 T: o fígado tem sinal de 200 na sequência em fase e 110 fora de fase. O baço não muda. O que explica a queda?",
    "opcoes": [
-    "Queda de sinal na sequência fora de fase",
-    "Queda de sinal na sequência em fase",
-    "Hipersinal em T2",
-    "Restrição à difusão"
+    "Água e gordura se cancelam no mesmo voxel",
+    "O ferro encurta o T2* no eco mais longo",
+    "O contraste se acumula nos hepatócitos",
+    "O edema reduz o sinal em T1",
+    "O fluxo portal causa perda de fase"
    ],
    "correta": 0,
-   "explicacao": "Gordura e água no mesmo voxel se cancelam na **fase oposta**: **queda de sinal fora de fase**.",
+   "explicacao": "A queda **fora de fase** indica **gordura microscópica**. O **baço** serve de referência, pois quase não acumula gordura. O **ferro** faz o contrário: o sinal cai no eco **mais longo**, em fase a 1,5 T. Os dois juntos podem se anular.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Qual é o limiar de PDFF hepática usado para definir esteatose?",
+   "enunciado": "RM com quantificação: PDFF de 12% no fígado. Um ano depois, em tratamento, o valor é 7%. Como interpretar?",
    "opcoes": [
-    "≥ 5%",
-    "≥ 1%",
-    "≥ 15%",
-    "≥ 30%"
+    "Houve queda relevante, mas ainda há esteatose",
+    "Houve cura da esteatose, abaixo de 10%",
+    "A variação está dentro do erro do método",
+    "Houve piora, pois o valor normal é 20%",
+    "O fígado passou a ter fibrose avançada"
    ],
    "correta": 0,
-   "explicacao": "**PDFF ≥ 5%** define esteatose.",
+   "explicacao": "**PDFF ≥ 5%** define esteatose. Uma queda relativa **≥ 30%** associa-se a melhora histológica em estudos de esteato-hepatite; aqui, foi de cerca de 42%. O PDFF **não mede fibrose**, que depende da **elastografia**.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Em 2023, o termo NAFLD foi substituído por:",
+   "enunciado": "Homem de 50 anos com esteatose, IMC de 31 e consumo de 30 doses de álcool por semana (cerca de 42 g por dia). Pela nomenclatura de 2023, ele tem:",
    "opcoes": [
+    "MetALD",
     "MASLD",
-    "NASH",
-    "ALD",
-    "SLD-B"
+    "Doença hepática alcoólica",
+    "Esteatose criptogênica",
+    "NAFLD"
    ],
    "correta": 0,
-   "explicacao": "Consenso de 2023: **MASLD** (e MASH, MetALD; termo guarda-chuva SLD).",
+   "explicacao": "**MASLD**: esteatose com **ao menos um** fator cardiometabólico. **MetALD**: o mesmo, com álcool de **140 a 350 g/semana** (mulher) ou **210 a 420 g/semana** (homem). Acima disso, doença **alcoólica**. O caso tem cerca de **294 g/semana**.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Área hipoecoica geográfica junto à fossa da vesícula, sem efeito de massa e com vasos atravessando-a, em fígado esteatótico, corresponde a:",
+   "enunciado": "Observe a área apontada no US, em fígado difusamente ecogênico. Qual dado do Doppler apoia que não é um tumor?",
    "opcoes": [
-    "Área poupada de gordura",
-    "Metástase",
-    "Hemangioma",
-    "Abscesso"
+    "Vasos cruzam a área sem desvio",
+    "Fluxo arterial central intenso",
+    "Vasos deslocados na periferia",
+    "Ausência total de vasos na área",
+    "Fluxo invertido na veia porta principal"
    ],
    "correta": 0,
-   "explicacao": "**Área poupada** (ou esteatose focal) ocorre em locais de **drenagem venosa aberrante**: fossa vesicular, segmento IV, hilo.",
+   "explicacao": "Área **geográfica**, junto à **vesícula**, sem efeito de massa e com **vasos de trajeto normal** é **parênquima poupado** de gordura. Na dúvida, a **RM com desvio químico** mostra que a área **não perde sinal** fora de fase.",
    "ref": "Gore & Levine — Doença hepática difusa",
    "img": {
     "src": "img/abd_esteatose_focal.jpg",
@@ -102,111 +108,120 @@
    }
   },
   {
-   "enunciado": "A explicação para a esteatose focal e as áreas poupadas em locais típicos é:",
+   "enunciado": "RM: esteatose focal em faixa na parte posterior do segmento IV, junto ao hilo, em mulher sem fatores de risco. Qual vaso explica a localização?",
    "opcoes": [
-    "Drenagem venosa aberrante (terceiro influxo)",
-    "Obstrução biliar segmentar",
-    "Trombose arterial",
-    "Depósito de ferro"
+    "Veia gástrica direita aberrante",
+    "Artéria hepática esquerda acessória",
+    "Veia hepática média duplicada",
+    "Artéria frênica inferior direita",
+    "Veia ázigos dilatada"
    ],
    "correta": 0,
-   "explicacao": "Veias **císticas**, **gástrica direita aberrante** e **paraumbilicais** levam sangue não portal a regiões específicas.",
+   "explicacao": "Sangue sistêmico ou gástrico que entra direto no fígado (**terceiro influxo**) muda o depósito de gordura. A **gástrica direita aberrante** atinge o **segmento IV posterior**; as **císticas**, a fossa da vesícula; as **paraumbilicais**, o ligamento falciforme.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Na hemocromatose hereditária, os órgãos com sinal baixo na RM são:",
+   "enunciado": "RM de homem de 47 anos com ferritina alta: fígado e pâncreas escuros em T2*, com baço normal. Qual órgão deve ser avaliado em seguida, por risco de morte?",
    "opcoes": [
-    "Fígado e pâncreas, com baço poupado",
-    "Fígado, baço e medula, com pâncreas poupado",
-    "Apenas o baço",
-    "Rins e adrenais"
+    "Coração",
+    "Tireoide",
+    "Rim",
+    "Adrenal",
+    "Hipófise"
    ],
    "correta": 0,
-   "explicacao": "Hemocromatose (**parenquimatosa**): fígado, **pâncreas**, coração; **baço poupado**.",
+   "explicacao": "O padrão **parenquimatoso** (fígado, **pâncreas**, coração, com **baço poupado**) sugere **hemocromatose hereditária**. O ferro no **miocárdio** causa arritmia e insuficiência; o **T2* < 20 ms** no septo indica sobrecarga cardíaca. Há também risco de **CHC**.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Paciente com talassemia maior politransfundido. O padrão de ferro esperado é:",
+   "enunciado": "Jovem com talassemia, com centenas de transfusões, faz RM. No exame inicial, fígado e baço são escuros e o pâncreas, normal. Anos depois, o pâncreas também escurece. O que mudou?",
    "opcoes": [
-    "Fígado, baço e medula com sinal baixo, pâncreas poupado",
-    "Fígado e pâncreas, baço poupado",
-    "Apenas pâncreas",
-    "Sem alteração de sinal"
+    "A capacidade do sistema reticuloendotelial saturou",
+    "A doença se transformou em hemocromatose genética",
+    "O pâncreas passou a produzir hemácias",
+    "A quelação deslocou o ferro para o pâncreas",
+    "O pâncreas sofreu infiltração por gordura"
    ],
    "correta": 0,
-   "explicacao": "**Hemossiderose transfusional** = sistema **reticuloendotelial** (fígado, **baço**, medula); pâncreas poupado.",
+   "explicacao": "O ferro **transfusional** se deposita primeiro em **fígado, baço e medula** (reticuloendotelial). Com a **saturação**, vai para o **parênquima**: pâncreas, coração e glândulas. Pâncreas escuro é um **alerta** para sobrecarga cardíaca.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Na sequência de desvio químico, sobrecarga de ferro se manifesta por:",
+   "enunciado": "RM a 1,5 T: o sinal do fígado é 150 fora de fase (2,3 ms) e 60 em fase (4,6 ms). Qual é a interpretação?",
    "opcoes": [
-    "Sinal menor na fase (TE mais longo) do que fora de fase",
-    "Sinal menor fora de fase",
-    "Sinal igual nas duas",
-    "Hipersinal em T1 em fase"
+    "Sobrecarga de ferro",
+    "Esteatose acentuada",
+    "Fígado normal",
+    "Edema por hepatite",
+    "Troca de fase por movimento"
    ],
    "correta": 0,
-   "explicacao": "O ferro encurta T2\\*: o sinal cai com o **TE mais longo** (em fase, a 1,5 T), o **oposto** da gordura.",
+   "explicacao": "A **ordem dos ecos** é a chave. A 1,5 T, o eco **em fase** é **mais longo** e perde mais sinal quando há **ferro** (T2* curto). Na **esteatose**, a queda é **fora de fase**. A quantificação se faz por **R2*** corrigido para gordura.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Fígado com atenuação de 95 UH na TC sem contraste em paciente cardiopata em tratamento crônico. A causa mais provável é:",
+   "enunciado": "TC sem contraste de cardiopata: fígado com 95 UH e baço com 50 UH. Em bases pulmonares há opacidades densas. Qual é a causa que une os achados?",
    "opcoes": [
-    "Amiodarona",
-    "Esteatose",
-    "Hepatite aguda",
-    "Cirrose biliar"
+    "Uso de amiodarona",
+    "Hemocromatose primária",
+    "Contraste venoso recente",
+    "Glicogenose tipo I",
+    "Doença de Wilson"
    ],
    "correta": 0,
-   "explicacao": "A **amiodarona** contém iodo e eleva a atenuação hepática; outras causas: ferro, glicogênio, ouro.",
+   "explicacao": "A **amiodarona** contém **iodo** e se acumula no **fígado** e no **pulmão**, com opacidades **densas**. Ferro, glicogênio e ouro também elevam a densidade do fígado. O achado indica **exposição**, não toxicidade por si só; correlacionar com as enzimas.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Qual achado favorece cirrose na morfologia hepática?",
+   "enunciado": "TC de mulher de 58 anos com plaquetas de 95.000. Qual conjunto de alterações da forma do fígado sustenta cirrose?",
    "opcoes": [
-    "Hipertrofia do caudado com atrofia do segmento IV e do lobo direito",
-    "Hipertrofia do lobo direito",
-    "Contorno liso e homogêneo",
-    "Veias hepáticas dilatadas"
+    "Caudado grande e segmento IV atrófico",
+    "Lobo direito grande e caudado atrófico",
+    "Contorno liso e fissuras estreitas",
+    "Lobo de Riedel e fossa vesicular pequena",
+    "Veias hepáticas calibrosas e baço pequeno"
    ],
    "correta": 0,
-   "explicacao": "Cirrose: **caudado e II-III hipertrofiados**, **IV e lobo direito atróficos**, contorno nodular.",
+   "explicacao": "Na cirrose, **caudado** e segmentos **II e III** crescem, e **IV** e **lobo direito** encolhem. A **fossa da vesícula se alarga** e surge a **chanfradura posterior direita**. Os sinais podem faltar na fase inicial, em que a **elastografia** é melhor.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "A razão caudado/lobo direito sugestiva de cirrose é:",
+   "enunciado": "TC de cirrótico: razão entre a largura do caudado e a do lobo direito de 0,80. Por que o caudado é poupado da atrofia?",
    "opcoes": [
-    "> 0,65",
-    "< 0,3",
-    "> 0,1",
-    "Exatamente 1"
+    "Tem drenagem venosa direta para a cava",
+    "Recebe apenas sangue da artéria hepática",
+    "Não contém hepatócitos funcionantes",
+    "É irrigado pela artéria gastroduodenal",
+    "Fica fora da cápsula de Glisson"
    ],
    "correta": 0,
-   "explicacao": "Razão de **Harbin > 0,65** sugere cirrose.",
+   "explicacao": "Razão **> 0,65** sugere cirrose, com boa especificidade e sensibilidade limitada. O caudado drena por **veias curtas** direto na **cava** e recebe ramos portais **dos dois lados**. Por isso também cresce no **Budd-Chiari**.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Área periférica em cunha com retração capsular, irradiando do hilo, nos segmentos IV, V e VIII de fígado cirrótico. A hipótese é:",
+   "enunciado": "RM de cirrótico: área em cunha do hilo à cápsula, nos segmentos IV e VIII, com retração capsular e realce que aumenta na fase tardia. Qual achado faria pensar em colangiocarcinoma?",
    "opcoes": [
-    "Fibrose confluente",
-    "Carcinoma hepatocelular",
-    "Hemangioma",
-    "Esteatose focal"
+    "Dilatação biliar a montante da lesão",
+    "Realce tardio da lesão",
+    "Retração da cápsula do fígado",
+    "Sinal baixo em T1",
+    "Vasos agrupados no interior da lesão"
    ],
    "correta": 0,
-   "explicacao": "**Fibrose confluente**: em cunha, **retração capsular**, segmentos IV/V/VIII, realce tardio.",
+   "explicacao": "A **fibrose confluente** também retrai e realça **tardiamente**, mas é em **cunha** e tem vasos **agrupados**. **Dilatação biliar periférica**, forma de massa, crescimento e restrição periférica falam por **colangiocarcinoma**. Comparar com exames anteriores.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "A imagem mostra fígado com contorno irregular e caudado (S1) proeminente. O sinal morfológico destacado é típico de:",
+   "enunciado": "Homem de 39 anos com esteatose. Observe a TC e o segmento marcado. Se as veias hepáticas estivessem ocluídas, qual seria a explicação alternativa para esse aspecto?",
    "opcoes": [
-    "Cirrose",
-    "Esteatose simples",
-    "Budd-Chiari agudo exclusivamente",
-    "Metástases difusas"
+    "Síndrome de Budd-Chiari",
+    "Trombose da veia porta",
+    "Colangite biliar primária",
+    "Hepatite viral aguda",
+    "Hemocromatose"
    ],
    "correta": 0,
-   "explicacao": "**Hipertrofia do caudado** é um dos sinais clássicos de **cirrose** (também ocorre no Budd-Chiari pela drenagem venosa independente).",
+   "explicacao": "A **hipertrofia do caudado** (S1) é comum na **cirrose** e no **Budd-Chiari**, pela drenagem **própria** na cava. No Budd-Chiari procuram-se veias **não opacificadas**, colaterais em vírgula e realce em **mosaico** da periferia.",
    "ref": "Gore & Levine — Doença hepática difusa",
    "img": {
     "src": "img/abd_cirrose_tc.jpg",
@@ -217,27 +232,29 @@
    }
   },
   {
-   "enunciado": "Paciente com hipertensão portal e veias tortuosas na parede abdominal ao redor do umbigo (cabeça de medusa). A colateral responsável é:",
+   "enunciado": "Cirrótico tem vaso de 9 mm que sai do ramo portal esquerdo, segue pelo ligamento falciforme e chega ao umbigo. O Doppler mostra fluxo para fora do fígado. Que vaso é e o que ele comprova?",
    "opcoes": [
-    "Veia paraumbilical recanalizada",
-    "Veia gástrica esquerda",
-    "Shunt esplenorrenal",
-    "Veia hemorroidária superior"
+    "Veia paraumbilical; hipertensão portal",
+    "Veia gástrica esquerda; trombose portal",
+    "Artéria epigástrica; circulação arterial",
+    "Veia ázigos; obstrução da cava superior",
+    "Veia esplênica; hipertensão segmentar"
    ],
    "correta": 0,
-   "explicacao": "A **paraumbilical** (no ligamento redondo) recanalizada drena para as veias da parede: **cabeça de medusa**.",
+   "explicacao": "A **paraumbilical recanalizada** com fluxo **hepatofugal** é muito **específica** de hipertensão portal **sinusoidal ou pós-sinusoidal**. Drena nas epigástricas e pode formar a **cabeça de medusa**. Está ausente na hipertensão portal **pré-hepática**.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "A imagem mostra varizes esofágicas em cirrótico. A colateral que as alimenta é principalmente:",
+   "enunciado": "Mulher de 62 anos com cirrose. Observe as estruturas apontadas na TC. Por qual sistema o sangue delas chega à circulação sistêmica?",
    "opcoes": [
-    "Veia gástrica esquerda (coronária)",
-    "Veia paraumbilical",
-    "Veia mesentérica inferior",
-    "Veia renal esquerda"
+    "Ázigos",
+    "Cava inferior",
+    "Ilíaca interna",
+    "Renal esquerda",
+    "Mamária interna"
    ],
    "correta": 0,
-   "explicacao": "Varizes **esofágicas** são alimentadas sobretudo pela **veia gástrica esquerda**.",
+   "explicacao": "As **varizes esofágicas** recebem sangue da **gástrica esquerda** e drenam no sistema **ázigos** e, dele, na cava **superior**. As varizes **gástricas** de fundo costumam drenar pelo **shunt gastrorrenal** para a **renal esquerda**, o que permite a embolização retrógrada (BRTO).",
    "ref": "Gore & Levine — Doença hepática difusa",
    "img": {
     "src": "img/abd_varizes_esofago.jpg",
@@ -248,183 +265,198 @@
    }
   },
   {
-   "enunciado": "Varizes gástricas isoladas com fígado de aspecto normal após pancreatite. A causa é:",
+   "enunciado": "Mulher com varizes de fundo gástrico. A rigidez hepática é de 4,5 kPa e o fígado é liso. A TC mostra colaterais no hilo esplênico e massa na cauda do pâncreas. O mecanismo é:",
    "opcoes": [
-    "Trombose da veia esplênica",
-    "Cirrose",
-    "Budd-Chiari",
-    "Insuficiência cardíaca"
+    "Oclusão da veia esplênica pela massa",
+    "Cirrose com fígado de aspecto normal",
+    "Obstrução das veias hepáticas",
+    "Insuficiência cardíaca direita",
+    "Fístula arterioportal no fígado"
    ],
    "correta": 0,
-   "explicacao": "**Hipertensão portal segmentar** por **trombose da veia esplênica**.",
+   "explicacao": "Rigidez **normal** e varizes **gástricas isoladas** indicam **hipertensão portal segmentar**. A **veia esplênica** é ocluída por pancreatite ou **tumor da cauda**. O sangue segue pelas **gástricas curtas** e **gastroepiploicas**.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Ao Doppler, qual achado indica hipertensão portal avançada?",
+   "enunciado": "Doppler de cirrótico: fluxo na veia porta principal abaixo da linha de base e artéria hepática acima, no mesmo ponto. O que isso significa e o que muda na conduta?",
    "opcoes": [
-    "Fluxo portal hepatofugal (invertido)",
-    "Fluxo hepatopetal com variação respiratória",
-    "Veia porta de 9 mm",
-    "Fluxo arterial hepático de baixa resistência"
+    "Fluxo portal invertido; hipertensão portal avançada",
+    "Fluxo portal normal; sem mudança",
+    "Trombose completa da porta; anticoagulação",
+    "Fluxo arterial invertido; estenose do tronco celíaco",
+    "Artefato de inversão; repetir em jejum"
    ],
    "correta": 0,
-   "explicacao": "Fluxo **hepatofugal** (ou bidirecional) indica hipertensão portal avançada.",
+   "explicacao": "Porta e artéria devem ter o **mesmo sentido**, rumo ao fígado. Sentidos **opostos** indicam porta **hepatofugal**, sinal de hipertensão portal **avançada**. Antes de concluir, conferir o **ângulo**, a escala e a inversão do Doppler.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Na hepatopatia congestiva, o achado típico na TC na fase arterial é:",
+   "enunciado": "Homem de 70 anos com dispneia e enzimas hepáticas altas. A TC arterial mostra contraste denso na cava inferior e nas veias hepáticas. Na fase portal, o fígado tem realce em mosaico. O próximo passo é:",
    "opcoes": [
-    "Refluxo do contraste para a VCI e veias hepáticas",
-    "Realce homogêneo precoce",
-    "Hipertrofia do lobo direito",
-    "Calcificações periportais"
+    "Ecocardiograma",
+    "Biópsia do fígado",
+    "Anticoagulação",
+    "CPRE",
+    "TIPS"
    ],
    "correta": 0,
-   "explicacao": "**Refluxo de contraste** para a VCI e veias hepáticas, com realce em **mosaico** e veias dilatadas.",
+   "explicacao": "O **refluxo** para a cava e veias hepáticas **dilatadas** sugere **congestão** por insuficiência cardíaca **direita**. Injeção **rápida** (> 3 mL/s) pode causar refluxo leve sem doença. No **Budd-Chiari**, as veias são **estreitas** ou não opacificam.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Mulher de meia-idade com colestase e anel hipointenso em T1 e T2 ao redor dos ramos portais (halo periportal). A hipótese é:",
+   "enunciado": "Mulher de 52 anos com prurido e fosfatase alcalina alta. RM: halos de sinal baixo em T1 e T2 ao redor dos ramos portais, sem efeito de massa. A colangio-RM é normal. Qual exame confirma a hipótese?",
    "opcoes": [
-    "Colangite biliar primária",
-    "Colangite esclerosante primária",
-    "Esteatose",
-    "Hemocromatose"
+    "Anticorpo antimitocôndria",
+    "CPRE com biópsia",
+    "Dosagem de IgG4",
+    "Dosagem de ceruloplasmina",
+    "Saturação de transferrina"
    ],
    "correta": 0,
-   "explicacao": "O **halo periportal** é típico da **colangite biliar primária**.",
+   "explicacao": "O **halo periportal** é típico da **colangite biliar primária**, que atinge ductos **microscópicos**; por isso a colangio-RM é normal. O **antimitocôndria** é positivo em cerca de 90 a 95%. Linfonodos do **hilo** são comuns.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Estenoses e dilatações biliares em contas de rosário com hipertrofia do caudado e atrofia periférica sugerem:",
+   "enunciado": "Homem de 35 anos com retocolite ulcerativa e colestase. Colangio-RM: estenoses curtas alternadas com segmentos normais, dentro e fora do fígado. Um ano depois, surge estenose dominante com icterícia rápida. O que excluir?",
    "opcoes": [
-    "Colangite esclerosante primária",
-    "Colangite biliar primária",
-    "Doença de Caroli isolada",
-    "Colecistite"
+    "Colangiocarcinoma",
+    "Carcinoma hepatocelular",
+    "Adenoma hepático",
+    "Cálculo de colesterol",
+    "Ascaridíase biliar"
    ],
    "correta": 0,
-   "explicacao": "**CEP**: contas de rosário, atrofia periférica, caudado hipertrofiado; risco de **colangiocarcinoma**.",
+   "explicacao": "A **colangite esclerosante primária** dá aspecto de **contas** e tem forte ligação com **retocolite**. O risco de **colangiocarcinoma** é alto; piora rápida ou estenose nova pede **RM com contraste** e CPRE com **escovado**. Vigiar também o **cólon** e a vesícula.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Pela regra dos quatros (SRU 2020), rigidez hepática por ARFI de 7 kPa, sem outros sinais clínicos:",
+   "enunciado": "Mulher de 48 anos com MASLD, sem sinais clínicos de cirrose. Elastografia ARFI: 7 kPa, IQR/mediana de 12%. Pela regra dos quatros (SRU, 2020), a conclusão é:",
    "opcoes": [
-    "Exclui doença hepática crônica avançada compensada",
-    "Indica cACLD",
-    "Indica hipertensão portal significativa",
-    "É inválida"
-   ],
-   "correta": 0,
-   "explicacao": "**< 9 kPa** exclui cACLD na ausência de outros sinais; ≤ 5 kPa: alta probabilidade de normal.",
-   "ref": "Gore & Levine — Doença hepática difusa"
-  },
-  {
-   "enunciado": "Pela regra dos quatros, rigidez > 17 kPa sugere:",
-   "opcoes": [
+    "Doença crônica avançada compensada afastada",
+    "Doença crônica avançada compensada confirmada",
     "Hipertensão portal clinicamente significativa",
-    "Fígado normal",
-    "Esteatose leve",
-    "Hepatite aguda"
+    "Exame sem qualidade técnica suficiente",
+    "Fígado normal com alta probabilidade"
    ],
    "correta": 0,
-   "explicacao": "**> 17 kPa**: sugestivo de **hipertensão portal clinicamente significativa**; > 13 kPa: altamente sugestivo de cACLD.",
+   "explicacao": "**≤ 5 kPa**: normal com alta probabilidade. **< 9 kPa**, sem outros sinais: **afasta** cACLD. **9 a 13**: sugere, pode exigir outro teste. **> 13**: confirma. **> 17**: hipertensão portal significativa. IQR/M até **15%** em m/s ou **30%** em kPa é adequado.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Qual situação causa falso aumento da rigidez hepática na elastografia?",
+   "enunciado": "Cirrose compensada por hepatite C, com 22 kPa na elastografia ARFI e plaquetas de 90.000. Antes de qualquer endoscopia, o que se pode inferir?",
    "opcoes": [
-    "Insuficiência cardíaca congestiva",
-    "Jejum de 6 horas",
-    "Esteatose leve",
-    "Uso de estatina"
+    "Hipertensão portal significativa é provável",
+    "A rigidez decorre só de esteatose leve",
+    "Fibrose moderada, sem cirrose",
+    "O valor é inválido por plaquetas baixas",
+    "Carcinoma hepatocelular é certo"
    ],
    "correta": 0,
-   "explicacao": "**Congestão**, inflamação aguda, colestase, refeição recente e amiloidose elevam a rigidez sem fibrose.",
+   "explicacao": "Na regra dos quatros, **> 17 kPa** sugere **hipertensão portal clinicamente significativa** (gradiente **≥ 10 mmHg**). As **plaquetas baixas** reforçam. Pode-se considerar **betabloqueador não seletivo** para prevenir descompensação (Baveno VII).",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Na técnica de elastografia por ARFI, a região de interesse deve ficar:",
+   "enunciado": "Homem de 68 anos com edema de pernas, veias hepáticas dilatadas e rigidez hepática de 16 kPa. Após diurético, o valor cai para 7 kPa. O que explica a primeira medida?",
    "opcoes": [
-    "1,5-2 cm abaixo da cápsula hepática, longe de vasos",
-    "Na cápsula",
-    "No lobo caudado",
-    "No hilo, junto à porta"
+    "Congestão venosa do fígado",
+    "Regressão rápida de cirrose",
+    "Erro por jejum prolongado",
+    "Efeito de esteatose leve",
+    "Medida feita no lobo caudado"
    ],
    "correta": 0,
-   "explicacao": "ROI a **1,5-2 cm da cápsula**, pausa respiratória **neutra**, 10 medidas e **mediana** com IQR/M ≤ 30%.",
+   "explicacao": "A rigidez sobe **sem fibrose** em **congestão**, inflamação aguda (ALT alta), **colestase**, **refeição** recente e **amiloidose**. Deve-se medir em jejum de ao menos **4 horas** e fora da fase aguda. O contexto evita um falso diagnóstico de cirrose.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Pelo Baveno VII, rigidez < 15 kPa e plaquetas > 150.000 em paciente com doença hepática crônica compensada permitem:",
+   "enunciado": "Elastografia por ARFI: região de interesse a 0,5 cm da cápsula, com o paciente em inspiração profunda. As medidas são altas e variam muito. Como corrigir a técnica?",
    "opcoes": [
-    "Dispensar a endoscopia de rastreamento de varizes",
-    "Diagnosticar cirrose descompensada",
-    "Indicar TIPS",
-    "Indicar transplante"
+    "Medir a 2 cm da cápsula, em pausa neutra",
+    "Medir junto ao hilo, em expiração forçada",
+    "Medir no lobo esquerdo, após refeição",
+    "Aumentar a compressão com o transdutor",
+    "Medir sobre a veia hepática direita"
    ],
    "correta": 0,
-   "explicacao": "Baveno VII: **< 15 kPa** com **plaquetas > 150.000** torna improvável hipertensão portal significativa e varizes que precisem de tratamento.",
+   "explicacao": "A região fica a **1,5 a 2 cm** da cápsula, no **lobo direito**, por via intercostal, longe de **vasos**. Perto da cápsula há **reverberação**. A inspiração profunda **aumenta** a rigidez. Usa-se a **mediana**, com IQR/M adequado.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "O rastreamento de carcinoma hepatocelular em cirróticos é feito com:",
+   "enunciado": "Doença hepática crônica compensada, com elastografia transitória de 13 kPa e plaquetas de 180.000. Pelos critérios de Baveno VII, qual conclusão é correta?",
    "opcoes": [
-    "US a cada 6 meses (com ou sem AFP)",
-    "TC anual",
-    "RM a cada 2 anos",
-    "PET-FDG anual"
+    "Hipertensão portal significativa afastada",
+    "Hipertensão portal significativa confirmada",
+    "Endoscopia obrigatória a cada ano",
+    "Indicação de TIPS preventivo",
+    "Cirrose descompensada"
    ],
    "correta": 0,
-   "explicacao": "Rastreamento: **US semestral**, com ou sem AFP.",
+   "explicacao": "Rigidez **≤ 15 kPa** com plaquetas **≥ 150.000** **afasta** hipertensão portal clinicamente significativa. **≥ 25 kPa** a confirma nas causas viral, alcoólica e MASH sem obesidade. A endoscopia pode ser dispensada com **< 20 kPa** e plaquetas **> 150.000**.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Pelo US LI-RADS, observação nova de 12 mm em cirrótico é:",
+   "enunciado": "Homem de 59 anos com cirrose alcoólica Child A e US normal hoje. Qual plano de rastreamento de carcinoma hepatocelular tem apoio das diretrizes?",
    "opcoes": [
-    "US-3 (positivo), indicando TC ou RM multifásica",
-    "US-2, controle em 3-6 meses",
-    "US-1",
-    "Benigna"
+    "US com alfafetoproteína a cada 6 meses",
+    "TC sem contraste a cada 12 meses",
+    "Alfafetoproteína isolada a cada 3 meses",
+    "PET-CT com FDG a cada 12 meses",
+    "RM com contraste a cada 3 meses"
    ],
    "correta": 0,
-   "explicacao": "**≥ 10 mm** = **US-3**: exame multifásico. < 10 mm = US-2.",
+   "explicacao": "O rastreamento usa **US a cada 6 meses**, com **alfafetoproteína** (AASLD 2023). O intervalo acompanha o **tempo de duplicação** do tumor. Se a visualização for ruim (**VIS-C**), considerar **TC ou RM**. Child C sem perspectiva de transplante não se beneficia.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "O escore de visualização C no US LI-RADS significa:",
+   "enunciado": "US de rastreamento em cirrótico mostra nódulo novo de 12 mm no segmento VI. O US anterior era normal. Pelo US LI-RADS, a categoria e o próximo passo são:",
    "opcoes": [
-    "Limitação grave, que pode exigir outro método de rastreamento",
-    "Visualização ótima",
-    "Limitação mínima",
-    "Cirrose ausente"
+    "US-3; TC ou RM multifásica",
+    "US-2; novo US em 3 a 6 meses",
+    "US-1; novo US em 6 meses",
+    "US-3; biópsia imediata",
+    "LR-5; tratamento sem outro exame"
    ],
    "correta": 0,
-   "explicacao": "**C** = limitação **grave** (por esteatose, obesidade, heterogeneidade): considerar outro método.",
+   "explicacao": "Observação **≥ 10 mm**, não claramente benigna, é **US-3** e pede exame **multifásico** ou US com contraste. **< 10 mm** é **US-2**, com controle em 3 a 6 meses. **Trombo venoso novo** também é US-3. **LR-5** só se aplica a TC, RM ou contraste.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Hepatite aguda viral no US pode mostrar:",
+   "enunciado": "US de rastreamento em cirrótico obeso: menos da metade do fígado é visível e a cúpula não aparece. Nenhum nódulo é visto. Como relatar e o que sugerir?",
    "opcoes": [
-    "Edema periportal com paredes portais brilhantes (céu estrelado) e parede da vesícula espessada",
-    "Fígado nodular atrófico",
-    "Calcificações difusas",
-    "Veias hepáticas trombosadas"
+    "US-1, VIS-C; considerar outro método",
+    "US-1, VIS-A; manter a cada 6 meses",
+    "US-3, VIS-C; biópsia do parênquima",
+    "US-2, VIS-B; controle em 3 meses",
+    "US-1, VIS-B; encerrar o rastreamento"
    ],
    "correta": 0,
-   "explicacao": "Hepatite aguda: fígado muitas vezes normal, ou **céu estrelado**, edema periportal e **vesícula com parede espessa**.",
+   "explicacao": "A **categoria** e o **escore de visualização** são independentes. **VIS-C** é limitação **grave**: mais da **metade** do fígado não visível. Nesses casos, um US negativo tem **sensibilidade baixa**, e se considera **TC ou RM**, inclusive abreviada.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
-   "enunciado": "Na doença de depósito de glicogênio, além da hepatomegalia, há risco aumentado de:",
+   "enunciado": "Jovem de 24 anos com icterícia, ALT de 2.400 e dor no hipocôndrio direito. US: vesícula murcha, com parede de 9 mm, sem cálculos, e paredes portais muito brilhantes. A melhor interpretação é:",
    "opcoes": [
-    "Adenomas hepáticos múltiplos",
-    "Hemangiomas",
-    "Cistos biliares",
-    "Colangiocarcinoma"
+    "Hepatite aguda com edema da vesícula",
+    "Colecistite aguda sem cálculos",
+    "Carcinoma difuso da vesícula",
+    "Cirrose com hipertensão portal",
+    "Colangite por obstrução do colédoco"
    ],
    "correta": 0,
-   "explicacao": "Glicogenose (tipo I) associa-se a **adenomas** múltiplos (com risco de sangramento e transformação).",
+   "explicacao": "Na **hepatite aguda**, a parede da vesícula pode ficar muito **espessa** e a luz, **colapsada**. A colecistite, ao contrário, **distende** a vesícula. O **céu estrelado** é inconstante e pouco específico. A ALT muito alta orienta o diagnóstico.",
+   "ref": "Gore & Levine — Doença hepática difusa"
+  },
+  {
+   "enunciado": "Homem de 21 anos com glicogenose tipo I tem fígado grande e quatro nódulos de até 6 cm, um deles com sangue recente. Qual é a natureza provável dos nódulos e o motivo do seguimento?",
+   "opcoes": [
+    "Adenomas; risco de sangrar e malignizar",
+    "Hemangiomas; risco de trombose portal",
+    "Hiperplasia focal; risco de malignizar",
+    "Metástases; risco de insuficiência hepática",
+    "Cistos simples; risco de infecção"
+   ],
+   "correta": 0,
+   "explicacao": "A **glicogenose tipo I** causa **adenomas múltiplos**, também em homens. Os riscos são **hemorragia**, sobretudo **> 5 cm**, e transformação em **CHC**, maior no subtipo com **beta-catenina** e no sexo masculino. A RM define o subtipo.",
    "ref": "Gore & Levine — Doença hepática difusa"
   },
   {
