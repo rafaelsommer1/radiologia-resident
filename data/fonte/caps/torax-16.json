@@ -4,27 +4,29 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Sarcoidose e doenças ocupacionais.\n- Kostova J, Andreisek G, Müller MA. Pulmonary sarcoidosis: imaging and diagnostic limitations. Rofo. 2026;198(6):746-757. doi:10.1055/a-2722-6934\n- Baratella E, di Luca V, Oliva A, et al. CT imaging features of pulmonary sarcoidosis: typical and atypical radiological features and their differential diagnosis. Medicina (Kaunas). 2025;61(12):2094. doi:10.3390/medicina61122094\n- Kim J, Dabiri B, Hammer MM. Micronodular lung disease on high-resolution CT: patterns and differential diagnosis. Clin Radiol. 2021;76(6):399-406. doi:10.1016/j.crad.2020.12.025\n- Guo ZY, Wu N, Wang JW, et al. A systematic review of the epidemiology and clinical characteristics of artificial stone-related silicosis and dust protection. Zhonghua Lao Dong Wei Sheng Zhi Ye Bing Za Zhi. 2023;41(7):509-517. doi:10.3760/cma.j.cn121094-20220408-00185\n- León-Jiménez A, Rodríguez-Rubio Corona J, Jiménez-Gómez G, et al. High metabolic activity in positron emission tomography and systemic inflammation occurring years after exposure cessation in engineered stone silicosis. Sci Rep. 2025;15(1):25364. doi:10.1038/s41598-025-10562-5\n- Roy P, Raheja A, Prajapati K, et al. Challenges in identifying and diagnosing asbestos-related diseases in emerging economies: a global health perspective. Ann Glob Health. 2025;90(1):65. doi:10.5334/aogh.4871\n",
  "questoes": [
   {
-   "enunciado": "Padrão de micronódulos típico da sarcoidose e da silicose:",
+   "enunciado": "Micronódulos em fissuras e bainhas de homem de 50 anos. Que dado separa silicose de sarcoidose nessa mesma distribuição?",
    "opcoes": [
-    "Perilinfático",
-    "Aleatório",
-    "Centrolobular com árvore em brotamento",
-    "Miliar basal"
+    "Trabalho com pedra",
+    "Idade acima de 40",
+    "Tosse seca",
+    "Linfonodo no hilo",
+    "Predomínio em cima"
    ],
    "correta": 0,
-   "explicacao": "Kim 2021.",
+   "explicacao": "As duas são **perilinfáticas** e **superiores**, com linfonodos. A **exposição** decide. Na **silicose**, nódulos mais **posteriores** e uniformes; na **sarcoidose**, em grupos junto aos brônquios.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Imagem: radiografias com linfonodomegalia bi-hilar em homem jovem. Diagnóstico mais provável:",
+   "enunciado": "Observe os hilos grandes e iguais em homem jovem. Ele tem nódulos dolorosos nas canelas e dor nos tornozelos. A biópsia é necessária?",
    "opcoes": [
-    "Sarcoidose",
-    "Tuberculose primária unilateral",
-    "Silicose complicada",
-    "Asbestose"
+    "Não; o quadro basta",
+    "Sim; do linfonodo",
+    "Sim; do pulmão",
+    "Sim; da canela",
+    "Sim; da medula"
    ],
    "correta": 0,
-   "explicacao": "Simétrica.",
+   "explicacao": "A **síndrome de Löfgren** (linfonodos hilares, **eritema nodoso**, artrite) tem especificidade alta: **dispensa biópsia**. Costuma **curar** sozinha. **Tuberculose** e fungo também dão eritema nodoso.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais",
    "img": {
     "src": "img/rx_sarcoidose_linfonodomegalia_bihilar.jpg",
@@ -35,51 +37,55 @@
    }
   },
   {
-   "enunciado": "Tríade de Garland (1-2-3) na sarcoidose:",
+   "enunciado": "Na radiografia, três grupos de linfonodos formam a tríade de Garland. Qual dos três some primeiro da vista por ficar junto à cava?",
    "opcoes": [
-    "Paratraqueal direita + hilar direita + hilar esquerda",
-    "Mediastino anterior + hilar + axilar",
-    "Subcarinal + paraesofágica + retrocrural",
-    "Cervical + axilar + inguinal"
+    "Paratraqueal direito",
+    "Hilar direito",
+    "Hilar esquerdo",
+    "Subcarinal",
+    "Pré-vascular"
    ],
    "correta": 0,
-   "explicacao": "Linfonodos.",
+   "explicacao": "A tríade é **paratraqueal direito e os dois hilos**. O paratraqueal alarga a **faixa** além de **4 mm**. A TC mostra também **subcarinal** e janela aortopulmonar em muitos casos.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Síndrome de Löfgren:",
+   "enunciado": "Mulher de 29 anos com febre, artrite dos tornozelos, eritema nodoso e linfonodos nos hilos. Qual a evolução esperada?",
    "opcoes": [
-    "Linfonodomegalia bi-hilar, eritema nodoso, artrite de tornozelos e febre",
-    "Fibrose apical e aspergiloma",
-    "Uveíte e paralisia facial isoladas",
-    "Nódulos reumatoides com pneumoconiose"
+    "Regressão em até 2 anos",
+    "Fibrose em 1 ano",
+    "Linfoma em 5 anos",
+    "Morte por arritmia",
+    "Doença contínua por toda a vida"
    ],
    "correta": 0,
-   "explicacao": "Bom prognóstico.",
+   "explicacao": "**Löfgren** regride em mais de **80%**, com **anti-inflamatório**. **Lúpus pérnio**, doença do **coração**, do sistema nervoso e fibrose marcam mau prognóstico.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Estádio II de Scadding:",
+   "enunciado": "Radiografias de três doentes: A, só linfonodos; B, linfonodos e nódulos; C, retração com distorção. Quais os estádios de Scadding?",
    "opcoes": [
-    "Linfonodomegalia + doença parenquimatosa",
-    "Apenas linfonodomegalia",
-    "Apenas parênquima",
-    "Fibrose"
+    "I, II, IV",
+    "0, I, III",
+    "I, III, IV",
+    "II, III, IV",
+    "I, II, III"
    ],
    "correta": 0,
-   "explicacao": "0 a IV.",
+   "explicacao": "**0**: normal; **I**: linfonodos; **II**: linfonodos **e pulmão**; **III**: só pulmão; **IV**: **fibrose**. Não é uma escada: a pessoa pode não passar por todos.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Estádio III de Scadding:",
+   "enunciado": "Sarcoidose estádio II: no controle, os linfonodos sumiram, mas os nódulos do pulmão seguem. Qual o novo estádio, e isso é piora?",
    "opcoes": [
-    "Doença parenquimatosa sem linfonodomegalia",
-    "Linfonodomegalia isolada",
-    "Radiografia normal",
-    "Fibrose com faveolamento"
+    "III; não necessariamente",
+    "IV; sim",
+    "I; não",
+    "0; não",
+    "III; sim, é fibrose"
    ],
    "correta": 0,
-   "explicacao": "IV = fibrose.",
+   "explicacao": "O **III** é doença do pulmão **sem** linfonodos. O número **não mede** gravidade nem atividade. A chance de regressão é menor que no **I**, mas ainda existe.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
@@ -103,51 +109,55 @@
    }
   },
   {
-   "enunciado": "Limitação do estadiamento de Scadding (Kostova 2026):",
+   "enunciado": "Sarcoidose estádio II com espirometria normal; outra, estádio I, com função ruim. O que isso ilustra?",
    "opcoes": [
-    "Correlaciona-se mal com a função pulmonar",
-    "Exige RM",
-    "Não tem valor prognóstico algum",
-    "Só se aplica a crianças"
+    "O estádio prevê mal a função",
+    "O exame está errado",
+    "O estádio I é o mais grave",
+    "A TC não ajuda",
+    "A sarcoidose não afeta função"
    ],
    "correta": 0,
-   "explicacao": "TC é mais precisa.",
+   "explicacao": "O **Scadding** é simples e barato, mas se correlaciona **mal** com função (Kostova, 2026). A **TC** é mais precisa. **Função pulmonar** e sintomas guiam o tratamento.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Distribuição típica da sarcoidose pulmonar na TC:",
+   "enunciado": "TC com nódulos que engrossam os feixes dos vasos e dão aspecto de contas às fissuras, em campos médios e superiores. Que achado sugere complicação e não a doença?",
    "opcoes": [
-    "Peri-hilar e lobos superiores/médios, ao longo dos feixes broncovasculares",
-    "Basal subpleural",
-    "Exclusivamente lobos inferiores",
-    "Aleatória difusa"
+    "Bola móvel em cavidade",
+    "Linfonodo no hilo",
+    "Vidro fosco em manchas",
+    "Nódulo na pleura",
+    "Massa junto ao hilo"
    ],
    "correta": 0,
-   "explicacao": "Fissuras em contas.",
+   "explicacao": "A distribuição **peri-hilar** e **superior** é típica. **Vidro fosco** são granulomas microscópicos. **Bola móvel**: **aspergiloma** em cavidade da fase fibrótica.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Sinal da galáxia:",
+   "enunciado": "Nódulo de 2 cm rodeado de pontinhos, em jovem com linfonodos nos hilos. O que forma esse nódulo?",
    "opcoes": [
-    "Nódulo maior cercado por micronódulos satélites",
-    "Halo de vidro fosco",
-    "Consolidação com borda densa",
-    "Cistos com nódulo"
+    "Granulomas unidos",
+    "Hemorragia",
+    "Tumor com halo",
+    "Pus",
+    "Muco"
    ],
    "correta": 0,
-   "explicacao": "Sarcoidose.",
+   "explicacao": "O sinal da **galáxia** é a soma de **granulomas** que se juntam no centro. Também em **tuberculose** e silicose. O sinal do **aglomerado** tem micronódulos que **não** se unem.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Imagem: radiografia e TC de sarcoidose pulmonar e mediastinal. Na TC, achado nas fissuras:",
+   "enunciado": "Observe a TC da sarcoidose. Os nódulos tocam a fissura. Que doença de mesma distribuição costuma engrossar mais os septos e dar derrame?",
    "opcoes": [
-    "Aspecto em contas por nódulos perilinfáticos",
-    "Espessamento liso sem nódulos",
-    "Calcificação em casca de ovo",
-    "Pneumotórax"
+    "Linfangite",
+    "Tuberculose miliar",
+    "Hipersensibilidade",
+    "Bronquiolite",
+    "Pneumocistose"
    ],
    "correta": 0,
-   "explicacao": "Perilinfático.",
+   "explicacao": "As **contas** na fissura são nódulos **perilinfáticos**. A **linfangite carcinomatosa** tem **septos** dominantes e **derrame**. Miliar é **aleatória**; hipersensibilidade **poupa** a fissura.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais",
    "img": {
     "src": "img/rx_tc_sarcoidose_pulmonar.jpg",
@@ -158,75 +168,81 @@
    }
   },
   {
-   "enunciado": "Fibrose da sarcoidose costuma causar:",
+   "enunciado": "Sarcoidose há 20 anos: hilos altos e para trás, brônquios torcidos e massas ao redor deles. Que função pode vir associada além da restrição?",
    "opcoes": [
-    "Retração dos hilos para cima e para trás com perda de volume dos lobos superiores",
-    "Faveolamento basal com hilos baixos",
-    "Hiperinsuflação dos lobos superiores",
-    "Derrame pleural volumoso"
+    "Obstrução",
+    "Hiperventilação",
+    "Shunt da cava",
+    "Força muscular alta",
+    "Difusão alta"
    ],
    "correta": 0,
-   "explicacao": "Peri-hilar superior.",
+   "explicacao": "A **distorção** e o estreitamento dos brônquios geram **obstrução**. O brônquio do lobo superior deslocado para **trás** é sinal típico. Procurar **hipertensão pulmonar**.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Complicação de cavidades na sarcoidose fibrótica:",
+   "enunciado": "Sarcoidose fibrótica com cavidade no ápice e hemoptise. A TC mostra massa que muda de lugar. Por que a cirurgia é arriscada?",
    "opcoes": [
-    "Aspergiloma",
-    "Mesotelioma",
-    "Linfangite",
-    "Silicoproteinose"
+    "Pouca reserva do pulmão",
+    "O fungo é invasivo",
+    "A massa é maligna",
+    "O sangue não coagula",
+    "A cavidade é contagiosa"
    ],
    "correta": 0,
-   "explicacao": "Também HP.",
+   "explicacao": "O **aspergiloma** é causa importante de morte na forma fibrótica. **Embolização** controla o sangramento; antifúngico ajuda pouco. **Hipertensão pulmonar** soma risco.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Linfonodomegalia mediastinal anterior isolada e assimétrica deve sugerir:",
+   "enunciado": "Mulher de 26 anos com linfonodos só à frente da aorta, maiores à esquerda, e hilos normais. Um colega sugeriu sarcoidose. O que fazer?",
    "opcoes": [
-    "Outro diagnóstico (linfoma, TB, metástase)",
-    "Sarcoidose típica",
-    "Silicose simples",
-    "Placas pleurais"
+    "Biópsia; suspeitar de linfoma",
+    "Corticoide",
+    "Repetir em 1 ano",
+    "Dosar enzima e tratar",
+    "Observar"
    ],
    "correta": 0,
-   "explicacao": "Sarcoidose é simétrica.",
+   "explicacao": "A **sarcoidose** é **simétrica** e com hilos. **Pré-vascular, assimétrico** e sem hilo: **linfoma**, **tuberculose, metástase**. **Corticoide** antes da biópsia pode esconder o linfoma.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Sarcoidose cardíaca na RM:",
+   "enunciado": "Homem de 45 anos com bloqueio atrioventricular total e linfonodos nos hilos. A RM mostra realce no septo basal, fora de território coronário. Que medida pode evitar morte súbita?",
    "opcoes": [
-    "Realce tardio mesocárdico/epicárdico, septo basal, sem padrão coronariano",
-    "Realce subendocárdico coronariano",
-    "Sem realce sempre",
-    "Realce pericárdico isolado"
+    "Desfibrilador",
+    "Cateterismo",
+    "Troca valvar",
+    "Anticoagulante",
+    "Betabloqueador só"
    ],
    "correta": 0,
-   "explicacao": "PET com preparo.",
+   "explicacao": "A **sarcoidose cardíaca** acomete **septo basal**, no **meio** ou no **epicárdio**. **Realce** e função baixa indicam risco de **arritmia**. **PET** com preparo mostra inflamação.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Método para avaliar atividade inflamatória e resposta na sarcoidose:",
+   "enunciado": "Sarcoidose com fibrose e sintomas novos. Que exame diz se ainda há inflamação que o corticoide possa tratar?",
    "opcoes": [
-    "PET-FDG",
+    "PET com glicose",
     "Radiografia",
-    "Espirometria",
-    "Cintilografia óssea"
+    "Enzima conversora",
+    "Densitometria",
+    "Espirometria"
    ],
    "correta": 0,
-   "explicacao": "Kostova 2026.",
+   "explicacao": "O **PET** mede **atividade** e resposta (Kostova, 2026) e acha local de **biópsia**. **Fibrose** sem captação não responde. A **ECA** tem baixa precisão.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Exames que imitam sarcoidose por granulomas idênticos e exigem história ocupacional:",
+   "enunciado": "Homem que fabricou peças de avião por 15 anos: linfonodos e nódulos iguais aos da sarcoidose, com granulomas. Que teste muda o diagnóstico?",
    "opcoes": [
-    "Beriliose crônica",
-    "Asbestose",
-    "Siderose",
-    "Talcose"
+    "Teste ao berílio",
+    "Enzima conversora",
+    "Teste tuberculínico",
+    "ANCA",
+    "Precipitinas de aves"
    ],
    "correta": 0,
-   "explicacao": "Teste de proliferação linfocitária.",
+   "explicacao": "A **beriliose crônica** é **igual** à sarcoidose na TC e na biópsia. **Aeronáutica, cerâmica, eletrônica**. Retirar a exposição e registrar como doença do **trabalho**.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
@@ -250,27 +266,29 @@
    }
   },
   {
-   "enunciado": "Calcificação linfonodal em casca de ovo é característica de:",
+   "enunciado": "Linfonodos de borda calcificada em homem que cavou poços por 20 anos. A radiografia do pulmão mostra nódulos pequenos em cima. Que hábito do serviço explica?",
    "opcoes": [
-    "Silicose",
-    "Asbestose",
-    "Tuberculose primária aguda",
-    "Linfoma não tratado"
+    "Perfurar rocha a seco",
+    "Usar cola",
+    "Lidar com aves",
+    "Soldar ferro",
+    "Pintar com spray"
    ],
    "correta": 0,
-   "explicacao": "Não exclusiva.",
+   "explicacao": "**Jateamento, poços, pedreiras, túneis** e pedra artificial geram **sílica** respirável. **Casca de ovo** é característica, não exclusiva: **sarcoidose** e linfoma irradiado.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Imagem: silicose complicada. Fibrose maciça progressiva caracteriza-se por:",
+   "enunciado": "Observe as massas da silicose complicada. A partir de que tamanho a opacidade é chamada de grande, e o que acontece por fora dela?",
    "opcoes": [
-    "Massas conglomeradas bilaterais superiores que migram para os hilos com enfisema periférico",
-    "Nódulos basais pequenos",
-    "Derrame pleural",
-    "Cistos difusos"
+    "Mais de 1 cm; enfisema",
+    "Mais de 3 cm; derrame",
+    "Mais de 5 mm; edema",
+    "Mais de 6 cm; cisto",
+    "Mais de 1 cm; calcificação da pleura"
    ],
    "correta": 0,
-   "explicacao": "> 1 cm.",
+   "explicacao": "A **fibrose maciça progressiva** é **bilateral**, superior e posterior, e **migra** para o hilo, deixando **enfisema** cicatricial. Na RM, é **escura em T2**, ao contrário do câncer.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais",
    "img": {
     "src": "img/rx_silicose_complicada.jpg",
@@ -281,111 +299,120 @@
    }
   },
   {
-   "enunciado": "Cavitação em massa de fibrose maciça progressiva deve levantar suspeita de:",
+   "enunciado": "Silicose com massas estáveis há anos. Agora uma delas tem cavidade, e o paciente perdeu 6 kg. O que pedir primeiro?",
    "opcoes": [
-    "Tuberculose",
-    "Asbestose",
-    "Sarcoidose",
-    "Edema"
+    "Exame do escarro",
+    "Biópsia cirúrgica",
+    "PET",
+    "Broncodilatador",
+    "Radioterapia"
    ],
    "correta": 0,
-   "explicacao": "Silicotuberculose.",
+   "explicacao": "A **cavidade** pode ser **necrose** isquêmica, mas **tuberculose** vem primeiro. Risco várias vezes maior, por dano ao **macrófago**. **Câncer** e micobactéria atípica também entram.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Silicose aguda (silicoproteinose) na TC:",
+   "enunciado": "Jateador com exposição intensa por 8 meses, falta de ar grave e TC com septos sobre vidro fosco. O que enche os alvéolos?",
    "opcoes": [
-    "Vidro fosco e consolidação com pavimentação em mosaico",
-    "Placas pleurais",
-    "Faveolamento basal",
-    "Micronódulos aleatórios"
+    "Surfactante",
+    "Pus espesso",
+    "Sangue",
+    "Ferro",
+    "Tumor"
    ],
    "correta": 0,
-   "explicacao": "Exposição maciça.",
+   "explicacao": "A **silicoproteinose** surge em **meses a 5 anos** de exposição **maciça**. Imagem igual à **proteinose alveolar**. Prognóstico ruim. **Lavagem** do pulmão pode ajudar.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Silicose por pedra artificial (Guo 2023): proporção com fibrose maciça ou silicose acelerada já no diagnóstico:",
+   "enunciado": "Na revisão de 1.358 trabalhadores de pedra artificial (Guo, 2023), quantos já tinham forma complicada ou acelerada no diagnóstico?",
    "opcoes": [
-    "36,2%",
-    "1%",
-    "90%",
-    "Nenhuma"
+    "Cerca de 490",
+    "Cerca de 50",
+    "Cerca de 135",
+    "Cerca de 1.200",
+    "Cerca de 900"
    ],
    "correta": 0,
-   "explicacao": "Progressão rápida.",
+   "explicacao": "**36,2%** × 1.358 = **492**. Idade média de **41,5** anos e exposição de **11,3** anos. A pedra de **quartzo** tem mais de **90%** de sílica. Progride **mesmo após** parar.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Na silicose complicada por pedra artificial, o PET-FDG anos após o fim da exposição mostra (León-Jiménez 2025):",
+   "enunciado": "Trabalhador de bancadas de quartzo, afastado há 10 anos: PET com massas e linfonodos muito ávidos, até fora do tórax. Qual o erro a evitar?",
    "opcoes": [
-    "Massas e linfonodos hipermetabólicos, que podem simular neoplasia",
-    "Ausência de captação",
-    "Captação apenas cerebral",
-    "Hipometabolismo pulmonar"
+    "Tratar como câncer sem biópsia",
+    "Pedir função pulmonar",
+    "Avisar o serviço de saúde do trabalho",
+    "Pesquisar tuberculose",
+    "Comparar com exames antigos"
    ],
    "correta": 0,
-   "explicacao": "SUV médio 6,3.",
+   "explicacao": "A **inflamação** persiste anos (SUV médio de **6,3**; León-Jiménez, 2025), e **88%** tinham linfonodos **fora do tórax** ávidos. O PET não separa. **Crescimento** assimétrico pede tecido.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Doenças associadas à silicose:",
+   "enunciado": "Mineiro com silicose e dedos frios, com pele endurecida. O que a sílica pode ter favorecido?",
    "opcoes": [
-    "Tuberculose, câncer de pulmão e doenças autoimunes",
-    "Fibrose cística",
-    "Linfangioleiomiomatose",
-    "Asma ocupacional apenas"
+    "Esclerose sistêmica",
+    "Hipotireoidismo",
+    "Gota",
+    "Diabetes",
+    "Psoríase"
    ],
    "correta": 0,
-   "explicacao": "Riscos.",
+   "explicacao": "A sílica aumenta **tuberculose, câncer de pulmão, DPOC** e doenças **autoimunes**: **esclerose** (Erasmus), artrite reumatoide, lúpus. Também doença **renal**.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Síndrome de Caplan:",
+   "enunciado": "Trabalhador de carvão com vários nódulos novos de 2 cm, redondos, na periferia, que apareceram em 2 meses. O pulmão ao fundo tem pouca pneumoconiose. Que exame pedir?",
    "opcoes": [
-    "Nódulos pulmonares em pneumoconiótico com artrite reumatoide",
-    "Fibrose apical da espondilite",
-    "Silicoproteinose",
-    "Placas pleurais calcificadas"
+    "Fator reumatoide",
+    "Cultura do escarro só",
+    "PSA",
+    "IgE",
+    "Betaglucana"
    ],
    "correta": 0,
-   "explicacao": "Carvão/sílica.",
+   "explicacao": "Na síndrome de **Caplan**, os nódulos são de **artrite reumatoide** e podem vir **antes** da artrite. Surgem **rápido** e podem cavitar. **Metástase** é o principal diferencial.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Manifestação mais comum da exposição ao asbesto:",
+   "enunciado": "Mil trabalhadores expostos ao asbesto há 30 anos. Qual a alteração mais comum que a TC vai mostrar?",
    "opcoes": [
-    "Placas pleurais",
-    "Asbestose",
+    "Placas na pleura",
     "Mesotelioma",
-    "Derrame benigno"
+    "Asbestose",
+    "Câncer de pulmão",
+    "Derrame"
    ],
    "correta": 0,
-   "explicacao": "Marcador de exposição.",
+   "explicacao": "As **placas** são a manifestação **mais comum**, com latência de **20 a 30 anos**. O **derrame** benigno é a mais **precoce**. **Mesotelioma** é raro e leva 30 a 40 anos.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Distribuição típica das placas pleurais do asbesto:",
+   "enunciado": "Espessamento com cálcio na pleura. Que local fala contra placa de asbesto?",
    "opcoes": [
-    "Posterolaterais e diafragmáticas, poupando ápices e seios costofrênicos",
-    "Apicais e nos seios",
-    "Somente na pleura visceral",
-    "Unilaterais apicais"
+    "Ápice e seio costofrênico",
+    "Cúpula do diafragma",
+    "Parede posterolateral",
+    "Ao longo da sexta costela",
+    "Pleura do mediastino"
    ],
    "correta": 0,
-   "explicacao": "Pleura parietal.",
+   "explicacao": "As placas ficam na pleura **parietal**, entre a **sexta e a nona** costelas e no **diafragma**. **Ápice e seio** são poupados. **Unilateral** com seio apagado: **empiema, hemotórax** ou tuberculose.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Imagem: TC com placas pleurais calcificadas em paciente exposto ao asbesto. As placas são:",
+   "enunciado": "Observe as placas calcificadas. O paciente pergunta se vai virar câncer e se deve operar. O que responder?",
    "opcoes": [
-    "Marcadores de exposição, não pré-malignas",
-    "Lesões pré-malignas",
-    "Sinal de asbestose obrigatória",
-    "Mesotelioma inicial"
+    "Não viram câncer; não operar",
+    "Viram mesotelioma; operar",
+    "São câncer inicial; biopsiar",
+    "Viram asbestose; tratar",
+    "São infecção; antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Latência 20-30 anos.",
+   "explicacao": "As placas são **marcador** de exposição, não **lesão precursora**. O risco maior vem da **exposição**. Orientar a **parar de fumar** e avaliar rastreio. Não alteram a função de forma importante.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais",
    "img": {
     "src": "img/tc_placas_pleurais_calcificadas.jpg",
@@ -396,51 +423,55 @@
    }
   },
   {
-   "enunciado": "Diferença entre placa pleural e espessamento pleural difuso:",
+   "enunciado": "Exposto ao asbesto teve derrame. Hoje, há pleura espessa e contínua de 9 cm, com seio costofrênico apagado e restrição. O que é?",
    "opcoes": [
-    "Espessamento difuso acomete pleura visceral e oblitera o seio costofrênico",
-    "Placa acomete o seio costofrênico",
-    "São idênticos",
-    "Espessamento difuso é sempre maligno"
+    "Espessamento difuso",
+    "Placa",
+    "Mesotelioma",
+    "Empiema",
+    "Gordura"
    ],
    "correta": 0,
-   "explicacao": "Pós-derrame.",
+   "explicacao": "O **espessamento difuso** acomete a pleura **visceral**, une os folhetos e **restringe**. A **placa** poupa o seio e não une. **Nódulos**, mais de **1 cm** e pleura do **mediastino**: mesotelioma.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Atelectasia redonda na TC:",
+   "enunciado": "Exposto ao asbesto: massa de 3,5 cm junto à pleura espessa, com vasos em curva. O PET mostra SUV de 1,2. O que mudaria a conduta de observar?",
    "opcoes": [
-    "Massa subpleural com vasos e brônquios curvando-se em sua direção (cauda de cometa)",
-    "Nódulo espiculado sem espessamento pleural",
-    "Cisto de parede fina",
-    "Consolidação lobar"
+    "Crescimento",
+    "Realce",
+    "Broncograma",
+    "Forma oval",
+    "Contato com a pleura"
    ],
    "correta": 0,
-   "explicacao": "Junto a espessamento pleural.",
+   "explicacao": "A **atelectasia redonda** realça, pode ter **broncograma** e capta **pouco**. **Crescer**, captar muito ou não ter **pleura espessa** pede biópsia. **Cauda de cometa** e perda de volume são essenciais.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Asbestose na TC:",
+   "enunciado": "Homem que trabalhou com telhas: fibrose nas bases, linhas curvas paralelas à pleura e placas. Que exposição mínima costuma ser necessária para a fibrose?",
    "opcoes": [
-    "Fibrose basal subpleural, linhas curvilíneas e placas pleurais associadas",
-    "Micronódulos superiores",
-    "Massas conglomeradas apicais",
-    "Linfonodos em casca de ovo"
+    "Intensa e prolongada",
+    "Uma única vez",
+    "Morar perto por um mês",
+    "Uma semana",
+    "Nenhuma; é genética"
    ],
    "correta": 0,
-   "explicacao": "Padrão semelhante à PIU.",
+   "explicacao": "A **asbestose** depende da **dose**; o **mesotelioma** pode surgir com dose **baixa**. TC parecida com **PIU**: as **placas** e faixas ajudam. Sem tratamento específico.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Imagem: detalhe de radiografia classificado pela OIT como 2-2 S-S. A classificação da OIT serve para:",
+   "enunciado": "Observe a radiografia lida como 2/2 s/s. O que mede o número e o que descrevem as letras?",
    "opcoes": [
-    "Padronizar a leitura radiográfica das pneumoconioses",
-    "Estadiar câncer de pulmão",
-    "Graduar derrame pleural",
-    "Classificar nódulos incidentais"
+    "Profusão; forma",
+    "Idade; sexo",
+    "Lobo; lado",
+    "Tempo; dose",
+    "Função; sintomas"
    ],
    "correta": 0,
-   "explicacao": "Forma, tamanho e profusão.",
+   "explicacao": "A **OIT** compara com radiografias **padrão**. **p, q, r**: arredondadas; **s, t, u**: irregulares (**asbesto**). A leitura **padroniza** estudos e perícia; não dá diagnóstico sozinha.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais",
    "img": {
     "src": "img/rx_asbestose_oit.jpg",
@@ -451,87 +482,94 @@
    }
   },
   {
-   "enunciado": "Derrame pleural benigno do asbesto:",
+   "enunciado": "Homem exposto ao asbesto há 12 anos tem derrame com sangue. Citologia e pleuroscopia negativas. Qual a conduta?",
    "opcoes": [
-    "Manifestação precoce, diagnóstico de exclusão",
-    "Ocorre só após 50 anos de latência",
-    "Sempre bilateral maciço",
-    "Sempre maligno"
+    "Seguir por pelo menos 3 anos",
+    "Alta",
+    "Quimioterapia",
+    "Retirar a pleura",
+    "Corticoide para sempre"
    ],
    "correta": 0,
-   "explicacao": "10-20 anos.",
+   "explicacao": "O **derrame benigno** é a manifestação mais **precoce** (em **10 a 20 anos**) e é de **exclusão**. Pode ser hemorrágico e repetir. **Mesotelioma** pode aparecer depois: vigiar.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Risco de câncer de pulmão por asbesto é multiplicado por:",
+   "enunciado": "Dois trabalhadores expostos ao asbesto: um fuma, outro não. Como os riscos de câncer de pulmão se combinam?",
    "opcoes": [
-    "Tabagismo",
-    "Uso de corticoide",
-    "Obesidade",
-    "Asma"
+    "Mais que somados",
+    "Apenas somados",
+    "O fumo protege",
+    "Só o fumo conta",
+    "Só o asbesto conta"
    ],
    "correta": 0,
-   "explicacao": "Sinergismo.",
+   "explicacao": "Há **sinergia**, perto de **multiplicar**. O **mesotelioma** **não** depende do fumo. **Parar** de fumar é a medida mais eficaz.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Talcose por uso intravenoso de drogas:",
+   "enunciado": "Usuário que injeta comprimidos triturados: nódulos minúsculos e massas densas junto ao hilo, com enfisema nas bases. Por que as massas são densas?",
    "opcoes": [
-    "Micronódulos e massas de alta atenuação com enfisema panlobular basal",
-    "Placas pleurais",
-    "Fibrose apical sem nódulos",
-    "Cistos difusos"
+    "Contêm talco",
+    "Contêm iodo",
+    "Contêm sangue",
+    "Contêm ferro",
+    "Contêm gordura"
    ],
    "correta": 0,
-   "explicacao": "Talco.",
+   "explicacao": "O **talco** dos comprimidos para nos **capilares** e forma **granulomas**. Massas **hiperdensas** que lembram fibrose maciça. **Hipertensão pulmonar** e enfisema **panlobular** basal (metilfenidato).",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Doença por metais duros (cobalto):",
+   "enunciado": "Afiador de ferramentas com vidro fosco e fibrose nas bases. O lavado mostra células gigantes que engolem outras. Qual o metal?",
    "opcoes": [
-    "Pneumonia intersticial de células gigantes",
-    "Silicoproteinose",
-    "Placas pleurais",
-    "Beriliose"
+    "Cobalto",
+    "Ferro",
+    "Berílio",
+    "Chumbo",
+    "Estanho"
    ],
    "correta": 0,
-   "explicacao": "Vidro fosco e reticulado.",
+   "explicacao": "A doença por **metal duro** (tungstênio com **cobalto**) causa pneumonia intersticial de **células gigantes**. Parece PINE ou hipersensibilidade. Afastar do trabalho. **Berílio** dá granuloma.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Siderose (soldadores):",
+   "enunciado": "Soldador sem sintomas: nódulos pequenos mal definidos no centro dos lóbulos. Um ano após mudar de função, quase sumiram. O que eram?",
    "opcoes": [
-    "Micronódulos centrolobulares mal definidos que podem regredir",
-    "Massas conglomeradas",
-    "Faveolamento basal",
-    "Placas calcificadas"
+    "Ferro em macrófagos",
+    "Granulomas de berílio",
+    "Nódulos de sílica",
+    "Tuberculose",
+    "Metástases"
    ],
    "correta": 0,
-   "explicacao": "Ferro.",
+   "explicacao": "A **siderose** não causa **fibrose** e pode **regredir**. A **silicose** não regride. Imagem parecida com **bronquiolite do fumante** e hipersensibilidade.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Diagnóstico tecidual habitual da sarcoidose torácica:",
+   "enunciado": "Linfonodos nos hilos e mediastino e suspeita de sarcoidose sem quadro típico. Que biópsia tem melhor relação entre rendimento e risco?",
    "opcoes": [
-    "EBUS com punção de linfonodos ou biópsia transbrônquica",
-    "Biópsia cirúrgica aberta sempre",
-    "Mediastinoscopia obrigatória",
-    "Biópsia hepática"
+    "EBUS com punção",
+    "Mediastinoscopia",
+    "Toracotomia",
+    "Biópsia do fígado",
+    "Punção pela parede"
    ],
    "correta": 0,
-   "explicacao": "Granulomas não caseosos.",
+   "explicacao": "O **EBUS** acerta em cerca de **80%**. **Granuloma sem necrose** apoia; ainda assim, excluir **tuberculose, fungo** e **reação sarcoide** ao tumor. Pele e conjuntiva acessíveis são ainda mais simples.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   },
   {
-   "enunciado": "Proporção de pacientes com sarcoidose com acometimento torácico:",
+   "enunciado": "Paciente com uveíte e granulomas na pele. Em 100 pessoas assim com sarcoidose, em quantas a imagem do tórax estará alterada?",
    "opcoes": [
-    "Mais de 90%",
-    "Cerca de 10%",
-    "Cerca de 30%",
-    "Menos de 1%"
+    "Mais de 90",
+    "Cerca de 50",
+    "Cerca de 20",
+    "Menos de 10",
+    "Cerca de 70"
    ],
    "correta": 0,
-   "explicacao": "Linfonodos e pulmão.",
+   "explicacao": "**Linfonodos e pulmão** são atingidos em mais de **90%**. Por isso, **TC de tórax** é parte da avaliação. Avaliar também **olhos, coração e cálcio**.",
    "ref": "Webb & Higgins — Sarcoidose e doenças ocupacionais"
   }
  ],

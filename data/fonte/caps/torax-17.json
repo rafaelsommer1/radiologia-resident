@@ -4,39 +4,42 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica.\n- Raghu G, Remy-Jardin M, Ryerson CJ, et al. Diagnosis of hypersensitivity pneumonitis in adults: an official ATS/JRS/ALAT clinical practice guideline. Am J Respir Crit Care Med. 2020;202(3):e36-e69. doi:10.1164/rccm.202005-2032ST\n- Yanagawa M, Han J, Wada N, et al. Advances in concept and imaging of interstitial lung disease. Radiology. 2025;315(2):e241252. doi:10.1148/radiol.241252\n- Cottin V. Eosinophilic lung diseases. Immunol Allergy Clin North Am. 2023;43(2):289-322. doi:10.1016/j.iac.2023.01.002\n- Cottin V. Eosinophilic lung diseases. Clin Chest Med. 2025;46(4):667-684. doi:10.1016/j.ccm.2025.07.007\n- Agarwal R, Sehgal IS, Muthu V, et al. Revised ISHAM-ABPA working group clinical practice guidelines for diagnosing, classifying and treating allergic bronchopulmonary aspergillosis/mycoses. Eur Respir J. 2024;63(4):2400061. doi:10.1183/13993003.00061-2024\n",
  "questoes": [
   {
-   "enunciado": "Classificação da pneumonite de hipersensibilidade pela diretriz ATS/JRS/ALAT 2020:",
+   "enunciado": "Criador de pombos: A tem vidro fosco e nódulos sem fibrose; B tem tração e ar preso. Pela diretriz de 2020, como classificar e qual tem pior prognóstico?",
    "opcoes": [
-    "Não fibrótica e fibrótica",
-    "Aguda, subaguda e crônica",
-    "Tipos I a IV",
-    "Leve, moderada e grave"
+    "Não fibrótica e fibrótica; B",
+    "Aguda e crônica; A",
+    "Leve e grave; iguais",
+    "Típica e atípica; A",
+    "Ativa e inativa; B"
    ],
    "correta": 0,
-   "explicacao": "Raghu 2020.",
+   "explicacao": "A divisão em **não fibrótica e fibrótica** substituiu **aguda, subaguda e crônica**, pois a **fibrose** define o **prognóstico** (Raghu, 2020). Afastar o **antígeno** vale para as duas.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Antígeno do 'pulmão do fazendeiro':",
+   "enunciado": "Fazendeiro com febre e falta de ar 6 horas após mexer no feno. O que inalou?",
    "opcoes": [
-    "Actinomicetos termofílicos em feno mofado",
-    "Proteínas de aves",
-    "Isocianatos",
-    "Berílio"
+    "Actinomicetos",
+    "Pólen",
+    "Sílica",
+    "Amônia",
+    "Aspergillus invasivo"
    ],
    "correta": 0,
-   "explicacao": "Clássico.",
+   "explicacao": "O **pulmão do fazendeiro** vem de **actinomicetos termofílicos** no feno **mofado**. Hoje, **aves** e **mofo** em casa são as causas mais comuns. **Gás de silo** causa lesão química, não alérgica.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Fumantes, em relação à PH, têm:",
+   "enunciado": "Dois irmãos cuidam de aves: um fuma e outro não. Em qual a hipersensibilidade é mais provável, e o que se diz da evolução se o fumante adoecer?",
    "opcoes": [
-    "Menor risco",
-    "Maior risco",
-    "Risco igual",
-    "Risco só de PH fibrótica"
+    "Não fumante; é pior no fumante",
+    "Fumante; é pior no não fumante",
+    "Iguais; iguais",
+    "Fumante; é melhor nele",
+    "Não fumante; o fumo cura"
    ],
    "correta": 0,
-   "explicacao": "Efeito imunomodulador.",
+   "explicacao": "A **nicotina** reduz a resposta imune: **menos** casos em fumantes. Se ocorre, tende a ser **crônica** e mais grave. Diante de nódulos em vidro fosco no **fumante**, pensar em **bronquiolite respiratória**.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
@@ -60,27 +63,29 @@
    }
   },
   {
-   "enunciado": "Sinal das três densidades (headcheese):",
+   "enunciado": "TC: lóbulos claros, normais e escuros lado a lado; na expiração, os escuros não mudam. Que componente cada densidade mostra?",
    "opcoes": [
-    "Vidro fosco, pulmão normal e lóbulos hipoatenuantes com aprisionamento aéreo",
-    "Consolidação, cisto e nódulo",
-    "Halo, crescente e cavidade",
-    "Faveolamento, enfisema e bolha"
+    "Infiltração, normal, ar preso",
+    "Edema, embolia, normal",
+    "Fibrose, cisto, tumor",
+    "Pus, normal, enfisema",
+    "Sangue, ar, gordura"
    ],
    "correta": 0,
-   "explicacao": "Sugere PH.",
+   "explicacao": "O sinal das **três densidades** reúne doença **infiltrativa** e **obstrutiva** do bronquíolo. É muito **específico** da **hipersensibilidade fibrótica**. Sarcoidose e bronquiolite são imitadores raros.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Imagem: TC com mosaico por aprisionamento aéreo. Como confirmar aprisionamento?",
+   "enunciado": "Observe a TC em mosaico. Na expiração, as áreas escuras continuam escuras. Em idoso saudável, quanto disso é aceitável?",
    "opcoes": [
-    "Cortes em expiração",
-    "Contraste venoso",
-    "Decúbito lateral",
-    "RM"
+    "Poucos lóbulos isolados",
+    "Um lobo inteiro",
+    "Metade do pulmão",
+    "Três lobos",
+    "Nada, nunca"
    ],
    "correta": 0,
-   "explicacao": "Lóbulos não se tornam mais densos.",
+   "explicacao": "**Ar preso** em **lóbulos isolados**, sobretudo nas bases, é **normal**. **Três ou mais lobos** é anormal. Expiração insuficiente dá falso negativo: checar a **traqueia**.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica",
    "img": {
     "src": "img/tcar_mosaico_aprisionamento_aereo.jpg",
@@ -111,195 +116,211 @@
    }
   },
   {
-   "enunciado": "Distribuição típica da fibrose na PH fibrótica:",
+   "enunciado": "Fibrose com áreas escuras. Que distribuição afasta a hipersensibilidade da fibrose idiopática?",
    "opcoes": [
-    "Campos médios/superiores ou peribroncovascular, poupando bases",
-    "Basal subpleural exclusiva",
-    "Apenas lobo médio",
-    "Apenas pleural"
+    "Médio-superior, com bases livres",
+    "Basal e subpleural",
+    "Basal e simétrica",
+    "Só no lobo inferior esquerdo",
+    "Só em volta do coração"
    ],
    "correta": 0,
-   "explicacao": "Pode simular PIU.",
+   "explicacao": "Na **hipersensibilidade**, a fibrose é **peribroncovascular** ou em **campos médios e superiores**, com relativa preservação das **bases**. Algumas são **iguais à PIU**: exposição e linfócitos decidem.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Principal pista para separar PH fibrótica de fibrose pulmonar idiopática:",
+   "enunciado": "TC com fibrose basal e, em cima, nódulos fracos no centro dos lóbulos, com ar preso. Qual diagnóstico deixa de ser fibrose idiopática?",
    "opcoes": [
-    "Sinais de doença de pequenas vias aéreas (centrolobulares, mosaico, aprisionamento)",
-    "Faveolamento basal",
-    "Bronquiectasias de tração",
-    "Idade avançada"
+    "Hipersensibilidade",
+    "Exacerbação",
+    "Asbestose",
+    "Fibroelastose apical",
+    "Radiação"
    ],
    "correta": 0,
-   "explicacao": "Combinação.",
+   "explicacao": "A pista é a doença do **bronquíolo** junto da fibrose: **centrolobular, mosaico, ar preso**. Doença **peribronquiolar** com periferia preservada também apoia (Yanagawa, 2025).",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Categorias da TCAR para PH na diretriz 2020:",
+   "enunciado": "TC com padrão PIU isolado em criador de aves. Em que categoria da diretriz de 2020 ela cai para hipersensibilidade?",
    "opcoes": [
-    "Típica, compatível ou indeterminada",
-    "Definida, provável ou possível PIU",
-    "Grau 1 a 4",
-    "Positiva ou negativa"
+    "Indeterminada",
+    "Típica",
+    "Compatível",
+    "Excluída",
+    "Provável"
    ],
    "correta": 0,
-   "explicacao": "Raghu 2020.",
+   "explicacao": "**Típica**: fibrose mais **doença do bronquíolo**, em distribuição característica. **Compatível**: variações. **Indeterminada**: sem os outros sinais, como PIU isolada. Não afasta: juntar exposição e **lavado**.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Exame de lavado broncoalveolar útil na PH:",
+   "enunciado": "Suspeita de hipersensibilidade. O lavado mostra 55% de linfócitos. Que outra doença também dá linfócitos altos?",
    "opcoes": [
-    "Contagem de linfócitos (linfocitose)",
-    "Eosinófilos > 25%",
-    "Hemossiderófagos",
-    "Corpos de asbesto"
-   ],
-   "correta": 0,
-   "explicacao": "Diretriz 2020.",
-   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
-  },
-  {
-   "enunciado": "Proporção de casos de PH sem antígeno identificado:",
-   "opcoes": [
-    "Até metade",
-    "Nenhum",
-    "Todos",
-    "Menos de 1%"
-   ],
-   "correta": 0,
-   "explicacao": "Investigar mesmo assim.",
-   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
-  },
-  {
-   "enunciado": "Diferencial da PH em fumante com nódulos centrolobulares em vidro fosco nos lobos superiores:",
-   "opcoes": [
-    "Bronquiolite respiratória/PIDR",
-    "Silicoproteinose",
-    "Linfangite",
-    "Edema"
-   ],
-   "correta": 0,
-   "explicacao": "Tabagismo.",
-   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
-  },
-  {
-   "enunciado": "Critério que define pneumonia eosinofílica no lavado:",
-   "opcoes": [
-    "Eosinófilos geralmente acima de 25%",
-    "Linfócitos > 50%",
-    "Neutrófilos > 80%",
-    "Macrófagos pigmentados"
-   ],
-   "correta": 0,
-   "explicacao": "Eosinofilia alveolar.",
-   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
-  },
-  {
-   "enunciado": "Síndrome de Löffler:",
-   "opcoes": [
-    "Opacidades migratórias e transitórias com sintomas leves, por parasitas ou fármacos",
-    "Consolidação crônica apical",
-    "Insuficiência respiratória aguda com derrame",
-    "Bronquiectasias centrais"
-   ],
-   "correta": 0,
-   "explicacao": "Resolução espontânea.",
-   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
-  },
-  {
-   "enunciado": "Pneumonia eosinofílica crônica na imagem:",
-   "opcoes": [
-    "Consolidações periféricas nos lobos superiores (negativo do edema)",
-    "Vidro fosco central peri-hilar",
-    "Micronódulos aleatórios",
-    "Cistos basais"
-   ],
-   "correta": 0,
-   "explicacao": "Mulheres, asma.",
-   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
-  },
-  {
-   "enunciado": "Pneumonia eosinofílica aguda associa-se tipicamente a:",
-   "opcoes": [
-    "Início recente de tabagismo",
-    "Exposição a asbesto há 30 anos",
-    "Tuberculose",
-    "Gravidez"
-   ],
-   "correta": 0,
-   "explicacao": "Também cigarro eletrônico.",
-   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
-  },
-  {
-   "enunciado": "TC na pneumonia eosinofílica aguda:",
-   "opcoes": [
-    "Vidro fosco bilateral, septos espessados lisos e derrame pleural bilateral",
-    "Nódulos cavitados",
-    "Faveolamento",
-    "Placas pleurais"
-   ],
-   "correta": 0,
-   "explicacao": "Diferencial com edema/SDRA.",
-   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
-  },
-  {
-   "enunciado": "Na pneumonia eosinofílica aguda, a eosinofilia no sangue:",
-   "opcoes": [
-    "Pode faltar no início",
-    "Está sempre acima de 50%",
-    "É obrigatória",
-    "Nunca ocorre"
-   ],
-   "correta": 0,
-   "explicacao": "Lavado com muitos eosinófilos.",
-   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
-  },
-  {
-   "enunciado": "Pneumonia eosinofílica crônica responde ao corticoide:",
-   "opcoes": [
-    "Rapidamente, mas com recidivas frequentes",
-    "Nunca",
-    "Só após 1 ano",
-    "Com piora"
-   ],
-   "correta": 0,
-   "explicacao": "Cottin.",
-   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
-  },
-  {
-   "enunciado": "Doenças predisponentes à ABPA:",
-   "opcoes": [
-    "Asma e fibrose cística",
-    "Silicose e asbestose",
     "Sarcoidose",
-    "Lúpus"
+    "Fibrose idiopática",
+    "Eosinofílica",
+    "Bronquite",
+    "Pneumonia bacteriana"
    ],
    "correta": 0,
-   "explicacao": "Colonização por Aspergillus.",
+   "explicacao": "**Linfócitos acima de 30 a 40%** pesam contra a **fibrose idiopática**. **Sarcoidose** (CD4/CD8 alto), PINE e drogas também. Na forma **fibrótica**, podem ser menos altos.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Critérios ISHAM 2024 para ABPA exigem:",
+   "enunciado": "TC e biópsia de hipersensibilidade, mas nenhuma exposição achada após questionário. O que fazer com o diagnóstico?",
    "opcoes": [
-    "Sensibilização fúngica e IgE total ≥ 500 UI/mL, mais dois entre IgG específica, eosinofilia ou imagem",
-    "Cultura positiva apenas",
-    "Biópsia pulmonar",
-    "IgE < 100"
+    "Manter; ocorre em até metade",
+    "Descartar",
+    "Trocar por asma",
+    "Trocar por fibrose idiopática",
+    "Repetir a biópsia"
    ],
    "correta": 0,
-   "explicacao": "Agarwal 2024.",
+   "explicacao": "Em **até metade**, o antígeno **não é achado**, e isso piora o prognóstico. **Visitar** a casa e o trabalho: **mofo, travesseiro de penas**, umidificador, banheira.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Imagem: muco de alta atenuação em brônquio. Significado:",
+   "enunciado": "Dois adultos com a mesma TC: nódulos em vidro fosco no centro dos lóbulos, em cima. A fuma 1 maço por dia; B tem um papagaio. Quais os diagnósticos?",
    "opcoes": [
-    "Considerado patognomônico de ABPA",
-    "Sugere tumor carcinoide",
-    "Indica hemorragia aguda",
-    "É normal"
+    "A, bronquiolite do fumante; B, hipersensibilidade",
+    "A, hipersensibilidade; B, bronquiolite do fumante",
+    "Os dois, tuberculose",
+    "Os dois, sarcoidose",
+    "A, silicose; B, asma"
    ],
    "correta": 0,
-   "explicacao": "Mais denso que músculo.",
+   "explicacao": "A imagem é **igual**. **Ar preso** marcado e extensão difusa favorecem **hipersensibilidade**. Tratamento: **parar de fumar** ou **afastar a ave**. O lavado difere: macrófagos ou linfócitos.",
+   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
+  },
+  {
+   "enunciado": "Lavado com 38% de eosinófilos, febre e opacidades. O sangue tem eosinófilos normais. O diagnóstico de pneumonia eosinofílica se mantém?",
+   "opcoes": [
+    "Sim; vale o lavado",
+    "Não; exige sangue alto",
+    "Não; exige biópsia",
+    "Sim; só com asma",
+    "Não; o corte é 60%"
+   ],
+   "correta": 0,
+   "explicacao": "O critério é **lavado** com mais de **25%** (na crônica, em geral mais de 40%). Na forma **aguda**, o **sangue** pode ser **normal** no início. Biópsia raramente é necessária.",
+   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
+  },
+  {
+   "enunciado": "Criança com tosse leve e manchas no pulmão que mudam de lugar em dias. Vive sem esgoto. Qual a evolução e o que buscar nas fezes?",
+   "opcoes": [
+    "Some em 1 mês; vermes",
+    "Fibrose; bactérias",
+    "Cavidade; bacilos",
+    "Piora fatal; vírus",
+    "Fica por anos; fungos"
+   ],
+   "correta": 0,
+   "explicacao": "Na síndrome de **Löffler**, **larvas** passam pelo pulmão. O exame de fezes pode ser **negativo** na fase pulmonar: repetir em **2 meses**. **Fármacos** também causam.",
+   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
+  },
+  {
+   "enunciado": "Mulher asmática com perda de peso, febre há 3 meses e consolidações junto à pleura nos lobos superiores, com centro livre. Por que se chama negativo do edema?",
+   "opcoes": [
+    "Atinge a periferia, não o centro",
+    "É escura em vez de clara",
+    "Some com diurético",
+    "Fica nas bases",
+    "Atinge só um pulmão"
+   ],
+   "correta": 0,
+   "explicacao": "A **pneumonia eosinofílica crônica** faz o oposto da **asa de borboleta**. Eosinófilos **altos** no sangue. **Organização** é o principal diferencial, mais nas bases.",
+   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
+  },
+  {
+   "enunciado": "Rapaz de 19 anos, sadio, em insuficiência respiratória há 3 dias. Que pergunta mais ajuda a suspeitar de eosinofílica aguda?",
+   "opcoes": [
+    "Começou a fumar?",
+    "Tem asma antiga?",
+    "Viajou de avião?",
+    "Comeu peixe cru?",
+    "Tem gato?"
+   ],
+   "correta": 0,
+   "explicacao": "**Início ou retomada do fumo**, também **cigarro eletrônico**, em semanas. **Sem asma**. Parece **SDRA** ou pneumonia grave. O **lavado** decide, e o corticoide cura.",
+   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
+  },
+  {
+   "enunciado": "TC: vidro fosco nos dois pulmões, septos lisos e derrame; coração normal e febre. Além de edema, o que pensar em jovem?",
+   "opcoes": [
+    "Eosinofílica aguda",
+    "Eosinofílica crônica",
+    "Sarcoidose",
+    "Histiocitose",
+    "Proteinose"
+   ],
+   "correta": 0,
+   "explicacao": "A tríade **vidro fosco, septos, derrame** imita **edema**, mas com **coração normal**. A **crônica** é **periférica**, sem septos nem derrame. BNP e eco ajudam.",
+   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
+  },
+  {
+   "enunciado": "Suspeita de eosinofílica aguda; hemograma sem eosinófilos no primeiro dia. O que esperar no quinto dia de evolução?",
+   "opcoes": [
+    "Podem subir no sangue",
+    "Continuam zero sempre",
+    "Surge anemia",
+    "Surge neutropenia",
+    "Sobem as plaquetas apenas"
+   ],
+   "correta": 0,
+   "explicacao": "Os eosinófilos estão no **pulmão**; no sangue, aparecem **depois**. Não se deve afastar pelo hemograma. **Corticoide** antes do lavado pode zerar a contagem.",
+   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
+  },
+  {
+   "enunciado": "Eosinofílica crônica melhora em 48 horas com corticoide. O que avisar sobre a retirada?",
+   "opcoes": [
+    "Mais da metade recidiva",
+    "Não há recidiva",
+    "A recidiva é fatal",
+    "A recidiva não responde",
+    "A retirada deve ser em 5 dias"
+   ],
+   "correta": 0,
+   "explicacao": "A resposta é **espetacular**, em dias. **Recidivas** são comuns na redução e **respondem** de novo. **Asma** associada reduz recidiva pelo corticoide inalado. **Anti-IL-5** poupa corticoide.",
+   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
+  },
+  {
+   "enunciado": "Duas pessoas com brônquios centrais dilatados e muco: uma tem asma e outra, sódio alto no suor. A que fungo as duas podem ser alérgicas?",
+   "opcoes": [
+    "Aspergillus",
+    "Candida albicans",
+    "Mucor",
+    "Cryptococcus",
+    "Pneumocystis"
+   ],
+   "correta": 0,
+   "explicacao": "A **aspergilose broncopulmonar alérgica** ocorre em **asma** e **fibrose cística**. É reação ao fungo que **coloniza**. Rastrear com **IgE específica** todo asmático adulto novo em centro especializado (2024).",
+   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
+  },
+  {
+   "enunciado": "Asmático com IgE contra Aspergillus positiva, IgE total de 820, eosinófilos de 700 e TC normal; IgG positiva. Pelos critérios de 2024, há a doença?",
+   "opcoes": [
+    "Sim; cumpre os critérios",
+    "Não; exige bronquiectasia",
+    "Não; exige IgE de 1.000",
+    "Sim; basta a IgE total",
+    "Não; exige cultura"
+   ],
+   "correta": 0,
+   "explicacao": "**Obrigatórios**: sensibilização e **IgE total de 500** ou mais. Mais **dois** de três: **IgG, eosinófilos de 500** ou mais, **imagem**. A IgE caiu de **1.000** para 500: diagnóstico mais cedo.",
+   "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
+  },
+  {
+   "enunciado": "Observe o muco mais claro que o músculo. A que se deve essa densidade, e o que ela prevê?",
+   "opcoes": [
+    "Cálcio; mais recidiva",
+    "Sangue fresco; cura",
+    "Contraste; nada",
+    "Gordura; tumor",
+    "Ar; infecção"
+   ],
+   "correta": 0,
+   "explicacao": "O **muco hiperdenso** é tido como **patognomônico** da aspergilose alérgica. Contém **cálcio, ferro e manganês** do fungo. Liga-se a **IgE** mais alta e **recidivas**.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica",
    "img": {
     "src": "img/tc_abpa_muco_hiperdenso.jpg",
@@ -310,15 +331,16 @@
    }
   },
   {
-   "enunciado": "Imagem: TC com 'anel de sinete' e 'colar de pérolas'. Tipo de bronquiectasia típica da ABPA:",
+   "enunciado": "Observe os brônquios dilatados perto do hilo, em cima. Em que doença a dilatação também é superior, com pâncreas gorduroso?",
    "opcoes": [
-    "Central (proximal), predomínio superior",
-    "Periférica basal",
-    "Por tração em faveolamento",
-    "Unilateral do lobo médio"
+    "Fibrose cística",
+    "Kartagener",
+    "Imunodeficiência",
+    "Sequela de tuberculose",
+    "Artrite reumatoide"
    ],
    "correta": 0,
-   "explicacao": "Impactação mucoide.",
+   "explicacao": "**Central e superior**: **aspergilose alérgica**, com periferia normal. **Fibrose cística**: difusa, superior, com pâncreas doente; pode ter as duas. **Kartagener**: lobo médio e inferior.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica",
    "img": {
     "src": "img/tc_abpa_bronquiectasias_centrais.jpg",
@@ -329,15 +351,16 @@
    }
   },
   {
-   "enunciado": "Sinal radiográfico de impactação mucoide em brônquios dilatados:",
+   "enunciado": "Asmático: opacidades em V e Y que partem do hilo na radiografia. O que são e o que mais, em adulto sem asma, pode causá-las?",
    "opcoes": [
-    "Dedo de luva",
-    "Sinal do halo",
-    "Sinal da cimitarra",
-    "Sinal do S de Golden"
+    "Muco em brônquios; tumor",
+    "Vasos; embolia",
+    "Linfonodos; linfoma",
+    "Fissuras; derrame",
+    "Pleura; asbesto"
    ],
    "correta": 0,
-   "explicacao": "Opacidades em V/Y.",
+   "explicacao": "O **dedo de luva** é brônquio **cheio de muco**. Sem asma: **tumor endobrônquico**, **atresia brônquica**, corpo estranho. Não **realça**, ao contrário dos vasos.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
@@ -361,147 +384,159 @@
    }
   },
   {
-   "enunciado": "Pela ISHAM 2024, pacientes com ABPA assintomáticos:",
+   "enunciado": "Aspergilose alérgica em paciente sem sintomas, com bronquiectasia leve. Pela diretriz de 2024, tratar?",
    "opcoes": [
-    "Não são tratados de rotina",
-    "Recebem sempre itraconazol",
-    "São operados",
-    "Recebem anti-IL-5 obrigatório"
+    "Não de rotina",
+    "Sim; corticoide sempre",
+    "Sim; cirurgia",
+    "Sim; anfotericina",
+    "Sim; transplante"
    ],
    "correta": 0,
-   "explicacao": "Agarwal 2024.",
+   "explicacao": "O **assintomático** é **observado**. Na fase **aguda**: **corticoide** ou **itraconazol** por 4 meses. Queda da **IgE** em **20%** ou mais marca resposta. **Biológicos** nas recidivas.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Micose broncopulmonar alérgica (ABPM) por outros fungos exige:",
+   "enunciado": "Asmático com muco nos brônquios centrais; IgE para Aspergillus fumigatus normal; o escarro cresce outro fungo várias vezes. Qual o nome?",
    "opcoes": [
-    "Crescimento repetido do fungo no escarro",
-    "IgE normal",
-    "Biópsia",
-    "Nada além da TC"
+    "Micose alérgica",
+    "Aspergilose alérgica",
+    "Aspergiloma",
+    "Mucormicose",
+    "Candidíase"
    ],
    "correta": 0,
-   "explicacao": "A. fumigatus-IgE normal.",
+   "explicacao": "Quando o fungo é **outro**, usa-se **ABPM**. Exige **crescimento repetido** do fungo e **IgE para A. fumigatus normal**. O tratamento é semelhante.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Granulomatose eosinofílica com poliangiite inclui:",
+   "enunciado": "Mulher com asma difícil, pólipos no nariz, pé caído, manchas na pele e eosinófilos de 6.000. A TC mostra opacidades que mudam. Qual a doença?",
    "opcoes": [
-    "Asma, rinossinusite, eosinofilia e vasculite de pequenos vasos",
-    "Fibrose apical e linfonodos em casca de ovo",
-    "Placas pleurais",
-    "Bronquiectasias centrais isoladas"
+    "Granulomatose eosinofílica",
+    "Granulomatose com poliangiite",
+    "Aspergilose alérgica",
+    "Eosinofílica crônica",
+    "Sarcoidose"
    ],
    "correta": 0,
-   "explicacao": "Antiga Churg-Strauss.",
+   "explicacao": "A **mononeurite** e a **púrpura** mostram **vasculite**. **ANCA** (MPO) positivo em **30 a 40%**. A **eosinofílica crônica** não tem vasculite. Tratar com corticoide e **mepolizumabe**.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Principal causa de morte na granulomatose eosinofílica com poliangiite:",
+   "enunciado": "Granulomatose eosinofílica com troponina alta e ANCA negativo. Que exame é prioritário?",
    "opcoes": [
-    "Acometimento cardíaco",
-    "Pneumotórax",
-    "Hemoptise",
-    "Insuficiência hepática"
+    "RM do coração",
+    "TC dos seios",
+    "Biópsia do nariz",
+    "Eletroneuromiografia",
+    "Espirometria"
    ],
    "correta": 0,
-   "explicacao": "Miocardite/fibrose.",
+   "explicacao": "O **coração** é a **principal causa de morte** e é mais atingido quando o **ANCA é negativo**. **Realce tardio subendocárdico** e **trombo** pedem tratamento forte.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Parasita associado à síndrome de Löffler:",
+   "enunciado": "Menino com tosse, chiado e eosinófilos altos. Dois meses depois, elimina um verme longo. Por que ele tossiu antes?",
    "opcoes": [
-    "Ascaris",
-    "Plasmodium",
-    "Toxoplasma",
-    "Giardia"
+    "As larvas passaram pelo pulmão",
+    "Aspirou o verme adulto",
+    "Teve asma por ácaro",
+    "Teve pneumonia viral",
+    "O ovo chocou no brônquio"
    ],
    "correta": 0,
-   "explicacao": "Migração larvária.",
+   "explicacao": "O **Ascaris** migra do intestino ao **fígado**, ao **pulmão** e é engolido, em cerca de **2 semanas**. **Ancilostomídeos e Strongyloides** também migram. O **Strongyloides** é perigoso com **corticoide**.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Antes de diagnosticar pneumonia eosinofílica idiopática, deve-se excluir:",
+   "enunciado": "Pneumonia eosinofílica em homem do interior; pretende-se dar prednisona. O que excluir para evitar infecção grave por todo o corpo?",
    "opcoes": [
-    "Fármacos, drogas ilícitas, parasitas e fungos",
-    "Apenas tuberculose",
-    "Apenas asma",
-    "Nada"
+    "Estrongiloidíase",
+    "Dengue",
+    "Giardíase",
+    "Teníase",
+    "Toxoplasmose"
    ],
    "correta": 0,
-   "explicacao": "Cottin 2025.",
+   "explicacao": "Com **corticoide**, o **Strongyloides** se multiplica: **hiperinfecção**. Dar **ivermectina** se houver risco. Excluir também **fármacos, drogas** e **fungos** antes de chamar de idiopática (Cottin, 2025).",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Fármaco que pode causar pneumonia eosinofílica ou hipersensibilidade:",
+   "enunciado": "Idosa em uso de antibiótico para prevenir infecção urinária: febre, eosinófilos e opacidades nas bases após 10 dias. Qual o remédio?",
    "opcoes": [
     "Nitrofurantoína",
-    "Paracetamol em dose usual",
-    "Vitamina D",
-    "Insulina"
+    "Amoxicilina",
+    "Fosfomicina",
+    "Metformina",
+    "Omeprazol"
    ],
    "correta": 0,
-   "explicacao": "Também AINEs, antiepilépticos.",
+   "explicacao": "A **nitrofurantoína** dá reação **aguda** com **eosinófilos** ou forma **crônica** com fibrose. **Anti-inflamatórios, antiepilépticos, daptomicina** e sulfa também. Suspender resolve a aguda.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Terapia-alvo cada vez mais usada nas doenças eosinofílicas pulmonares:",
+   "enunciado": "Eosinofílica crônica com quarta recidiva e osteoporose pelo corticoide. Que alvo terapêutico tentar?",
    "opcoes": [
-    "Anti-IL-5",
-    "Anti-TNF",
-    "Anti-CD20",
-    "Anti-VEGF"
+    "Interleucina 5",
+    "TNF",
+    "Interleucina 6",
+    "CD20",
+    "EGFR"
    ],
    "correta": 0,
-   "explicacao": "Cottin 2023.",
+   "explicacao": "**Mepolizumabe e benralizumabe** reduzem eosinófilos, recidivas e **corticoide** (Cottin, 2023). Usados também na **granulomatose eosinofílica** e na síndrome **hipereosinofílica**.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Síndrome hipereosinofílica no coração:",
+   "enunciado": "Eosinófilos de 12.000 há 8 meses, falta de ar e RM com o ápice dos ventrículos preenchido e realce do endocárdio. O que preenche o ápice?",
    "opcoes": [
-    "Fibrose endomiocárdica e trombos",
-    "Pericardite constritiva calcificada isolada",
-    "Aneurisma de aorta",
-    "Mixoma"
+    "Trombo sobre fibrose",
+    "Tumor",
+    "Gordura",
+    "Músculo espesso",
+    "Cálcio"
    ],
    "correta": 0,
-   "explicacao": "Dano de órgão.",
+   "explicacao": "A **síndrome hipereosinofílica** lesa o **endocárdio**: **necrose, trombo, fibrose** (Loeffler). Causa **restrição** e **embolia**. **Cardiomiopatia apical** tem músculo, sem trombo.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Na PH, os micronódulos centrolobulares predominam:",
+   "enunciado": "Hipersensibilidade não fibrótica. Onde se espera a maior quantidade de nódulos em vidro fosco?",
    "opcoes": [
-    "Difusos ou em campos médios e superiores",
-    "Exclusivamente nas bases subpleurais",
-    "Ao longo das fissuras",
-    "Apenas peri-hilares com linfonodos"
+    "Em cima e no meio",
+    "Só nas bases",
+    "Só na pleura",
+    "Só no lobo médio",
+    "Só junto ao coração"
    ],
    "correta": 0,
-   "explicacao": "Poupam parcialmente as bases.",
+   "explicacao": "Os nódulos são **centrolobulares**, mal definidos, e poupam em parte as **bases**. Somem ao **afastar** a causa. **Hemorragia** e bronquiolite do fumante são iguais em um só exame.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Pneumonia eosinofílica crônica na resolução pode deixar:",
+   "enunciado": "Eosinofílica crônica em tratamento: a consolidação periférica virou faixa paralela à pleura, separada dela. O que significa?",
    "opcoes": [
-    "Bandas paralelas à pleura",
-    "Faveolamento",
-    "Cistos",
-    "Calcificações"
+    "Resolução",
+    "Nova infecção",
+    "Fibrose definitiva",
+    "Embolia",
+    "Recidiva"
    ],
    "correta": 0,
-   "explicacao": "Fase de resolução.",
+   "explicacao": "A doença **some de fora para dentro**, deixando **faixa** curva. **Organização** faz o mesmo. Se a faixa **alarga** na redução do corticoide, é recidiva.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   },
   {
-   "enunciado": "Diferença entre bronquiectasias da ABPA e da fibrose pulmonar:",
+   "enunciado": "Brônquios dilatados em dois pacientes: em A, centrais, com muco, e pulmão normal em volta; em B, periféricos, tortuosos, em meio a reticulado. Qual o mecanismo de cada?",
    "opcoes": [
-    "ABPA: centrais com muco; fibrose: por tração em áreas fibróticas",
-    "Ambas centrais",
-    "ABPA: periféricas basais",
-    "Fibrose: muco hiperdenso"
+    "A, inflamação da parede; B, tração",
+    "A, tração; B, inflamação da parede",
+    "Os dois, tração",
+    "A, pressão; B, tumor",
+    "Os dois, congênitos"
    ],
    "correta": 0,
-   "explicacao": "Mecanismos distintos.",
+   "explicacao": "Em A (**aspergilose alérgica**), a parede é **lesada**. Em B (**fibrose**), o pulmão rígido **puxa** a parede. Tração não é bronquiectasia que infecta: indica **fibrose**.",
    "ref": "Webb & Higgins — Pneumonite de hipersensibilidade e doença pulmonar eosinofílica"
   }
  ],
