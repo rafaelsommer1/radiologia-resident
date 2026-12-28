@@ -4,15 +4,16 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Anatomia lobar, consolidação, sinal da silhueta e atelectasia.\n- Bankier AA, MacMahon H, Colby T, et al. Fleischner Society: glossary of terms for thoracic imaging. Radiology. 2024;310(2):e232558. doi:10.1148/radiol.232558\n- Gupta YS, Simpson S, Graham R, et al. Imaging of bronchoscopic lung volume reduction using endobronchial valves. Radiographics. 2025;45(3):e240156. doi:10.1148/rg.240156\n- Mullett R, Jain A, Kotugodella S, Curtis J. Lobar collapse demystified: the chest radiograph with CT correlation. Postgrad Med J. 2012;88(1040):335-347. doi:10.1136/postgradmedj-2011-130213\n- Algın O, Gökalp G, Topal U. Signs in chest imaging. Diagn Interv Radiol. 2011;17(1):18-29. doi:10.4261/1305-3825.DIR.2901-09.1\n- Kundu S, Kundur AR, Anne P. Benjamin Felson (1913-1988): a pioneer of modern chest radiology. Cureus. 2026;18(9):e117255. doi:10.7759/cureus.117255\n",
  "questoes": [
   {
-   "enunciado": "Esquema (imagem): lobos pulmonares. Número de lobos à direita e à esquerda:",
+   "enunciado": "Observe o esquema dos lobos. Um paciente tem só uma fissura no pulmão direito. Que variação é mais provável?",
    "opcoes": [
-    "Três à direita e dois à esquerda",
-    "Dois e dois",
-    "Três e três",
-    "Dois à direita e três à esquerda"
+    "Fissura horizontal incompleta ou ausente",
+    "Lobo médio retirado por natureza",
+    "Inversão dos pulmões",
+    "Falta do lobo superior",
+    "Lobo inferior duplo"
    ],
    "correta": 0,
-   "explicacao": "Língula no LSE.",
+   "explicacao": "O pulmão **direito** tem **três** lobos e **duas** fissuras; o **esquerdo**, dois lobos. A **horizontal** é **incompleta** em mais da metade das pessoas. Isso permite que pneumonia e **ventilação colateral** passem entre lobos.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia",
    "img": {
     "src": "img/dg_pulmoes_lobos.jpg",
@@ -23,171 +24,185 @@
    }
   },
   {
-   "enunciado": "A língula pertence ao:",
+   "enunciado": "Tumor na língula. O cirurgião pergunta que lobo contém esse segmento e qual é seu equivalente à direita.",
    "opcoes": [
-    "Lobo superior esquerdo",
-    "Lobo inferior esquerdo",
-    "Lobo médio",
-    "Lobo superior direito"
+    "Superior esquerdo; lobo médio",
+    "Inferior esquerdo; lobo inferior",
+    "Médio esquerdo; lobo médio",
+    "Superior esquerdo; lobo superior",
+    "Inferior esquerdo; lobo médio"
    ],
    "correta": 0,
-   "explicacao": "Lingulares superior e inferior.",
+   "explicacao": "A **língula** tem segmentos **superior e inferior** e faz parte do lobo **superior esquerdo**. Equivale ao **lobo médio** e toca a borda **esquerda** do coração.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Fissura horizontal no PA fica aproximadamente na altura do:",
+   "enunciado": "A fissura horizontal está na altura do segundo arco costal anterior. O que suspeitar?",
    "opcoes": [
-    "Quarto arco costal anterior",
-    "Primeiro arco costal",
-    "Diafragma",
-    "Botão aórtico"
+    "Perda de volume do lobo superior direito",
+    "Perda de volume do lobo inferior direito",
+    "Posição normal",
+    "Derrame à esquerda",
+    "Aumento do lobo superior"
    ],
    "correta": 0,
-   "explicacao": "Separa LSD e LM.",
+   "explicacao": "A posição normal é perto do **quarto arco anterior**. **Subiu**: colapso do lobo **superior**. **Desceu**: colapso do **inferior ou médio**. É sinal **direto** de atelectasia.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Fissura ázigos:",
+   "enunciado": "Linha curva no ápice direito que termina em gota. Quantas camadas de pleura ela tem e por quê?",
    "opcoes": [
-    "Variante no ápice direito com a veia ázigos na ponta inferior",
-    "Sinal de atelectasia",
-    "Sinal de pneumotórax",
-    "Fissura normal à esquerda"
+    "Quatro; a ázigos leva as pleuras",
+    "Duas; é uma fissura comum",
+    "Uma; é cicatriz",
+    "Duas; é parede de bolha",
+    "Quatro; é a pleura do mediastino"
    ],
    "correta": 0,
-   "explicacao": "Lobo ázigos.",
+   "explicacao": "A veia **ázigos** atravessa o ápice e puxa **pleura visceral e parietal**, duas de cada lado. O **lobo ázigos** não tem brônquio próprio. **Bolha** e cateter fora do lugar são diferenciais.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "O segmento anteromedial basal é único no:",
+   "enunciado": "Quantos segmentos basais tem o lobo inferior esquerdo na descrição mais usada, e o que se une?",
    "opcoes": [
-    "Lobo inferior esquerdo",
-    "Lobo inferior direito",
-    "Lobo médio",
-    "Lobo superior direito"
+    "Três; anterior e medial",
+    "Quatro; nenhum",
+    "Quatro; lateral e posterior",
+    "Dois; anterior e lateral",
+    "Cinco; medial e posterior"
    ],
    "correta": 0,
-   "explicacao": "Três basais à esquerda.",
+   "explicacao": "À esquerda, o **anteromedial** é único; somam-se **lateral e posterior**. À direita, são **quatro** basais. O segmento **superior** existe nos dois lados.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Densidades da radiografia:",
+   "enunciado": "Massa do mediastino mais escura que o coração na radiografia, mas não tão escura quanto o pulmão. De que é feita?",
    "opcoes": [
-    "Ar, gordura, água, cálcio e metal",
-    "Apenas ar e osso",
-    "Ar, água e iodo",
-    "Somente partes moles"
+    "Gordura",
+    "Água",
+    "Cálcio",
+    "Ar",
+    "Metal"
    ],
    "correta": 0,
-   "explicacao": "Cinco densidades.",
+   "explicacao": "Da mais escura à mais clara: **ar, gordura, água/partes moles, cálcio, metal**. **Lipoma, gordura epicárdica e lipomatose** apresentam densidade de gordura. A **TC** confirma.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Sinal da silhueta:",
+   "enunciado": "Opacidade junto ao coração não apaga sua borda. O que isso diz da posição?",
    "opcoes": [
-    "Perda da borda entre duas estruturas de mesma densidade em contato",
-    "Borda nítida entre ar e água",
-    "Ar nos brônquios dentro da consolidação",
-    "Faixa de ar junto à aorta"
+    "Não toca a borda",
+    "Está no lobo médio",
+    "Está na língula",
+    "Está dentro do coração",
+    "Está no pericárdio"
    ],
    "correta": 0,
-   "explicacao": "Felson.",
+   "explicacao": "O **sinal da silhueta** surge quando estruturas de **mesma densidade se tocam**. Borda **preservada** indica lesão em outro plano, em geral **posterior** (lobo inferior).",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Opacidade que apaga a borda cardíaca direita localiza-se no:",
+   "enunciado": "Mulher com febre: borda direita do coração apagada e hemidiafragma direito nítido. Que achado no perfil confirma?",
    "opcoes": [
-    "Lobo médio",
-    "Lobo inferior direito",
-    "Lobo superior direito",
-    "Mediastino posterior"
+    "Faixa sobre o coração, entre as fissuras",
+    "Opacidade sobre a coluna",
+    "Derrame no recesso posterior",
+    "Opacidade atrás do esterno apenas",
+    "Hilo elevado"
    ],
    "correta": 0,
-   "explicacao": "Silhueta.",
+   "explicacao": "É o **lobo médio**, em contato com o átrio direito. **Pectus escavado** também apaga essa borda sem doença. O **diafragma** nítido afasta o lobo **inferior**.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Opacidade que apaga a borda cardíaca esquerda localiza-se na:",
+   "enunciado": "Apagamento da borda esquerda do coração e do botão aórtico preservado. Onde está a consolidação?",
    "opcoes": [
     "Língula",
     "Lobo inferior esquerdo",
-    "Lobo superior direito",
-    "Aorta"
-   ],
-   "correta": 0,
-   "explicacao": "Silhueta.",
-   "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
-  },
-  {
-   "enunciado": "Opacidade que apaga o hemidiafragma sugere:",
-   "opcoes": [
-    "Lobo inferior ou derrame",
+    "Segmento apicoposterior",
     "Lobo médio",
-    "Língula",
-    "Lobo superior"
+    "Segmento basal posterior"
    ],
    "correta": 0,
-   "explicacao": "Silhueta.",
+   "explicacao": "A **língula** toca o **ventrículo esquerdo**. O **botão aórtico** é tocado pelo **apicoposterior**. O lobo **inferior** apaga o diafragma e a **aorta descendente**.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Sinal cervicotorácico: massa apical com contorno superior nítido acima da clavícula está:",
+   "enunciado": "Opacidade atrás do coração que apaga a parte medial do hemidiafragma esquerdo. O perfil mostra a coluna mais clara embaixo. Qual o nome desse último sinal?",
    "opcoes": [
-    "Posterior",
-    "Anterior",
-    "Na traqueia",
-    "No pescoço apenas"
+    "Sinal da coluna",
+    "Sinal da silhueta",
+    "Sinal do hilo encoberto",
+    "Sinal cervicotorácico",
+    "Sinal da vela"
    ],
    "correta": 0,
-   "explicacao": "Cercada por pulmão.",
+   "explicacao": "A **coluna** deve ficar **mais escura** de cima para baixo. Se **clareia** embaixo, há doença no lobo **inferior** ou derrame. É útil quando o PA é duvidoso.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Sinal do hilo encoberto (hilum overlay):",
+   "enunciado": "Massa no ápice com borda nítida acima da clavícula. Que tipo de tumor é mais provável pela posição?",
    "opcoes": [
-    "Vasos hilares visíveis através da opacidade indicam que ela não é hilar",
-    "Hilo aumentado por linfonodos",
-    "Hilo apagado por tumor",
-    "Hilo elevado por atelectasia"
+    "Neurogênico",
+    "Timoma",
+    "Bócio",
+    "Linfoma do timo",
+    "Teratoma"
    ],
    "correta": 0,
-   "explicacao": "Anterior ou posterior.",
+   "explicacao": "**Nítida acima da clavícula**: massa **posterior**, cercada por pulmão. **Borda que some** na clavícula: **anterior**, como **bócio** e timo. Tumor de **Pancoast** também é posterior.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Consolidação na TC difere do vidro fosco porque:",
+   "enunciado": "Opacidade no hilo esquerdo com a artéria pulmonar vista através dela, mais de 1 cm para dentro da borda. O que concluir?",
    "opcoes": [
-    "Apaga os vasos e as paredes brônquicas",
-    "Mantém os vasos visíveis",
-    "É sempre periférica",
-    "Não tem broncograma"
+    "Massa à frente ou atrás do hilo",
+    "Artéria pulmonar dilatada",
+    "Coração aumentado",
+    "Linfonodos do hilo",
+    "Atelectasia"
    ],
    "correta": 0,
-   "explicacao": "Fleischner.",
+   "explicacao": "No sinal do **hilo encoberto**, os vasos aparecem **através** da massa: ela não é hilar, em geral **anterior**. Em **cardiomegalia**, o hilo é **empurrado** para fora.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Broncograma aéreo indica:",
+   "enunciado": "TC de paciente com tosse: área cinza no pulmão em que ainda se veem os vasos. O que muda na descrição se os vasos sumirem?",
    "opcoes": [
-    "Opacidade pulmonar (alveolar) com brônquio pérvio",
-    "Massa mediastinal",
-    "Derrame pleural",
-    "Atelectasia obstrutiva central"
+    "Passa a consolidação",
+    "Passa a vidro fosco",
+    "Passa a mosaico",
+    "Passa a enfisema",
+    "Passa a cisto"
    ],
    "correta": 0,
-   "explicacao": "Alveolar.",
+   "explicacao": "**Vidro fosco** deixa ver **vasos e paredes** dos brônquios; **consolidação** os **apaga**. Vidro fosco é ocupação **parcial**, espessamento ou colapso parcial. **Expiração** também aumenta a densidade.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "TC (imagem): pneumonia lobar do lobo médio. Característica da pneumonia lobar:",
+   "enunciado": "Massa com ramos de ar dentro dela. O que isso informa sobre a localização e que tumor pode ter o sinal?",
    "opcoes": [
-    "Consolidação que respeita as fissuras, com broncogramas e volume preservado",
-    "Perda de volume com fissura deslocada",
-    "Nódulos centrolobulares difusos",
-    "Cavidade de parede espessa"
+    "No pulmão; adenocarcinoma",
+    "Na pleura; mesotelioma",
+    "No mediastino; timoma",
+    "Na parede; lipoma",
+    "No pulmão; carcinoide apenas"
    ],
    "correta": 0,
-   "explicacao": "Lobar.",
+   "explicacao": "O **broncograma aéreo** mostra doença **no pulmão** com **brônquio aberto**. **Adenocarcinoma, linfoma** e **pneumonia em organização** o têm. **Pleura** e mediastino, não.",
+   "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
+  },
+  {
+   "enunciado": "Observe a TC com pneumonia do lobo médio. O que mudaria na imagem se o processo fosse broncopneumonia?",
+   "opcoes": [
+    "Focos junto aos brônquios",
+    "Volume maior do lobo",
+    "Limite nítido nas fissuras",
+    "Broncograma em todos os ramos",
+    "Derrame obrigatório"
+   ],
+   "correta": 0,
+   "explicacao": "A **lobar** começa na **periferia** e se espalha pelos **poros** até a fissura (pneumococo). A **broncopneumonia** nasce nas **vias aéreas**: focos **irregulares** e centrolobulares (estafilococo).",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia",
    "img": {
     "src": "img/tc_pneumonia_lobar_lobo_medio.jpg",
@@ -198,123 +213,133 @@
    }
   },
   {
-   "enunciado": "Consolidação que não melhora em 6-8 semanas em fumante:",
+   "enunciado": "Fumante de 62 anos tratado para pneumonia há 8 semanas, sem sintomas, com a mesma opacidade. Qual a próxima etapa?",
    "opcoes": [
-    "Investigar tumor",
-    "Repetir antibiótico indefinidamente",
-    "Ignorar",
-    "Alta"
+    "TC com contraste",
+    "Novo antibiótico",
+    "Radiografia em um ano",
+    "Alta",
+    "Corticoide"
    ],
    "correta": 0,
-   "explicacao": "Obstrução ou adenocarcinoma.",
+   "explicacao": "Consolidação que **persiste** por **6 a 8 semanas** precisa excluir **tumor** que obstrui ou **adenocarcinoma**. **Organização**, infecção incomum e **linfoma** são diferenciais. Idosos limpam mais devagar.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Fissura abaulada na pneumonia é associada classicamente a:",
+   "enunciado": "Homem com alcoolismo tem consolidação do lobo superior com fissura curva para baixo. Que outro achado é comum nessa infecção?",
    "opcoes": [
-    "Klebsiella (muito exsudato)",
-    "Micoplasma",
-    "Pneumocystis",
-    "Vírus"
-   ],
-   "correta": 0,
-   "explicacao": "Aumento de volume.",
-   "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
-  },
-  {
-   "enunciado": "Atelectasia por derrame pleural ou pneumotórax é do tipo:",
-   "opcoes": [
-    "Passiva (relaxamento)",
-    "Obstrutiva",
-    "Adesiva",
-    "Cicatricial"
-   ],
-   "correta": 0,
-   "explicacao": "Passiva.",
-   "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
-  },
-  {
-   "enunciado": "Atelectasia por falta de surfactante:",
-   "opcoes": [
-    "Adesiva",
-    "Passiva",
-    "Cicatricial",
-    "Laminar"
-   ],
-   "correta": 0,
-   "explicacao": "Membrana hialina, SDRA.",
-   "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
-  },
-  {
-   "enunciado": "Em adulto com atelectasia lobar persistente, excluir:",
-   "opcoes": [
-    "Carcinoma brônquico",
-    "Asma",
-    "Enfisema",
-    "Bronquite aguda"
-   ],
-   "correta": 0,
-   "explicacao": "Obstrutiva.",
-   "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
-  },
-  {
-   "enunciado": "Atelectasia redonda:",
-   "opcoes": [
-    "Massa subpleural com cauda de cometa e pleura espessada (asbesto)",
-    "Nódulo calcificado",
     "Cavidade",
-    "Bolha"
+    "Linfonodo com cálcio",
+    "Nódulos miliares",
+    "Pneumatocele em criança",
+    "Faveolamento"
    ],
    "correta": 0,
-   "explicacao": "Redonda.",
+   "explicacao": "A fissura **abaulada** reflete **muito exsudato**. **Klebsiella** é clássica; **pneumococo** é causa mais frequente por ser mais comum. **Necrose e abscesso** são típicos de Klebsiella.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Sinal direto de atelectasia:",
+   "enunciado": "Pneumotórax grande com pulmão reduzido. Que tipo de atelectasia é essa e o que a corrige?",
    "opcoes": [
-    "Deslocamento das fissuras",
-    "Broncograma aéreo",
-    "Derrame",
-    "Linhas B"
+    "Passiva; retirar o ar da pleura",
+    "Obstrutiva; broncoscopia",
+    "Cicatricial; cirurgia",
+    "Adesiva; surfactante",
+    "Redonda; observação"
    ],
    "correta": 0,
-   "explicacao": "Direto.",
+   "explicacao": "Na **passiva**, o pulmão recolhe por perder o **contato** com a parede: **pneumotórax ou derrame**. O brônquio está **aberto**. Reexpansão rápida pode causar **edema**.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Sinais indiretos de atelectasia:",
+   "enunciado": "Prematuro com pulmões pouco expandidos, granulares e sem obstrução. Que mecanismo de atelectasia ocorre também no adulto com SDRA?",
    "opcoes": [
-    "Elevação do diafragma, desvio do mediastino e hiperinsuflação compensatória",
-    "Diafragma rebaixado",
-    "Mediastino para o lado oposto",
-    "Aumento de volume"
+    "Falta de surfactante",
+    "Tampão de muco",
+    "Compressão por derrame",
+    "Retração por cicatriz",
+    "Prega da pleura"
    ],
    "correta": 0,
-   "explicacao": "Indiretos.",
+   "explicacao": "Na **adesiva**, os alvéolos **fecham** por tensão superficial alta. **Radioterapia** recente e **embolia** também a causam. A **obstrutiva** reabsorve o ar além do bloqueio.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Sinal do S de Golden:",
+   "enunciado": "Em cinco adultos com atelectasia de um lobo inteiro, qual tem maior suspeita de câncer?",
    "opcoes": [
-    "Colapso do lobo superior direito por massa hilar",
-    "Colapso do lobo médio",
+    "Fumante, sem febre, há dois meses",
+    "Pós-operatório de um dia",
+    "Asmático com crise",
+    "Paciente com tubo recém-colocado",
+    "Criança após engasgo"
+   ],
+   "correta": 0,
+   "explicacao": "Colapso **lobar persistente** em adulto **sem causa** pede **TC e broncoscopia**. **Muco** é comum em asma e pós-operatório. **Tubo** e **corpo estranho** têm história clara.",
+   "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
+  },
+  {
+   "enunciado": "Homem exposto a amianto: massa de 4 cm junto à pleura espessa, com vasos em curva até ela e perda de volume. A lesão realça. O que fazer?",
+   "opcoes": [
+    "Acompanhar por imagem",
+    "Retirar o lobo",
+    "Quimioterapia",
+    "Antibiótico",
+    "Punção de rotina"
+   ],
+   "correta": 0,
+   "explicacao": "A **atelectasia redonda** tem **cauda de cometa, pleura espessa, contato pleural** e perda de volume. Ela **realça**, o que não indica câncer. Se faltar critério ou crescer, investigar.",
+   "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
+  },
+  {
+   "enunciado": "Entre estes sinais, qual é o mais direto de perda de volume?",
+   "opcoes": [
+    "Mudança de lugar da fissura",
+    "Diafragma alto",
+    "Costelas mais juntas",
+    "Desvio da traqueia",
+    "Lobo vizinho mais escuro"
+   ],
+   "correta": 0,
+   "explicacao": "São **diretos**: **fissura deslocada** e **vasos ou brônquios aglomerados**. Os demais são **indiretos** e podem ter outras causas. Mais de um sinal aumenta a segurança.",
+   "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
+  },
+  {
+   "enunciado": "Hemitórax esquerdo menor: diafragma alto, traqueia desviada e menos vasos por área no lobo restante. O que o último achado significa?",
+   "opcoes": [
+    "Lobo que sobrou se expandiu",
+    "Embolia",
+    "Enfisema",
     "Pneumotórax",
-    "Derrame subpulmonar"
+    "Hipertensão pulmonar"
    ],
    "correta": 0,
-   "explicacao": "Concavidade lateral + convexidade medial.",
+   "explicacao": "A **hiperinsuflação compensatória** espalha os **vasos** em volume maior. **Embolia** também reduz vasos, mas sem perda de volume. **Ausência da mama** clareia o lado.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "RX PA (imagem): atelectasia do lobo superior esquerdo. Aspecto típico no PA:",
+   "enunciado": "Radiografia: opacidade no alto à direita, com borda inferior em S. O que forma a parte convexa junto ao hilo?",
    "opcoes": [
-    "Opacidade difusa e mal definida (véu) com desvio do mediastino para a esquerda",
-    "Fissura horizontal elevada",
-    "Triângulo retrocardíaco",
-    "Hemitórax hipertransparente"
+    "Tumor central",
+    "Fissura normal",
+    "Veia ázigos",
+    "Pleura",
+    "Artéria pulmonar"
    ],
    "correta": 0,
-   "explicacao": "Colapso anterior.",
+   "explicacao": "No **S de Golden**, a fissura sobe na parte **lateral** (côncava) e contorna a **massa** no hilo (**convexa**). Pode ocorrer em **outros lobos**. Indica carcinoma até prova em contrário.",
+   "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
+  },
+  {
+   "enunciado": "Observe a radiografia com atelectasia do lobo superior esquerdo. Por que não há borda nítida como à direita?",
+   "opcoes": [
+    "Falta a fissura horizontal",
+    "O coração a esconde",
+    "O lobo é menor",
+    "O tumor invade a pleura",
+    "O diafragma a cobre"
+   ],
+   "correta": 0,
+   "explicacao": "O lobo cai para a **frente**, e a fissura **oblíqua** fica de frente para o feixe: **véu** claro. Apaga o **coração** e o hilo. O perfil mostra a borda.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia",
    "img": {
     "src": "img/rx_atelectasia_lse_pa.jpg",
@@ -325,15 +350,16 @@
    }
   },
   {
-   "enunciado": "RX perfil (imagem): lobo superior esquerdo colapsado. Para onde ele se desloca?",
+   "enunciado": "Observe o perfil com o lobo superior esquerdo colapsado. O que ocupa o ápice, antes tomado por esse lobo?",
    "opcoes": [
-    "Para a frente, paralelo ao esterno",
-    "Para trás",
-    "Para baixo, sobre o diafragma",
-    "Para o mediastino posterior"
+    "Segmento superior do lobo inferior",
+    "Pulmão direito herniado apenas",
+    "Derrame",
+    "Mediastino",
+    "Gordura"
    ],
    "correta": 0,
-   "explicacao": "Sem fissura horizontal.",
+   "explicacao": "O segmento **superior do lobo inferior** sobe e expande. No **perfil**, a faixa clara fica **atrás do esterno**, com a fissura à frente. O pulmão **direito** também pode cruzar pela frente.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia",
    "img": {
     "src": "img/rx_atelectasia_lse_perfil.jpg",
@@ -344,27 +370,29 @@
    }
   },
   {
-   "enunciado": "Sinal de Luftsichel:",
+   "enunciado": "Faixa escura em crescente ao lado do botão aórtico, com véu claro no pulmão esquerdo. O que é o ar dessa faixa?",
    "opcoes": [
-    "Faixa de ar entre o arco aórtico e o LSE colapsado",
-    "Ar no pericárdio",
-    "Ar no mediastino",
-    "Ar sob o diafragma"
+    "Pulmão expandido",
+    "Pneumotórax",
+    "Pneumomediastino",
+    "Bolha",
+    "Ar no esôfago"
    ],
    "correta": 0,
-   "explicacao": "Segmento superior do LIE hiperinsuflado.",
+   "explicacao": "No **Luftsichel**, o segmento **superior do lobo inferior** se insinua junto à **aorta**, que fica nítida. É sinal de colapso do lobo **superior esquerdo** e, no adulto, de **câncer**.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "RX PA (imagem): atelectasia do lobo inferior direito. Aspecto típico:",
+   "enunciado": "Observe a radiografia com atelectasia do lobo inferior direito. A borda direita do coração segue visível. Por quê?",
    "opcoes": [
-    "Opacidade triangular paracardíaca/retrocardíaca com apagamento do hemidiafragma",
-    "Fissura horizontal elevada",
-    "Véu difuso no hemitórax",
-    "Borda cardíaca esquerda apagada"
+    "O lobo médio aerado a toca",
+    "O coração girou",
+    "O lobo inferior a toca",
+    "O derrame a cobre",
+    "O hilo subiu"
    ],
    "correta": 0,
-   "explicacao": "Colapso posteromedial inferior.",
+   "explicacao": "O lobo inferior colapsa para **trás e medial**: triângulo que apaga o **diafragma**. A borda do coração faz contato com o lobo **médio**. Se as duas somem: colapso dos **dois lobos** (brônquio intermediário).",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia",
    "img": {
     "src": "img/rx_atelectasia_lid_pa.jpg",
@@ -375,15 +403,16 @@
    }
   },
   {
-   "enunciado": "TC sagital (imagem): faixa fina entre as fissuras. Diagnóstico:",
+   "enunciado": "Observe a TC sagital com faixa entre as fissuras. Por que a radiografia de frente pode parecer quase normal?",
    "opcoes": [
-    "Atelectasia do lobo médio",
-    "Derrame cisural",
-    "Pneumotórax",
-    "Pneumonia lobar"
+    "A faixa é fina e inclinada",
+    "O lobo fica atrás do coração",
+    "O lobo some por completo",
+    "A faixa contém ar",
+    "O osso a cobre"
    ],
    "correta": 0,
-   "explicacao": "Lobo médio colapsado.",
+   "explicacao": "O **lobo médio** colapsado fica **oblíquo** ao feixe: só **apaga a borda** direita do coração. O **perfil** mostra **cunha** fina entre as fissuras. A incidência em **lordose** também mostra.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia",
    "img": {
     "src": "img/tc_atelectasia_lobo_medio.jpg",
@@ -394,51 +423,55 @@
    }
   },
   {
-   "enunciado": "Síndrome do lobo médio:",
+   "enunciado": "Mulher de 65 anos, magra, com tosse crônica, lobo médio colapsado e brônquio aberto na TC. Que infecção investigar?",
    "opcoes": [
-    "Atelectasia crônica ou recorrente do lobo médio",
-    "Pneumonia do lobo médio aguda",
-    "Agenesia do lobo médio",
-    "Hérnia de Morgagni"
+    "Micobacteriose atípica",
+    "Pneumocistose pulmonar",
+    "Aspergiloma",
+    "Influenza",
+    "Legionella"
    ],
    "correta": 0,
-   "explicacao": "Crônica.",
+   "explicacao": "A síndrome do **lobo médio** pode ser **obstrutiva** (tumor, linfonodo com cálcio) ou **não**, por pouca **ventilação colateral**. **Bronquiectasias** na língula e lobo médio em idosa: **complexo avium**.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Hemitórax opaco com mediastino desviado para o mesmo lado:",
+   "enunciado": "Hemitórax esquerdo todo branco, traqueia desviada para a esquerda, em paciente que teve tubo recolocado. O que verificar primeiro?",
    "opcoes": [
-    "Atelectasia do pulmão",
-    "Derrame volumoso",
-    "Pneumotórax hipertensivo",
-    "Hérnia diafragmática"
+    "Ponta do tubo",
+    "Volume do derrame",
+    "Costelas fraturadas",
+    "Função do coração",
+    "Nível de potássio"
    ],
    "correta": 0,
-   "explicacao": "Puxa.",
+   "explicacao": "O mediastino **puxado** indica **colapso** de todo o pulmão. **Pneumonectomia** e agenesia dão o mesmo aspecto. **US** à beira do leito separa de derrame.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Hemitórax opaco com mediastino desviado para o lado oposto:",
+   "enunciado": "Hemitórax direito branco com mediastino na linha média, em fumante. O que explicar?",
    "opcoes": [
-    "Derrame volumoso",
-    "Atelectasia total",
-    "Pneumonectomia",
-    "Agenesia"
+    "Colapso e derrame juntos",
+    "Derrame pequeno",
+    "Pulmão normal",
+    "Pneumonia leve",
+    "Pneumectomia antiga"
    ],
    "correta": 0,
-   "explicacao": "Empurra.",
+   "explicacao": "O **derrame volumoso empurra**; o **colapso puxa**. Se **não há desvio**, os dois podem coexistir, por **tumor central** com derrame, ou o mediastino está **fixo** (mesotelioma). Pede **TC**.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "RX (imagem): tubo traqueal no brônquio principal direito. Consequência:",
+   "enunciado": "Observe o tubo no brônquio principal direito. A que distância da carina deveria estar a ponta, com o pescoço neutro?",
    "opcoes": [
-    "Atelectasia do pulmão esquerdo",
-    "Atelectasia do lobo médio apenas",
-    "Pneumotórax à esquerda sempre",
-    "Derrame à direita"
+    "5 cm",
+    "1 cm",
+    "10 cm",
+    "0,5 cm",
+    "8 cm"
    ],
    "correta": 0,
-   "explicacao": "Intubação seletiva.",
+   "explicacao": "O ideal é **5 cm** (de 3 a 7). A **flexão** do pescoço **desce** e a extensão **sobe** o tubo cerca de **2 cm**. O brônquio **direito** é mais reto. O lobo **superior direito** também pode colapsar.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia",
    "img": {
     "src": "img/rx_tubo_traqueal_bronquio_direito_atelectasia.jpg",
@@ -449,39 +482,42 @@
    }
   },
   {
-   "enunciado": "Atelectasia pós-operatória é mais comum:",
+   "enunciado": "Primeiro dia após cirurgia do coração: opacidade atrás do coração à esquerda. Que fatores favorecem esse lado?",
    "opcoes": [
-    "No lobo inferior esquerdo",
-    "No lobo médio",
-    "No ápice direito",
-    "Na língula"
+    "Peso do coração",
+    "Brônquio mais largo",
+    "Mais surfactante",
+    "Lobo médio maior",
+    "Fissura ausente"
    ],
    "correta": 0,
-   "explicacao": "Coração e brônquio esquerdo.",
+   "explicacao": "A atelectasia do lobo **inferior esquerdo** é a mais comum no pós-operatório: **compressão** pelo coração, aspiração mais difícil e disfunção do **frênico**. Costuma melhorar em dias.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Diferença temporal entre atelectasia e pneumonia:",
+   "enunciado": "Lobo opaco às 8 horas e normal às 14 horas, após fisioterapia. O que era?",
    "opcoes": [
-    "Atelectasia muda em horas",
-    "Atelectasia leva semanas para mudar",
-    "Iguais",
-    "Pneumonia muda em minutos"
+    "Tampão de muco",
+    "Pneumonia lobar",
+    "Tumor",
+    "Infarto",
+    "Contusão"
    ],
    "correta": 0,
-   "explicacao": "Dinâmica.",
+   "explicacao": "A **atelectasia** surge e some em **horas**. **Pneumonia** leva dias a semanas. **Edema** também muda rápido, mas é difuso. **Contusão** some em cerca de **uma semana**.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "RX (imagem): pneumonia lobar do lobo superior direito. Limite inferior da consolidação:",
+   "enunciado": "Observe a pneumonia do lobo superior direito. Se a fissura horizontal estivesse reta e no lugar, o que isso diria sobre o volume?",
    "opcoes": [
-    "Fissura horizontal",
-    "Fissura oblíqua esquerda",
-    "Diafragma",
-    "Botão aórtico"
+    "Preservado",
+    "Reduzido",
+    "Aumentado",
+    "Impossível avaliar",
+    "Ausente"
    ],
    "correta": 0,
-   "explicacao": "Respeita a fissura.",
+   "explicacao": "Na **pneumonia**, o ar é trocado por **exsudato**: volume **normal**. Fissura **para cima**: colapso. **Para baixo**, curva: muito exsudato. Essa comparação separa as duas causas de opacidade.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia",
    "img": {
     "src": "img/rx_pneumonia_lobar_lsd.jpg",
@@ -492,51 +528,55 @@
    }
   },
   {
-   "enunciado": "Gupta 2025: objetivo das válvulas endobrônquicas no enfisema:",
+   "enunciado": "Enfisema grave: válvulas no brônquio do lobo superior. Que achado na TC faz prever que o lobo não vai colapsar?",
    "opcoes": [
-    "Induzir atelectasia do lobo-alvo",
-    "Drenar derrame",
-    "Tratar pneumonia",
-    "Remover tumor"
+    "Fissura incompleta",
+    "Fissura completa",
+    "Enfisema heterogêneo",
+    "Volume residual alto",
+    "Pleura fina"
    ],
    "correta": 0,
-   "explicacao": "Redução volumétrica.",
+   "explicacao": "A válvula deixa o ar **sair** e não entrar. Com **fissura incompleta**, o ar chega do lobo vizinho (**ventilação colateral**). A TC mede a **integridade** da fissura (Gupta, 2025).",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Complicação mais comum após válvulas endobrônquicas:",
+   "enunciado": "Dois dias após válvulas endobrônquicas, dor súbita e falta de ar. O que é mais provável, e por quê?",
    "opcoes": [
-    "Pneumotórax",
-    "Hemoptise maciça",
-    "Pneumonia lipoide",
-    "TEP"
+    "Pneumotórax; lobo vizinho expande",
+    "Embolia; repouso",
+    "Infarto; esforço",
+    "Pneumonia; infecção da válvula",
+    "Ruptura do brônquio; peso"
    ],
    "correta": 0,
-   "explicacao": "Gupta 2025.",
+   "explicacao": "O **pneumotórax** é a complicação **mais comum** e pode até indicar **sucesso** do colapso. A maioria ocorre nos primeiros **3 dias**: observa-se internado.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Glossário Fleischner 2024:",
+   "enunciado": "Laudo usa glossário de 2008 para termos de TC. O que a Sociedade Fleischner fez em 2024?",
    "opcoes": [
-    "Substitui os glossários de 1984, 1996 e 2008",
-    "É o primeiro glossário",
-    "Trata só de nódulos",
-    "Só para RM"
+    "Publicou novo glossário",
+    "Manteve o de 2008",
+    "Aboliu os termos em inglês",
+    "Limitou-se à radiografia",
+    "Criou escores numéricos"
    ],
    "correta": 0,
-   "explicacao": "Bankier 2024.",
+   "explicacao": "O texto (Bankier, 2024) troca os de **1984, 1996 e 2008**: incluiu termos novos, **retirou** antigos e **redefiniu** os de uso inconsistente. Uniformiza laudos e pesquisa.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   },
   {
-   "enunciado": "Broncograma aéreo dentro de uma atelectasia sugere:",
+   "enunciado": "Lobo inferior colapsado com ramos de ar até a periferia. Que causa fica menos provável?",
    "opcoes": [
-    "Causa não obstrutiva central",
-    "Tumor endobrônquico central",
-    "Corpo estranho no brônquio principal",
-    "Pneumotórax"
+    "Tumor no brônquio central",
+    "Derrame",
+    "Cicatriz",
+    "Falta de surfactante",
+    "Compressão por massa"
    ],
    "correta": 0,
-   "explicacao": "Brônquio pérvio.",
+   "explicacao": "**Brônquios com ar** no lobo colapsado sugerem causa **não obstrutiva** (passiva, adesiva, cicatricial). Na **obstrutiva**, o ar é reabsorvido e pode haver **muco**. A TC confere o brônquio.",
    "ref": "Webb & Higgins — Anatomia lobar, consolidação e atelectasia"
   }
  ],
