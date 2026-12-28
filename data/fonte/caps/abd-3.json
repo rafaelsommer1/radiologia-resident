@@ -4,123 +4,133 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Glossário ilustrado do duplo contraste.\n- Rubesin SE, Levine MS, Laufer I. Double-contrast upper gastrointestinal radiography: a pattern approach for diseases of the stomach. Radiology. 2008;246(1):33-48. doi:10.1148/radiol.2461061245\n- Miller WT, Levine MS, Rubesin SE, Laufer I. Bowler-hat sign: a simple principle for differentiating polyps from diverticula. Radiology. 1989;173(3):615-617. doi:10.1148/radiology.173.3.2813762\n- Tobin KD, Young JW. The bowler hat: a valid sign of colonic polyps? Gastrointest Radiol. 1987;12(3):250-252. doi:10.1007/BF01885153\n- Arora R, Levine MS, Harvey RT, et al. Hypertrophied antral-pyloric fold: reassessment of radiographic findings in 40 patients. Radiology. 1999;213(2):347-351. doi:10.1148/radiology.213.2.r99nv30347\n- Yoo CC, Levine MS, Furth EE, et al. Gastric mucosa-associated lymphoid tissue lymphoma: radiographic findings in six patients. Radiology. 1998;208(1):239-243. doi:10.1148/radiology.208.1.9646819\n- Endoscopic Classification Review Group. Update on the Paris classification of superficial neoplastic lesions in the digestive tract. Endoscopy. 2005;37(6):570-578. doi:10.1055/s-2005-861352\n- Dinis-Ribeiro M, Libânio D, Uchima H, et al. Management of epithelial precancerous conditions and early neoplasia of the stomach (MAPS III): ESGE, EHMSG and ESP guideline update 2025. Endoscopy. 2025;57(5):504-554. doi:10.1055/a-2529-5025\n- Levine MS, Rubesin SE. The Helicobacter pylori revolution: radiologic perspective. Radiology. 1995;195(3):593-596. doi:10.1148/radiology.195.3.7753977\n",
  "questoes": [
   {
-   "enunciado": "Lesão protrusa na parede pendente aparece como:",
+   "enunciado": "Seriografia com duplo contraste, paciente de costas. Um pólipo de 1 cm na parede de trás do estômago aparece como:",
    "opcoes": [
-    "Falha de enchimento no lago de bário",
+    "Falha no lago de bário",
     "Anel branco fino",
-    "Nicho denso",
-    "Linha de Hampton"
+    "Nicho cheio de bário",
+    "Mancha densa fixa",
+    "Não aparece"
    ],
    "correta": 0,
-   "explicacao": "Ela desloca o lago de bário.",
+   "explicacao": "De costas, a parede **posterior** é a **pendente**: o bário se junta ali e a lesão o **desloca**. Na parede de cima (anterior), o mesmo pólipo seria um **anel** de borda branca.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Lesão protrusa na parede não pendente, vista de frente:",
+   "enunciado": "Imagem em anel de 8 mm no antro, no duplo contraste. Ela pode ser pólipo ou úlcera vazia. Que manobra separa?",
    "opcoes": [
-    "Anel (contorno branco)",
-    "Falha no lago",
-    "Nicho",
-    "Halo de edema"
+    "Virar o paciente",
+    "Dar mais gás",
+    "Comprimir a tireoide",
+    "Aumentar o kV",
+    "Esperar 24 horas"
    ],
    "correta": 0,
-   "explicacao": "Só a borda fica revestida de bário.",
+   "explicacao": "Na parede **não pendente**, os dois dão **anel**. Ao virar, a **úlcera** enche de bário, e o **pólipo** vira **falha**. A borda da úlcera costuma ser nítida por **dentro**.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Em decúbito ventral, a parede pendente do estômago é a:",
+   "enunciado": "Suspeita de úlcera na parede anterior do antro. Em qual posição ela enche de bário?",
    "opcoes": [
-    "Anterior",
-    "Posterior",
-    "Grande curvatura",
-    "Fundo"
+    "De bruços",
+    "De costas",
+    "Em pé",
+    "De lado direito",
+    "De costas com cabeça baixa"
    ],
    "correta": 0,
-   "explicacao": "A parede pendente é a mais próxima da mesa.",
+   "explicacao": "De bruços, a parede **anterior** fica **pendente**. Muitas úlceras anteriores passam se só se faz a rotina de **costas**. **Compressão** ajuda no antro e no bulbo.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Úlcera na parede pendente aparece como:",
+   "enunciado": "Na radiografia de costas, uma mancha densa de 7 mm persiste em todas as imagens, com pregas chegando até ela. A lesão é:",
    "opcoes": [
-    "Nicho de bário",
-    "Anel sem bário",
-    "Falha de enchimento",
-    "Nada"
+    "Úlcera na parede posterior",
+    "Pólipo na parede anterior",
+    "Bolha de ar",
+    "Gota pendente",
+    "Úlcera na parede anterior"
    ],
    "correta": 0,
-   "explicacao": "Ela acumula bário.",
+   "explicacao": "O **nicho** na parede **pendente** acumula bário e é **fixo**. **Gota** pendente fica na parede de cima e some. Ver as **pregas** e a borda para dizer benigna ou maligna.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Úlcera na parede não pendente pode aparecer como:",
+   "enunciado": "Úlcera conhecida por endoscopia não encheu na radiografia de costas; só se vê um anel. Onde ela está?",
    "opcoes": [
-    "Anel, que enche ao mudar de posição",
-    "Falha no lago",
-    "Chapéu mexicano",
-    "Maçã mordida"
+    "Parede anterior",
+    "Parede posterior",
+    "Pequena curvatura, de perfil",
+    "Fundo, no lago de bário",
+    "Fora do estômago"
    ],
    "correta": 0,
-   "explicacao": "Só a borda fica revestida.",
+   "explicacao": "Na parede **não pendente**, o bário **escorre** e fica só a **borda**. De bruços, ela enche. **Coágulo** no fundo também impede de encher.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Sinal do chapéu-coco: a copa aponta para o centro do eixo longo da alça. Isso indica:",
+   "enunciado": "Enema: imagem em chapéu-coco no cólon, com a copa voltada para o centro da luz. A lesão é:",
    "opcoes": [
-    "Pólipo (intraluminal)",
+    "Pólipo",
     "Divertículo",
     "Úlcera",
-    "Artefato"
+    "Bolha",
+    "Prega normal"
    ],
    "correta": 0,
-   "explicacao": "Princípio de Miller (1989).",
+   "explicacao": "**Miller**: copa para **dentro** do eixo longo é **pólipo**; para **fora**, **divertículo**. A aba é o bário no ângulo entre lesão e parede. Confirmar em outra **incidência**.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Chapéu-coco com a copa apontando para fora do eixo da alça:",
+   "enunciado": "Chapéu-coco cuja copa aponta para longe do eixo da alça. De perfil, essa lesão deve:",
    "opcoes": [
-    "Divertículo",
-    "Pólipo",
-    "Carcinoma",
-    "Úlcera"
+    "Passar do contorno",
+    "Fazer saliência na luz",
+    "Sumir",
+    "Ter pedículo",
+    "Afinar a luz"
    ],
    "correta": 0,
-   "explicacao": "Miller 1989.",
+   "explicacao": "É **divertículo**: saco que passa do contorno, às vezes com **nível**. Colonoscopia seria desnecessária por esse achado. **Pólipo** teria copa para **dentro**.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Série de Tobin e Young (1987) sobre o chapéu-coco:",
+   "enunciado": "O residente laudou \"pólipo\" só por ver um chapéu-coco. Segundo Tobin e Young (1987), o erro é que o sinal:",
    "opcoes": [
-    "Frequente em divertículos; o sinal isolado é inespecífico",
-    "Patognomônico de pólipo",
-    "Exclusivo de carcinoma",
-    "Indica úlcera"
+    "Também é comum no divertículo",
+    "Só ocorre em câncer",
+    "Só ocorre em bolha",
+    "Nunca ocorre no cólon",
+    "Exige contraste iodado"
    ],
    "correta": 0,
-   "explicacao": "Tobin 1987.",
+   "explicacao": "O sinal **isolado** é inespecífico. É preciso ver a **direção** da copa em relação ao eixo e uma incidência de **perfil**.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Sinal do chapéu mexicano:",
+   "enunciado": "Dois anéis, um dentro do outro, no cólon. Ao virar o paciente, o anel de dentro se afasta do de fora. A lesão é:",
    "opcoes": [
-    "Pólipo pedunculado visto de frente (dois anéis concêntricos)",
-    "Divertículo",
-    "Úlcera benigna",
-    "Linite plástica"
+    "Pólipo com pedículo",
+    "Divertículo invertido",
+    "Lipoma",
+    "Úlcera",
+    "Duas bolhas"
    ],
    "correta": 0,
-   "explicacao": "Cabeça e pedículo.",
+   "explicacao": "**Chapéu mexicano**: o anel externo é a **cabeça**; o interno, o **pedículo** visto de frente. De perfil, vê-se a haste. Pedículo longo reduz risco de invasão profunda.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Enema com duplo contraste (imagem) na síndrome de Peutz-Jeghers. Os pólipos pedunculados caracterizam-se por:",
+   "enunciado": "Observe o enema com pólipos no Peutz-Jeghers. Nessa síndrome, o segmento com mais pólipos costuma ser:",
    "opcoes": [
-    "Pedículo que liga a cabeça à parede e mobilidade",
-    "Ângulos obtusos e mucosa lisa",
-    "Nicho central",
-    "Estenose anular"
+    "Jejuno",
+    "Reto",
+    "Esôfago",
+    "Ceco",
+    "Ânus"
    ],
    "correta": 0,
-   "explicacao": "Pedículo.",
+   "explicacao": "São **hamartomas**, mais no **delgado** (jejuno e íleo). O **pedículo** permite mover e puxar a alça: **intussuscepção**. Acompanhar com enterografia. Gene ***STK11***.",
    "ref": "Gore & Levine — Glossário do duplo contraste",
    "img": {
     "src": "img/rx_enema_polipos_flexura.jpg",
@@ -131,123 +141,133 @@
    }
   },
   {
-   "enunciado": "Lesão plana com superfície finamente nodular ('em tapete') no cólon:",
+   "enunciado": "Enema: placa de 4 cm no reto, plana, com bário preso em fendas finas. A paciente tem diarreia com muco e potássio baixo. A lesão é:",
    "opcoes": [
-    "Tumor viloso",
+    "Adenoma viloso",
     "Lipoma",
-    "Divertículo",
-    "Pseudopólipo"
+    "Pólipo juvenil",
+    "Carcinoide",
+    "Endometriose"
    ],
    "correta": 0,
-   "explicacao": "Viloso.",
+   "explicacao": "O bário entra nas **frondes**: aspecto de **tapete** ou renda. **Viloso** grande perde **potássio** e tem alto risco de **câncer**. É mole e muda com a compressão.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Ângulos agudos com a parede:",
+   "enunciado": "Massa no estômago de perfil: ângulos agudos com a parede e superfície irregular. A origem é a:",
    "opcoes": [
-    "Lesão mucosa",
-    "Lesão submucosa",
-    "Lesão extrínseca",
-    "Artefato"
+    "Mucosa",
+    "Submucosa",
+    "Muscular",
+    "Serosa",
+    "Gordura do omento"
    ],
    "correta": 0,
-   "explicacao": "Mucosa.",
+   "explicacao": "**Agudo** e irregular: **mucosa** (pólipo, carcinoma). **Obtuso** ou reto e liso: **submucosa**. Lesão **extrínseca**: ângulo muito aberto, com pregas **esticadas** e centro fora da parede.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Ângulos obtusos e superfície lisa:",
+   "enunciado": "Massa lisa de 3 cm no corpo gástrico, com ângulos obtusos e pregas que passam por cima. Falta só um dado para sugerir GIST:",
    "opcoes": [
-    "Lesão submucosa/intramural",
-    "Lesão mucosa",
-    "Úlcera",
-    "Bolha de gás"
+    "Úlcera central",
+    "Pedículo longo",
+    "Superfície vilosa",
+    "Mudança de lugar",
+    "Halo de Hampton"
    ],
    "correta": 0,
-   "explicacao": "Submucosa.",
+   "explicacao": "Lesão **submucosa** lisa: **GIST** é o mais comum no estômago; **úlcera** em metade dos grandes. **Lipoma** muda de forma. Confirmar com **ecoendoscopia**.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Lesão em alvo ('olho de boi') no trato GI. Causa clássica:",
+   "enunciado": "Várias massas em olho de boi no estômago e delgado. O paciente tirou uma lesão de pele há 4 anos. O diagnóstico é:",
    "opcoes": [
     "Metástase de melanoma",
-    "Pólipo hiperplásico",
-    "Divertículo",
-    "Bolha"
+    "Pólipos hiperplásicos",
+    "Úlceras pépticas",
+    "Divertículos",
+    "Gastrite erosiva"
    ],
    "correta": 0,
-   "explicacao": "Massa submucosa com úlcera central.",
+   "explicacao": "**Alvo**: massa **submucosa** com úlcera central. **Múltiplo**: melanoma, **linfoma**, Kaposi, mama. **Único**: GIST, carcinoide, pâncreas **ectópico** (umbigo).",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Erosão varioliforme:",
+   "enunciado": "Antro: pontos de bário de 2 mm com halo escuro, alinhados sobre as pregas. O paciente usa anti-inflamatório. São:",
    "opcoes": [
-    "Ponto de bário com halo radiotransparente",
-    "Anel duplo",
-    "Estenose",
-    "Linha inominada"
+    "Erosões",
+    "Úlceras malignas",
+    "Divertículos",
+    "Gotas",
+    "Pólipos"
    ],
    "correta": 0,
-   "explicacao": "Erosão.",
+   "explicacao": "**Varioliforme**: ponto no centro e **edema** em volta. Não passa da **muscular da mucosa**. Causas: anti-inflamatório, *H. pylori*, álcool. **Linear** no corpo sugere remédio.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Linha de Hampton:",
+   "enunciado": "Úlcera na pequena curvatura, de perfil. Na boca, uma linha escura de 1 mm cruza o nicho. A linha é:",
    "opcoes": [
-    "Faixa radiotransparente fina na boca de uma úlcera benigna",
-    "Sinal de malignidade",
-    "Linha normal do cólon",
-    "Prega antral"
+    "Mucosa sobre a borda",
+    "Tumor",
+    "Gás dentro da parede",
+    "Coágulo",
+    "Cápsula"
    ],
    "correta": 0,
-   "explicacao": "Hampton.",
+   "explicacao": "**Hampton**: mucosa **não** destruída pendendo sobre a úlcera: **benigna**. Colar mais largo é **edema**. O nicho benigno **passa** do contorno. Mesmo assim, biópsia e controle de cura.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Sinal de Carman (menisco):",
+   "enunciado": "Compressão do antro: úlcera em meia-lua, com a parte convexa para a parede e massa em volta. O nicho não passa do contorno. É:",
    "opcoes": [
     "Úlcera maligna",
     "Úlcera benigna",
     "Divertículo",
-    "Pólipo"
+    "Erosão",
+    "Cascata"
    ],
    "correta": 0,
-   "explicacao": "Carman.",
+   "explicacao": "**Carman**: úlcera em **massa** que cavalga a curvatura. **Kirklin**: a borda clara em volta. Benigna: nicho para **fora**, redondo, linha de **Hampton**.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Pregas que convergem lisas e finas até a borda de uma úlcera sugerem:",
+   "enunciado": "Pregas chegam lisas até a borda da úlcera gástrica. Após 8 semanas de remédio, há só um ponto com pregas. Isso representa:",
    "opcoes": [
-    "Benignidade",
-    "Malignidade",
-    "Linfoma",
-    "Linite"
+    "Cicatriz",
+    "Câncer",
+    "Recidiva",
+    "Divertículo",
+    "Varizes"
    ],
    "correta": 0,
-   "explicacao": "Benigna.",
+   "explicacao": "Pregas **lisas** e finas até a borda: **benigna**. Cicatriz pode ter **depressão** e retração. Se a área cicatrizada é **irregular**, biópsia: câncer precoce também pode cicatrizar.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Pregas em clava, fundidas ou amputadas:",
+   "enunciado": "Úlcera gástrica com pregas que param longe da borda, grossas na ponta, algumas unidas. O passo seguinte é:",
    "opcoes": [
-    "Malignidade",
-    "Benignidade",
-    "Normal",
-    "Artefato"
+    "Endoscopia com biópsia",
+    "Controle em 1 ano",
+    "Só antiácido",
+    "Nova seriografia",
+    "Antibiótico e alta"
    ],
    "correta": 0,
-   "explicacao": "Maligna.",
+   "explicacao": "**Clava**, **fusão** e amputação indicam infiltração **tumoral**. Outros sinais: nodularidade, massa, úlcera **excêntrica**. O exame **radiológico** benigno também pede confirmação.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Seriografia em decúbito ventral (imagem): carcinoma Borrmann 3 na parede anterior. Nessa posição, a parede anterior é:",
+   "enunciado": "Observe a seriografia de bruços com câncer Borrmann 3. O tipo 3 difere do 2 porque a borda:",
    "opcoes": [
-    "Pendente",
-    "Não pendente",
-    "Sempre invisível",
-    "Revestida só por gás"
+    "Infiltra a parede vizinha",
+    "É bem definida",
+    "É plana",
+    "Não existe úlcera",
+    "Tem pedículo"
    ],
    "correta": 0,
-   "explicacao": "Decúbito ventral.",
+   "explicacao": "**Borrmann**: **1** polipoide; **2** úlcera com borda **elevada** e nítida; **3** úlcera **infiltrante**; **4** difuso (linite). Tipos 3 e 4 têm pior prognóstico.",
    "ref": "Gore & Levine — Glossário do duplo contraste",
    "img": {
     "src": "img/abd_gastrico_borrmann3.jpg",
@@ -258,15 +278,16 @@
    }
   },
   {
-   "enunciado": "Seriografia em decúbito dorsal (imagem): carcinoma Borrmann 2. Achados de úlcera maligna incluem:",
+   "enunciado": "Observe a seriografia do câncer Borrmann 2. Diferente do câncer precoce, a lesão avançada passa da:",
    "opcoes": [
-    "Úlcera dentro de massa com bordas elevadas",
-    "Projeção além do contorno com pregas lisas",
-    "Halo de edema puntiforme",
-    "Anel duplo móvel"
+    "Submucosa",
+    "Mucosa",
+    "Serosa em toda a volta",
+    "Lâmina própria",
+    "Camada de áreas gástricas"
    ],
    "correta": 0,
-   "explicacao": "Maligna.",
+   "explicacao": "**Precoce**: até a **submucosa** (T1), com ou sem linfonodo. **Avançado**: **muscular própria** ou além; usa-se **Borrmann**. No precoce, a classificação de **Paris**.",
    "ref": "Gore & Levine — Glossário do duplo contraste",
    "img": {
     "src": "img/abd_gastrico_borrmann2.jpg",
@@ -277,51 +298,55 @@
    }
   },
   {
-   "enunciado": "Úlceras aftoides:",
+   "enunciado": "Trânsito de jovem com diarreia: pontos de bário com halo no íleo final, em mucosa normal entre eles. Esses pontos ficam sobre:",
    "opcoes": [
-    "Crohn inicial",
-    "Retocolite avançada",
-    "Câncer",
-    "Divertículo"
+    "Folículos linfoides",
+    "Pólipos",
+    "Glândulas de Brunner",
+    "Vasos",
+    "Criptas de Lieberkühn"
    ],
    "correta": 0,
-   "explicacao": "Aftoides.",
+   "explicacao": "**Aftas** são a lesão **inicial** do **Crohn**, sobre tecido **linfoide**. Também em *Yersinia*, CMV, Behçet, anti-inflamatório. Depois surgem úlceras **lineares**.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Área gástrica:",
+   "enunciado": "Antro com desenho em rede de 2 a 3 mm bem marcado, uniforme. O laudo deve dizer:",
    "opcoes": [
-    "Rede poligonal de 2 a 3 mm",
-    "Linhas transversais do cólon",
-    "Úlcera",
-    "Estenose"
-   ],
-   "correta": 0,
-   "explicacao": "Área gástrica.",
-   "ref": "Gore & Levine — Glossário do duplo contraste"
-  },
-  {
-   "enunciado": "Linhas inominadas do cólon:",
-   "opcoes": [
-    "Achado normal",
+    "Áreas gástricas normais",
+    "Linfoma",
+    "Pólipos",
     "Úlceras",
-    "Colite",
-    "Pólipos"
+    "Metaplasia certa"
    ],
    "correta": 0,
-   "explicacao": "Normais.",
+   "explicacao": "As **áreas gástricas** aparecem no bom duplo contraste. **> 4 a 5 mm** ou irregulares: gastrite por ***H. pylori***. **Confluentes** e desiguais: linfoma **MALT**.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Esofagograma (imagem): pregas transversais finas e transitórias. Esse achado é o:",
+   "enunciado": "Enema: linhas finas paralelas, que cruzam o cólon, em paciente sem sintomas. Se o exame for repetido, essas linhas:",
    "opcoes": [
-    "Esôfago felino, associado a refluxo",
-    "Esôfago em saca-rolhas",
-    "Anel de Schatzki",
-    "Varizes"
+    "Podem não aparecer",
+    "Viram úlceras",
+    "Viram pólipos",
+    "Crescem",
+    "Sangram"
    ],
    "correta": 0,
-   "explicacao": "Felino.",
+   "explicacao": "As **inominadas** são sulcos **normais**. De perfil, imitam úlceras minúsculas. **Colite**: mucosa **granular**, sem haustrações, fixa. Dependem da **técnica**.",
+   "ref": "Gore & Levine — Glossário do duplo contraste"
+  },
+  {
+   "enunciado": "Observe o esofagograma com pregas transversais finas. Elas vêm da contração de:",
+   "opcoes": [
+    "Muscular da mucosa",
+    "Muscular própria",
+    "Diafragma",
+    "Cricofaríngeo",
+    "Músculo estriado"
+   ],
+   "correta": 0,
+   "explicacao": "O esôfago **felino** é passageiro e acompanha **refluxo**. Anéis **fixos**: **eosinofílica**. **Terciárias**: maiores, da camada **circular**. **Pregas** em escada: cicatriz.",
    "ref": "Gore & Levine — Glossário do duplo contraste",
    "img": {
     "src": "img/rx_esofago_felino.jpg",
@@ -332,39 +357,42 @@
    }
   },
   {
-   "enunciado": "Pedras de calçamento:",
+   "enunciado": "Íleo com úlceras longas no eixo da alça e outras cruzadas, com blocos de mucosa entre elas. A mucosa dos blocos está:",
    "opcoes": [
-    "Úlceras cruzadas com ilhas de mucosa (Crohn)",
-    "Pólipos adenomatosos",
-    "Divertículos",
-    "Linhas inominadas"
+    "Inchada, mas poupada",
+    "Destruída em toda a área",
+    "Com tumor",
+    "Com gordura",
+    "Atrófica"
    ],
    "correta": 0,
-   "explicacao": "Crohn.",
+   "explicacao": "**Pedra de calçamento** no **Crohn**: úlceras **longitudinais** e transversais. **Pseudopólipos** são ilhas parecidas na retocolite grave. **Pólipos** verdadeiros não têm úlceras em volta.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Nodularidade gástrica confluente com H. pylori (Yoo 1998) pode ser:",
+   "enunciado": "Gastrite por H. pylori com nódulos de tamanho desigual que se juntam. O gastro quer só tratar a bactéria. O radiologista deve sugerir:",
    "opcoes": [
-    "Linfoma MALT de baixo grau; biópsia necessária",
-    "Sempre gastrite simples",
-    "Pólipos de glândulas fúndicas",
-    "Artefato"
+    "Biópsia para linfoma MALT",
+    "TC em 1 ano",
+    "Nada mais",
+    "Gastrectomia",
+    "Radioterapia do estômago"
    ],
    "correta": 0,
-   "explicacao": "Yoo 1998.",
+   "explicacao": "Nódulos **confluentes** podem ser **MALT** (Yoo, 1998). Inicial: **erradicar** a bactéria cura a maioria. **t(11;18)** prevê falha. Sem nódulos, a rede aumentada é gastrite.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Enema com duplo contraste (imagem): carcinoma retossigmoide. Estenose anular curta com ombros:",
+   "enunciado": "Observe o enema com lesão anular curta. Em relação à estenose por diverticulite, o câncer costuma ter:",
    "opcoes": [
-    "Maçã mordida",
-    "Cordão",
-    "Bico de pássaro",
-    "Chapéu mexicano"
+    "Ombros abruptos",
+    "Mais de 10 cm",
+    "Mucosa preservada",
+    "Pontas afiladas",
+    "Divertículos na área"
    ],
    "correta": 0,
-   "explicacao": "Maçã mordida.",
+   "explicacao": "**Maçã mordida**: curta, **ombros**, mucosa **destruída**. **Diverticulite**: longa, **afilada**, mucosa **preservada**. Mesmo com aspecto benigno, colonoscopia. Buscar **outro** tumor (5%).",
    "ref": "Gore & Levine — Glossário do duplo contraste",
    "img": {
     "src": "img/abd_ccr_enema.jpg",
@@ -375,99 +403,107 @@
    }
   },
   {
-   "enunciado": "Lesão em sela:",
+   "enunciado": "Enema: placa que toma metade da volta do sigmoide, com aspecto de sela. Sem tratamento, ela tende a:",
    "opcoes": [
-    "Carcinoma semianular",
-    "Pólipo pedunculado",
-    "Divertículo",
-    "Úlcera aftoide"
+    "Fechar a volta",
+    "Regredir",
+    "Virar divertículo",
+    "Soltar-se",
+    "Virar lipoma"
    ],
    "correta": 0,
-   "explicacao": "Sela.",
+   "explicacao": "A **sela** é carcinoma **semianular**, etapa anterior ao **anular**. Cresce pelos **linfáticos** em volta. De perfil: dois contornos. A **TC** estadia.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Linite plástica:",
+   "enunciado": "Estômago pequeno e rígido que não distende com gás. A endoscopia não viu tumor. A biópsia deve ser:",
    "opcoes": [
-    "Estômago rígido e estreitado por carcinoma difuso",
-    "Úlcera benigna",
-    "Pólipo",
-    "Hérnia"
+    "Profunda ou por ecoendoscopia",
+    "Só da mucosa, em 2 pontos",
+    "Dispensada",
+    "Do fígado",
+    "Do duodeno"
    ],
    "correta": 0,
-   "explicacao": "Linite.",
+   "explicacao": "**Linite**: **anel de sinete** com fibrose na **submucosa**; biópsia comum pode falhar. **Mama** (lobular) também causa. Parede grossa com realce na **TC**.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Prega antropilórica hipertrofiada (Arora 1999):",
+   "enunciado": "Homem com dispepsia: massa lisa lobulada de 2 cm no lado da pequena curvatura do piloro, que entra no bulbo. A forma muda. Trata-se de:",
    "opcoes": [
-    "Simula massa submucosa e acompanha gastrite antral",
-    "É sempre neoplasia",
-    "Fica no fundo",
-    "Exige cirurgia"
+    "Prega antropilórica grande",
+    "GIST",
+    "Pólipo adenomatoso",
+    "Úlcera",
+    "Linfoma"
    ],
    "correta": 0,
-   "explicacao": "Arora 1999.",
+   "explicacao": "**Arora** (1999): a prega **hipertrofiada** acompanha **gastrite** antral. Contínua com as pregas do antro e **muda** de forma. Se rígida ou com úlcera: endoscopia.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Bolhas de gás no duplo contraste:",
+   "enunciado": "Vários anéis perfeitos de 3 mm no cólon. No filme seguinte, estão em outro local, juntos no ponto mais alto. São:",
    "opcoes": [
-    "Anéis perfeitos de paredes finas que mudam de lugar",
-    "Fixos na parede",
-    "Têm pedículo",
-    "Formam nicho"
-   ],
-   "correta": 0,
-   "explicacao": "Artefato.",
-   "ref": "Gore & Levine — Glossário do duplo contraste"
-  },
-  {
-   "enunciado": "Resíduo fecal × pólipo:",
-   "opcoes": [
-    "O resíduo se move com a posição; o pólipo fica fixo",
-    "Ambos fixos",
-    "Ambos móveis",
-    "O pólipo sempre some"
-   ],
-   "correta": 0,
-   "explicacao": "Mobilidade.",
-   "ref": "Gore & Levine — Glossário do duplo contraste"
-  },
-  {
-   "enunciado": "Gotas pendentes (estalactites):",
-   "opcoes": [
-    "Gotas de bário na parede não pendente, transitórias",
+    "Bolhas de gás",
     "Pólipos",
+    "Divertículos",
+    "Aftas",
+    "Linfoma"
+   ],
+   "correta": 0,
+   "explicacao": "**Bolhas** sobem, juntam-se e **mudam**. **Pólipo** é fixo. **Óleo** de rícino ou antiespuma ausente aumentam. Lipoma muda de **forma**, não de lugar.",
+   "ref": "Gore & Levine — Glossário do duplo contraste"
+  },
+  {
+   "enunciado": "Falha de 9 mm no cólon na TC com tagging: densa por dentro, com ar, e muda de lugar ao virar de bruços. A conduta é:",
+   "opcoes": [
+    "Laudar resíduo",
+    "Colonoscopia",
+    "Biópsia",
+    "Repetir em 1 mês",
+    "Cirurgia"
+   ],
+   "correta": 0,
+   "explicacao": "**Resíduo**: **move-se**, tem **ar** e marca com contraste. **Pólipo**: partes moles, **fixo**. Cuidado: pólipo **pediculado** e cólon móvel mudam um pouco.",
+   "ref": "Gore & Levine — Glossário do duplo contraste"
+  },
+  {
+   "enunciado": "Pontos densos com contorno borrado na parede de cima do estômago, que somem na imagem seguinte. O nome é:",
+   "opcoes": [
+    "Gotas pendentes",
+    "Erosões",
     "Úlceras",
-    "Divertículos"
+    "Áreas gástricas",
+    "Cálculos"
    ],
    "correta": 0,
-   "explicacao": "Artefato.",
+   "explicacao": "**Estalactites**: gotas de bário na parede **não pendente**, como gota de teto. Imitam **erosão**, mas são **passageiras** e sem halo de edema.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Artefato de 'beijo':",
+   "enunciado": "Imagem oval nítida no antro mal distendido. Com mais gás, ela some. O que a causou?",
    "opcoes": [
-    "Paredes opostas encostadas simulando lesão",
-    "Bolha",
-    "Precipitação",
-    "Fezes"
+    "Contato entre as paredes",
+    "Pólipo que regrediu",
+    "Úlcera que fechou",
+    "Alimento",
+    "Coágulo"
    ],
    "correta": 0,
-   "explicacao": "Kissing.",
+   "explicacao": "**Beijo**: paredes **encostadas** deixam uma área sem bário, de borda irregular. Mais **distensão** resolve. Comum em antro, cólon transverso e sobre a **coluna**.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Esofagograma (imagem): pequenas bolsas de bário na parede. Diagnóstico:",
+   "enunciado": "Observe o esofagograma com pequenas bolsas. Elas são ductos dilatados. O achado associado que mais explica a disfagia é:",
    "opcoes": [
-    "Pseudodiverticulose intramural",
-    "Úlceras de herpes",
-    "Candida",
-    "Varizes"
+    "Estenose",
+    "Hérnia grande",
+    "Varizes",
+    "Acalasia",
+    "Tumor em todos"
    ],
    "correta": 0,
-   "explicacao": "Pseudodiverticulose.",
+   "explicacao": "**Pseudodiverticulose**: glândulas da **submucosa** com ductos cheios. **Estenose** em até 90%; **Cândida** em metade. Bolsas parecem **flutuar** fora da luz. Dilatar.",
    "ref": "Gore & Levine — Glossário do duplo contraste",
    "img": {
     "src": "img/rx_pseudodiverticulose_esofago.jpg",
@@ -478,51 +514,55 @@
    }
   },
   {
-   "enunciado": "Classificação de Paris: lesão 0-IIc é:",
+   "enunciado": "Lesão gástrica precoce 2 mm abaixo da mucosa vizinha, sem úlcera funda. Na classificação de Paris, é:",
    "opcoes": [
-    "Superficial deprimida",
-    "Protrusa",
-    "Escavada",
-    "Levemente elevada"
+    "0-IIc",
+    "0-Ip",
+    "0-IIa",
+    "0-IIb",
+    "0-III"
    ],
    "correta": 0,
-   "explicacao": "Paris 2005.",
+   "explicacao": "**0-I**: polipoide (Ip, Is). **IIa**: pouco elevada. **IIb**: plana. **IIc**: **deprimida**. **III**: escavada. No estômago, IIc é a forma precoce mais comum.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "Na classificação de Paris, maior risco de invasão da submucosa:",
+   "enunciado": "Quatro lesões de 12 mm no cólon. Qual tem maior risco de já invadir a submucosa?",
    "opcoes": [
-    "Lesões deprimidas",
-    "Lesões levemente elevadas",
-    "Pólipos pedunculados",
-    "Todas iguais"
+    "Deprimida (0-IIc)",
+    "Pediculada (0-Ip)",
+    "Pouco elevada (0-IIa)",
+    "Séssil lisa (0-Is)",
+    "Plana (0-IIb)"
    ],
    "correta": 0,
-   "explicacao": "Paris 2005.",
+   "explicacao": "Lesões **deprimidas** invadem mesmo **pequenas**. O **tamanho** pesa nas elevadas. O padrão das **criptas** e vasos guia: ressecção endoscópica ou cirurgia.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "MAPS III (2025) sobre imagem antes de ressecção endoscópica de lesão gástrica precoce:",
+   "enunciado": "Câncer gástrico de 1,5 cm, bem diferenciado, sem úlcera nem sinal de invasão. Segundo o MAPS III (2025), antes da ressecção endoscópica:",
    "opcoes": [
-    "Não recomenda TC/RM/PET/USE de rotina, salvo suspeita de invasão profunda",
-    "Exige TC sempre",
-    "Exige PET sempre",
-    "Exige enema"
+    "Não pedir imagem de rotina",
+    "TC em todos",
+    "PET em todos",
+    "RM em todos",
+    "Ecoendoscopia em todos"
    ],
    "correta": 0,
-   "explicacao": "Dinis-Ribeiro 2025.",
+   "explicacao": "**TC, RM, PET** e ecoendoscopia só se há suspeita de invasão **profunda** ou se a ressecção não é indicada. A **peça** dá o estádio.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   },
   {
-   "enunciado": "MAPS III: descrição recomendada da lesão gástrica precoce inclui:",
+   "enunciado": "Laudo endoscópico de lesão gástrica precoce traz local e tamanho. Pelo MAPS III, para decidir a ressecção ainda faltam:",
    "opcoes": [
-    "Localização, tamanho, classificação de Paris e padrão vascular e mucoso",
-    "Só tamanho",
-    "Só Borrmann",
-    "Só TNM"
+    "Paris e padrão de vasos e mucosa",
+    "Peso e altura",
+    "Dosagem de CEA e CA 19-9",
+    "Tipo sanguíneo",
+    "Volume do estômago"
    ],
    "correta": 0,
-   "explicacao": "MAPS III.",
+   "explicacao": "Descrever **local**, **tamanho**, **Paris** e padrão **vascular e da mucosa** com cromoscopia virtual. Isso estima **grau** e margem. Foto e biópsia dirigida.",
    "ref": "Gore & Levine — Glossário do duplo contraste"
   }
  ],

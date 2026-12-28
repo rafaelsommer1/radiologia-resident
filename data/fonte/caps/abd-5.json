@@ -4,99 +4,107 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — TC com múltiplos detectores do trato GI.\n- Nehra AK, Dane B, Yeh BM, et al. Dual-energy, spectral and photon counting computed tomography for evaluation of the gastrointestinal tract. Radiol Clin North Am. 2023;61(6):1031-1049. doi:10.1016/j.rcl.2023.06.002\n- Yu H, Kirkpatrick IDC. An update on acute mesenteric ischemia. Can Assoc Radiol J. 2023;74(1):160-171. doi:10.1177/08465371221094280\n- Trabzonlu TA, Mozaffary A, Kim D, Yaghmai V. Dual-energy CT evaluation of gastrointestinal bleeding. Abdom Radiol (NY). 2020;45(1):1-14. doi:10.1007/s00261-019-02226-6\n- Bruining DH, Zimmermann EM, Loftus EV, et al. Consensus recommendations for evaluation, interpretation, and utilization of computed tomography and magnetic resonance enterography in patients with small bowel Crohn's disease. Radiology. 2018;286(3):776-799. doi:10.1148/radiol.2018171737\n",
  "questoes": [
   {
-   "enunciado": "Vantagem dos voxels isotrópicos na TCMD:",
+   "enunciado": "TC com cortes de 0,6 mm e voxel isotrópico. O cirurgião pede imagem no plano do apêndice. O isotropismo permite:",
    "opcoes": [
-    "Reconstruções multiplanares sem perda de resolução",
-    "Menor dose sempre",
-    "Dispensa contraste",
-    "Mede ADC"
+    "Refazer em qualquer plano",
+    "Menos radiação",
+    "Menos contraste",
+    "Ver a mucosa",
+    "Dispensar a fase portal"
    ],
    "correta": 0,
-   "explicacao": "Isotropia.",
+   "explicacao": "Voxel com lados **iguais** dá reconstrução **coronal** e oblíqua com a mesma resolução. Cortes finos têm mais **ruído**: ler em 3 a 5 mm e usar o fino para dúvida.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Contraste oral neutro é preferido para:",
+   "enunciado": "Enterografia por TC para Crohn. O paciente tomou 1,5 L de contraste neutro. Se fosse positivo, o que ficaria escondido?",
    "opcoes": [
-    "Avaliar realce mucoso e parietal",
-    "Achar fístula",
-    "Vazamento anastomótico",
-    "Delimitar abscesso"
+    "Realce da mucosa",
+    "Gordura do mesentério",
+    "Fígado",
+    "Osso",
+    "Bexiga"
    ],
    "correta": 0,
-   "explicacao": "Neutro.",
+   "explicacao": "**Neutro** (água, manitol, PEG) distende e deixa a luz **escura**: mostra **realce** e **sangramento**. **Positivo** apaga a mucosa e atrapalha o **3D**.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Contraste oral positivo é útil para:",
+   "enunciado": "Pós-operatório de 6 dias com febre. Há coleção ao lado da anastomose. Que contraste responde se há vazamento?",
    "opcoes": [
-    "Fístulas, abscessos e vazamentos",
-    "Sangramento ativo",
-    "Angio-TC",
-    "Realce mucoso"
+    "Oral ou retal positivo",
+    "Oral neutro",
+    "Nenhum",
+    "Só venoso arterial",
+    "Gadolínio"
    ],
    "correta": 0,
-   "explicacao": "Positivo.",
+   "explicacao": "**Positivo hidrossolúvel** (3%) enche **fístula** e **vazamento** e separa alça de **abscesso**. Bário não, se há risco de perfuração. Fase sem contraste antes evita confundir.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Na suspeita de sangramento GI ativo, o contraste oral:",
+   "enunciado": "Homem com sangue vivo nas fezes, pressão baixa. O técnico oferece contraste oral. O correto é:",
    "opcoes": [
-    "Não deve ser positivo",
-    "Deve ser positivo",
-    "Deve ser bário denso",
-    "É obrigatório"
+    "Não dar",
+    "Dar positivo",
+    "Dar 2 L de água e esperar",
+    "Dar bário",
+    "Dar só por sonda"
    ],
    "correta": 0,
-   "explicacao": "Positivo esconde extravasamento.",
+   "explicacao": "O **positivo** esconde o **extravasamento**. Esperar atrasa. Protocolo: **sem contraste**, **arterial** e **portal**. Detecta a partir de cerca de **0,3 mL/min**.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Fase enteral do contraste IV:",
+   "enunciado": "Enterografia por TC com aquisição aos 45 segundos. Por que não aos 25 ou aos 120?",
    "opcoes": [
-    "~45-50 s, pico de realce da mucosa do delgado",
-    "~25 s arterial precoce",
-    "~3 min",
-    "Sem contraste"
+    "Pico da mucosa do delgado",
+    "Pico da aorta e ramos",
+    "Pico do fígado",
+    "Pico do rim",
+    "Lavagem do tumor"
    ],
    "correta": 0,
-   "explicacao": "Enteral.",
+   "explicacao": "A fase **enteral** (45 a 50 s) mostra melhor a **mucosa** e a inflamação. **25 s**: artérias. **70 s**: fígado; também serve no Crohn. **120 s**: realce já caiu.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Fase padrão da maioria dos exames abdominais:",
+   "enunciado": "Homem com febre e dor à esquerda, suspeita de diverticulite. Que protocolo único de TC resolve quase sempre?",
    "opcoes": [
-    "Portal (~60-70 s)",
-    "Arterial precoce",
-    "Tardia de 10 min",
-    "Sem contraste"
-   ],
-   "correta": 0,
-   "explicacao": "Portal.",
-   "ref": "Gore & Levine — TCMD do trato GI"
-  },
-  {
-   "enunciado": "Fase sem contraste ajuda em:",
-   "opcoes": [
-    "Hemorragia intramural (parede hiperdensa)",
-    "Realce mucoso",
-    "Angio-TC",
-    "Metástase hipervascular"
-   ],
-   "correta": 0,
-   "explicacao": "Sem contraste.",
-   "ref": "Gore & Levine — TCMD do trato GI"
-  },
-  {
-   "enunciado": "TC (imagem): GIST do jejuno fortemente vascularizado. Fase que melhor mostra tumores hipervasculares:",
-   "opcoes": [
-    "Arterial",
-    "Tardia",
-    "Sem contraste",
+    "Portal, 70 segundos",
+    "Três fases",
+    "Só arterial",
+    "Sem contraste e tardia",
     "Excretora"
    ],
    "correta": 0,
-   "explicacao": "Arterial.",
+   "explicacao": "A **portal** mostra parede, gordura, abscesso e **fígado**. Mais fases somam **radiação** sem ganho. Reservar arterial para **sangramento**, isquemia e tumor vascular.",
+   "ref": "Gore & Levine — TCMD do trato GI"
+  },
+  {
+   "enunciado": "Anticoagulado com dor abdominal. A parede do jejuno mede 12 mm. Que fase mostra que é hematoma?",
+   "opcoes": [
+    "Sem contraste",
+    "Arterial",
+    "Portal",
+    "Tardia de 10 min",
+    "Excretora"
+   ],
+   "correta": 0,
+   "explicacao": "Parede **densa** (50 a 80 UH) **antes** do contraste é **sangue**. Após contraste, confunde-se com realce. Hematoma: segmento **longo**, simétrico, melhora ao reverter o INR.",
+   "ref": "Gore & Levine — TCMD do trato GI"
+  },
+  {
+   "enunciado": "Observe a TC do GIST muito vascular. Anemia sem causa em endoscopias. Por que incluir fase arterial na enterografia?",
+   "opcoes": [
+    "Tumor vascular pode sumir na portal",
+    "O fígado realça mais",
+    "A mucosa não realça na portal",
+    "O gás na parede aparece melhor",
+    "Reduz a dose"
+   ],
+   "correta": 0,
+   "explicacao": "**GIST**, **neuroendócrino** e angiodisplasia realçam **cedo**. Protocolo de sangramento **oculto**: 2 a 3 fases. **Cápsula** é complementar, se não há estenose.",
    "ref": "Gore & Levine — TCMD do trato GI",
    "img": {
     "src": "img/abd_gist_jejuno.jpg",
@@ -107,51 +115,55 @@
    }
   },
   {
-   "enunciado": "Protocolo recomendado na suspeita de isquemia mesentérica aguda:",
+   "enunciado": "Homem com fibrilação atrial e dor súbita forte. A creatinina está em 1,9. O exame correto é:",
    "opcoes": [
-    "Bifásico: arterial + portal",
-    "Monofásico tardio",
-    "Só sem contraste",
-    "Só com contraste oral positivo"
+    "TC arterial e portal já",
+    "US primeiro",
+    "TC sem contraste",
+    "RM em 24 h",
+    "Esperar a creatinina"
    ],
    "correta": 0,
-   "explicacao": "Yu 2023.",
+   "explicacao": "Na **isquemia aguda**, o risco de atrasar supera o do contraste. **Arterial**: êmbolo; **portal**: veias e parede. **Contraste oral** é desnecessário e atrasa.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Sinal precoce e específico de isquemia intestinal:",
+   "enunciado": "Obstrução do delgado: um grupo de alças realça menos que as vizinhas na fase portal. Segundo Yu (2023), esse sinal é:",
    "opcoes": [
-    "Hipoperfusão da parede",
-    "Espessamento parietal",
-    "Ascite",
-    "Densificação mesentérica"
+    "Precoce e específico",
+    "Tardio e vago",
+    "Normal na obstrução",
+    "Artefato",
+    "De edema simples"
    ],
    "correta": 0,
-   "explicacao": "Yu 2023.",
+   "explicacao": "A **hipoperfusão** da parede indica **isquemia** já no início. Comparar alças de calibre igual. **Dupla energia** com mapa de iodo aumenta a detecção.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Achados comuns mas inespecíficos de isquemia:",
+   "enunciado": "TC: parede do íleo de 6 mm, mesentério borrado e pouco líquido. Por que não basta para laudar isquemia?",
    "opcoes": [
-    "Espessamento parietal, densificação mesentérica e ascite",
-    "Pneumatose",
-    "Gás portal",
-    "Infartos de órgãos sólidos"
+    "Inflamação faz o mesmo",
+    "São sinais normais",
+    "São só da isquemia crônica",
+    "São artefatos",
+    "São de tumor"
    ],
    "correta": 0,
-   "explicacao": "Yu 2023.",
+   "explicacao": "São **comuns** na isquemia, mas **inespecíficos**. Pesam: falta de **realce**, **pneumatose**, oclusão de vaso. Infarto **arterial** pode ter parede **fina**.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "TC (imagem, janela de pulmão): isquemia com pneumatose e gás portal. Esses sinais com suspeita clínica alta são:",
+   "enunciado": "Observe a TC com pneumatose e gás na porta em paciente com lactato de 8. Em outro, sem dor e em uso de corticoide, a pneumatose isolada sugere:",
    "opcoes": [
-    "Muito específicos",
-    "Sem valor",
-    "Sempre benignos",
-    "Patognomônicos de Crohn"
+    "Causa benigna",
+    "Necrose igual",
+    "Perfuração certa",
+    "Volvo",
+    "Trombose da porta"
    ],
    "correta": 0,
-   "explicacao": "Yu 2023.",
+   "explicacao": "Com **clínica** grave, o par é muito **específico** de infarto. Sem dor: **corticoide**, DPOC, quimioterapia, pós-endoscopia. O **lactato** e o realce da parede decidem.",
    "ref": "Gore & Levine — TCMD do trato GI",
    "img": {
     "src": "img/abd_isquemia_pneumatose_gas_portal.jpg",
@@ -162,39 +174,42 @@
    }
   },
   {
-   "enunciado": "Gás portal × aerobilia:",
+   "enunciado": "TC de emergência: gás em ramos finos até 1 cm da cápsula do fígado. Na borda do hilo não há gás. O vaso é:",
    "opcoes": [
-    "Gás portal periférico; aerobilia central",
-    "Ambos centrais",
-    "Ambos periféricos",
-    "Gás portal central"
+    "Veia porta",
+    "Ducto biliar",
+    "Veia hepática",
+    "Artéria hepática",
+    "Linfático"
    ],
    "correta": 0,
-   "explicacao": "Distribuição.",
+   "explicacao": "O fluxo **portal** leva gás à **periferia**. A **bile** corre para o **hilo**: aerobilia é **central**. Gás portal: buscar **pneumatose** e isquemia; aerobilia: cirurgia ou fístula.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Isquemia complica aproximadamente que fração das obstruções do delgado?",
+   "enunciado": "Em 200 obstruções do delgado, quantas devem ter isquemia, segundo Yu (2023)?",
    "opcoes": [
-    "~10%",
-    "~50%",
-    "~1%",
-    "~90%"
+    "20",
+    "2",
+    "80",
+    "120",
+    "180"
    ],
    "correta": 0,
-   "explicacao": "Yu 2023.",
+   "explicacao": "Cerca de **10%** complicam. **Alça fechada** é o maior risco. A TC deve responder: há obstrução, onde, **por quê**, há **isquemia**? Isso define cirurgia.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "TC (imagem): obstrução do delgado por bridas. Principal tarefa da TC além de confirmar:",
+   "enunciado": "Observe a TC da obstrução por aderência. Se houver dois pontos de transição próximos e alças em C, o diagnóstico muda para:",
    "opcoes": [
-    "Achar o ponto de transição e sinais de estrangulamento",
-    "Medir ADC",
-    "Medir gordura",
-    "Avaliar peristalse"
+    "Alça fechada",
+    "Íleo",
+    "Crohn",
+    "Tumor do cólon",
+    "Gastroenterite"
    ],
    "correta": 0,
-   "explicacao": "Obstrução.",
+   "explicacao": "Dois pontos **juntos**, alças em **C** ou **U**, vasos que convergem e **redemoinho**: **alça fechada**, com alto risco de isquemia: operar. Aderência simples: tentar clínico.",
    "ref": "Gore & Levine — TCMD do trato GI",
    "img": {
     "src": "img/abd_obstrucao_bridas.jpg",
@@ -205,15 +220,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): volvo do sigmoide. O sinal que mostra a torção do mesentério:",
+   "enunciado": "Observe a TC do volvo do sigmoide com vasos torcidos. Sem peritonite nem isquemia, o tratamento inicial é:",
    "opcoes": [
-    "Redemoinho (whirl)",
-    "Sinal do pente",
-    "Sinal do alvo",
-    "Halo de gordura"
+    "Destorcer por endoscopia",
+    "Colectomia já",
+    "Enema com bário diluído",
+    "Antibiótico",
+    "Ileostomia"
    ],
    "correta": 0,
-   "explicacao": "Volvo.",
+   "explicacao": "O **redemoinho** é mesentério e vasos em **espiral**. **Sigmoidoscopia** resolve em 60 a 90%, mas **recidiva**: cirurgia programada. **Ceco**: cirurgia direta.",
    "ref": "Gore & Levine — TCMD do trato GI",
    "img": {
     "src": "img/tc_volvo_sigmoide_redemoinho.jpg",
@@ -224,15 +240,16 @@
    }
   },
   {
-   "enunciado": "TC/RM (imagem): ileíte terminal na doença de Crohn. Sinal mesentérico do Crohn ativo:",
+   "enunciado": "Observe a ileíte. Vasos retos largos, lado a lado, na borda do mesentério traduzem:",
    "opcoes": [
-    "Sinal do pente (vasa recta ingurgitados)",
-    "Redemoinho",
-    "Gás portal",
-    "Omento em bolo"
+    "Mais fluxo por atividade",
+    "Trombose da veia",
+    "Fibrose antiga",
+    "Linfoma",
+    "Aneurismas"
    ],
    "correta": 0,
-   "explicacao": "Crohn.",
+   "explicacao": "**Sinal do pente**: vasos retos **ingurgitados**. Com realce em camadas e **edema**, indica atividade. **Gordura** que envolve a alça é sinal **crônico**. Não é exclusivo.",
    "ref": "Gore & Levine — TCMD do trato GI",
    "img": {
     "src": "img/abd_crohn_ileite.jpg",
@@ -243,99 +260,107 @@
    }
   },
   {
-   "enunciado": "Halo de gordura na submucosa sugere:",
+   "enunciado": "TC de homem obeso sem sintomas: camada de gordura na parede do cólon esquerdo, luz normal. O laudo adequado é:",
    "opcoes": [
-    "Doença inflamatória crônica",
-    "Isquemia aguda",
-    "Tumor",
-    "Hematoma"
+    "Pode ser variante",
+    "Crohn ativo",
+    "Isquemia",
+    "Câncer",
+    "Retocolite ativa"
    ],
    "correta": 0,
-   "explicacao": "Fat halo.",
+   "explicacao": "O **halo de gordura** sugere inflamação **antiga**, mas aparece em **obesos** e alça vazia. Fina e sem outros sinais: variante. Medir: **< -10 UH**.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Padrão em alvo (submucosa hipodensa) indica:",
+   "enunciado": "TC: parede do delgado em três camadas, a do meio com 15 UH, em mulher que usa enalapril. A causa provável é:",
    "opcoes": [
-    "Edema submucoso (inflamação, isquemia, angioedema)",
-    "Tumor sólido",
-    "Gordura",
-    "Calcificação"
+    "Angioedema",
+    "Linfoma",
+    "Crohn",
+    "Lipomatose",
+    "Fibrose"
    ],
    "correta": 0,
-   "explicacao": "Alvo.",
+   "explicacao": "**Alvo de água**: **edema** da submucosa, quase sempre **benigno**. **Inibidor da ECA** dá angioedema do **jejuno** com ascite, que some em dias. Vasculite e isquemia também.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Padrão cinza de realce parietal sugere:",
+   "enunciado": "TC: segmento do cólon com parede de 20 mm, realce fraco e igual em toda a espessura. O padrão cinza pede:",
    "opcoes": [
-    "Tumor, fibrose ou isquemia crônica",
-    "Inflamação aguda",
-    "Choque",
-    "Pneumatose"
+    "Biópsia",
+    "Só antibiótico",
+    "Nada",
+    "Anticoagular",
+    "TC em 1 ano"
    ],
    "correta": 0,
-   "explicacao": "Cinza.",
+   "explicacao": "Perda de camadas com realce **fraco**: **tumor**, fibrose, isquemia. **Curto** e assimétrico: câncer. O padrão **branco** é inflamação ou choque; **alvo** é benigno.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Espessamento segmentar curto (< 5 cm) favorece:",
+   "enunciado": "Dois espessamentos do cólon: A com 4 cm e 25 mm, de um lado só; B com 30 cm e 8 mm, em toda a volta. Qual sugere câncer?",
    "opcoes": [
-    "Tumor",
-    "Isquemia difusa",
-    "Hipoproteinemia",
-    "Causa sistêmica"
+    "A",
+    "B",
+    "Os dois",
+    "Nenhum",
+    "Depende da idade só"
    ],
    "correta": 0,
-   "explicacao": "Extensão.",
+   "explicacao": "**< 5 cm**, **> 2 cm** de espessura, **assimétrico**: tumor. **Longo** e simétrico: inflamação, infecção, isquemia. **Linfoma** é longo e muito grosso.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Espessura parietal normal do delgado distendido:",
+   "enunciado": "Delgado distendido com parede de 2 mm. Outra alça, vazia, tem 5 mm. O laudo deve considerar:",
    "opcoes": [
-    "Até cerca de 3 mm",
-    "Até 10 mm",
-    "Até 15 mm",
-    "Até 1 cm"
+    "As duas normais",
+    "A vazia doente",
+    "A distendida doente",
+    "As duas doentes",
+    "Isquemia da distendida"
    ],
    "correta": 0,
-   "explicacao": "Normal.",
+   "explicacao": "Limite de **3 mm** com alça **distendida**; vazia, pode ir a 5 ou mais. Comparar com **vizinhas** e outras fases. Realce, gordura e linfonodos ajudam.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Armadilha do espessamento parietal:",
+   "enunciado": "Espessamento do antro na TC de rotina, sem outros achados, com estômago vazio. O melhor modo de resolver sem endoscopia é:",
    "opcoes": [
-    "Alça colabada simula espessamento",
-    "Gordura simula espessamento",
-    "Contraste simula",
-    "Ar simula"
+    "Água e novas imagens",
+    "Fase tardia de 1 hora",
+    "PET",
+    "TC sem contraste",
+    "Radiografia"
    ],
    "correta": 0,
-   "explicacao": "Distensão.",
+   "explicacao": "**Colapso** imita doença. O **antro** é mais grosso por músculo. Água e **decúbito** abrem. Se persiste, assimétrico ou > 10 a 12 mm: **endoscopia**.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Janela ideal para pneumoperitônio pequeno:",
+   "enunciado": "TC de úlcera perfurada: na janela de partes moles não se vê gás. A troca de janela mostra três bolhas no hilo hepático. A janela é:",
    "opcoes": [
-    "Janela de pulmão",
-    "Janela óssea",
-    "Janela de partes moles",
-    "Janela cerebral"
+    "Pulmão",
+    "Osso",
+    "Fígado estreita",
+    "Cérebro",
+    "Mediastino"
    ],
    "correta": 0,
-   "explicacao": "Pulmão.",
+   "explicacao": "A janela **larga** separa **ar** de **gordura**. Bolhas junto ao **duodeno** e porta indicam a origem. Fazer sempre em dor aguda, com atenção ao **ligamento falciforme**.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "TC (imagem): divertículo gástrico com contraste oral. Localização típica do divertículo gástrico:",
+   "enunciado": "Observe a TC do divertículo no fundo do estômago. Sem contraste oral, ele pode ser confundido com:",
    "opcoes": [
-    "Fundo, parede posterior",
-    "Antro anterior",
-    "Piloro",
-    "Curvatura maior distal"
+    "Tumor da adrenal esquerda",
+    "Cisto do baço",
+    "Nódulo do pâncreas direito",
+    "Aneurisma da renal",
+    "Linfonodo inguinal"
    ],
    "correta": 0,
-   "explicacao": "Divertículo gástrico.",
+   "explicacao": "Fica no **fundo**, atrás, perto da cárdia: imita **adrenal**. **Ar** ou contraste dentro resolve; TC de **bruços** ajuda. Congênito, sem tratamento se não há sintoma.",
    "ref": "Gore & Levine — TCMD do trato GI",
    "img": {
     "src": "img/tc_diverticulo_gastrico.jpg",
@@ -346,183 +371,198 @@
    }
   },
   {
-   "enunciado": "kV baixo (80-100) na TC:",
+   "enunciado": "TC em paciente magro com função renal baixa. O serviço usa 80 kV. O benefício é:",
    "opcoes": [
-    "Aumenta o realce do iodo, com mais ruído",
-    "Diminui o realce",
-    "Elimina ruído",
-    "Não muda nada"
+    "Mais realce com menos iodo",
+    "Menos ruído",
+    "Menos artefato de metal",
+    "Mais penetração em obeso",
+    "Imagem mais rápida"
    ],
    "correta": 0,
-   "explicacao": "kV baixo.",
+   "explicacao": "Perto do pico **K** do iodo (33 keV), o realce **sobe**. O **ruído** também: usar em **magros** e com reconstrução iterativa. Boa para **vasos** e tumor vascular.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "TC de dupla energia: imagem monoenergética de baixa energia serve para:",
+   "enunciado": "Dupla energia na suspeita de isquemia do delgado. Que reconstrução deixa mais clara a alça sem realce?",
    "opcoes": [
-    "Aumentar a conspicuidade do iodo",
-    "Reduzir realce",
-    "Medir gordura",
-    "Substituir contraste oral"
+    "Monoenergética de 50 keV",
+    "Monoenergética de 140 keV",
+    "Sem contraste virtual",
+    "Osso",
+    "Ácido úrico"
    ],
    "correta": 0,
-   "explicacao": "Nehra 2023.",
+   "explicacao": "**Baixa** energia (40 a 60 keV) e **mapa de iodo** aumentam o contraste entre alças (Nehra, 2023). **Alta** (> 100) reduz artefato de **metal**.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "TC de dupla energia: imagem sem contraste virtual permite:",
+   "enunciado": "Dupla energia na fase portal: material denso na luz do cólon. Como saber se é sangue ou comprimido sem nova aquisição?",
    "opcoes": [
-    "Dispensar a fase sem contraste em alguns protocolos",
-    "Ver mucosa sem iodo",
-    "Medir ADC",
-    "Medir perfusão"
+    "Imagem sem iodo virtual",
+    "Aumentar o keV",
+    "Janela de pulmão",
+    "Reconstrução coronal",
+    "Mais ruído"
    ],
    "correta": 0,
-   "explicacao": "VNC.",
+   "explicacao": "A **sem contraste virtual** tira o **iodo**: se some, é **extravasamento**; se fica, é **denso** próprio. Reduz dose. Cálcio pequeno pode ser subestimado.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Sangramento ativo na TC multifásica:",
+   "enunciado": "TC de sangramento: foco denso de 8 mm no ceco na arterial. Na portal, tem 25 mm e outra forma. O laudo é:",
    "opcoes": [
-    "Extravasamento que muda de forma e aumenta entre as fases",
-    "Hiperdensidade fixa",
-    "Gás",
-    "Calcificação"
+    "Sangramento ativo",
+    "Divertículo com bário",
+    "Angiodisplasia sem sangrar",
+    "Pólipo",
+    "Clipe"
    ],
    "correta": 0,
-   "explicacao": "Sangramento.",
+   "explicacao": "**Extravasamento** **cresce** e muda. **Clipe** e bário já estão na fase **sem** contraste. **Angiodisplasia**: tufo e **veia** precoce, sem crescer. Chamar a **intervenção**.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "TC com contagem de fótons:",
+   "enunciado": "TC com contagem de fótons em exame do abdome. Diferente do detector comum, ela:",
    "opcoes": [
-    "Mede a energia de cada fóton; mais resolução e menos ruído",
-    "Usa radiofármaco",
-    "Não usa raios X",
-    "Só para tórax"
+    "Converte o raio X direto em sinal",
+    "Usa cristal que emite luz",
+    "Não usa radiação",
+    "Só faz cérebro",
+    "Precisa de duas fontes de raio X"
    ],
    "correta": 0,
-   "explicacao": "PCCT.",
+   "explicacao": "O semicondutor mede **cada fóton** e sua **energia**: menos **ruído**, mais resolução e dados **espectrais** em todo exame. Permite reduzir **dose** e iodo.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Consenso SAR/AGA 2018 sobre enterografia:",
+   "enunciado": "Jovem com Crohn recém-diagnosticado por colonoscopia, íleo normal até onde se viu. Pelo consenso SAR/AGA de 2018, a enterografia:",
    "opcoes": [
-    "Deve ser feita no diagnóstico do Crohn e considerada no seguimento",
-    "Só em complicações",
-    "Substitui colonoscopia",
-    "Não recomendada"
+    "Deve ser feita",
+    "É dispensável",
+    "Só se há fístula",
+    "Só após 5 anos",
+    "Só se for operar"
    ],
    "correta": 0,
-   "explicacao": "Bruining 2018.",
+   "explicacao": "Mostra delgado **proximal** e complicações que a **colonoscopia** não vê. Usar também para mudar o tratamento. **RM** preferida em jovens; TC se urgência.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Em jovens com Crohn, para reduzir radiação prefere-se:",
+   "enunciado": "Homem de 19 anos com Crohn estável, quinto controle por imagem. A melhor escolha é:",
    "opcoes": [
-    "Enterografia por RM ou US",
-    "TC multifásica repetida",
-    "Radiografias seriadas",
-    "PET-CT"
+    "RM ou US",
+    "TC de duas fases",
+    "Trânsito de rotina",
+    "PET-CT",
+    "TC sem contraste"
    ],
    "correta": 0,
-   "explicacao": "Dose.",
+   "explicacao": "A soma de **radiação** pesa em quem fará exames a vida toda. **US** e **RM** têm acurácia parecida à TC. **TC** de baixa dose para **abscesso** ou obstrução aguda.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Gás retal ou CO₂ distende o cólon em:",
+   "enunciado": "Colonografia por TC: o sigmoide segue vazio de costas. O que fazer?",
    "opcoes": [
-    "Colonografia por TC",
-    "Enterografia",
-    "Angio-TC",
-    "Urografia"
+    "Virar e insuflar mais CO₂",
+    "Dar contraste venoso",
+    "Encerrar",
+    "Dar bário",
+    "Refazer em 1 ano"
    ],
    "correta": 0,
-   "explicacao": "Colonografia.",
+   "explicacao": "Duas posições (**costas** e **bruços** ou lado) e **CO₂** com pressão controlada, que é absorvido rápido. Segmento fechado nas duas: **colonoscopia** curta.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Distensão gástrica com água ou efervescente melhora:",
+   "enunciado": "Câncer gástrico já provado. A TC foi feita com estômago vazio e parede \"grossa\". Para estadiar T com confiança, repetir com:",
    "opcoes": [
-    "Estadiamento do câncer gástrico",
-    "Avaliação do baço",
-    "Avaliação renal",
-    "Angio-TC"
+    "Água ou gás e fase portal",
+    "Bário",
+    "Sem contraste",
+    "Só fase arterial precoce",
+    "Dose baixa"
    ],
    "correta": 0,
-   "explicacao": "Estômago.",
+   "explicacao": "Estômago **distendido** separa parede e tumor e mostra a **serosa**. **T4a**: borda externa irregular. **Ecoendoscopia** para precoce. **Laparoscopia** para peritônio.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Hiper-realce parietal (padrão branco) difuso no paciente hipotenso:",
+   "enunciado": "Trauma com pressão de 70 mmHg: mucosa do delgado muito clara e difusa, cava achatada, adrenais intensas. O intestino:",
    "opcoes": [
-    "Intestino de choque",
-    "Tumor",
-    "Fibrose",
-    "Gordura"
+    "Costuma se recuperar",
+    "Está necrosado",
+    "Tem tumor",
+    "Tem Crohn",
+    "Precisa ser retirado"
    ],
    "correta": 0,
-   "explicacao": "Choque.",
+   "explicacao": "**Intestino de choque**: realce **difuso** da mucosa, líquido na luz. **Reverte** com volume. Lesão **real** é focal, com gás ou hematoma no mesentério.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Melhor leitura no trato GI na TCMD:",
+   "enunciado": "Dor à direita, apêndice não achado nos cortes axiais. O melhor passo antes de laudar \"não visto\" é:",
    "opcoes": [
-    "Axial com coronal e sagital",
-    "Só axial grosso",
-    "Só topograma",
-    "Só volume rendering"
+    "Ver coronal e sagital",
+    "Nova TC",
+    "US em 1 semana",
+    "Janela de osso",
+    "PET"
    ],
    "correta": 0,
-   "explicacao": "MPR.",
+   "explicacao": "A alça **sobe** e **desce**: o plano **coronal** mostra ceco, íleo e base do apêndice. Seguir a partir da **válvula**. Aumenta certeza sem nova **dose**.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Redução de dose na TCMD:",
+   "enunciado": "Dose de TC do abdome caiu 40% com o mesmo ruído. O físico instalou:",
    "opcoes": [
-    "Reconstrução iterativa e modulação automática de corrente",
-    "Aumentar fases",
-    "Aumentar kV sempre",
-    "Cortes de 10 mm"
+    "Reconstrução iterativa",
+    "Filtro mais fino",
+    "Mais fases",
+    "Colimação larga",
+    "Tubo mais pesado"
    ],
    "correta": 0,
-   "explicacao": "Dose.",
+   "explicacao": "A **iterativa** (e a por aprendizado **profundo**) reduz ruído e permite baixar o **mAs**. **Modulação** de corrente ajusta ao corpo. A maior economia é **menos fases**.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Omento em 'bolo' e nódulos peritoneais indicam:",
+   "enunciado": "TC: omento com placa de 2 cm e nódulos no peritônio, em homem de 60 anos. A TC não acha o primário. O próximo passo de maior rendimento é:",
    "opcoes": [
-    "Carcinomatose",
-    "Apendicite",
-    "Volvo",
-    "Obstrução simples"
+    "Biópsia do omento",
+    "Repetir a TC",
+    "Colonoscopia isolada",
+    "Marcador só",
+    "Observar"
    ],
    "correta": 0,
-   "explicacao": "Carcinomatose.",
+   "explicacao": "**Carcinomatose**: biópsia guiada dá o tipo e a origem provável por **imuno-histoquímica**. Rever **estômago**, apêndice, pâncreas e cólon na TC. Tuberculose imita.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Exame monofásico portal resolve:",
+   "enunciado": "Médico pede \"TC trifásica\" para dor abdominal inespecífica em mulher de 30 anos. A sugestão é:",
    "opcoes": [
-    "A maioria das indicações",
-    "Nenhuma indicação",
-    "Só isquemia",
-    "Só sangramento"
+    "Só fase portal",
+    "Manter três fases",
+    "Só arterial",
+    "PET-CT",
+    "Sem contraste e excretora"
    ],
    "correta": 0,
-   "explicacao": "Justificativa.",
+   "explicacao": "Uma fase **portal** resolve a maioria. Cada fase **soma** dose. Três fases têm indicação: **CHC**, sangramento, tumor renal e pancreático. Justificar é do **radiologista**.",
    "ref": "Gore & Levine — TCMD do trato GI"
   },
   {
-   "enunciado": "Bypass gástrico: complicação que a TC busca com o sinal do redemoinho:",
+   "enunciado": "Mulher com bypass gástrico há 3 anos, dor que vai e volta. TC: vasos do mesentério em espiral, linfonodos cheios. A TC de alças é quase normal. A conduta é:",
    "opcoes": [
-    "Hérnia interna",
-    "Apendicite",
-    "Diverticulite",
-    "Colite"
+    "Laparoscopia",
+    "Alta",
+    "Endoscopia",
+    "TC em 6 meses",
+    "Colonoscopia"
    ],
    "correta": 0,
-   "explicacao": "Hérnia interna.",
+   "explicacao": "**Hérnia interna** (Petersen ou mesentério). O **redemoinho** é o melhor sinal, e pode faltar dilatação. Alto risco de **isquemia**. TC normal não exclui.",
    "ref": "Gore & Levine — TCMD do trato GI"
   }
  ],
