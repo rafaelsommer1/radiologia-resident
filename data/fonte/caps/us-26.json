@@ -16,51 +16,55 @@
  ],
  "questoes": [
   {
-   "enunciado": "Pelo consenso SRU (2003), ACI com placa, VPS de 180 cm/s, VDF de 60 cm/s e razão ACI/ACC de 3,0 corresponde a estenose de:",
+   "enunciado": "Artéria carótida interna com placa: pico de 180 cm/s, diástole de 60 cm/s e razão de 3,0. Qual a faixa de estenose pelo consenso SRU?",
    "opcoes": [
-    "50-69%",
-    "< 50%",
-    "≥ 70%",
-    "Suboclusão"
-   ],
-   "correta": 0,
-   "explicacao": "VPS **125-230**, razão **2-4** e VDF **40-100**: faixa de **50-69%**.",
-   "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
-  },
-  {
-   "enunciado": "Pelo consenso SRU, qual conjunto indica estenose ≥ 70% (sem suboclusão)?",
-   "opcoes": [
-    "VPS > 230 cm/s, razão > 4, VDF > 100 cm/s",
-    "VPS > 125 cm/s, razão > 2",
-    "VPS < 125 cm/s com placa",
-    "Ausência de fluxo"
-   ],
-   "correta": 0,
-   "explicacao": "≥ 70%: **VPS > 230**, razão **> 4**, VDF **> 100 cm/s**.",
-   "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
-  },
-  {
-   "enunciado": "O parâmetro principal para graduar a estenose da ACI no consenso SRU é:",
-   "opcoes": [
-    "A velocidade de pico sistólico da ACI",
-    "A espessura médio-intimal",
-    "O índice de resistividade da ACC",
-    "A medida da área residual em escala de cinza"
-   ],
-   "correta": 0,
-   "explicacao": "A **VPS da ACI** (com placa visível) é o parâmetro primário; razão e VDF são complementares.",
-   "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
-  },
-  {
-   "enunciado": "A imagem mostra o Doppler espectral da ACI proximal direita com aliasing. Pelos valores (VPS cerca de 146 cm/s, VDF cerca de 37 cm/s), a estenose estimada é:",
-   "opcoes": [
-    "50-69%",
-    "Normal",
-    "≥ 70%",
+    "50 a 69%",
+    "Menos de 50%",
+    "70% ou mais",
+    "Suboclusão",
     "Oclusão"
    ],
    "correta": 0,
-   "explicacao": "VPS entre **125 e 230 cm/s**: **50-69%** pelo consenso SRU (a VDF < 40 fica no limite, e a VPS é o parâmetro principal).",
+   "explicacao": "A faixa **50 a 69%** tem pico de **125 a 230**, razão de **2 a 4** e diástole de **40 a 100**. Todos concordam. Usa-se o **pico** com a **placa** visível.",
+   "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
+  },
+  {
+   "enunciado": "Pico de 210 cm/s na carótida interna e de 45 cm/s na comum, em paciente com insuficiência cardíaca. O que faz pensar em estenose de 70% ou mais?",
+   "opcoes": [
+    "Razão de 4,7",
+    "Pico acima de 125",
+    "Pico abaixo de 230",
+    "Comum abaixo de 50",
+    "Placa calcificada"
+   ],
+   "correta": 0,
+   "explicacao": "210 ÷ 45 = **4,7**, acima de **4**. O **pico** de 210 daria 50 a 69%, mas o **baixo débito** reduz velocidades. A **razão** corrige.",
+   "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
+  },
+  {
+   "enunciado": "Pico de 140 cm/s na carótida interna sem nenhuma placa, em jovem ansioso. Por que não laudar estenose de 50%?",
+   "opcoes": [
+    "Falta placa ou estreitamento visível",
+    "Falta medir a artéria vertebral",
+    "O pico deveria ser maior que 300",
+    "O pico não é usado na carótida interna",
+    "O jovem não faz estenose"
+   ],
+   "correta": 0,
+   "explicacao": "O critério do SRU usa **pico e placa** juntos. **Fluxo alto** (jovem, anemia, hipertireoidismo, **oclusão oposta**) eleva o pico sem estenose. A **razão** fica normal.",
+   "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
+  },
+  {
+   "enunciado": "Observe o Doppler da carótida interna com pico de 146 cm/s e diástole de 37 cm/s, na presença de placa. A razão com a comum é 2,3. Qual a estenose estimada?",
+   "opcoes": [
+    "50 a 69%",
+    "Menos de 50%",
+    "70% ou mais",
+    "Suboclusão",
+    "Sem estenose"
+   ],
+   "correta": 0,
+   "explicacao": "**Pico (125 a 230)** e **razão (2 a 4)** indicam **50 a 69%**. A **diástole** está pouco abaixo de 40, mas é critério **secundário**. O **aliasing** localiza onde colocar a amostra.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003",
    "img": {
     "src": "img/us_aci_estenose.jpg",
@@ -71,51 +75,55 @@
    }
   },
   {
-   "enunciado": "Qual característica distingue a ACE da ACI ao US?",
+   "enunciado": "Na bifurcação, um vaso é anterior, tem ramo e diástole baixa; outro é posterior, sem ramos e com diástole alta. Se o primeiro tiver estenose grave, qual a repercussão cerebral usual?",
    "opcoes": [
-    "A ACE tem ramos no pescoço e alta resistência",
-    "A ACE tem fluxo diastólico alto",
-    "A ACE é sempre posterolateral",
-    "A ACE é maior que a ACI"
+    "Pequena; irriga a face",
+    "Grande; irriga a retina",
+    "Grande; irriga o tronco cerebral",
+    "Grande; irriga o lobo frontal",
+    "Pequena; irriga o cerebelo"
    ],
    "correta": 0,
-   "explicacao": "A **ACE** tem **ramos** cervicais e padrão de **alta resistência**; a ACI não tem ramos no pescoço e tem **baixa resistência**.",
+   "explicacao": "O primeiro é a **carótida externa**: **ramos, alta resistência, anterior e medial**. A **interna** é **posterolateral**, de **baixa resistência**. A externa vira **colateral** se a interna oclui.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "A manobra de percussão da artéria temporal superficial (temporal tap) serve para:",
+   "enunciado": "Dois vasos parecidos na bifurcação. Ao bater de leve à frente da orelha, o traçado de um deles oscila. Qual é?",
    "opcoes": [
-    "Identificar a ACE pelas oscilações no traçado",
-    "Medir a pressão na ACI",
-    "Provocar o roubo da subclávia",
-    "Avaliar a vertebral"
+    "Carótida externa",
+    "Carótida interna",
+    "Vertebral",
+    "Tireóidea inferior",
+    "Jugular interna"
    ],
    "correta": 0,
-   "explicacao": "A percussão gera **oscilações no traçado da ACE**, confirmando sua identidade.",
+   "explicacao": "A batida na **temporal superficial** transmite ondas à **externa**. Em oclusão da interna, a externa pode ficar com **baixa resistência** (internalização), e o teste ajuda. Pode falhar.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "A zona de fluxo reverso junto à parede posterolateral do bulbo carotídeo normal corresponde a:",
+   "enunciado": "No bulbo sem placa, há pequena área azul junto à parede oposta ao divisor, em plena sístole. Quando a ausência dela pode ser sinal de doença?",
    "opcoes": [
-    "Separação de fluxo fisiológica",
-    "Placa ulcerada",
-    "Dissecção",
-    "Estenose crítica"
+    "Quando placa preenche o bulbo",
+    "Quando o paciente é jovem",
+    "Quando a pressão é normal",
+    "Quando há dois ramos da externa",
+    "Quando a interna é retilínea"
    ],
    "correta": 0,
-   "explicacao": "No bulbo, a **separação de fluxo** gera reversão transitória junto à parede: achado **normal**.",
+   "explicacao": "A **separação de fluxo** é **fisiológica** no bulbo. **Placa inicial** nessa parede apaga a reversão. Não deve ser confundida com **turbulência** pós-estenose.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Pelo método NASCET, o grau de estenose é calculado em relação ao diâmetro:",
+   "enunciado": "Observe o esquema da bifurcação com medidas. Luz residual de 2 mm, carótida interna distal de 5 mm e bulbo original de 8 mm. Qual a estenose pelo NASCET?",
    "opcoes": [
-    "Da ACI distal normal",
-    "Do bulbo estimado",
-    "Da ACC",
-    "Da ACE"
+    "60%",
+    "75%",
+    "40%",
+    "25%",
+    "50%"
    ],
    "correta": 0,
-   "explicacao": "**NASCET**: diâmetro residual comparado com a **ACI distal normal**. ECST usa o diâmetro estimado do bulbo.",
+   "explicacao": "**NASCET**: (5 − 2) ÷ 5 = **60%**. **ECST**: (8 − 2) ÷ 8 = **75%**. O laudo deve dizer o **método**, pois a decisão cirúrgica se baseia no NASCET.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003",
    "img": {
     "src": "img/us_nascet_ecst.jpg",
@@ -126,267 +134,289 @@
    }
   },
   {
-   "enunciado": "Para a mesma lesão, o método ECST, comparado ao NASCET, fornece:",
+   "enunciado": "Laudo externo cita estenose de 70% pelo ECST. A quanto isso equivale, de modo aproximado, pelo NASCET?",
    "opcoes": [
-    "Valores maiores de estenose",
-    "Valores menores",
-    "Valores idênticos",
-    "Valores apenas para a ACE"
+    "50%",
+    "70%",
+    "85%",
+    "30%",
+    "95%"
    ],
    "correta": 0,
-   "explicacao": "O bulbo é mais largo que a ACI distal: o **ECST superestima** em relação ao NASCET (50% NASCET ≈ 70% ECST).",
+   "explicacao": "O **ECST** usa o diâmetro do **bulbo**, maior: dá valores **maiores**. **70% ECST** é cerca de **50% NASCET**. Comparar métodos diferentes simula progressão.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Paciente com oclusão da ACI esquerda e estenose da ACI direita. As velocidades na ACI direita tendem a:",
+   "enunciado": "Carótida interna esquerda ocluída; à direita, pico de 190 cm/s, razão de 2,1 e placa que reduz pouco a luz. Qual o risco de erro?",
    "opcoes": [
-    "Superestimar a estenose, por fluxo compensatório",
-    "Subestimar a estenose",
-    "Não se alterar",
-    "Ficar invertidas"
+    "Superestimar a estenose direita",
+    "Subestimar a estenose direita",
+    "Não ver a oclusão esquerda",
+    "Confundir com dissecção",
+    "Inverter os lados no laudo"
    ],
    "correta": 0,
-   "explicacao": "Oclusão **contralateral** aumenta o fluxo compensatório e **eleva as velocidades**: usar a razão e a morfologia.",
+   "explicacao": "A **oclusão contralateral** traz **fluxo compensatório** e **eleva** o pico. Valorizam-se a **razão**, a **imagem** da placa e **angio-TC** na dúvida.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Em paciente com baixa fração de ejeção, as velocidades carotídeas tendem a:",
+   "enunciado": "Homem com fração de ejeção de 15% e placa grossa na carótida interna, com pico de 110 cm/s. Que conduta evita subestimar?",
    "opcoes": [
-    "Subestimar a estenose",
-    "Superestimar a estenose",
-    "Ficar inalteradas",
-    "Mostrar reversão holodiastólica"
+    "Usar a razão e a redução da luz",
+    "Usar só o pico de 110",
+    "Repetir com ângulo de 80°",
+    "Medir a carótida externa",
+    "Somar os picos dos dois lados"
    ],
    "correta": 0,
-   "explicacao": "**Baixo débito** reduz as velocidades e pode **subestimar** a estenose.",
+   "explicacao": "O **baixo débito** reduz todos os picos. A **razão interna/comum** e a **redução da luz** em modo B e cor ficam mais confiáveis. **Angio-TC** resolve.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Padrão de alta resistência na ACC, com fluxo diastólico ausente, e ACE com fluxo diastólico aumentado sugerem:",
+   "enunciado": "A carótida comum direita não tem diástole; a externa tem diástole alta. Não há cor na interna. Que erro é preciso excluir antes de laudar oclusão?",
    "opcoes": [
-    "Oclusão da ACI ipsilateral",
-    "Estenose da subclávia",
-    "Insuficiência aórtica",
-    "Displasia fibromuscular"
+    "Suboclusão com fluxo muito lento",
+    "Estenose de 50% do bulbo",
+    "Variação do ângulo da comum",
+    "Duplicação da carótida externa",
+    "Hipertensão intracraniana leve"
    ],
    "correta": 0,
-   "explicacao": "Na **oclusão da ACI**, a ACC fica de **alta resistência** e a ACE pode **internalizar** (diástole maior, colateral via oftálmica).",
+   "explicacao": "O padrão indica **oclusão da interna**. A **suboclusão** pode parecer igual e ainda ter **tratamento**: baixar **PRF e filtro**, usar Doppler de amplitude ou microbolhas, e **angio-TC**.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Reversão holodiastólica do fluxo (bidirecional) em ambas as carótidas comuns sugere:",
+   "enunciado": "Nas duas carótidas comuns, o fluxo volta durante toda a diástole. Em qual órgão está a doença?",
    "opcoes": [
-    "Insuficiência aórtica grave",
-    "Estenose aórtica",
-    "Oclusão da ACI",
-    "Roubo da subclávia"
+    "Valva aórtica",
+    "Valva mitral",
+    "Tireoide",
+    "Cérebro",
+    "Fígado"
    ],
    "correta": 0,
-   "explicacao": "Fluxo **bidirecional com reversão holodiastólica** nas carótidas é típico de **insuficiência aórtica** importante.",
+   "explicacao": "A **insuficiência aórtica grave** faz o sangue **voltar** ao ventrículo: **reversão holodiastólica** bilateral. **Balão intra-aórtico** e dissecção também alteram o traçado, com padrão próprio.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Padrão tardus-parvus bilateral nas carótidas sugere:",
+   "enunciado": "Traçado de subida lenta e pico baixo só na carótida comum esquerda, com a direita normal. Onde está a lesão?",
    "opcoes": [
-    "Estenose aórtica (ou lesão proximal grave)",
-    "Insuficiência aórtica",
-    "Hipertireoidismo",
-    "Fístula arteriovenosa"
+    "Origem da carótida comum esquerda",
+    "Valva aórtica",
+    "Carótida interna esquerda",
+    "Sifão carotídeo esquerdo",
+    "Tronco braquiocefálico"
    ],
    "correta": 0,
-   "explicacao": "**Tardus-parvus** indica obstrução **a montante**: estenose aórtica (bilateral) ou lesão do tronco/ACC proximal (unilateral).",
+   "explicacao": "**Tardus parvus** indica obstrução **antes** do ponto. **Unilateral à esquerda**: **origem da comum**. À **direita**: tronco braquiocefálico. **Bilateral**: **estenose aórtica**.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Suboclusão (near occlusion) da ACI pode se apresentar com:",
+   "enunciado": "Placa quase fecha a carótida interna, mas o pico é de 60 cm/s. Que imagem em cor explica o valor baixo?",
    "opcoes": [
-    "Velocidades baixas e luz filiforme (sinal do barbante)",
-    "Sempre VPS > 400 cm/s",
-    "Ausência total de fluxo",
-    "Fluxo invertido na ACI"
+    "Fio de fluxo na luz residual",
+    "Mosaico em todo o bulbo",
+    "Fluxo invertido na vertebral",
+    "Halo escuro na parede",
+    "Vaso duplicado"
    ],
    "correta": 0,
-   "explicacao": "Na **suboclusão** as velocidades são **variáveis**, podendo ser **baixas**; demonstrar o fio de fluxo evita confundir com oclusão.",
+   "explicacao": "Na **suboclusão**, a resistência é tão grande que a velocidade **cai**. O **sinal do barbante** mostra a luz. Só olhar o **pico** levaria a laudar menos de 50%.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Após stent carotídeo, os limiares de velocidade para reestenose:",
+   "enunciado": "Seis meses após stent na carótida, sem estreitamento em modo B, o pico é de 170 cm/s. Qual a interpretação?",
    "opcoes": [
-    "São mais altos que os da artéria nativa",
-    "São iguais aos da artéria nativa",
-    "São menores",
-    "Não se aplicam, pois não se faz US"
+    "Pode ser normal para stent",
+    "Reestenose de 50 a 69%",
+    "Reestenose de 70% ou mais",
+    "Oclusão do stent",
+    "Fratura do stent"
    ],
    "correta": 0,
-   "explicacao": "O stent **reduz a complacência** e eleva as velocidades: usar **critérios específicos, mais altos**.",
+   "explicacao": "O **stent** deixa a parede **rígida** e eleva o pico. Os limiares são **mais altos** que na artéria nativa. O **exame de base** após o implante serve de comparação.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Placa carotídea com maior risco de instabilidade ao US é:",
+   "enunciado": "Duas placas com 45% de estenose: A, clara, uniforme e lisa; B, escura, heterogênea, com cratera. Pelo Plaque-RADS (2024), qual o conceito aplicado?",
    "opcoes": [
-    "Hipoecoica, heterogênea e com superfície ulcerada",
-    "Calcificada e homogênea",
-    "Hiperecoica e lisa",
-    "Fibrosa com sombra acústica"
+    "B tem maior risco, apesar do mesmo grau",
+    "A tem maior risco, por ser clara",
+    "As duas têm o mesmo risco pelo grau",
+    "Nenhuma tem risco abaixo de 50%",
+    "A cratera indica cicatrização"
    ],
    "correta": 0,
-   "explicacao": "Placas **hipoecoicas** (lipídios, hemorragia), heterogêneas e **ulceradas** são mais instáveis.",
+   "explicacao": "**Lipídio, hemorragia, ulceração e trombo** definem a **placa vulnerável**. O **Plaque-RADS** vai de **1 a 4**, sem depender do grau (Saba, 2024). Explica AVC com estenose menor que 50%.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Vertebral esquerda com fluxo completamente invertido e diferença de pressão entre os braços. Trata-se de:",
+   "enunciado": "Vertebral esquerda com fluxo para cima na diástole e para baixo na sístole. Qual o estágio do roubo da subclávia?",
    "opcoes": [
-    "Roubo da subclávia esquerda, estágio III",
-    "Hipoplasia da vertebral",
-    "Dissecção da vertebral",
-    "Estágio I de roubo"
+    "Intermediário (II)",
+    "Inicial (I)",
+    "Completo (III)",
+    "Ausente",
+    "Oclusão da vertebral"
    ],
    "correta": 0,
-   "explicacao": "Fluxo **totalmente invertido** = roubo **estágio III**; estágio I é o entalhe mesossistólico; II, fluxo alternante.",
+   "explicacao": "**I**: entalhe sistólico; **II**: fluxo **alternado**; **III**: **totalmente invertido**. A **pressão menor** no braço esquerdo apoia. A manobra do **manguito** pode levar de II a III.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "No roubo da subclávia, a lesão causal está localizada:",
+   "enunciado": "Paciente com tontura ao lavar janelas tem vertebral esquerda invertida. Onde está a obstrução?",
    "opcoes": [
-    "Na subclávia, proximal à origem da vertebral",
-    "Na vertebral distal",
-    "Na basilar",
-    "Na ACI"
+    "Subclávia, antes da vertebral",
+    "Subclávia, depois da vertebral",
+    "Origem da vertebral",
+    "Artéria axilar",
+    "Artéria basilar"
    ],
    "correta": 0,
-   "explicacao": "A estenose/oclusão **proximal à origem da vertebral** faz a vertebral suprir o braço (fluxo invertido).",
+   "explicacao": "A estenose **antes** da origem da **vertebral** faz o sangue descer por ela até o **braço**. Lesão **depois** causaria só isquemia do braço. A **esquerda** é mais afetada.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "O teste de hiperemia reativa com manguito no braço é útil para:",
+   "enunciado": "Vertebral com pequeno entalhe no meio da sístole. Como transformar a dúvida em diagnóstico no mesmo exame?",
    "opcoes": [
-    "Acentuar o roubo da subclávia em estágios iniciais",
-    "Medir a EMI",
-    "Graduar estenose da ACI",
-    "Detectar dissecção"
+    "Insuflar e soltar manguito no braço",
+    "Prender a respiração por 30 s",
+    "Comprimir a carótida oposta",
+    "Virar a cabeça para trás",
+    "Elevar as pernas"
    ],
    "correta": 0,
-   "explicacao": "A **hiperemia reativa** aumenta a demanda do braço e **acentua o roubo** incipiente.",
+   "explicacao": "A **hiperemia reativa** aumenta a demanda do **braço**: o entalhe aprofunda ou o fluxo **inverte**. Confirma **roubo** incipiente por estenose da **subclávia**.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Jovem com cefaleia, síndrome de Horner e AVC. O US mostra afilamento progressivo da ACI acima do bulbo e padrão de alta resistência. A hipótese é:",
+   "enunciado": "Homem de 38 anos com dor no pescoço, pálpebra caída e pupila pequena após esforço. O bulbo é normal; a carótida interna afila acima dele. Que exame confirma?",
    "opcoes": [
-    "Dissecção da ACI",
-    "Aterosclerose",
-    "Tumor do corpo carotídeo",
-    "Arterite de Takayasu"
+    "RM com T1 e supressão de gordura",
+    "Radiografia da coluna",
+    "Cintilografia cerebral",
+    "US das temporais",
+    "TC de crânio sem contraste"
    ],
    "correta": 0,
-   "explicacao": "**Dissecção**: jovens, Horner, afilamento em **ponta de chama**, alta resistência proximal; começa 2-3 cm acima da bifurcação.",
+   "explicacao": "A **dissecção** poupa o **bulbo** e **afila em chama**. O **hematoma mural** em **crescente** brilha em **T1 com supressão de gordura**. Trata-se com **antitrombótico**.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Mulher de 45 anos com ACI média e distal em \"colar de contas\", fluxo turbulento e sem placa. O diagnóstico é:",
+   "enunciado": "Mulher de 45 anos com carótida interna distal em colar de contas. Que outros vasos devem ser examinados?",
    "opcoes": [
-    "Displasia fibromuscular",
-    "Dissecção",
-    "Aterosclerose",
-    "Arterite de células gigantes"
+    "Renais e intracranianos",
+    "Poplíteos e tibiais",
+    "Porta e esplênica",
+    "Pulmonares e brônquicos",
+    "Mamários e axilares"
    ],
    "correta": 0,
-   "explicacao": "**Displasia fibromuscular**: porção média/distal da ACI, **colar de contas**, sem placa; associa-se a doença renovascular.",
+   "explicacao": "A **displasia fibromuscular** afeta **renais** (hipertensão) e **carótidas**, com risco de **aneurisma cerebral** e **dissecção**. O segmento **médio e distal** a diferencia da **aterosclerose**, que é do bulbo.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Mulher jovem com espessamento parietal concêntrico, difuso e homogêneo da ACC (\"sinal do macarrão\"). A hipótese é:",
+   "enunciado": "Mulher de 26 anos, sem pulso no braço esquerdo, com parede da carótida comum toda espessa e lisa. Que exame avalia toda a doença?",
    "opcoes": [
-    "Arterite de Takayasu",
-    "Aterosclerose",
-    "Dissecção",
-    "Displasia fibromuscular"
+    "Angio-RM da aorta e ramos",
+    "US da tireoide",
+    "Cintilografia óssea",
+    "Radiografia do tórax",
+    "Ecocardiograma isolado"
    ],
    "correta": 0,
-   "explicacao": "**Takayasu**: espessamento **concêntrico homogêneo** da parede (macaroni sign) em mulher jovem.",
+   "explicacao": "O espessamento **concêntrico, longo e uniforme** (macarrão) é de **Takayasu**, que atinge **aorta e ramos** em mulheres jovens. A bifurcação costuma ser **poupada**, ao contrário da aterosclerose.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Na suspeita de arterite de células gigantes, o achado ao US das temporais é:",
+   "enunciado": "Homem de 74 anos com cefaleia e dor ao mastigar. A US das temporais mostra parede escura que não some ao comprimir. O corticoide deve esperar a biópsia?",
    "opcoes": [
-    "Sinal do halo hipoecoico e compressão positiva",
-    "Fluxo invertido",
-    "Colar de contas",
-    "Calcificação com sombra"
+    "Não; há risco de cegueira",
+    "Sim; o corticoide invalida a biópsia",
+    "Sim; a US não tem valor",
+    "Não; a US exclui a doença",
+    "Sim; por duas semanas"
    ],
    "correta": 0,
-   "explicacao": "O **halo** (edema parietal) e o **sinal da compressão** são os achados; a EULAR indica o US como primeiro exame.",
+   "explicacao": "O **halo não compressível** é típico da **arterite de células gigantes**. O **corticoide** começa **logo**. A US deve ser feita **cedo**, pois o halo some em dias a semanas. Ver também **axilares**.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Massa hipervascular na bifurcação carotídea, afastando a ACI da ACE. O diagnóstico e o cuidado são:",
+   "enunciado": "Massa muito vascular abre o ângulo entre as carótidas interna e externa. Que teste genético é indicado?",
    "opcoes": [
-    "Paraganglioma do corpo carotídeo; não puncionar",
-    "Linfonodo metastático; PAAF",
-    "Cisto branquial; drenar",
-    "Aneurisma; trombina"
+    "Genes SDH",
+    "Gene CFTR",
+    "Gene APC",
+    "Genes BRCA",
+    "Gene RB1"
    ],
    "correta": 0,
-   "explicacao": "**Tumor do corpo carotídeo**: hipervascular, **alarga a bifurcação** (sinal da lira); não biopsiar.",
+   "explicacao": "O **paraganglioma do corpo carotídeo** **afasta** as carótidas. Muitos têm mutação **SDH** e tumores **múltiplos**. **Não se punciona** pelo risco de sangramento.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Pela diretriz ESVS 2023, paciente com AIT há 5 dias e estenose da ACI de 75% (NASCET) deve:",
+   "enunciado": "Paciente teve AIT há 5 dias, com estenose de 75% do mesmo lado. O cirurgião quer marcar para daqui a dois meses. O que diz a ESVS (2023)?",
    "opcoes": [
-    "Ser submetido a endarterectomia o mais cedo possível, idealmente em até 14 dias",
-    "Fazer só tratamento clínico",
-    "Repetir o US em 6 meses",
-    "Aguardar 3 meses para operar"
+    "Operar logo, de preferência em até 14 dias",
+    "Esperar oito semanas para reduzir risco",
+    "Tratar só com remédio, pela falta de AVC",
+    "Colocar stent após seis meses",
+    "Operar apenas se houver novo AIT"
    ],
    "correta": 0,
-   "explicacao": "Sintomático com **50-99%** (sobretudo 70-99%): **endarterectomia precoce**, idealmente em até **14 dias**.",
+   "explicacao": "O risco de **AVC** é maior nas **primeiras semanas**. A **endarterectomia** em **50 a 99% sintomática** rende mais em até **14 dias**. O tratamento clínico intenso começa já.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Sobre o rastreamento de estenose carotídea em adultos assintomáticos da população geral, a USPSTF (2021):",
+   "enunciado": "Homem de 60 anos, sem sintomas, pede US das carótidas como check-up. O que a USPSTF (2021) recomenda?",
    "opcoes": [
-    "Recomenda contra o rastreamento",
-    "Recomenda US anual após 50 anos",
-    "Recomenda US para todos os hipertensos",
-    "Recomenda angio-TC após 65 anos"
+    "Não rastrear",
+    "Rastrear uma vez",
+    "Rastrear a cada ano",
+    "Rastrear a partir de 65 anos",
+    "Rastrear só fumantes"
    ],
    "correta": 0,
-   "explicacao": "A USPSTF recomenda **contra** o rastreamento na população geral assintomática (grau D).",
+   "explicacao": "O rastreamento na população **assintomática** tem **pouco benefício** e causa **falsos positivos** e cirurgias com risco. Diferente da **aorta**, com US único em homens fumantes de 65 a 75 anos.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "O ângulo de insonação adequado para medir velocidades no Doppler espectral é:",
+   "enunciado": "Mesma artéria medida com ângulo de 45° dá 100 cm/s. Com ângulo de 75°, o valor sobe. Por que não se deve confiar na segunda medida?",
    "opcoes": [
-    "≤ 60°",
-    "90°",
-    "Entre 70° e 80°",
-    "Qualquer ângulo, se corrigido"
+    "O erro cresce muito acima de 60°",
+    "O erro cresce muito abaixo de 60°",
+    "O Doppler não funciona a 45°",
+    "O ângulo não interfere no valor",
+    "O aparelho mede só até 50°"
    ],
    "correta": 0,
-   "explicacao": "Ângulos **acima de 60°** aumentam muito o erro de velocidade; usar **≤ 60°** com correção paralela ao fluxo.",
+   "explicacao": "A velocidade é dividida pelo **cosseno** do ângulo: perto de **90°**, pequeno erro de ângulo gera **grande erro**. Usa-se **60° ou menos**, com o cursor **paralelo** ao fluxo.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "A espessura médio-intimal da ACC deve ser medida:",
+   "enunciado": "Para comparar a espessura médio-intimal em dois exames, onde medir?",
    "opcoes": [
-    "Na parede distante (posterior) da ACC distal, sem placa",
-    "Na parede proximal do bulbo",
-    "Na ACI distal",
-    "No ponto de maior placa"
+    "Parede posterior da comum distal",
+    "Parede anterior do bulbo",
+    "Parede com placa da interna",
+    "Parede medial da externa",
+    "Qualquer ponto da vertebral"
    ],
    "correta": 0,
-   "explicacao": "Mede-se na **parede distante da ACC distal**, em segmento **livre de placa**.",
+   "explicacao": "A **parede distante** da **carótida comum distal**, **sem placa**, dá interfaces nítidas. A parede próxima sofre **reverberação**. Espessura de **1,5 mm ou mais** ou focal é **placa**.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Corte transversal da carótida com placa reduzindo a luz, como na imagem. O que deve acompanhar essa avaliação para graduar a estenose?",
+   "enunciado": "Observe a US transversal com placa na carótida. Por que a redução de área de 75% não significa estenose de 75% pelo NASCET?",
    "opcoes": [
-    "Doppler espectral com VPS da ACI, razão ACI/ACC e VDF",
-    "Somente a medida da área em escala de cinza",
-    "EMI da ACC",
-    "Índice de pulsatilidade da vertebral"
+    "Área de 75% é diâmetro de 50%",
+    "Área de 75% é diâmetro de 90%",
+    "Área e diâmetro são iguais",
+    "Área só vale para veias",
+    "Área mede apenas o cálcio"
    ],
    "correta": 0,
-   "explicacao": "A graduação se apoia nos **critérios de velocidade**; a escala de cinza confirma a placa e complementa.",
+   "explicacao": "Em luz circular, **metade do diâmetro** é **um quarto da área** (redução de 75%). O laudo usa **diâmetro**. O **Doppler espectral** e a **razão** definem a faixa.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003",
    "img": {
     "src": "img/us_carotida_estenose_transv.jpg",
@@ -397,39 +427,42 @@
    }
   },
   {
-   "enunciado": "Placa com componente móvel (trombo flutuante) na bifurcação deve ser:",
+   "enunciado": "US de rotina mostra material preso por um ponto na bifurcação, que balança a cada batimento. O paciente está bem. O que fazer?",
    "opcoes": [
-    "Comunicada de imediato à equipe assistente",
-    "Descrita apenas no laudo de rotina",
-    "Ignorada se a estenose for < 50%",
-    "Reavaliada em 1 ano"
+    "Avisar logo a equipe",
+    "Laudar e liberar em rotina",
+    "Comprimir para confirmar",
+    "Repetir em três meses",
+    "Pedir ecocardiograma e aguardar"
    ],
    "correta": 0,
-   "explicacao": "Trombo **móvel** é achado de **alto risco embólico**: comunicação imediata.",
+   "explicacao": "O **trombo flutuante** pode **embolizar** a qualquer momento. **Comunicação imediata**, evitar **compressão** e iniciar **antitrombótico**. **Angio-TC** detalha.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "A vertebral costuma ser avaliada no segmento:",
+   "enunciado": "No exame do pescoço, a vertebral aparece em pedaços, entre sombras. O que causa essas sombras e que segmento é?",
    "opcoes": [
-    "V2, entre os processos transversos",
-    "V4 intracraniano",
-    "V3 no atlas",
-    "Apenas na origem (V0)"
+    "Processos transversos; V2",
+    "Costelas; V1",
+    "Mastoide; V3",
+    "Clavícula; V4",
+    "Cartilagem tireoide; V2"
    ],
    "correta": 0,
-   "explicacao": "No US cervical, a vertebral é vista em **V2** (entre os processos transversos) e, quando possível, na origem (V1).",
+   "explicacao": "Em **V2**, a artéria passa pelos **forames transversos** de C6 a C2. A **origem (V1)** é o ponto mais comum de **aterosclerose**, e nem sempre se vê. V4 é intracraniano.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   },
   {
-   "enunciado": "Qual afirmação sobre a hipoplasia da artéria vertebral é correta?",
+   "enunciado": "Vertebral direita de 2 mm, com alta resistência e sentido normal; esquerda de 4,5 mm. O paciente não tem sintomas. O que concluir?",
    "opcoes": [
-    "É variante comum e tem fluxo de resistência mais alta",
-    "Indica sempre dissecção",
-    "É mais frequente à esquerda",
-    "Causa roubo da subclávia"
+    "Hipoplasia à direita",
+    "Oclusão à direita",
+    "Roubo à direita",
+    "Dissecção à direita",
+    "Aneurisma à esquerda"
    ],
    "correta": 0,
-   "explicacao": "A **hipoplasia** é variante comum (a esquerda costuma ser **dominante**), com calibre reduzido e resistência maior.",
+   "explicacao": "A **hipoplasia** (até cerca de **2 a 2,5 mm**) é **variante** comum, com **resistência alta** e fluxo normal. A **esquerda** costuma dominar. **Oclusão** não teria fluxo.",
    "ref": "Rumack — Artérias cerebrais extracranianas; consenso SRU 2003"
   }
  ],

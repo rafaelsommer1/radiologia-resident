@@ -16,27 +16,29 @@
  ],
  "questoes": [
   {
-   "enunciado": "O critério diagnóstico principal de TVP ao US é:",
+   "enunciado": "Paciente com dor na coxa: a veia femoral não tem cor, mas fecha por completo ao apertar. Há trombose?",
    "opcoes": [
-    "Incompressibilidade da veia em corte transversal",
-    "Ausência de fasicidade respiratória",
-    "Aumento da velocidade venosa",
-    "Veia com calibre menor que a artéria"
+    "Não; a veia que fecha não tem trombo",
+    "Sim; a falta de cor define trombose",
+    "Sim; a dor confirma o diagnóstico",
+    "Não; só a flebografia define",
+    "Sim; o trombo recente fecha à compressão"
    ],
    "correta": 0,
-   "explicacao": "A **não compressibilidade** total da veia em escala de cinza é o critério principal.",
+   "explicacao": "O critério principal é a **compressibilidade** em corte **transversal**. A **falta de cor** pode ser **ajuste** ou fluxo lento. Trombo **recente**, mesmo sem ecos, **impede** o fechamento.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "A imagem mostra Doppler colorido da coxa de paciente com edema. O achado é:",
+   "enunciado": "Observe o Doppler da coxa de paciente com edema. O laudo antigo chamou a veia afetada de \"femoral superficial\". Que erro grave isso pode gerar?",
    "opcoes": [
-    "TVP da veia femoral, com veia femoral profunda pérvia",
-    "Veias pérvias e normais",
-    "Pseudoaneurisma da artéria femoral",
-    "Cisto de Baker"
+    "Deixar de anticoagular",
+    "Anticoagular sem precisar",
+    "Operar a artéria femoral",
+    "Repetir o exame no outro lado",
+    "Colocar filtro de cava"
    ],
    "correta": 0,
-   "explicacao": "A **veia femoral** (subsartorial) não tem fluxo e está preenchida por trombo; a femoral profunda e a artéria estão pérvias.",
+   "explicacao": "A **veia femoral** é **profunda**, apesar do nome antigo. Trombose nela é **TVP** e pede **anticoagulação**. O termo \"superficial\" foi **abandonado** por esse risco.",
    "ref": "Rumack — Vasos periféricos",
    "img": {
     "src": "img/us_tvp_femoral.jpg",
@@ -47,99 +49,107 @@
    }
   },
   {
-   "enunciado": "A veia femoral (antes chamada \"femoral superficial\") faz parte do sistema:",
+   "enunciado": "Quatro pacientes com trombo: A, safena magna no joelho; B, femoral; C, safena parva no meio da perna; D, tributária da coxa. Qual tem trombose venosa profunda?",
    "opcoes": [
-    "Profundo",
-    "Superficial",
-    "Perfurante",
-    "Linfático"
+    "B",
+    "A",
+    "C",
+    "D",
+    "Nenhum"
    ],
    "correta": 0,
-   "explicacao": "Apesar do nome antigo, a **veia femoral é profunda**; trombose nela é **TVP** e exige anticoagulação.",
+   "explicacao": "A **femoral** é veia **profunda**. **Safenas e tributárias** são **superficiais**; tratam-se conforme **extensão** e distância da **junção**. **Fibulares e tibiais** também são profundas.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Fluxo contínuo, sem variação respiratória, na veia femoral comum, com a veia compressível, sugere:",
+   "enunciado": "Veias da perna fecham bem. A femoral comum esquerda tem fluxo contínuo; a direita varia com a respiração. O que investigar?",
    "opcoes": [
-    "Obstrução venosa a montante (ilíaca ou cava)",
-    "TVP da panturrilha",
-    "Insuficiência da safena",
-    "Fístula arteriovenosa"
+    "Veia ilíaca esquerda",
+    "Veia ilíaca direita",
+    "Veia poplítea esquerda",
+    "Veia cava superior",
+    "Veia safena direita"
    ],
    "correta": 0,
-   "explicacao": "Perda da **fasicidade** na femoral comum indica **obstrução proximal** (TVP ilíaca, compressão extrínseca).",
+   "explicacao": "A **perda da variação respiratória** de **um lado** indica **obstrução ilíaca** desse lado: trombo, **compressão** ou tumor. Se dos **dois** lados, pensar na **cava**.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Qual achado favorece TVP aguda em vez de crônica?",
+   "enunciado": "Veia poplítea fina, de parede grossa, com faixas claras na luz e fluxo parcial. O paciente teve trombose há 3 anos. Como chamar?",
    "opcoes": [
-    "Veia distendida com trombo hipoecoico",
-    "Veia retraída com material ecogênico aderido",
-    "Sinéquias e múltiplos canais",
-    "Colaterais desenvolvidas"
+    "Alteração pós-trombótica crônica",
+    "Trombose aguda",
+    "Trombose recorrente certa",
+    "Trombo flutuante",
+    "Veia normal"
    ],
    "correta": 0,
-   "explicacao": "**Aguda**: veia **distendida**, trombo **hipoecoico**, às vezes flutuante. **Crônica**: veia retraída, ecogênica, sinéquias, recanalização e colaterais.",
+   "explicacao": "**Veia retraída, sinéquias ecogênicas, recanalização** e colaterais são **crônicas**. **Aguda** distende a veia com trombo **escuro**. A SRU prefere \"**alteração pós-trombótica**\" a \"trombose crônica\".",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Pelo consenso SRU (2018), o exame preferido na suspeita de TVP do membro inferior é:",
+   "enunciado": "Suspeita de trombose na perna. O serviço só comprime virilha e joelho. O que o consenso SRU (2018) recomenda como preferido?",
    "opcoes": [
-    "US completo da femoral comum ao tornozelo, incluindo panturrilha",
-    "Apenas a femoral comum",
-    "Compressão em dois pontos sem repetição",
-    "Somente Doppler espectral"
+    "Exame da virilha ao tornozelo",
+    "Exame só da panturrilha",
+    "Exame só do lado oposto",
+    "Flebografia em todos",
+    "Dímero-D sem US"
    ],
    "correta": 0,
-   "explicacao": "O consenso prefere o **exame completo**, com compressão a cada 2 cm e Doppler das femorais comuns bilaterais e poplítea.",
+   "explicacao": "O **exame completo**, com compressão a cada **2 cm** e **Doppler espectral** das femorais comuns e poplítea, inclui a **panturrilha**. O de **dois pontos** exige repetição.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Paciente com US de dois pontos negativo e suspeita persistente de TVP. A conduta recomendada é:",
+   "enunciado": "US de dois pontos negativo, dímero-D alto e edema que persiste. Quando repetir e por quê?",
    "opcoes": [
-    "Repetir o US em cerca de 1 semana (ou fazer o exame completo)",
-    "Alta definitiva",
-    "Venografia por TC imediata em todos",
-    "Anticoagular sem novo exame"
+    "Em uma semana; trombo pode subir da panturrilha",
+    "Em um dia; o trombo fica visível em 24 horas",
+    "Em três meses; o trombo organiza",
+    "Nunca; o exame exclui a doença",
+    "Em seis meses; para ver sequela"
    ],
    "correta": 0,
-   "explicacao": "O exame limitado não vê a panturrilha: se negativo e a suspeita persiste, **repetir em cerca de 1 semana**.",
+   "explicacao": "O exame **limitado** não vê a **panturrilha**. Uma parte dos trombos **distais** sobe em dias. **Repetir em 5 a 7 dias** ou fazer o **completo** resolve.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Tromboflebite da veia safena magna a 2 cm da junção safenofemoral deve ser conduzida como:",
+   "enunciado": "Trombo na safena magna: um paciente a 2 cm da junção com a femoral; outro, a 20 cm, com 8 cm de extensão. Como tratar o primeiro e o segundo?",
    "opcoes": [
-    "TVP (anticoagulação)",
-    "Apenas anti-inflamatório",
-    "Observação",
-    "Ligadura imediata em todos"
+    "Dose plena; dose profilática",
+    "Dose profilática nos dois",
+    "Só anti-inflamatório nos dois",
+    "Dose profilática; dose plena",
+    "Cirurgia de urgência nos dois casos"
    ],
    "correta": 0,
-   "explicacao": "Trombo superficial **a menos de 3 cm da junção safenofemoral** tem risco de extensão ao profundo: tratar como **TVP**.",
+   "explicacao": "**Até 3 cm da junção**, trata-se como **trombose profunda**. **Mais longe, com 5 cm ou mais**, dose **profilática** por cerca de **45 dias**. Trombos pequenos podem ser só observados.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Jovem atleta com edema súbito do braço dominante após esforço. O diagnóstico mais provável é:",
+   "enunciado": "Nadador com edema súbito do braço direito. Após trombólise, qual a causa anatômica a corrigir?",
    "opcoes": [
-    "Síndrome de Paget-Schroetter (trombose de esforço)",
-    "TVP por cateter",
-    "Linfedema primário",
-    "Cisto sinovial"
+    "Compressão costoclavicular",
+    "Compressão pelo músculo bíceps",
+    "Estenose por cateter",
+    "Compressão pelo arco aórtico",
+    "Veia axilar duplicada"
    ],
    "correta": 0,
-   "explicacao": "**Paget-Schroetter**: trombose **primária de esforço** da subclávia/axilar em jovem com desfiladeiro torácico venoso.",
+   "explicacao": "A **Paget-Schroetter** é trombose de **esforço** da **subclávia** no **desfiladeiro torácico**. **Trombólise precoce** e **retirada da primeira costela** reduzem sequela.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "A imagem mostra trombose das veias axilar e subclávia. A causa mais comum de TVP de membro superior é:",
+   "enunciado": "Observe a US com trombo nas veias axilar e subclávia. O paciente tem cateter central em uso e funcionando. O que fazer com o cateter?",
    "opcoes": [
-    "Cateteres venosos centrais e dispositivos",
-    "Síndrome de May-Thurner",
-    "Cisto de Baker",
-    "Varizes"
+    "Manter e anticoagular",
+    "Retirar antes de anticoagular",
+    "Trocar pelo outro braço no mesmo dia",
+    "Injetar trombina nele",
+    "Manter sem anticoagular"
    ],
    "correta": 0,
-   "explicacao": "A maioria das TVP de membro superior é **secundária** a **cateteres**, marca-passo e câncer.",
+   "explicacao": "A causa **mais comum** no braço é **cateter ou dispositivo**. Se **necessário e funcionante**, pode **ficar**, com anticoagulação por ao menos **3 meses**. Retira-se se há infecção ou falha.",
    "ref": "Rumack — Vasos periféricos",
    "img": {
     "src": "img/us_tvp_axilar.jpg",
@@ -150,15 +160,16 @@
    }
   },
   {
-   "enunciado": "Mulher jovem com TVP iliofemoral esquerda e compressão da veia ilíaca comum esquerda pela artéria ilíaca comum direita. Trata-se de:",
+   "enunciado": "Mulher de 24 anos com trombose da ilíaca esquerda. Depois de tratada, a veia segue estreita sob uma artéria. Que artéria é e que tratamento se considera?",
    "opcoes": [
-    "Síndrome de May-Thurner",
-    "Síndrome do quebra-nozes",
-    "Síndrome de Paget-Schroetter",
-    "Síndrome de Leriche"
+    "Ilíaca comum direita; stent",
+    "Ilíaca comum esquerda; stent",
+    "Ilíaca interna direita; embolização",
+    "Aorta; ponte",
+    "Mesentérica inferior; ligadura"
    ],
    "correta": 0,
-   "explicacao": "**May-Thurner**: a **artéria ilíaca comum direita** comprime a **veia ilíaca comum esquerda** contra a coluna.",
+   "explicacao": "Na **May-Thurner**, a **artéria ilíaca comum direita** comprime a **veia ilíaca comum esquerda** contra a coluna. Após trombólise, o **stent venoso** reduz recidiva.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
@@ -182,207 +193,224 @@
    }
   },
   {
-   "enunciado": "Após cateterismo femoral, US mostra coleção com fluxo em redemoinho (yin-yang) e padrão \"vai e vem\" no colo. O diagnóstico é:",
+   "enunciado": "Coleção na virilha após cateterismo, com fluxo giratório. Onde colocar a amostra do Doppler para provar o diagnóstico, e o que se espera?",
    "opcoes": [
-    "Pseudoaneurisma",
-    "Fístula arteriovenosa",
-    "Hematoma",
-    "Linfocele"
+    "No colo; fluxo de ida e volta",
+    "No centro; fluxo contínuo",
+    "Na veia; fluxo pulsátil",
+    "Na pele; ausência de fluxo",
+    "Na artéria distal; subida lenta"
    ],
    "correta": 0,
-   "explicacao": "**Pseudoaneurisma**: sinal do **yin-yang** e padrão **to-and-fro** no colo.",
+   "explicacao": "O **pseudoaneurisma** tem **yin-yang** no saco e **vai e vem** no **colo**. **Hematoma** não tem fluxo. Medir **colo** e **saco** orienta o tratamento.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "O tratamento de primeira linha na maioria dos serviços para pseudoaneurisma femoral pós-punção de 3 cm com colo longo e fino é:",
+   "enunciado": "Pseudoaneurisma femoral de 3 cm com colo longo e fino. Na injeção de trombina, onde deve estar a ponta da agulha?",
    "opcoes": [
-    "Injeção de trombina guiada por US",
-    "Cirurgia aberta em todos",
-    "Observação sem seguimento",
-    "Embolização com molas da artéria femoral comum"
+    "No saco, longe do colo",
+    "No colo, junto à artéria",
+    "Na artéria femoral",
+    "Na veia femoral",
+    "No tecido em volta do saco"
    ],
    "correta": 0,
-   "explicacao": "**Trombina guiada por US** (colo longo e fino reduz o risco de embolização); compressão e cirurgia são alternativas.",
+   "explicacao": "A trombina no **saco**, **longe do colo**, evita **trombose da artéria**. **Colo curto e largo**, infecção ou **fístula** associada contraindicam. Os menores que **2 cm** podem fechar sozinhos.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Após punção femoral, artéria com fluxo de baixa resistência e velocidade alta, veia com fluxo pulsátil arterializado e mosaico de cores no tecido perivascular. O diagnóstico é:",
+   "enunciado": "Dias após punção femoral, há sopro contínuo na virilha. A US mostra artéria com diástole alta e veia pulsátil. O que diferencia de pseudoaneurisma?",
    "opcoes": [
-    "Fístula arteriovenosa",
-    "Pseudoaneurisma",
-    "TVP",
-    "Dissecção arterial"
+    "Veia com fluxo arterial",
+    "Presença de saco com yin-yang",
+    "Fluxo em vaivém no colo",
+    "Artéria com três fases normais",
+    "Hematoma sem fluxo"
    ],
    "correta": 0,
-   "explicacao": "**Fístula AV**: artéria proximal de **baixa resistência**, veia **arterializada** e **artefato de vibração tecidual**.",
+   "explicacao": "Na **fístula arteriovenosa**, o sangue vai direto à **veia**: **baixa resistência** na artéria, **veia arterializada** e **mosaico** por vibração. Muitas pequenas **fecham** sozinhas.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "O padrão normal do Doppler das artérias dos membros inferiores em repouso é:",
+   "enunciado": "A artéria femoral tem onda trifásica em repouso. Após exercício intenso, a onda fica monofásica com diástole alta. O que explica?",
    "opcoes": [
-    "Trifásico, de alta resistência",
-    "Monofásico, de baixa resistência",
-    "Contínuo sem pulsatilidade",
-    "Bifásico com diástole alta"
+    "Vasodilatação normal do músculo",
+    "Estenose da ilíaca",
+    "Espasmo da artéria",
+    "Trombose da veia femoral",
+    "Erro de ângulo"
    ],
    "correta": 0,
-   "explicacao": "Em repouso, artérias periféricas têm padrão **trifásico** de **alta resistência**.",
+   "explicacao": "Em repouso, a **alta resistência** dá onda **trifásica**. Com **exercício**, infecção ou fístula, a resistência **cai** e há diástole alta, com subida **rápida**. Na **estenose**, a subida é **lenta**.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Na avaliação arterial, razão de velocidades (VPS na estenose ÷ VPS proximal) ≥ 2,0 indica:",
+   "enunciado": "Na femoral, o pico é de 80 cm/s antes e de 340 cm/s na placa. O que concluir?",
    "opcoes": [
-    "Estenose ≥ 50%",
-    "Artéria normal",
-    "Oclusão",
-    "Aneurisma"
+    "Razão de 4,3; estenose de alto grau",
+    "Razão de 4,3; estenose menor que 50%",
+    "Razão de 2; estenose de 50%",
+    "Razão de 0,24; oclusão",
+    "Razão de 4,3; artéria normal"
    ],
    "correta": 0,
-   "explicacao": "Razão **≥ 2,0** = estenose **≥ 50%**; razões em torno de 4 indicam estenose de alto grau.",
+   "explicacao": "340 ÷ 80 = **4,25**. **2 ou mais** indica **50% ou mais**; perto de **4**, **75% ou mais**. A onda **depois** da lesão deve ficar amortecida.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Onda monofásica com aceleração lenta na artéria femoral comum indica:",
+   "enunciado": "Homem com dor nas nádegas ao andar e disfunção erétil. A femoral comum tem onda monofásica de subida lenta nos dois lados. Onde está a doença?",
    "opcoes": [
-    "Doença obstrutiva aortoilíaca a montante",
-    "Estenose distal na poplítea",
-    "Normalidade",
-    "Fístula arteriovenosa distal"
+    "Aorta e ilíacas",
+    "Femorais superficiais",
+    "Poplíteas",
+    "Tibiais",
+    "Femorais profundas"
    ],
    "correta": 0,
-   "explicacao": "**Tardus-parvus** na femoral comum aponta lesão **a montante** (aortoilíaca).",
+   "explicacao": "**Subida lenta na femoral comum** aponta obstrução **antes** dela: **aortoilíaca**. Com claudicação **glútea** e **impotência**, é a síndrome de **Leriche**. Doença só na femoral deixaria a onda da comum normal.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "ITB de 1,6 em paciente diabético com doença renal crônica indica:",
+   "enunciado": "Diabético em diálise com ferida no pé e índice tornozelo-braço de 1,6. O que o valor indica e qual o próximo teste?",
    "opcoes": [
-    "Artérias incompressíveis; usar o índice hálux-braço",
-    "Ausência de doença arterial",
-    "Doença arterial grave",
-    "Fístula arteriovenosa"
+    "Artéria dura; índice do hálux",
+    "Circulação ótima; nenhum teste",
+    "Doença leve; repetir em um ano",
+    "Erro do manguito; medir de novo no braço",
+    "Aneurisma; TC da perna"
    ],
    "correta": 0,
-   "explicacao": "ITB **> 1,40** = artérias **incompressíveis** (calcificação da média); o **índice hálux-braço** é a alternativa.",
+   "explicacao": "**Acima de 1,40**, a artéria é **incompressível** por **cálcio na média**. As artérias dos **dedos** são poupadas: **índice hálux-braço** abaixo de **0,70** é anormal.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Qual valor de ITB define doença arterial periférica?",
+   "enunciado": "Pressão no tornozelo de 98 mmHg e no braço de 140 mmHg. Qual o índice e o que significa?",
    "opcoes": [
-    "≤ 0,90",
-    "≤ 1,10",
-    "≥ 1,40",
-    "≤ 0,20 apenas"
+    "0,70; doença arterial",
+    "0,70; normal",
+    "1,43; artéria rígida",
+    "0,42; isquemia crítica",
+    "0,98; limítrofe"
    ],
    "correta": 0,
-   "explicacao": "ITB **≤ 0,90** define DAP; 1,00-1,40 é normal.",
+   "explicacao": "98 ÷ 140 = **0,70**. **Até 0,90** define **doença arterial periférica**; **1,00 a 1,40** é normal. Abaixo de **0,40** sugere **isquemia grave**.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Aneurisma da artéria poplítea:",
+   "enunciado": "Homem de 70 anos com massa pulsátil atrás do joelho, de 2,8 cm, com trombo. Que outros exames devem ser feitos na mesma visita?",
    "opcoes": [
-    "É o aneurisma periférico mais comum e frequentemente bilateral",
-    "Rompe com frequência",
-    "Raramente se associa a aneurisma da aorta",
-    "Não causa isquemia"
+    "US do outro joelho e da aorta",
+    "US da tireoide e da carótida",
+    "Ecocardiograma e Holter",
+    "TC do crânio e do tórax",
+    "US do escroto e do rim"
    ],
    "correta": 0,
-   "explicacao": "É o **aneurisma periférico mais comum**, **bilateral** em cerca de metade e associado a AAA; complica com **trombose/embolia**.",
+   "explicacao": "O **aneurisma poplíteo** é o periférico **mais comum**, **bilateral** em cerca de metade e ligado ao da **aorta**. O risco é **trombose e embolia**, não ruptura. Trata-se a partir de **2 cm** ou com trombo.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Atleta jovem com claudicação e redução do fluxo poplíteo durante flexão plantar ativa. A hipótese é:",
+   "enunciado": "Ciclista de 22 anos com dor na panturrilha ao correr e pulsos normais em repouso. Como o Doppler pode mostrar a causa?",
    "opcoes": [
-    "Síndrome do aprisionamento da artéria poplítea",
-    "Doença de Buerger",
-    "Aterosclerose precoce",
-    "Displasia fibromuscular"
+    "Exame com flexão ativa do pé",
+    "Exame após jejum de oito horas",
+    "Exame com a perna elevada",
+    "Exame com manguito na coxa",
+    "Exame com a perna aquecida"
    ],
    "correta": 0,
-   "explicacao": "**Aprisionamento poplíteo**: compressão pela cabeça medial do gastrocnêmio, desmascarada pela **flexão plantar**.",
+   "explicacao": "No **aprisionamento da poplítea**, a **cabeça medial do gastrocnêmio** comprime a artéria na **flexão plantar**. RM mostra o músculo anômalo. Repetição causa **trombose**.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "No seguimento de enxerto venoso femoropoplíteo, qual achado indica estenose de alto risco?",
+   "enunciado": "Enxerto de veia femoropoplíteo com um ano: pico de 330 cm/s em um ponto e de 38 cm/s no resto. O que isso prevê?",
    "opcoes": [
-    "VPS > 300 cm/s ou razão > 3,5",
-    "VPS de 80 cm/s",
-    "Onda trifásica",
-    "Diâmetro uniforme"
+    "Falha próxima do enxerto",
+    "Enxerto em boas condições",
+    "Infecção do enxerto",
+    "Fístula com a veia",
+    "Aneurisma do enxerto"
    ],
    "correta": 0,
-   "explicacao": "VPS **> 300 cm/s** ou razão **> 3,5** indicam estenose de alto risco; VPS < 45 cm/s em todo o enxerto indica baixo fluxo.",
+   "explicacao": "**Pico acima de 300, razão acima de 3,5** ou **fluxo baixo (menos de 45 cm/s)** indicam risco de **oclusão**. Corrigir **antes** da trombose preserva o enxerto.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "A \"regra dos 6\" para maturação de fístula de hemodiálise inclui:",
+   "enunciado": "Fístula de diálise com 8 semanas: diâmetro de 7 mm, fluxo de 750 mL/min e profundidade de 11 mm. Qual o problema?",
    "opcoes": [
-    "Fluxo > 600 mL/min, diâmetro > 6 mm e profundidade < 6 mm em cerca de 6 semanas",
-    "Fluxo < 600 mL/min e diâmetro < 6 mm",
-    "Seis punções por semana",
-    "Velocidade > 6 m/s"
+    "Está funda demais para punção",
+    "Está fina demais para punção",
+    "Tem fluxo baixo demais",
+    "Ainda não completou o tempo",
+    "Nenhum; está madura"
    ],
    "correta": 0,
-   "explicacao": "Regra dos 6 (KDOQI): **> 600 mL/min**, **> 6 mm** de diâmetro, **< 6 mm** de profundidade, em **6 semanas**.",
+   "explicacao": "A **regra dos 6**: fluxo **acima de 600**, diâmetro **acima de 6 mm** e profundidade **menor que 6 mm** em **6 semanas**. A solução é **superficializar** a veia.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Paciente com fístula radiocefálica e dor e palidez na mão durante a diálise. O Doppler mostra fluxo invertido na artéria radial distal à anastomose. O diagnóstico é:",
+   "enunciado": "Mão fria e dolorida na diálise. A artéria radial depois da fístula tem fluxo invertido. O que melhora a mão e confirma a causa?",
    "opcoes": [
-    "Síndrome do roubo",
-    "Estenose venosa",
-    "Aneurisma da fístula",
-    "TVP do braço"
+    "Comprimir a fístula",
+    "Elevar o braço",
+    "Soltar o curativo do outro braço",
+    "Aumentar o fluxo da diálise",
+    "Aquecer a fístula"
    ],
    "correta": 0,
-   "explicacao": "**Roubo**: o fluxo da radial distal **inverte** para alimentar a fístula, causando isquemia da mão.",
+   "explicacao": "No **roubo**, o sangue da **palma** volta para a **fístula**. A **compressão** da fístula **melhora** o fluxo digital. Inversão **sem sintomas** é comum e não precisa de tratamento.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "No mapeamento pré-operatório para fístula de diálise, é importante avaliar também:",
+   "enunciado": "Paciente que teve vários cateteres na subclávia esquerda vai fazer fístula no braço esquerdo. Que complicação se quer evitar com o mapeamento?",
    "opcoes": [
-    "Veias centrais (subclávia e jugular) quanto a estenose",
-    "Somente a artéria braquial",
-    "Apenas a veia basílica",
-    "A artéria carótida"
+    "Edema por estenose central",
+    "Trombose da artéria radial",
+    "Infecção da pele",
+    "Síndrome do túnel do carpo",
+    "Aneurisma da aorta"
    ],
    "correta": 0,
-   "explicacao": "**Estenose venosa central** (cateteres prévios) compromete a fístula: avaliar subclávia e jugular.",
+   "explicacao": "**Estenose central** só se manifesta quando a **fístula** aumenta o fluxo: **edema** e colaterais. **Perda da variação** respiratória ou cardíaca na **subclávia** é pista indireta.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Na pesquisa de insuficiência venosa, o refluxo patológico nas veias safenas é definido como duração:",
+   "enunciado": "Refluxo de 0,8 s na safena magna e de 0,8 s na poplítea. Quais são patológicos?",
    "opcoes": [
-    "> 0,5 s",
-    "> 0,1 s",
-    "> 3 s",
-    "> 5 s"
+    "Só o da safena",
+    "Só o da poplítea",
+    "Os dois",
+    "Nenhum",
+    "Depende da idade"
    ],
    "correta": 0,
-   "explicacao": "Superficiais e perfurantes: **> 0,5 s**; femoral e poplítea: **> 1 s**.",
+   "explicacao": "Corte de **0,5 s** para **superficiais e perfurantes** e de **1 s** para **femoral e poplítea**. As veias profundas são **maiores** e fecham mais devagar.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "O refluxo patológico nas veias femoral e poplítea é definido por duração:",
+   "enunciado": "Laudo aponta \"insuficiência profunda\" por refluxo de 0,7 s na femoral. O paciente tem varizes. Qual a correção?",
    "opcoes": [
-    "> 1 s",
-    "> 0,5 s",
-    "> 0,1 s",
-    "> 2 s"
+    "O limite na femoral é de 1 s",
+    "O limite na femoral é de 0,3 s",
+    "O refluxo não se mede na femoral",
+    "O refluxo exige paciente deitado",
+    "O refluxo só vale na panturrilha"
    ],
    "correta": 0,
-   "explicacao": "Nas veias profundas femoral e poplítea, o limiar é **> 1 s**.",
+   "explicacao": "Para **femoral e poplítea**, só acima de **1 s** é patológico. Laudar insuficiência profunda sem razão pode **impedir** o tratamento da **safena**.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "O exame para insuficiência venosa deve ser feito com o paciente:",
+   "enunciado": "Exame de refluxo feito com o paciente deitado foi normal, mas há varizes evidentes. O que corrigir?",
    "opcoes": [
-    "Em pé (ou proclive acentuado), com manobras de provocação",
-    "Deitado em decúbito dorsal sem manobras",
-    "Em Trendelenburg",
-    "Sentado com as pernas elevadas"
+    "Repetir em pé",
+    "Repetir após exercício",
+    "Repetir com o braço elevado",
+    "Repetir em jejum",
+    "Repetir com contraste"
    ],
    "correta": 0,
-   "explicacao": "**Em pé**, para encher as veias e permitir o fechamento valvar; compressão/liberação distal ou Valsalva.",
+   "explicacao": "**Em pé**, as veias **enchem** e as válvulas são testadas pela **gravidade**. Provoca-se com **compressão e soltura** da panturrilha ou **Valsalva** na junção. O peso fica na outra perna.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
@@ -406,51 +434,55 @@
    }
   },
   {
-   "enunciado": "A revisão de 2020 da CEAP acrescentou:",
+   "enunciado": "Paciente com veias finas em leque no tornozelo e varizes que voltaram após cirurgia. Como a CEAP (2020) registra?",
    "opcoes": [
-    "Corona phlebectatica como C4c e o modificador \"r\" para recorrência",
-    "A classe C7",
-    "A exclusão das telangiectasias",
-    "O critério de ITB"
+    "C4c e C2r",
+    "C1 e C2",
+    "C4a e C5",
+    "C6 e C2r",
+    "C3 e C4b"
    ],
    "correta": 0,
-   "explicacao": "CEAP 2020: **corona phlebectatica (C4c)** e o modificador **\"r\"** para varizes/úlceras recorrentes.",
+   "explicacao": "A **corona phlebectatica** passou a ser **C4c**, sinal de doença avançada. O **\"r\"** marca **recorrência**: **C2r** (varizes) e **C6r** (úlcera).",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Perfurante patológica no contexto de úlcera venosa é caracterizada por:",
+   "enunciado": "Úlcera venosa ativa. Há três perfurantes: A, 4 mm com refluxo de 0,8 s sob a úlcera; B, 2 mm com refluxo de 0,6 s; C, 4 mm sem refluxo. Qual tratar?",
    "opcoes": [
-    "Refluxo > 0,5 s e diâmetro ≥ 3,5 mm, sob a úlcera",
-    "Fluxo para o sistema profundo",
-    "Diâmetro < 2 mm",
-    "Ausência de fluxo"
+    "A",
+    "B",
+    "C",
+    "A e C",
+    "Todas"
    ],
    "correta": 0,
-   "explicacao": "Perfurante **patológica**: refluxo **> 0,5 s**, diâmetro **≥ 3,5 mm** e localização sob úlcera ativa ou cicatrizada.",
+   "explicacao": "Perfurante **patológica**: **0,5 s ou mais**, **3,5 mm ou mais** e **sob a úlcera**, cicatrizada ou ativa. Só **A** reúne os três. Antes, trata-se o refluxo da **safena**.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Uma armadilha no diagnóstico de TVP da coxa é:",
+   "enunciado": "US da coxa foi normal, mas a TC mostrou trombo na veia femoral. O que provavelmente aconteceu?",
    "opcoes": [
-    "Veia femoral duplicada com um dos canais trombosado",
-    "Compressão total da veia",
-    "Fasicidade respiratória preservada",
-    "Artéria pulsátil"
+    "A veia femoral era duplicada",
+    "O trombo se formou na artéria",
+    "A TC sempre dá falso positivo",
+    "A veia femoral não é vista na US",
+    "O trombo só aparece em pé"
    ],
    "correta": 0,
-   "explicacao": "Na **veia femoral duplicada**, o trombo em um canal passa despercebido se só o outro for comprimido.",
+   "explicacao": "A **femoral duplicada** é comum. Se só um canal é comprimido, o **trombo no outro** passa. Seguir **toda** a coxa em corte **transversal** e olhar ao redor da artéria.",
    "ref": "Rumack — Vasos periféricos"
   },
   {
-   "enunciado": "Ecos em movimento dentro da veia poplítea, que desaparecem com compressão completa da veia, correspondem a:",
+   "enunciado": "Ecos rodando devagar na poplítea; ao apertar, a veia fecha por completo. O paciente está acamado. Como laudar?",
    "opcoes": [
-    "Fluxo lento (\"fumaça\"), não trombo",
-    "Trombo agudo",
-    "Trombo crônico",
-    "Válvula incompetente"
+    "Fluxo lento, sem trombose",
+    "Trombose recente",
+    "Trombose crônica",
+    "Trombo flutuante",
+    "Embolia gordurosa"
    ],
    "correta": 0,
-   "explicacao": "**Fluxo lento** com ecos móveis não é trombo: a veia **se comprime totalmente**.",
+   "explicacao": "Os ecos móveis são **agregados de hemácias** em **fluxo lento**. O **fechamento completo** exclui trombo. Pode ser sinal de **risco**, por estase, mas não se anticoagula só por isso.",
    "ref": "Rumack — Vasos periféricos"
   }
  ],
