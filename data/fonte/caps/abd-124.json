@@ -66,15 +66,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Idoso com dor abdominal súbita, sem condições de ficar em pé. Radiografia em decúbito lateral esquerdo com raios horizontais. O achado principal é:",
+   "enunciado": "Idoso com dor abdominal súbita, sem condições de ficar em pé. Observe a radiografia em decúbito lateral esquerdo com raios horizontais. Por que se escolhe esse lado, e não o direito?",
    "opcoes": [
-    "Pneumoperitônio",
-    "Obstrução do cólon",
-    "Sinal de Chilaiditi",
-    "Íleo adinâmico"
+    "O gás se destaca junto ao fígado, longe do estômago",
+    "O gás se acumula no estômago, que fica para cima",
+    "O líquido livre se desloca e contorna o fígado",
+    "O diafragma esquerdo fica mais baixo e visível",
+    "O cólon direito se esvazia de gás na posição"
    ],
    "correta": 0,
-   "explicacao": "Grande coleção de **gás livre entre o fígado e a parede lateral** em decúbito lateral esquerdo: **pneumoperitônio**. Na TC, procurar o local da perfuração (aqui, sigmoide).",
+   "explicacao": "Em **decúbito lateral esquerdo**, o gás livre sobe e contrasta com o **fígado**, sem a confusão da **bolha gástrica**. O paciente deve ficar alguns minutos na posição. A **TC** é mais sensível e localiza a perfuração.",
    "ref": "Gore & Levine — Abdome agudo",
    "img": {
     "src": "img/abd_pneumo_decubito.jpg",
@@ -105,15 +106,16 @@
    }
   },
   {
-   "enunciado": "Paciente com vômitos e distensão. Radiografias em decúbito dorsal e em decúbito lateral esquerdo abaixo. O diagnóstico é:",
+   "enunciado": "Homem de 52 anos com vômitos, distensão e laparotomia prévia. Observe as radiografias. Está estável e sem peritonite. Qual exame define melhor a causa, o nível e a presença de isquemia?",
    "opcoes": [
-    "Obstrução mecânica do delgado",
-    "Volvo do sigmoide",
-    "Pneumoperitônio",
-    "Íleo adinâmico difuso"
+    "TC com contraste venoso, sem contraste oral positivo",
+    "Trânsito intestinal com bário",
+    "Colonoscopia com preparo completo",
+    "TC sem contraste, com contraste oral positivo",
+    "RM com sequências rápidas e gadolínio"
    ],
    "correta": 0,
-   "explicacao": "Alças **centrais dilatadas com válvulas coniventes** e **níveis hidroaéreos** em alturas diferentes, com pouco gás no cólon: **obstrução do delgado**.",
+   "explicacao": "As alças **centrais** com **válvulas coniventes** e níveis indicam **obstrução do delgado**. A **TC com contraste venoso** mostra ponto de transição, causa e **realce** da parede. O líquido retido já serve de contraste, e o oral **positivo** esconde o realce.",
    "ref": "Gore & Levine — Abdome agudo",
    "img": {
     "src": "img/abd_obstr_delgado_rx.jpg",
@@ -144,315 +146,341 @@
    }
   },
   {
-   "enunciado": "Na radiografia em decúbito dorsal, a visualização das duas faces da parede de uma alça intestinal indica:",
+   "enunciado": "Radiografia em decúbito dorsal de paciente na UTI mostra com nitidez as faces interna e externa da parede de várias alças. O que se deve concluir?",
    "opcoes": [
-    "Pneumoperitônio (sinal de Rigler)",
-    "Pneumatose intestinal",
-    "Obstrução em alça fechada",
-    "Edema da parede"
+    "Há gás na cavidade peritoneal",
+    "Há gás dentro da parede intestinal",
+    "Há líquido livre entre as alças",
+    "Há edema da submucosa das alças",
+    "Há gás na veia porta"
    ],
    "correta": 0,
-   "explicacao": "**Sinal de Rigler**: gás dentro e fora da alça delineia as duas faces da parede. Não confundir com a tríade de Rigler do íleo biliar.",
+   "explicacao": "O **sinal de Rigler** surge quando há gás dos **dois lados** da parede e costuma exigir grande volume. Outros sinais em decúbito dorsal: **ligamento falciforme** visível e sinal da **bola de futebol**. **Alças encostadas** podem imitá-lo.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Gás entre o fígado e o diafragma com haustrações visíveis, em paciente assintomático. O diagnóstico é:",
+   "enunciado": "Radiografia de tórax de idoso sem dor mostra gás sob a cúpula direita. Qual detalhe evita uma laparotomia desnecessária?",
    "opcoes": [
-    "Sinal de Chilaiditi (interposição do cólon)",
-    "Pneumoperitônio",
-    "Abscesso subfrênico",
-    "Hérnia diafragmática"
+    "Pregas haustrais dentro do gás",
+    "Gás que muda de posição com o decúbito",
+    "Gás em crescente fino e regular",
+    "Gás também sob a cúpula esquerda",
+    "Contorno nítido do ligamento falciforme"
    ],
    "correta": 0,
-   "explicacao": "**Haustrações** no gás subdiafragmático = cólon interposto: **Chilaiditi**, um pseudopneumoperitônio.",
+   "explicacao": "**Haustrações** no gás indicam **cólon interposto** entre fígado e diafragma, o sinal de **Chilaiditi**. Gás em **crescente** que muda com o decúbito é **pneumoperitônio**. Na dúvida, fazer **TC**.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Na TC, pneumoperitônio ao redor do ligamento falciforme e do hilo hepático, com líquido sub-hepático e espessamento do bulbo duodenal, sugere:",
+   "enunciado": "Homem de 44 anos, usuário de anti-inflamatórios, com dor epigástrica súbita. A TC mostra gás livre. Qual distribuição de achados aponta a origem gastroduodenal?",
    "opcoes": [
-    "Úlcera duodenal perfurada",
-    "Diverticulite perfurada",
-    "Perfuração do reto",
-    "Pneumoperitônio pós-operatório"
+    "Gás no hilo hepático, com líquido sub-hepático",
+    "Gás no mesossigmoide, com líquido na pelve",
+    "Gás no espaço pré-sacral, com reto espessado",
+    "Gás na goteira direita, com apendicolito livre",
+    "Gás entre folhas do mesentério, com alça fina"
    ],
    "correta": 0,
-   "explicacao": "Gás e líquido no **andar supramesocólico**, junto ao bulbo espessado: **úlcera péptica perfurada**.",
+   "explicacao": "Gás e líquido no **andar supramesocólico**, junto ao **bulbo** ou ao antro, sugerem **úlcera perfurada**. A **descontinuidade** da parede é o sinal mais direto. Gás no **mesossigmoide** sugere diverticulite; **pré-sacral**, reto.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Gás contornando os rins, o psoas e o duodeno após CPRE indica:",
+   "enunciado": "Paciente com dor após CPRE com papilotomia. A TC mostra gás ao redor do rim direito, do psoas e da segunda porção do duodeno, sem coleção. Está estável e sem peritonite. A conduta mais provável é:",
    "opcoes": [
-    "Retropneumoperitônio por perfuração duodenal retroperitoneal",
-    "Pneumoperitônio intraperitoneal",
-    "Enfisema subcutâneo isolado",
-    "Pneumatose intestinal"
+    "Tratamento conservador com vigilância",
+    "Laparotomia imediata em todos os casos",
+    "Alta, pois o gás é esperado e benigno",
+    "Drenagem percutânea do gás",
+    "Arteriografia para embolização"
    ],
    "correta": 0,
-   "explicacao": "Gás que delineia estruturas **retroperitoneais** = **retropneumoperitônio**, típico da perfuração da 2ª porção do duodeno (CPRE).",
+   "explicacao": "O **retropneumoperitônio** indica perfuração do duodeno **retroperitoneal** ou periampular. Sem coleção ou sepse, costuma ser tratado com **jejum, antibiótico e drenagem biliar**. A quantidade de gás **não** se correlaciona com a gravidade; **líquido** retroperitoneal preocupa mais.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Qual é a causa mais comum de obstrução do intestino delgado em pacientes operados no Ocidente?",
+   "enunciado": "Mulher de 48 anos com obstrução do delgado. A TC mostra transição abrupta de calibre, sem massa, hérnia ou espessamento. Qual antecedente mais sustenta a causa provável?",
    "opcoes": [
-    "Aderências",
-    "Hérnias inguinais",
-    "Tumores",
-    "Íleo biliar"
+    "Histerectomia há 8 anos",
+    "Pancreatite leve há 10 anos",
+    "Uso crônico de anti-inflamatório",
+    "Colelitíase conhecida",
+    "Radioterapia de mama"
    ],
    "correta": 0,
-   "explicacao": "**Aderências** pós-operatórias; hérnias são a principal causa em pacientes sem cirurgia prévia.",
+   "explicacao": "**Aderências** são a principal causa após cirurgia e, em geral, **não são vistas**: o diagnóstico é de exclusão, com transição **abrupta** e sem lesão. Cirurgias **pélvicas** e colorretais são as que mais causam. Sem cirurgia prévia, pensar em **hérnia** e tumor.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Na TC de obstrução do delgado, qual achado é o mais específico de estrangulamento (isquemia)?",
+   "enunciado": "TC com contraste venoso em obstrução do delgado. Qual achado é o mais específico de isquemia da alça?",
    "opcoes": [
-    "Redução ou ausência de realce da parede",
-    "Alças dilatadas > 3 cm",
-    "Sinal das fezes no delgado",
-    "Níveis hidroaéreos"
+    "Realce reduzido da parede",
+    "Alça de 4,5 cm de diâmetro",
+    "Conteúdo com aspecto de fezes",
+    "Nível hidroaéreo longo",
+    "Pequena quantidade de líquido livre"
    ],
    "correta": 0,
-   "explicacao": "**Realce parietal reduzido/ausente** é o sinal mais específico; também valem edema mesentérico, ascite e hiperdensidade da parede.",
+   "explicacao": "**Realce reduzido ou ausente** é muito **específico**, porém pouco sensível. **Edema do mesentério**, líquido livre e congestão venosa são mais **sensíveis**. **Hiperdensidade** da parede na fase sem contraste indica hemorragia.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Alça de delgado dilatada em forma de 'U', com vasos mesentéricos convergindo radialmente para um ponto e sinal do redemoinho. O diagnóstico é:",
+   "enunciado": "TC de paciente com dor intensa: alça de delgado cheia de líquido em forma de C, com vasos esticados que convergem para um ponto e duas transições vizinhas. Por que a conduta é diferente da obstrução simples?",
    "opcoes": [
-    "Obstrução em alça fechada",
-    "Íleo adinâmico",
-    "Intussuscepção transitória",
-    "Doença de Crohn"
+    "O risco de estrangulamento pede cirurgia precoce",
+    "A descompressão por sonda resolve a maioria",
+    "O contraste hidrossolúvel costuma desfazer a torção",
+    "A causa costuma ser íleo adinâmico pós-operatório",
+    "O segmento preso não sofre isquemia venosa"
    ],
    "correta": 0,
-   "explicacao": "Alça em **'C/U'**, **distribuição radial** dos vasos e **redemoinho**: **alça fechada**, com alto risco de estrangulamento e indicação cirúrgica.",
+   "explicacao": "Na **alça fechada**, dois pontos da mesma alça são ocluídos no mesmo local, por **banda** ou hérnia interna. A sonda **não descomprime** o segmento preso, e a isquemia venosa surge cedo. O **redemoinho** indica torção.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "O 'sinal das fezes no delgado' na TC de obstrução:",
+   "enunciado": "TC de obstrução do delgado mostra segmento dilatado com conteúdo particulado e bolhas de gás. Como esse achado ajuda na leitura?",
    "opcoes": [
-    "Ajuda a localizar o ponto de transição",
-    "Indica isquemia transmural",
-    "Exclui obstrução",
-    "Indica perfuração"
+    "Fica, em geral, logo antes do ponto de transição",
+    "Marca o segmento com necrose transmural",
+    "Prova que o cólon está obstruído",
+    "Indica fístula entre o íleo e o sigmoide",
+    "Mostra que a obstrução já se resolveu"
    ],
    "correta": 0,
-   "explicacao": "Conteúdo particulado com gás no delgado dilatado, em geral **próximo ao ponto de transição**.",
+   "explicacao": "O **sinal das fezes no delgado** resulta de estase e fica **próximo à transição**, o que ajuda a achá-la. Não indica isquemia. No **íleo terminal**, pode ser normal por refluxo da válvula.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Pelas diretrizes de Bologna, após contraste hidrossolúvel oral na obstrução por aderências, qual achado prediz resolução sem cirurgia?",
+   "enunciado": "Obstrução do delgado por aderências, sem sinais de isquemia. Oito horas após contraste hidrossolúvel pela sonda, a radiografia mostra contraste no cólon. Pelas diretrizes de Bologna, isso indica:",
    "opcoes": [
-    "Contraste no cólon em até 24 horas",
-    "Contraste parado no estômago em 4 horas",
-    "Contraste no jejuno em 1 hora",
-    "Ausência de contraste no reto em 6 horas"
+    "Alta chance de resolução sem cirurgia",
+    "Falha do tratamento conservador",
+    "Fístula entre o delgado e o cólon",
+    "Necessidade de repetir o contraste",
+    "Isquemia mesentérica em curso"
    ],
    "correta": 0,
-   "explicacao": "A chegada do contraste ao **cólon em até 24 horas** prediz resolução não operatória.",
+   "explicacao": "Contraste no **cólon em até 24 horas** prediz resolução **não operatória**. Se não chegar, discute-se a cirurgia. **Não usar** com suspeita de estrangulamento; **esvaziar o estômago** antes, pelo risco de aspiração.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Pelo ACR (2020), na suspeita de obstrução do delgado aguda de alto grau, o exame geralmente apropriado é:",
+   "enunciado": "Mulher de 39 anos tem episódios repetidos de cólica e distensão que cedem sozinhos. A TC de rotina, fora da crise, é normal. Qual exame é o mais adequado para pesquisar obstrução de baixo grau?",
    "opcoes": [
-    "TC com contraste intravenoso",
-    "Entero-RM",
-    "Trânsito intestinal com bário",
-    "US de abdome"
+    "Enterografia por TC ou RM",
+    "Radiografia simples seriada",
+    "TC sem contraste venoso",
+    "Arteriografia mesentérica",
+    "US com Doppler das alças"
    ],
    "correta": 0,
-   "explicacao": "**TC com contraste intravenoso**; a entero-TC/entero-RM fica para obstrução intermitente/baixo grau.",
+   "explicacao": "Na obstrução **aguda** de alto grau, o exame é a **TC com contraste venoso**. Na **intermitente ou de baixo grau**, a **distensão** do lúmen na **enterografia** ou enteróclise revela estenoses e bandas que a TC comum não mostra (ACR).",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Na obstrução do cólon, acima de qual diâmetro aproximado do ceco aumenta o risco de perfuração?",
+   "enunciado": "Obstrução por câncer do sigmoide. A TC mostra ceco de 11 cm e delgado de calibre normal. Por que essa combinação preocupa?",
    "opcoes": [
-    "9 a 10 cm",
-    "5 cm",
-    "3 cm",
-    "15 cm"
+    "Válvula ileocecal competente impede a descompressão",
+    "Delgado normal indica isquemia já instalada",
+    "Ceco dilatado indica segundo tumor",
+    "Delgado normal exclui obstrução completa",
+    "Válvula incompetente aumenta a pressão no ceco"
    ],
    "correta": 0,
-   "explicacao": "Ceco acima de **~9-10 cm** (Laplace) tem risco de perfuração, sobretudo com **válvula ileocecal competente**.",
+   "explicacao": "Com a válvula **competente**, forma-se **alça fechada** entre ela e o tumor. O **ceco** tem o maior diâmetro e, pela lei de **Laplace**, a maior tensão. Acima de **9 a 10 cm**, sobe o risco de **perfuração**; pneumatose agrava.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Qual a causa mais comum de obstrução do intestino grosso no adulto?",
+   "enunciado": "Homem de 71 anos com distensão progressiva há 3 semanas e perda de peso. TC: cólon dilatado até o descendente e colapsado depois. Qual achado se espera no ponto de transição?",
    "opcoes": [
-    "Carcinoma colorretal",
-    "Volvo do sigmoide",
-    "Diverticulite",
-    "Hérnia inguinal"
+    "Espessamento curto, assimétrico, com ombros",
+    "Redemoinho de vasos do mesossigmoide",
+    "Alvo com gordura e vasos no interior",
+    "Espessamento longo e simétrico em alvo",
+    "Transição sem lesão, com reto cheio de gás"
    ],
    "correta": 0,
-   "explicacao": "**Carcinoma** é a principal causa; volvo e diverticulite vêm depois.",
+   "explicacao": "O **carcinoma** é a principal causa de obstrução do cólon no adulto. Seguem-se **volvo** e **diverticulite**. A perda de peso e a evolução lenta reforçam. O laudo deve citar tumor **sincrônico**, metástases e calibre do **ceco**.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Paciente de 35 anos com ceco muito dilatado deslocado para o quadrante superior esquerdo, em forma de 'feijão', e alças de delgado dilatadas. O diagnóstico e o tratamento são:",
+   "enunciado": "Mulher de 36 anos com dor e distensão súbitas. TC: alça muito dilatada no quadrante superior esquerdo, com a válvula ileocecal junto a ela, delgado dilatado e redemoinho na fossa ilíaca direita. A conduta é:",
    "opcoes": [
-    "Volvo do ceco; cirurgia",
-    "Volvo do sigmoide; descompressão endoscópica",
-    "Síndrome de Ogilvie; neostigmina",
-    "Obstrução do delgado; observação"
+    "Cirurgia",
+    "Descompressão por retossigmoidoscopia",
+    "Neostigmina venosa",
+    "Enema com contraste hidrossolúvel",
+    "Sonda nasogástrica por 72 horas"
    ],
    "correta": 0,
-   "explicacao": "Ceco ectópico no **QSE**, em forma de rim/feijão, em paciente mais jovem: **volvo do ceco**, de tratamento **cirúrgico**.",
+   "explicacao": "É **volvo do ceco**: ceco **ectópico**, com delgado dilatado e **redemoinho** à direita. A descompressão endoscópica **falha** com frequência, e o tratamento é a **ressecção**. No **sigmoide** sem isquemia, começa-se pela endoscopia.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Paciente na UTI após cirurgia ortopédica, com dilatação maciça do cólon direito e TC sem ponto de obstrução mecânica. O diagnóstico é:",
+   "enunciado": "Homem de 74 anos, no 5º dia após artroplastia do quadril, tem distensão sem dor importante. TC: ceco de 10 cm, dilatação até o descendente e nenhuma lesão obstrutiva. Não há isquemia. Após 48 horas de medidas de suporte sem melhora, o próximo passo é:",
    "opcoes": [
-    "Pseudo-obstrução colônica aguda (Ogilvie)",
-    "Volvo do ceco",
-    "Megacólon tóxico",
-    "Carcinoma do cólon direito"
+    "Neostigmina com monitorização cardíaca",
+    "Colectomia total de urgência",
+    "Enema opaco com bário",
+    "Corticoide venoso em dose alta",
+    "Embolização da artéria mesentérica"
    ],
    "correta": 0,
-   "explicacao": "Dilatação maciça **sem causa mecânica** em paciente grave/pós-operatório: **Ogilvie**.",
+   "explicacao": "A **pseudo-obstrução aguda** (**Ogilvie**) começa com suporte: corrigir eletrólitos e suspender opioides. Se falhar ou o ceco passar de **12 cm**, usa-se **neostigmina** (risco de **bradicardia**) e depois **colonoscopia**. Isquemia ou perfuração: cirurgia.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "No enema contrastado de volvo do sigmoide, o afilamento da coluna de contraste no ponto de torção é o sinal:",
+   "enunciado": "Enema com contraste hidrossolúvel em idoso com distensão. A coluna para no retossigmoide e termina em ponta lisa, afilada e curva. O que esse aspecto representa?",
    "opcoes": [
-    "Do bico de pássaro",
-    "Da maçã mordida",
-    "Do cordão",
-    "Da mola em espiral"
+    "Ponto de torção da alça",
+    "Borda superior de um tumor anular",
+    "Ápice de uma invaginação",
+    "Estenose longa por radiação",
+    "Impressão extrínseca do útero"
    ],
    "correta": 0,
-   "explicacao": "**Bico de pássaro** no ponto de torção. Maçã mordida = carcinoma; mola = intussuscepção.",
+   "explicacao": "O **bico de pássaro** marca o ponto de **torção** do **volvo**. **Maçã mordida**: carcinoma. **Mola em espiral**: intussuscepção. A **TC** hoje dispensa o enema e avalia isquemia.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Volvo gástrico mesenteroaxial, comparado ao organoaxial:",
+   "enunciado": "Mulher de 77 anos com hérnia paraesofágica volumosa. O estômago está no tórax, com a grande curvatura acima da pequena. Em comparação ao outro tipo de volvo, este:",
    "opcoes": [
-    "Gira no eixo transversal e é mais propenso a isquemia",
-    "Gira no eixo longo e é o mais comum em idosos com hérnia paraesofágica",
-    "Nunca causa obstrução",
-    "É sempre congênito"
+    "Gira em torno do eixo longo do estômago",
+    "Gira em torno do eixo entre as curvaturas",
+    "É mais comum em lactentes",
+    "Coloca o antro acima da junção esofagogástrica",
+    "Não tem relação com hérnia de hiato"
    ],
    "correta": 0,
-   "explicacao": "**Mesenteroaxial**: eixo transversal, mais em crianças, mais isquemia. **Organoaxial**: eixo longo, idosos com hérnia paraesofágica.",
+   "explicacao": "**Organoaxial**: gira no eixo **longo** (cárdia ao piloro), com a **grande curvatura para cima**; típico do idoso com hérnia **paraesofágica**. **Mesenteroaxial**: eixo entre as curvaturas, com o **antro acima** da junção, mais comum em crianças.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Adulto com intussuscepção do delgado que causa obstrução. A conduta de imagem deve:",
+   "enunciado": "Homem de 60 anos com obstrução do delgado. A TC mostra invaginação íleo-ileal de 9 cm, com nódulo de partes moles no ápice. A conduta mais adequada é:",
    "opcoes": [
-    "Procurar uma cabeça de invaginação (tumor, lipoma, Meckel)",
-    "Considerar sempre idiopática, como na criança",
-    "Indicar redução por enema",
-    "Ignorar, pois é sempre transitória"
+    "Ressecção cirúrgica",
+    "Redução por enema com ar",
+    "Observação e TC em 6 meses",
+    "Corticoide por suspeita de vasculite",
+    "Descompressão por colonoscopia"
    ],
    "correta": 0,
-   "explicacao": "No adulto, a intussuscepção que **obstrui** costuma ter **lesão-guia**. Curtas e transitórias sem obstrução são geralmente irrelevantes.",
+   "explicacao": "No adulto, invaginação **longa**, com **obstrução** e **lesão-guia**, pede **cirurgia**. Causas: metástase (melanoma), GIST, lipoma, Meckel. As **curtas (< 3,5 cm)**, sem obstrução e sem lesão são em geral **transitórias**.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Na embolia da artéria mesentérica superior, é característico:",
+   "enunciado": "Homem de 78 anos com fibrilação atrial e dor abdominal súbita. Na angio-TC, falha de enchimento na mesentérica superior 5 cm após a origem. Quais segmentos costumam ser poupados?",
    "opcoes": [
-    "Êmbolo alguns centímetros após a origem, poupando o jejuno proximal",
-    "Oclusão na origem com isquemia de todo o delgado e cólon direito",
-    "Vasos pérvios e afilados",
-    "Trombo na veia mesentérica superior"
+    "Jejuno proximal e cólon transverso",
+    "Íleo terminal e ceco",
+    "Íleo distal e cólon ascendente",
+    "Todo o íleo, com lesão só do jejuno",
+    "Ceco e apêndice"
    ],
    "correta": 0,
-   "explicacao": "O êmbolo para **distal às primeiras ramificações** (cólica média, jejunais proximais), poupando o **jejuno proximal**. Oclusão na origem = trombose.",
+   "explicacao": "O **êmbolo** se aloja **após a cólica média** e os primeiros ramos jejunais, por isso poupa o **jejuno proximal** e o **cólon transverso**. A **trombose** ocorre na **origem**, sobre placa, e lesa todo o território.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Na suspeita de isquemia mesentérica aguda, o protocolo de TC deve incluir:",
+   "enunciado": "Técnico pergunta qual protocolo usar em idosa com dor abdominal desproporcional ao exame físico. A melhor resposta é:",
    "opcoes": [
-    "Angiotomografia com fases arterial e portal, sem contraste oral positivo",
-    "TC sem contraste apenas",
-    "Contraste oral positivo e fase portal apenas",
-    "Fase tardia de 10 minutos apenas"
+    "Fases arterial e portal, sem contraste oral positivo",
+    "Só fase portal, com contraste oral positivo",
+    "Fase sem contraste e fase tardia de 10 minutos",
+    "Só fase arterial, com contraste retal",
+    "Fase portal após 90 minutos de contraste oral"
    ],
    "correta": 0,
-   "explicacao": "**Angio-TC** arterial + portal; o **contraste oral positivo** mascara a avaliação do realce da parede.",
+   "explicacao": "A fase **arterial** mostra êmbolo, trombo e estenose; a **portal**, as **veias** e o **realce** da parede. O contraste oral **positivo** esconde o realce e **atrasa** o exame. Creatinina alta não deve adiar o estudo.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Na isquemia arterial oclusiva aguda, a parede intestinal na TC tipicamente é:",
+   "enunciado": "Duas TCs de isquemia intestinal. Na primeira, parede fina e sem realce, com alça cheia de gás. Na segunda, parede espessa em alvo, com edema do mesentério e ascite. As causas mais prováveis são, na ordem:",
    "opcoes": [
-    "Fina, com realce ausente ou reduzido",
-    "Espessa, com sinal do alvo e edema mesentérico",
-    "Normal, com realce aumentado",
-    "Calcificada"
+    "Oclusão arterial; trombose venosa",
+    "Trombose venosa; oclusão arterial",
+    "Oclusão arterial; vasoespasmo sem edema",
+    "Reperfusão; oclusão arterial",
+    "Trombose venosa; reperfusão"
    ],
    "correta": 0,
-   "explicacao": "Na **oclusão arterial**: parede **fina** ('papel') sem realce. Espessamento com alvo e edema mesentérico é mais típico da **trombose venosa** ou da reperfusão.",
+   "explicacao": "Na **oclusão arterial**, a parede fica **fina** e **sem realce**. Na **trombose venosa**, há congestão: parede **espessa em alvo**, edema mesentérico e ascite, com **trombo na mesentérica superior**. A **reperfusão** também espessa a parede.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Gás ramificado que chega à periferia do fígado, até 2 cm da cápsula, em paciente com isquemia intestinal, corresponde a:",
+   "enunciado": "TC de paciente com dor intensa e lactato alto: gás em ramos finos que chegam a menos de 2 cm da cápsula hepática. Qual estrutura contém esse gás, e onde procurar a causa?",
    "opcoes": [
-    "Gás na veia porta",
-    "Aerobilia",
-    "Abscesso hepático",
-    "Pneumoperitônio"
+    "Veia porta; nas alças intestinais",
+    "Vias biliares; na papila",
+    "Veias hepáticas; no átrio direito",
+    "Vias biliares; em anastomose bilioentérica",
+    "Artéria hepática; no tronco celíaco"
    ],
    "correta": 0,
-   "explicacao": "**Gás portal** é periférico (fluxo hepatópeto); a **aerobilia** é central, junto ao hilo.",
+   "explicacao": "O gás **portal** segue o fluxo para a **periferia**; a **aerobilia** é **central**, junto ao hilo. Com lactato alto, procurar **pneumatose** e falta de realce. Gás portal também ocorre em causas **benignas**, conforme o quadro.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Qual achado indica necrose intestinal transmural na isquemia mesentérica?",
+   "enunciado": "TC de idoso mostra pneumatose em alças de delgado. Qual combinação mais favorece necrose, e não pneumatose benigna?",
    "opcoes": [
-    "Pneumatose intestinal com gás portomesentérico",
-    "Espessamento parietal leve",
-    "Alças dilatadas cheias de líquido",
-    "Linfonodos mesentéricos"
+    "Gás linear, parede sem realce e gás portomesentérico",
+    "Gás em cistos, parede fina e paciente assintomático",
+    "Gás em cistos, com uso crônico de corticoide",
+    "Gás linear isolado no cólon direito, com DPOC",
+    "Gás em bolhas, com pneumoperitônio antigo e sem dor"
    ],
    "correta": 0,
-   "explicacao": "**Pneumatose** com **gás portal/mesentérico** é sinal tardio de necrose transmural, de mau prognóstico.",
+   "explicacao": "A pneumatose isolada **não** define necrose. Somam risco: padrão **linear**, **realce ausente**, **gás portomesentérico**, líquido livre e **lactato** alto. A forma **cística**, em paciente sem dor, costuma ser **benigna**.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "A colite isquêmica acomete preferencialmente:",
+   "enunciado": "Mulher de 72 anos com dor no lado esquerdo e sangramento após episódio de hipotensão. TC: espessamento em alvo da flexura esplênica ao sigmoide, com reto normal. Por que o reto foi poupado?",
    "opcoes": [
-    "Flexura esplênica e junção retossigmoide",
-    "Reto e canal anal",
-    "Ceco e apêndice",
-    "Todo o cólon de forma contínua"
+    "Recebe também sangue das ilíacas internas",
+    "É irrigado só pela mesentérica superior",
+    "Não tem camada muscular própria",
+    "Tem drenagem direta para a veia porta",
+    "Fica acima da reflexão peritoneal"
    ],
    "correta": 0,
-   "explicacao": "**Divisores de águas**: **flexura esplênica** (Griffiths) e **retossigmoide** (Sudeck); o reto costuma ser poupado.",
+   "explicacao": "O reto recebe ramos da **mesentérica inferior** e das **ilíacas internas** (retais médias e inferiores). A **colite isquêmica** atinge os divisores de águas: **flexura esplênica** (Griffiths) e **retossigmoide** (Sudeck). A maioria melhora com suporte.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Pela diretriz da ESVS (2017), na suspeita de isquemia mesentérica aguda:",
+   "enunciado": "Homem de 80 anos com dor abdominal intensa, fibrilação atrial e creatinina de 2,4 mg/dL. O residente quer hidratar e esperar a função renal melhorar antes da TC. Pela WSES (2017), deve-se:",
    "opcoes": [
-    "A angiotomografia deve ser imediata, sem atraso pela função renal",
-    "Deve-se aguardar a função renal antes da TC",
-    "O US Doppler substitui a TC",
-    "A arteriografia diagnóstica é o primeiro exame"
+    "Fazer a angio-TC sem demora",
+    "Fazer US com Doppler no lugar da TC",
+    "Fazer TC sem contraste e observar",
+    "Dosar D-dímero e liberar se normal",
+    "Fazer angiorressonância em 24 horas"
    ],
    "correta": 0,
-   "explicacao": "**Angio-TC imediata**: o atraso diagnóstico tem mortalidade muito alta, maior que o risco do contraste.",
+   "explicacao": "O **atraso** diagnóstico aumenta muito a mortalidade e pesa mais que o risco renal do contraste. A **angio-TC** é o exame inicial. **Lactato normal não exclui** isquemia; o **D-dímero** é sensível, mas pouco específico.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Pós-operatório de laparotomia há 3 dias, com pequena quantidade de gás livre que diminui em exames seriados. A interpretação é:",
+   "enunciado": "Terceiro dia após laparotomia, paciente sem dor nova. A TC mostra pequeno pneumoperitônio, menor que no exame anterior. Qual mudança faria suspeitar de deiscência?",
    "opcoes": [
-    "Pneumoperitônio pós-operatório esperado",
-    "Deiscência de anastomose certa",
-    "Perfuração de úlcera",
-    "Indicação de reoperação imediata"
+    "Aumento do gás em exames seguidos",
+    "Persistência do gás até o 5º dia",
+    "Gás em posição anterior, sob a parede",
+    "Pequena quantidade de líquido simples",
+    "Íleo com distensão discreta das alças"
    ],
    "correta": 0,
-   "explicacao": "Gás livre é esperado por alguns dias após cirurgia; **aumento** do volume, e não a presença, sugere deiscência.",
+   "explicacao": "Gás livre é **esperado** e diminui em dias; pode durar mais após cirurgia **aberta** e em magros. O **aumento**, a coleção com gás junto à **anastomose** ou o **extravasamento** de contraste sugerem **deiscência**.",
    "ref": "Gore & Levine — Abdome agudo"
   },
   {
-   "enunciado": "Após bypass gástrico em Y de Roux, paciente com dor e sinal do redemoinho mesentérico na TC. A hipótese principal é:",
+   "enunciado": "Mulher de 34 anos, com bypass gástrico há 18 meses e perda de 45 kg, tem dor em cólica intermitente. A TC mostra redemoinho dos vasos mesentéricos, com alças pouco dilatadas. A conduta é:",
    "opcoes": [
-    "Hérnia interna (espaço de Petersen)",
-    "Volvo do sigmoide",
-    "Úlcera marginal perfurada",
-    "Pancreatite aguda"
+    "Exploração cirúrgica, mesmo sem obstrução",
+    "Alta, pois não há dilatação importante",
+    "Endoscopia para tratar úlcera marginal",
+    "Colonoscopia para desfazer o volvo",
+    "Enema com contraste hidrossolúvel"
    ],
    "correta": 0,
-   "explicacao": "**Hérnia interna** pelo espaço de **Petersen** ou pela brecha mesentérica; o redemoinho mesentérico é o sinal mais sensível.",
+   "explicacao": "A perda de peso **alarga os defeitos mesentéricos** e favorece a **hérnia interna** (Petersen, mesojejunal). O **redemoinho** é o sinal mais **sensível**. A TC pode ser pouco alterada, e a suspeita clínica basta para **explorar**.",
    "ref": "Gore & Levine — Abdome agudo"
   }
  ],

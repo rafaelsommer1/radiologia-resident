@@ -51,15 +51,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Homem de 58 anos com dor na fossa ilíaca esquerda e febre. TC coronal na fase portal. Pela classificação WSES, o achado mostrado (bolhas de gás junto ao segmento inflamado, sem abscesso) corresponde ao estágio:",
+   "enunciado": "Homem de 58 anos com dor na fossa ilíaca esquerda e febre, estável, sem peritonite. Observe a TC coronal na fase portal. Não há coleção nem gás a distância. Qual é o estágio WSES e a conduta inicial mais adequada?",
    "opcoes": [
-    "1A",
-    "0",
-    "2B",
-    "4"
+    "1A; tratamento clínico com antibiótico",
+    "0; alta sem necessidade de reavaliação",
+    "2A; drenagem percutânea imediata",
+    "2B; colectomia de urgência",
+    "4; lavagem peritoneal laparoscópica"
    ],
    "correta": 0,
-   "explicacao": "**Bolhas de gás pericólicas** junto ao segmento inflamado, sem abscesso = **WSES 1A** (perfuração coberta). Gás a mais de 5 cm seria 2B; líquido difuso com gás livre, 4.",
+   "explicacao": "**Bolhas de gás pericólicas** a até 5 cm do segmento inflamado, sem abscesso, são **WSES 1A**. O paciente estável recebe **antibiótico** e reavaliação. **2B** é gás a mais de 5 cm; **4**, líquido difuso com gás livre a distância.",
    "ref": "Gore & Levine — Doença diverticular",
    "img": {
     "src": "img/abd_divert_perfurada.jpg",
@@ -70,15 +71,16 @@
    }
   },
   {
-   "enunciado": "TC pélvica axial de paciente assintomático. As múltiplas saculações com gás e contraste no sigmoide, sem densificação da gordura, correspondem a:",
+   "enunciado": "Paciente faz TC da pelve para estadiar neoplasia de próstata. Não tem dor, e os leucócitos são normais. Observe o sigmoide. O que o laudo deve transmitir?",
    "opcoes": [
-    "Diverticulose",
-    "Diverticulite aguda",
-    "Pneumatose intestinal",
-    "Colite pseudomembranosa"
+    "Alteração sem inflamação, sem necessidade de tratamento",
+    "Doença complicada, com indicação de antibiótico oral",
+    "Gás na parede, com suspeita de isquemia do cólon",
+    "Colite infecciosa, com indicação de pesquisa de toxina",
+    "Perfuração coberta, com indicação de internação"
    ],
    "correta": 0,
-   "explicacao": "Saculações além do contorno do cólon **sem inflamação** da gordura: **diverticulose**.",
+   "explicacao": "As saculações com gás e contraste e a **gordura pericólica limpa** indicam **diverticulose**. A maioria nunca terá diverticulite. Na **pneumatose**, o gás fica **dentro** da parede, em faixas ou cistos, e não se comunica com o lúmen.",
    "ref": "Gore & Levine — Doença diverticular",
    "img": {
     "src": "img/abd_diverticulose.jpg",
@@ -89,15 +91,16 @@
    }
   },
   {
-   "enunciado": "Mulher de 60 anos com dor na fossa ilíaca esquerda. A TC mostra espessamento segmentar da transição descendente-sigmoide com densificação da gordura, sem gás extraluminal nem coleção. Pela WSES, trata-se de:",
+   "enunciado": "Mulher de 60 anos, imunocompetente, com dor na fossa ilíaca esquerda há 2 dias, sem febre e tolerando dieta. Observe a TC, sem gás extraluminal nem coleção. Pela AGA (2021), a conduta mais adequada é:",
    "opcoes": [
-    "Estágio 0, diverticulite não complicada",
-    "Estágio 1B",
-    "Estágio 2A",
-    "Estágio 3"
+    "Tratamento ambulatorial e antibiótico seletivo",
+    "Internação e antibiótico venoso por 14 dias",
+    "Drenagem percutânea guiada por tomografia",
+    "Colonoscopia ainda nas primeiras 24 horas",
+    "Sigmoidectomia eletiva após este episódio"
    ],
    "correta": 0,
-   "explicacao": "Somente espessamento e densificação, sem gás, abscesso ou líquido difuso: **estágio 0** (não complicada).",
+   "explicacao": "É diverticulite **não complicada** (WSES 0). A AGA orienta uso **seletivo** de antibiótico: sintomas persistentes, vômitos, PCR ou leucócitos altos, comorbidade, imunossupressão, coleção ou segmento longo. A **colonoscopia** fica para **6 a 8 semanas** depois, se indicada.",
    "ref": "Gore & Levine — Doença diverticular",
    "img": {
     "src": "img/abd_diverticulite.jpg",
@@ -108,231 +111,250 @@
    }
   },
   {
-   "enunciado": "Os divertículos do cólon sigmoide são, em sua maioria:",
+   "enunciado": "Peça de sigmoidectomia mostra saculações formadas só por mucosa e submucosa, em fileiras entre a tênia mesentérica e as antimesentéricas. O que explica essa posição?",
    "opcoes": [
-    "Pseudodivertículos de pulsão, nos pontos de entrada dos vasos retos",
-    "Divertículos verdadeiros congênitos",
-    "Divertículos de tração por linfonodos",
-    "Duplicações intestinais"
+    "Pontos fracos onde os vasos retos cruzam a muscular",
+    "Tração externa por linfonodos calcificados",
+    "Persistência de tecido embrionário nas três camadas",
+    "Ausência focal de plexo mioentérico",
+    "Áreas de cicatriz após isquemia segmentar"
    ],
    "correta": 0,
-   "explicacao": "Herniação da **mucosa e submucosa** pela muscular nos pontos de penetração dos **vasos retos**: pseudodivertículos de pulsão.",
+   "explicacao": "São **pseudodivertículos de pulsão**, nos pontos em que os **vasos retos** penetram a muscular. Essa vizinhança com o vaso explica o **sangramento arterial**. Divertículos **verdadeiros** têm todas as camadas, como o de Meckel.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Pela classificação WSES, um abscesso pericólico de 6 cm corresponde ao estágio:",
+   "enunciado": "Homem de 62 anos com diverticulite e abscesso pélvico de 6 cm na TC, estável e sem gás livre. Há janela percutânea segura. Qual é o estágio WSES e a conduta preferencial?",
    "opcoes": [
-    "2A",
-    "1B",
-    "1A",
-    "3"
+    "2A; antibiótico e drenagem percutânea",
+    "1B; somente antibiótico oral",
+    "1A; observação sem antibiótico",
+    "2B; colectomia de urgência",
+    "3; lavagem peritoneal"
    ],
    "correta": 0,
-   "explicacao": "Abscesso **> 4 cm** = **2A** (≤ 4 cm = 1B). Conduta usual: drenagem percutânea.",
+   "explicacao": "Abscesso **> 4 cm** é **2A**; até 4 cm, **1B**, em geral tratado só com antibiótico. O laudo deve trazer **tamanho, localização e via de acesso** para a drenagem.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Pela WSES, líquido difuso na cavidade com pneumoperitônio a distância corresponde ao estágio:",
+   "enunciado": "Mulher de 74 anos com dor abdominal difusa. A TC mostra sigmoidite, líquido nos quatro quadrantes e gás sob o diafragma. Qual dado separa este estágio WSES do estágio imediatamente anterior?",
    "opcoes": [
-    "4",
-    "3",
-    "2B",
-    "2A"
+    "Gás livre a distância",
+    "Abscesso maior que 4 cm",
+    "Extensão do segmento inflamado",
+    "Presença de fecalito no divertículo",
+    "Espessamento do peritônio pélvico"
    ],
    "correta": 0,
-   "explicacao": "**Líquido difuso com gás livre a distância** = **estágio 4**; sem gás a distância = estágio 3. Indicação cirúrgica.",
+   "explicacao": "**Líquido difuso com gás livre a distância** é **estágio 4**; o mesmo líquido **sem** gás a distância é **3**. Nos dois, a avaliação cirúrgica é imediata.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Pela classificação de Hinchey, peritonite fecal é o estágio:",
+   "enunciado": "Na cirurgia de uma diverticulite perfurada, encontra-se pus livre em toda a cavidade, sem fezes. Qual é o estágio de Hinchey e a principal limitação da TC nessa classificação?",
    "opcoes": [
-    "IV",
-    "III",
-    "II",
-    "I"
+    "III; a TC não separa bem pus de conteúdo fecal",
+    "IV; a TC não detecta gás livre em pequena quantidade",
+    "II; a TC não mede abscessos pélvicos",
+    "I; a TC não identifica a gordura inflamada",
+    "III; a TC não identifica o segmento perfurado"
    ],
    "correta": 0,
-   "explicacao": "Hinchey: I abscesso pericólico; II abscesso pélvico/a distância; III peritonite **purulenta**; **IV peritonite fecal**.",
+   "explicacao": "**Hinchey**: I, abscesso pericólico; II, abscesso pélvico ou a distância; **III**, peritonite **purulenta**; **IV**, **fecal**. A diferença entre III e IV é **cirúrgica**; por isso a WSES criou estágios baseados na TC.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Homem de 65 anos com pneumatúria e infecções urinárias de repetição. A TC mostra gás na bexiga (sem cateterismo) e espessamento focal da parede vesical junto a um sigmoide com divertículos. O diagnóstico é:",
+   "enunciado": "Homem de 65 anos com infecções urinárias de repetição e eliminação de gás na urina. Nunca foi sondado. Qual conjunto de achados na TC confirma melhor a causa mais provável?",
    "opcoes": [
-    "Fístula colovesical",
-    "Cistite enfisematosa isolada",
-    "Carcinoma de bexiga",
-    "Refluxo vesicoureteral"
+    "Gás na bexiga e parede espessa junto ao sigmoide doente",
+    "Gás na parede da bexiga em diabético descompensado",
+    "Massa polipoide vesical com realce arterial",
+    "Divertículo vesical com cálculo no interior",
+    "Espessamento difuso com calcificação da parede vesical"
    ],
    "correta": 0,
-   "explicacao": "**Gás na bexiga** sem instrumentação + espessamento junto ao sigmoide doente: **fístula colovesical**, a fístula diverticular mais comum, sobretudo em homens.",
+   "explicacao": "A **fístula colovesical** é a fístula diverticular mais comum. Sinais: **gás na bexiga** sem instrumentação, **espessamento focal** da parede e aderência ao sigmoide. Gás **na parede** sugere **cistite enfisematosa**. O contraste retal pode ajudar.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Por que a fístula colovesical diverticular é menos comum em mulheres?",
+   "enunciado": "Mulher de 70 anos com diverticulite crônica elimina gás e fezes pela vagina. Qual antecedente cirúrgico mais favorece essa complicação?",
    "opcoes": [
-    "O útero se interpõe entre o sigmoide e a bexiga",
-    "As mulheres não têm divertículos",
-    "A bexiga feminina tem parede mais espessa",
-    "O sigmoide feminino é retroperitoneal"
+    "Histerectomia",
+    "Apendicectomia",
+    "Colecistectomia",
+    "Nefrectomia esquerda",
+    "Herniorrafia inguinal"
    ],
    "correta": 0,
-   "explicacao": "O **útero** protege a bexiga; em **histerectomizadas** aumentam as fístulas colovesicais e colovaginais.",
+   "explicacao": "O **útero** se interpõe entre o sigmoide, a bexiga e a vagina. Após **histerectomia**, aumentam as fístulas **colovaginais** e **colovesicais**. Na TC, procurar gás e contraste na vagina e o segmento de sigmoide aderido à cúpula.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Qual achado na TC favorece carcinoma em vez de diverticulite?",
+   "enunciado": "TC de homem de 66 anos com espessamento do sigmoide e alguns divertículos. Qual conjunto de achados mais aumenta a suspeita de carcinoma?",
    "opcoes": [
-    "Segmento curto com ombros e linfonodos pericólicos aumentados",
-    "Segmento longo com líquido na raiz do mesentério",
-    "Ingurgitamento dos vasos mesentéricos",
-    "Divertículos inflamados no segmento"
+    "Segmento curto, transição abrupta e linfonodos pericólicos",
+    "Segmento longo, transição gradual e líquido no mesossigmoide",
+    "Parede em alvo, vasos ingurgitados e gordura densa",
+    "Divertículo hiperdenso, com gordura densa ao redor",
+    "Segmento longo, parede simétrica e fáscia espessada"
    ],
    "correta": 0,
-   "explicacao": "**Segmento curto**, **ombros** e **linfonodos** favorecem câncer; segmento longo, líquido na raiz do mesentério e ingurgitamento vascular favorecem diverticulite.",
+   "explicacao": "**Câncer**: segmento **curto**, bordas em **ombro**, perda da estratificação e **linfonodos**. **Diverticulite**: segmento **> 10 cm**, **líquido na raiz** do mesossigmoide e ingurgitamento vascular. Há sobreposição, e a **colonoscopia** decide.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Paciente com diverticulite, febre persistente e abscessos hepáticos. A TC mostra trombo na veia mesentérica inferior. O diagnóstico é:",
+   "enunciado": "Paciente tratado de diverticulite mantém febre alta. A TC mostra múltiplas lesões hepáticas hipodensas com realce periférico. Qual vaso deve ser examinado com atenção no trajeto entre o cólon doente e o fígado?",
    "opcoes": [
-    "Pileflebite",
-    "Trombose venosa por neoplasia",
-    "Síndrome de Budd-Chiari",
-    "Colite isquêmica"
+    "Veia mesentérica inferior",
+    "Veia gonadal esquerda",
+    "Artéria gástrica esquerda",
+    "Veia ilíaca interna",
+    "Artéria esplênica"
    ],
    "correta": 0,
-   "explicacao": "**Pileflebite**: tromboflebite séptica mesentérica/portal, complicação de diverticulite ou apendicite, com abscessos hepáticos.",
+   "explicacao": "O sigmoide drena para a **veia mesentérica inferior**, a esplênica e a **porta**. **Pileflebite** é a tromboflebite séptica desse sistema: trombo, gás ou parede realçada, com **abscessos hepáticos**. Trata-se com antibiótico; a anticoagulação é individualizada.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Idoso com hematoquezia volumosa. Na angiotomografia, onde se espera encontrar o sangramento diverticular e como ele aparece?",
+   "enunciado": "Homem de 76 anos com hematoquezia volumosa e indolor. A angio-TC mostra foco denso no lúmen do cólon ascendente na fase arterial. Qual comportamento na fase portal confirma sangramento ativo?",
    "opcoes": [
-    "Frequentemente no cólon direito, como extravasamento de contraste que aumenta entre as fases",
-    "Sempre no sigmoide, como gás extraluminal",
-    "Em qualquer local, como espessamento parietal sem extravasamento",
-    "No reto, como trombose venosa"
+    "Aumenta e muda de forma",
+    "Mantém tamanho e densidade",
+    "Já estava presente na fase sem contraste",
+    "Acompanha a densidade da veia cava, sem mudar de forma",
+    "Desaparece sem deixar conteúdo denso no lúmen"
    ],
    "correta": 0,
-   "explicacao": "Sangramento **arterial**, muitas vezes no **cólon direito**; na angio-TC, **extravasamento** na fase arterial que cresce e muda de forma na fase portal.",
+   "explicacao": "O **extravasamento** cresce e muda de forma entre as fases. Foco igual nas três fases é **material denso** prévio. O sangramento diverticular é **arterial**, indolor e com frequência vem do **cólon direito**. A angiodisplasia mostra tufo vascular e veia de drenagem precoce.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Qual método detecta as menores taxas de sangramento gastrointestinal?",
+   "enunciado": "Paciente com hematoquezia intermitente, estável, com colonoscopia e angio-TC negativas. Qual exame detecta fluxos menores de sangramento, e qual é sua principal desvantagem?",
    "opcoes": [
-    "Cintilografia com hemácias marcadas (~0,1 mL/min)",
-    "Angiografia convencional (~0,5-1 mL/min)",
-    "Angiotomografia (~0,3-0,5 mL/min)",
-    "Colonoscopia de urgência"
+    "Cintilografia com hemácias marcadas; localiza com menos precisão",
+    "Angiografia por cateter; não permite tratamento",
+    "Angiografia por cateter; localiza com menos precisão",
+    "Enterografia por TC; exige sangramento volumoso",
+    "Cintilografia com hemácias marcadas; só vale nos primeiros 5 minutos"
    ],
    "correta": 0,
-   "explicacao": "Cintilografia ~0,1 mL/min (mais sensível, localiza pior); angio-TC ~0,3-0,5; angiografia ~0,5-1 mL/min (permite embolizar).",
+   "explicacao": "A **cintilografia** detecta cerca de **0,1 mL/min** e permite imagens por horas, útil no sangramento **intermitente**. A angio-TC detecta cerca de **0,3 a 0,5** e localiza melhor. A **angiografia** (0,5 a 1) permite **embolizar**.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Pelas diretrizes WSES 2020, abscesso diverticular pequeno (≤ 4 cm) em paciente estável é tratado preferencialmente com:",
+   "enunciado": "Homem de 50 anos, estável, tem diverticulite com abscesso pericólico de 2,5 cm. Pela WSES (2020), a conduta inicial é:",
    "opcoes": [
-    "Antibióticos",
-    "Colectomia de urgência",
+    "Antibiótico e reavaliação clínica",
     "Drenagem percutânea obrigatória",
-    "Observação sem tratamento"
+    "Sigmoidectomia com colostomia",
+    "Drenagem por via laparoscópica",
+    "Observação sem antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Abscessos pequenos: **antibiótico**; maiores: **drenagem percutânea**; peritonite difusa: cirurgia.",
+   "explicacao": "Abscessos **pequenos** (até cerca de **4 a 5 cm**) respondem a **antibiótico** isolado. Nos maiores, soma-se **drenagem percutânea**. Falha clínica ou peritonite leva à cirurgia.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Pela revisão da AGA (2021), na diverticulite aguda não complicada em imunocompetente, os antibióticos:",
+   "enunciado": "Diverticulite não complicada na TC. Em qual paciente a AGA (2021) recomenda antibiótico, e não apenas tratamento de suporte?",
    "opcoes": [
-    "Devem ser usados seletivamente, não de rotina",
-    "São sempre obrigatórios por 14 dias",
-    "São contraindicados",
-    "Devem ser substituídos por cirurgia"
+    "Transplantado renal em uso de imunossupressor",
+    "Homem de 45 anos com dor leve e PCR normal",
+    "Mulher de 60 anos com segundo episódio leve",
+    "Homem de 52 anos com divertículos no cólon direito",
+    "Mulher de 40 anos com índice de massa corporal de 31"
    ],
    "correta": 0,
-   "explicacao": "A AGA recomenda uso **seletivo** de antibióticos nos casos não complicados de imunocompetentes.",
+   "explicacao": "Na forma **não complicada** do **imunocompetente**, o antibiótico é **seletivo**. **Imunossuprimidos** devem recebê-lo: têm sinais clínicos discretos e maior risco de **perfuração**.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Após um episódio de diverticulite complicada tratado clinicamente, a recomendação é:",
+   "enunciado": "Homem de 57 anos teve diverticulite com abscesso, já resolvida. Nunca fez colonoscopia. Qual é a orientação e o motivo principal?",
    "opcoes": [
-    "Colonoscopia, se não houver exame recente de qualidade",
-    "Nenhum seguimento",
-    "Enema opaco anual",
-    "RM de pelve a cada 3 meses"
+    "Colonoscopia em 6 a 8 semanas, para excluir câncer",
+    "Colonoscopia imediata, para retirar o fecalito",
+    "TC a cada 3 meses, para detectar novo abscesso",
+    "Enema opaco anual, para contar divertículos",
+    "Nenhum exame, pois a TC já excluiu câncer"
    ],
    "correta": 0,
-   "explicacao": "O risco de **câncer** mascarado é maior nas formas complicadas: **colonoscopia** após a resolução.",
+   "explicacao": "O **carcinoma** pode simular diverticulite, com risco maior nas formas **complicadas**. A colonoscopia é feita após a resolução, em geral em **6 a 8 semanas**, se não houver exame recente de boa qualidade.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Paciente asiático de 35 anos com dor na fossa ilíaca direita. TC com apêndice normal e espessamento do ceco com divertículo inflamado. A hipótese é:",
+   "enunciado": "Homem de 35 anos, de origem japonesa, com dor na fossa ilíaca direita e leucocitose. Na TC, qual achado permite evitar uma apendicectomia desnecessária?",
    "opcoes": [
-    "Diverticulite do cólon direito",
-    "Apendicite aguda",
-    "Tiflite",
-    "Doença de Crohn"
+    "Apêndice normal e divertículo cecal inflamado",
+    "Ceco espessado com apêndice não identificado",
+    "Linfonodos no mesentério de 6 mm",
+    "Líquido livre na escavação retovesical",
+    "Densificação da gordura junto ao apêndice de 11 mm"
    ],
    "correta": 0,
-   "explicacao": "Mais comum em **asiáticos** e jovens, a diverticulite direita simula apendicite; o **apêndice normal** ajuda no diagnóstico.",
+   "explicacao": "A **diverticulite direita** é mais comum em **asiáticos** e em jovens. A chave é ver o **apêndice normal** e o divertículo como centro da inflamação. O tratamento costuma ser **clínico**. **Tiflite** ocorre em neutropênicos.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Estrutura cheia de gás de 12 cm ligada ao sigmoide, com parede fina. A hipótese é:",
+   "enunciado": "Homem de 68 anos com desconforto abdominal. A TC mostra cavidade cheia de gás, de 12 cm, com parede fina e lisa, junto à borda antimesentérica do sigmoide, que tem calibre normal. A conduta usual é:",
    "opcoes": [
-    "Divertículo gigante do sigmoide",
-    "Volvo de sigmoide",
-    "Pneumatose cistoide",
-    "Abscesso com gás"
+    "Ressecção eletiva, pelo risco de complicações",
+    "Descompressão endoscópica de urgência",
+    "Drenagem percutânea com cateter",
+    "Antibiótico até o gás desaparecer",
+    "Neostigmina com monitorização"
    ],
    "correta": 0,
-   "explicacao": "**Divertículo gigante** do sigmoide: cavidade de gás por mecanismo valvular, com risco de torção e perfuração.",
+   "explicacao": "O **divertículo gigante** (> 4 cm) cresce por mecanismo **valvular** e pode perfurar, torcer ou inflamar; em geral se faz **ressecção**. No **volvo**, a própria alça está dilatada e torcida. No **abscesso**, a parede é espessa e há inflamação.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Inflamação da mucosa entre os divertículos do sigmoide, poupando o reto, que simula doença inflamatória intestinal, é chamada de:",
+   "enunciado": "Paciente de 63 anos com diarreia e sangue nas fezes. A colonoscopia mostra inflamação restrita ao sigmoide, entre os óstios diverticulares, com reto e cólon proximal normais. Qual dado mais afasta retocolite ulcerativa?",
    "opcoes": [
-    "Colite segmentar associada à diverticulose (SCAD)",
-    "Retocolite ulcerativa",
-    "Colite isquêmica",
-    "Colite pseudomembranosa"
+    "Reto poupado",
+    "Idade acima de 60 anos",
+    "Presença de sangue nas fezes",
+    "Inflamação limitada à mucosa",
+    "Ausência de fístula"
    ],
    "correta": 0,
-   "explicacao": "**SCAD**: inflamação mucosa interdiverticular no sigmoide, reto poupado.",
+   "explicacao": "A **colite segmentar associada à diverticulose** (**SCAD**) inflama a mucosa **entre** os divertículos e **poupa o reto**. A **retocolite** começa no reto e sobe de forma contínua. **Crohn** faz lesões salteadas, com íleo ou períneo.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "O espessamento da camada muscular do sigmoide na doença diverticular, com aspecto 'em dente de serra' no enema opaco, é a:",
+   "enunciado": "Enema opaco de rotina mostra sigmoide curto, com pregas espessas e próximas, em aspecto serrilhado, e divertículos. Não há dor nem febre. A alteração da parede corresponde a:",
    "opcoes": [
-    "Miocose",
-    "Pneumatose",
-    "Linite plástica",
-    "Hipertrofia de Brunner"
+    "Hipertrofia e encurtamento da muscular",
+    "Infiltração submucosa por carcinoma",
+    "Edema agudo por inflamação pericólica",
+    "Fibrose transmural por isquemia",
+    "Hemorragia submucosa por anticoagulante"
    ],
    "correta": 0,
-   "explicacao": "**Miocose**: hipertrofia muscular com encurtamento do sigmoide; pode existir sem inflamação.",
+   "explicacao": "A **miocose** é o espessamento da **muscular circular** com encurtamento das tênias, e pode existir **sem inflamação**. Na TC, a parede é espessa com **gordura limpa**. **Linite plástica** é rígida e apaga as pregas.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Qual achado distingue melhor a diverticulite do simples espessamento muscular da diverticulose na TC?",
+   "enunciado": "TC de mulher com dor abdominal inespecífica mostra parede do sigmoide de 6 mm e vários divertículos. Qual achado adicional é necessário para diagnosticar inflamação aguda?",
    "opcoes": [
     "Densificação da gordura pericólica",
-    "Presença de divertículos",
-    "Espessamento simétrico da parede",
-    "Contraste oral nos divertículos"
+    "Contraste oral dentro dos divertículos",
+    "Encurtamento do sigmoide",
+    "Mais de 20 divertículos no segmento",
+    "Parede simétrica com realce homogêneo"
    ],
    "correta": 0,
-   "explicacao": "O espessamento muscular ocorre sem inflamação; a **densificação da gordura pericólica** indica diverticulite.",
+   "explicacao": "A **hipertrofia muscular** espessa a parede sem inflamação. O sinal mais útil da diverticulite é a **densificação da gordura**, em geral **desproporcional** ao espessamento da parede, junto a um divertículo inflamado.",
    "ref": "Gore & Levine — Doença diverticular"
   },
   {
-   "enunciado": "Na angiotomografia para hemorragia digestiva baixa, por que se faz a fase sem contraste?",
+   "enunciado": "Angio-TC para hemorragia digestiva baixa foi feita sem a fase pré-contraste. Há foco denso no ceco na fase arterial. Qual erro fica mais provável?",
    "opcoes": [
-    "Para não confundir material hiperdenso preexistente (fecalito, contraste oral) com extravasamento",
-    "Para medir o volume de sangue perdido",
-    "Para reduzir a dose de radiação",
-    "Para avaliar a função renal"
+    "Confundir resíduo denso com sangramento",
+    "Subestimar o calibre da artéria mesentérica",
+    "Perder uma veia de drenagem precoce",
+    "Confundir pólipo com fecalito não calcificado",
+    "Superestimar o volume de sangue perdido"
    ],
    "correta": 0,
-   "explicacao": "A fase **sem contraste** evita interpretar como sangramento um material já hiperdenso no lúmen.",
+   "explicacao": "A fase **sem contraste** mostra resíduos já **hiperdensos** (contraste oral, comprimido, fecalito) e **coágulo sentinela**. Na **dupla energia**, a imagem virtual sem contraste pode substituí-la. Não se dá contraste oral positivo.",
    "ref": "Gore & Levine — Doença diverticular"
   }
  ],
