@@ -26,15 +26,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Esofagograma e TC (imagem): massa lisa que se projeta no lúmen com ângulo obtuso com a parede. Diagnóstico mais provável:",
+   "enunciado": "Observe o esofagograma e a TC com massa lisa em ângulo obtuso. A ecoendoscopia mostra lesão escura na quarta camada, de 2 cm, sem sintomas. A conduta é:",
    "opcoes": [
-    "Leiomioma",
-    "Carcinoma epidermoide",
-    "Papiloma escamoso",
-    "Pólipo inflamatório"
+    "Não tratar",
+    "Esofagectomia",
+    "Quimioterapia",
+    "Imatinibe",
+    "Radioterapia"
    ],
    "correta": 0,
-   "explicacao": "Padrão submucoso clássico.",
+   "explicacao": "**Leiomioma**: **submucoso**, **muscular própria**, homogêneo. Assintomático e típico: a ESGE não recomenda seguir. Sintoma ou dúvida: **enucleação** ou biópsia por agulha.",
    "ref": "Gore & Levine — Tumores benignos do esôfago",
    "img": {
     "src": "img/rf_tc_leiomioma_esofago.jpg",
@@ -45,15 +46,16 @@
    }
   },
   {
-   "enunciado": "TC axial (imagem): tumor estromal do esôfago. Localização mais comum do GIST esofágico:",
+   "enunciado": "Observe a TC do GIST do esôfago. Comparado ao leiomioma, a cirurgia indicada para o GIST difere por ser:",
    "opcoes": [
-    "Terço distal",
-    "Esôfago cervical",
-    "Junção faringoesofágica",
-    "Terço proximal"
+    "Ressecção com margem",
+    "Enucleação simples",
+    "Só observação",
+    "Dilatação",
+    "Miotomia"
    ],
    "correta": 0,
-   "explicacao": "GIST esofágico é raro.",
+   "explicacao": "**GIST** esofágico: raro, **terço distal**, risco **maligno**. Enuclear pode romper a cápsula. Por isso vale obter **tecido** antes. **Imatinibe** se risco alto.",
    "ref": "Gore & Levine — Tumores benignos do esôfago",
    "img": {
     "src": "img/tc_gist_esofago.jpg",
@@ -64,15 +66,16 @@
    }
   },
   {
-   "enunciado": "TC e ecoendoscopia (imagem): lesão intraluminal mole envolvida por contraste. Origem típica:",
+   "enunciado": "Observe a TC e a ecoendoscopia da lesão mole na luz. O endoscopista não achou o ponto de fixação. Ele costuma ficar:",
    "opcoes": [
-    "Esôfago cervical, abaixo do cricofaríngeo",
-    "Junção esofagogástrica",
-    "Terço médio",
-    "Cárdia"
+    "Logo abaixo do cricofaríngeo",
+    "Na carina",
+    "No hiato",
+    "Na junção",
+    "No fundo do estômago junto à cárdia"
    ],
    "correta": 0,
-   "explicacao": "Pólipo fibrovascular.",
+   "explicacao": "O **pedículo** nasce no esôfago **cervical** e passa sem ser visto, pois a mucosa é normal. Achar a base define a via: **cervical** ou endoscópica.",
    "ref": "Gore & Levine — Tumores benignos do esôfago",
    "img": {
     "src": "img/tc_eus_polipo_fibrovascular.jpg",
@@ -83,15 +86,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): pequena lesão submucosa esofágica com −84 UH. Diagnóstico:",
+   "enunciado": "Observe a TC da lesão com -84 UH. Se tivesse septos grossos e áreas de 40 UH, a conduta mudaria porque pode ser:",
    "opcoes": [
-    "Lipoma",
+    "Lipossarcoma",
     "Leiomioma",
-    "Cisto de duplicação",
-    "GIST"
+    "Cisto",
+    "Varizes",
+    "Papiloma"
    ],
    "correta": 0,
-   "explicacao": "Densidade de gordura é diagnóstica.",
+   "explicacao": "**Lipoma** puro: **gordura** homogênea, sem seguimento. Septo **> 2 mm** ou nódulo sólido: **lipossarcoma**: testar **MDM2** e ressecar.",
    "ref": "Gore & Levine — Tumores benignos do esôfago",
    "img": {
     "src": "img/tc_lipoma_esofago.jpg",
@@ -102,15 +106,16 @@
    }
   },
   {
-   "enunciado": "TC axial e coronal (imagem): lesão submucosa no esôfago distal com densidade de gordura. Conduta se assintomática e típica:",
+   "enunciado": "Observe a TC da lesão gordurosa no esôfago distal. O paciente não tem sintomas. Pela ESGE, o controle deve ser:",
    "opcoes": [
-    "Sem necessidade de seguimento",
-    "Esofagectomia",
-    "Quimioterapia",
-    "Biópsia cirúrgica obrigatória"
+    "Nenhum",
+    "A cada 3 meses",
+    "TC anual",
+    "PET em 6 meses",
+    "Endoscopia por 10 anos"
    ],
    "correta": 0,
-   "explicacao": "ESGE: não seguir lipomas típicos.",
+   "explicacao": "**Lipoma**, leiomioma, células granulares, schwannoma com diagnóstico **claro**: sem seguimento. Na endoscopia, cede como **travesseiro**.",
    "ref": "Gore & Levine — Tumores benignos do esôfago",
    "img": {
     "src": "img/tc_lipoma_esofago_cor.jpg",
@@ -121,135 +126,146 @@
    }
   },
   {
-   "enunciado": "Tumor mesenquimal benigno mais comum do esôfago:",
+   "enunciado": "Lesão submucosa no esôfago e outra no estômago, em pacientes diferentes. Os tumores mesenquimais mais prováveis são:",
+   "opcoes": [
+    "Leiomioma e GIST",
+    "GIST e leiomioma",
+    "GIST nos dois",
+    "Lipoma e GIST",
+    "Schwannoma nos dois"
+   ],
+   "correta": 0,
+   "explicacao": "No **esôfago**, predomina o **leiomioma**; no **estômago**, o **GIST**. No esôfago: homogêneo, sem úlcera, pouco FDG. Diferença por **KIT** e desmina.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Esofagograma: falha de 3 cm com contorno liso, ângulos obtusos e pregas que se abrem ao redor. A biópsia superficial tende a mostrar:",
+   "opcoes": [
+    "Mucosa normal",
+    "Carcinoma",
+    "Hifas",
+    "Eosinófilos",
+    "Metaplasia"
+   ],
+   "correta": 0,
+   "explicacao": "A lesão está **sob** a mucosa. Usar **ecoendoscopia** com agulha. **Extrínseca**: centro **fora** da parede, sombra na TC. **Carcinoma**: mucosa irregular.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Radiografia de tórax: massa no mediastino posterior baixo com cálcio amorfo. O esofagograma mostra lesão submucosa. O diagnóstico é:",
    "opcoes": [
     "Leiomioma",
     "GIST",
-    "Lipoma",
-    "Hemangioma"
+    "Carcinoma",
+    "Cisto",
+    "Varizes"
    ],
    "correta": 0,
-   "explicacao": "No estômago predomina o GIST.",
+   "explicacao": "É o tumor do esôfago que mais **calcifica**, embora pouco comum. **Hemangioma**: **flebólitos**. Cisto: borda fina.",
    "ref": "Gore & Levine — Tumores benignos do esôfago"
   },
   {
-   "enunciado": "Característica de lesão submucosa no esofagograma:",
+   "enunciado": "Ecoendoscopia: nódulo escuro de 8 mm na segunda camada do esôfago. A retirada por endoscopia é possível porque ele vem da:",
    "opcoes": [
-    "Contorno liso com ângulos obtusos e mucosa preservada",
-    "Contorno irregular com ângulo agudo",
-    "Ulceração extensa",
-    "Retenção de bário na superfície"
+    "Muscular da mucosa",
+    "Muscular própria",
+    "Adventícia",
+    "Submucosa profunda",
+    "Gordura"
    ],
    "correta": 0,
-   "explicacao": "Ombros suaves.",
+   "explicacao": "Leiomioma pequeno pode vir da **muscular da mucosa** (**2ª**). O comum é da **muscular própria** (**4ª**): enucleação cirúrgica ou por túnel.",
    "ref": "Gore & Levine — Tumores benignos do esôfago"
   },
   {
-   "enunciado": "Tumor benigno esofágico que pode calcificar:",
+   "enunciado": "Moça com surdez e hematúria tem parede do esôfago distal grossa por músculo e junção estreita. O diagnóstico errado mais comum é:",
    "opcoes": [
-    "Leiomioma",
-    "Papiloma",
-    "Pólipo inflamatório",
-    "Adenoma"
-   ],
-   "correta": 0,
-   "explicacao": "Calcificação em massa do mediastino posterior.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Camada de origem habitual do leiomioma na ecoendoscopia:",
-   "opcoes": [
-    "Muscular própria (4ª camada)",
-    "Mucosa superficial",
-    "Submucosa (3ª)",
-    "Adventícia"
-   ],
-   "correta": 0,
-   "explicacao": "Às vezes muscular da mucosa (2ª).",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Leiomiomatose esofágica difusa associa-se a:",
-   "opcoes": [
-    "Síndrome de Alport",
-    "Síndrome de Peutz-Jeghers",
-    "Síndrome de Cowden",
-    "Neurofibromatose tipo 2"
-   ],
-   "correta": 0,
-   "explicacao": "Pode simular acalasia.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Achado que favorece GIST em vez de leiomioma:",
-   "opcoes": [
-    "Massa grande, heterogênea e ulcerada, ávida por FDG",
-    "Lesão pequena e homogênea",
-    "Calcificação",
-    "Localização no terço médio em jovem"
-   ],
-   "correta": 0,
-   "explicacao": "Diagnóstico é imuno-histoquímico.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Marcadores imuno-histoquímicos do GIST:",
-   "opcoes": [
-    "KIT (CD117) e DOG1",
-    "Desmina e actina apenas",
-    "S-100 isolado",
-    "CK7/CK20"
-   ],
-   "correta": 0,
-   "explicacao": "Leiomioma: desmina e actina.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Segundo a ESGE, deve-se obter tecido em lesão subepitelial com aspecto de GIST:",
-   "opcoes": [
-    "Maior que 20 mm ou com sinais de alto risco",
-    "Qualquer lesão menor que 5 mm",
-    "Apenas lesões calcificadas",
-    "Nunca"
-   ],
-   "correta": 0,
-   "explicacao": "Diretriz de 2022.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Complicação potencialmente fatal do pólipo fibrovascular:",
-   "opcoes": [
-    "Asfixia por regurgitação do pólipo",
-    "Perfuração",
-    "Fístula aortoesofágica",
-    "Hemorragia maciça sempre"
-   ],
-   "correta": 0,
-   "explicacao": "Pólipo pediculado longo.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Pólipos fibrovasculares gigantes, à luz da genética:",
-   "opcoes": [
-    "Muitos são lipossarcomas bem diferenciados (MDM2)",
-    "São sempre hamartomas",
-    "São GIST",
-    "São papilomas"
-   ],
-   "correta": 0,
-   "explicacao": "Papke e Hornick.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Esofagograma (imagem): tumor intraluminal que ocupa quase todo o comprimento do esôfago, com contrações circulares/espirais reacionais. Diagnóstico:",
-   "opcoes": [
-    "Pólipo fibrovascular",
-    "Leiomioma",
+    "Acalasia",
+    "Barrett",
+    "Candidíase",
     "Varizes",
-    "Esofagite por Candida"
+    "Zenker"
    ],
    "correta": 0,
-   "explicacao": "Pode simular bolo alimentar.",
+   "explicacao": "**Leiomiomatose difusa** com **Alport** (***COL4A5/A6***). Também em vulva e traqueia. TC: parede **muito** espessa. Família: triagem.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Duas lesões submucosas do esôfago: A tem 2 cm, igual, SUV de 1,8; B tem 7 cm, com úlcera e SUV de 9. A que precisa de tecido é:",
+   "opcoes": [
+    "B",
+    "A",
+    "As duas igualmente",
+    "Nenhuma",
+    "A que calcifica"
+   ],
+   "correta": 0,
+   "explicacao": "**GIST**: grande, **heterogêneo**, **úlcera**, muito **FDG**. O leiomioma também pode captar um pouco. **Imuno-histoquímica** fecha.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Punção de massa do esôfago: células fusiformes com desmina positiva e KIT negativo. O tumor é:",
+   "opcoes": [
+    "Leiomioma",
+    "GIST",
+    "Schwannoma",
+    "Melanoma",
+    "Carcinoma fusiforme"
+   ],
+   "correta": 0,
+   "explicacao": "**GIST**: **KIT** e **DOG1**. **Leiomioma**: **desmina** e actina. **Schwannoma** e células granulares: **S100**. **Fusiforme**: citoqueratina.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Qual lesão subepitelial precisa de biópsia, segundo a ESGE (2022)?",
+   "opcoes": [
+    "Aspecto de GIST com 28 mm",
+    "Lipoma típico de 30 mm",
+    "Leiomioma típico de 12 mm",
+    "Pâncreas ectópico típico",
+    "Célula granular já confirmada"
+   ],
+   "correta": 0,
+   "explicacao": "Obter **tecido** se parece **GIST** e tem **> 20 mm**, sinais de **alto risco** ou vai ser operada. Menores: controle.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Homem sente algo subir à boca ao tossir e o engole de volta. A urgência vem do risco de:",
+   "opcoes": [
+    "Asfixia",
+    "Embolia",
+    "Sepse",
+    "Volvo",
+    "Hemólise"
+   ],
+   "correta": 0,
+   "explicacao": "Pólipo **pediculado** pode cair na **laringe**. Em uma revisão, **7 de 11** não tratados morreram assim (Ferrari, 2021). Não adiar a retirada.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Peça de \"pólipo fibrovascular gigante\" com amplificação de MDM2. O diagnóstico correto passa a ser:",
+   "opcoes": [
+    "Lipossarcoma bem diferenciado",
+    "Lipoma pleomórfico benigno",
+    "GIST",
+    "Leiomiossarcoma",
+    "Hamartoma"
+   ],
+   "correta": 0,
+   "explicacao": "Papke e Hornick (2021): muitos dos **gigantes** são **lipossarcomas**. Pode **recidivar**: margem e seguimento longo.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Observe o tumor que ocupa quase todo o esôfago. Que dado do esofagograma o separa de bolo alimentar parado?",
+   "opcoes": [
+    "Pedículo no esôfago cervical",
+    "Menisco em cima",
+    "Ausência de dor ao engolir",
+    "Bolhas de ar",
+    "Tamanho pequeno"
+   ],
+   "correta": 0,
+   "explicacao": "**Fibrovascular**: longo, liso, **móvel**, preso no **alto**. **Bolo**: início súbito, some após retirada. Contrações em volta tentam empurrar a massa.",
    "ref": "Gore & Levine — Tumores benignos do esôfago",
    "img": {
     "src": "img/rf_polipo_fibrovascular.jpg",
@@ -260,27 +276,29 @@
    }
   },
   {
-   "enunciado": "Lesão submucosa esofágica com septos espessos e nódulos sólidos em meio à gordura sugere:",
+   "enunciado": "Massa com gordura no esôfago, 9 cm, septos grossos e nódulo que realça. A amostra deve vir do:",
    "opcoes": [
-    "Lipossarcoma",
-    "Lipoma simples",
-    "Leiomioma",
-    "Cisto de duplicação"
+    "Nódulo sólido",
+    "Centro gorduroso",
+    "Muco",
+    "Linfonodo distante",
+    "Epitélio"
    ],
    "correta": 0,
-   "explicacao": "Componente sólido é alerta.",
+   "explicacao": "A gordura parece **lipoma** na biópsia. O **sólido** mostra a parte **desdiferenciada**. Pedir **MDM2/CDK4**.",
    "ref": "Gore & Levine — Tumores benignos do esôfago"
   },
   {
-   "enunciado": "Esofagograma (imagem): tumor de células granulares do esôfago. Origem celular desse tumor:",
+   "enunciado": "Observe o tumor de células granulares. A imuno-histoquímica esperada, pela origem em célula de Schwann, é:",
    "opcoes": [
-    "Células de Schwann",
-    "Células de Cajal",
-    "Músculo liso",
-    "Adipócitos"
+    "S100 positivo",
+    "KIT positivo",
+    "Desmina positiva",
+    "Citoqueratina positiva",
+    "CD20 positivo"
    ],
    "correta": 0,
-   "explicacao": "Origem em células de Schwann.",
+   "explicacao": "Nódulo amarelado, distal, **< 2 cm**. Benigno em 98%. Pode ter **hiperplasia** do epitélio acima que imita carcinoma.",
    "ref": "Gore & Levine — Tumores benignos do esôfago",
    "img": {
     "src": "img/rf_tumor_celulas_granulares_esofago.jpg",
@@ -291,183 +309,198 @@
    }
   },
   {
-   "enunciado": "Cisto de duplicação esofágica na RM:",
+   "enunciado": "Massa redonda junto ao esôfago distal, 45 UH, sem realce. Para provar que é cisto e não tumor:",
    "opcoes": [
-    "Hiperintenso em T2",
-    "Hipointenso em T2 com realce intenso",
-    "Gordura",
-    "Sinal de fluxo"
+    "RM em T2",
+    "PET",
+    "TC com mais iodo",
+    "Biópsia por agulha",
+    "Radiografia"
    ],
    "correta": 0,
-   "explicacao": "Diferencial com cisto broncogênico.",
+   "explicacao": "Conteúdo **proteico** deixa o cisto denso na TC. **T2** muito claro e sem realce. Evitar **puncionar**: infecção. **Broncogênico**: junto à carina.",
    "ref": "Gore & Levine — Tumores benignos do esôfago"
   },
   {
-   "enunciado": "Localização mais comum do cisto de duplicação esofágica:",
+   "enunciado": "Criança com massa cística de parede grossa à direita, no esôfago distal. A cintilografia com pertecnetato é positiva porque há:",
    "opcoes": [
-    "Terço distal, à direita",
-    "Esôfago cervical",
-    "Junção faringoesofágica",
-    "Fundo gástrico"
+    "Mucosa gástrica",
+    "Tireoide",
+    "Sangue ativo",
+    "Tumor",
+    "Baço"
    ],
    "correta": 0,
-   "explicacao": "Cisto do intestino anterior.",
+   "explicacao": "**Duplicação**: duas camadas **musculares** e epitélio digestivo. Mucosa **gástrica** pode ulcerar. **60%** no terço **distal**.",
    "ref": "Gore & Levine — Tumores benignos do esôfago"
   },
   {
-   "enunciado": "Lesão mucosa benigna mais comum do esôfago:",
+   "enunciado": "Endoscopia: lesão verrucosa de 4 mm no terço distal, com biópsia de epitélio escamoso em dedos. A conduta é:",
    "opcoes": [
-    "Papiloma escamoso",
-    "Adenoma",
-    "Leiomioma",
-    "Hemangioma"
+    "Retirar e pronto",
+    "Esofagectomia",
+    "Radioterapia",
+    "PET",
+    "Controle mensal"
    ],
    "correta": 0,
-   "explicacao": "Pequeno, verrucoso, distal.",
+   "explicacao": "**Papiloma**: o mais comum das lesões **mucosas** benignas. Ligado a refluxo e, às vezes, HPV. **Múltiplos**: papilomatose. Grande: excluir **verrucoso**.",
    "ref": "Gore & Levine — Tumores benignos do esôfago"
   },
   {
-   "enunciado": "Adenoma esofágico surge tipicamente em:",
+   "enunciado": "Pólipo de 15 mm no esôfago distal, com metaplasia intestinal em volta. A biópsia diz adenoma. O manejo segue as regras do:",
    "opcoes": [
-    "Esôfago de Barrett",
-    "Esôfago cervical normal",
-    "Divertículo de Zenker",
-    "Estenose cáustica"
-   ],
-   "correta": 0,
-   "explicacao": "Potencial maligno.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Prega gástrica proximal que se estende ao esôfago distal em paciente com refluxo:",
-   "opcoes": [
-    "Pólipo inflamatório esofagogástrico",
-    "Adenocarcinoma obrigatoriamente",
-    "Varizes",
-    "Leiomioma"
-   ],
-   "correta": 0,
-   "explicacao": "Lesão benigna.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Múltiplos nódulos mucosos arredondados em idoso sem sintomas:",
-   "opcoes": [
-    "Glicogenose acantótica",
-    "Esofagite por Candida",
-    "Papilomatose obrigatória",
-    "Varizes"
-   ],
-   "correta": 0,
-   "explicacao": "Candida: placas lineares em imunossuprimido.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Lesões submucosas serpiginosas que mudam com Valsalva e com a posição:",
-   "opcoes": [
-    "Varizes",
-    "Leiomiomas",
-    "Pólipos fibrovasculares",
-    "Cistos de duplicação"
-   ],
-   "correta": 0,
-   "explicacao": "Realce venoso na TC.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Inlet patch (mucosa gástrica heterotópica) localiza-se:",
-   "opcoes": [
-    "Esôfago cervical, abaixo do cricofaríngeo",
-    "Junção esofagogástrica",
-    "Esôfago médio",
-    "Fundo gástrico"
-   ],
-   "correta": 0,
-   "explicacao": "Pequenas depressões ou elevações.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Melhor método para caracterizar camada de origem de lesão subepitelial:",
-   "opcoes": [
-    "Ecoendoscopia",
-    "Radiografia simples",
-    "Esofagograma",
-    "Cintilografia"
-   ],
-   "correta": 0,
-   "explicacao": "Não distingue todos os tipos sem histologia.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Conduta em leiomioma esofágico sintomático:",
-   "opcoes": [
-    "Enucleação",
-    "Esofagectomia total sempre",
-    "Quimioterapia",
-    "Radioterapia"
-   ],
-   "correta": 0,
-   "explicacao": "Minimamente invasiva ou robótica.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Leiomioma em ferradura ou circunferencial pode simular:",
-   "opcoes": [
-    "Lesão infiltrativa/acalasia",
-    "Divertículo",
-    "Varizes",
-    "Pólipo pediculado"
-   ],
-   "correta": 0,
-   "explicacao": "Ainda submucoso.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Na TC, lesão submucosa esofágica é mais bem vista em:",
-   "opcoes": [
-    "Reconstruções sagitais e coronais",
-    "Apenas cortes axiais grossos",
-    "Radiografia lateral",
-    "Topograma"
-   ],
-   "correta": 0,
-   "explicacao": "Forma arredondada.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Ulceração em massa submucosa esofágica favorece:",
-   "opcoes": [
-    "GIST",
-    "Leiomioma típico",
-    "Lipoma",
-    "Cisto de duplicação"
-   ],
-   "correta": 0,
-   "explicacao": "Leiomioma raramente ulcera.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Faixa etária e sexo típicos do leiomioma esofágico:",
-   "opcoes": [
-    "Homens de 20 a 50 anos",
-    "Mulheres acima de 80",
-    "Crianças",
-    "Neonatos"
-   ],
-   "correta": 0,
-   "explicacao": "Geralmente assintomático.",
-   "ref": "Gore & Levine — Tumores benignos do esôfago"
-  },
-  {
-   "enunciado": "Esofagograma e TC (imagem): neurofibroma do esôfago, com outro neurofibroma na parede torácica na TC. Com qual tumor mais comum ele é radiologicamente indistinguível?",
-   "opcoes": [
+    "Barrett com displasia",
     "Leiomioma",
     "Papiloma",
-    "Carcinoma epidermoide",
-    "Pólipo inflamatório"
+    "GIST",
+    "Refluxo simples"
    ],
    "correta": 0,
-   "explicacao": "Leiomioma nasce de músculo liso.",
+   "explicacao": "**Adenoma** ali é **displasia** em **Barrett**, com potencial de **adenocarcinoma**. Ressecar por endoscopia e **ablar** o resto.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Prega que sobe da cárdia e acaba em pólipo liso no esôfago. A retirada só é necessária se:",
+   "opcoes": [
+    "Tiver aspecto atípico",
+    "For única",
+    "Houver hérnia",
+    "Houver azia",
+    "For distal"
+   ],
+   "correta": 0,
+   "explicacao": "**Pólipo inflamatório**: ligado ao **refluxo**; tratar a causa. **Atípico**: irregular, > 2 cm, sem a prega: biópsia.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Laudo sugere \"candidíase\" por nódulos redondos de 3 mm em homem de 75 anos sem queixas. O que contraria a hipótese?",
+   "opcoes": [
+    "Falta de sintoma e forma redonda",
+    "Idade",
+    "Terço médio",
+    "Tamanho pequeno",
+    "Número de lesões por segmento"
+   ],
+   "correta": 0,
+   "explicacao": "**Acantose glicogênica**: redonda, uniforme, sem sintoma. ***Candida***: **placas** no eixo, odinofagia. Sem tratamento.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Falhas sinuosas no terço distal. Na TC portal realçam como a veia porta. A biópsia por endoscopia seria:",
+   "opcoes": [
+    "Perigosa",
+    "Obrigatória",
+    "Útil para fungo",
+    "Inútil, mas segura",
+    "Preferida à ecoendoscopia"
+   ],
+   "correta": 0,
+   "explicacao": "**Varizes**: mudam com **Valsalva** e posição. Tratar com **ligadura**. Buscar cirrose ou trombose.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Endoscopia: mancha rosada oval de 1 cm logo abaixo do esfíncter superior. O paciente tem pigarro. A biópsia mostra:",
+   "opcoes": [
+    "Mucosa gástrica",
+    "Metaplasia por refluxo",
+    "Carcinoma",
+    "Tireoide",
+    "Hifas"
+   ],
+   "correta": 0,
+   "explicacao": "**Inlet patch**: comum (até **10%**). Pode fazer **ácido**, membrana e estenose altas. No bário: depressão com bordas rasas à **direita**.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "A TC mostra lesão lisa de 2,5 cm no esôfago. Para decidir entre retirar por endoscopia ou cirurgia, falta saber:",
+   "opcoes": [
+    "A camada de origem",
+    "A idade",
+    "O SUV",
+    "O tipo sanguíneo",
+    "A densidade exata"
+   ],
+   "correta": 0,
+   "explicacao": "A **ecoendoscopia** mostra **camada**, ecos e fluxo e permite **punção**. Sozinha não dá o tipo em todos.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Leiomioma de 6 cm com disfagia. O cirurgião propõe enucleação. A vantagem sobre a ressecção é:",
+   "opcoes": [
+    "Manter o esôfago",
+    "Margem larga",
+    "Tirar linfonodos",
+    "Evitar anestesia",
+    "Tratar refluxo"
+   ],
+   "correta": 0,
+   "explicacao": "**Enucleação** toracoscópica ou robótica: abre o músculo e tira o nódulo **sem** abrir a mucosa. Testar vazamento depois.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Disfagia e estenose distal lisa. A manometria sugere acalasia, mas a TC mostra parede de 25 mm que envolve quase toda a volta. É:",
+   "opcoes": [
+    "Leiomioma em ferradura",
+    "Acalasia",
+    "Estenose péptica",
+    "Schatzki",
+    "Candida"
+   ],
+   "correta": 0,
+   "explicacao": "Crescimento em **anel** imita **acalasia** e carcinoma. **Acalasia**: parede fina. Ecoendoscopia: **4ª camada**.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "TC axial: \"parede grossa\" do esôfago baixo. O corte coronal mostra nódulo redondo de um lado. O ganho do coronal foi:",
+   "opcoes": [
+    "Mostrar forma de massa",
+    "Mostrar cálcio",
+    "Reduzir ruído",
+    "Mostrar peristalse",
+    "Medir ácido"
+   ],
+   "correta": 0,
+   "explicacao": "O esôfago corre no **eixo** do corpo: massa submucosa parece espessamento no axial. **Água** ou gás ajuda.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Massa submucosa do esôfago com cratera cheia de bário e anemia. O leiomioma fica menos provável porque:",
+   "opcoes": [
+    "Raramente ulcera",
+    "Nunca cresce",
+    "Só ocorre no estômago",
+    "É maligno",
+    "Sempre calcifica"
+   ],
+   "correta": 0,
+   "explicacao": "**GIST**: **úlcera** e sangue. Também **carcinoma** submucoso, linfoma, metástase. Colher **tecido**.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Homem de 38 anos, sem sintomas, com massa lisa de 3 cm no terço distal. Se fosse homem de 65 com massa de 8 cm, a suspeita passaria a ser:",
+   "opcoes": [
+    "GIST",
+    "Leiomioma",
+    "Papiloma",
+    "Cisto",
+    "Acantose"
+   ],
+   "correta": 0,
+   "explicacao": "**Leiomioma**: **20 a 50 anos**, homem, terço médio e distal, pequeno. **GIST**: mais velho, maior, sintomas.",
+   "ref": "Gore & Levine — Tumores benignos do esôfago"
+  },
+  {
+   "enunciado": "Observe o esofagograma e a TC. O nódulo na parede torácica sugere uma síndrome. O exame clínico deve procurar:",
+   "opcoes": [
+    "Manchas café com leite",
+    "Olhos secos",
+    "Unhas em colher",
+    "Papilas na boca",
+    "Icterícia"
+   ],
+   "correta": 0,
+   "explicacao": "**Neurofibromatose tipo 1**. No esôfago, o **neurofibroma** é igual ao **leiomioma** na imagem. Tumor maligno da bainha: dor, crescimento, FDG.",
    "ref": "Gore & Levine — Tumores benignos do esôfago",
    "img": {
     "src": "img/rf_tc_neurofibroma_esofago.jpg",
@@ -478,87 +511,94 @@
    }
   },
   {
-   "enunciado": "Proporção de GIST localizados no esôfago:",
+   "enunciado": "Em 300 GISTs do tubo digestivo, quantos devem estar no esôfago?",
    "opcoes": [
-    "Cerca de 1–3%",
-    "Cerca de 50%",
-    "Cerca de 30%",
-    "Cerca de 70%"
+    "3 a 9",
+    "30 a 60",
+    "90 a 120",
+    "150 a 180",
+    "Nenhum"
    ],
    "correta": 0,
-   "explicacao": "Maioria no estômago.",
+   "explicacao": "**1 a 3%**. **Estômago** 60%, **delgado** 30%, reto 5%. Raro no esôfago, e pior que o gástrico.",
    "ref": "Gore & Levine — Tumores benignos do esôfago"
   },
   {
-   "enunciado": "Pólipo fibrovascular pode passar despercebido no esofagograma porque:",
+   "enunciado": "Esofagograma normal em homem que regurgita massa pela boca. O pólipo não foi visto porque:",
    "opcoes": [
-    "O bário o envolve e a mucosa é normal",
-    "Sempre é menor que 2 mm",
-    "Não causa sintomas",
-    "Está fora do esôfago"
+    "Tem mucosa de aspecto normal",
+    "É radioativo",
+    "Fica no estômago",
+    "É calcificado",
+    "Some logo ao engolir água"
    ],
    "correta": 0,
-   "explicacao": "Mole e com mucosa íntegra.",
+   "explicacao": "**Fibrovascular**: mole, coberto de mucosa **igual**, contorna-se de bário. **TC** ou RM mostra **gordura** e o tamanho.",
    "ref": "Gore & Levine — Tumores benignos do esôfago"
   },
   {
-   "enunciado": "Hemangioma esofágico pode conter:",
+   "enunciado": "Massa submucosa azulada no esôfago; a TC mostra pontos de cálcio redondos dentro. A biópsia deve ser evitada pelo risco de:",
    "opcoes": [
-    "Flebólitos",
-    "Gordura sempre",
-    "Dente",
-    "Ar"
+    "Sangramento",
+    "Infecção",
+    "Asfixia",
+    "Estenose",
+    "Perfuração certa"
    ],
    "correta": 0,
-   "explicacao": "Raro; risco de sangramento.",
+   "explicacao": "**Hemangioma**: **flebólitos** e realce lento. Outros da parede: **varizes**. Retirar se sintomas.",
    "ref": "Gore & Levine — Tumores benignos do esôfago"
   },
   {
-   "enunciado": "Diferencial de falha de enchimento extrínseca no esôfago superior:",
+   "enunciado": "Esofagograma em perfil: marca oblíqua na parede de trás, na altura da aorta. A disfagia é leve. A TC deve mostrar:",
    "opcoes": [
-    "Artéria subclávia direita aberrante",
+    "Subclávia direita aberrante",
+    "Bócio",
     "Leiomioma",
-    "Papiloma",
-    "Pólipo inflamatório"
+    "Zenker",
+    "Osteófito volumoso em C5"
    ],
    "correta": 0,
-   "explicacao": "Impressão posterior.",
+   "explicacao": "**Disfagia lusória**: passa **atrás** do esôfago. Comum (0,5 a 1%) e quase sempre sem sintoma. **Kommerell** se dilatada na origem.",
    "ref": "Gore & Levine — Tumores benignos do esôfago"
   },
   {
-   "enunciado": "Massa esofágica com realce venoso que desaparece em estudo dinâmico e paciente cirrótico:",
+   "enunciado": "\"Tumor\" do esôfago distal na TC sem contraste em alcoolista. Na fase portal, tudo realça como veia. O exame de tumor teria mostrado:",
    "opcoes": [
-    "Varizes",
-    "Leiomioma",
-    "GIST",
-    "Pólipo fibrovascular"
+    "Realce menor e fixo",
+    "O mesmo realce",
+    "Gordura",
+    "Gás",
+    "Cálcio em anel"
    ],
    "correta": 0,
-   "explicacao": "Hipertensão portal.",
+   "explicacao": "**Varizes** simulam massa **sem** contraste. Sempre fase **portal**. Ver baço, colaterais e **ázigos** larga.",
    "ref": "Gore & Levine — Tumores benignos do esôfago"
   },
   {
-   "enunciado": "Lesão subepitelial esofágica indeterminada de 15 mm, assintomática, segundo a ESGE:",
+   "enunciado": "Nódulo de 15 mm da quarta camada, sem sintoma, biópsia sem resultado. O calendário da ESGE para controle é:",
    "opcoes": [
-    "Endoscopia em 3–6 meses e depois a cada 1–2 anos",
-    "Esofagectomia",
-    "Nenhum seguimento",
-    "Quimioterapia"
+    "3 a 6 meses, depois 1 a 2 anos",
+    "Toda semana",
+    "3 meses, depois 5 em 5 anos",
+    "Só se crescer",
+    "Nunca"
    ],
    "correta": 0,
-   "explicacao": "10–20 mm.",
+   "explicacao": "**< 10 mm**: 3 a 6 meses e depois a cada **2 a 3 anos**. **10 a 20 mm**: a cada **1 a 2 anos**. Aumentou: **tecido**.",
    "ref": "Gore & Levine — Tumores benignos do esôfago"
   },
   {
-   "enunciado": "Glicogenose acantótica × Candida: a Candida forma placas:",
+   "enunciado": "Duas mucosas com nódulos: A tem lesões alongadas no eixo, em transplantado; B, redondas, em idoso sadio. Precisa de remédio:",
    "opcoes": [
-    "Lineares, em imunossuprimido",
-    "Arredondadas, em idoso saudável",
-    "Calcificadas",
-    "Pediculadas"
+    "A",
+    "B",
+    "As duas",
+    "Nenhuma",
+    "Só se há hérnia"
    ],
    "correta": 0,
-   "explicacao": "Diferencial clássico.",
+   "explicacao": "**A**: ***Candida***: **fluconazol**. **B**: **acantose**. O **eixo** das placas, o **sintoma** e a imunidade separam.",
    "ref": "Gore & Levine — Tumores benignos do esôfago"
   }
  ],

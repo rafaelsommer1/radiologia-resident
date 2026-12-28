@@ -46,15 +46,16 @@
    }
   },
   {
-   "enunciado": "Esofagograma com duplo contraste (imagem): estenose irregular por carcinoma pouco diferenciado. Diagnóstico confirmado por:",
+   "enunciado": "Observe o esofagograma com estenose irregular. A biópsia diz carcinoma sem diferenciação. O painel que separa de pequenas células é:",
    "opcoes": [
-    "Histologia (biópsia endoscópica)",
-    "Aspecto radiológico isolado",
-    "Manometria",
-    "pHmetria"
+    "Sinaptofisina e cromogranina",
+    "KIT e DOG1",
+    "PSA e PSAP",
+    "HMB-45, SOX10 e melan-A",
+    "CD20 e CD3"
    ],
    "correta": 0,
-   "explicacao": "Carcinoma anaplásico.",
+   "explicacao": "A imagem não dá o **tipo**. **Pequenas células**: neuroendócrino. **SOX10**: melanoma. **CD20**: linfoma. Muda o tratamento.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago",
    "img": {
     "src": "img/rf_carcinoma_anaplasico_esofago.jpg",
@@ -65,15 +66,16 @@
    }
   },
   {
-   "enunciado": "Radiografia de tórax (imagem): malha metálica tubular no esôfago inferior em paciente com carcinoma. Complicação típica dessa prótese ao cruzar a cárdia:",
+   "enunciado": "Observe a prótese no esôfago inferior. A disfagia voltou e a radiografia mostra a prótese abaixo do diafragma. É:",
    "opcoes": [
-    "Migração e refluxo",
-    "Pneumotórax hipertensivo",
-    "Calcificação",
-    "Hérnia diafragmática congênita"
+    "Migração",
+    "Crescimento por dentro",
+    "Perfuração",
+    "Bolo alimentar",
+    "Fístula"
    ],
    "correta": 0,
-   "explicacao": "Prótese autoexpansível.",
+   "explicacao": "**Migração** ao estômago, com **refluxo** antes. **Tumor**: prótese no lugar com luz fina. **Bolo**: súbito. Retirar e recolocar se preciso.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago",
    "img": {
     "src": "img/rx_stent_esofago.jpg",
@@ -84,15 +86,16 @@
    }
   },
   {
-   "enunciado": "Esofagograma e PET-CT (imagem): estenose da junção com tumor hipermetabólico. Diagnóstico:",
+   "enunciado": "Observe o esofagograma e o PET-CT. Tratar esse paciente com dilatação por \"acalasia\" teria como principal prejuízo:",
    "opcoes": [
-    "Pseudoacalasia por carcinoma",
-    "Acalasia primária",
-    "Esclerodermia",
-    "Espasmo esofágico difuso"
+    "Atrasar o tratamento do câncer",
+    "Curar o refluxo",
+    "Causar Barrett",
+    "Aumentar a bolha gástrica",
+    "Reduzir o peso"
    ],
    "correta": 0,
-   "explicacao": "Idoso, perda de peso, sintomas curtos.",
+   "explicacao": "**Pseudoacalasia**: alívio curto e atraso. Antes de dilatar idoso com sintoma **recente**: **TC** e ecoendoscopia.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago",
    "img": {
     "src": "img/abd_esofago_pseudoacalasia_pet.jpg",
@@ -103,435 +106,471 @@
    }
   },
   {
-   "enunciado": "Massa polipoide volumosa que expande o esôfago médio em homem idoso etilista e tabagista:",
+   "enunciado": "Etilista de 66 anos com pólipo de 8 cm no esôfago médio, pedículo curto. O nome antigo desse tumor é:",
    "opcoes": [
-    "Carcinoma de células fusiformes",
-    "Pólipo fibrovascular",
-    "Leiomioma",
-    "Papiloma"
+    "Carcinossarcoma",
+    "Leiomiossarcoma",
+    "Linfossarcoma",
+    "Rabdomioma",
+    "Hamartoma"
    ],
    "correta": 0,
-   "explicacao": "Antigo carcinossarcoma.",
+   "explicacao": "**Fusiforme**: parte **epidermoide** e parte **sarcomatoide**. Cresce para a luz. Cintura estreita na base.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Composição do carcinoma de células fusiformes:",
+   "enunciado": "Biópsia de massa polipoide: só células fusiformes malignas. Antes de dizer sarcoma, o patologista deve buscar:",
    "opcoes": [
-    "Componente epitelial e componente sarcomatoide",
-    "Somente gordura",
-    "Somente células de Schwann",
-    "Tecido linfoide"
+    "Área epitelial com citoqueratina",
+    "Gordura com amplificação de MDM2",
+    "Osso",
+    "Melanina só",
+    "Amiloide"
    ],
    "correta": 0,
-   "explicacao": "Variante do epidermoide.",
+   "explicacao": "O componente **epitelial** pode ser pequeno, na **base**. **Citoqueratina** e p63/p40. Trata-se como carcinoma.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Carcinoma verrucoso do esôfago: armadilha diagnóstica:",
+   "enunciado": "Massa verrucosa grande no esôfago; três biópsias dizem \"hiperplasia\". O melhor passo é:",
    "opcoes": [
-    "Biópsias superficiais podem parecer benignas",
-    "Sempre metastatiza cedo",
-    "Só ocorre em crianças",
-    "É sempre submucoso"
+    "Biópsia profunda ou ressecção",
+    "Aceitar o benigno",
+    "Antifúngico",
+    "Dilatar",
+    "Radioterapia sem tecido"
    ],
    "correta": 0,
-   "explicacao": "Muito bem diferenciado.",
+   "explicacao": "**Verrucoso**: superfície bem **diferenciada**; a invasão está no **fundo**. Cresce devagar, metástase é rara, mas invade local.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Carcinoma de pequenas células do esôfago caracteriza-se por:",
+   "enunciado": "Tumor do esôfago com sódio de 118. A biópsia mostra células pequenas. Antes de operar, é essencial:",
    "opcoes": [
-    "Comportamento agressivo com metástases precoces",
-    "Crescimento lento",
-    "Benignidade",
-    "Localização exclusiva cervical"
+    "Procurar metástase em todo o corpo",
+    "Dilatar",
+    "Dar iodo",
+    "Medir ácido",
+    "Testar eosinófilos em 2 níveis"
    ],
    "correta": 0,
-   "explicacao": "Prognóstico ruim.",
+   "explicacao": "**Pequenas células**: metástase **precoce**; tratar como do **pulmão** (platina e etoposídeo). TC do tórax: excluir origem **pulmonar**.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Para considerar melanoma do esôfago como primário é preciso:",
+   "enunciado": "Biópsia de tumor polipoide escuro no esôfago: HMB-45 positivo. Para chamar de primário, falta:",
    "opcoes": [
-    "Excluir melanoma cutâneo, ocular ou de outras mucosas",
-    "Encontrar calcificação",
-    "Demonstrar gordura",
-    "Ter HIV"
+    "Examinar pele, olho e mucosas",
+    "PET negativo no esôfago",
+    "Teste de HIV",
+    "Sorologia de HPV",
+    "Biópsia do osso"
    ],
    "correta": 0,
-   "explicacao": "Diagnóstico de exclusão.",
+   "explicacao": "**Exclusão** de melanoma em outro lugar. **Melanose** ou componente na **junção** do epitélio ao lado apoia primário.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Localização mais comum do melanoma primário do esôfago:",
+   "enunciado": "Massa polipoide no terço distal, escura, com pequenas manchas ao lado. O paciente engole quase bem. O prognóstico é:",
    "opcoes": [
-    "Terço distal",
-    "Esôfago cervical",
-    "Terço proximal",
-    "Faringe"
+    "Ruim, metástase precoce",
+    "Ótimo após retirar",
+    "Igual ao do leiomioma",
+    "Bom com antifúngico",
+    "Estável por décadas"
    ],
    "correta": 0,
-   "explicacao": "Mucosa.",
+   "explicacao": "**Melanoma** primário: distal, volumoso, **pouco** obstrutivo. Sobrevida curta. **Imunoterapia** é usada. RM: T1 claro se há **melanina**.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Segmento do trato GI mais acometido por metástases de melanoma:",
+   "enunciado": "Melanoma de pele tratado; anemia e dor em cólica. Pela frequência, a metástase digestiva deve estar no:",
    "opcoes": [
-    "Intestino delgado",
+    "Delgado",
     "Esôfago",
     "Reto",
-    "Estômago exclusivamente"
+    "Apêndice",
+    "Ânus"
    ],
    "correta": 0,
-   "explicacao": "Esôfago é raro.",
+   "explicacao": "**Delgado** é o mais atingido: massas em **alvo**, **invaginação**. Enterografia ou PET. O esôfago é raro.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Segmento do trato GI menos acometido por linfoma:",
+   "enunciado": "Linfoma do tubo digestivo: estômago, delgado e cólon são comuns. No esôfago, ele representa cerca de:",
    "opcoes": [
-    "Esôfago",
-    "Estômago",
-    "Íleo",
-    "Cólon"
+    "1%",
+    "20%",
+    "40%",
+    "60%",
+    "90%"
    ],
    "correta": 0,
-   "explicacao": "Geralmente secundário.",
+   "explicacao": "É o segmento **menos** acometido, pois tem pouco tecido **linfoide**. Primário: **HIV** e imunossuprimidos.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Linfoma esofágico costuma ser:",
+   "enunciado": "Mulher com linfonodos grandes no mediastino e esôfago estreito com mucosa lisa. No linfoma, isso costuma ser por:",
    "opcoes": [
-    "Secundário, por extensão de linfonodos mediastinais ou do estômago",
-    "Primário na maioria",
-    "Sempre cervical",
-    "Exclusivamente em crianças"
+    "Extensão dos linfonodos",
+    "Origem no epitélio",
+    "Metástase pelo sangue",
+    "Radioterapia",
+    "Refluxo"
    ],
    "correta": 0,
-   "explicacao": "Primário é raríssimo.",
+   "explicacao": "**Secundário**: do **mediastino** ou do **fundo gástrico**. Punção guiada por **EBUS** ou ecoendoscopia com **citometria**.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Padrão de linfoma no esôfago que simula varizes:",
+   "enunciado": "Pregas grossas submucosas no esôfago de paciente com HIV, fígado normal. Biópsias superficiais negativas. Pensar em:",
    "opcoes": [
-    "Pregas espessadas varicoides",
-    "Pólipo pediculado com gordura",
-    "Calcificação",
-    "Divertículo"
+    "Linfoma",
+    "Hepatite",
+    "Barrett",
+    "Acantose",
+    "Felino"
    ],
    "correta": 0,
-   "explicacao": "Também nódulos e estenose.",
+   "explicacao": "Padrão **varicoide** por infiltrado **submucoso**. Também **nódulos** pequenos e estenose. Biópsia **profunda**.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Leiomiossarcoma do esôfago:",
+   "enunciado": "TC: massa de 11 cm no esôfago distal, a maior parte fora da luz, com necrose e gás dentro. KIT e DOG1 negativos, desmina positiva. É:",
    "opcoes": [
-    "Massa volumosa com grande componente extraluminal e necrose",
-    "Pequeno nódulo homogêneo",
-    "Lesão cística",
-    "Placa verrucosa"
-   ],
-   "correta": 0,
-   "explicacao": "Diferencial com GIST.",
-   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
-  },
-  {
-   "enunciado": "Sarcoma de Kaposi no esôfago aparece em:",
-   "opcoes": [
-    "Pacientes com AIDS, como nódulos submucosos, às vezes em olho de boi",
-    "Neonatos",
-    "Pacientes com acalasia",
-    "Cirróticos"
-   ],
-   "correta": 0,
-   "explicacao": "Lesões cutâneas associadas.",
-   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
-  },
-  {
-   "enunciado": "Forma mais comum de envolvimento secundário do esôfago:",
-   "opcoes": [
-    "Invasão direta por tumores vizinhos",
-    "Metástase hematogênica",
-    "Implante peritoneal",
-    "Disseminação liquórica"
-   ],
-   "correta": 0,
-   "explicacao": "Estômago, pulmão, linfonodos.",
-   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
-  },
-  {
-   "enunciado": "Primário clássico de metástase hematogênica para o esôfago:",
-   "opcoes": [
-    "Câncer de mama",
-    "Câncer de próstata",
-    "Carcinoma renal",
-    "Câncer de bexiga"
-   ],
-   "correta": 0,
-   "explicacao": "Anos após o tratamento.",
-   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
-  },
-  {
-   "enunciado": "Aspecto da metástase de mama no esôfago:",
-   "opcoes": [
-    "Estreitamento liso, concêntrico, no terço médio, simulando estenose benigna",
-    "Massa polipoide pediculada cervical",
-    "Múltiplos divertículos",
-    "Placas lineares"
-   ],
-   "correta": 0,
-   "explicacao": "Mucosa preservada.",
-   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
-  },
-  {
-   "enunciado": "Mulher com câncer de mama tratado há 8 anos e disfagia nova com estenose lisa no terço médio. Hipótese a considerar:",
-   "opcoes": [
-    "Metástase esofágica",
-    "Esofagite eosinofílica",
-    "Divertículo de Zenker",
-    "Membrana esofágica"
-   ],
-   "correta": 0,
-   "explicacao": "Pensar em metástase.",
-   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
-  },
-  {
-   "enunciado": "Tumor que, ao invadir a cárdia, causa pseudoacalasia mais frequentemente:",
-   "opcoes": [
-    "Adenocarcinoma gástrico/juncional",
+    "Leiomiossarcoma",
+    "GIST",
     "Leiomioma",
-    "Lipoma",
-    "Papiloma"
+    "Fusiforme",
+    "Duplicação"
    ],
    "correta": 0,
-   "explicacao": "Também pulmão e metástases.",
+   "explicacao": "**Exofítico**, necrose, **cavidade** ligada à luz. Cresce devagar, metástase no **fígado** e pulmão. Ressecar.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Câncer de pulmão compromete o esôfago principalmente:",
+   "enunciado": "Aids com manchas roxas na pele e nódulos com umbigo no esôfago. A biópsia comum costuma falhar porque a lesão é:",
    "opcoes": [
-    "Por invasão direta ou linfonodos subcarinais no terço médio",
-    "Por metástase no terço cervical",
-    "Por implante peritoneal",
-    "Nunca"
+    "Submucosa",
+    "Líquida",
+    "Calcificada",
+    "Gordurosa",
+    "Muito profunda no mediastino"
    ],
    "correta": 0,
-   "explicacao": "Compressão e infiltração.",
+   "explicacao": "**Kaposi**: **HHV-8**. **Olho de boi**. Quase sempre com **pele**. Melhora com **antirretroviral**. Risco de sangrar é baixo.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Sinais de infiltração extrínseca maligna no esofagograma:",
+   "enunciado": "Câncer que chega ao esôfago vindo de fora. A via mais comum é:",
    "opcoes": [
-    "Retificação, rigidez, espiculação e estreitamento",
-    "Pregas finas e móveis",
-    "Peristalse normal",
-    "Divertículo de colo largo"
+    "Invasão direta",
+    "Sangue",
+    "Peritônio",
+    "Semeadura por endoscopia",
+    "Linfático retrógrado só"
    ],
    "correta": 0,
-   "explicacao": "Evolução após impressão extrínseca.",
+   "explicacao": "**Estômago**, **pulmão**, laringe, tireoide, **linfonodos**. Pelo **sangue**: **mama**, e mais raro. TC mostra a origem.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Segundo a ESGE, tratamento preferido para paliar disfagia maligna:",
+   "enunciado": "Estenose lisa do esôfago médio; a biópsia submucosa mostra células em fila com receptor de estrogênio. O primário é:",
    "opcoes": [
-    "Prótese metálica autoexpansível recoberta",
-    "Laser",
+    "Mama",
+    "Pulmão",
+    "Estômago",
+    "Tireoide",
+    "Rim"
+   ],
+   "correta": 0,
+   "explicacao": "Metástase por **sangue** ou linfonodo, **anos** depois (média de 7 a 8). **Hormonioterapia** pode aliviar. **Dilatar** com cuidado: perfura fácil.",
+   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
+  },
+  {
+   "enunciado": "Mulher irradiada por câncer de mama há 9 anos tem estenose lisa e central no terço médio. As duas hipóteses principais são:",
+   "opcoes": [
+    "Metástase e actínica",
+    "Péptica e anel",
+    "Eosinofílica e Candida",
+    "Zenker e membrana",
+    "Acalasia e espasmo"
+   ],
+   "correta": 0,
+   "explicacao": "Mucosa **normal** nas duas. **TC** e ecoendoscopia: parede ou linfonodo. **Actínica**: limites do **campo**. Punção decide.",
+   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
+  },
+  {
+   "enunciado": "Câncer de mama há 8 anos, disfagia nova, endoscopia com mucosa normal e estreito. Dizer \"estenose benigna\" seria erro se não fosse feita:",
+   "opcoes": [
+    "Ecoendoscopia com punção",
+    "pHmetria",
+    "Manometria",
+    "Cultura",
+    "Radiografia de tórax"
+   ],
+   "correta": 0,
+   "explicacao": "A **metástase** fica na **submucosa**. Biópsia de mucosa é **falso-negativa**. PET-CT mostra outros focos.",
+   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
+  },
+  {
+   "enunciado": "Quadro igual ao da acalasia causado por câncer. Se o tumor não está na cárdia, a causa a buscar é:",
+   "opcoes": [
+    "Pulmão, mama ou pâncreas",
+    "Rim",
+    "Tireoide papilífera",
+    "Bexiga",
+    "Próstata sempre"
+   ],
+   "correta": 0,
+   "explicacao": "**Cárdia**: cerca de **75%**. Outros: invasão do **plexo**, compressão ou **paraneoplásica** (anti-Hu, pequenas células).",
+   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
+  },
+  {
+   "enunciado": "Câncer de pulmão com disfagia. O bário mostra marca lisa no terço médio, à frente. O linfonodo responsável é o:",
+   "opcoes": [
+    "Subcarinal",
+    "Hilar direito",
+    "Supraclavicular",
+    "Celíaco",
+    "Axilar"
+   ],
+   "correta": 0,
+   "explicacao": "**Subcarinal** (**7**) encosta no esôfago: compressão e **invasão**. Risco de **fístula** após radioterapia.",
+   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
+  },
+  {
+   "enunciado": "Impressão extrínseca no esôfago que era curva e lisa ficou reta e com espículas em 3 meses. Isso indica:",
+   "opcoes": [
+    "Invasão da parede",
+    "Melhora",
+    "Osteófito",
+    "Aneurisma",
+    "Peristalse"
+   ],
+   "correta": 0,
+   "explicacao": "**Curva** e lisa: só **compressão**. **Reta**, rígida, espículas e estreito: **infiltração**. Risco de fístula: TC.",
+   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
+  },
+  {
+   "enunciado": "Câncer de esôfago com metástases, só engole líquido, sobrevida estimada de 3 meses. Pela ESGE, a paliação preferida é:",
+   "opcoes": [
+    "Prótese recoberta",
+    "Laser repetido",
+    "Esofagectomia",
     "Derivação cirúrgica",
     "Terapia fotodinâmica"
    ],
    "correta": 0,
-   "explicacao": "Diretriz de 2021.",
+   "explicacao": "Alívio **rápido**. Parcial ou totalmente **recoberta**. Se vida **mais longa**: **braquiterapia**. Complicações: dor, migração, sangue.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "ESGE: prótese como ponte para cirurgia antes da quimiorradioterapia:",
+   "enunciado": "Paciente vai fazer quimiorradiação antes da cirurgia e não consegue comer. Pela ESGE, a melhor ponte é:",
    "opcoes": [
-    "Não recomendada pela alta taxa de eventos adversos",
-    "Sempre recomendada",
-    "Obrigatória",
-    "Indicada em todo tumor cervical"
+    "Sonda de alimentação",
+    "Prótese metálica",
+    "Jejum",
+    "Dilatar toda semana",
+    "Cirurgia antecipada"
    ],
    "correta": 0,
-   "explicacao": "Sonda de alimentação é preferível.",
+   "explicacao": "Prótese como **ponte**: muitos **eventos adversos** e pode piorar a chance de ressecar. **Sonda** ou jejunostomia; evitar punção do estômago.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Fístula traqueoesofágica maligna: tratamento endoscópico recomendado:",
+   "enunciado": "Tumor com fístula para o brônquio e pneumonias. O objetivo da prótese é:",
    "opcoes": [
-    "Prótese recoberta para vedar a fístula",
-    "Dilatação com balão",
-    "Ablação por radiofrequência",
-    "Ligadura elástica"
+    "Vedar a passagem",
+    "Curar o tumor",
+    "Alargar o brônquio",
+    "Evitar metástase",
+    "Tratar refluxo"
    ],
    "correta": 0,
-   "explicacao": "ESGE.",
+   "explicacao": "Prótese **recoberta** no esôfago; às vezes também na via **aérea**. Controle com **não iônico**. Sem vedar: morte em semanas.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Crescimento tumoral através da malha de uma prótese chama-se:",
+   "enunciado": "Prótese há 5 meses: na TC, o tumor passa pela malha no meio da prótese. O nome e a solução são:",
    "opcoes": [
-    "Ingrowth",
-    "Overgrowth",
-    "Migração",
-    "Embedment benigno"
+    "Ingrowth; nova prótese por dentro",
+    "Overgrowth; retirar",
+    "Migração; empurrar ao estômago",
+    "Fratura; observar",
+    "Fístula; clipe"
    ],
    "correta": 0,
-   "explicacao": "Overgrowth: nas extremidades.",
+   "explicacao": "**Ingrowth**: pela **malha** descoberta. **Overgrowth**: pelas **pontas**. A cobertura reduz o primeiro.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Exame após colocação de prótese esofágica para avaliar posição e extravasamento:",
+   "enunciado": "Uma hora após prótese, dor no peito forte. Antes de liberar água, fazer:",
    "opcoes": [
-    "Esofagograma com contraste hidrossolúvel",
-    "Ultrassom",
-    "Cintilografia óssea",
-    "RM de crânio"
+    "Esofagograma hidrossolúvel",
+    "Bário denso com gás",
+    "Manometria",
+    "pHmetria",
+    "Cápsula"
    ],
    "correta": 0,
-   "explicacao": "Perviedade e perfuração.",
+   "explicacao": "Ver **posição**, abertura e **vazamento**. Dor **leve** é comum nos primeiros dias. **TC** se dúvida.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Alternativa à prótese em disfagia maligna com expectativa de vida longa:",
+   "enunciado": "Disfagia maligna, bom estado e sobrevida estimada de 10 meses. A opção com melhor alívio duradouro é:",
    "opcoes": [
     "Braquiterapia",
-    "Toxina botulínica",
-    "Fundoplicatura",
-    "POEM"
+    "Laser semanal",
+    "Jejum e soro",
+    "Toxina",
+    "Só dilatação"
    ],
    "correta": 0,
-   "explicacao": "Isolada ou associada.",
+   "explicacao": "Alívio mais **lento**, mas dura mais e com menos complicações. Pode **somar** à prótese.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Massa polipoide volumosa no esôfago cervical com gordura e componentes sólidos:",
+   "enunciado": "Massa pediculada do esôfago cervical com gordura e áreas sólidas. Além da retirada, o exame na peça é:",
    "opcoes": [
-    "Lipossarcoma (pólipo fibrovascular gigante)",
-    "Carcinoma de pequenas células",
-    "Melanoma",
+    "MDM2",
+    "EGFR",
+    "HER2",
+    "BRAF",
+    "ALK"
+   ],
+   "correta": 0,
+   "explicacao": "**Lipossarcoma bem diferenciado** no lugar do antigo \"**fibrovascular gigante**\". Recidiva local: controle longo.",
+   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
+  },
+  {
+   "enunciado": "Melanoma do esôfago sem opção cirúrgica. Segundo a revisão de Sanlorenzo (2020), a mutação relativamente mais comum que em outros de mucosa é:",
+   "opcoes": [
+    "NRAS",
+    "EGFR",
+    "KRAS G12C",
+    "ALK",
+    "RET"
+   ],
+   "correta": 0,
+   "explicacao": "Pode ser entidade **distinta**. **BRAF** é pouco comum: remédio contra BRAF raramente serve. **36** casos: evidência pequena.",
+   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
+  },
+  {
+   "enunciado": "Pequenas células do esôfago (Zhang, 2024): PD-L1 em 0% das células do tumor e 44,2% das células imunes. A leitura é:",
+   "opcoes": [
+    "Imunoterapia merece estudo",
+    "Imunoterapia está excluída",
+    "O tumor é benigno",
+    "Imunoterapia já é padrão pelo estudo",
+    "O teste falhou"
+   ],
+   "correta": 0,
+   "explicacao": "PD-L1 nas **imunes** e **CD8+** previram **sobrevida** em 147 operados. É dado **prognóstico** retrospectivo, não prova de tratamento.",
+   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
+  },
+  {
+   "enunciado": "Pequenas células do esôfago, paciente confuso, cálcio de 9 e sódio de 116. A causa do sódio é:",
+   "opcoes": [
+    "Hormônio antidiurético",
+    "Aldosterona",
+    "Cortisol baixo sempre",
+    "Paratormônio",
+    "Insulina"
+   ],
+   "correta": 0,
+   "explicacao": "**SIADH** paraneoplásica, como no **pulmão**. Também **hipercalcemia** em alguns. Tratar o tumor e corrigir **devagar**.",
+   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
+  },
+  {
+   "enunciado": "Esôfago alargado por massa de 10 cm, com disfagia leve. Os dois tumores que mais fazem isso são:",
+   "opcoes": [
+    "Fusiforme e melanoma",
+    "Epidermoide e GIST",
+    "Adenocarcinoma e lipoma",
+    "Mama e pulmão",
+    "Linfoma e Kaposi"
+   ],
+   "correta": 0,
+   "explicacao": "Crescem **para dentro** e **expandem**. O **infiltrativo** comum fecha a luz com tumor pequeno. **RM** ajuda no melanoma.",
+   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
+  },
+  {
+   "enunciado": "Por que o fusiforme pode ter evolução um pouco melhor que o epidermoide infiltrativo?",
+   "opcoes": [
+    "Cresce mais para a luz",
+    "Não faz metástase",
+    "Responde a antifúngico",
+    "É benigno",
+    "Só ocorre em jovens"
+   ],
+   "correta": 0,
+   "explicacao": "Sintoma **cedo** e menos **invasão** da parede no diagnóstico. Mas as séries variam, e há **metástase**.",
+   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
+  },
+  {
+   "enunciado": "Homem com acalasia de longa data e massa papilar que cresce há 4 anos. O tipo de carcinoma é:",
+   "opcoes": [
+    "Verrucoso",
+    "Pequenas células",
+    "Adenoescamoso",
+    "Fusiforme",
+    "Melanoma"
+   ],
+   "correta": 0,
+   "explicacao": "**Irritação** crônica: **acalasia**, cáustico, divertículo. **Lento**. Biópsia superficial engana. Tratar com ressecção.",
+   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
+  },
+  {
+   "enunciado": "Massa polipoide sem cor escura no esôfago; S100 e SOX10 positivos. O diagnóstico é:",
+   "opcoes": [
+    "Melanoma amelanótico",
+    "Schwannoma",
+    "Células granulares",
+    "GIST",
     "Linfoma"
    ],
    "correta": 0,
-   "explicacao": "MDM2.",
+   "explicacao": "**10 a 25%** sem pigmento. **Schwannoma** e granulares: S100, mas **benignos** e submucosos. **Satélites** ajudam.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Mutação relativamente mais frequente no melanoma primário do esôfago em revisão recente:",
+   "enunciado": "Estenose longa do esôfago distal com fundo gástrico muito espesso e linfonodos grandes. A biópsia deve incluir:",
    "opcoes": [
-    "NRAS",
-    "BRAF V600E em todos",
-    "EGFR",
-    "KRAS G12C"
+    "Citometria",
+    "Cultura de fungo",
+    "Eosinófilos",
+    "Teste de urease só",
+    "pH"
    ],
    "correta": 0,
-   "explicacao": "Sanlorenzo 2020.",
+   "explicacao": "**Linfoma** que sobe do **estômago**. Mucosa pode estar **íntegra**. Quimioterapia, não cirurgia. Risco de **perfurar**.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Em carcinoma de pequenas células do esôfago, a expressão de PD-L1 foi encontrada:",
+   "enunciado": "Dois pacientes com bico de pássaro. Qual deve fazer ecoendoscopia antes de qualquer balão?",
    "opcoes": [
-    "Nas células imunes infiltrantes, não nas tumorais",
-    "Em todas as células tumorais",
-    "Em nenhuma célula",
-    "Somente em metástases"
+    "68 anos, 3 meses, perdeu 11 kg",
+    "33 anos, 5 anos, peso igual",
+    "29 anos, tipo II",
+    "45 anos, com Chagas",
+    "50 anos, 8 anos de sintoma"
    ],
    "correta": 0,
-   "explicacao": "Zhang 2024.",
+   "explicacao": "**Idade**, tempo **curto** e **peso**: pseudoacalasia. TC com parede da junção. Mesmo com endoscopia normal.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   },
   {
-   "enunciado": "Síndromes paraneoplásicas possíveis no carcinoma de pequenas células esofágico:",
-   "opcoes": [
-    "SIADH e hipercalcemia",
-    "Síndrome de Zollinger-Ellison obrigatória",
-    "Síndrome carcinoide sempre",
-    "Acromegalia"
-   ],
-   "correta": 0,
-   "explicacao": "Como no pulmão.",
-   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
-  },
-  {
-   "enunciado": "Tumor esofágico raro com aspecto de massa polipoide que não obstrui proporcionalmente ao tamanho:",
-   "opcoes": [
-    "Carcinoma de células fusiformes ou melanoma",
-    "Carcinoma infiltrativo",
-    "Estenose péptica",
-    "Esofagite eosinofílica"
-   ],
-   "correta": 0,
-   "explicacao": "Massa intraluminal.",
-   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
-  },
-  {
-   "enunciado": "Prognóstico do carcinoma de células fusiformes comparado ao epidermoide infiltrativo:",
-   "opcoes": [
-    "Possivelmente um pouco melhor, pelo crescimento intraluminal",
-    "Sempre pior",
-    "Idêntico em todas as séries",
-    "Benigno"
-   ],
-   "correta": 0,
-   "explicacao": "Variação entre séries.",
-   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
-  },
-  {
-   "enunciado": "Carcinoma verrucoso associa-se a irritação crônica como:",
-   "opcoes": [
-    "Acalasia e estenose cáustica",
-    "Uso de estatina",
-    "Hipotireoidismo",
-    "Gravidez"
-   ],
-   "correta": 0,
-   "explicacao": "Crescimento lento.",
-   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
-  },
-  {
-   "enunciado": "Lesões satélites e pigmentação na endoscopia sugerem:",
-   "opcoes": [
-    "Melanoma",
-    "Linfoma",
-    "Leiomioma",
-    "Papiloma"
-   ],
-   "correta": 0,
-   "explicacao": "Às vezes amelanótico.",
-   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
-  },
-  {
-   "enunciado": "Linfoma esofágico: pista de imagem associada:",
-   "opcoes": [
-    "Linfonodomegalias mediastinais e acometimento gástrico",
-    "Calcificação em pipoca",
-    "Gordura",
-    "Divertículos"
-   ],
-   "correta": 0,
-   "explicacao": "Imunossupressão também.",
-   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
-  },
-  {
-   "enunciado": "Pseudoacalasia: dado clínico que a favorece:",
-   "opcoes": [
-    "Idade avançada e perda de peso com sintomas curtos",
-    "Jovem com sintomas há 10 anos",
-    "Ausência de perda de peso",
-    "Mulher jovem com refluxo"
-   ],
-   "correta": 0,
-   "explicacao": "Indicar TC/endoscopia.",
-   "ref": "Gore & Levine — Outros tumores malignos do esôfago"
-  },
-  {
-   "enunciado": "Dilatação aneurismática do esôfago com massa sugere:",
+   "enunciado": "Esôfago muito largo no local de uma massa de parede de 3 cm, sem obstrução. O padrão lembra o que ocorre no delgado com:",
    "opcoes": [
     "Linfoma",
-    "Leiomioma",
-    "Varizes",
-    "Membrana"
+    "Adenocarcinoma",
+    "Carcinoide",
+    "Crohn",
+    "Isquemia"
    ],
    "correta": 0,
-   "explicacao": "Padrão descrito no linfoma GI.",
+   "explicacao": "**Aneurismático**: destrói músculo e nervo, sem fibrose. **Epidermoide**: estreita. Raro no esôfago.",
    "ref": "Gore & Levine — Outros tumores malignos do esôfago"
   }
  ],
