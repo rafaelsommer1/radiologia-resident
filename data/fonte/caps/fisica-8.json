@@ -1,0 +1,385 @@
+{
+ "visao": "Este capítulo aprofunda a física por trás dos ajustes do aparelho e das medidas quantitativas. Os artefatos do modo B e a semiologia estão no capítulo 1 de Ultrassonografia, que vale revisar em conjunto.\n\n#### A onda\nO ultrassom diagnóstico usa ondas **longitudinais** de 2 a 20 MHz, em que as partículas vibram na direção da propagação. A velocidade depende do **meio** (rigidez e densidade), não da frequência:\n\n> c = f × λ. No tecido mole, c = 1.540 m/s. A 5 MHz, λ = 0,31 mm; a 10 MHz, 0,15 mm.\n\n| Meio | Velocidade (m/s) | Impedância (MRayl) |\n| --- | --- | --- |\n| Ar | 330 | 0,0004 |\n| Gordura | 1.450 | 1,34 |\n| Água | 1.480 | 1,48 |\n| Fígado | 1.550 | 1,65 |\n| Músculo | 1.580 | 1,71 |\n| Osso | cerca de 4.000 | 7,8 |\n\nAo mudar de meio, a **frequência permanece**; mudam a velocidade e o comprimento de onda. O aparelho sempre calcula a profundidade com 1.540 m/s: **1 cm de profundidade equivale a 13 µs** de ida e volta. Se o tecido for mais lento (gordura), o objeto aparece mais **profundo** do que está.\n\n#### Reflexão, refração e espalhamento\nA **impedância** é Z = densidade × velocidade. A fração de intensidade refletida em incidência perpendicular é:\n\n> R = [(Z₂ − Z₁) ÷ (Z₂ + Z₁)]²\n\n- Gordura e músculo: cerca de 1,5%. Pequena, mas suficiente para formar a imagem.\n- Tecido mole e osso: cerca de 40%.\n- Tecido mole e ar: mais de 99,9%. Daí a necessidade do **gel**.\n\n**Refletor especular** (diafragma, parede de vaso) é maior que λ e exige incidência perpendicular. **Espalhamento** ocorre em estruturas menores que λ, em todas as direções; a interferência entre os ecos produz o **speckle**, a textura granulada. Ela não mostra diretamente células nem lóbulos: muda com frequência e posição.\n\n#### Atenuação\nA perda é de cerca de **0,5 dB por cm por MHz** em cada sentido (cerca de 1 dB/cm/MHz na ida e volta). Cada 3 dB reduzem a intensidade à metade; cada 10 dB, a um décimo.\n\nExemplo: alvo a 6 cm com 5 MHz perde 6 × 2 × 0,5 × 5 = **30 dB**, ou seja, volta com um milésimo da intensidade, sem contar a reflexão. Com 10 MHz seriam 60 dB, um milionésimo. É por isso que a frequência define a penetração. O **TGC** compensa a perda ao amplificar mais os ecos tardios.\n\n@img fis_us_feixe.jpg | A atenuação cresce com a frequência (A). O feixe se estreita até a zona focal e depois diverge (B). | SpacedRad | esquema próprio\n\n#### Transdutor\nO **cristal piezoelétrico** (PZT ou materiais compostos) transforma pulso elétrico em vibração e vice-versa. A espessura do cristal define a frequência central (metade de λ no cristal).\n- **Amortecimento** (backing): encurta o pulso. Melhora a resolução axial e alarga a banda, com perda de sensibilidade.\n- **Camada de acoplamento:** impedância intermediária e espessura de λ/4.\n- **CMUT:** membranas capacitivas em silício, com banda muito larga. Está em aparelhos portáteis de sonda única.\n\n@img esq_transdutores.jpg | Arranjos linear, convexo e setorial de fase. O formato do campo resulta do disparo sequencial ou com atraso dos elementos. | Kalumet and Dirk Hünniger | CC BY-SA 3.0 | UltraSonicLinearArrayTransducer.png\n\nO arranjo é **focado eletronicamente** por atrasos entre elementos. Na recepção, o foco pode ser ajustado para todas as profundidades (foco dinâmico). Na transmissão, cada zona focal adicional exige um disparo a mais e **reduz a taxa de quadros**.\n\n#### Resolução\n| Tipo | Direção | Depende de | Como melhorar |\n| --- | --- | --- | --- |\n| Axial | ao longo do feixe | metade do comprimento do pulso | maior frequência, pulso curto |\n| Lateral | perpendicular, no plano | largura do feixe | foco na lesão, abertura maior, frequência maior |\n| Elevacional | espessura do corte | altura do elemento e lente fixa | matrizes 1,5D ou 2D, harmônica |\n| Temporal | tempo | profundidade, linhas, focos | menos profundidade, setor estreito, um foco |\n\nA axial é a melhor das três e **não varia com a profundidade**. A elevacional é em geral a pior e a principal causa de ecos falsos em cistos pequenos.\n\n@img fis_us_resolucao.jpg | Pulso curto separa ecos próximos ao longo do feixe. A separação lateral só é boa perto do foco. | SpacedRad | esquema próprio\n\n**Taxa de quadros.** Cada linha espera o eco mais profundo: tempo = 13 µs × profundidade em cm. Com 15 cm e 128 linhas, são 25 ms por quadro, ou 40 quadros por segundo. Dobrar focos cai para 20. Doppler colorido precisa de 8 a 15 pulsos por linha, e por isso a caixa de cor deve ser pequena. A **onda plana** ilumina o campo inteiro com um disparo e forma milhares de quadros por segundo, base da elastografia e do microvascular.\n\n#### Recursos de imagem\n- **Harmônica tecidual:** o pulso se distorce ao propagar e gera o dobro da frequência. Receber só a harmônica reduz reverberação da parede e lobos laterais. Perde penetração.\n- **Composição espacial:** soma ângulos. Menos speckle e bordas mais nítidas, com sombra e reforço atenuados.\n- **Faixa dinâmica:** menor aumenta o contraste; maior mostra mais tons.\n- **Ganho** amplifica sinal e ruído; **potência** aumenta o sinal emitido e a exposição. Para clarear, o ganho vem primeiro.\n\n#### Doppler\n> Desvio (Δf) = 2 × f × v × cos θ ÷ c\n\nCom 5 MHz, 100 cm/s e 60°, Δf = 3,2 kHz: está na faixa audível. A 90°, cos θ = 0, sem desvio mensurável.\n\n**Ângulo.** O erro cresce com o ângulo. Errar 5° muda a velocidade em 6% quando o ângulo é 30°, em 18% a 60° e em quase 50% a 75°. Daí manter **60° ou menos**, com o cursor paralelo ao fluxo.\n\n@img fis_angulo_doppler.jpg | O cosseno cai rapidamente após 60°, e pequenos erros de ângulo passam a distorcer muito a velocidade. | SpacedRad | esquema próprio\n\n**Aliasing.** O Doppler pulsado amostra o fluxo na **frequência de repetição (PRF)**. O máximo mensurável é o limite de Nyquist, **PRF ÷ 2**. PRF alta exige pouca profundidade (PRF máxima = c ÷ 2d). Correções, em ordem prática: aumentar a escala, baixar a linha de base, usar frequência **menor**, aproximar o alvo, ângulo mais próximo de 60° ou Doppler contínuo.\n\n@img fis_aliasing_doppler.jpg | Com escala baixa (A), o pico aparece invertido. Aumentar a escala (B) ou deslocar a linha de base (C) recupera a onda. | SpacedRad | esquema próprio\n\n**Filtro de parede.** Remove sinais lentos e intensos da parede. Alto demais apaga o fluxo diastólico e simula ausência de diástole. O **power Doppler** mostra a amplitude: mais sensível a fluxo lento, menos dependente do ângulo, sem velocidade.\n\n#### Elastografia\nUma força (pulso acústico ou vibração externa) gera **onda de cisalhamento**, lenta (1 a 10 m/s), perpendicular ao deslocamento. Quanto mais rígido o tecido, mais rápida.\n\n> E = 3 × ρ × c². Uma velocidade de 2 m/s corresponde a 12 kPa.\n\nPreferir **m/s** para comparar aparelhos. No fígado: jejum de pelo menos 4 h, decúbito dorsal com braço elevado, apneia em respiração neutra, medida 1,5 a 2 cm abaixo da cápsula, e **IQR/mediana de até 30%** em kPa (15% em m/s). Congestão, colestase, inflamação e refeição **elevam** a rigidez sem fibrose. Líquido não transmite onda de cisalhamento, por isso ascite impede a elastografia transitória.\n\n#### Segurança\n- **Índice térmico (TI):** potência relativa à que aqueceria o tecido em 1 °C. TIS (partes moles), TIB (osso no foco) e TIC (crânio).\n- **Índice mecânico (MI):** pico de pressão negativa ÷ √frequência. Estima cavitação. Máximo regulatório de 1,9, e **0,23** para o olho.\n- **Primeiro trimestre:** preferir modo M para a frequência cardíaca. Doppler pulsado só com indicação, por pouco tempo e TI até 1,0.\n- **Microbolhas:** MI baixo (menor que 0,2 a 0,3) preserva o agente; MI alto o destrói.\n\n#### Imagem escura, borrada ou com pouco fluxo: raciocínio em ordem\n1. **Imagem profunda escura:** TGC, depois ganho, depois frequência menor. Só então potência.\n2. **Lesão superficial borrada:** frequência maior, foco sobre a lesão, almofada de gel.\n3. **Cisto com ecos internos:** harmônica, foco correto, outro plano; pensar em espessura de corte e lobos laterais antes de chamar de complexo.\n4. **Cálculo sem sombra:** frequência maior, foco na altura do cálculo e desligar a composição espacial. O cálculo precisa ocupar boa parte da largura do feixe para projetar sombra.\n5. **Vaso sem cor:** escala menor, filtro menor, caixa pequena e inclinada, ganho até o limiar do ruído, power Doppler.\n6. **Cor em mosaico:** se vier de escala baixa, desaparece ao aumentá-la; se persistir em um ponto, sugere aceleração verdadeira.\n\n#### Estenose: a física atrás dos critérios\nO fluxo (velocidade × área) se conserva. Se o diâmetro cai pela metade, a área cai para um quarto e a velocidade média sobe cerca de quatro vezes. Isso vale até perto de 70% a 80% de redução do diâmetro; depois, a resistência derruba o fluxo, e a velocidade pode **cair**. Suboclusão com velocidade baixa é a armadilha clássica.\n\nLogo após a estenose, o jato se expande e gera turbulência, com alargamento espectral. A jusante, o pulso fica lento e baixo (**tardus-parvus**). A equação simplificada de Bernoulli estima o gradiente: **ΔP = 4v²**. Um jato de 4 m/s corresponde a 64 mmHg.\n\n**Índices.** O índice de resistividade, (S − D) ÷ S, e o de pulsatilidade, (S − D) ÷ média, **não dependem do ângulo**, porque o cosseno se cancela. São a opção em vasos tortuosos ou pequenos, como os renais e o umbilical.\n\n#### Compressão, cisalhamento e dispersão\n| | Elastografia por compressão | Onda de cisalhamento pontual ou 2D | Elastografia transitória |\n| --- | --- | --- | --- |\n| Força | mão ou pulsação | impulso acústico | vibração mecânica externa |\n| Resultado | razão de deformação (qualitativo) | m/s ou kPa | kPa |\n| Imagem B | sim | sim | não |\n| Limites | depende do operador | movimento, profundidade | ascite, obesidade (sonda própria) |\n\nFígado é também **viscoso**: a velocidade varia com a frequência da onda, o que se chama dispersão. É mais um motivo para não trocar de método entre exames de seguimento.\n\n#### Quantas medidas bastam?\nPara onda de cisalhamento pontual, costuma-se obter 10 medidas (5 em 2D com critério de qualidade do fabricante) e informar a **mediana** e o IQR. O laudo deve trazer aparelho, sonda, jejum, número de medidas e unidade. Diferença inferior a cerca de 10% entre exames pode ser só variação do método.\n\n#### Microbolhas\nSão esferas de gás de 1 a 10 µm com capa de lipídio ou proteína. Não saem do vaso, ao contrário do iodo e do gadolínio, e por isso funcionam como agente **puramente intravascular**. Oscilam de forma assimétrica: comprimem menos do que expandem, e geram sinal **não linear**. Sequências com inversão de pulso ou modulação de amplitude somam ecos e cancelam o tecido, que responde de modo linear.\n\nO gás é eliminado pela respiração, sem ação renal, vantagem em insuficiência renal. O tempo de observação se divide em fase arterial (até cerca de 45 s), portal (até 120 s) e tardia.\n\n#### Doppler colorido: o que o aparelho calcula\nO colorido não mede velocidade de pico. Ele estima, por **autocorrelação** entre pulsos sucessivos, a velocidade **média** em cada ponto e a converte em cor. Por isso, estenose se gradua com o Doppler **espectral**, e a cor serve para localizar onde medir. Vermelho e azul indicam só o sentido em relação à sonda, conforme a barra de cores, e não artéria e veia. O preenchimento além da parede do vaso (blooming) vem de ganho alto e pode esconder placa ou trombo parcial.\n\n**Mapa de decisão do transdutor.** Linear de 9 a 18 MHz para tireoide, mama, tendões e vasos superficiais; convexo de 2 a 6 MHz para abdome e obstetrícia; setorial para coração e janelas entre costelas; endocavitário de 5 a 9 MHz para pelve e próstata. Em criança pequena, o linear pode estudar o abdome inteiro.\n\n#### Pérolas\n- Trocar a frequência muda penetração, resolução **e** aliasing.\n- Foco na altura da lesão antes de subir o ganho.\n- Doppler sem fluxo: baixe escala e filtro, corrija ângulo, aumente o ganho e use power.\n- Para clarear a imagem, ganho e TGC antes de potência.\n- Kilopascal alto em paciente com transaminases muito elevadas não prova fibrose.",
+ "novidades": "#### Quantificar gordura hepática com ultrassom\nA diretriz da WFUMB de 2024 descreve três medidas extraídas dos dados brutos do feixe: **coeficiente de atenuação, coeficiente de retroespalhamento e velocidade do som**. Propõe protocolo padronizado e discute fatores de confusão. As recomendações não foram graduadas, porque a evidência ainda era limitada na data do texto (Ferraioli, 2024).\n#### Carótida: novo limiar para 50% a 69%\nOs critérios modificados da Society of Radiologists in Ultrasound, adotados pela comissão americana de acreditação vascular, elevaram o pico sistólico para **180 cm/s** na estenose de 50% a 69% da carótida interna, no lugar de 125 cm/s. O serviço deve declarar no laudo qual critério utiliza (Sevco, 2025).\n#### Segurança do impulso de força acústica\nRevisão narrativa de 2026 alerta que os pulsos longos usados na elastografia (ARFI) têm perfil próprio: a segurança **não** pode ser inferida só dos critérios criados para o ultrassom convencional. Há atenção especial ao pulmão, ao coração, à superfície óssea e ao uso simultâneo de microbolhas (Sasanuma, 2026).",
+ "referencias": "- Livro-base: Colégio Brasileiro de Radiologia e Associação Brasileira de Física Médica. Bases Físicas e Tecnológicas em Diagnóstico por Imagem: Física Médica para Residentes. 2022, capítulo 8.\n- Ferraioli G, Barr RG, Berzigotti A, et al. WFUMB Guidelines/Guidance on Liver Multiparametric Ultrasound. Part 2: Guidance on Liver Fat Quantification. Ultrasound Med Biol 2024. doi:10.1016/j.ultrasmedbio.2024.03.014\n- Sevco TJ, Patel MK, Deurdulian C. Carotid Ultrasound. Radiol Clin North Am 2025. doi:10.1016/j.rcl.2024.07.011\n- Sasanuma H, Takayama N, Rifu K, et al. Safety and Bioeffects of Acoustic Radiation Force Impulse (ARFI) in Ultrasound Elastography: A Narrative Review. Ultrasound Med Biol 2026. doi:10.1016/j.ultrasmedbio.2026.08.008",
+ "figuras": [],
+ "links": [
+  {
+   "titulo": "Diretriz WFUMB de gordura hepática (2024)",
+   "url": "https://doi.org/10.1016/j.ultrasmedbio.2024.03.014",
+   "nota": "Ultrasound Med Biol"
+  },
+  {
+   "titulo": "Doppler de carótidas (2025)",
+   "url": "https://doi.org/10.1016/j.rcl.2024.07.011",
+   "nota": "Radiol Clin North Am"
+  },
+  {
+   "titulo": "Segurança do ARFI (2026)",
+   "url": "https://doi.org/10.1016/j.ultrasmedbio.2026.08.008",
+   "nota": "Ultrasound Med Biol"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "No simulador, cinco pares de fios têm a mesma separação horizontal, mas só o par central aparece nítido. Para separar melhor o par mais profundo, deve-se:",
+   "opcoes": [
+    "Mover a zona focal para essa profundidade",
+    "Encurtar o pulso com mais amortecimento",
+    "Aumentar o ganho geral",
+    "Aumentar a PRF",
+    "Reduzir a faixa dinâmica"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_us_lateral.jpg",
+    "fonte": "",
+    "credito": "SpacedRad",
+    "licenca": "esquema próprio",
+    "alt": "Cinco pares de pontos em profundidades diferentes, com o par central nítido e os demais alongados na horizontal"
+   },
+   "explicacao": "Os ecos se alargam lateralmente fora do foco, onde o feixe é mais largo. O pulso curto melhora a resolução axial. Ganho e faixa dinâmica mudam o brilho e podem até alargar os ecos.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "No traçado abaixo, com ângulo de 60° e amostra correta, a velocidade sistólica real é de cerca de 135 cm/s. O ajuste que permite medi-la sem reduzir a sensibilidade ao fluxo diastólico é:",
+   "opcoes": [
+    "Deslocar a linha de base para baixo",
+    "Aumentar o ganho espectral",
+    "Aumentar o filtro de parede",
+    "Trocar para transdutor de frequência maior",
+    "Aumentar o ângulo para 75°"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_doppler.jpg",
+    "fonte": "",
+    "credito": "SpacedRad",
+    "licenca": "esquema próprio",
+    "alt": "Traçado Doppler espectral com pico sistólico cortado no topo e reaparecendo abaixo da linha de base"
+   },
+   "explicacao": "A escala total de 140 cm/s (de −70 a +70) passa a mostrar até 140 cm/s em um só sentido. Frequência maior aumenta o desvio e piora o aliasing. O ângulo de 75° reduz o desvio, mas com erro inaceitável.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "Alvo a 8 cm examinado com 5 MHz. Considerando 0,5 dB/cm/MHz, a perda por atenuação na ida e volta é:",
+   "opcoes": [
+    "40 dB",
+    "20 dB",
+    "80 dB",
+    "4 dB",
+    "10 dB"
+   ],
+   "correta": 0,
+   "explicacao": "8 cm × 2 × 0,5 × 5 = 40 dB, ou intensidade 10.000 vezes menor. O valor de 20 dB esquece o retorno.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "Lesão com 3 cm de gordura entre ela e a sonda. Como a gordura conduz o som a 1.450 m/s, a lesão aparece:",
+   "opcoes": [
+    "Mais profunda do que está",
+    "Mais superficial do que está",
+    "Na posição correta, porém menor",
+    "Deslocada lateralmente",
+    "Com frequência aparente maior"
+   ],
+   "correta": 0,
+   "explicacao": "O eco demora mais do que o previsto para 1.540 m/s, e o aparelho atribui o atraso à distância. O erro é de cerca de 2 mm em 3 cm. O desvio lateral decorre de refração em interface oblíqua.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "Meio A com impedância 1,4 e meio B com 1,6 MRayl. A fração de intensidade refletida é de aproximadamente:",
+   "opcoes": [
+    "0,4%",
+    "6,7%",
+    "12,5%",
+    "20%",
+    "99%"
+   ],
+   "correta": 0,
+   "explicacao": "(0,2 ÷ 3,0)² = 0,0044. O valor de 6,7% é a razão de amplitude, sem elevar ao quadrado. Interfaces entre tecidos moles refletem pouco, e a maior parte segue adiante.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "Imagem com 16 cm de profundidade, 128 linhas e um foco. O que mais aumenta a taxa de quadros?",
+   "opcoes": [
+    "Reduzir a profundidade para 8 cm",
+    "Acrescentar uma segunda zona focal",
+    "Ativar a composição espacial com 5 ângulos",
+    "Aumentar a densidade de linhas",
+    "Aumentar a caixa de Doppler colorido"
+   ],
+   "correta": 0,
+   "explicacao": "O tempo por linha é proporcional à profundidade. Metade da profundidade dobra a taxa. As outras opções acrescentam disparos por quadro.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "Com PRF de 5 kHz, transdutor de 5 MHz e ângulo de 60°, há aliasing em fluxo de 100 cm/s (desvio de 3,2 kHz). Trocar para 3 MHz, mantendo o resto:",
+   "opcoes": [
+    "Resolve, porque o desvio cai para cerca de 1,9 kHz",
+    "Piora, porque o desvio sobe para 5,4 kHz",
+    "Não altera, pois o desvio só depende da velocidade",
+    "Resolve, porque a PRF dobra",
+    "Piora, porque o limite de Nyquist cai para 1,5 kHz"
+   ],
+   "correta": 0,
+   "explicacao": "O limite é PRF ÷ 2 = 2,5 kHz. O desvio é proporcional à frequência transmitida: 3,2 × 3/5 = 1,9 kHz, abaixo do limite. A PRF não mudou.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "A velocidade sistólica de uma carótida foi medida com ângulo declarado de 60°, mas o ângulo real era 50°. A velocidade informada está:",
+   "opcoes": [
+    "Superestimada em cerca de 29%",
+    "Subestimada em cerca de 29%",
+    "Correta, pois o ângulo é menor que 60°",
+    "Superestimada em cerca de 5%",
+    "Subestimada em cerca de 10%"
+   ],
+   "correta": 0,
+   "explicacao": "v é proporcional a 1 ÷ cos θ. O aparelho dividiu por 0,50 em vez de 0,64: 0,64 ÷ 0,50 = 1,29. Ângulo declarado maior que o real sempre superestima.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "Artéria renal de transplante com ausência de diástole no traçado, sem sinais clínicos de disfunção. Antes de valorizar o achado, deve-se:",
+   "opcoes": [
+    "Reduzir o filtro de parede",
+    "Aumentar a escala de velocidade",
+    "Trocar para frequência mais baixa",
+    "Reduzir o ganho",
+    "Aumentar o volume de amostra até incluir a veia"
+   ],
+   "correta": 0,
+   "explicacao": "Filtro alto apaga sinais próximos da linha de base e simula resistência alta. Escala alta também comprime o fluxo lento. A veia na amostra confundiria o traçado.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "Cisto hepático de 5 mm mostra ecos internos em todos os planos, inclusive na zona focal. A causa física mais provável é:",
+   "opcoes": [
+    "Espessura do corte maior que o cisto",
+    "Baixa resolução axial",
+    "Aliasing espacial",
+    "Atenuação excessiva da parede do cisto",
+    "Desvio Doppler do conteúdo"
+   ],
+   "correta": 0,
+   "explicacao": "A resolução elevacional é a pior das três e soma ecos do parênquima ao lado, dentro do mesmo corte. Harmônica e transdutor de frequência maior reduzem o problema.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "O material de amortecimento atrás do cristal tem como efeito:",
+   "opcoes": [
+    "Pulso mais curto e banda mais larga",
+    "Pulso mais longo e maior sensibilidade",
+    "Melhor resolução lateral fora do foco",
+    "Maior velocidade do som no tecido",
+    "Menor reflexão entre sonda e pele"
+   ],
+   "correta": 0,
+   "explicacao": "Ao conter a vibração, o amortecimento encurta o pulso, melhora a resolução axial e amplia a faixa de frequências, com perda de sensibilidade. Reduzir a reflexão na pele é papel da camada de acoplamento e do gel.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "Velocidade de onda de cisalhamento de 1,5 m/s em um aparelho e 6,8 kPa em outro, no mesmo fígado. Os resultados são:",
+   "opcoes": [
+    "Equivalentes, pois E = 3ρc²",
+    "Incompatíveis, pois 1,5 m/s equivale a 15 kPa",
+    "Incompatíveis, pois m/s mede atenuação",
+    "Equivalentes só em 3 MHz",
+    "Impossíveis de comparar por qualquer fórmula"
+   ],
+   "correta": 0,
+   "explicacao": "3 × 1.000 × 1,5² = 6.750 Pa, ou 6,8 kPa. A conversão é válida em tecido elástico homogêneo; mesmo assim, há diferenças entre fabricantes.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "Elastografia com 14 kPa em paciente com hepatite aguda, ALT de 900 U/L. A interpretação adequada é:",
+   "opcoes": [
+    "Rigidez por inflamação; repetir depois",
+    "Cirrose confirmada",
+    "Esteatose acentuada",
+    "Erro por excesso de gel",
+    "Hipertensão portal clinicamente significativa"
+   ],
+   "correta": 0,
+   "explicacao": "A onda de cisalhamento mede rigidez, e não fibrose. Inflamação, colestase, congestão e refeição recente a elevam. A repetição com transaminases normais ou pouco alteradas evita diagnóstico falso.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "Por que ascite volumosa impede a elastografia transitória?",
+   "opcoes": [
+    "O líquido não conduz ondas de cisalhamento",
+    "O líquido absorve toda a onda longitudinal",
+    "A ascite aumenta a frequência da onda",
+    "O líquido eleva a velocidade para 10 m/s",
+    "A PRF não alcança a profundidade do fígado"
+   ],
+   "correta": 0,
+   "explicacao": "Líquidos não têm rigidez ao cisalhamento. Técnicas por impulso acústico focado geram a onda dentro do fígado e podem funcionar, com cautela.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "Gestante de 7 semanas, embrião com atividade cardíaca visível. A melhor forma de registrar a frequência é:",
+   "opcoes": [
+    "Modo M, com TI e tempo reduzidos",
+    "Doppler pulsado com amostra no coração",
+    "Doppler colorido contínuo por 2 minutos",
+    "Power Doppler com MI de 1,9",
+    "Elastografia por impulso acústico"
+   ],
+   "correta": 0,
+   "explicacao": "O modo M distribui a energia e dispensa pulsos concentrados. O Doppler pulsado deposita mais energia em um ponto e reserva-se a indicações definidas, sobretudo no primeiro trimestre.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "Com mesma pressão negativa, trocar de 9 para 4 MHz altera o índice mecânico em:",
+   "opcoes": [
+    "1,5 vez para mais",
+    "2,25 vezes para mais",
+    "1,5 vez para menos",
+    "2,25 vezes para menos",
+    "Nenhuma mudança"
+   ],
+   "correta": 0,
+   "explicacao": "MI = pressão ÷ √f. √9 ÷ √4 = 3 ÷ 2 = 1,5. Frequências baixas favorecem a cavitação, porque a fase de rarefação dura mais.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "Exame com microbolhas em que o realce some do plano após poucos segundos, com MI de 1,1. A correção é:",
+   "opcoes": [
+    "Reduzir o MI para menos de 0,3",
+    "Dobrar a dose do agente",
+    "Aumentar a frequência de quadros",
+    "Mudar para modo harmônico de tecido",
+    "Aumentar o ganho do modo B"
+   ],
+   "correta": 0,
+   "explicacao": "MI alto rompe as bolhas. O modo específico de contraste, com MI baixo, registra a resposta não linear sem destruí-las. Pulso de MI alto é usado de propósito para estudar a reperfusão.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "A imagem harmônica reduz reverberações da parede abdominal porque:",
+   "opcoes": [
+    "A harmônica surge com a propagação em profundidade",
+    "A harmônica é emitida pelo cristal junto com o pulso",
+    "A harmônica tem metade da frequência fundamental",
+    "A parede absorve apenas a frequência fundamental",
+    "O aparelho desliga os elementos periféricos"
+   ],
+   "correta": 0,
+   "explicacao": "A distorção do pulso é pequena na superfície e em feixes fracos, como lobos laterais. Ao receber só o dobro da frequência, descartam-se esses ecos. A penetração cai, pela frequência mais alta no retorno.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  },
+  {
+   "enunciado": "Pico sistólico de 150 cm/s na carótida interna, com placa que reduz a luz em menos de 50% e razão ACI/ACC de 1,6. Pelo critério modificado citado em 2025, o achado é:",
+   "opcoes": [
+    "Compatível com estenose menor que 50%",
+    "Compatível com estenose de 50% a 69%",
+    "Compatível com estenose de 70% ou mais",
+    "Diagnóstico de suboclusão",
+    "Inválido sem medida em modo M"
+   ],
+   "correta": 0,
+   "explicacao": "O critério modificado exige pelo menos 180 cm/s para 50% a 69%. Pelo limiar anterior, de 125 cm/s, o caso seria classificado como 50% a 69% pela velocidade. Placa e razão ajudam na decisão.",
+   "ref": "Sevco 2025 (doi:10.1016/j.rcl.2024.07.011)"
+  },
+  {
+   "enunciado": "Entre os parâmetros abaixo, qual **não** faz parte dos três usados na quantificação de gordura hepática descrita pela WFUMB?",
+   "opcoes": [
+    "Velocidade da onda de cisalhamento",
+    "Coeficiente de atenuação",
+    "Coeficiente de retroespalhamento",
+    "Velocidade do som"
+   ],
+   "correta": 0,
+   "explicacao": "A onda de cisalhamento estima rigidez. A gordura aumenta a atenuação e o retroespalhamento e reduz a velocidade do som.",
+   "ref": "Ferraioli 2024 (doi:10.1016/j.ultrasmedbio.2024.03.014)"
+  },
+  {
+   "enunciado": "Ao aumentar o número de zonas focais de 1 para 4 em um exame cardíaco, espera-se:",
+   "opcoes": [
+    "Queda da resolução temporal",
+    "Queda da resolução lateral",
+    "Aumento da taxa de quadros",
+    "Aumento da PRF do Doppler",
+    "Perda da resolução axial"
+   ],
+   "correta": 0,
+   "explicacao": "Cada foco de transmissão exige novo disparo por linha. Ganha-se uniformidade lateral e perde-se tempo, o que borra estruturas móveis.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 8"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Velocidade do som assumida pelo aparelho",
+   "resposta": "1.540 m/s."
+  },
+  {
+   "enunciado": "Tempo de ida e volta por cm",
+   "resposta": "13 µs."
+  },
+  {
+   "enunciado": "Fórmula da impedância",
+   "resposta": "Densidade × velocidade."
+  },
+  {
+   "enunciado": "Fração refletida entre tecido e ar",
+   "resposta": "Mais de 99,9%."
+  },
+  {
+   "enunciado": "Queda de 3 dB significa",
+   "resposta": "Metade da intensidade."
+  },
+  {
+   "enunciado": "Resolução axial é igual a",
+   "resposta": "Metade do comprimento do pulso."
+  },
+  {
+   "enunciado": "Qual resolução costuma ser a pior?",
+   "resposta": "A elevacional (espessura do corte)."
+  },
+  {
+   "enunciado": "O que melhora a resolução lateral?",
+   "resposta": "Foco na profundidade da lesão, abertura e frequência maiores."
+  },
+  {
+   "enunciado": "Efeito de mais zonas focais",
+   "resposta": "Menor taxa de quadros."
+  },
+  {
+   "enunciado": "Limite de Nyquist",
+   "resposta": "PRF ÷ 2."
+  },
+  {
+   "enunciado": "Efeito da frequência menor no aliasing",
+   "resposta": "Reduz o desvio e o aliasing."
+  },
+  {
+   "enunciado": "Erro de velocidade ao errar 5° a 60°",
+   "resposta": "Cerca de 18%."
+  },
+  {
+   "enunciado": "Conversão de m/s para kPa",
+   "resposta": "E = 3ρc²; 2 m/s equivalem a 12 kPa."
+  },
+  {
+   "enunciado": "Critério de qualidade da elastografia",
+   "resposta": "IQR/mediana de até 30% em kPa (15% em m/s)."
+  },
+  {
+   "enunciado": "O que estima o índice mecânico?",
+   "resposta": "Risco de cavitação."
+  },
+  {
+   "enunciado": "MI máximo para o olho",
+   "resposta": "0,23."
+  },
+  {
+   "enunciado": "MI para microbolhas",
+   "resposta": "Baixo, em geral menor que 0,3."
+  },
+  {
+   "enunciado": "Novo limiar de VPS para 50% a 69% da ACI",
+   "resposta": "180 cm/s."
+  }
+ ]
+}

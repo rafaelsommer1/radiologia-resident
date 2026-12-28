@@ -1,6 +1,6 @@
 # SpacedRad — revisão espaçada para a residência em radiologia
 
-Revisão da residência capítulo por capítulo, em cinco áreas, cada uma com um livro-texto base. Cada capítulo tem visão geral, novidades da literatura, questões no estilo da prova do CBR (com imagens reais quando há), flashcards, casos e esquemas. O residente abre qualquer capítulo do cronograma e marca como concluído.
+Revisão da residência capítulo por capítulo, em seis áreas, cada uma com um livro-texto base. Cada capítulo tem visão geral, novidades da literatura, questões no estilo da prova do CBR (com imagens reais quando há), flashcards, casos e esquemas. O residente abre qualquer capítulo do cronograma e marca como concluído.
 
 | Área | Livro-base |
 |---|---|
@@ -9,6 +9,7 @@ Revisão da residência capítulo por capítulo, em cinco áreas, cada uma com u
 | Abdome | Gore & Levine, *Textbook of Gastrointestinal Radiology* |
 | MSK | Helms, *Fundamentals of Skeletal Radiology* |
 | US | Rumack, *Tratado de Ultrassonografia Diagnóstica* |
+| Física | CBR e ABFM, *Bases Físicas e Tecnológicas em Diagnóstico por Imagem* (2022) |
 
 > Material de estudo entre colegas, sem fins comerciais. As questões são textos próprios e não substituem os livros.
 
@@ -35,5 +36,7 @@ Revisão da residência capítulo por capítulo, em cinco áreas, cada uma com u
 ## Imagens
 
 As imagens vêm do Wikimedia Commons, com licença livre (CC BY ou CC BY-SA, conferida no Commons). O autor, a licença e o link para a página original aparecem embaixo de cada imagem. Muitas são do radiologista Hellerhoff.
+
+Os gráficos, esquemas e simulações da área de Física são próprios.
 
 Ícones das áreas: [Healthicons](https://healthicons.org) (CC0).

@@ -1,0 +1,366 @@
+{
+ "visao": "#### O que muda em relação aos raios X\nNa medicina nuclear, a fonte de radiação está **dentro do paciente**. A imagem é de **emissão** e mostra a distribuição de um radiofármaco, ou seja, **função**: perfusão, metabolismo, expressão de receptor. A resolução espacial é inferior à da TC, mas quantidades mínimas de traçador já são detectáveis.\n\n#### Radioatividade em poucas contas\n- **Atividade:** desintegrações por segundo. 1 Bq = 1 por segundo; 1 mCi = 37 MBq.\n- **Decaimento:** A = A₀ × e^(−0,693 t/T½). Após 1, 2, 3 e 4 meias-vidas restam 50%, 25%, 12,5% e 6,25%.\n- **Meia-vida efetiva:** combina a física e a biológica: **1/Tef = 1/Tf + 1/Tb**. É sempre **menor** que a menor das duas.\n\n| Radionuclídeo | Emissão usada | Meia-vida | Uso |\n| --- | --- | --- | --- |\n| Tc-99m | gama de 140 keV | 6 h | maioria das cintilografias |\n| Ga-67 | gama de 93, 184 e 300 keV | 78 h | infecção e inflamação |\n| I-131 | gama de 364 keV e beta⁻ | 8 dias | tireoide, diagnóstico e terapia |\n| I-123 | gama de 159 keV | 13 h | tireoide, transportador de dopamina |\n| F-18 | pósitron (511 keV) | 110 min | FDG, PSMA, amiloide |\n| Ga-68 | pósitron | 68 min | DOTATATE, PSMA |\n| Lu-177 | beta⁻ e gama de 113 e 208 keV | 6,6 dias | terapia com imagem |\n\nO **Tc-99m** se tornou o traçador dominante por três razões: energia de 140 keV, que sai do corpo e é bem absorvida pelo cristal; meia-vida de 6 h, compatível com o exame; e decaimento por transição isomérica, praticamente sem partículas beta, com dose menor.\n\n#### Gerador de molibdênio-tecnécio\nO **Mo-99** (66 h) decai na coluna de alumina e produz **Tc-99m**. O soro fisiológico retira o pertecnetato e deixa o molibdênio. Depois da eluição, a atividade de Tc-99m cresce e atinge o máximo em cerca de **23 h**: por isso se elui uma vez ao dia. Como a meia-vida do pai é maior que a do filho, forma-se **equilíbrio transitório**.\n\n@img fis_gerador.jpg | Atividade de Mo-99 e de Tc-99m com eluições diárias. Metade do máximo já está disponível poucas horas após cada eluição. | SpacedRad | esquema próprio\n\nControle de qualidade do eluato: **pureza radionuclídica** (contaminação por Mo-99, que aumenta a dose), **química** (alumínio) e **radioquímica** (pertecnetato livre). Pertecnetato livre aparece na imagem como captação em **tireoide, glândulas salivares e estômago** em um exame ósseo ou de perfusão.\n\n#### Gama-câmara\n1. **Colimador:** placa de chumbo com furos. Aceita só fótons em certas direções. É ele que forma a imagem, e o preço é enorme: cerca de 1 fóton em cada 10 mil a 100 mil emitidos é aproveitado.\n2. **Cristal de NaI(Tl)**, em geral de 9,5 mm: converte o gama em luz. Mais espesso dá mais sensibilidade e menos resolução. É higroscópico e frágil.\n3. **Fotomultiplicadoras:** localizam o evento pela distribuição da luz (posições X e Y) e medem a energia (sinal Z).\n4. **Analisador de altura de pulso:** aceita só eventos dentro da **janela de energia**, em geral de 20% (126 a 154 keV para Tc-99m).\n\nJanela estreita rejeita mais espalhamento e perde contagens; janela larga ou descentrada deixa entrar espalhado e reduz o contraste. A resolução em energia é de cerca de 10% no NaI e de 5% a 6% no **CZT** (telureto de cádmio e zinco), semicondutor que converte direto, sem fotomultiplicadoras.\n\n@img fis_janela_energia.jpg | A janela de 20% em torno de 140 keV separa o fotopico dos fótons espalhados, que chegam com energia menor. | SpacedRad | esquema próprio\n\n**Colimadores**\n- **Paralelo:** o mais usado; tamanho real. O de alta resolução tem furos longos e finos; o de alta sensibilidade, furos curtos e largos.\n- **Pinhole:** amplia e **inverte**; ideal para tireoide e articulações pequenas.\n- **Convergente** amplia; **divergente** reduz.\n- **Energia:** I-131 exige colimador de alta energia, com septos espessos. Com colimador de baixa energia, os fótons atravessam os septos e produzem estrela ao redor de focos intensos.\n\n> A resolução do sistema piora com a **distância entre paciente e colimador**. Aproximar o detector é a medida mais simples para melhorar a imagem.\n\n@img fis_colimador_resolucao.jpg | A resolução se degrada com a distância em todos os colimadores, de modo mais acentuado no de alta sensibilidade. | SpacedRad | esquema próprio\n\n@img abd_meckel_cintilo.jpg | Cintilografia com pertecnetato de Tc-99m: estômago e mucosa gástrica ectópica captam ao mesmo tempo. O traçador revela função, e a localização anatômica depende do contexto. | JasonRobertYoungMD | CC BY-SA 4.0 | Meckel's Diverticulum by Technetium-99m Pertechnetate Scan.jpg\n\n#### SPECT e SPECT/CT\nOs detectores giram e adquirem projeções a cada 3° a 6°. A reconstrução (FBP ou iterativa OSEM) gera cortes. Vantagem: **contraste** maior, porque remove a sobreposição; a resolução espacial não melhora em relação à imagem planar.\n\nCorreções fundamentais: **atenuação** (com mapa da TC), espalhamento e perda de resolução com a distância. No miocárdio, a atenuação pelo diafragma simula defeito inferior, e a da mama, defeito anterior. Movimento entre TC e SPECT cria erro novo: o desalinhamento projeta pulmão sobre a parede lateral e simula defeito.\n\nOutros erros: **centro de rotação** mal calibrado, que transforma um ponto em anel ou borrão; **não uniformidade**, que gera anéis concêntricos.\n\n#### PET\nO pósitron percorre curta distância, perde energia e se **aniquila** com um elétron: surgem **dois fótons de 511 keV em sentidos quase opostos**. Dois detectores que registram eventos em uma janela de poucos nanossegundos definem uma **linha de resposta**. Essa **colimação eletrônica** dispensa colimador físico e explica a sensibilidade muito maior que a do SPECT.\n\n@img fis_pet_coincidencias.jpg | Coincidência verdadeira, espalhada e aleatória. As duas últimas criam linhas de resposta falsas. | SpacedRad | esquema próprio\n\n- **Verdadeira:** os dois fótons da mesma aniquilação, sem desvio.\n- **Espalhada:** um fóton sofreu Compton. Reduz com discriminação de energia.\n- **Aleatória (randômica):** fótons de aniquilações diferentes. Cresce com o **quadrado da atividade** e com a largura da janela de tempo.\n\n**Limites da resolução:** tamanho do cristal, alcance do pósitron (maior no Rb-82 e no Ga-68 que no F-18), não colinearidade exata dos fótons e profundidade de interação. Equipamentos clínicos ficam entre 4 e 6 mm.\n\n**Tempo de voo (TOF).** Mede a diferença de chegada dos dois fótons. Com resolução de 400 ps, a posição é estimada em cerca de 6 cm ao longo da linha. Isso não melhora diretamente a resolução, mas **aumenta a relação sinal-ruído**, principalmente em pacientes grandes. Exige cristais rápidos, como **LSO e LYSO**.\n\n**Correção de atenuação.** Os dois fótons precisam sair do corpo; a perda depende só do trajeto total. A TC fornece o mapa. Sem a correção, a pele e os pulmões parecem quentes e o centro, frio.\n\n#### SUV\n> SUV = concentração no tecido (kBq/mL) ÷ (atividade injetada corrigida ÷ peso)\n\nUm SUV de 1 equivale à distribuição uniforme no corpo. O valor é afetado por:\n- **glicemia elevada ou insulina recente**, que reduzem o SUV da lesão e aumentam a captação muscular;\n- tempo entre injeção e imagem;\n- **extravasamento** no local da injeção (SUV falsamente baixo);\n- peso, em obesos (a massa magra, SUL, corrige);\n- **efeito de volume parcial** em lesões menores que 2 a 3 vezes a resolução (SUV subestimado);\n- aparelho e reconstrução. Comparações exigem o mesmo protocolo.\n\n@img pet_gordura_marrom.jpg | Captação fisiológica de FDG na gordura marrom, em paciente que sentiu frio. A TC corregistrada evita interpretar o achado como linfonodo. | Hg6996 | Domínio público | Brownfat PETCT.jpg\n\n#### Tipos de decaimento\n| Tipo | O que sai do núcleo | Exemplo | Papel clínico |\n| --- | --- | --- | --- |\n| Alfa | núcleo de hélio | Ra-223, Ac-225 | terapia; alcance de dezenas de micrômetros |\n| Beta⁻ | elétron e antineutrino | I-131, Lu-177, Y-90 | terapia; alcance de milímetros |\n| Beta⁺ | pósitron e neutrino | F-18, Ga-68, C-11 | PET |\n| Captura eletrônica | neutrino, com emissão gama ou X em seguida | I-123, Ga-67, Tl-201 | cintilografia |\n| Transição isomérica | só gama (e elétrons de conversão) | Tc-99m | cintilografia |\n\nO alcance curto das partículas alfa e beta é vantagem na terapia e desvantagem no diagnóstico, porque a energia fica no paciente e não chega ao detector. O melhor radionuclídeo para imagem emite gama entre 100 e 200 keV, sem partículas, com meia-vida próxima da duração do estudo.\n\n#### Estatística de contagem\nA contagem segue Poisson: com N eventos, a incerteza é √N. Em 100 contagens, a incerteza relativa é de 10%; em 10.000, de 1%. Daí a importância de definir o exame por **contagens** ou por tempo suficiente. Matriz mais fina divide os mesmos eventos em mais pixels e aumenta o ruído de cada um: matriz de 64 × 64 ou 128 × 128 é comum em SPECT, enquanto a varredura óssea usa 256 × 1024.\n\nO pixel ideal tem cerca de **um terço da resolução** do sistema. Pixel menor só acrescenta ruído; pixel maior perde detalhe.\n\n#### Isótopos de PET e consequências práticas\n- **F-18 (110 min):** permite distribuição a partir de um cíclotron distante.\n- **Ga-68 (68 min):** vem de gerador de Ge-68, sem cíclotron, mas com pósitron mais energético e imagem um pouco menos nítida.\n- **C-11 (20 min) e N-13 (10 min):** exigem cíclotron no local.\n- **O-15 (2 min) e Rb-82 (1,3 min):** permitem repetir perfusão em repouso e estresse em sequência.\n\nNa perfusão miocárdica, o PET corrige atenuação de rotina e permite medir **fluxo em mL/min/g** e reserva coronariana. Isso ajuda a reconhecer isquemia balanceada, que a SPECT, por comparar regiões entre si, pode não mostrar.\n\n#### Artefatos da combinação PET/TC\n- **Respiração:** a TC é um instante, e o PET é uma média de minutos. Lesão da cúpula hepática pode projetar-se na base do pulmão, e a faixa fria acima do diafragma indica TC feita em inspiração.\n- **Metal e contraste muito denso:** elevam o HU e geram captação falsa na série corrigida.\n- **Truncamento:** braços fora do campo da TC ficam sem correção adequada.\n- **Movimento da cabeça ou da bexiga** entre as duas aquisições: fusão enganosa.\n- **Contaminação urinária** na pele ou na roupa: foco superficial. Trocar a roupa e repetir a imagem resolve.\n\n> Regra de leitura: na dúvida, ver a série **sem correção** e a TC em separado antes de descrever um foco.\n\n#### Radioproteção específica\nO paciente é a fonte. Tempo, distância e blindagem valem para a equipe durante injeção e posicionamento. O avental de 0,5 mm de chumbo reduz bem o espalhado diagnóstico, mas **pouco os 511 keV**, para os quais se usam blindagens espessas e distância. Hidratação e micção frequente reduzem a dose na bexiga, em geral o órgão mais exposto com traçadores de eliminação renal.\n\n#### Controle de qualidade em resumo\n- **Diário:** pico de energia e uniformidade da gama-câmara; varredura de verificação no PET.\n- **Periódico:** resolução e linearidade com simulador de barras, centro de rotação na SPECT, calibração do SUV e do corregistro PET/TC.\n- **Calibrador de dose:** constância diária, linearidade, exatidão e geometria. Erro no calibrador contamina todas as medidas de SUV.\n\n#### Escolher entre planar, SPECT e PET\n| | Planar | SPECT | PET |\n| --- | --- | --- | --- |\n| Resolução típica | 8 a 12 mm | 8 a 12 mm | 4 a 6 mm |\n| Sensibilidade | baixa | baixa | alta |\n| Dado | projeção única, permite dinâmica rápida | cortes, melhor contraste | cortes, quantificação em SUV |\n| Correção de atenuação | não | com TC | de rotina |\n\nA escolha começa pela pergunta clínica. A dinâmica renal pede imagem planar em sequência; um foco vertebral duvidoso pede SPECT/CT; um estadiamento oncológico pede PET/TC.\n\n#### Pérolas\n- Captação em tireoide e estômago na cintilografia óssea sugere pertecnetato livre.\n- Foco que some na imagem **sem** correção de atenuação, ao lado de metal, é artefato da TC.\n- Aproximar o detector melhora a resolução sem dose extra.\n- PET não usa colimador, e aí está sua sensibilidade.\n- Lesão pequena com SUV baixo não está excluída.",
+ "novidades": "#### PET de corpo inteiro com campo axial longo\nEquipamentos com campo axial longo cobrem do vértice às coxas em uma única posição da mesa, e os de corpo inteiro, do vértice aos pés. A sensibilidade maior pode ser usada para reduzir atividade, encurtar o exame ou estudar vários órgãos ao mesmo tempo. A revisão discute vantagens e dificuldades práticas da adoção na rotina (Mingels, Semin Nucl Med 2025). A mesma tecnologia permite medir a **perfusão em valores absolutos** em vários órgãos em um só estudo (Knuuti, J Nucl Med 2023).\n#### Detectores CZT e SPECT quantitativo\nEntre os avanços já clínicos estão detectores semicondutores de CZT, colimadores não paralelos, SPECT de corpo inteiro em várias posições e **quantificação da captação em unidades absolutas**. Isso aproxima a técnica do PET e apoia a dosimetria em terapia, mas ainda falta padronizar os resultados entre serviços (Ritt, Semin Nucl Med 2022).\n#### Teranóstica\nA Comissão da Lancet Oncology sobre teranóstica destaca o crescimento de tratamentos guiados por imagem, como PSMA e receptores de somatostatina, e a necessidade de ampliar equipamentos, radionuclídeos e profissionais formados, sobretudo em países de renda baixa e média (Abdel-Wahab, 2024).",
+ "referencias": "- Livro-base: Colégio Brasileiro de Radiologia e Associação Brasileira de Física Médica. Bases Físicas e Tecnológicas em Diagnóstico por Imagem: Física Médica para Residentes. 2022, capítulo 6.\n- Mingels C, Chung KJ, Pantel AR, et al. Total-Body PET/CT: Challenges and Opportunities. Semin Nucl Med 2025. doi:10.1053/j.semnuclmed.2024.08.003\n- Ritt P. Recent Developments in SPECT/CT. Semin Nucl Med 2022. doi:10.1053/j.semnuclmed.2022.01.004\n- Knuuti J, Tuisku J, Kärpijoki H, et al. Quantitative Perfusion Imaging with Total-Body PET. J Nucl Med 2023. doi:10.2967/jnumed.122.264870\n- Abdel-Wahab M, Giammarile F, Carrara M, et al. Radiotherapy and theranostics: a Lancet Oncology Commission. Lancet Oncol 2024. doi:10.1016/S1470-2045(24)00407-8",
+ "figuras": [],
+ "links": [
+  {
+   "titulo": "PET de corpo inteiro (2025)",
+   "url": "https://doi.org/10.1053/j.semnuclmed.2024.08.003",
+   "nota": "Semin Nucl Med"
+  },
+  {
+   "titulo": "Avanços em SPECT/CT (2022)",
+   "url": "https://doi.org/10.1053/j.semnuclmed.2022.01.004",
+   "nota": "Semin Nucl Med"
+  },
+  {
+   "titulo": "Comissão de teranóstica (2024)",
+   "url": "https://doi.org/10.1016/S1470-2045(24)00407-8",
+   "nota": "Lancet Oncol"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "As imagens A e B são reconstruções dos mesmos dados de PET de um simulador uniforme com duas esferas iguais. A diferença entre elas é:",
+   "opcoes": [
+    "A foi reconstruída sem correção de atenuação",
+    "A foi adquirida com metade da atividade",
+    "B foi reconstruída sem correção de decaimento",
+    "A incluiu mais coincidências aleatórias",
+    "B foi adquirida sem tempo de voo"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_pet_ac.jpg",
+    "fonte": "",
+    "credito": "SpacedRad",
+    "licenca": "esquema próprio",
+    "alt": "Dois cortes de PET do mesmo simulador, A com borda mais escura e centro claro, B uniforme"
+   },
+   "explicacao": "Sem correção, fótons do centro atravessam mais tecido e são perdidos: a borda parece quente e a esfera central, menos captante que a periférica igual. Metade da atividade traria mais ruído, e não esse gradiente.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "Um radiofármaco tem meia-vida física de 6 h e biológica de 3 h. A meia-vida efetiva é:",
+   "opcoes": [
+    "2 h",
+    "3 h",
+    "4,5 h",
+    "9 h",
+    "1,5 h"
+   ],
+   "correta": 0,
+   "explicacao": "1/Tef = 1/6 + 1/3 = 1/2, logo 2 h. A efetiva é sempre menor que a menor das duas. A média (4,5 h) e a soma (9 h) são erros frequentes.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "Uma dose de Tc-99m tem 800 MBq às 7 h. Qual a atividade às 19 h, se não foi administrada?",
+   "opcoes": [
+    "200 MBq",
+    "400 MBq",
+    "100 MBq",
+    "267 MBq",
+    "50 MBq"
+   ],
+   "correta": 0,
+   "explicacao": "São 12 h, ou 2 meias-vidas: 800 → 400 → 200 MBq.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "Cintilografia óssea com captação em tireoide, glândulas salivares e estômago. A explicação técnica mais provável é:",
+   "opcoes": [
+    "Presença de pertecnetato livre",
+    "Contaminação do eluato por molibdênio",
+    "Injeção subcutânea do radiofármaco",
+    "Janela de energia centrada em 364 keV",
+    "Colimador de alta energia"
+   ],
+   "correta": 0,
+   "explicacao": "O pertecnetato é captado por tireoide e mucosa gástrica. É falha de pureza radioquímica. Molibdênio em excesso eleva a dose e iria ao fígado, e o extravasamento mostra foco no local da injeção e, às vezes, linfonodo.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "Pesquisa de corpo inteiro com I-131 mostra raios em estrela em torno do leito tireoidiano. A causa é:",
+   "opcoes": [
+    "Penetração dos septos do colimador",
+    "Movimento do paciente durante a varredura",
+    "Centro de rotação descalibrado",
+    "Saturação do cristal pela meia-vida longa",
+    "Aniquilação de pósitrons no tecido tireoidiano"
+   ],
+   "correta": 0,
+   "explicacao": "Focos muito intensos de alta energia atravessam septos, e o padrão segue a geometria dos furos. Colimador de alta energia reduz, mas não elimina. I-131 não emite pósitrons.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "Qual medida melhora a resolução da cintilografia sem aumentar a atividade nem o tempo de exame?",
+   "opcoes": [
+    "Aproximar o colimador do paciente",
+    "Usar colimador de alta sensibilidade",
+    "Alargar a janela de energia para 40%",
+    "Trocar por cristal mais espesso",
+    "Diminuir a matriz de 256 para 64"
+   ],
+   "correta": 0,
+   "explicacao": "A resolução geométrica piora com a distância. Alta sensibilidade, cristal espesso e matriz menor reduzem o detalhe, e janela mais larga aceita espalhamento.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "Ao dobrar a atividade injetada em um PET, as coincidências verdadeiras dobram, e as aleatórias aproximadamente:",
+   "opcoes": [
+    "Quadruplicam",
+    "Dobram",
+    "Caem pela metade",
+    "Permanecem iguais",
+    "Triplicam"
+   ],
+   "correta": 0,
+   "explicacao": "As aleatórias dependem de dois eventos independentes no mesmo intervalo, com taxa proporcional ao quadrado da atividade. Existe, por isso, atividade além da qual a qualidade deixa de melhorar.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "O PET tem sensibilidade muito maior que a SPECT principalmente porque:",
+   "opcoes": [
+    "A direção dos fótons é definida por coincidência, sem colimador",
+    "Os fótons de 511 keV são mais absorvidos pelo cristal que os de 140 keV",
+    "O F-18 tem meia-vida mais longa que o Tc-99m",
+    "A TC amplifica o sinal do PET",
+    "O pósitron é detectado diretamente fora do corpo"
+   ],
+   "correta": 0,
+   "explicacao": "O colimador da SPECT descarta a grande maioria dos fótons. Fótons de 511 keV são, na verdade, mais difíceis de absorver, o que exige cristais densos. O pósitron se aniquila no tecido.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "O tempo de voo traz maior benefício em qual situação?",
+   "opcoes": [
+    "Paciente obeso, pelo ganho de relação sinal-ruído",
+    "Lesão de 3 mm, por eliminar o efeito de volume parcial",
+    "Criança pequena, por dispensar correção de atenuação",
+    "Exame com Ga-68, por reduzir o alcance do pósitron",
+    "Estudo planar com Tc-99m"
+   ],
+   "correta": 0,
+   "explicacao": "O ganho cresce com o diâmetro do paciente em relação à incerteza de posição. Volume parcial e alcance do pósitron são limites de resolução que o tempo de voo não remove.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "Em PET/TC, foco intenso junto a prótese metálica aparece só na série com correção de atenuação. A interpretação correta é:",
+   "opcoes": [
+    "Artefato da correção de atenuação",
+    "Infecção periprotética confirmada",
+    "Extravasamento do radiofármaco",
+    "Coincidências aleatórias por atividade alta",
+    "Movimento respiratório entre TC e PET"
+   ],
+   "correta": 0,
+   "explicacao": "O metal gera HU falsamente altos, e a correção multiplica as contagens. A série sem correção é a prova. Infecção tende a captar nas duas séries.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "Nódulo pulmonar de 7 mm com SUVmáx de 1,8. A limitação física mais importante dessa medida é:",
+   "opcoes": [
+    "Volume parcial, que subestima a captação",
+    "Atenuação maior no pulmão que no abdome",
+    "Decaimento do F-18 durante os 60 minutos de espera",
+    "Penetração septal dos fótons de 511 keV",
+    "Resolução em energia do cristal"
+   ],
+   "correta": 0,
+   "explicacao": "Com resolução de 4 a 6 mm, a atividade de uma lesão de 7 mm se espalha pelos voxels vizinhos; a respiração agrava. O decaimento é corrigido. Não há septos no PET 3D.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "FDG com captação muscular difusa e intensa e baixa captação cerebral e tumoral. Que evento prévio explica melhor?",
+   "opcoes": [
+    "Insulina pouco antes do FDG",
+    "Jejum de 12 horas",
+    "Hidratação com soro fisiológico",
+    "Uso de betabloqueador",
+    "Ambiente frio na sala de espera"
+   ],
+   "correta": 0,
+   "explicacao": "A insulina desloca glicose e FDG para músculo e coração. Jejum tem efeito inverso. O frio ativa gordura marrom, com padrão cervical e paravertebral, reduzido por aquecimento e betabloqueador.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "SPECT miocárdica de mulher com mamas volumosas mostra redução anterior fixa no estresse e no repouso, com contratilidade normal. A física sugere:",
+   "opcoes": [
+    "Atenuação dos fótons pela mama",
+    "Infarto transmural anterior",
+    "Penetração septal",
+    "Pertecnetato livre no estômago",
+    "Equilíbrio transitório incompleto"
+   ],
+   "correta": 0,
+   "explicacao": "Fótons de 140 keV são atenuados pela mama antes de chegar ao detector. Contração preservada fala contra infarto. Correção de atenuação ou aquisição em prono esclarece.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "Por que o gerador de Mo-99/Tc-99m é eluído, em geral, a cada 24 horas?",
+   "opcoes": [
+    "O Tc-99m volta ao máximo em cerca de 23 h",
+    "O Mo-99 se esgota em 24 h",
+    "O Tc-99m tem meia-vida de 24 h",
+    "O pertecnetato só se forma após a adição de soro",
+    "A alumina precisa de 24 h para reter o molibdênio"
+   ],
+   "correta": 0,
+   "explicacao": "O crescimento do Tc-99m depende das duas meias-vidas (66 h e 6 h) e atinge o pico em torno de 23 h. Já há cerca de metade em 6 h, o que permite eluição extra.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "Colimador pinhole é preferido na tireoide porque:",
+   "opcoes": [
+    "Amplia órgão pequeno e próximo, com resolução melhor",
+    "Tem a maior sensibilidade em qualquer distância",
+    "Reproduz o tamanho real sem distorção",
+    "Elimina a radiação espalhada no pescoço",
+    "Dispensa o cristal de iodeto de sódio"
+   ],
+   "correta": 0,
+   "explicacao": "O orifício único projeta imagem ampliada e invertida. A sensibilidade cai rápido com a distância, por isso serve para órgãos pequenos e superficiais.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "Uma fonte pontual de Tc-99m reconstruída em SPECT aparece como pequeno anel. A calibração a revisar é:",
+   "opcoes": [
+    "Centro de rotação",
+    "Pico da janela de energia",
+    "Linearidade da mesa",
+    "Correção de decaimento",
+    "Atividade do gerador"
+   ],
+   "correta": 0,
+   "explicacao": "Se o centro mecânico não coincide com o centro usado na reconstrução, a retroprojeção erra o alvo em todos os ângulos. Não uniformidade produz anéis concêntricos em simulador uniforme, e não em fonte pontual.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "O principal limite físico da resolução ao trocar F-18 por Rb-82 é:",
+   "opcoes": [
+    "Maior alcance do pósitron no tecido",
+    "Menor energia dos fótons de aniquilação",
+    "Meia-vida física mais longa",
+    "Ausência de correção de atenuação",
+    "Maior ângulo entre os fótons emitidos"
+   ],
+   "correta": 0,
+   "explicacao": "O Rb-82 emite pósitrons muito mais energéticos, com alcance de milímetros. Os fótons sempre têm 511 keV, e o Rb-82 tem meia-vida de apenas cerca de 1,3 min.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "A janela de energia do Tc-99m foi deixada por engano centrada em 122 keV. O efeito é:",
+   "opcoes": [
+    "Imagem com menor contraste, por mais espalhamento",
+    "Imagem com maior resolução, pela rejeição do espalhado",
+    "Ausência total de contagens",
+    "Penetração septal em padrão de estrela",
+    "Aumento da energia dos fótons primários"
+   ],
+   "correta": 0,
+   "explicacao": "Fótons que sofreram Compton têm menos energia e entram na janela, enquanto parte do fotopico fica de fora. A imagem perde nitidez e contraste.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 6"
+  },
+  {
+   "enunciado": "Exame dinâmico com PET de campo axial longo tem como vantagem física sobre o aparelho convencional:",
+   "opcoes": [
+    "Sensibilidade maior em vários órgãos",
+    "Resolução espacial submilimétrica",
+    "Dispensa de correção de atenuação",
+    "Eliminação das coincidências aleatórias",
+    "Uso de traçadores sem emissão de pósitrons"
+   ],
+   "correta": 0,
+   "explicacao": "Cobrir mais ângulo sólido capta mais eventos e acompanha vários órgãos no mesmo instante. A resolução ainda depende do cristal e do alcance do pósitron, e as correções continuam necessárias.",
+   "ref": "Mingels 2025 (doi:10.1053/j.semnuclmed.2024.08.003)"
+  },
+  {
+   "enunciado": "Qual combinação de propriedades torna o Lu-177 útil em teranóstica?",
+   "opcoes": [
+    "Partículas beta para tratar e fótons gama para imagem",
+    "Pósitrons para tratar e gama de 511 keV para imagem",
+    "Apenas partículas alfa de curto alcance",
+    "Gama de 140 keV e meia-vida de 6 h",
+    "Raios X de fluorescência e meia-vida de 110 min"
+   ],
+   "correta": 0,
+   "explicacao": "A emissão beta deposita dose no tumor, e os fótons de 113 e 208 keV permitem SPECT após a dose e dosimetria. As opções de 140 keV e 110 min correspondem a Tc-99m e F-18.",
+   "ref": "Abdel-Wahab 2024 (doi:10.1016/S1470-2045(24)00407-8)"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "1 mCi equivale a",
+   "resposta": "37 MBq."
+  },
+  {
+   "enunciado": "Energia e meia-vida do Tc-99m",
+   "resposta": "140 keV e 6 h."
+  },
+  {
+   "enunciado": "Meia-vida do Mo-99",
+   "resposta": "66 h."
+  },
+  {
+   "enunciado": "Quando o Tc-99m atinge o pico no gerador?",
+   "resposta": "Cerca de 23 h após a eluição."
+  },
+  {
+   "enunciado": "Fórmula da meia-vida efetiva",
+   "resposta": "1/Tef = 1/Tf + 1/Tb."
+  },
+  {
+   "enunciado": "Função do colimador",
+   "resposta": "Aceitar só fótons em direções definidas, para formar a imagem."
+  },
+  {
+   "enunciado": "Efeito da distância na gama-câmara",
+   "resposta": "Quanto mais longe do colimador, pior a resolução."
+  },
+  {
+   "enunciado": "Imagem do pinhole",
+   "resposta": "Ampliada e invertida."
+  },
+  {
+   "enunciado": "Cristal da gama-câmara",
+   "resposta": "NaI(Tl)."
+  },
+  {
+   "enunciado": "Cristais típicos do PET moderno",
+   "resposta": "LSO e LYSO."
+  },
+  {
+   "enunciado": "Energia dos fótons de aniquilação",
+   "resposta": "511 keV cada, em sentidos quase opostos."
+  },
+  {
+   "enunciado": "Tipos de coincidência no PET",
+   "resposta": "Verdadeira, espalhada e aleatória."
+  },
+  {
+   "enunciado": "Principal ganho do tempo de voo",
+   "resposta": "Relação sinal-ruído, sobretudo em pacientes grandes."
+  },
+  {
+   "enunciado": "Definição do SUV",
+   "resposta": "Concentração no tecido ÷ (atividade injetada ÷ peso)."
+  },
+  {
+   "enunciado": "Causa de SUV falsamente baixo em lesão pequena",
+   "resposta": "Efeito de volume parcial."
+  },
+  {
+   "enunciado": "Captação em tireoide e estômago na cintilografia óssea",
+   "resposta": "Pertecnetato livre."
+  },
+  {
+   "enunciado": "Meia-vida do F-18",
+   "resposta": "Cerca de 110 min."
+  },
+  {
+   "enunciado": "Vantagem do CZT",
+   "resposta": "Conversão direta e melhor resolução em energia."
+  }
+ ]
+}
