@@ -4,99 +4,107 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — RM das vísceras ocas.\n- Bruining DH, Zimmermann EM, Loftus EV, et al. Consensus recommendations for evaluation, interpretation, and utilization of CT and MR enterography in patients with small bowel Crohn's disease. Radiology. 2018;286(3):776-799. doi:10.1148/radiol.2018171737\n- Beets-Tan RGH, Lambregts DMJ, Maas M, et al. Magnetic resonance imaging for clinical management of rectal cancer: updated recommendations from the 2016 ESGAR consensus meeting. Eur Radiol. 2018;28(4):1465-1475. doi:10.1007/s00330-017-5026-2\n- ESGAR Rectal Imaging Guideline Group. MRI to guide clinical management of rectal cancer: updated consensus recommendations from ESGAR—Part I: primary staging. Eur Radiol. 2026;36(6):4592-4607. doi:10.1007/s00330-025-12274-w\n- ESGAR Rectal Imaging Guideline Group. MRI to guide clinical management of rectal cancer: updated consensus recommendations from ESGAR—Part II: restaging and response evaluation. Eur Radiol. 2026;36(6):4608-4621. doi:10.1007/s00330-025-12275-9\n- Halligan S, Tolan D, Amitai MM, et al. ESGAR consensus statement on the imaging of fistula-in-ano and other causes of anal sepsis. Eur Radiol. 2020;30(9):4734-4740. doi:10.1007/s00330-020-06826-5\n",
  "questoes": [
   {
-   "enunciado": "Vantagem principal da RM na doença de Crohn em jovens:",
+   "enunciado": "Menina de 13 anos com Crohn fará exame de controle. A família teme o contraste e a radiação. A enterografia por RM difere da TC por:",
    "opcoes": [
-    "Ausência de radiação",
-    "Mais barata que TC",
-    "Mais rápida que TC",
-    "Dispensa preparo"
+    "Não usar radiação",
+    "Não usar contraste oral",
+    "Ser mais rápida",
+    "Ver melhor o gás livre",
+    "Dispensar cooperação"
    ],
    "correta": 0,
-   "explicacao": "Radiação.",
+   "explicacao": "A **RM** repete fases e mostra **peristalse** e períneo. Precisa de **cooperação** e 30 min ou mais. **Difusão** pode dispensar gadolínio. TC: urgência.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Contraste oral bifásico na enterografia por RM:",
+   "enunciado": "Enterografia por RM: a luz do íleo está escura em T1 e clara em T2. Por que usar contraste oral assim?",
    "opcoes": [
-    "Hipointenso em T1 e hiperintenso em T2",
-    "Hiperintenso em T1 e T2",
-    "Hipointenso em T1 e T2",
-    "Positivo iodado"
+    "Realça a mucosa no T1",
+    "Apaga o edema",
+    "Reduz a peristalse",
+    "Aumenta o gás",
+    "Dispensa gadolínio"
    ],
    "correta": 0,
-   "explicacao": "Bifásico.",
+   "explicacao": "**Bifásico** (PEG, manitol): luz **escura** em T1 deixa ver o **realce** da mucosa; **clara** em T2 mostra parede e **pregas**. Osmótico: pode dar **diarreia**.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Finalidade do antiespasmódico na RM intestinal:",
+   "enunciado": "RM do abdome com imagens borradas do intestino após o gadolínio. O que faltou antes dessa fase?",
    "opcoes": [
-    "Reduzir artefatos de peristalse",
-    "Aumentar o realce",
-    "Distender o cólon",
-    "Reduzir dose"
+    "Antiespasmódico",
+    "Diurético",
+    "Mais água",
+    "Sedação",
+    "Bloqueador beta"
    ],
    "correta": 0,
-   "explicacao": "Antiespasmódico.",
+   "explicacao": "**Escopolamina** ou **glucagon** param a peristalse e reduzem borrão no T1 e na difusão. A **cine** é feita **antes**. Cuidado: glaucoma, arritmia, prostatismo.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Enteróclise por RM difere da enterografia por:",
+   "enunciado": "Paciente com obstrução leve e enterografia sem boa distensão do jejuno. A técnica que distende mais, com sonda, é:",
    "opcoes": [
-    "Distensão por sonda nasojejunal",
-    "Usar iodo",
-    "Usar radiação",
-    "Não usar contraste"
+    "Enteróclise",
+    "Defecografia",
+    "Colonografia",
+    "Cine simples",
+    "Colangio-RM"
    ],
    "correta": 0,
-   "explicacao": "Enteróclise.",
+   "explicacao": "A **enteróclise** usa sonda **nasojejunal**: melhor distensão, sobretudo no **jejuno**, com mais desconforto. Na prática, a **enterografia** basta na maioria.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Sequência T2 rápida pouco sensível a movimento:",
+   "enunciado": "Paciente idoso não consegue prender o ar. Que sequência T2 ainda dá imagem útil da parede?",
    "opcoes": [
-    "Single-shot (HASTE/SSFSE)",
-    "T1 spin-echo longo",
-    "DWI com b 3000",
-    "FLAIR"
+    "Single-shot",
+    "T2 em 3D longo",
+    "T1 em 3D",
+    "Difusão de b 1000",
+    "Perfusão"
    ],
    "correta": 0,
-   "explicacao": "SSFSE.",
+   "explicacao": "**HASTE/SSFSE** forma cada corte em **menos de 1 s**. O líquido pode ter falhas por **fluxo**. Com **supressão** de gordura, mostra edema.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Artefato em 'tinta nanquim' nas interfaces ocorre em:",
+   "enunciado": "Na RM do intestino, uma linha preta contorna todas as alças em uma sequência. Isso atrapalha a leitura porque pode imitar:",
    "opcoes": [
-    "bSSFP (deslocamento químico)",
-    "DWI",
-    "T1 pós-contraste",
-    "HASTE"
-   ],
-   "correta": 0,
-   "explicacao": "bSSFP.",
-   "ref": "Gore & Levine — RM das vísceras ocas"
-  },
-  {
-   "enunciado": "Cine-RM serve para:",
-   "opcoes": [
-    "Distinguir estenose fixa de contração peristáltica",
-    "Medir ADC",
-    "Avaliar gordura",
-    "Avaliar ferro"
-   ],
-   "correta": 0,
-   "explicacao": "Cine.",
-   "ref": "Gore & Levine — RM das vísceras ocas"
-  },
-  {
-   "enunciado": "RM (imagem): Crohn em T2 com saturação de gordura. Hipersinal mural em T2 indica:",
-   "opcoes": [
-    "Edema/inflamação ativa",
-    "Fibrose",
+    "Parede grossa",
+    "Líquido",
     "Gordura",
-    "Calcificação"
+    "Realce",
+    "Fístula"
    ],
    "correta": 0,
-   "explicacao": "T2.",
+   "explicacao": "A **tinta nanquim** surge em voxel com **água e gordura** fora de fase, na **bSSFP**. A mesma sequência mostra bem **mesentério** e vasos. Medir parede no **HASTE**.",
+   "ref": "Gore & Levine — RM das vísceras ocas"
+  },
+  {
+   "enunciado": "Íleo com segmento fino de 4 cm em T2. Na cine, o segmento abre e fecha normalmente. A conclusão é:",
+   "opcoes": [
+    "Contração",
+    "Estenose fibrosa",
+    "Fístula",
+    "Tumor",
+    "Aderência"
+   ],
+   "correta": 0,
+   "explicacao": "A **cine** mostra **motilidade**. Estenose fica **fixa** em todas as séries, com dilatação. Alça inflamada se move **menos**. Evita falso-positivo.",
+   "ref": "Gore & Levine — RM das vísceras ocas"
+  },
+  {
+   "enunciado": "Observe a RM em T2 com saturação de gordura no Crohn. Sem saturar a gordura, o brilho da parede poderia ser:",
+   "opcoes": [
+    "Gordura na submucosa",
+    "Fibrose na muscular",
+    "Cálcio",
+    "Ferro",
+    "Gás"
+   ],
+   "correta": 0,
+   "explicacao": "Com **fat-sat**, o que brilha é **edema**: atividade. Sem fat-sat, a **gordura** crônica também é clara. Entra no índice **MaRIA** com úlcera, realce e espessura.",
    "ref": "Gore & Levine — RM das vísceras ocas",
    "img": {
     "src": "img/abd_crohn_t2.jpg",
@@ -127,15 +135,16 @@
    }
   },
   {
-   "enunciado": "RM (imagem): enteróclise com segmentos espessados e com realce. Ponto de corte de espessamento:",
+   "enunciado": "Observe a enteróclise do Crohn. Na parede, um segmento tem 9 mm e outro, 2 mm. Segundo o corte usado, considera-se grossa acima de:",
    "opcoes": [
-    "> 3 mm",
-    "> 10 mm",
-    "> 1 mm",
-    "> 20 mm"
+    "3 mm",
+    "1 mm",
+    "6 mm",
+    "10 mm",
+    "15 mm"
    ],
    "correta": 0,
-   "explicacao": "Espessura.",
+   "explicacao": "**> 3 mm** com alça **distendida**. **3 a 5**: leve; **5 a 9**: moderado; **≥ 10**: grave. Medir onde há mais doença. Só realce sem espessura é pouco específico.",
    "ref": "Gore & Levine — RM das vísceras ocas",
    "img": {
     "src": "img/abd_crohn_ere.jpg",
@@ -146,303 +155,328 @@
    }
   },
   {
-   "enunciado": "Estenose na enterografia por RM:",
+   "enunciado": "RM no Crohn: luz fina em todas as séries, e a alça anterior mede 3,6 cm. Com dilatação de 2,6 cm, o laudo seria:",
    "opcoes": [
-    "Estreitamento fixo com dilatação a montante > 3 cm",
-    "Contração transitória",
-    "Alça colabada sem dilatação",
-    "Hiperemia"
+    "Provável estenose",
+    "Alça normal, sem estenose",
+    "Fístula entre duas alças",
+    "Tumor",
+    "Volvo"
    ],
    "correta": 0,
-   "explicacao": "Estenose.",
+   "explicacao": "**Estenose**: luz fina **fixa** com dilatação **> 3 cm**. Entre 2,5 e 3: provável. Descrever **extensão**, inflamação junto e **fístula** próxima, que muda a cirurgia.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Fibrose predominante em estenose de Crohn tende a mostrar:",
+   "enunciado": "Estenose no Crohn: parede escura em T2, realce fraco aos 70 s e forte aos 7 minutos. O remédio biológico tende a:",
    "opcoes": [
-    "Baixo sinal em T2 e realce tardio progressivo",
-    "Hipersinal em T2",
-    "Restrição intensa",
-    "Sem realce"
+    "Ajudar pouco",
+    "Curar",
+    "Piorar a febre",
+    "Abrir em dias",
+    "Substituir a cirurgia sempre"
    ],
    "correta": 0,
-   "explicacao": "Fibrose.",
+   "explicacao": "**Fibrose**: escura em T2, realce **tardio**. Tratar com **dilatação** (< 5 cm) ou **cirurgia**. Quase sempre há inflamação junto: discutir em equipe.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Abscesso na RM:",
+   "enunciado": "Crohn com coleção de 3 cm: borda que realça e centro que brilha na difusão, com ADC baixo. O centro é:",
    "opcoes": [
-    "Realce periférico e restrição à difusão central",
-    "Sem restrição",
-    "Realce homogêneo",
-    "Hipersinal em T1"
+    "Pus",
+    "Água",
+    "Gordura",
+    "Sangue velho",
+    "Gás"
    ],
    "correta": 0,
-   "explicacao": "Abscesso.",
+   "explicacao": "**Abscesso**: líquido **grosso** restringe. **Ascite** não restringe. Antes do **biológico**, tratar o abscesso. Serve quando não se pode dar **gadolínio**.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Consenso SAR/AGA 2018 sobre enterografia:",
+   "enunciado": "Crohn em biológico há 1 ano, sem sintomas, calprotectina subindo. O consenso SAR/AGA apoia a enterografia agora porque:",
    "opcoes": [
-    "Indicada no diagnóstico e considerada no seguimento do Crohn",
-    "Só em cirurgia",
-    "Substitui colonoscopia",
-    "Contraindicada em jovens"
+    "Doença pode estar ativa sem sintoma",
+    "O sintoma é obrigatório",
+    "O biológico altera a imagem",
+    "A calprotectina é inútil",
+    "Todo ano é obrigatório"
    ],
    "correta": 0,
-   "explicacao": "Bruining 2018.",
+   "explicacao": "A imagem é indicada no **diagnóstico** e **considerada** no seguimento e em mudança de quadro. Lesão **silenciosa** progride para estenose e fístula.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Sequência fundamental do estadiamento do câncer de reto:",
+   "enunciado": "RM do reto com T2 feito só no plano axial do corpo. O tumor é inclinado. O erro pode ser:",
    "opcoes": [
-    "T2 de alta resolução perpendicular ao tumor",
-    "DWI isolada",
-    "T1 sem contraste",
-    "bSSFP"
+    "Falsear a invasão da gordura",
+    "Não ver o fígado",
+    "Apagar o tumor",
+    "Trocar reto por bexiga",
+    "Perder o ânus"
    ],
    "correta": 0,
-   "explicacao": "Reto.",
+   "explicacao": "O T2 fino (3 mm) deve ser **perpendicular** ao tumor. Corte oblíquo **borra** a muscular e **superestima** T3. Gadolínio não é obrigatório.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "ESGAR 2016: principais adições ao consenso de 2012:",
+   "enunciado": "Protocolo de reto feito pelo consenso ESGAR de 2012 será atualizado para o de 2016. O item técnico a acrescentar é:",
    "opcoes": [
-    "DWI, critérios de estadiamento nodal e laudo estruturado",
-    "PET obrigatório",
-    "TC substituindo RM",
-    "Contraste retal obrigatório"
+    "Difusão",
+    "Gadolínio",
+    "Espectroscopia",
+    "Angio-RM",
+    "T1 em fase"
    ],
    "correta": 0,
-   "explicacao": "Beets-Tan 2018.",
+   "explicacao": "**ESGAR 2016** (Beets-Tan, 2018): **difusão**, critérios de **linfonodo** e **laudo estruturado**. Ajuda sobretudo após **neoadjuvância**.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Critérios morfológicos de linfonodo suspeito no reto:",
+   "enunciado": "Câncer de reto: linfonodo do mesorreto com 7 mm no eixo curto. Pela ESGAR 2016, ele é suspeito se tiver:",
    "opcoes": [
-    "Borda irregular e sinal heterogêneo",
-    "Forma oval homogênea",
-    "Hilo gorduroso",
-    "Calcificação"
+    "Dois sinais de forma",
+    "Só o tamanho",
+    "Gordura no centro",
+    "Borda lisa",
+    "Realce"
    ],
    "correta": 0,
-   "explicacao": "Nodal.",
+   "explicacao": "**≥ 9 mm**: suspeito. **5 a 8 mm**: precisa de **2** (redondo, borda **irregular**, sinal **heterogêneo**). **< 5 mm**: os **3**. **Mucinoso**: qualquer tamanho.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "ESGAR 2026: comprometimento da fáscia mesorretal definido por distância:",
+   "enunciado": "Tumor do reto a 1 mm da fáscia mesorretal. Outro, a 3 mm. Pela ESGAR 2026, a fáscia está comprometida em:",
    "opcoes": [
-    "≤ 1 mm",
-    "≤ 5 mm",
-    "≤ 10 mm",
-    "Contato apenas"
+    "Só no primeiro",
+    "Só no segundo",
+    "Nos dois",
+    "Em nenhum",
+    "Só se tocar"
    ],
    "correta": 0,
-   "explicacao": "ESGAR 2026a.",
+   "explicacao": "Corte **≤ 1 mm**. Medir do ponto mais próximo: tumor, **depósito**, **EMVI** ou linfonodo com cápsula rompida. Prevê margem **positiva** e recidiva.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "ESGAR 2026: marco para separar reto de sigmoide:",
+   "enunciado": "Tumor a 14 cm da borda anal. Reto ou sigmoide? A ESGAR 2026 usa como marco:",
    "opcoes": [
-    "Sigmoid take-off",
-    "Promontório sacral",
-    "Reflexão peritoneal",
-    "15 cm da borda anal"
+    "Onde o cólon se afasta do sacro",
+    "15 cm da borda",
+    "A 3ª vértebra sacral",
+    "Onde o peritônio se reflete",
+    "A 1ª válvula de Houston"
    ],
    "correta": 0,
-   "explicacao": "ESGAR 2026a.",
+   "explicacao": "**Sigmoid take-off**, visto no **sagital** e axial: o mesocólon se afasta do **sacro**. Acima: sigmoide, sem radioterapia de rotina. Medida em cm varia com o corpo.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "ESGAR 2026: limiar para linfonodo lateral suspeito:",
+   "enunciado": "Câncer de reto baixo: linfonodo de 8 mm no obturador esquerdo. Pela ESGAR 2026, ele é:",
    "opcoes": [
-    "≥ 7 mm",
-    "≥ 3 mm",
-    "≥ 15 mm",
-    "Qualquer tamanho"
+    "Suspeito",
+    "Normal",
+    "Metástase em M1",
+    "Alvo do RECIST",
+    "Ignorado"
    ],
    "correta": 0,
-   "explicacao": "ESGAR 2026a.",
+   "explicacao": "**Laterais** (obturador e ilíaco **interno**): **≥ 7 mm** é suspeito. Aumentam recidiva **lateral**. **Reforço** de dose ou retirada. Reestadiar após tratamento.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "ESGAR 2026: uso da DWI no estadiamento primário do reto:",
+   "enunciado": "RM inicial de câncer de reto: o residente usa a difusão para dizer se o linfonodo é maligno. A ESGAR 2026 diria que a difusão, nessa hora:",
    "opcoes": [
-    "Limitado",
-    "Obrigatório para T",
-    "Substitui T2",
-    "Proibido"
+    "Tem papel limitado",
+    "É o critério principal",
+    "Substitui o T2",
+    "Define o T",
+    "Dispensa a biópsia"
    ],
    "correta": 0,
-   "explicacao": "ESGAR 2026a.",
+   "explicacao": "Linfonodo **normal** também brilha. A difusão ajuda a **achar**, não a julgar. No estadiamento, manda o **T2**. Após tratamento, a **difusão** ganha valor.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "ESGAR 2026: avaliação da categoria cN passa a ser:",
+   "enunciado": "Laudo: \"linfonodo A maligno, B benigno, C duvidoso\". A ESGAR 2026 pede mudar para:",
    "opcoes": [
-    "Por paciente",
-    "Por linfonodo individual apenas",
-    "Pelo PET",
-    "Não avaliada"
+    "Dizer se há doença no paciente",
+    "Listar todos com a medida",
+    "Só contar",
+    "Só medir",
+    "Não citar linfonodos"
    ],
    "correta": 0,
-   "explicacao": "ESGAR 2026a.",
+   "explicacao": "A categoria **cN** é por **paciente** (positiva ou não), pois a correlação linfonodo a linfonodo é **fraca**. Dar grau de **certeza** e citar **laterais** à parte.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "No reestadiamento do reto, fibrose aparece em T2 como:",
+   "enunciado": "Reto após quimiorradiação: área escura fina no leito, sem difusão. O toque e a endoscopia mostram cicatriz branca. Isso sugere:",
    "opcoes": [
-    "Hipossinal",
-    "Sinal intermediário",
-    "Hipersinal",
-    "Igual à gordura"
+    "Resposta completa",
+    "Tumor vivo",
+    "Recidiva",
+    "Abscesso",
+    "Mucina"
    ],
    "correta": 0,
-   "explicacao": "Fibrose.",
+   "explicacao": "**Fibrose** é **escura** em T2. Os três juntos (toque, endoscopia, **RM com difusão**) definem resposta **completa** clínica e permitem **vigiar**. T2 sozinho superestima resto.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Sequência fundamental para tumor residual após neoadjuvância e seleção para watch-and-wait:",
+   "enunciado": "Paciente em watch-and-wait após câncer de reto. No 8º mês, surge foco claro na difusão de b alto no local da cicatriz. A conduta é:",
    "opcoes": [
-    "DWI",
-    "T1 sem contraste",
-    "bSSFP",
-    "Cine"
+    "Endoscopia e biópsia",
+    "Alta",
+    "Quimioterapia",
+    "RM em 1 ano",
+    "PET e observar"
    ],
    "correta": 0,
-   "explicacao": "Reestadiamento.",
+   "explicacao": "**Rebrote** ocorre em cerca de **25%**, quase todo em **2 anos** e na parede. Pega cedo, a cirurgia cura. Confundidores: **gás**, T2 brilhante e colapso.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "ESGAR 2026 parte II inclui recomendações sobre:",
+   "enunciado": "Reestadiamento de tumor de reto: lagos muito claros em T2 onde havia tumor sólido. Isso pode ser:",
    "opcoes": [
-    "Fibrose, regressão tumoral, mucinosos, ycEMVI, ycMRF e ycN",
-    "Apenas PET",
-    "Apenas cirurgia",
-    "Apenas TC"
+    "Resposta com mucina",
+    "Progressão certa",
+    "Abscesso",
+    "Sangue",
+    "Gordura"
    ],
    "correta": 0,
-   "explicacao": "ESGAR 2026b.",
+   "explicacao": "**Mucina** sem célula pode ser **resposta**; a RM não separa bem. A ESGAR 2026 (II) trata de fibrose, **regressão**, mucina, **ycEMVI**, fáscia e linfonodos.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "EMVI significa:",
+   "enunciado": "RM do reto: veia ao lado do tumor larga, irregular e com sinal igual ao do tumor. O achado aumenta o risco de:",
    "opcoes": [
-    "Invasão venosa extramural",
-    "Estenose mural",
-    "Edema mesorretal",
-    "Extensão vesical"
+    "Metástase a distância",
+    "Fístula",
+    "Diverticulite",
+    "Trombose da aorta",
+    "Incontinência"
    ],
    "correta": 0,
-   "explicacao": "EMVI.",
+   "explicacao": "**EMVI**: tumor em **veia** fora da muscular. Prevê **fígado** e pulmão. Favorece **tratamento total** antes da cirurgia. Seguir a veia em vários cortes.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Tumor T3 do reto:",
+   "enunciado": "Tumor do reto passa 7 mm da muscular própria para a gordura, sem tocar a fáscia. O subestádio e o seu peso são:",
    "opcoes": [
-    "Invade além da muscular própria para o mesorreto",
-    "Restrito à mucosa",
-    "Invade órgãos vizinhos",
-    "Restrito à submucosa"
+    "T3c; pior que T3a",
+    "T2; igual a T1",
+    "T3a; igual a T2",
+    "T4a; paliativo",
+    "T4b; cirurgia já"
    ],
    "correta": 0,
-   "explicacao": "T3.",
+   "explicacao": "**T3**: a **< 1**, b **1 a 5**, c **> 5 a 15**, d **> 15 mm**. **> 5 mm** piora a sobrevida. **T4a**: peritônio. **T4b**: órgão. Espícula fina pode ser só **reação**.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Método de escolha para mapear fístulas perianais:",
+   "enunciado": "Homem com abscesso anal drenado duas vezes. Antes da terceira cirurgia, o melhor mapa vem de:",
    "opcoes": [
-    "RM pélvica",
-    "Radiografia",
-    "TC sem contraste",
-    "US abdominal"
+    "RM da pelve",
+    "TC",
+    "Fistulografia",
+    "US do abdome",
+    "Colonoscopia"
    ],
    "correta": 0,
-   "explicacao": "Halligan 2020.",
+   "explicacao": "A **RM** acha extensões e **orifício** interno que a cirurgia perde e reduz **recidiva**. US **endoanal** é boa nas simples. **TC** só na urgência.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Planos da RM para fístula anal:",
+   "enunciado": "RM de fístula feita no axial do corpo. A altura do orifício interno ficou errada. O plano deveria seguir:",
    "opcoes": [
-    "Axial e coronal oblíquos ao canal anal",
-    "Só sagital",
-    "Só axial do abdome",
-    "Coronal do abdome"
+    "O eixo do canal anal",
+    "O sacro",
+    "A bexiga",
+    "O eixo do reto alto",
+    "A mesa"
    ],
    "correta": 0,
-   "explicacao": "Protocolo.",
+   "explicacao": "**Axial** e **coronal oblíquos**: perpendicular e paralelo ao **canal**. T2 com e sem **fat-sat**, e pós-contraste. Assim se vê a relação com o **esfíncter**.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Tipo mais comum de fístula na classificação de Parks:",
+   "enunciado": "Trajeto claro em T2 que desce entre os dois esfíncteres até a pele, sem cruzar o externo. A cirurgia usual é:",
    "opcoes": [
-    "Interesfincteriana",
-    "Transesfincteriana",
+    "Abertura do trajeto",
+    "Colostomia",
+    "Seton definitivo",
+    "Amputação",
+    "Só corticoide"
+   ],
+   "correta": 0,
+   "explicacao": "**Interesfincteriana**: a mais comum (cerca de metade ou mais). **Fistulotomia** com baixo risco. **Transesfincteriana** alta: evitar cortar; usar **seton** ou retalho.",
+   "ref": "Gore & Levine — RM das vísceras ocas"
+  },
+  {
+   "enunciado": "Fístula que cruza o esfíncter externo no terço médio, com orifício às 6 h. Se subisse acima do puborretal antes de descer, seria:",
+   "opcoes": [
     "Supraesfincteriana",
-    "Extraesfincteriana"
-   ],
-   "correta": 0,
-   "explicacao": "Parks.",
-   "ref": "Gore & Levine — RM das vísceras ocas"
-  },
-  {
-   "enunciado": "Fístula que atravessa o esfíncter externo:",
-   "opcoes": [
-    "Transesfincteriana",
     "Interesfincteriana",
-    "Supraesfincteriana",
-    "Submucosa"
+    "Extraesfincteriana",
+    "Submucosa",
+    "Retovaginal"
    ],
    "correta": 0,
-   "explicacao": "Parks.",
+   "explicacao": "**Parks**: inter, **trans** (cruza o externo), **supra** (sobe entre eles e cruza o levantador), **extra** (vem do reto alto, fora de tudo). **Extra**: buscar foco **pélvico**.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Classificação que inclui ramificações e abscessos (graus 1-5):",
+   "enunciado": "Fístula transesfincteriana com abscesso na fossa isquioanal. Na classificação de St James, o grau é:",
    "opcoes": [
-    "St James's University Hospital",
-    "Bosniak",
-    "Parks",
-    "Lugano"
+    "4",
+    "1",
+    "2",
+    "3",
+    "5"
    ],
    "correta": 0,
-   "explicacao": "St James.",
+   "explicacao": "**1**: inter simples. **2**: inter com abscesso. **3**: **trans** simples. **4**: trans com **abscesso** ou ramo. **5**: acima do **levantador**. Graus altos: mais recidiva.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Orifício interno da fístula descreve-se:",
+   "enunciado": "RM axial de fístula: orifício interno na linha média de trás. No laudo, a posição é:",
    "opcoes": [
-    "Em posição de relógio com paciente em litotomia",
-    "Em cm da cicatriz umbilical",
-    "Pelo nível vertebral",
-    "Não se descreve"
+    "6 horas",
+    "12 horas",
+    "3 horas",
+    "9 horas",
+    "Não se usa relógio"
    ],
    "correta": 0,
-   "explicacao": "Laudo.",
+   "explicacao": "Em **litotomia**: **12 h** é a frente; **6 h**, atrás; **3 h**, a **esquerda** do paciente. **Goodsall**: externo atrás costuma abrir às **6 h**.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Consenso ESGAR 2020 sobre fístula anal tem:",
+   "enunciado": "Laudo de fístula anal com base no consenso ESGAR 2020 (Halligan). Que item não pode faltar?",
    "opcoes": [
-    "53 afirmações",
-    "5 afirmações",
-    "200 afirmações",
-    "Nenhuma"
+    "Local do orifício interno",
+    "Volume do reto",
+    "Peso da próstata",
+    "Densidade do osso",
+    "PSA"
    ],
    "correta": 0,
-   "explicacao": "Halligan 2020.",
+   "explicacao": "O consenso, com **53** afirmações, trata de técnica e **laudo**: tipo, **orifício interno** (relógio e altura), extensões, **abscesso** e estado do **esfíncter**.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "RM (imagem): adenocarcinoma do duodeno em T2 FS coronal. Exame complementar útil para lesões periampulares:",
+   "enunciado": "Observe a RM do câncer de duodeno. Icterícia e dois ductos dilatados. A colangio-RM mostra sobretudo:",
    "opcoes": [
-    "Colangio-RM",
-    "Defecografia",
-    "Angio-RM de crânio",
-    "Cine cardíaca"
+    "Nível da obstrução",
+    "Grau do tumor",
+    "Metástase no pulmão",
+    "Função do pâncreas",
+    "Sangramento"
    ],
    "correta": 0,
-   "explicacao": "Duodeno.",
+   "explicacao": "**Papila**: colédoco e pancreático param **juntos**. Lesão **periampular** de duodeno, papila, ducto ou pâncreas pode ser difícil de separar. **Endoscopia** com biópsia.",
    "ref": "Gore & Levine — RM das vísceras ocas",
    "img": {
     "src": "img/rm_t2fs_cor_adenocarcinoma_duodeno.jpg",
@@ -453,15 +487,16 @@
    }
   },
   {
-   "enunciado": "RM (imagem): T1 pós-contraste do mesmo tumor duodenal. Fase que avalia realce do tumor:",
+   "enunciado": "Observe a RM pós-contraste do tumor do duodeno. Para o cirurgião, a mesma fase deve responder sobre:",
    "opcoes": [
-    "Pós-gadolínio (enteral/portal)",
-    "Sem contraste T2",
-    "DWI",
-    "Cine"
+    "Vasos mesentéricos",
+    "Motilidade",
+    "Bile",
+    "Ureter",
+    "Baço acessório"
    ],
    "correta": 0,
-   "explicacao": "Realce.",
+   "explicacao": "A fase **portal** mostra a **veia** e a artéria mesentérica e o **fígado**. Invasão vascular muda a **Whipple**. Adenocarcinoma realça **pouco**; neuroendócrino, **cedo**.",
    "ref": "Gore & Levine — RM das vísceras ocas",
    "img": {
     "src": "img/rm_t1km_cor_adenocarcinoma_duodeno.jpg",
@@ -472,15 +507,16 @@
    }
   },
   {
-   "enunciado": "RM (imagem): DWI de adenocarcinoma do duodeno. Na RM intestinal, a DWI ajuda a detectar:",
+   "enunciado": "Observe a difusão do tumor do duodeno. Alça vizinha vazia também brilha em b alto. Para não errar, comparar com:",
    "opcoes": [
-    "Inflamação ativa, abscessos, tumores e linfonodos",
-    "Apenas gordura",
-    "Apenas cálcio",
-    "Apenas gás"
+    "T2 e pós-contraste",
+    "Radiografia",
+    "T1 sem contraste só",
+    "TC de tórax",
+    "PET antigo"
    ],
    "correta": 0,
-   "explicacao": "DWI.",
+   "explicacao": "A **difusão** é sensível a tumor, inflamação, **abscesso** e linfonodo, mas mucosa **colabada** brilha. Conferir **ADC** e anatomia.",
    "ref": "Gore & Levine — RM das vísceras ocas",
    "img": {
     "src": "img/rm_dwi_adenocarcinoma_duodeno.jpg",
@@ -491,39 +527,42 @@
    }
   },
   {
-   "enunciado": "TNE do delgado na RM:",
+   "enunciado": "RM: massa no mesentério com raios e nódulo de 9 mm no íleo que realça forte na arterial. O fígado deve ser estudado com:",
    "opcoes": [
-    "Massa mesentérica com retração desmoplásica e realce arterial",
-    "Cisto simples",
-    "Lipoma",
-    "Diverticulite"
+    "Fase arterial e difusão",
+    "T1 sem contraste só",
+    "Colangio-RM",
+    "Fase excretora",
+    "Cine"
    ],
    "correta": 0,
-   "explicacao": "TNE.",
+   "explicacao": "**Neuroendócrino**: metástases **hipervasculares**, claras em T2. **Gadoxetato** acha as pequenas. A retração vem de **serotonina**. **DOTATATE** completa.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Apendicite na gestante com US inconclusivo:",
+   "enunciado": "Gestante de 24 semanas, dor à direita, US sem ver o apêndice. A RM pedida deve ser:",
    "opcoes": [
-    "RM sem contraste",
-    "TC com contraste",
-    "Radiografia",
-    "Enema baritado"
+    "Sem gadolínio",
+    "Com gadolínio",
+    "Com contraste oral de manganês obrigatório",
+    "Só T1",
+    "Adiada ao parto"
    ],
    "correta": 0,
-   "explicacao": "Gestante.",
+   "explicacao": "**Gadolínio** atravessa a placenta: evitar. **T2** single-shot nos 3 planos e fat-sat. Apêndice sobe com o útero. Alternativa: **TC** se a RM não está disponível.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   },
   {
-   "enunciado": "Defecografia por RM avalia:",
+   "enunciado": "Mulher evacua com ajuda dos dedos na vagina. A defecografia por RM em repouso é normal. A fase decisiva é:",
    "opcoes": [
-    "Assoalho pélvico, retocele, intussuscepção e descenso perineal",
-    "Fístula aortoentérica",
-    "Pâncreas",
-    "Fígado"
+    "Evacuação",
+    "Contração",
+    "Repouso",
+    "Pós-contraste",
+    "Sagital sem gel"
    ],
    "correta": 0,
-   "explicacao": "Defecografia.",
+   "explicacao": "Sem **evacuar**, perdem-se **retocele** (> 2 cm), **intussuscepção** e descida. Linha **pubococcígea**: descida > 2 a 3 cm. **Anismo**: puborretal não relaxa.",
    "ref": "Gore & Levine — RM das vísceras ocas"
   }
  ],

@@ -4,171 +4,185 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — PET/TC das vísceras ocas.\n- Boellaard R, Delgado-Bolton R, Oyen WJ, et al. FDG PET/CT: EANM procedure guidelines for tumour imaging: version 2.0. Eur J Nucl Med Mol Imaging. 2015;42(2):328-354. doi:10.1007/s00259-014-2961-x\n- Cheson BD, Fisher RI, Barrington SF, et al. Recommendations for initial evaluation, staging, and response assessment of Hodgkin and non-Hodgkin lymphoma: the Lugano classification. J Clin Oncol. 2014;32(27):3059-3068. doi:10.1200/JCO.2013.54.8800\n- Treglia G, Taralli S, Salsano M, et al. Prevalence and malignancy risk of focal colorectal incidental uptake detected by 18F-FDG-PET or PET/CT: a meta-analysis. Radiol Oncol. 2014;48(2):99-104. doi:10.2478/raon-2013-0035\n- Son GM, Kim SJ. Diagnostic accuracy of F-18 FDG PET/CT for characterization of colorectal focal FDG uptake: a systematic review and meta-analysis. Abdom Radiol (NY). 2019;44(2):456-463. doi:10.1007/s00261-018-1747-1\n- Tsuchida H, Morita Y, Nogami M, Ogawa W. Metformin action in the gut—insight provided by [18F]FDG PET imaging. Diabetol Int. 2022;13(1):35-40. doi:10.1007/s13340-021-00545-y\n- Ruan D, Zhao L, Cai J, et al. Evaluation of FAPI PET imaging in gastric cancer: a systematic review and meta-analysis. Theranostics. 2023;13(13):4694-4710. doi:10.7150/thno.88335\n- Sun Y, Xu J, Qiao Y, et al. Assessing the value of 68Ga-FAPI PET/CT in gastric mucinous adenocarcinoma or signet ring cell carcinoma. Radiol Imaging Cancer. 2024;6(6):e230195. doi:10.1148/rycan.230195\n",
  "questoes": [
   {
-   "enunciado": "A FDG fica retida na célula porque:",
+   "enunciado": "FDG entra na célula tumoral e fica presa. No fígado normal, ela escapa. A enzima que explica a diferença é:",
    "opcoes": [
-    "É fosforilada pela hexoquinase e não segue a glicólise",
-    "É excretada pela bile",
-    "Liga-se a receptores de somatostatina",
-    "É um análogo do iodo"
+    "Glicose-6-fosfatase",
+    "Lipase",
+    "Amilase pancreática",
+    "Catalase",
+    "Lactase"
    ],
    "correta": 0,
-   "explicacao": "FDG-6-fosfato.",
+   "explicacao": "A **hexoquinase** fosforila e **prende**. O **hepatócito** tem **fosfatase**, que solta. **CHC** bem diferenciado faz igual: **falso-negativo**. Imagem tardia ajuda.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Transportadores de membrana da FDG:",
+   "enunciado": "Tumor pouco ávido por FDG à biópsia mostra pouca proteína de membrana que leva glicose. A proteína é:",
    "opcoes": [
-    "GLUT",
-    "SSTR",
+    "GLUT-1",
+    "SSTR2",
+    "FAP",
     "PSMA",
-    "NIS"
+    "HER2"
    ],
    "correta": 0,
-   "explicacao": "GLUT.",
+   "explicacao": "**GLUT-1** e hexoquinase altas: mais captação. **Anel de sinete** e mucinoso têm pouco GLUT-1. **SSTR2**: DOTATATE. **FAP**: FAPI. **PSMA**: próstata.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Efeito da hiperglicemia no exame com FDG:",
+   "enunciado": "Paciente chega à PET com glicemia de 260. O exame foi feito mesmo assim, \"negativo\". O problema é:",
    "opcoes": [
-    "Reduz a captação tumoral por competição",
-    "Aumenta a captação tumoral",
-    "Não altera",
-    "Aumenta a especificidade"
+    "Falso-negativo por competição",
+    "Falso-positivo no cérebro",
+    "Mais radiação",
+    "Alergia",
+    "Captação óssea"
    ],
    "correta": 0,
-   "explicacao": "Glicemia.",
+   "explicacao": "A **glicose** compete com a FDG pelo **GLUT**. Limite usual: **< 200 mg/dL**. **Insulina** rápida logo antes leva FDG ao **músculo**. Remarcar é melhor.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Jejum usual antes da PET com FDG:",
+   "enunciado": "PET com coração e músculos muito captantes. O paciente tomou café com açúcar 1 hora antes. O preparo correto é:",
    "opcoes": [
-    "4 a 6 horas",
-    "30 minutos",
-    "24 horas",
-    "Não é necessário"
+    "Jejum de 4 a 6 h, com água",
+    "Jejum só de água",
+    "Lanche leve na chegada",
+    "Insulina na mesa",
+    "Suco 30 min antes"
    ],
    "correta": 0,
-   "explicacao": "Preparo.",
+   "explicacao": "A refeição sobe **insulina**, que ativa **GLUT-4** no músculo e coração. Beber **água** e urinar antes. Evitar **exercício** por 24 h.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Paciente com frio durante a captação apresenta:",
+   "enunciado": "PET: captação simétrica no pescoço e perto das costelas. A TC mostra densidade de -90 UH ali. O paciente sentia frio. A conduta é:",
    "opcoes": [
-    "Captação na gordura marrom",
-    "Captação no fígado reduzida",
-    "Captação na bexiga",
-    "Captação no cólon"
+    "Aquecer e repetir se preciso",
+    "Biópsia",
+    "Quimioterapia",
+    "TC com contraste venoso",
+    "Antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Gordura marrom.",
+   "explicacao": "**Gordura marrom**: mais em jovens **magros** e no frio. A **TC** mostra gordura. **Aquecer** e **propranolol** reduzem. Pode esconder linfonodo.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Exercício intenso antes do exame causa:",
+   "enunciado": "PET: captação forte nas duas coxas e panturrilhas. O paciente correu 10 km na véspera. O efeito sobre o tumor é:",
    "opcoes": [
-    "Captação muscular",
-    "Captação gástrica",
-    "Captação esplênica",
-    "Nada"
+    "Pode captar menos",
+    "Capta mais",
+    "Nenhum",
+    "Some para sempre",
+    "Vira DOTATATE"
    ],
    "correta": 0,
-   "explicacao": "Músculo.",
+   "explicacao": "O **músculo** desvia FDG e baixa a captação do **alvo**. Insulina e corrida dão padrão **difuso**. **Miosite** é diferencial. Repouso por 24 h.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Tempo usual entre injeção e aquisição:",
+   "enunciado": "Controle de tratamento: o 1º PET foi feito aos 60 min, e o 2º, aos 95 min. O SUV subiu 20%. Por que não é prova de progressão?",
    "opcoes": [
-    "~60 minutos",
-    "5 minutos",
-    "6 horas",
-    "24 horas"
+    "O tumor segue captando no tempo",
+    "O fígado passou a captar mais",
+    "A dose foi menor",
+    "O tomógrafo esfriou",
+    "O paciente engordou"
    ],
    "correta": 0,
-   "explicacao": "Captação.",
+   "explicacao": "No **tumor**, o SUV **cresce** com o tempo; no sangue, cai. Manter **60 min** (tolerância de 10) e o mesmo **aparelho** e reconstrução.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Diretriz que padroniza a PET/TC com FDG para tumores:",
+   "enunciado": "Estudo com PET em cinco hospitais precisa comparar SUV. O que torna os valores comparáveis, segundo a EANM (2015)?",
    "opcoes": [
-    "EANM versão 2.0 (2015)",
-    "RECIST 1.1",
-    "LI-RADS",
-    "PI-RADS"
+    "Mesma padronização e calibração",
+    "Mesmo médico",
+    "Mesma marca de roupa",
+    "Mesma cor de escala",
+    "Mesmo modelo de laudo escrito"
    ],
    "correta": 0,
-   "explicacao": "Boellaard 2015.",
+   "explicacao": "A diretriz **EANM 2.0** (Boellaard, 2015) padroniza **preparo**, dose, tempo, aquisição e **reconstrução**, com certificação do aparelho (**EARL**).",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "O SUV depende de:",
+   "enunciado": "Dois exames do mesmo paciente têm SUV de 6 e 8. Qual mudança, sozinha, não explicaria a diferença?",
    "opcoes": [
-    "Glicemia, tempo de captação, peso, reconstrução e aparelho",
-    "Apenas do tumor",
-    "Apenas da dose",
-    "Nada além da lesão"
-   ],
-   "correta": 0,
-   "explicacao": "SUV.",
-   "ref": "Gore & Levine — PET/TC das vísceras ocas"
-  },
-  {
-   "enunciado": "SUL corrige o SUV por:",
-   "opcoes": [
-    "Massa magra",
+    "Cor da escala na tela",
     "Glicemia",
-    "Altura",
-    "Idade"
+    "Tempo após injeção",
+    "Reconstrução",
+    "Dose que vazou no braço"
    ],
    "correta": 0,
-   "explicacao": "SUL.",
+   "explicacao": "O **SUV** depende de **glicemia**, **tempo**, peso, reconstrução, volume **parcial** e extravasamento. A escala muda a **aparência**, não o número.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Local do intestino com captação fisiológica maior:",
+   "enunciado": "Homem de 140 kg tem SUV do fígado muito alto, sem doença. Que correção evita esse efeito?",
    "opcoes": [
-    "Ceco e cólon direito",
-    "Duodeno",
-    "Jejuno proximal",
-    "Apêndice sempre"
+    "SUL",
+    "Contraste",
+    "Mais tempo",
+    "Menos dose",
+    "Jejum maior"
    ],
    "correta": 0,
-   "explicacao": "Fisiológico.",
+   "explicacao": "O SUV por peso **superestima** no **obeso**, pois a gordura capta pouco. **SUL** usa **massa magra**: base do **PERCIST**. Perda de peso na quimioterapia também muda o SUV.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Medicamento que aumenta muito a captação intestinal de FDG:",
+   "enunciado": "PET sem queixa: captação moderada, difusa, no ceco e cólon ascendente. O laudo é:",
+   "opcoes": [
+    "Fisiológico provável",
+    "Câncer",
+    "Crohn certo",
+    "Linfoma do íleo final",
+    "Isquemia"
+   ],
+   "correta": 0,
+   "explicacao": "Mais tecido **linfoide**, bactérias e músculo no lado **direito**. **Difuso** e sem alteração na TC. **Focal** intenso é outra história: **colonoscopia**.",
+   "ref": "Gore & Levine — PET/TC das vísceras ocas"
+  },
+  {
+   "enunciado": "Diabético: PET com todo o cólon e íleo muito captantes, escondendo a parede. O remédio que explica é:",
    "opcoes": [
     "Metformina",
-    "Insulina",
-    "Omeprazol",
-    "Paracetamol"
+    "Insulina glargina",
+    "Sinvastatina",
+    "Losartana",
+    "Aspirina"
    ],
    "correta": 0,
-   "explicacao": "Tsuchida 2022.",
+   "explicacao": "**Metformina** aumenta muito a captação intestinal. Se o alvo é o abdome, suspender por **mais de 2 dias**, com controle da glicemia. Pode esconder **tumor**.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Segundo estudo com PET-RM, a captação induzida por metformina acumula-se principalmente:",
+   "enunciado": "PET-RM de usuários de metformina (Tsuchida, 2022) mostrou FDG sobretudo na luz do intestino. Isso sugere que a glicose:",
    "opcoes": [
-    "No lúmen intestinal",
-    "No fígado",
-    "No pâncreas",
-    "Na serosa"
+    "É eliminada para dentro da alça",
+    "Fica na parede",
+    "Vai toda para o mesentério",
+    "Vem da bile só",
+    "Fica no músculo"
    ],
    "correta": 0,
-   "explicacao": "Tsuchida 2022.",
+   "explicacao": "A FDG **sai** para a **luz**: novo efeito do remédio sobre a glicose. Na leitura: captação **na luz** e longa é fisiológica; **focal na parede** é suspeita.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "PET/TC (imagem): gastrite com captação na parede gástrica. Conclusão correta:",
+   "enunciado": "Observe a PET com captação na parede do estômago. SUV de 7 em paciente com linfoma. A conduta para saber se é linfoma é:",
    "opcoes": [
-    "FDG capta tanto em inflamação quanto em tumor",
-    "FDG só capta em câncer",
-    "FDG não capta em estômago",
-    "Indica sempre linfoma"
+    "Endoscopia com biópsia",
+    "Laudar linfoma pelo SUV",
+    "Laudar gastrite pelo SUV",
+    "Repetir amanhã",
+    "Ignorar"
    ],
    "correta": 0,
-   "explicacao": "Inespecífico.",
+   "explicacao": "**Gastrite** e tumor captam: o **SUV** não separa. **Difusa** e simétrica favorece inflamação. **Focal** com parede grossa: biópsia.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas",
    "img": {
     "src": "img/pet_gastrite.jpg",
@@ -179,75 +193,81 @@
    }
   },
   {
-   "enunciado": "Padrão de captação intestinal geralmente fisiológico ou inflamatório:",
+   "enunciado": "Dois padrões na PET: A, faixa contínua no sigmoide; B, foco único intenso no descendente, com pólipo na TC. Qual vai à colonoscopia?",
    "opcoes": [
-    "Difuso e contínuo ao longo do segmento",
-    "Foco intenso isolado",
-    "Massa com SUV alto",
-    "Nódulo mesentérico"
+    "B",
+    "A",
+    "Os dois sempre",
+    "Nenhum",
+    "Só se há dor"
    ],
    "correta": 0,
-   "explicacao": "Padrão.",
+   "explicacao": "**Focal**: chance alta de **adenoma** avançado ou câncer. **Segmentar**: inflamação ou fisiológico, com TC. **Difuso**: fisiológico, metformina ou colite.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Prevalência de captação focal colorretal incidental na PET com FDG:",
+   "enunciado": "Serviço faz 2.000 PET por ano. Pela metanálise de Treglia (2014), quantos terão foco colorretal incidental?",
    "opcoes": [
-    "~3,6%",
-    "~30%",
-    "~0,01%",
-    "~50%"
+    "72",
+    "7",
+    "200",
+    "400",
+    "2"
    ],
    "correta": 0,
-   "explicacao": "Treglia 2014.",
+   "explicacao": "**3,6%** de 2.000 = **72**. É achado **frequente**: o laudo deve recomendar **colonoscopia**, com o segmento e o número do corte.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Risco de lesão maligna ou pré-maligna em foco colorretal incidental investigado:",
+   "enunciado": "Foco colorretal incidental na PET, TC sem lesão. O paciente pergunta a chance de haver lesão pré-maligna ou maligna. Segundo Treglia:",
    "opcoes": [
-    "~68%",
-    "~5%",
-    "~100%",
-    "~20%"
+    "Cerca de 2 em 3",
+    "Cerca de 1 em 50",
+    "Cerca de 1 em 10",
+    "Quase certeza",
+    "Nenhuma"
    ],
    "correta": 0,
-   "explicacao": "Treglia 2014.",
+   "explicacao": "Cerca de **68%** dos investigados. Justifica **colonoscopia** se o estado geral e o câncer de base permitem. TC normal não afasta adenoma.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "SUV para diferenciar foco colorretal benigno × maligno:",
+   "enunciado": "Foco incidental no cólon com SUV de 4. O residente escreve \"provavelmente benigno pelo SUV baixo\". O erro é:",
    "opcoes": [
-    "Não é confiável",
-    "É confiável acima de 2,5",
-    "Sempre maligno se >5",
-    "Define o tipo histológico"
+    "SUV não separa os dois",
+    "SUV 4 é sempre maligno",
+    "O corte é 2,5",
+    "Falta SUL",
+    "Falta contraste"
    ],
    "correta": 0,
-   "explicacao": "Treglia 2014.",
+   "explicacao": "Há grande **sobreposição** entre benigno e maligno (Treglia). O **padrão** focal vale mais que o número. Colonoscopia.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Conduta diante de foco colorretal incidental sem explicação:",
+   "enunciado": "PET de câncer de pulmão curado há 2 anos: foco novo no ceco. TC normal. A melhor conduta é:",
    "opcoes": [
     "Colonoscopia",
-    "Ignorar",
-    "Repetir PET em 5 anos",
-    "Cirurgia imediata"
+    "PET em 1 ano",
+    "TC com contraste oral",
+    "CEA",
+    "Observar"
    ],
    "correta": 0,
-   "explicacao": "Conduta.",
+   "explicacao": "Foco **sem explicação** precisa de **colonoscopia**. Apendicite e divertículo podem explicar, se a TC mostra. Se colonoscopia normal: provável fisiológico.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "PET/TC (imagem) no estadiamento de câncer de reto. Papel principal da PET/TC no câncer colorretal:",
+   "enunciado": "Observe o PET-CT no câncer de reto. Para qual destes pacientes o PET muda mais a conduta?",
    "opcoes": [
-    "Recidiva suspeita e antes de ressecar metástases",
-    "Estadiamento T inicial de rotina",
-    "Rastreamento populacional",
-    "Substituir colonoscopia"
+    "Metástase hepática única ressecável",
+    "Tumor T1 pequeno do reto baixo",
+    "Pólipo de 5 mm",
+    "Estádio IV já difuso",
+    "Sangramento agudo"
    ],
    "correta": 0,
-   "explicacao": "Colorretal.",
+   "explicacao": "Antes de **ressecar** metástase, o PET acha doença **fora** do fígado e evita cirurgia inútil. Também **CEA** em alta. No estadiamento inicial de rotina, não. **RM** faz o T.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas",
    "img": {
     "src": "img/abd_reto_petct.jpg",
@@ -258,15 +278,16 @@
    }
   },
   {
-   "enunciado": "Esofagograma e PET-CT (imagem): pseudoacalasia por tumor da JEG. O PET mostra:",
+   "enunciado": "Observe o esofagograma e o PET. Que dado clínico já sugeria pseudoacalasia, antes do PET?",
    "opcoes": [
-    "Foco metabolicamente ativo do tumor",
-    "Ausência de captação",
-    "Captação difusa fisiológica",
-    "Captação só no fígado"
+    "Início rápido em idoso",
+    "Disfagia há 15 anos",
+    "Idade de 25 anos",
+    "Perda de 1 kg",
+    "Tosse à noite"
    ],
    "correta": 0,
-   "explicacao": "Pseudoacalasia.",
+   "explicacao": "**Tumor da junção** imita acalasia: **> 60 anos**, sintoma **< 6 a 12 meses**, grande perda de peso, segmento **longo** e rígido. Endoscopia pode falhar: **ecoendoscopia**.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas",
    "img": {
     "src": "img/abd_esofago_pseudoacalasia_pet.jpg",
@@ -277,75 +298,81 @@
    }
   },
   {
-   "enunciado": "Na PET/TC do câncer de esôfago, o maior benefício é:",
+   "enunciado": "Câncer de esôfago com TC sem metástases. O PET antes da cirurgia muda a conduta principalmente por achar:",
    "opcoes": [
-    "Detectar metástases a distância",
-    "Definir profundidade T",
-    "Avaliar mucosa",
-    "Medir distensão"
+    "Metástase não vista",
+    "A profundidade T",
+    "Margem do tumor",
+    "Refluxo",
+    "Divertículo"
    ],
    "correta": 0,
-   "explicacao": "Esôfago.",
+   "explicacao": "PET acha doença **distante** oculta em cerca de 5 a 15%. **Linfonodo** junto ao tumor é ofuscado. **T**: ecoendoscopia. Tumor **sincrônico** também.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Profundidade de invasão (T) no esôfago avalia-se melhor por:",
+   "enunciado": "Câncer de esôfago pequeno e ávido no PET. O cirurgião quer saber se é T1 ou T2. O exame é:",
    "opcoes": [
     "Ecoendoscopia",
-    "PET/TC",
-    "Radiografia",
-    "Cintilografia"
+    "PET tardio",
+    "TC",
+    "Esofagograma",
+    "RM do crânio"
    ],
    "correta": 0,
-   "explicacao": "T.",
+   "explicacao": "A PET não vê **camadas**. **Ecoendoscopia** estima **T** e linfonodo com punção. Em T1, a **ressecção endoscópica** diagnostica e trata.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Falso-positivo após radioterapia do esôfago:",
+   "enunciado": "PET 3 semanas após radioterapia do esôfago: captação longa e difusa no campo. Para avaliar resposta com menos erro, esperar:",
    "opcoes": [
-    "Esofagite actínica",
-    "Tumor mucinoso",
-    "TNE",
-    "Hiperglicemia"
+    "Cerca de 10 a 12 semanas",
+    "1 semana",
+    "2 dias",
+    "1 ano",
+    "Não há como avaliar"
    ],
    "correta": 0,
-   "explicacao": "Radiação.",
+   "explicacao": "**Esofagite actínica** capta. Difusa e **no campo** sugere inflamação; **focal** intensa, tumor. **Úlcera** também. Biópsia não afasta tumor profundo.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Câncer gástrico com pouca captação de FDG:",
+   "enunciado": "Mulher com linite gástrica por anel de sinete e PET negativo. O peritônio é duvidoso na TC. O melhor passo é:",
    "opcoes": [
-    "Difuso, mucinoso e em anel de sinete",
-    "Intestinal",
-    "Linfoma DLBCL",
-    "GIST"
+    "Laparoscopia",
+    "Aceitar M0",
+    "Repetir PET",
+    "Colonoscopia",
+    "Cintilografia óssea"
    ],
    "correta": 0,
-   "explicacao": "Histologia.",
+   "explicacao": "Pouco **GLUT-1** e muita **mucina** ou fibrose: **falso-negativo**. PET negativo não exclui **peritônio**. **FAPI** é promissor. Laparoscopia com lavado.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "GIST tratado com imatinibe responde na PET com:",
+   "enunciado": "GIST começou imatinibe há 1 semana. A TC é igual, mas a PET mostra queda de 80%. O significado é:",
    "opcoes": [
-    "Queda precoce da captação, antes da redução do tamanho",
-    "Aumento da captação",
-    "Sem mudança",
-    "Calcificação"
+    "Resposta precoce",
+    "Falha",
+    "Efeito da insulina",
+    "Necrose por infecção",
+    "Erro"
    ],
    "correta": 0,
-   "explicacao": "GIST.",
+   "explicacao": "A FDG cai em **dias**, antes do tamanho. **Exige** PET **basal**. Se não cai: **resistência**. Depois, a TC mostra queda de densidade (**Choi**).",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "TC e PET-CT (imagem): linfoma B do íleo terminal. Critérios de resposta de linfoma na PET:",
+   "enunciado": "Observe o linfoma do íleo na PET. Após o tratamento, resta captação um pouco acima do fígado. O escore e o passo são:",
    "opcoes": [
-    "Lugano/Deauville",
-    "RECIST 1.1",
-    "mRECIST",
-    "Choi"
+    "4; biópsia ou controle",
+    "2; alta",
+    "1; alta",
+    "3; quimioterapia",
+    "5; cuidados paliativos"
    ],
    "correta": 0,
-   "explicacao": "Cheson 2014.",
+   "explicacao": "**Deauville 4**: acima do **fígado**. No intestino, inflamação e cicatrização confundem: **biópsia** antes de mudar tratamento. **5**: muito acima ou lesão nova.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas",
    "img": {
     "src": "img/tc_pet_linfoma_ileo_terminal.jpg",
@@ -356,27 +383,29 @@
    }
   },
   {
-   "enunciado": "Linfoma com captação baixa de FDG no trato GI:",
+   "enunciado": "Linfoma MALT do estômago estadiado só com PET negativa. Por que a doença pode estar lá?",
    "opcoes": [
-    "MALT pode captar pouco",
-    "DLBCL nunca capta",
-    "Burkitt não capta",
-    "Hodgkin não capta"
+    "Capta pouco FDG",
+    "O estômago não capta",
+    "O jejum apaga",
+    "O MALT não é linfoma",
+    "O CO₂ interfere"
    ],
    "correta": 0,
-   "explicacao": "MALT.",
+   "explicacao": "**MALT** é **indolente** e tem avidez variável. **Endoscopia** e ecoendoscopia mandam. Captação **alta** sugere **transformação** em grandes células. TC completa.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "PET/TC com ⁶⁸Ga-DOTATOC (imagem). Traçador de escolha para TNE bem diferenciado:",
+   "enunciado": "Observe a PET com DOTATOC. Além de localizar o tumor, a captação alta permite indicar:",
    "opcoes": [
-    "Análogo da somatostatina (DOTATATE/DOTATOC)",
-    "FDG",
-    "Colina",
-    "PSMA"
+    "Tratamento com Lu-177",
+    "Radioterapia externa",
+    "Imatinibe",
+    "Imunoterapia",
+    "Transplante de medula"
    ],
    "correta": 0,
-   "explicacao": "TNE.",
+   "explicacao": "Tumor bem diferenciado tem **SSTR2**. **Teranóstico**: quem capta (> fígado, **Krenning** 3 a 4) pode receber **Lutécio**. Baço, adrenal e **uncinado** captam normal.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas",
    "img": {
     "src": "img/abd_pet_dotatoc.jpg",
@@ -387,135 +416,146 @@
    }
   },
   {
-   "enunciado": "TNE com captação alta de FDG indica:",
+   "enunciado": "Neuroendócrino com metástases: umas captam DOTATATE; outras, só FDG. A biópsia deve mirar:",
    "opcoes": [
-    "Tumor menos diferenciado e pior prognóstico",
-    "Tumor benigno",
-    "Melhor prognóstico",
-    "Artefato"
+    "As que captam FDG",
+    "As que captam DOTATATE",
+    "A menor",
+    "A do osso",
+    "Qualquer uma"
    ],
    "correta": 0,
-   "explicacao": "Dupla.",
+   "explicacao": "**FDG** positiva e DOTATATE negativa: área **menos diferenciada**, com Ki-67 maior e pior prognóstico. Tratar só com Lutécio falharia ali. **Dois** traçadores mostram a mistura.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Tumores mucinosos na FDG:",
+   "enunciado": "Câncer de cólon mucinoso com massa de 6 cm na TC e SUV de 1,8. A PET serve para excluir metástase?",
    "opcoes": [
-    "Captam pouco (falso-negativo)",
-    "Captam muito",
-    "São sempre positivos",
-    "Captam só na bexiga"
+    "Não; capta pouco",
+    "Sim; é negativa",
+    "Sim, se < 2,5",
+    "Não; capta demais",
+    "Sim, após 2 h"
    ],
    "correta": 0,
-   "explicacao": "Mucina.",
+   "explicacao": "A **mucina** tem poucas células: **falso-negativo**. Conferir a avidez do **primário** antes de confiar. TC, **RM com difusão** e laparoscopia.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Implantes peritoneais pequenos na FDG:",
+   "enunciado": "Câncer de ovário: PET negativa, mas a cirurgia acha dezenas de implantes de 3 mm. O limite principal foi:",
    "opcoes": [
-    "Difíceis de detectar",
-    "Sempre visíveis",
-    "Sempre falso-positivos",
-    "Não existem"
+    "Tamanho abaixo da resolução",
+    "Dose alta",
+    "Glicemia baixa no exame",
+    "Excesso de jejum",
+    "Tempo longo"
    ],
    "correta": 0,
-   "explicacao": "Peritônio.",
+   "explicacao": "Implantes **< 5 mm** somem por volume **parcial** e movimento. **Ascite** dilui. RM com difusão ajuda. PET é melhor para doença **fora** da pelve.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Metanálise FAPI × FDG no câncer gástrico (sensibilidade agrupada):",
+   "enunciado": "FAPI contra FDG no câncer gástrico (Ruan, 2023): sensibilidade de 0,84 e 0,46. Em 100 pacientes com lesões, quantas a mais o FAPI acha?",
    "opcoes": [
-    "0,84 × 0,46",
-    "0,46 × 0,84",
-    "Iguais",
-    "0,99 × 0,10"
+    "38",
+    "84",
+    "46",
+    "130",
+    "8"
    ],
    "correta": 0,
-   "explicacao": "Ruan 2023.",
+   "explicacao": "84 - 46 = **38**. O FAPI marca **fibroblastos** do estroma, abundantes no **difuso**. Fundo baixo no abdome e sem jejum. Fibrose e **inflamação** também captam.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "FAPI em câncer gástrico mucinoso/anel de sinete, metástases peritoneais:",
+   "enunciado": "Câncer gástrico em anel de sinete, dúvida sobre peritônio. Em Sun (2024), a acurácia do FAPI para metástase peritoneal foi 96%, e a da FDG:",
    "opcoes": [
-    "Acurácia 96% × 55% da FDG",
-    "Inferior à FDG",
-    "Igual",
-    "Não detecta peritônio"
+    "55%",
+    "90%",
+    "96%",
+    "10%",
+    "80%"
    ],
    "correta": 0,
-   "explicacao": "Sun 2024.",
+   "explicacao": "A **FDG** foi pouco melhor que o acaso nesse tipo. **FAPI** pode poupar laparoscopia ou guiar biópsia. Ainda em **validação** e de acesso limitado.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "No estudo de Sun 2024, o FAPI mudou o tratamento em:",
+   "enunciado": "Em Sun (2024), o FAPI mudou o tratamento em 30% dos casos. O motivo típico seria:",
    "opcoes": [
-    "30% dos pacientes",
-    "1%",
-    "80%",
-    "Nenhum"
+    "Achar mais doença",
+    "Reduzir a dose",
+    "Medir a glicemia",
+    "Ver o T1",
+    "Evitar biópsia"
    ],
    "correta": 0,
-   "explicacao": "Sun 2024.",
+   "explicacao": "Mais lesões **peritoneais** e linfonodos: passar de cirurgia para quimioterapia. **Mudar conduta** não prova maior **sobrevida**. Faltam estudos controlados.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Colite por inibidores de checkpoint na PET:",
+   "enunciado": "Melanoma em anti-CTLA-4, com diarreia. PET: captação longa e contínua no cólon. O diagnóstico e o passo são:",
    "opcoes": [
-    "Captação difusa ou segmentar do cólon",
-    "Ausência de captação",
-    "Foco único",
-    "Captação óssea"
+    "Colite imune; corticoide",
+    "Metástase; cirurgia",
+    "Metformina; nada",
+    "Infecção viral; antiviral",
+    "Câncer; colectomia"
    ],
    "correta": 0,
-   "explicacao": "Imunoterapia.",
+   "explicacao": "**Ipilimumabe** causa colite **difusa**; pode ser **segmentar** com diverticulose. Excluir **infecção**, CMV. **Corticoide**; infliximabe se falha. PET pode mostrar **antes** dos sintomas.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Desalinhamento PET-TC pode:",
+   "enunciado": "PET-CT: foco intenso na borda do fígado, sem lesão na TC ali. O nódulo está na base do pulmão. O erro veio de:",
    "opcoes": [
-    "Deslocar foco para a alça errada",
-    "Melhorar a localização",
-    "Aumentar SUV",
-    "Eliminar fisiológico"
+    "Respiração entre os exames",
+    "Glicemia",
+    "Dose",
+    "Metal",
+    "Jejum curto antes do exame"
    ],
    "correta": 0,
-   "explicacao": "Fusão.",
+   "explicacao": "A **TC** é rápida; a PET dura minutos com **respiração** livre: **desalinhamento** na cúpula. Alça que se move também engana. Ver imagem **sem** correção de atenuação.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Metanálise de Son 2019: sensibilidade e especificidade da PET/TC para foco colorretal:",
+   "enunciado": "PET para foco colorretal com sensibilidade de 0,87 e especificidade de 0,83 (Son, 2019). Em 100 focos sem lesão, quantos serão falso-positivos?",
    "opcoes": [
-    "0,87 e 0,83",
-    "0,50 e 0,50",
-    "0,99 e 0,99",
-    "0,30 e 0,95"
+    "17",
+    "13",
+    "83",
+    "87",
+    "4"
    ],
    "correta": 0,
-   "explicacao": "Son 2019.",
+   "explicacao": "100 - **83** = **17**. O **13** vem da sensibilidade (doentes perdidos). O valor do teste depende da **prevalência**. Foco positivo: **colonoscopia**.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Câncer colorretal com CEA em ascensão e imagem convencional negativa:",
+   "enunciado": "CEA de 4 para 22 após colectomia. TC do tórax, abdome e pelve normal. O exame com maior rendimento é:",
    "opcoes": [
-    "PET/TC é útil para localizar recidiva",
-    "PET/TC é contraindicada",
-    "Só colonoscopia",
-    "Só RM de crânio"
+    "PET-CT",
+    "TC em 1 mês",
+    "Cintilografia óssea",
+    "Enema",
+    "US"
    ],
    "correta": 0,
-   "explicacao": "Recidiva.",
+   "explicacao": "**CEA** em alta com TC normal: PET acha **recidiva** na pelve, linfonodo ou fígado. Falso-negativo: **mucinoso**. Colonoscopia para a **anastomose**. RM da pelve ajuda.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   },
   {
-   "enunciado": "Carcinoma do canal anal: papel da PET/TC:",
+   "enunciado": "Carcinoma do canal anal de 3 cm. Linfonodo inguinal de 9 mm capta FDG. Isso muda:",
    "opcoes": [
-    "Estadiamento linfonodal inguinal e planejamento de radioterapia",
-    "Rastreamento",
-    "Nenhum",
-    "Avaliar esfíncter"
+    "O campo da radioterapia",
+    "A indicação de colectomia",
+    "A necessidade de biópsia do ânus",
+    "O tipo de anestesia",
+    "Nada"
    ],
    "correta": 0,
-   "explicacao": "Ânus.",
+   "explicacao": "O tratamento é **quimiorradiação**. O **inguinal** positivo recebe dose maior. Punção se há dúvida, pois linfonodo **reativo** capta. RM define T e **esfíncter**.",
    "ref": "Gore & Levine — PET/TC das vísceras ocas"
   }
  ],

@@ -31,15 +31,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Nódulo adrenal homogêneo de 2,5 cm com 5 UH na TC sem contraste (imagem semelhante). Conduta pela diretriz europeia de 2023:",
+   "enunciado": "Observe a TC com nódulo adrenal de 5 UH. O paciente é operado de cólon e a equipe pede controle em 3 meses. Pela diretriz europeia de 2023, ele precisa de:",
    "opcoes": [
-    "Adenoma benigno; sem outra imagem (avaliação hormonal mantida)",
-    "TC com washout obrigatória",
-    "Biópsia percutânea",
-    "Adrenalectomia"
+    "Só testes hormonais",
+    "TC em 3 meses",
+    "RM em 6 meses",
+    "Biópsia",
+    "PET-CT"
    ],
    "correta": 0,
-   "explicacao": "Lesão homogênea ≤ 10 UH sem contraste é adenoma rico em lipídeos e benigna independentemente do tamanho; a avaliação hormonal continua indicada.",
+   "explicacao": "Homogêneo e **≤ 10 UH**: **adenoma** rico em lipídeo, **benigno** em qualquer tamanho. **Sem** mais imagem. Hormônios sempre: **cortisol**; aldosterona se pressão alta.",
    "ref": "Complementar — Adrenais",
    "img": {
     "src": "img/abd_adenoma_adrenal_tc.jpg",
@@ -50,51 +51,55 @@
    }
   },
   {
-   "enunciado": "Fórmula do washout absoluto na TC adrenal:",
+   "enunciado": "Adrenal: 30 UH sem contraste, 110 na portal e 54 aos 15 minutos. O washout absoluto é de:",
    "opcoes": [
-    "(portal - tardia) / (portal - sem contraste) × 100",
-    "(portal - tardia) / portal × 100",
-    "(tardia - sem contraste) / tardia × 100",
-    "(arterial - portal) / arterial × 100"
+    "70%",
+    "51%",
+    "49%",
+    "30%",
+    "80%"
    ],
    "correta": 0,
-   "explicacao": "Washout absoluto usa as três fases; o relativo, sem a fase sem contraste, divide pela atenuação portal.",
+   "explicacao": "(110 - 54) / (110 - 30) = 56/80 = **70%**. O **relativo**: 56/110 = **51%**. Ambos passam do corte (**60%** e **40%**): favorece **adenoma**, se homogêneo e sem dado de feocromocitoma.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Valores de washout que sugerem adenoma:",
+   "enunciado": "TC só com contraste: nódulo adrenal com 90 UH na portal e 60 aos 15 minutos. Pelo washout relativo, ele é:",
    "opcoes": [
-    "Absoluto ≥ 60% e relativo ≥ 40%",
-    "Absoluto ≥ 40% e relativo ≥ 60%",
-    "Absoluto ≥ 20% e relativo ≥ 10%",
-    "Qualquer valor positivo"
+    "Indeterminado",
+    "Adenoma",
+    "Cisto",
+    "Mielolipoma",
+    "Maligno com certeza"
    ],
    "correta": 0,
-   "explicacao": "Washout absoluto ≥ 60% ou relativo ≥ 40% (fase tardia de 15 min) favorece adenoma.",
+   "explicacao": "(90 - 60)/90 = **33%**, abaixo de **40%**. Não prova câncer: pedir **RM**, **PET** ou fase **sem contraste**. Adenoma: relativo **≥ 40%**, absoluto **≥ 60%**.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Qual o intervalo da fase tardia usado no protocolo de washout adrenal?",
+   "enunciado": "Protocolo adrenal com fase tardia aos 5 minutos, para ganhar tempo. O efeito provável é:",
    "opcoes": [
-    "15 minutos",
-    "3 minutos",
-    "1 hora",
-    "5 segundos após a portal"
+    "Chamar adenoma de indeterminado",
+    "Chamar câncer de adenoma",
+    "Nenhum",
+    "Aumentar o realce do cisto",
+    "Ver gordura"
    ],
    "correta": 0,
-   "explicacao": "O protocolo clássico usa fase portal (~60-70 s) e tardia de 15 minutos.",
+   "explicacao": "O corte de 60% e 40% foi feito para **15 minutos**. Com menos tempo, o **adenoma** ainda não lavou: menos **sensibilidade**. Laudar com o tempo usado.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "RM T1 Dixon (imagem) mostra massa adrenal com queda acentuada do sinal na fase oposta. Esse achado indica:",
+   "enunciado": "Observe a RM com queda de sinal fora de fase. Em paciente com carcinoma renal de células claras, por que esse sinal perde força?",
    "opcoes": [
-    "Gordura intracitoplasmática, típica de adenoma",
-    "Gordura macroscópica, típica de mielolipoma",
-    "Hemorragia aguda",
-    "Calcificação"
+    "A metástase também tem lipídeo",
+    "O rim perde sinal",
+    "O ferro apaga tudo",
+    "A adrenal é escura sempre",
+    "A fase oposta não vê gordura"
    ],
    "correta": 0,
-   "explicacao": "A queda de sinal na fase oposta reflete lipídeo intracitoplasmático (microscópico), característico do adenoma.",
+   "explicacao": "Metástase de **células claras** e **CHC** pode ter **lipídeo** na célula. Queda **> 16 a 20%** sugere adenoma. **Feocromocitoma** e carcinoma raramente também caem.",
    "ref": "Complementar — Adrenais",
    "img": {
     "src": "img/rm_adenoma_adrenal_ipop.jpg",
@@ -105,15 +110,16 @@
    }
   },
   {
-   "enunciado": "Lesão adrenal direita grande com amplas áreas de gordura macroscópica na TC (imagem). Diagnóstico mais provável:",
+   "enunciado": "Observe a TC da massa adrenal com gordura visível. Mede 8 cm e dói. O maior risco dessa lesão é:",
    "opcoes": [
-    "Mielolipoma",
-    "Adenoma rico em lipídeos",
-    "Carcinoma adrenocortical",
-    "Feocromocitoma"
+    "Sangrar",
+    "Virar câncer",
+    "Produzir catecolamina",
+    "Dar metástase",
+    "Causar Cushing"
    ],
    "correta": 0,
-   "explicacao": "Gordura macroscópica na adrenal define mielolipoma, tumor benigno com elementos hematopoéticos.",
+   "explicacao": "**Mielolipoma**: gordura e **medula óssea**. Benigno. Grande (**> 6 a 10 cm**) pode **sangrar**. Sem sintoma: nada. Múltiplos: lembrar **hiperplasia congênita** sem tratamento.",
    "ref": "Complementar — Adrenais",
    "img": {
     "src": "img/tc_mielolipoma.jpg",
@@ -124,111 +130,120 @@
    }
   },
   {
-   "enunciado": "Adenomas pobres em lipídeos correspondem a cerca de qual proporção dos adenomas?",
+   "enunciado": "Nódulo adrenal com 22 UH em paciente sem câncer. Qual a chance de um adenoma ter mais de 10 UH?",
    "opcoes": [
-    "30%",
-    "1%",
-    "90%",
-    "Nenhuma; todo adenoma tem ≤ 10 UH"
+    "Cerca de 30%",
+    "Menos de 1%",
+    "Cerca de 5%",
+    "Cerca de 70%",
+    "Cerca de 95%"
    ],
    "correta": 0,
-   "explicacao": "Cerca de 30% dos adenomas têm > 10 UH e precisam de washout ou RM para caracterização.",
+   "explicacao": "Os **pobres em lipídeo** (30%) precisam de **washout** ou **RM**. Nódulo de **11 a 20 UH**, **< 4 cm** e homogêneo: novo exame já ou controle em **12 meses** (ESE 2023).",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Qual afirmação sobre o washout é correta?",
+   "enunciado": "Nódulo de 28 UH com washout absoluto de 68%. Realce portal de 150 UH. Por que não laudar adenoma?",
    "opcoes": [
-    "Feocromocitomas e metástases hipervasculares podem ter washout semelhante ao do adenoma",
-    "Washout alto exclui feocromocitoma",
-    "Washout negativo é típico de adenoma",
-    "Metástases sempre têm washout ≥ 60%"
+    "Feocromocitoma pode lavar assim",
+    "Adenoma nunca lava",
+    "O washout é baixo",
+    "O washout está abaixo do corte",
+    "Falta a fase excretora tardia"
    ],
    "correta": 0,
-   "explicacao": "Alguns feocromocitomas e metástases de CCR ou hepatocarcinoma podem lavar como adenoma; por isso a bioquímica é essencial.",
+   "explicacao": "Realce **muito alto** (> 110 a 130 UH) com washout de adenoma sugere **feocromocitoma** ou metástase **hipervascular** (rim, CHC). **Metanefrinas** antes.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Massa adrenal pobre em lipídeos com realce progressivo (washout relativo negativo) sugere:",
+   "enunciado": "Massa adrenal lisa de 5 cm, com pontos de cálcio, escura em T1. Realça devagar e está mais clara aos 15 minutos que na portal. O provável é:",
    "opcoes": [
-    "Schwannoma ou ganglioneuroma",
+    "Ganglioneuroma",
     "Adenoma",
+    "Carcinoma",
     "Mielolipoma",
-    "Hemorragia aguda"
+    "Hematoma"
    ],
    "correta": 0,
-   "explicacao": "Realce tardio progressivo é específico de schwannoma e ganglioneuroma adrenais (Phadte et al., 2026).",
+   "explicacao": "Realce **progressivo** (washout **negativo**): **ganglioneuroma** ou schwannoma, pelo estroma **mixoide**. Claro em T2, molda-se a **vasos**. Não funciona.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Pela diretriz ESE/ENSAT 2023, qual lesão tem risco de malignidade alto o suficiente para que a cirurgia seja a conduta usual?",
+   "enunciado": "Quatro nódulos adrenais. Pela ESE/ENSAT de 2023, qual deve ir à cirurgia como regra?",
    "opcoes": [
-    "> 4 cm, heterogênea ou com > 20 UH sem contraste",
-    "< 1 cm com 5 UH",
-    "Qualquer lesão com gordura macroscópica",
-    "Lesão estável há 2 anos"
+    "5 cm, heterogêneo, 32 UH",
+    "5 cm, homogêneo, 4 UH",
+    "2 cm, homogêneo, 8 UH",
+    "3 cm com gordura visível",
+    "1,5 cm, homogêneo, 14 UH"
    ],
    "correta": 0,
-   "explicacao": "Lesões > 4 cm heterogêneas ou > 20 UH são de alto risco; a decisão deve ser multidisciplinar.",
+   "explicacao": "**> 4 cm** e heterogêneo ou **> 20 UH**: risco de **carcinoma**. **≤ 10 UH** homogêneo: benigno em **qualquer** tamanho. Discutir em equipe; TC de tórax ou PET antes.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Exames hormonais recomendados para todo incidentaloma adrenal:",
+   "enunciado": "Nódulo adrenal de 2 cm, homogêneo, com 6 UH. Entre 376 feocromocitomas estudados por Canu (2019), nenhum tinha menos de 10 UH. Que teste esse dado permite dispensar?",
    "opcoes": [
-    "Metanefrinas e supressão com 1 mg de dexametasona",
-    "Apenas TSH",
-    "Calcitonina e CEA",
-    "Nenhum, se a lesão tiver < 4 cm"
+    "Metanefrinas",
+    "Supressão com dexametasona",
+    "Exame clínico",
+    "Potássio com pressão alta",
+    "Nenhum deles"
    ],
    "correta": 0,
-   "explicacao": "A diretriz europeia recomenda metanefrinas (feocromocitoma) e supressão com dexametasona (cortisol) para todos.",
+   "explicacao": "Com **≤ 10 UH**, a chance de **feocromocitoma** é mínima. O resto segue: **dexametasona 1 mg** em todos; aldosterona se **hipertenso** ou potássio baixo. Já o **washout** não exclui: 29% imitaram adenoma.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Cortisol sérico > 1,8 µg/dL após 1 mg de dexametasona, sem sinais clínicos de Cushing, define:",
+   "enunciado": "Adenoma de 3 cm. Cortisol de 3,4 µg/dL após 1 mg de dexametasona, sem sinais de Cushing. A paciente tem diabetes e fratura vertebral. Isso é:",
    "opcoes": [
-    "Secreção autônoma leve de cortisol (MACS)",
-    "Síndrome de Conn",
-    "Insuficiência adrenal",
-    "Feocromocitoma"
+    "Secreção autônoma leve",
+    "Cushing clássico",
+    "Resultado normal",
+    "Feocromocitoma",
+    "Insuficiência adrenal"
    ],
    "correta": 0,
-   "explicacao": "A diretriz de 2023 propôs o termo MACS, associado a hipertensão, diabetes e maior morbimortalidade.",
+   "explicacao": "**> 1,8 µg/dL** sem sinais = **MACS**. Mais **diabetes**, hipertensão, fratura. Cirurgia **individual** se lesão unilateral e doença associada. Risco de falta de **cortisol** no pós-operatório.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Hipertenso com hipocalemia e nódulo adrenal de 1,2 cm. Antes da adrenalectomia, qual exame define a lateralização da hipersecreção de aldosterona?",
+   "enunciado": "Homem de 55 anos com aldosteronismo confirmado e nódulo de 1,2 cm à esquerda. Operar pela TC pode errar porque o hormônio pode vir:",
    "opcoes": [
-    "Amostragem venosa adrenal",
-    "TC com washout",
-    "Cintilografia com MIBG",
-    "PET-FDG"
+    "Da outra adrenal",
+    "Do rim",
+    "Da hipófise",
+    "Do fígado",
+    "Do tumor carcinoide"
    ],
    "correta": 0,
-   "explicacao": "A TC não distingue um nódulo funcionante de um incidentaloma não funcionante; a amostragem venosa adrenal lateraliza.",
+   "explicacao": "TC e cateterismo discordam em cerca de **um terço**. **Amostragem venosa** antes da cirurgia. Exceção: **< 35 anos**, potássio baixo e nódulo **unilateral** claro.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Na síndrome de Cushing dependente de ACTH, as adrenais tipicamente mostram:",
+   "enunciado": "Cushing com ACTH baixo e nódulo adrenal de 3 cm. Como deve estar a outra adrenal?",
    "opcoes": [
-    "Hiperplasia bilateral",
-    "Atrofia bilateral",
-    "Massa unilateral com atrofia contralateral",
-    "Calcificações bilaterais"
+    "Atrofiada",
+    "Aumentada",
+    "Nodular",
+    "Com cálcio",
+    "Hemorrágica"
    ],
    "correta": 0,
-   "explicacao": "O excesso de ACTH (hipofisário ou ectópico) causa hiperplasia bilateral; a forma independente de ACTH causa lesão unilateral e atrofia contralateral.",
+   "explicacao": "O **cortisol** do nódulo suprime o **ACTH**: atrofia do outro lado. **ACTH alto**: **hiperplasia** dos dois lados. Nódulos bilaterais com ACTH baixo: hiperplasia **macronodular**.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Paciente com crises de cefaleia, sudorese e palpitações. TC (imagem) mostra massa adrenal esquerda heterogênea com realce. Primeiro exame para confirmar a hipótese:",
+   "enunciado": "Observe a TC da massa adrenal em paciente com crises. A radiologia hesita em dar contraste iodado. O correto é:",
    "opcoes": [
-    "Metanefrinas plasmáticas ou urinárias",
-    "Biópsia percutânea",
-    "Teste de supressão com dexametasona",
-    "Aldosterona/renina"
+    "Dar contraste não iônico",
+    "Suspender o exame",
+    "Dar só após 10 dias",
+    "Fazer biópsia antes",
+    "Usar contraste iônico"
    ],
    "correta": 0,
-   "explicacao": "A suspeita é feocromocitoma; a confirmação é bioquímica (metanefrinas), e a biópsia deve ser evitada.",
+   "explicacao": "O contraste **não iônico** é seguro, mesmo sem bloqueio alfa. **Metanefrinas** confirmam. **Biópsia** e glucagon podem provocar **crise**. Buscar paraganglioma e metástase.",
    "ref": "Complementar — Adrenais",
    "img": {
     "src": "img/tc_feocromocitoma.jpg",
@@ -239,15 +254,16 @@
    }
   },
   {
-   "enunciado": "Cintilografia 24 h após 123I-MIBG (imagem) mostra captação em tireoide, fígado e bexiga e foco intenso na adrenal esquerda. Interpretação:",
+   "enunciado": "Observe a cintilografia com MIBG. Em paciente com mutação SDHB, que exame é melhor para estadiar?",
    "opcoes": [
-    "Captação patológica em feocromocitoma; as demais são fisiológicas",
-    "Metástases hepáticas e tireoidianas",
-    "Exame normal",
-    "Carcinoma adrenocortical"
+    "PET com DOTATATE",
+    "Nova MIBG",
+    "Cintilografia óssea",
+    "US",
+    "PET com colina"
    ],
    "correta": 0,
-   "explicacao": "Tireoide (iodo livre), fígado e bexiga são captações fisiológicas; o foco adrenal corresponde ao feocromocitoma.",
+   "explicacao": "O foco **adrenal** é a lesão; tireoide, fígado e bexiga são normais. Em **SDHB** e extra-adrenal, **DOTATATE** (ou FDG) detecta mais. **MIBG** escolhe quem recebe I-131.",
    "ref": "Complementar — Adrenais",
    "img": {
     "src": "img/mn_mibg_feocromocitoma.jpg",
@@ -258,159 +274,172 @@
    }
   },
   {
-   "enunciado": "Qual proporção dos feocromocitomas/paragangliomas se associa a mutação conhecida, segundo revisões recentes?",
+   "enunciado": "Homem de 60 anos com feocromocitoma aparentemente isolado. Por que oferecer teste genético mesmo sem família afetada?",
    "opcoes": [
-    "40-60%",
-    "< 1%",
-    "10% (regra dos 10)",
-    "100%"
+    "Cerca de metade tem mutação",
+    "Todos têm mutação",
+    "É exigência da cirurgia",
+    "Muda o contraste",
+    "Evita biópsia"
    ],
    "correta": 0,
-   "explicacao": "A antiga regra dos 10 está superada: 40-60% têm mutação conhecida, o que justifica teste genético.",
+   "explicacao": "**40 a 60%** têm mutação germinativa ou somática. **SDHB**: mais **metástase**. Muda seguimento e **família**. A regra dos **10%** caiu.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Síndrome não associada classicamente ao feocromocitoma:",
+   "enunciado": "Jovem com feocromocitoma bilateral e nódulo na tireoide com calcitonina alta. O gene é:",
    "opcoes": [
-    "Síndrome de Peutz-Jeghers",
-    "MEN 2",
-    "Von Hippel-Lindau",
-    "Neurofibromatose tipo 1"
+    "RET",
+    "VHL",
+    "NF1",
+    "STK11",
+    "APC"
    ],
    "correta": 0,
-   "explicacao": "MEN2, VHL, NF1 e mutações SDH são as principais síndromes; Peutz-Jeghers não faz parte desse grupo.",
+   "explicacao": "**MEN2** (*RET*): carcinoma **medular**, feocromocitoma, paratireoide. Operar a **adrenal** antes. **VHL**: rim, pâncreas, hemangioblastoma. **NF1**: neurofibromas. *STK11* não se liga.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Sinal clássico do feocromocitoma na RM, presente apenas em parte dos casos:",
+   "enunciado": "Massa adrenal de sinal apenas intermediário em T2. As metanefrinas estão quatro vezes acima. O T2 permite excluir feocromocitoma?",
    "opcoes": [
-    "Hiperintensidade marcada em T2 (lâmpada acesa)",
-    "Queda de sinal na fase oposta",
-    "Hipointensidade em T2 por fibrose",
-    "Gordura macroscópica"
+    "Não; muitos não brilham",
+    "Sim; todo feocromocitoma brilha",
+    "Sim; é adenoma",
+    "Não; todos são escuros",
+    "Sim, se tem menos de 3 cm"
    ],
    "correta": 0,
-   "explicacao": "A hiperintensidade em T2 é clássica, mas não universal; necrose e hemorragia são frequentes.",
+   "explicacao": "A **lâmpada acesa** aparece só em **parte** (um terço ou mais têm outro aspecto). Sangue, necrose e **cisto** mudam o sinal. A **bioquímica** manda.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Antes de biopsiar uma massa adrenal indeterminada, deve-se obrigatoriamente:",
+   "enunciado": "Câncer de pulmão com nódulo adrenal único que capta FDG. Antes de puncionar para estadiar, pedir:",
    "opcoes": [
-    "Excluir feocromocitoma com metanefrinas",
-    "Fazer PET-FDG",
-    "Suspender a aspirina por 30 dias",
-    "Fazer RM com desvio químico"
+    "Metanefrinas",
+    "Cortisol noturno",
+    "Calcitonina",
+    "Alfafetoproteína",
+    "Nada"
    ],
    "correta": 0,
-   "explicacao": "Biopsiar um feocromocitoma pode desencadear crise hipertensiva; a exclusão bioquímica vem antes.",
+   "explicacao": "**Feocromocitoma** também capta **FDG**. Biópsia sem exclusão pode causar **crise** fatal. Puncionar só se **muda** a conduta e nunca para separar adenoma de **carcinoma**.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Achados que favorecem carcinoma adrenocortical:",
+   "enunciado": "Mulher de 45 anos com pelos no rosto e massa adrenal esquerda de 9 cm com necrose. Que estrutura vascular examinar até o fim?",
    "opcoes": [
-    "Massa > 6 cm, heterogênea, com necrose, calcificações e invasão da cava",
-    "Nódulo de 1,5 cm com -5 UH",
-    "Gordura macroscópica",
-    "Cisto de parede fina"
+    "Veia renal e cava",
+    "Artéria hepática",
+    "Veia esplênica só",
+    "Aorta torácica",
+    "Veia ázigo"
    ],
    "correta": 0,
-   "explicacao": "O carcinoma adrenocortical é grande, heterogêneo, com washout baixo e pode invadir a veia renal e a cava.",
+   "explicacao": "O **carcinoma adrenocortical** invade veia **renal** e **cava**. Produz **androgênio** e cortisol. Washout **baixo**, cálcio em 30%. Cirurgia **aberta** em bloco, sem biópsia.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Paciente com câncer de pulmão e nódulo adrenal homogêneo de 8 UH sem contraste. Interpretação:",
+   "enunciado": "Câncer de pulmão: nódulo adrenal de 8 UH, homogêneo, com captação de FDG pouco menor que a do fígado. Isso no estadiamento é:",
    "opcoes": [
-    "Adenoma, mesmo no paciente oncológico",
-    "Metástase até prova em contrário",
-    "Indicação de biópsia imediata",
-    "Feocromocitoma"
+    "M0 quanto à adrenal",
+    "M1",
+    "Indeterminado",
+    "Indicação de biópsia",
+    "Indicação de cirurgia"
    ],
    "correta": 0,
-   "explicacao": "Atenuação ≤ 10 UH homogênea indica adenoma rico em lipídeos também no paciente com câncer.",
+   "explicacao": "**≤ 10 UH** homogêneo é **adenoma** mesmo com câncer. Adenoma capta FDG **leve**. **Metástase**: em geral > fígado e **> 10 UH**. Heterogêneo: não vale a regra.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Em paciente oncológico com nódulo adrenal indeterminado (25 UH, washout baixo), qual exame ajuda a diferenciar metástase?",
+   "enunciado": "Câncer de mama: nódulo adrenal de 25 UH, washout baixo, com SUV duas vezes o do fígado. O diagnóstico provável é:",
    "opcoes": [
-    "PET-FDG",
-    "Ultrassom com Doppler",
-    "Radiografia de abdome",
-    "Cintilografia óssea"
+    "Metástase",
+    "Adenoma",
+    "Cisto",
+    "Mielolipoma",
+    "Hiperplasia"
    ],
    "correta": 0,
-   "explicacao": "Metástases costumam ter captação de FDG maior que a do fígado; o PET ajuda nos indeterminados.",
+   "explicacao": "**FDG** acima do fígado e washout **baixo**: metástase. Falso-negativo: lesão **< 1 cm**, necrose, tumor pouco ávido. Se decide cura: **biópsia** após metanefrinas.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Recém-nascido após parto traumático com massa suprarrenal direita sem fluxo ao Doppler, que diminui e muda de ecogenicidade no controle. Diagnóstico:",
+   "enunciado": "Recém-nascido de 4,3 kg, parto difícil, icterícia e massa suprarrenal direita sem fluxo. O controle por US deve ser em:",
    "opcoes": [
-    "Hemorragia adrenal neonatal",
-    "Neuroblastoma",
-    "Hiperplasia adrenal congênita",
-    "Mielolipoma"
+    "1 a 2 semanas",
+    "6 meses",
+    "1 ano",
+    "Não precisa",
+    "24 horas e cirurgia"
    ],
    "correta": 0,
-   "explicacao": "A hemorragia é a massa adrenal mais comum no RN; não tem fluxo e evolui e regride, diferente do neuroblastoma.",
+   "explicacao": "A **hemorragia** muda em dias: **clara**, depois mista e **cística**, com **cálcio** na borda em semanas. Não regrediu: **catecolaminas** na urina e RM. Lado **direito**.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Achado que favorece neuroblastoma em vez de hemorragia adrenal neonatal:",
+   "enunciado": "Massa suprarrenal em recém-nascido. No controle de 3 semanas, está maior e com Doppler. O próximo exame é:",
    "opcoes": [
-    "Massa sólida com fluxo, calcificações e envolvimento de vasos",
-    "Massa anecoica sem fluxo que regride",
-    "Aumento cerebriforme bilateral",
-    "Gordura macroscópica"
+    "Catecolaminas na urina",
+    "Seriografia",
+    "Urografia",
+    "Teste do suor",
+    "Cintilografia do fígado"
    ],
    "correta": 0,
-   "explicacao": "O neuroblastoma é sólido, vascularizado, calcifica com frequência e envolve vasos, podendo cruzar a linha média.",
+   "explicacao": "**Neuroblastoma**: sólido, com **fluxo** e cálcio. Muitos casos pequenos do neonato **regridem**: pode-se vigiar < 5 cm. **MIBG** e *MYCN* depois.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Hemorragia adrenal pós-traumática no adulto é mais comum em qual lado?",
+   "enunciado": "Trauma com hematoma da adrenal direita de 3 cm. Por que esse lado é o mais atingido?",
    "opcoes": [
-    "Direito",
-    "Esquerdo",
-    "Sempre bilateral",
-    "Igual em ambos, sempre"
+    "Compressão entre fígado e coluna",
+    "A direita é maior",
+    "A direita tem mais artérias",
+    "O rim esquerdo protege",
+    "A costela é mais fina"
    ],
    "correta": 0,
-   "explicacao": "A adrenal direita é mais acometida, por compressão entre fígado e coluna e pela drenagem direta na cava.",
+   "explicacao": "A veia **curta** direto na **cava** transmite pressão, e o **fígado** esmaga. Marca trauma **grave**. Controle em 8 a 12 semanas para excluir **tumor** prévio.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Hemorragia adrenal bilateral na sepse meningocócica caracteriza:",
+   "enunciado": "Menino com meningococo, manchas roxas e choque que não responde a adrenalina. A TC mostra adrenais densas e grandes. A medida que não pode esperar é:",
    "opcoes": [
-    "Síndrome de Waterhouse-Friderichsen",
-    "Síndrome de Conn",
-    "Síndrome de Cushing",
-    "Doença de Addison autoimune"
+    "Hidrocortisona",
+    "Biópsia",
+    "Embolização",
+    "Drenagem",
+    "Cirurgia"
    ],
    "correta": 0,
-   "explicacao": "A hemorragia adrenal bilateral na sepse grave (Waterhouse-Friderichsen) pode causar insuficiência adrenal aguda.",
+   "explicacao": "**Waterhouse-Friderichsen**: hemorragia dos **dois** lados e falta de **cortisol**. No adulto: heparina, **antifosfolípide**, pós-operatório. Repor sem esperar exame.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Hemorragia adrenal aguda no adulto aparece na TC sem contraste como:",
+   "enunciado": "TC sem contraste: adrenal oval de 65 UH em paciente anticoagulado. Que fase separa hematoma puro de tumor que sangrou?",
    "opcoes": [
-    "Massa oval hiperdensa (50-90 UH) sem realce",
-    "Nódulo de -20 UH",
-    "Massa com realce intenso e washout alto",
-    "Calcificação densa isolada"
+    "Pós-contraste",
+    "Nova sem contraste no dia",
+    "Só coronal",
+    "Excretora",
+    "Janela óssea"
    ],
    "correta": 0,
-   "explicacao": "O hematoma agudo é hiperdenso e não realça; com o tempo diminui e pode calcificar.",
+   "explicacao": "**Hematoma** agudo: **50 a 90 UH**, sem **realce**. Realce no meio sugere **tumor**. RM com **subtração** ajuda. O hematoma **encolhe** e pode virar cisto ou cálcio.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Cisto adrenal com componente sólido ou atenuação > 10 UH sem contraste deve levar a:",
+   "enunciado": "Cisto adrenal de 5 cm com parede de 4 mm e 18 UH, em mulher com palpitações. Antes de puncionar:",
    "opcoes": [
-    "Exclusão bioquímica de feocromocitoma",
-    "Alta sem seguimento",
-    "Escleroterapia",
-    "Biópsia imediata"
+    "Metanefrinas",
+    "Sorologia só",
+    "Antibiótico",
+    "Nada",
+    "Colonoscopia"
    ],
    "correta": 0,
-   "explicacao": "Feocromocitomas císticos (~3%) podem simular cistos; a recomendação é dosar metanefrinas (Dogra et al., 2023).",
+   "explicacao": "Cerca de **3%** dos feocromocitomas são **císticos**. Cisto simples: **água**, parede fina. **Pseudocisto**: após sangue. **Hidático** em área rural também não se punciona às cegas.",
    "ref": "Complementar — Adrenais"
   },
   {
@@ -434,123 +463,133 @@
    }
   },
   {
-   "enunciado": "Insuficiência adrenal por tuberculose em fase crônica se apresenta tipicamente com adrenais:",
+   "enunciado": "Homem com pele escura, sódio baixo e adrenais pequenas com cálcio. A doença que mais explica as duas é:",
    "opcoes": [
-    "Pequenas e calcificadas",
-    "Grandes com gordura",
-    "Normais sempre",
-    "Com nódulo hipervascular"
+    "Tuberculose antiga",
+    "Addison autoimune",
+    "Metástase",
+    "Linfoma",
+    "Hemorragia recente"
    ],
    "correta": 0,
-   "explicacao": "Na doença granulomatosa as glândulas aumentam na fase ativa e ficam pequenas e calcificadas na crônica.",
+   "explicacao": "**Granulomatosa** crônica: **pequena** e **calcificada**. Na fase **ativa**: grande, com centro necrótico. **Paracoccidioidomicose** e **histoplasmose** são importantes no Brasil.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Doença de Addison autoimune: aspecto das adrenais na TC:",
+   "enunciado": "Insuficiência adrenal primária. A TC mostra adrenais minúsculas, sem cálcio. O exame de sangue que confirma a causa é:",
    "opcoes": [
-    "Pequenas (atróficas)",
-    "Aumentadas e calcificadas",
-    "Com mielolipomas bilaterais",
-    "Com hemorragia aguda"
+    "Anticorpo anti-21-hidroxilase",
+    "Teste para tuberculose",
+    "Metanefrinas",
+    "Calcitonina",
+    "Alfafetoproteína"
    ],
    "correta": 0,
-   "explicacao": "A adrenalite autoimune causa atrofia glandular; aumento e calcificação sugerem causa granulomatosa.",
+   "explicacao": "**Autoimune**: glândula **atrófica**, sem cálcio. Pode vir com tireoide e diabetes. Adrenal **grande** desvia para infecção, metástase, **hemorragia** ou linfoma.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Recém-nascido com genitália ambígua e adrenais aumentadas de aspecto cerebriforme ao US. Hipótese:",
+   "enunciado": "Recém-nascida com genitália ambígua, sódio de 122 e US com adrenais enrugadas como cérebro. A enzima em falta é:",
    "opcoes": [
-    "Hiperplasia adrenal congênita",
-    "Hemorragia adrenal",
-    "Neuroblastoma",
-    "Mielolipoma"
+    "21-hidroxilase",
+    "Glicocerebrosidase",
+    "Tirosinase",
+    "G6PD",
+    "Lipase ácida"
    ],
    "correta": 0,
-   "explicacao": "O aspecto cerebriforme das adrenais aumentadas é descrito na hiperplasia adrenal congênita.",
+   "explicacao": "**Hiperplasia congênita**: 95% por **21-hidroxilase**. Perda de **sal** na 2ª semana. Adrenal com largura **> 4 mm** por ramo. US também mostra **útero**.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "A veia adrenal direita drena diretamente em qual estrutura?",
+   "enunciado": "Cateterismo para aldosterona: a coleta à direita falhou. O motivo mais comum é que a veia direita:",
    "opcoes": [
-    "Veia cava inferior",
-    "Veia renal direita",
-    "Veia porta",
-    "Veia ázigos"
+    "É curta e entra direto na cava",
+    "É longa e tortuosa",
+    "Drena na veia renal direita",
+    "É longa e corre junto ao rim",
+    "Drena na porta"
    ],
    "correta": 0,
-   "explicacao": "A direita drena direto na cava (curta, difícil de cateterizar); a esquerda drena na veia renal esquerda.",
+   "explicacao": "**Direita**: curta, face **posterior** da cava. **Esquerda**: junta-se à **frênica** e entra na **veia renal**. TC prévia mostra. **Cortisol** confirma a posição do cateter.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Para caracterizar nódulo adrenal < 4 cm indeterminado, o exame de imagem considerado mais apropriado é:",
+   "enunciado": "Nódulo adrenal de 2,5 cm visto em TC só com contraste, 65 UH. Primeiro passo do protocolo adrenal para poupar dose:",
    "opcoes": [
-    "TC adrenal dedicada (sem contraste e washout)",
-    "Ultrassom",
-    "PET-FDG em todos",
-    "Cintilografia com MIBG"
+    "Fase sem contraste e reler na hora",
+    "Três fases já de início em todos",
+    "PET-CT",
+    "Biópsia",
+    "RM com gadolínio e difusão"
    ],
    "correta": 0,
-   "explicacao": "A TC adrenal dedicada é o exame mais apropriado para nódulos < 4 cm que precisam de caracterização (Glazer et al., 2021).",
+   "explicacao": "Se der **≤ 10 UH**, **acabou**: adenoma. Só se passar disso dá-se contraste com **washout** de 15 min. Fase **virtual** sem contraste da dupla energia pode ajudar.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Em que faixa de atenuação sem contraste a RM com desvio químico é mais útil para caracterizar adenomas pobres em lipídeos?",
+   "enunciado": "Nódulo adrenal de 45 UH sem contraste. O residente pede RM com desvio químico. Por que rende pouco?",
    "opcoes": [
-    "Entre 10 e cerca de 30 UH",
-    "Abaixo de -10 UH",
-    "Acima de 50 UH",
-    "Em qualquer cisto"
+    "Quase não há lipídeo",
+    "Há ferro demais",
+    "É cisto",
+    "É gordura pura",
+    "O nódulo se move"
    ],
    "correta": 0,
-   "explicacao": "Acima de ~30 UH a sensibilidade do desvio químico diminui.",
+   "explicacao": "A RM ajuda entre **10 e 30 UH**. Acima disso, o adenoma tem pouco **lipídeo** e não cai: usar **washout**. Acima de 43 UH sem contraste, pensar mais em **maligno**.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Tumor de colisão adrenal é:",
+   "enunciado": "Adenoma de 2 cm conhecido há 5 anos. Agora, em câncer de pulmão, surge nele um nódulo de 1 cm com 38 UH. Pensar em:",
    "opcoes": [
-    "Duas neoplasias distintas na mesma glândula",
-    "Hemorragia dentro de um adenoma",
-    "Metástase para os dois lados",
-    "Adenoma com mielolipoma por definição"
+    "Metástase dentro do adenoma",
+    "Adenoma normal",
+    "Mielolipoma recente",
+    "Cisto dentro do adenoma",
+    "Hiperplasia"
    ],
    "correta": 0,
-   "explicacao": "Por exemplo, adenoma e metástase justapostos, com áreas de comportamento diferente na imagem.",
+   "explicacao": "**Tumor de colisão**: duas lesões na mesma glândula. O corte de **≤ 10 UH** vale só se **homogêneo**. Biópsia dirigida à parte **nova**.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Antes da cirurgia de feocromocitoma, o preparo inclui:",
+   "enunciado": "Feocromocitoma em preparo cirúrgico. O colega inicia propranolol antes de tudo. Por que é perigoso?",
    "opcoes": [
-    "Bloqueio alfa-adrenérgico",
-    "Bloqueio beta isolado",
-    "Reposição de cortisol",
-    "Embolização"
+    "Alfa livre causa crise",
+    "Causa hipoglicemia",
+    "Baixa o cálcio",
+    "Atrasa o contraste",
+    "Aumenta o tumor"
    ],
    "correta": 0,
-   "explicacao": "O bloqueio alfa pré-operatório reduz a morbidade cirúrgica.",
+   "explicacao": "Primeiro **bloqueio alfa** (7 a 14 dias), sal e volume; **beta** só **depois**, se há taquicardia. Beta sozinho deixa a **vasoconstrição** sem oposição.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Qual das condições abaixo NÃO costuma causar lesões adrenais bilaterais?",
+   "enunciado": "Adrenais aumentadas dos dois lados em cinco doentes. Qual causa é a menos provável?",
    "opcoes": [
-    "Adenoma de Conn típico (nódulo único pequeno)",
-    "Metástases",
-    "Hiperplasia por excesso de ACTH",
-    "Feocromocitomas hereditários (MEN2, VHL)"
+    "Aldosteronoma típico",
+    "Metástases de pulmão",
+    "Histoplasmose",
+    "Hemorragia por heparina",
+    "Feocromocitoma em MEN2"
    ],
    "correta": 0,
-   "explicacao": "O aldosteronoma clássico é um nódulo único pequeno; bilateralidade sugere metástases, linfoma, hiperplasia, hemorragia, granulomatosas ou feocromocitomas hereditários.",
+   "explicacao": "O **aldosteronoma** é nódulo **único**, em geral **< 2 cm**. **Bilateral**: metástase, **linfoma**, infecção, hemorragia, hiperplasia e feocromocitoma **hereditário**.",
    "ref": "Complementar — Adrenais"
   },
   {
-   "enunciado": "Lesão aparentemente adrenal à esquerda que, nas reformatações e na fase contrastada, corresponde a varizes esplênicas tortuosas. Esse cenário é chamado de:",
+   "enunciado": "Massa \"adrenal\" esquerda de 3 cm em cirrótico. Na portal, ela realça como a veia esplênica. O cuidado é:",
    "opcoes": [
-    "Pseudotumor adrenal",
-    "Tumor de colisão",
-    "Mielolipoma extra-adrenal",
-    "Adrenal ectópica"
+    "Não puncionar",
+    "Biópsia já",
+    "Dar dexametasona",
+    "Repetir em 1 ano",
+    "Pedir MIBG"
    ],
    "correta": 0,
-   "explicacao": "Varizes, divertículo gástrico, lobulação esplênica, polo renal e vasos podem simular massa adrenal; reformatações multiplanares esclarecem.",
+   "explicacao": "São **varizes** ou shunt. Outros **pseudotumores**: **divertículo gástrico**, lóbulo do baço, polo do rim, cauda do pâncreas. Reformatar e usar a fase **portal**.",
    "ref": "Complementar — Adrenais"
   }
  ],
