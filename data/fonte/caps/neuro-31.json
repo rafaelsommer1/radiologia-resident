@@ -7,15 +7,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "RM T2 de crianças mostra hipersinal simétrico da substância branca com estrias radiais hipointensas (pele de tigre). Diagnóstico mais provável:",
+   "enunciado": "Observe as estrias na substância branca. O que elas representam no tecido, e que outra doença mostra o mesmo desenho?",
    "opcoes": [
-    "Leucodistrofia metacromática",
-    "Adrenoleucodistrofia ligada ao X",
-    "Esclerose múltipla",
-    "Encefalite viral"
+    "Mielina poupada; Krabbe",
+    "Sangue; siderose",
+    "Cálcio; Fahr",
+    "Ferro; PKAN",
+    "Gliose; esclerose múltipla"
    ],
    "correta": 0,
-   "explicacao": "Padrão tigroide.",
+   "explicacao": "O padrão **tigroide** é mielina **perivascular** poupada. **Metacromática**, **Pelizaeus-Merzbacher** e **Krabbe**. As **fibras em U** são poupadas no início. Na metacromática, a **vesícula** pode ser alterada.",
    "ref": "Osborn — Doenças metabólicas hereditárias",
    "img": {
     "src": "img/neuro_ldm_tigroide.jpg",
@@ -26,15 +27,16 @@
    }
   },
   {
-   "enunciado": "FLAIR com hipersinal simétrico da substância branca e espectroscopia com colina e lactato altos e NAA baixo, em criança com regressão motora. Enzima deficiente na hipótese principal:",
+   "enunciado": "Observe o FLAIR e a espectroscopia. A arilsulfatase A veio baixa em irmão sem sintomas. O que confirma a doença e não pseudodeficiência?",
    "opcoes": [
-    "Arilsulfatase A",
-    "Hexosaminidase A",
-    "Galactocerebrosidase",
-    "Aspartoacilase"
+    "Sulfatídeos na urina",
+    "NAA normal na espectroscopia",
+    "TC normal",
+    "Cobre baixo",
+    "Amônia alta"
    ],
    "correta": 0,
-   "explicacao": "Leucodistrofia metacromática.",
+   "explicacao": "A **metacromática** é falta de **arilsulfatase A** com **sulfatídeos** acumulados. A **pseudodeficiência** é comum e benigna. **Terapia gênica** funciona **antes** dos sintomas: triar **irmãos**.",
    "ref": "Osborn — Doenças metabólicas hereditárias",
    "img": {
     "src": "img/neuro_ldm_flair.jpg",
@@ -45,39 +47,42 @@
    }
   },
   {
-   "enunciado": "Leucodistrofia com predomínio parieto-occipital e borda de realce na frente de desmielinização:",
+   "enunciado": "Menino de 8 anos com piora na escola: lesão parieto-occipital que cruza o esplênio, com borda que realça. Que outro órgão avaliar e por quê?",
    "opcoes": [
-    "Adrenoleucodistrofia ligada ao X",
-    "Doença de Alexander",
-    "Canavan",
-    "Leucodistrofia metacromática"
+    "Adrenal; pode haver insuficiência",
+    "Rim; pode haver cistos",
+    "Baço; pode haver infarto",
+    "Olho; pode haver tumor",
+    "Tireoide; pode haver nódulo"
    ],
    "correta": 0,
-   "explicacao": "Esplênio primeiro.",
+   "explicacao": "**Adrenoleucodistrofia** (**ABCD1**): **ácidos graxos** de cadeia muito longa. **Loes** mede a extensão; **realce** indica progressão e orienta o **transplante** precoce.",
    "ref": "Osborn — Doenças metabólicas hereditárias"
   },
   {
-   "enunciado": "Leucodistrofia com macrocefalia e pico de NAA muito alto:",
+   "enunciado": "Lactente com cabeça grande, hipotonia e lesão difusa que pega as fibras em U e os globos pálidos. A espectroscopia tem pico muito alto em 2,0 ppm. O que é?",
    "opcoes": [
     "Canavan",
+    "Alexander",
     "Krabbe",
-    "Alexander",
-    "Metacromática"
+    "Metacromática",
+    "Zellweger"
    ],
    "correta": 0,
-   "explicacao": "Deficiência de aspartoacilase.",
+   "explicacao": "O pico é **NAA**: falta **aspartoacilase**. **Alexander**: também macrocefalia, mas predomínio **frontal** e realce. **Krabbe**: tálamos **densos** na TC e cabeça **pequena** ou normal.",
    "ref": "Osborn — Doenças metabólicas hereditárias"
   },
   {
-   "enunciado": "Leucodistrofia com predomínio frontal, macrocefalia e realce periventricular:",
+   "enunciado": "Lactente com cabeça grande: branca frontal alterada, borda periventricular clara em T1 e realce nos núcleos. Que gene pedir?",
    "opcoes": [
-    "Alexander",
-    "Canavan",
-    "Adrenoleucodistrofia",
-    "Krabbe"
+    "GFAP",
+    "ABCD1",
+    "ASPA",
+    "ARSA",
+    "PLP1"
    ],
    "correta": 0,
-   "explicacao": "GFAP.",
+   "explicacao": "**Alexander**: gene da proteína **ácida fibrilar glial**, com **fibras de Rosenthal**. Forma do **adulto**: bulbo e medula **atrofiados** (girino). **ASPA**: Canavan. **ARSA**: metacromática.",
    "ref": "Osborn — Doenças metabólicas hereditárias"
   }
  ],

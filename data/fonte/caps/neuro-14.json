@@ -7,15 +7,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Paciente imunodeficiente com crise convulsiva. RM: lesão assimétrica da substância branca subcortical com hipersinal em T2 e borda com sinal alto na difusão, sem efeito de massa. Diagnóstico mais provável:",
+   "enunciado": "Observe a lesão subcortical com borda clara na difusão. Que dado do tratamento atual do paciente seria mais útil saber?",
    "opcoes": [
-    "Leucoencefalopatia multifocal progressiva",
-    "Encefalite pelo HIV",
-    "Linfoma primário do SNC",
-    "Toxoplasmose"
+    "Uso de natalizumabe",
+    "Uso de estatina",
+    "Uso de insulina",
+    "Uso de ferro",
+    "Uso de vitamina D oral"
    ],
    "correta": 0,
-   "explicacao": "Vírus JC; fibras em U acometidas.",
+   "explicacao": "A **LEMP** vem do vírus **JC** em **imunossuprimidos**: HIV, **natalizumabe**, rituximabe, linfoma. **Fibras em U**, sem massa. A **borda** ativa restringe. Confirmar com **PCR** no líquor.",
    "ref": "Osborn — HIV/aids",
    "img": {
     "src": "img/neuro_lemp.jpg",
@@ -26,27 +27,29 @@
    }
   },
   {
-   "enunciado": "Diferença entre LEMP e encefalite pelo HIV:",
+   "enunciado": "Dois pacientes com HIV: A tem lesão frontal esquerda que chega ao córtex, escura em T1; B tem brilho periventricular simétrico, quase normal em T1, com atrofia. Qual é qual?",
    "opcoes": [
-    "LEMP é assimétrica e acomete fibras em U; HIV é simétrica e periventricular",
-    "LEMP sempre realça",
-    "HIV causa massa com realce em anel",
-    "Não há diferença"
+    "A é LEMP; B é encefalite pelo HIV",
+    "A é encefalite pelo HIV; B é LEMP",
+    "Os dois são LEMP",
+    "Os dois são toxoplasmose",
+    "A é linfoma; B é normal"
    ],
    "correta": 0,
-   "explicacao": "Distribuição.",
+   "explicacao": "**LEMP**: assimétrica, **fibras em U**, **T1 escuro**, déficit focal. **HIV**: simétrica, poupa fibras em U, **T1** quase normal, **demência**. Toxoplasmose: anéis e núcleos da base.",
    "ref": "Osborn — HIV/aids"
   },
   {
-   "enunciado": "Realce periférico numa lesão de LEMP após início de antirretroviral sugere:",
+   "enunciado": "LEMP em tratamento do HIV: 5 semanas depois, CD4 sobe, e a lesão passa a realçar e inchar, com piora. O que é, e o que não fazer sem discutir?",
    "opcoes": [
-    "Síndrome inflamatória de reconstituição imune",
-    "Linfoma",
-    "Abscesso piogênico",
-    "Infarto"
+    "IRIS; parar o antirretroviral",
+    "Linfoma; dar corticoide",
+    "Falha do antirretroviral; manter",
+    "Abscesso; drenar",
+    "Infarto; anticoagular"
    ],
    "correta": 0,
-   "explicacao": "IRIS.",
+   "explicacao": "**IRIS**: a defesa recuperada **inflama** a lesão. Vírus em queda e CD4 em alta. **Corticoide** nos casos graves. LEMP clássica **não** realça ou realça pouco.",
    "ref": "Osborn — HIV/aids"
   }
  ],

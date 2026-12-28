@@ -23,15 +23,16 @@
    }
   },
   {
-   "enunciado": "Jovem com cefaleia e rebaixamento. TC sem contraste mostra hiperdensidade no seio sagital superior, no seio reto e nas veias profundas. Diagnóstico e complicação a procurar:",
+   "enunciado": "Observe a hiperdensidade dos seios e das veias profundas. Que alteração do parênquima esperar, e com que outro quadro bilateral confundir?",
    "opcoes": [
-    "Trombose venosa; infarto/edema talâmico bilateral",
-    "Hemorragia subaracnóidea; vasoespasmo",
-    "Policitemia sem trombose; nenhuma",
-    "Meningite; abscesso"
+    "Edema nos tálamos; Percheron",
+    "Edema occipital; PRES",
+    "Infarto do cerebelo inferior; PICA",
+    "Atrofia frontal; demência",
+    "Lesão do hipocampo; herpes"
    ],
    "correta": 0,
-   "explicacao": "Sistema venoso profundo → tálamos.",
+   "explicacao": "A **drenagem profunda** (interna, Galeno, **reto**) serve **tálamos** e núcleos. **Percheron**: tálamos **paramedianos** e mesencéfalo, veias normais. Tratar com **anticoagulante**, mesmo com sangue.",
    "ref": "Osborn — Anatomia e oclusões venosas",
    "img": {
     "src": "img/neuro_trombose_seios_tc_densa.jpg",
@@ -42,15 +43,16 @@
    }
   },
   {
-   "enunciado": "Falha de enchimento arredondada no seio, com sinal semelhante ao liquor em todas as sequências. Interpretação mais provável:",
+   "enunciado": "Observe a falha redonda no seio. Que dado levaria a suspeitar de trombo em vez dela?",
    "opcoes": [
-    "Granulação aracnoide ou cisto venoso dural, não trombo",
-    "Trombose aguda",
-    "Meningioma",
-    "Metástase dural"
+    "Forma alongada e SWI escura",
+    "Sinal de líquor",
+    "Forma redonda",
+    "Local na parte lateral do transverso",
+    "Tamanho estável"
    ],
    "correta": 0,
-   "explicacao": "Sinal de liquor.",
+   "explicacao": "A **granulação** segue o **líquor** e é arredondada. O **trombo** é **alongado**, enche e **alarga** o seio, com T1 claro ou **SWI** escura. **Hipoplasia** do transverso é outra causa de erro.",
    "ref": "Osborn — Anatomia e oclusões venosas",
    "img": {
     "src": "img/neuro_cistos_seio_dural.jpg",
@@ -61,27 +63,29 @@
    }
   },
   {
-   "enunciado": "Sinal do delta vazio na TC com contraste indica:",
+   "enunciado": "TC com contraste: triângulo escuro com borda clara atrás. Na TC sem contraste do mesmo local, o que se esperaria na fase aguda?",
    "opcoes": [
-    "Trombose do seio sagital superior",
-    "Aneurisma",
-    "Hidrocefalia",
-    "Abscesso"
+    "Triângulo denso",
+    "Triângulo escuro",
+    "Cálcio",
+    "Ar",
+    "Gordura"
    ],
    "correta": 0,
-   "explicacao": "Trombo cercado por parede realçada.",
+   "explicacao": "Agudo sem contraste: seio **denso** (triângulo cheio). Com contraste: **delta vazio**, trombo cercado por **dura** e colaterais. **Falso delta**: divisão alta do seio ou **subdural** ao lado.",
    "ref": "Osborn — Anatomia e oclusões venosas"
   },
   {
-   "enunciado": "Hemorragia ou edema que não respeitam território arterial, parassagitais bilaterais, sugerem:",
+   "enunciado": "Puérpera com crise: hemorragias nos dois lobos parietais altos, com edema que não segue artéria. Que exame confirma e que tratamento começa?",
    "opcoes": [
-    "Trombose venosa",
-    "Infarto da ACM",
-    "Lesão axonal difusa",
-    "Esclerose múltipla"
+    "Venografia; heparina",
+    "Angiografia; clipe",
+    "Punção; antiviral",
+    "Ultrassom; aspirina",
+    "Eletroencefalograma; corticoide"
    ],
    "correta": 0,
-   "explicacao": "Venografia.",
+   "explicacao": "O padrão **parassagital** bilateral sugere trombose do seio **sagital superior**. A **hemorragia** não impede a **anticoagulação**. Fatores: **puerpério**, anticoncepcional, trombofilia. Diferencial: **PRES** e vasoconstrição.",
    "ref": "Osborn — Anatomia e oclusões venosas"
   }
  ],

@@ -9,15 +9,16 @@
  "referencias": "- Wen PY, van den Bent M, Youssef G, et al. RANO 2.0: Update to the Response Assessment in Neuro-Oncology Criteria for High- and Low-Grade Gliomas in Adults. J Clin Oncol. 2023;41(33):5187-5199. doi:10.1200/JCO.23.01059\n",
  "questoes": [
   {
-   "enunciado": "RM (imagem): lesão tentorial com realce homogêneo e espessamento dural adjacente. Diagnóstico mais provável:",
+   "enunciado": "Observe a lesão do tentório. Homem com câncer de próstata tem imagem igual na convexidade. Que dado favorece metástase dural?",
    "opcoes": [
-    "Meningioma",
-    "Glioblastoma",
-    "Schwannoma vestibular",
-    "Abscesso"
+    "Osso destruído",
+    "Realce homogêneo",
+    "Cauda dural",
+    "Base larga",
+    "Isossinal em T2"
    ],
    "correta": 0,
-   "explicacao": "Base dural com cauda.",
+   "explicacao": "Realce, **base** e **cauda** ocorrem nos dois. **Osso** corroído, crescimento **rápido** e outras lesões: metástase. **Perfusão** alta no meningioma; **DOTATATE** capta. **Hiperostose** favorece meningioma.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
    "img": {
     "src": "img/rm_meningioma_tentorio_cauda_dural.jpg",
@@ -28,15 +29,16 @@
    }
   },
   {
-   "enunciado": "O espessamento dural que se afila a partir da lesão (cauda dural):",
+   "enunciado": "Observe a cauda da dura. O que o cirurgião deve saber sobre ela?",
    "opcoes": [
-    "É típico, mas não exclusivo, do meningioma",
-    "Só ocorre no meningioma",
-    "Exclui metástase",
-    "Indica malignidade"
+    "Pode ter ou não tumor",
+    "É sempre tumor",
+    "É sempre edema",
+    "É osso",
+    "É veia"
    ],
    "correta": 0,
-   "explicacao": "Também em metástase, linfoma, granulomatoses.",
+   "explicacao": "A **cauda** é reação ou infiltração. **Não** é exclusiva: metástase, **linfoma**, sarcoidose, **IgG4**, tumor fibroso solitário. Descrever extensão e **seio** venoso.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
    "img": {
     "src": "img/rm_meningioma_tentorio_cauda_dural.jpg",
@@ -47,15 +49,16 @@
    }
   },
   {
-   "enunciado": "Sinal que indica lesão extra-axial:",
+   "enunciado": "Observe a posição da massa. Entre os achados abaixo, qual aponta que ela está fora do encéfalo?",
    "opcoes": [
-    "Fenda liquórica entre a lesão e o córtex",
-    "Expansão do giro",
-    "Edema limitado à substância branca sem deslocamento",
-    "Infiltração do corpo caloso"
+    "Líquor entre a massa e o córtex",
+    "Edema da substância branca",
+    "Realce intenso",
+    "Tamanho de 3 cm",
+    "Restrição leve"
    ],
    "correta": 0,
-   "explicacao": "Extra-axial.",
+   "explicacao": "Sinais: **fenda** de líquor, **vasos** da pia entre os dois, córtex **empurrado** para dentro, base na **dura**. Tumor do córtex pode tocar a dura e enganar. A fenda **some** se houver invasão.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
    "img": {
     "src": "img/rm_meningioma_tentorio_cauda_dural.jpg",
@@ -66,15 +69,16 @@
    }
   },
   {
-   "enunciado": "Alteração óssea associada ao meningioma:",
+   "enunciado": "Observe o meningioma. Outro, na asa do esfenoide, é fino como tapete, com osso muito grosso e olho saltado. Como se chama, e o que simula?",
    "opcoes": [
-    "Hiperostose",
-    "Lise em saca-bocado",
-    "Esclerose em marfim isolada",
-    "Periostite"
+    "Em placa; displasia fibrosa",
+    "Intraósseo; mieloma",
+    "Cístico; abscesso",
+    "Do ângulo; schwannoma",
+    "Atípico; glioma"
    ],
    "correta": 0,
-   "explicacao": "Reação óssea.",
+   "explicacao": "O meningioma **em placa** dá mais **hiperostose** que massa. **Displasia fibrosa**: osso em **vidro fosco**, sem realce da **dura**. Pode comprimir o nervo **óptico**.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
    "img": {
     "src": "img/rm_meningioma_tentorio_cauda_dural.jpg",
@@ -85,15 +89,16 @@
    }
   },
   {
-   "enunciado": "TC e RM (imagem): pequena lesão hiperdensa no forame de Monro, incidental. Diagnóstico:",
+   "enunciado": "Observe o achado casual. Qual tamanho costuma levar à cirurgia mesmo sem sintomas?",
    "opcoes": [
-    "Cisto coloide",
-    "Meningioma intraventricular",
-    "Neurocitoma central",
-    "Subependimoma"
+    "10 mm",
+    "2 mm",
+    "4 mm",
+    "30 mm",
+    "50 mm"
    ],
    "correta": 0,
-   "explicacao": "Localização típica.",
+   "explicacao": "O **cisto coloide** com **10 mm** ou mais, ventrículos grandes, jovem ou posição de risco: **retirar**. Menor: seguir com RM. **Aneurisma** da basilar e sangue simulam na TC.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
    "img": {
     "src": "img/tc_rm_cisto_coloide.jpg",
@@ -104,15 +109,16 @@
    }
   },
   {
-   "enunciado": "Complicação temida do cisto coloide:",
+   "enunciado": "Observe a lesão no forame. A pessoa tem dor de cabeça que melhora ao deitar de lado e desmaios. O que explica?",
    "opcoes": [
-    "Hidrocefalia aguda obstrutiva e morte súbita",
-    "Hemorragia subaracnóidea",
-    "Infarto talâmico",
-    "Transformação maligna"
+    "Bloqueio que abre e fecha",
+    "Crise epiléptica",
+    "Queda da pressão",
+    "Sangramento",
+    "Compressão da hipófise"
    ],
    "correta": 0,
-   "explicacao": "Obstrução dos forames.",
+   "explicacao": "O cisto pode **fechar** os forames de **Monro** de modo intermitente: **hidrocefalia** dos ventrículos **laterais**, com terceiro normal. Risco de **morte súbita**. Não fazer **punção**.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
    "img": {
     "src": "img/tc_rm_cisto_coloide.jpg",
@@ -123,15 +129,16 @@
    }
   },
   {
-   "enunciado": "Por que o cisto coloide costuma ser hiperdenso na TC?",
+   "enunciado": "Observe a TC e a RM. O cisto é claro na TC e escuro em T2. O que o conteúdo diz ao neurocirurgião?",
    "opcoes": [
-    "Conteúdo proteináceo/mucinoso",
-    "Calcificação difusa",
-    "Sangue",
-    "Gordura"
+    "É espesso",
+    "É líquor puro",
+    "É sangue novo",
+    "É gordura",
+    "É pus"
    ],
    "correta": 0,
-   "explicacao": "Conteúdo.",
+   "explicacao": "**Denso** na TC: **colesterol** e proteína, com pouca água: **T2 escuro**. Aspirar por agulha falha. **T1** varia. Não confundir com **hemorragia** no forame.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
    "img": {
     "src": "img/tc_rm_cisto_coloide.jpg",
@@ -142,15 +149,16 @@
    }
   },
   {
-   "enunciado": "RM T2 (imagem): coleção cística na fossa posterior com sinal de líquor. Diagnóstico:",
+   "enunciado": "Observe a coleção na fossa posterior. Que sequência confirma que segue o líquor em tudo?",
    "opcoes": [
-    "Cisto aracnoide",
-    "Epidermoide",
-    "Hemangioblastoma",
-    "Astrocitoma pilocítico"
+    "FLAIR e difusão",
+    "Só T2",
+    "SWI",
+    "Espectroscopia",
+    "Perfusão"
    ],
    "correta": 0,
-   "explicacao": "Segue o líquor.",
+   "explicacao": "O **cisto aracnoide** **apaga** no FLAIR e **não** restringe. **Epidermoide**: FLAIR sujo e **restrição**. **Cisterna magna** grande: sem efeito de massa. **Mielografia** ou fase mostram a comunicação.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
    "img": {
     "src": "img/rm_cisto_aracnoide_infratentorial.jpg",
@@ -161,15 +169,16 @@
    }
   },
   {
-   "enunciado": "Diferença entre cisto aracnoide e epidermoide:",
+   "enunciado": "Observe o cisto. Uma lesão igual em T1 e T2, no ângulo pontocerebelar, brilha na difusão. O que o cirurgião encontrará?",
    "opcoes": [
-    "Epidermoide restringe à difusão",
-    "Aracnoide restringe à difusão",
-    "Ambos suprimem igual no FLAIR",
-    "Epidermoide é hiperdenso na TC"
+    "Queratina em pérola",
+    "Líquor claro",
+    "Gordura e pelos",
+    "Sangue antigo",
+    "Muco"
    ],
    "correta": 0,
-   "explicacao": "Difusão decide.",
+   "explicacao": "O **epidermoide** tem **queratina** e **colesterol**: **difusão** clara. **Dermoide**: **gordura** (T1 claro), linha média, pode **romper**. **Aracnoide**: líquor.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
    "img": {
     "src": "img/rm_cisto_aracnoide_infratentorial.jpg",
@@ -180,15 +189,16 @@
    }
   },
   {
-   "enunciado": "Epidermoide do ângulo pontocerebelar, ao contrário do cisto aracnoide:",
+   "enunciado": "Observe o cisto que empurra. No epidermoide, onde estarão a artéria basilar e os nervos?",
    "opcoes": [
-    "Insinua-se entre vasos e nervos",
-    "Desloca sem englobar",
-    "Suprime totalmente no FLAIR",
-    "Não restringe"
+    "Dentro, envolvidos",
+    "Empurrados para longe",
+    "Ausentes",
+    "Destruídos",
+    "Calcificados"
    ],
    "correta": 0,
-   "explicacao": "Comportamento insinuante.",
+   "explicacao": "O **epidermoide** cresce **entre** as estruturas e as **envolve**, com bordas **irregulares**. O **aracnoide** **desloca**, com borda lisa. Isso explica restos após a **cirurgia** e recidiva lenta.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
    "img": {
     "src": "img/rm_cisto_aracnoide_infratentorial.jpg",
@@ -199,15 +209,16 @@
    }
   },
   {
-   "enunciado": "Achado que fala contra malformação de Dandy-Walker diante de cisto de fossa posterior:",
+   "enunciado": "Observe a fossa posterior. Quais três achados fariam pensar em Dandy-Walker?",
    "opcoes": [
-    "Vermis e IV ventrículo normais",
-    "Torcular elevada",
-    "Hipoplasia vermiana",
-    "IV ventrículo comunicando com o cisto"
+    "Vermis pequeno, cisto do quarto, fossa grande",
+    "Vermis normal, tentório normal, ponte normal",
+    "Cerebelo pequeno, ponte fina, medula fina",
+    "Tonsilas baixas, siringe, clivo curto",
+    "Dente molar, vermis fendido, rim cístico"
    ],
    "correta": 0,
-   "explicacao": "Diferencial.",
+   "explicacao": "Com **vermis e quarto ventrículo** normais: cisto **aracnoide** ou cisterna magna grande. **Bolsa de Blake**: vermis girado, mas de tamanho **normal**. **Dente molar**: Joubert.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
    "img": {
     "src": "img/rm_cisto_aracnoide_infratentorial.jpg",
@@ -218,91 +229,56 @@
    }
   },
   {
-   "enunciado": "RM T2 sagital (imagem): lesão cística na região pineal, incidental. Diagnóstico:",
+   "enunciado": "Observe a lesão da pineal. Mulher jovem, 11 mm, sem sintomas. O que recomendar?",
    "opcoes": [
-    "Cisto pineal",
-    "Pineoblastoma",
-    "Germinoma",
-    "Teratoma"
-   ],
-   "correta": 0,
-   "explicacao": "Comum e benigno.",
-   "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
-   "img": {
-    "src": "img/rm_cisto_pineal.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Pinealiszyste_32jw_-_MRT_T2_sag_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 3.0",
-    "alt": "Achado incidental de cisto pineal relativamente grande em mulher jovem: RM T2 sagital (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Achado que sugere tumor e não cisto pineal simples:",
-   "opcoes": [
-    "Realce nodular ou parede espessa",
-    "Realce fino periférico",
-    "Pequena calcificação parietal",
-    "Conteúdo com sinal de líquor"
-   ],
-   "correta": 0,
-   "explicacao": "Sinais de alerta.",
-   "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
-   "img": {
-    "src": "img/rm_cisto_pineal.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Pinealiszyste_32jw_-_MRT_T2_sag_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 3.0",
-    "alt": "Achado incidental de cisto pineal relativamente grande em mulher jovem: RM T2 sagital (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "RM (imagem): realce tênue em pincelada no centro da ponte, sem efeito de massa e sem edema. Diagnóstico:",
-   "opcoes": [
-    "Telangiectasia capilar",
-    "Glioma difuso de linha média",
-    "Metástase",
-    "Desmielinização ativa"
-   ],
-   "correta": 0,
-   "explicacao": "Lesão 'não toque'.",
-   "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
-   "img": {
-    "src": "img/rm_telangiectasia_capilar_ponte.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Pontine_kapillaere_Teleangiektasie_76jw_-_MRT_T2_und_T1KM_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 3.0",
-    "alt": "Telangiectasia capilar pontina em paciente de 76 anos: realce tênue e mal delimitado no centro da ponte, com discreto hipersinal T2, queda de sinal em T2* e sem correspondência na difusão; T2 à esquerda e T1 com contraste à direita (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Sequência que reforça telangiectasia capilar:",
-   "opcoes": [
-    "T2*/SWI com queda de sinal",
-    "DWI com restrição",
-    "FLAIR muito hiperintenso",
-    "Perfusão aumentada"
-   ],
-   "correta": 0,
-   "explicacao": "Desoxi-hemoglobina.",
-   "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
-   "img": {
-    "src": "img/rm_telangiectasia_capilar_ponte.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Pontine_kapillaere_Teleangiektasie_76jw_-_MRT_T2_und_T1KM_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 3.0",
-    "alt": "Telangiectasia capilar pontina em paciente de 76 anos: realce tênue e mal delimitado no centro da ponte, com discreto hipersinal T2, queda de sinal em T2* e sem correspondência na difusão; T2 à esquerda e T1 com contraste à direita (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Conduta na telangiectasia capilar típica:",
-   "opcoes": [
-    "Nenhuma: não biopsiar",
-    "Biópsia estereotáxica",
+    "Nada, se típico",
+    "Cirurgia",
+    "Biópsia",
     "Radioterapia",
-    "Ressecção"
+    "RM mensal"
    ],
    "correta": 0,
-   "explicacao": "Leave me alone.",
+   "explicacao": "O **cisto pineal** é achado em muitos (até **20%** ou mais na RM). Parede **fina** (até **2 mm**), realce em **anel** fino. FLAIR **não** apaga todo. **Parinaud** ou hidrocefalia: tratar.",
+   "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
+   "img": {
+    "src": "img/rm_cisto_pineal.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pinealiszyste_32jw_-_MRT_T2_sag_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "Achado incidental de cisto pineal relativamente grande em mulher jovem: RM T2 sagital (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe o cisto. Em outro paciente, de 14 anos, a lesão é sólida em parte, com 22 mm e cálcio envolvido. Que exame de sangue pedir?",
+   "opcoes": [
+    "AFP e beta-hCG",
+    "TSH e T4",
+    "CEA e CA 19-9 séricos",
+    "PSA",
+    "ACTH"
+   ],
+   "correta": 0,
+   "explicacao": "**Nódulo**, parede grossa ou crescimento: **tumor**. No menino, **germinoma**: **envolve** o cálcio; pineoblastoma o **espalha**. Marcadores podem dispensar **biópsia**.",
+   "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
+   "img": {
+    "src": "img/rm_cisto_pineal.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pinealiszyste_32jw_-_MRT_T2_sag_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "Achado incidental de cisto pineal relativamente grande em mulher jovem: RM T2 sagital (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe a ponte. O colega sugere glioma e biópsia. Que três dados afastam?",
+   "opcoes": [
+    "Sem massa, sem edema, SWI escura",
+    "Realce, T2 claro, idade",
+    "Restrição, edema, cálcio",
+    "Sangue, dor, febre",
+    "Crescimento, T1 escuro, cisto"
+   ],
+   "correta": 0,
+   "explicacao": "A **telangiectasia** realça em **pincel** e fica **escura** na SWI. **Glioma** difuso: aumenta a ponte. **Desmielinização osmótica**: T2 forte e restrição. **Não** biopsiar.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
    "img": {
     "src": "img/rm_telangiectasia_capilar_ponte.jpg",
@@ -313,87 +289,134 @@
    }
   },
   {
-   "enunciado": "Exemplo de lesão 'não toque' que simula tumor:",
+   "enunciado": "Observe a lesão. Por que ela escurece no T2* se não sangrou?",
+   "opcoes": [
+    "Sangue venoso lento",
+    "Hemossiderina antiga",
+    "Cálcio",
+    "Ferro do tecido",
+    "Melanina"
+   ],
+   "correta": 0,
+   "explicacao": "Os **capilares** largos têm fluxo **lento**: mais **desoxi-hemoglobina**. Na **TC**, em geral nada. Com **oxigênio** alto, o sinal muda. Cavernoma tem **anel** e pipoca.",
+   "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
+   "img": {
+    "src": "img/rm_telangiectasia_capilar_ponte.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pontine_kapillaere_Teleangiektasie_76jw_-_MRT_T2_und_T1KM_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "Telangiectasia capilar pontina em paciente de 76 anos: realce tênue e mal delimitado no centro da ponte, com discreto hipersinal T2, queda de sinal em T2* e sem correspondência na difusão; T2 à esquerda e T1 com contraste à direita (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe o realce. O laudo deve sugerir algum seguimento?",
+   "opcoes": [
+    "Não, se típica",
+    "Sim; a cada mês",
+    "Sim; angiografia",
+    "Sim; biópsia",
+    "Sim; radiocirurgia"
+   ],
+   "correta": 0,
+   "explicacao": "É **benigna** e casual. Explicar em **uma** frase evita exames. Se houver **efeito de massa**, T2 forte ou crescimento: rever. Pode surgir após **radiação**.",
+   "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais",
+   "img": {
+    "src": "img/rm_telangiectasia_capilar_ponte.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pontine_kapillaere_Teleangiektasie_76jw_-_MRT_T2_und_T1KM_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "Telangiectasia capilar pontina em paciente de 76 anos: realce tênue e mal delimitado no centro da ponte, com discreto hipersinal T2, queda de sinal em T2* e sem correspondência na difusão; T2 à esquerda e T1 com contraste à direita (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Lista de lesões que parecem tumor. Em qual o realce em raios que se juntam em veia grossa encerra a investigação?",
    "opcoes": [
     "Anomalia venosa do desenvolvimento",
-    "Glioblastoma",
-    "Meningioma atípico",
+    "Glioma de alto grau multifocal",
+    "Metástase hemorrágica única",
+    "Abscesso",
     "Linfoma"
    ],
    "correta": 0,
-   "explicacao": "Lista de pseudotumores.",
+   "explicacao": "A **cabeça de medusa** com veia **coletora** é típica. Outras lesões de **não tocar**: **espaço perivascular** tumefativo, telangiectasia, **displasia cortical**, desmielinização tumefativa.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais"
   },
   {
-   "enunciado": "RANO 2.0: linha de base em glioma recém-diagnosticado:",
+   "enunciado": "Glioma operado: há RM de 24 h após a cirurgia e RM de 4 semanas após a radioterapia. Pelo RANO 2.0, qual é a base?",
    "opcoes": [
-    "RM pós-radioterapia",
-    "RM pós-operatória imediata",
-    "TC pré-operatória",
-    "RM ao diagnóstico"
+    "A de depois da radioterapia",
+    "A de 24 h",
+    "A de antes da cirurgia",
+    "A melhor das duas",
+    "Nenhuma"
    ],
    "correta": 0,
-   "explicacao": "Wen 2023.",
+   "explicacao": "No recém-diagnosticado, a base passou à **pós-radioterapia** (Wen, 2023): evita chamar **pseudoprogressão** de progressão. A de **24 a 48 h** segue útil para medir **resíduo**.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais"
   },
   {
-   "enunciado": "RANO 2.0: progressão nas 12 semanas após a radioterapia exige:",
+   "enunciado": "Oito semanas após radioterapia, o realce cresceu 35%. Paciente estável. Pelo RANO 2.0, é progressão?",
    "opcoes": [
-    "Confirmação por nova RM ou histologia",
-    "Nada; é definitiva",
-    "Apenas PET",
-    "Biópsia sempre"
+    "Só com nova RM ou histologia",
+    "Sim; passou de 25%",
+    "Não; nunca antes de 1 ano",
+    "Sim; trocar o remédio",
+    "Não; exige 50%"
    ],
    "correta": 0,
-   "explicacao": "Pseudoprogressão.",
+   "explicacao": "Nas primeiras **12 semanas**, a **pseudoprogressão** é comum, sobretudo com **MGMT** metilado. Exige **confirmação** (Wen, 2023). **Perfusão** alta favorece tumor.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais"
   },
   {
-   "enunciado": "RANO 2.0: no glioblastoma IDH-selvagem, o componente sem realce:",
+   "enunciado": "Glioblastoma IDH selvagem: realce estável e FLAIR maior, sem uso de antiangiogênico. O que o RANO 2.0 diz do FLAIR?",
    "opcoes": [
-    "Não é mais avaliado, exceto com antiangiogênicos",
-    "É a medida principal",
-    "É medido por volumetria obrigatória",
-    "Define resposta completa"
+    "Não entra na resposta",
+    "Define progressão",
+    "Vale o dobro",
+    "Só vale em T1",
+    "Vale se crescer 25%"
    ],
    "correta": 0,
-   "explicacao": "Mudança.",
+   "explicacao": "O sinal **sem realce** foi retirado da avaliação do glioblastoma, **exceto** com **antiangiogênico** (bevacizumabe), que reduz o realce sem matar tumor. Em **IDH mutado**, o FLAIR conta.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais"
   },
   {
-   "enunciado": "RANO 2.0: medida principal:",
+   "enunciado": "Lesão com realce de 40 por 30 mm; depois, 44 por 36. Pelo produto dos diâmetros, quanto aumentou?",
    "opcoes": [
-    "Bidimensional (maior área), volumetria opcional",
-    "Somente volumétrica",
-    "Unidimensional",
-    "Somente FLAIR"
+    "32%",
+    "10%",
+    "20%",
+    "50%",
+    "6%"
    ],
    "correta": 0,
-   "explicacao": "Wen 2023.",
+   "explicacao": "1.200 para 1.584: **32%**, acima de **25%**. O RANO 2.0 usa medida **bidimensional** no plano com maior área; **volume** é opcional, com corte de **40%** (Wen, 2023).",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais"
   },
   {
-   "enunciado": "Cisto com sinal de líquor, sem restrição, deslocando o lobo temporal anterior:",
+   "enunciado": "Jovem com cisto na ponta do temporal esquerdo, sinal de líquor, osso fino. Após jogo de futebol, dor de cabeça. O que procurar?",
    "opcoes": [
-    "Cisto aracnoide da fossa média",
-    "Epidermoide",
+    "Hematoma subdural",
+    "Aneurisma",
+    "Tumor",
     "Abscesso",
-    "Craniofaringioma"
+    "Infarto"
    ],
    "correta": 0,
-   "explicacao": "Local típico.",
+   "explicacao": "O **cisto aracnoide** da fossa **média** (Galassi) tem risco de **subdural** e higroma por rotura de veias. Sem sintomas: **observar**. **Difusão** separa de epidermoide.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais"
   },
   {
-   "enunciado": "Meningioma típico em T1 e T2 em relação ao córtex:",
+   "enunciado": "Meningioma pequeno passa despercebido em T1 e T2 sem contraste. Por quê, e o que aumenta a detecção?",
    "opcoes": [
-    "Frequentemente isointenso",
-    "Sempre hiperintenso",
-    "Sempre hipointenso",
-    "Com sinal de gordura"
+    "Sinal igual ao do córtex; contraste",
+    "Sinal de líquor; FLAIR",
+    "Sinal de osso; TC",
+    "Sinal de gordura; supressão",
+    "Sinal de sangue; SWI"
    ],
    "correta": 0,
-   "explicacao": "Realce intenso.",
+   "explicacao": "Costuma ser **isointenso**. **Realce** forte e uniforme. T2 **claro**: mais macio; T2 **escuro**: duro e fibroso. **TC**: cálcio em cerca de **25%** e **hiperostose**.",
    "ref": "Osborn — Introdução a neoplasias, cistos e lesões pseudotumorais"
   }
  ],

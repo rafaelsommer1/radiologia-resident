@@ -83,25 +83,27 @@
   {
    "enunciado": "O PKA é igual quando medido na saída do tubo e na superfície do paciente porque:",
    "opcoes": [
-    "O kerma cai e a área cresce com o quadrado da distância",
-    "O ar não atenua fótons de baixa energia entre o tubo e o paciente",
-    "O medidor corrige automaticamente a leitura pela distância ao isocentro",
-    "A área do campo permanece constante entre o tubo e o paciente"
+    "O kerma cai e a área cresce",
+    "O ar não interage com o feixe",
+    "A câmara corrige a distância",
+    "O kerma não varia com a distância",
+    "O colimador mantém a área fixa"
    ],
    "correta": 0,
-   "explicacao": "Os dois efeitos se cancelam. É por isso que uma câmara fixa na saída do tubo serve para qualquer distância, e é também por isso que o PKA não informa a dose na pele: um campo pequeno e intenso pode ter o mesmo PKA que um campo grande e fraco.",
+   "explicacao": "O **kerma** cai com o **quadrado** da distância e a **área** cresce com ele: os efeitos se **cancelam**. Por isso o PKA **não** informa a dose na pele: um campo pequeno e intenso pode ter o mesmo PKA que um campo grande e fraco.",
    "ref": "Bases Físicas e Tecnológicas (CBR), cap. 3"
   },
   {
    "enunciado": "Quatro pacientes concluíram procedimentos no mesmo dia. Qual deles atinge nível de ação da IAEA (2022) para seguimento de possível reação na pele?",
    "opcoes": [
-    "Ka,r de 5,6 Gy, PKA de 310 Gy·cm² e 41 min",
-    "Ka,r de 2,1 Gy, PKA de 420 Gy·cm² e 52 min",
-    "Ka,r de 3,2 Gy, PKA de 180 Gy·cm² e 55 min",
-    "Ka,r de 1,4 Gy, PKA de 95 Gy·cm² e 38 min"
+    "Ka,r 5,6 Gy; PKA 310 Gy·cm²; 41 min",
+    "Ka,r 3,2 Gy; PKA 280 Gy·cm²; 35 min",
+    "Ka,r 4,1 Gy; PKA 450 Gy·cm²; 55 min",
+    "Ka,r 2,0 Gy; PKA 490 Gy·cm²; 58 min",
+    "Nenhum; é preciso somar dois gatilhos"
    ],
    "correta": 0,
-   "explicacao": "Os gatilhos são: dose máxima na pele 3 Gy, Ka,r 5 Gy, PKA 500 Gy·cm² e 60 minutos. Basta um. O valor de 3 Gy se refere à dose máxima na pele, não ao Ka,r, e por isso 3,2 Gy de Ka,r isolado não alcança o nível.",
+   "explicacao": "Os gatilhos são: dose máxima na **pele** 3 Gy, **Ka,r 5 Gy**, **PKA 500 Gy·cm²** e **60 minutos**. Basta **um**. O valor de 3 Gy se refere à dose máxima na pele, não ao Ka,r: por isso 3,2 ou 4,1 Gy de Ka,r não alcançam o nível.",
    "ref": "IAEA 2022; Bases Físicas e Tecnológicas (CBR), cap. 3"
   },
   {
@@ -185,13 +187,14 @@
   {
    "enunciado": "Dois angiógrafos fizeram o mesmo exame. O médico 1 usou 12 min de fluoroscopia e 10 séries de DSA; o médico 2, 20 min e 3 séries. É mais provável que:",
    "opcoes": [
-    "A dose do paciente do médico 1 seja maior",
-    "A dose do paciente do médico 2 seja maior, pelo maior tempo",
-    "As doses sejam iguais, pois o exame é o mesmo",
-    "A dose dependa apenas da filtração do tubo"
+    "O paciente do médico 1 tenha maior dose",
+    "O paciente do médico 2 tenha maior dose",
+    "As doses sejam iguais",
+    "O tempo de fluoroscopia baste para comparar",
+    "A DSA não conte na dose"
    ],
    "correta": 0,
-   "explicacao": "Cada quadro de DSA recebe dose muito maior que um quadro de fluoroscopia, e o tempo de fluoroscopia não inclui as aquisições. Reduzir séries e quadros é uma das medidas de maior efeito.",
+   "explicacao": "Cada quadro de **DSA** recebe dose muito maior que um de **fluoroscopia**, e o **tempo** de fluoroscopia não inclui as aquisições. Reduzir **séries** e **quadros** é uma das medidas de maior efeito.",
    "ref": "Bases Físicas e Tecnológicas (CBR), cap. 3"
   },
   {
@@ -210,13 +213,14 @@
   {
    "enunciado": "Criança de 14 kg, uretrocistografia miccional. Qual conjunto de ajustes está de acordo com as recomendações para pediatria?",
    "opcoes": [
-    "Sem grade, pulsos de baixa taxa, colimação e última imagem congelada",
-    "Grade 12:1, pulsos de 15/s, campo aberto e ampliação eletrônica",
-    "Sem grade, fluoroscopia contínua e detector afastado da criança",
-    "Grade 8:1, pulsos de 3/s e tubo próximo à pele"
+    "Sem grade, poucos pulsos, colimação",
+    "Com grade, contínua, campo aberto",
+    "Com grade, ampliação eletrônica máxima",
+    "Sem grade, tubo próximo da pele",
+    "Contínua, com ampliação e campo aberto"
    ],
    "correta": 0,
-   "explicacao": "Abaixo de 20 kg o espalhamento é pequeno e a grade só acrescenta dose. Baixa taxa de pulsos, colimação e uso da última imagem reduzem a exposição. Fluoroscopia contínua, ampliação eletrônica e tubo próximo da pele a aumentam.",
+   "explicacao": "Abaixo de **20 kg**, o espalhamento é pequeno e a **grade** só acrescenta dose. **Taxa baixa** de pulsos, **colimação** e uso da **última imagem** congelada reduzem a exposição. Fluoroscopia contínua, ampliação eletrônica e tubo próximo da pele a aumentam.",
    "ref": "Bases Físicas e Tecnológicas (CBR), cap. 3 (quadro da IAEA)"
   },
   {

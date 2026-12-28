@@ -306,13 +306,14 @@
   {
    "enunciado": "Um paciente obeso e um magro fazem radiografia de abdome com CAE, e ambas têm o mesmo índice de exposição. Sobre as doses, é correto afirmar:",
    "opcoes": [
-    "A dose na pele do paciente obeso foi maior, pois o índice reflete o detector",
-    "As doses foram iguais, pois o índice é uma medida de dose efetiva",
-    "A dose do paciente magro foi maior, pela menor filtração do próprio corpo",
-    "As doses só podem ser comparadas se o índice de desvio for diferente de zero"
+    "A dose na pele do obeso foi maior",
+    "As doses na pele foram iguais",
+    "A dose na pele do magro foi maior",
+    "O índice mede a dose no órgão",
+    "O CAE manteve o mesmo mAs"
    ],
    "correta": 0,
-   "explicacao": "O CAE iguala o sinal no detector. Para atravessar mais tecido, é necessária exposição de entrada muito maior no paciente obeso. O índice de exposição avalia a adequação da técnica no detector e não substitui kerma de entrada ou produto kerma-área.",
+   "explicacao": "O **CAE** iguala o sinal no **detector**. Para atravessar mais tecido, a exposição de **entrada** é muito maior no obeso. O **índice de exposição** avalia a técnica no detector e não substitui o **kerma** de entrada nem o produto **kerma-área**.",
    "ref": "Bases Físicas e Tecnológicas (CBR), cap. 2"
   }
  ],

@@ -4,15 +4,16 @@
    "id": "img-hip",
    "tema": "Hemorragia parenquimatosa",
    "modalidade": "TC",
-   "enunciado": "Homem de 58 anos, hipertenso sem tratamento, com rebaixamento súbito do nível de consciência. TC sem contraste. A localização do hematoma e a causa mais provável são:",
+   "enunciado": "Observe o hematoma. A angio-TC mostra ponto de contraste dentro dele. O que esse ponto prevê?",
    "opcoes": [
-    "Núcleos da base (putâmen), hemorragia hipertensiva",
-    "Lobar, angiopatia amiloide",
-    "Cerebelar, malformação arteriovenosa",
-    "Talâmica, trombose venosa"
+    "Crescimento do hematoma",
+    "Aneurisma da basilar",
+    "Tumor",
+    "Cura rápida",
+    "Infarto do outro lado"
    ],
    "correta": 0,
-   "explicacao": "O putâmen é o local mais comum da hemorragia hipertensiva (depois tálamo, ponte e cerebelo). Aqui há hematoma volumoso nos núcleos da base direitos com desvio da linha média. A angiopatia amiloide causa hematomas lobares em idosos.",
+   "explicacao": "O **sinal da mancha** (spot sign) indica **extravasamento** e risco de **expansão** e morte. Local e história: hemorragia **hipertensiva** do **putâmen**. Sem contraste: densidade **mista** e bordas irregulares também alertam.",
    "novidade": "Na angio-TC, o sinal do ponto (spot sign: foco de contraste dentro do hematoma) prediz expansão do hematoma e pior prognóstico.",
    "img": {
     "src": "img/neuro_hip.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "RM de hipertenso de 73 anos: múltiplos focos de hipossinal na SWI, predominando em tálamos e núcleos da base, pouco visíveis em T2 e FLAIR. Causa mais provável:",
+   "enunciado": "Observe a SWI. Se houvesse também muitos focos lobares e siderose cortical, como mudaria a interpretação?",
    "opcoes": [
-    "Angiopatia hipertensiva",
-    "Angiopatia amiloide cerebral",
-    "Metástases de melanoma",
-    "Esclerose múltipla"
+    "Misto; amiloide",
+    "Só hipertensão arterial",
+    "Só trauma",
+    "Só cavernomas",
+    "Só embolia"
    ],
    "correta": 0,
-   "explicacao": "Distribuição profunda = hipertensiva.",
+   "explicacao": "Os **profundos** apontam **arteriolosclerose** hipertensiva. O **misto** é, na maioria, hipertensivo, mas **siderose cortical** sugere **amiloide** associada. **Boston 2.0** exige lesões **só lobares** para provável.",
    "ref": "Osborn — Hemorragia parenquimatosa espontânea",
    "img": {
     "src": "img/neuro_microssangramentos_hipertensivos.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Idoso com micro-hemorragias lobares corticais-subcorticais e siderose superficial na SWI. Diagnóstico mais provável:",
+   "enunciado": "Observe os focos lobares e a linha nos sulcos. Que tratamento em estudo e uso para Alzheimer exige cautela nesse paciente?",
    "opcoes": [
-    "Angiopatia amiloide cerebral",
-    "Angiopatia hipertensiva",
-    "Lesão axonal difusa antiga",
-    "Cavernomatose familiar"
+    "Anticorpo contra amiloide",
+    "Inibidor da colinesterase",
+    "Vitamina B12",
+    "Estatina",
+    "Memantina"
    ],
    "correta": 0,
-   "explicacao": "Distribuição lobar.",
+   "explicacao": "Os **anticorpos** contra amiloide podem causar **ARIA** (edema ou hemorragia). **Mais de 4** micro-hemorragias ou **siderose** em geral **excluem** o uso. A **RM** antes e durante é obrigatória.",
    "ref": "Osborn — Hemorragia parenquimatosa espontânea",
    "img": {
     "src": "img/rm_swi_angiopatia_amiloide.jpg",
@@ -61,27 +64,29 @@
    }
   },
   {
-   "enunciado": "Local mais comum de hematoma hipertensivo:",
+   "enunciado": "Hipertensa com hemorragia de 9 mL no centro da ponte. Em ordem, que outros locais são típicos da mesma causa?",
    "opcoes": [
-    "Putâmen",
-    "Lobo occipital",
-    "Corpo caloso",
-    "Bulbo"
+    "Putâmen, tálamo, cerebelo",
+    "Lobo frontal, parietal, occipital",
+    "Hipófise, pineal, plexo",
+    "Corpo caloso, fórnix, cíngulo",
+    "Hipocampo, ínsula, amígdala"
    ],
    "correta": 0,
-   "explicacao": "Também tálamo, ponte, cerebelo.",
+   "explicacao": "As artérias **perfurantes** sofrem com a pressão. **Putâmen** é o mais comum. **Lobar** em idoso sem hipertensão: **amiloide**. **Jovem** ou local atípico: **angio-TC** e RM.",
    "ref": "Osborn — Hemorragia parenquimatosa espontânea"
   },
   {
-   "enunciado": "Na SWI, o que ajuda a separar calcificação de micro-hemorragia?",
+   "enunciado": "Na mesma SWI, a foice calcificada é clara na fase e um foco no lobo parietal é escuro. O que é o foco?",
    "opcoes": [
-    "O mapa de fase",
-    "A sequência T1",
-    "A difusão",
-    "O FLAIR"
+    "Sangue",
+    "Cálcio",
+    "Gordura",
+    "Ar",
+    "Osso"
    ],
    "correta": 0,
-   "explicacao": "Fase tem polaridade oposta.",
+   "explicacao": "Sinais de fase **opostos**: o foco é **paramagnético**, como a **hemossiderina**. O cálcio é **diamagnético**. A cor varia com o **fabricante**: usar **referência** interna. A **TC** confirma.",
    "ref": "Osborn — Hemorragia parenquimatosa espontânea"
   }
  ],

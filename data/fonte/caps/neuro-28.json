@@ -7,15 +7,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "TC mostra lesão cística de densidade liquórica dentro do ventrículo lateral esquerdo, com parede fina. Diagnóstico mais provável:",
+   "enunciado": "Observe o cisto no ventrículo esquerdo. Que lesão infecciosa deve ser afastada em área endêmica?",
    "opcoes": [
-    "Cisto aracnoide intraventricular",
-    "Cisto coloide",
-    "Papiloma do plexo coroide",
-    "Neurocisticercose calcificada"
+    "Cisticerco intraventricular",
+    "Abscesso",
+    "Tuberculoma",
+    "Hidatidose da calota",
+    "Criptococoma"
    ],
    "correta": 0,
-   "explicacao": "Segue o liquor.",
+   "explicacao": "O **cisticerco** tem **escólex** e pode **mover**. O **aracnoide** segue o líquor, com parede **fina**. **Ependimário** é outro nome próximo. Usar sequência **volumétrica** de alta resolução.",
    "ref": "Osborn — Cistos não neoplásicos",
    "img": {
     "src": "img/neuro_cisto_aracnoide_intraventricular.jpg",
@@ -26,15 +27,16 @@
    }
   },
   {
-   "enunciado": "Idoso com lesões nodulares bilaterais no glomo do plexo coroide dos átrios, sem efeito de massa. Diagnóstico mais provável:",
+   "enunciado": "Observe os nódulos nos átrios. Na RM, eles brilham na difusão. O residente sugere abscessos. O que os afasta?",
    "opcoes": [
-    "Xantogranulomas do plexo coroide",
-    "Metástases",
-    "Papiloma bilateral",
-    "Meningiomas intraventriculares"
+    "São bilaterais e sem realce em anel",
+    "São densos na TC",
+    "São redondos",
+    "O paciente é idoso com febre",
+    "Têm nível líquido"
    ],
    "correta": 0,
-   "explicacao": "Incidentais, restringem na difusão.",
+   "explicacao": "**Xantogranulomas** (cistos do plexo) são achado **casual** comum. A **difusão** clara vem do conteúdo **espesso**. **Papiloma**: realce forte. **Ventriculite**: nível e **epêndima** que realça.",
    "ref": "Osborn — Cistos não neoplásicos",
    "img": {
     "src": "img/neuro_xantogranulomas_plexo.jpg",
@@ -45,27 +47,29 @@
    }
   },
   {
-   "enunciado": "Cisto que parece liquor em T1 e T2, mas não suprime no FLAIR e restringe na difusão:",
+   "enunciado": "Cisto em volta da basilar: igual ao líquor em T1 e T2, cinza no FLAIR, claro na difusão. Qual o ADC esperado?",
    "opcoes": [
-    "Epidermoide",
-    "Cisto aracnoide",
-    "Cisto ependimário",
-    "Cisto porencefálico"
+    "Similar ao do córtex",
+    "Igual ao do líquor",
+    "Zero",
+    "O dobro do líquor",
+    "Impossível medir"
    ],
    "correta": 0,
-   "explicacao": "Difusão diferencia.",
+   "explicacao": "O **epidermoide** tem ADC **menor que o líquor**, próximo ao do **cérebro**; o brilho também vem de efeito **T2**. **Aracnoide**: ADC **igual** ao líquor e FLAIR **apagado**.",
    "ref": "Osborn — Cistos não neoplásicos"
   },
   {
-   "enunciado": "Cisto no forame de Monro, hiperdenso na TC, com risco de hidrocefalia aguda:",
+   "enunciado": "Mulher de 40 anos chega em coma. TC: nódulo denso de 14 mm na frente do terceiro ventrículo, laterais enormes. O que fazer primeiro?",
    "opcoes": [
-    "Cisto coloide",
-    "Cisto aracnoide",
-    "Cisto pineal",
-    "Cisto de Rathke"
+    "Drenar ventrículos",
+    "Punção lombar de alívio",
+    "RM em 48 h",
+    "Corticoide",
+    "Angiografia"
    ],
    "correta": 0,
-   "explicacao": "Urgência potencial.",
+   "explicacao": "O **cisto coloide** fecha os **dois** forames de Monro: dreno **bilateral** pode ser preciso. **Punção lombar** traz risco de **herniação**. Depois, **retirada** por endoscopia ou aberta.",
    "ref": "Osborn — Cistos não neoplásicos"
   }
  ],

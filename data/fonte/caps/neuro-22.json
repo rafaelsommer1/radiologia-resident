@@ -4,15 +4,16 @@
    "id": "img-meningioma",
    "tema": "Tumores das meninges",
    "modalidade": "RM",
-   "enunciado": "Mulher de 53 anos com cefaleia. RM (T2 e T1 pós-contraste em axial, coronal e sagital). Qual o sinal apontado pela extensão do realce ao longo da dura e o diagnóstico mais provável?",
+   "enunciado": "Observe a lesão do tentório e a dura espessa. Que segunda informação da angio ou venografia muda o plano cirúrgico?",
    "opcoes": [
-    "Cauda dural; meningioma",
-    "Sinal da fenda liquórica; schwannoma",
-    "Sinal do halo; metástase",
-    "Sinal do cordão; trombose venosa"
+    "Se o seio transverso está pérvio",
+    "Se a pineal calcificou",
+    "Se há polígono completo",
+    "Se a carótida tem placa",
+    "Se há veia de Labbé dupla"
    ],
    "correta": 0,
-   "explicacao": "Lesão extra-axial de base dural no tentório, com realce homogêneo e intenso e espessamento dural adjacente (cauda dural): meningioma. A cauda dural é típica mas não específica (também aparece em metástases durais, linfoma e granulomas).",
+   "explicacao": "Invasão ou **oclusão** do **seio** define até onde ressecar. A **cauda dural** sugere **meningioma**, mas não é exclusiva. Também relatar **edema** e a relação com o tronco.",
    "img": {
     "src": "img/neuro_meningioma.jpg",
     "fonte": "https://commons.wikimedia.org/wiki/File:Meningeom_am_Tentorium_mit_dural_tail_53W_-_MR_-_001.jpg",
@@ -22,15 +23,16 @@
    }
   },
   {
-   "enunciado": "TC axial mostra massa extra-axial frontal aderida à foice, com pequenas calcificações. Diagnóstico mais provável:",
+   "enunciado": "Observe a massa da foice com cálcio. Que déficit o tumor da foice, na altura do giro da perna, costuma dar?",
    "opcoes": [
-    "Meningioma da foice",
-    "Glioblastoma",
-    "Hematoma subdural crônico",
-    "Abscesso"
+    "Fraqueza das duas pernas",
+    "Perda de audição",
+    "Cegueira de um olho",
+    "Perda da fala",
+    "Vertigem"
    ],
    "correta": 0,
-   "explicacao": "Base na foice, calcificação.",
+   "explicacao": "O meningioma **parassagital** comprime o **lóbulo paracentral** nos dois lados. Pode simular lesão da **medula**. **Cálcio** sugere crescimento **lento**. Avaliar o **seio sagital**.",
    "ref": "Osborn — Tumores das meninges",
    "img": {
     "src": "img/neuro_meningioma_foice_tc.jpg",
@@ -41,15 +43,16 @@
    }
   },
   {
-   "enunciado": "RM: massa na asa do esfenoide com realce homogêneo, sem edema e sem restrição à difusão. Diagnóstico e característica tranquilizadora:",
+   "enunciado": "Observe o meningioma da asa do esfenoide. Que conjunto de achados faria suspeitar de grau 2 ou 3?",
    "opcoes": [
-    "Meningioma típico; ausência de edema e de restrição",
-    "Metástase; ausência de edema",
-    "Linfoma; realce homogêneo",
-    "Schwannoma; restrição"
+    "ADC baixo e edema",
+    "Cálcio denso",
+    "Realce homogêneo",
+    "T2 escuro",
+    "Hiperostose fina"
    ],
    "correta": 0,
-   "explicacao": "Aspecto típico de baixo grau.",
+   "explicacao": "Nenhum sinal é definitivo. **ADC baixo**, **edema**, necrose, borda **mal definida** e perda da fenda sugerem grau **alto**. Pela OMS 2021, **TERT** ou perda de **CDKN2A/B** definem grau **3**.",
    "ref": "Osborn — Tumores das meninges",
    "img": {
     "src": "img/neuro_meningioma_esfenoidal.jpg",
@@ -60,15 +63,16 @@
    }
   },
   {
-   "enunciado": "Lesão infratentorial densamente calcificada aderida à dura em idosa de 92 anos. Hipótese principal:",
+   "enunciado": "Observe a lesão calcificada na idosa de 92 anos, sem sintomas. Qual a conduta?",
    "opcoes": [
-    "Meningioma calcificado",
-    "Meduloblastoma",
-    "Hemangioblastoma",
-    "Metástase de pulmão"
+    "Observar",
+    "Cirurgia",
+    "Radiocirurgia",
+    "Quimioterapia",
+    "Biópsia"
    ],
    "correta": 0,
-   "explicacao": "Meningiomas calcificados crescem pouco.",
+   "explicacao": "**Cálcio** denso prediz crescimento **lento**. Idade alta e falta de sintomas pesam para **observar**. Diferenciais: **osteoma**, cavernoma calcificado, metástase óssea.",
    "ref": "Osborn — Tumores das meninges",
    "img": {
     "src": "img/neuro_meningioma_calcificado_infratentorial.jpg",
@@ -79,27 +83,29 @@
    }
   },
   {
-   "enunciado": "Sinal que indica lesão extra-axial:",
+   "enunciado": "Massa junto à convexidade: há vasos da pia e faixa de líquor entre ela e o córtex, que está empurrado. Que nutrição arterial esperar?",
    "opcoes": [
-    "Fenda liquórica entre a massa e o córtex",
-    "Massa centrada na substância branca",
-    "Edema digitiforme sem base dural",
-    "Realce em anel fino"
+    "Carótida externa",
+    "Cerebral anterior",
+    "Lenticuloestriadas",
+    "Basilar",
+    "Corióidea anterior"
    ],
    "correta": 0,
-   "explicacao": "Também cauda dural e base larga.",
+   "explicacao": "A lesão é **extra-axial**; no **meningioma**, a **meníngea média** (ramo da **externa**) nutre a base. Realce em **raios de sol** e persistente na fase venosa. **Embolização** antes da cirurgia é opção.",
    "ref": "Osborn — Tumores das meninges"
   },
   {
-   "enunciado": "Achado ósseo associado a meningioma:",
+   "enunciado": "TC: osso esfenoide espesso e denso, com lâmina de tecido que realça na dura. Que hipótese única explica os dois?",
    "opcoes": [
-    "Hiperostose do osso adjacente",
-    "Lise em saca-bocado",
-    "Periostite lamelar",
-    "Vértebra em marfim"
+    "Meningioma em placa",
+    "Metástase lítica",
+    "Mieloma",
+    "Epidermoide",
+    "Hemangioma"
    ],
    "correta": 0,
-   "explicacao": "Reação óssea.",
+   "explicacao": "A **hiperostose** pode ser reação ou **invasão** do osso. **Displasia fibrosa**: vidro fosco, sem lâmina dural. **Metástase** de **próstata** também esclerosa. Órbita: **proptose**.",
    "ref": "Osborn — Tumores das meninges"
   }
  ],

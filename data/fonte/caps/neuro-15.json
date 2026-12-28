@@ -4,15 +4,16 @@
    "id": "img-em",
    "tema": "Doenças desmielinizantes",
    "modalidade": "RM",
-   "enunciado": "Mulher de 28 anos com neurite óptica prévia. RM axial ponderada em T2. Pelos critérios de McDonald, as lesões mostradas contribuem para a disseminação no espaço por acometerem as regiões:",
+   "enunciado": "Observe as lesões periventriculares e justacorticais. A paciente teve neurite óptica com OCT alterada. Nos critérios de 2024, quantas localizações estão presentes?",
    "opcoes": [
-    "Periventricular e justacortical",
-    "Infratentorial e medular",
-    "Somente periventricular",
-    "Núcleos da base e tálamos"
+    "3",
+    "1",
+    "2",
+    "4",
+    "5"
    ],
    "correta": 0,
-   "explicacao": "Há lesões ovoides hiperintensas periventriculares e justacorticais. Os locais típicos da EM para disseminação no espaço são periventricular, cortical/justacortical, infratentorial e medula; a revisão de 2024 incluiu o nervo óptico como quinto local.",
+   "explicacao": "**Periventricular**, **justacortical** e **nervo óptico**, que passou a contar na revisão de **2024**. As outras são **infratentorial** e **medula**. Veia central e **bandas** ajudam a fechar.",
    "novidade": "Critérios de McDonald 2024: o nervo óptico passa a ser o quinto local de disseminação no espaço, e o sinal da veia central e as lesões com anel paramagnético podem ser usados como apoio ao diagnóstico.",
    "img": {
     "src": "img/neuro_em.jpg",
@@ -43,39 +44,42 @@
    }
   },
   {
-   "enunciado": "Realce em anel incompleto, aberto para o córtex, numa lesão de substância branca favorece:",
+   "enunciado": "Lesão de 3,5 cm com realce em forma de C aberto para o córtex, em jovem. Que dado da perfusão apoia não operar?",
    "opcoes": [
-    "Desmielinização",
-    "Glioblastoma",
-    "Abscesso",
-    "Metástase"
+    "Volume sanguíneo baixo",
+    "Volume sanguíneo alto",
+    "Fluxo ausente em todo o lobo",
+    "Vazamento muito alto",
+    "Vaso nutridor grande"
    ],
    "correta": 0,
-   "explicacao": "Diferencial com tumor.",
+   "explicacao": "A **desmielinização tumefativa** tem perfusão **baixa** e pouco **efeito de massa** para o tamanho. **Glioma** alto grau: volume **alto**. Buscar lesões na **medula** e bandas. Reduz com corticoide.",
    "ref": "Osborn — Doenças inflamatórias e desmielinizantes"
   },
   {
-   "enunciado": "Achado na SWI que favorece esclerose múltipla sobre outras doenças da substância branca:",
+   "enunciado": "SWI: 7 de 10 lesões têm veia no meio, e 2 têm borda escura persistente. O que as bordas indicam?",
    "opcoes": [
-    "Sinal da veia central",
-    "Micro-hemorragias lobares",
-    "Calcificação periventricular",
-    "Siderose superficial"
+    "Inflamação crônica ativa",
+    "Hemorragia aguda",
+    "Cálcio",
+    "Infarto",
+    "Artefato"
    ],
    "correta": 0,
-   "explicacao": "Também borda paramagnética.",
+   "explicacao": "O **anel paramagnético** é **ferro** em células na borda de lesão que cresce devagar: mais **incapacidade**. A **veia central** favorece **esclerose múltipla** sobre doença de **pequenos vasos**.",
    "ref": "Osborn — Doenças inflamatórias e desmielinizantes"
   },
   {
-   "enunciado": "ADEM típica difere da esclerose múltipla por:",
+   "enunciado": "Menino de 6 anos, 2 semanas após infecção: sonolento, lesões grandes e borradas nos dois lados, com tálamos. Que exame de sangue ajuda, e qual evolução esperar?",
    "opcoes": [
-    "Lesões grandes, bilaterais, de mesma idade, com núcleos da base e tálamos",
-    "Lesões ovoides perpendiculares aos ventrículos",
-    "Curso recorrente obrigatório",
-    "Bandas oligoclonais sempre"
+    "Anti-MOG; episódio único",
+    "Anti-aquaporina 4; piora anual",
+    "Antifosfolípide; AVC",
+    "Ceruloplasmina; fígado",
+    "Lactato; surdez"
    ],
    "correta": 0,
-   "explicacao": "Monofásica, pós-infecciosa.",
+   "explicacao": "**ADEM**: **encefalopatia**, lesões da **mesma idade**, **núcleos** e tálamos. **Anti-MOG** positivo em muitos. **Esclerose múltipla**: lesões ovoides, idades diferentes, bandas no líquor.",
    "ref": "Osborn — Doenças inflamatórias e desmielinizantes"
   }
  ],

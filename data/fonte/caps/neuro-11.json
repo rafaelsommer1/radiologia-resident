@@ -69,15 +69,16 @@
    }
   },
   {
-   "enunciado": "RM coronal T2 (imagem): hipersinal temporal mesial e insular com febre e confusão. Diagnóstico:",
+   "enunciado": "Observe a RM. O PCR veio negativo na punção do primeiro dia. O que fazer com o aciclovir?",
    "opcoes": [
-    "Encefalite herpética",
-    "Infarto da ACM",
-    "Glioma",
-    "Esclerose mesial"
+    "Manter e repetir a punção",
+    "Suspender",
+    "Trocar por antifúngico",
+    "Dar só corticoide",
+    "Esperar a biópsia"
    ],
    "correta": 0,
-   "explicacao": "HSV-1.",
+   "explicacao": "O PCR pode ser **falso negativo** nas primeiras **72 h**. O padrão **temporal medial**, **insular** e frontal inferior é típico do **HSV-1**. **Autoimune** límbica: evolução mais lenta.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização",
    "img": {
     "src": "img/rm_encefalite_herpetica.jpg",
@@ -88,15 +89,16 @@
    }
   },
   {
-   "enunciado": "Encefalite herpética, ao contrário do infarto da ACM:",
+   "enunciado": "Observe o T2. Que dado separa esse quadro de infarto da cerebral média?",
    "opcoes": [
-    "Poupa os núcleos da base",
-    "Acomete putâmen",
-    "Respeita território arterial",
-    "Nunca é bilateral"
+    "Putâmen poupado",
+    "Córtex da ínsula doente",
+    "Febre ausente",
+    "Realce do giro",
+    "Lado direito"
    ],
    "correta": 0,
-   "explicacao": "Sistema límbico.",
+   "explicacao": "O herpes segue o sistema **límbico** e **poupa** os **núcleos da base**. O infarto segue **território** e os inclui. **Glioma** infiltrativo é outro diferencial: evolução em **semanas**.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização",
    "img": {
     "src": "img/rm_encefalite_herpetica.jpg",
@@ -107,15 +109,16 @@
    }
   },
   {
-   "enunciado": "Conduta na suspeita de encefalite herpética:",
+   "enunciado": "Observe a RM. Ela só poderá ser feita amanhã em outro paciente igual. O que não pode esperar?",
    "opcoes": [
-    "Aciclovir empírico sem esperar a imagem",
-    "Aguardar a RM",
-    "Corticoide isolado",
-    "Biópsia antes de tratar"
+    "Aciclovir",
+    "Contraste",
+    "Biópsia",
+    "Eletroencefalograma",
+    "Corticoide"
    ],
    "correta": 0,
-   "explicacao": "Mortalidade alta.",
+   "explicacao": "Sem tratamento, a mortalidade é cerca de **70%**; cada dia piora o resultado. **Iniciar** na suspeita. A **difusão** é a primeira a alterar. A TC pode ser **normal** nas primeiras 48 h.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização",
    "img": {
     "src": "img/rm_encefalite_herpetica.jpg",
@@ -126,15 +129,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): múltiplos cistos e calcificações puntiformes em paciente com epilepsia. Diagnóstico:",
+   "enunciado": "Observe os cistos e pontos calcificados. O que dizer da idade das lesões no mesmo paciente?",
    "opcoes": [
-    "Neurocisticercose",
-    "Tuberculomas",
-    "Metástases",
-    "Toxoplasmose"
+    "Fases diferentes",
+    "Todas novas",
+    "Todas mortas",
+    "Todas do mesmo dia",
+    "Todas tumorais"
    ],
    "correta": 0,
-   "explicacao": "Taenia solium.",
+   "explicacao": "**Cisto** com ponto: larva **viva**. **Cálcio**: **morta**. Epilepsia no Brasil: causa importante. Antes de tratar, ver **olho** e **hidrocefalia**. **Toxoplasmose**: anéis, imunossuprimido.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização",
    "img": {
     "src": "img/tc_neurocisticercose.jpg",
@@ -145,15 +149,16 @@
    }
   },
   {
-   "enunciado": "Estágio da neurocisticercose com cisto e escólex sem edema:",
+   "enunciado": "Observe as lesões. Uma delas é cisto de 9 mm com ponto excêntrico, sem edema nem realce. Por que a pessoa pode não ter sintomas nessa fase?",
    "opcoes": [
-    "Vesicular",
-    "Coloidal",
-    "Nodular granular",
-    "Calcificado"
+    "A larva viva evita a inflamação",
+    "A larva morreu",
+    "O cisto é de líquor normal",
+    "O cérebro não reage a cistos",
+    "O cisto é ósseo"
    ],
    "correta": 0,
-   "explicacao": "Cisto com ponto.",
+   "explicacao": "Fase **vesicular**: larva **viva**, com **escólex**. Quando **morre**, vem a inflamação e a **crise**. O tratamento pode **provocar** edema: dar **corticoide** junto.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização",
    "img": {
     "src": "img/tc_neurocisticercose.jpg",
@@ -164,15 +169,16 @@
    }
   },
   {
-   "enunciado": "Estágio com anel de realce e edema perilesional:",
+   "enunciado": "Observe a TC. Em outro paciente, um cisto tem líquido mais denso, anel que realça e edema. O que está ocorrendo?",
    "opcoes": [
-    "Coloidal",
-    "Vesicular",
-    "Calcificado",
-    "Racemoso"
+    "A larva está morrendo",
+    "A larva é nova",
+    "Já calcificou",
+    "É cisto aracnoide",
+    "É a forma racemosa"
    ],
    "correta": 0,
-   "explicacao": "Parasita morrendo.",
+   "explicacao": "**Coloidal**: líquido **turvo**, **anel**, **edema**: crises. Depois, **granular**: nódulo menor; e **calcificada**. **Tuberculoma**: maior que **2 cm**, irregular, com mais edema.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização",
    "img": {
     "src": "img/tc_neurocisticercose.jpg",
@@ -183,15 +189,16 @@
    }
   },
   {
-   "enunciado": "Forma racemosa da neurocisticercose:",
+   "enunciado": "Observe os cistos do parênquima. Outro paciente tem cachos de cistos sem ponto nas cisternas e hidrocefalia. Que sequência os mostra melhor?",
    "opcoes": [
-    "Cistos em cacho nas cisternas, sem escólex",
-    "Cisto único com escólex",
-    "Calcificação única",
-    "Nódulo cortical"
+    "T2 volumétrica fina",
+    "SWI",
+    "T1 com contraste apenas",
+    "Difusão",
+    "TC sem contraste"
    ],
    "correta": 0,
-   "explicacao": "Subaracnóidea.",
+   "explicacao": "A **racemosa** não tem **escólex** e tem sinal de **líquor**: some no T2 comum. **CISS/FIESTA** mostra as paredes. Pior **prognóstico**: aracnoidite, vasculite e **derivação**.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização",
    "img": {
     "src": "img/tc_neurocisticercose.jpg",
@@ -202,15 +209,16 @@
    }
   },
   {
-   "enunciado": "RM (imagem): lesão ovalada no esplênio com restrição em criança com norovírus. Diagnóstico:",
+   "enunciado": "Observe a lesão do esplênio na criança. Que outras situações dão a mesma imagem?",
    "opcoes": [
-    "MERS (lesão reversível do esplênio)",
-    "Lesão axonal difusa",
-    "Infarto",
-    "Linfoma"
+    "Antiepiléptico e hipoglicemia",
+    "Trauma leve e enxaqueca apenas",
+    "Aneurisma e AVC da média",
+    "Tumor da pineal",
+    "Meningioma"
    ],
    "correta": 0,
-   "explicacao": "Prognóstico bom.",
+   "explicacao": "A lesão oval, central, com **restrição** e sem realce é de várias **toxinas** e infecções: **influenza**, rotavírus, **sódio baixo**. **Esclerose múltipla** e lesão axonal são assimétricas.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização",
    "img": {
     "src": "img/rm_mers_esplenio.jpg",
@@ -221,15 +229,16 @@
    }
   },
   {
-   "enunciado": "A lesão do esplênio na MERS tipicamente:",
+   "enunciado": "Observe a difusão. A mãe pergunta se é um derrame. O que dizer, e quando repetir?",
    "opcoes": [
-    "Desaparece em dias a semanas",
-    "Calcifica",
-    "Evolui para cisto",
-    "Cresce"
+    "Costuma sumir; 1 mês",
+    "É permanente; não repetir",
+    "É tumor; amanhã",
+    "É infarto; em 6 meses",
+    "É cirúrgico; hoje"
    ],
    "correta": 0,
-   "explicacao": "Reversível.",
+   "explicacao": "Na **MERS**, a restrição vem de edema **dentro da mielina** e volta ao normal com recuperação **completa** na maioria. Tipo **2** inclui também a substância branca: mais grave.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização",
    "img": {
     "src": "img/rm_mers_esplenio.jpg",
@@ -240,219 +249,237 @@
    }
   },
   {
-   "enunciado": "Na meningite bacteriana não complicada, a imagem:",
+   "enunciado": "Adulto com febre, rigidez de nuca e fala normal. TC antes da punção é obrigatória?",
    "opcoes": [
-    "Frequentemente é normal; diagnóstico é liquórico",
-    "É sempre alterada",
-    "Mostra abscesso",
-    "É diagnóstica"
+    "Não; sem sinal de risco",
+    "Sim; sempre",
+    "Sim; com contraste",
+    "Não; a RM a substitui",
+    "Sim; em 24 h"
    ],
    "correta": 0,
-   "explicacao": "Procura complicações.",
+   "explicacao": "**TC** antes se há **déficit focal**, crise, **coma**, papiledema ou imunossupressão. Imagem **normal** não afasta meningite. **Antibiótico** não deve esperar por exame.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
   },
   {
-   "enunciado": "Meningite tuberculosa: realce predominante em:",
+   "enunciado": "Homem com HIV: 3 semanas de dor de cabeça, visão dupla, realce grosso nas cisternas da base e ventrículos grandes. O que é?",
    "opcoes": [
-    "Cisternas da base",
-    "Convexidade",
-    "Ventrículos",
-    "Dura da foice"
+    "Tuberculose",
+    "Meningite viral",
+    "Meningocócica",
+    "Linfoma do corpo caloso",
+    "Hipotensão do líquor"
    ],
    "correta": 0,
-   "explicacao": "Hidrocefalia e infartos.",
+   "explicacao": "O **exsudato** na **base** causa **hidrocefalia**, lesão de **nervos** e **infartos**. Também **fungos** e **sarcoidose**. **Bacteriana**: convexidade, evolução em horas. Procurar **tuberculomas** e tórax.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
   },
   {
-   "enunciado": "Infartos na meningite tuberculosa ocorrem em:",
+   "enunciado": "Meningite tuberculosa: no quinto dia, fraqueza de um lado. Onde esperar os infartos e por qual vaso?",
    "opcoes": [
-    "Núcleos da base (perfurantes)",
-    "Córtex occipital",
-    "Cerebelo",
-    "Tronco apenas"
+    "Caudado e tálamo; perfurantes",
+    "Occipital; posterior distal",
+    "Cerebelo; vertebral",
+    "Córtex parietal; veia",
+    "Medula; espinhal"
    ],
    "correta": 0,
-   "explicacao": "Vasculite.",
+   "explicacao": "As **perfurantes** cruzam o exsudato da base: **vasculite** e trombose. **Zona tuberculosa**: caudado, joelho da cápsula, tálamo **anteromedial**. **Hipertensivo**: tálamo lateral e cápsula posterior.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
   },
   {
-   "enunciado": "Complicações da meningite a procurar:",
+   "enunciado": "Meningite tratada há 6 dias, febre volta com crise. RM: coleção em meia-lua com restrição e realce da borda. O que é e o que fazer?",
    "opcoes": [
-    "Hidrocefalia, empiema, ventriculite, infarto e trombose venosa",
-    "Calcificações",
-    "Atrofia",
-    "Cistos aracnoides"
+    "Empiema subdural; cirurgia",
+    "Higroma; observar",
+    "Subdural antigo; alta",
+    "Edema; corticoide",
+    "Ventriculite; repetir"
    ],
    "correta": 0,
-   "explicacao": "Imagem guiada.",
+   "explicacao": "O **empiema** **restringe**; o **higroma** (derrame estéril) **não**. Emergência: **trombose** venosa e infarto. Outras complicações: **hidrocefalia**, **ventriculite**, infarto, abscesso.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
   },
   {
-   "enunciado": "Cerebrite precoce:",
+   "enunciado": "Área mal definida com edema e realce irregular em dente infectado. Por que não operar nesta fase?",
    "opcoes": [
-    "Edema e realce mal definido sem cápsula",
-    "Anel completo liso",
-    "Calcificação",
-    "Cisto simples"
+    "Ainda não há cápsula",
+    "Já está curado",
+    "É tumor",
+    "É viral",
+    "Não há edema"
    ],
    "correta": 0,
-   "explicacao": "Antes da cápsula.",
+   "explicacao": "**Cerebrite precoce** (1 a 3 dias), **tardia** (4 a 9), cápsula **precoce** (10 a 13) e **tardia** (14 ou mais). **Antibiótico** pode resolver no início. Drenar quando há **pus** preso.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
   },
   {
-   "enunciado": "Espectroscopia de abscesso piogênico:",
+   "enunciado": "Anel com restrição no centro. A espectroscopia tem aminoácidos, acetato e succinato. O que esses dois últimos indicam?",
    "opcoes": [
-    "Aminoácidos, acetato e succinato",
-    "Colina alta isolada",
-    "NAA alto",
-    "Mio-inositol isolado"
-   ],
-   "correta": 0,
-   "explicacao": "Centro.",
-   "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
-  },
-  {
-   "enunciado": "Toxoplasmose cerebral no imunossuprimido:",
-   "opcoes": [
-    "Múltiplos anéis nos núcleos da base; sinal do alvo excêntrico",
-    "Lesão única cortical",
-    "Lesões subcorticais sem realce",
-    "Cistos com escólex"
-   ],
-   "correta": 0,
-   "explicacao": "Diferencial com linfoma.",
-   "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
-  },
-  {
-   "enunciado": "LEMP:",
-   "opcoes": [
-    "Substância branca subcortical com fibras em U, sem efeito de massa",
-    "Anel completo",
-    "Hemorragia",
-    "Realce meníngeo"
-   ],
-   "correta": 0,
-   "explicacao": "Vírus JC.",
-   "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
-  },
-  {
-   "enunciado": "Criptococose no SNC:",
-   "opcoes": [
-    "Pseudocistos gelatinosos nos espaços perivasculares dos núcleos da base",
-    "Calcificações periventriculares",
-    "Anel completo cortical",
-    "Realce dural"
-   ],
-   "correta": 0,
-   "explicacao": "Imunossuprimido.",
-   "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
-  },
-  {
-   "enunciado": "Encefalites por arbovírus acometem tipicamente:",
-   "opcoes": [
-    "Tálamos, núcleos da base e tronco",
-    "Lobo temporal mesial apenas",
-    "Córtex occipital apenas",
-    "Corpo caloso"
-   ],
-   "correta": 0,
-   "explicacao": "Padrão profundo.",
-   "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
-  },
-  {
-   "enunciado": "Anel incompleto (aberto) em lesão de substância branca sugere:",
-   "opcoes": [
-    "Desmielinização tumefativa",
-    "Abscesso",
+    "Bactéria anaeróbia",
     "Glioblastoma",
-    "Metástase"
+    "Metástase",
+    "Tuberculoma",
+    "Radionecrose"
    ],
    "correta": 0,
-   "explicacao": "Anel aberto.",
+   "explicacao": "**Aminoácidos** (0,9 ppm): pus. **Acetato** e **succinato**: **anaeróbios**. **Tuberculoma**: pico de **lipídio**, sem aminoácidos. **Tumor**: **colina** alta na parede.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
   },
   {
-   "enunciado": "Anel espesso irregular sem restrição central e com hiperperfusão sugere:",
+   "enunciado": "HIV com CD4 de 45: anéis nos núcleos da base, um deles com nódulo junto à parede. Após 14 dias de remédio, nada mudou. O que pensar?",
    "opcoes": [
-    "Glioblastoma ou metástase",
-    "Abscesso",
-    "Desmielinização",
-    "Cisticerco"
+    "Linfoma",
+    "Mais toxoplasmose",
+    "Infarto",
+    "LEMP",
+    "Cavernoma"
    ],
    "correta": 0,
-   "explicacao": "Diferencial do anel.",
+   "explicacao": "O **alvo excêntrico** apoia **toxoplasmose**, que melhora em **10 a 14 dias**. Se **não**: **linfoma**: encosta no **ventrículo**, **perfusão** maior, **tálio** e PET positivos, EBV no líquor.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
   },
   {
-   "enunciado": "McDonald 2024: nova localização anatômica:",
+   "enunciado": "Paciente em uso de natalizumabe: lesão frontal que vai até as fibras em U, sem realce nem efeito de massa, com borda que restringe. O que fazer?",
    "opcoes": [
-    "Nervo óptico",
-    "Corpo caloso",
-    "Núcleos da base",
-    "Cerebelo"
+    "Suspender e pedir PCR do vírus JC",
+    "Aumentar a dose",
+    "Dar corticoide como surto",
+    "Biópsia de rotina",
+    "Repetir em 6 meses"
    ],
    "correta": 0,
-   "explicacao": "Quinta localização.",
+   "explicacao": "**LEMP**: subcortical, **assimétrica**, borda externa **nítida**. **Esclerose múltipla**: periventricular, oval. Após retirar: **síndrome de reconstituição**, com realce e edema.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
   },
   {
-   "enunciado": "McDonald 2024: disseminação no espaço exige lesões em pelo menos:",
+   "enunciado": "HIV com dor de cabeça e pressão alta do líquor: pequenas bolhas nos núcleos da base, claras em T2, com FLAIR um pouco claro. O que são?",
    "opcoes": [
-    "Duas das cinco localizações",
-    "Uma localização",
-    "Quatro localizações",
-    "Todas"
+    "Muco do criptococo",
+    "Lacunas",
+    "Cisticercos",
+    "Metástases",
+    "Espaços normais"
    ],
    "correta": 0,
-   "explicacao": "Montalban 2025.",
+   "explicacao": "O **criptococo** desce pelos espaços **perivasculares** e os enche de **gelatina**: FLAIR **não** apaga por completo. **Criptococoma**: plexo e parênquima. Pedir **antígeno**; aliviar a pressão.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
   },
   {
-   "enunciado": "Biomarcadores de imagem de suporte na McDonald 2024:",
+   "enunciado": "Viajante com febre e tremor: tálamos claros em T2 dos dois lados, com sangue. Que grupo de agentes pensar?",
    "opcoes": [
-    "Sinal da veia central e lesões com anel paramagnético",
-    "Calcificação e cisto",
-    "Realce meníngeo",
-    "Atrofia hipocampal"
+    "Arbovírus",
+    "Herpes simples",
+    "Pneumococo",
+    "Toxoplasma",
+    "Vírus JC"
    ],
    "correta": 0,
-   "explicacao": "Especificidade.",
+   "explicacao": "**Encefalite japonesa**, **Nilo Ocidental**, dengue: **tálamos**, núcleos da base, **tronco**. **Trombose** da veia interna também é bilateral. **Herpes**: temporal. **Wernicke**: tálamo **medial**.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
   },
   {
-   "enunciado": "OCT para nervo óptico na McDonald 2024: diferença entre olhos na camada de fibras peripapilar:",
+   "enunciado": "Lesão de 3 cm na substância branca: anel que não fecha do lado do córtex, pouco edema, perfusão baixa. Conduta inicial?",
    "opcoes": [
-    "≥ 6 µm",
-    "≥ 1 µm",
-    "≥ 20 µm",
-    "Qualquer"
+    "Pesquisar desmielinização",
+    "Ressecar já",
+    "Radioterapia",
+    "Antibiótico por 6 semanas",
+    "Anticoagular"
    ],
    "correta": 0,
-   "explicacao": "Saidha 2025.",
+   "explicacao": "O **anel aberto** aponta para a **borda ativa** virada à substância branca. Buscar outras lesões, **medula** e bandas. **Biópsia** pode confundir com **glioma**. Corticoide reduz.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
   },
   {
-   "enunciado": "Síndrome radiológica isolada na McDonald 2024:",
+   "enunciado": "Anel grosso e irregular, com ADC alto no centro e parede com volume sanguíneo 4 vezes maior. Qual o próximo passo que muda a hipótese entre os dois principais?",
    "opcoes": [
-    "Pode preencher critérios em certos casos",
-    "Nunca é EM",
-    "Exige biópsia",
-    "É sempre ADEM"
+    "Ver a área fora do anel",
+    "Repetir em 1 ano",
+    "Dar antibiótico",
+    "Medir o pâncreas",
+    "Fazer eletroencefalograma"
    ],
    "correta": 0,
-   "explicacao": "Mudança.",
+   "explicacao": "**Glioblastoma** infiltra além do anel: **perfusão** e colina altas **em volta**. **Metástase**: em volta há só **edema**. **Abscesso**: centro que **restringe**, parede fina e perfusão baixa.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
   },
   {
-   "enunciado": "Ventriculite na RM:",
+   "enunciado": "Neurite óptica e uma lesão periventricular típica. Pelos critérios de McDonald de 2024, em quantas localizações há doença?",
    "opcoes": [
-    "Realce ependimário e debris dependente com restrição nos ventrículos",
-    "Calcificação periventricular",
-    "Cisto aracnoide",
-    "Atrofia"
+    "2",
+    "1",
+    "3",
+    "4",
+    "5"
    ],
    "correta": 0,
-   "explicacao": "Complicação grave.",
+   "explicacao": "O **nervo óptico** virou a **quinta**, com **periventricular**, **cortical/justacortical**, **infratentorial** e **medula** (Montalban, 2025). Antes, não contava. Provar por RM, **OCT** ou potencial evocado.",
+   "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
+  },
+  {
+   "enunciado": "Lesões típicas na medula e na ponte, sem outras. Há disseminação no espaço em 2024?",
+   "opcoes": [
+    "Sim; duas de cinco",
+    "Não; exige três",
+    "Não; exige periventricular",
+    "Sim; só se houver realce",
+    "Não; a ponte não conta"
+   ],
+   "correta": 0,
+   "explicacao": "Bastam **duas** das **cinco** (Montalban, 2025). Com **quatro ou mais**, o diagnóstico já se confirma; com menos, soma-se tempo, **líquor** (bandas ou cadeia kappa) ou **veia central**. Sempre excluir **NMOSD** e MOGAD.",
+   "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
+  },
+  {
+   "enunciado": "Vinte lesões na substância branca: 14 têm veia no centro. O que isso sugere, e que outro marcador é ainda mais específico?",
+   "opcoes": [
+    "Desmielinização; anel de ferro",
+    "Enxaqueca; realce",
+    "Doença vascular crônica; cálcio",
+    "Vasculite; restrição",
+    "Lúpus; atrofia"
+   ],
+   "correta": 0,
+   "explicacao": "A **veia central** em **40%** ou mais (ou **6** lesões) aponta para **esclerose múltipla**. **Anel paramagnético**: ferro na **borda**, inflamação crônica. Exigem **T2\\*/SWI**. Doença **vascular**: poucas.",
+   "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
+  },
+  {
+   "enunciado": "OCT: camada de fibras de 98 µm à direita e 90 à esquerda. Pela McDonald 2024, isso prova lesão do nervo óptico?",
+   "opcoes": [
+    "Sim; diferença de 8",
+    "Não; exige 20",
+    "Não; exige valor abaixo de 50",
+    "Sim; qualquer diferença",
+    "Não; só RM vale"
+   ],
+   "correta": 0,
+   "explicacao": "Diferença entre olhos de **6 µm** ou mais na camada **peripapilar** (ou **4** na camada de gânglio e plexiforme) (Saidha, 2025). Afastar **glaucoma** e doença da retina.",
+   "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
+  },
+  {
+   "enunciado": "Mulher fez RM por enxaqueca: lesões típicas em quatro localizações, com veia central, e bandas no líquor. Nunca teve surto. Em 2024, o que muda?",
+   "opcoes": [
+    "Pode ser já a doença",
+    "Nunca pode ser",
+    "É só enxaqueca",
+    "Precisa de 2 surtos antes",
+    "Exige biópsia"
+   ],
+   "correta": 0,
+   "explicacao": "A **síndrome radiológica isolada** pode **preencher** os critérios em casos selecionados (Montalban, 2025). Evitar excesso: lesões **inespecíficas** da enxaqueca são subcorticais e **pequenas**.",
+   "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
+  },
+  {
+   "enunciado": "Abscesso perto do ventrículo; piora súbita. RM: nível no corno occipital com restrição e parede que realça. O que ocorreu?",
+   "opcoes": [
+    "Abriu no ventrículo",
+    "Houve infarto",
+    "Houve hemorragia",
+    "Sangue antigo",
+    "Tumor semeou"
+   ],
+   "correta": 0,
+   "explicacao": "**Ventriculite**: **pus** que desce, **restringe**, realce do **epêndima**. Mortalidade alta. Sangue também faz **nível**: ver **SWI** e TC. Parede do abscesso é mais **fina** do lado do ventrículo.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização"
   }
  ],

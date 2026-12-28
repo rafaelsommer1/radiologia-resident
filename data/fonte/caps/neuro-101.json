@@ -41,15 +41,16 @@
    }
   },
   {
-   "enunciado": "RM T2 axial normal (imagem). Nesta sequência o líquor é:",
+   "enunciado": "Observe a RM. O líquor é claro. Em que sequência ele fica escuro e o edema continua claro?",
    "opcoes": [
-    "Hiperintenso",
-    "Hipointenso",
-    "Isointenso à substância branca",
-    "Sem sinal sempre"
+    "FLAIR",
+    "T2",
+    "Difusão com ADC",
+    "Angio-RM",
+    "Densidade de prótons"
    ],
    "correta": 0,
-   "explicacao": "T2: água clara.",
+   "explicacao": "O **FLAIR** é T2 com líquor **anulado**. T1: líquor e edema **escuros**. Na imagem T2, **cinzenta** é mais clara que **branca**. Saber isso evita confundir **sequência** e doença.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)",
    "img": {
     "src": "img/rm_t2_axial_normal.jpg",
@@ -60,15 +61,16 @@
    }
   },
   {
-   "enunciado": "RM sagital T1 (imagem). Na linha média, a estrutura comissural em forma de arco acima do terceiro ventrículo é:",
+   "enunciado": "Observe a linha média. A parte posterior da estrutura em arco está mais grossa. Que fibras passam por ela?",
    "opcoes": [
-    "Corpo caloso",
-    "Fórnice",
-    "Comissura anterior",
-    "Tentório"
+    "Occipitais e temporais",
+    "Motoras apenas",
+    "Do cerebelo",
+    "Da medula",
+    "Do olfato"
    ],
    "correta": 0,
-   "explicacao": "Rostro, joelho, corpo, esplênio.",
+   "explicacao": "O **corpo caloso** tem **rostro, joelho, corpo, esplênio**. No **esplênio**: visuais. **Joelho**: frontais. **Agenesia** parcial costuma faltar a parte **posterior**. Lipoma é vizinho.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)",
    "img": {
     "src": "img/rm_t1_sagital_normal.jpg",
@@ -79,15 +81,16 @@
    }
   },
   {
-   "enunciado": "RM coronal FLAIR (imagem). A principal vantagem do FLAIR é:",
+   "enunciado": "Observe a sequência. Em que região ela é pior que o T2 para achar placa de esclerose múltipla?",
    "opcoes": [
-    "Suprimir o líquor e realçar lesões periventriculares e corticais",
-    "Mostrar sangue agudo melhor que SWI",
-    "Medir difusão",
-    "Mostrar fluxo arterial"
+    "Fossa posterior",
+    "Periventricular",
+    "Córtex",
+    "Lobo frontal",
+    "Corpo caloso"
    ],
    "correta": 0,
-   "explicacao": "T2 sem líquor.",
+   "explicacao": "O **FLAIR** destaca lesões junto ao **ventrículo** e córtex. Na **fossa posterior** e medula, **T2** e **densidade de prótons** são melhores. **Fluxo** do líquor cria falso brilho.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)",
    "img": {
     "src": "img/rm_flair_coronal_normal.jpg",
@@ -118,423 +121,458 @@
    }
   },
   {
-   "enunciado": "Restrição verdadeira à difusão:",
+   "enunciado": "Lesão clara na difusão b1000 e clara no ADC. Outra, clara na difusão e escura no ADC. Qual é infarto novo?",
    "opcoes": [
-    "Alto sinal na DWI e baixo no ADC",
-    "Alto na DWI e alto no ADC",
-    "Baixo na DWI e baixo no ADC",
-    "Baixo na DWI e alto no ADC"
+    "A segunda",
+    "A primeira",
+    "As duas",
+    "Nenhuma",
+    "Só com realce"
    ],
    "correta": 0,
-   "explicacao": "T2 shine-through é alto no ADC.",
+   "explicacao": "**ADC baixo**: água **presa**. **Clara nos dois**: efeito **T2** (transparência), como edema ou lesão antiga. O ADC **pseudonormaliza** por volta de **7 a 10 dias**.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Restrição à difusão é típica de:",
+   "enunciado": "Quatro lesões com ADC baixo: pus, queratina, edema celular e muitas células. A que doenças correspondem, na ordem?",
    "opcoes": [
-    "AVC isquêmico agudo, abscesso e epidermoide",
-    "Cisto aracnoide",
-    "Edema vasogênico",
-    "Espaço perivascular"
+    "Abscesso, epidermoide, infarto, linfoma",
+    "Infarto, linfoma, abscesso, epidermoide",
+    "Linfoma, abscesso, epidermoide, infarto",
+    "Epidermoide, infarto, linfoma, abscesso",
+    "Abscesso, linfoma, epidermoide, infarto"
    ],
    "correta": 0,
-   "explicacao": "Também linfoma.",
+   "explicacao": "O mecanismo muda: **viscosidade**, **queratina**, **edema citotóxico**, **celularidade**. Também príon, sangue e desmielinização **ativa**. O valor sozinho não fecha a causa.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Diferencia epidermoide de cisto aracnoide:",
+   "enunciado": "Após cirurgia de cisto do ângulo pontocerebelar, há resto brilhante na difusão em volta do quinto nervo. Qual era a lesão?",
    "opcoes": [
-    "Restrição à difusão no epidermoide",
-    "Sinal de líquor em T2",
-    "Ausência de realce",
-    "Localização no APC"
+    "Epidermoide",
+    "Aracnoide",
+    "Schwannoma",
+    "Meningioma",
+    "Dermoide"
    ],
    "correta": 0,
-   "explicacao": "Ambos podem estar no APC.",
+   "explicacao": "**Restrição** prova **epidermoide** e acha **resíduo**. O **aracnoide** não restringe. O FLAIR do epidermoide é **sujo**. Artefato junto ao osso pode atrapalhar: usar técnica **sem** eco planar.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Hiperintenso em T1 sem contraste:",
+   "enunciado": "Três focos claros em T1 sem contraste: um some com supressão de gordura; um tem anel escuro na SWI; o outro é metástase de pele. O que têm?",
    "opcoes": [
-    "Meta-hemoglobina, gordura e melanina",
-    "Desoxi-hemoglobina",
-    "Hemossiderina",
-    "Ar"
+    "Gordura, sangue, melanina",
+    "Sangue, gordura, cálcio",
+    "Melanina, gordura, sangue",
+    "Proteína, sangue, gordura",
+    "Gordura, melanina, sangue"
    ],
    "correta": 0,
-   "explicacao": "Também manganês.",
+   "explicacao": "T1 **claro**: **gordura**, **meta-hemoglobina**, **melanina**, proteína, **manganês**, certos **cálcios** e gadolínio. **Supressão** e SWI separam. Fluxo lento também pode brilhar.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Hipersinal T1 bilateral no globo pálido em cirrótico:",
+   "enunciado": "Três pacientes com globo pálido claro em T1: cirrose, soldador, criança com nutrição pela veia. O que têm em comum?",
    "opcoes": [
-    "Depósito de manganês",
+    "Manganês",
+    "Cobre",
+    "Ferro",
+    "Cálcio",
+    "Mercúrio"
+   ],
+   "correta": 0,
+   "explicacao": "O **manganês** acumula por falha de **excreção** biliar ou excesso. TC **normal**. **Ferro**: T2 escuro (olho de tigre). **Cobre** (Wilson): T2 claro no putâmen. **NF1** também pode dar T1 claro.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "Vaso escuro em T2 passa a claro na artéria basilar. O que isso pode significar?",
+   "opcoes": [
+    "Fluxo parado",
+    "Fluxo normal",
+    "Cálcio na parede",
+    "Variante",
+    "Excesso de contraste"
+   ],
+   "correta": 0,
+   "explicacao": "O sangue **rápido** deixa **vazio**. Perda dele: **oclusão** ou fluxo muito **lento**. Outros **escuros** em T2: **desoxi-hemoglobina**, **hemossiderina**, **cálcio**, ferro, melanina, ar.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "Dois idosos com SWI: um tem pontos nos lobos; outro, nos tálamos. Por que usar a mesma sequência ao comparar exames?",
+   "opcoes": [
+    "O número muda com a técnica",
+    "O sangue some em dias",
+    "A SWI usa contraste",
+    "O T2 comum é melhor",
+    "Os pontos se movem"
+   ],
+   "correta": 0,
+   "explicacao": "A **SWI** mostra cerca do **dobro** de focos em relação ao GRE comum. **Campo**, eco e espessura mudam. **Lobar**: amiloide; **profundo**: pressão. Trauma: junção **cinzenta-branca**.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "RM com contraste: realce em ponto no assoalho do quarto ventrículo, atrás do bulbo, simétrico. O que é?",
+   "opcoes": [
+    "Área postrema",
+    "Metástase",
+    "Ependimoma",
+    "Placa ativa de esclerose",
+    "Abscesso"
+   ],
+   "correta": 0,
+   "explicacao": "Sem barreira: **área postrema**, **plexo**, **hipófise**, haste, **pineal**, eminência mediana e dura. T2 claro ali com soluço e vômitos: **NMOSD**.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "Dor de cabeça que surge ao ficar em pé: dura grossa em toda a volta, tonsilas baixas, hipófise grande. Operar Chiari?",
+   "opcoes": [
+    "Não; é falta de líquor",
+    "Sim; é Chiari I",
+    "Sim; é tumor",
+    "Não; é meningite",
+    "Sim; é cisto"
+   ],
+   "correta": 0,
+   "explicacao": "Na **hipotensão**, o encéfalo **desce**: **pontomesencefálico** estreito, coleções **subdurais**, veias cheias. Procurar **fuga** na coluna e tratar com **tampão** de sangue. Operar Chiari **piora**.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "Anel com abertura para o lado do córtex, em mulher de 30 anos. Que outras lesões têm anel completo e o que as separa?",
+   "opcoes": [
+    "Tumor e abscesso; difusão",
+    "Infarto e trauma; densidade na TC",
+    "Cisto e lipoma; T1",
+    "Aneurisma e DVA; ângio",
+    "Placa e gliose; realce"
+   ],
+   "correta": 0,
+   "explicacao": "**Anel aberto**: **desmielinização**. **Abscesso**: centro que **restringe**. **Tumor**: parede grossa e **perfusão** alta. Metástase: junção **cinzenta-branca**.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "Hematoma de 62 UH hoje. Sem novo sangramento, quando ele deve ficar parecido com o cérebro?",
+   "opcoes": [
+    "1 a 3 semanas",
+    "6 horas",
+    "2 dias",
+    "3 meses",
+    "1 ano"
+   ],
+   "correta": 0,
+   "explicacao": "Sangue novo: **50 a 70 UH**. Perde cerca de **1,5 UH** por dia. **Isodenso**: subagudo. **Hipodenso**: crônico. **Hiperagudo** pode ser menos denso, antes do **coágulo** retrair.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "Criança sob anestesia com 100% de oxigênio: sulcos claros no FLAIR, SWI e difusão normais. O que é?",
+   "opcoes": [
+    "Efeito do oxigênio",
     "Hemorragia",
-    "Calcificação sempre",
-    "Kernicterus"
+    "Meningite",
+    "Carcinomatose",
+    "Trombose"
    ],
    "correta": 0,
-   "explicacao": "Hepatopatia crônica.",
+   "explicacao": "O **oxigênio** encurta o T1 do líquor e o FLAIR **não** o anula. **Hemorragia**: SWI escura. **Meningite**: realce. Também **metal**, propofol, contraste em **insuficiência renal**.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Hipointensos em T2:",
+   "enunciado": "Homem de 50 anos: grupo de cistos de até 18 mm no mesencéfalo, com líquor em todas as sequências, tecido em volta normal. O que fazer?",
    "opcoes": [
-    "Desoxi-hemoglobina, hemossiderina, cálcio e fluxo rápido",
-    "Edema e gliose",
-    "Líquor",
-    "Desmielinização"
+    "Nada, em geral",
+    "Biópsia",
+    "Albendazol",
+    "Radioterapia local",
+    "Ressecção"
    ],
    "correta": 0,
-   "explicacao": "Flow void.",
+   "explicacao": "**Espaços perivasculares** tumefativos: mesencéfalo e **núcleos da base**. **FLAIR** apaga, sem realce. **Lacuna**: borda clara no FLAIR. **Cisticerco**: ponto dentro.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Sequência mais sensível a micro-hemorragias:",
+   "enunciado": "Ventrículos laterais e terceiro grandes; quarto normal. Onde está o bloqueio, e que sequência o mostra?",
    "opcoes": [
-    "SWI/T2*-GRE",
-    "FLAIR",
-    "T1",
-    "DWI"
+    "Aqueduto; T2 volumétrica",
+    "Monro; SWI",
+    "Luschka; difusão",
+    "Granulações; T1",
+    "Cisterna magna; TC"
    ],
    "correta": 0,
-   "explicacao": "Angiopatia amiloide, LAD.",
+   "explicacao": "Caminho: laterais, **Monro**, terceiro, **aqueduto**, quarto, **Luschka e Magendie**. **Membrana** ou tumor do **teto** do mesencéfalo. **Terceiroventriculostomia** é opção.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Estruturas que realçam normalmente por não terem barreira hematoencefálica:",
+   "enunciado": "Quatro ventrículos grandes, com cisternas da base pequenas e quarto em forma de balão. O bloqueio pode estar onde?",
    "opcoes": [
-    "Plexo coroide, hipófise e pineal",
-    "Substância branca",
-    "Córtex",
-    "Núcleos da base"
-   ],
-   "correta": 0,
-   "explicacao": "Também area postrema.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "Realce paquimeníngeo difuso e liso com descida das tonsilas:",
-   "opcoes": [
-    "Hipotensão liquórica",
-    "Meningite bacteriana",
-    "Carcinomatose leptomeníngea",
-    "Sarcoidose"
-   ],
-   "correta": 0,
-   "explicacao": "Dural.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "Realce anelar incompleto (aberto para o córtex) sugere:",
-   "opcoes": [
-    "Desmielinização",
-    "Abscesso",
-    "Glioblastoma",
-    "Metástase"
-   ],
-   "correta": 0,
-   "explicacao": "Sinal do anel aberto.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "Densidade do sangue agudo na TC:",
-   "opcoes": [
-    "50–70 UH",
-    "0–10 UH",
-    "−100 UH",
-    "> 200 UH"
-   ],
-   "correta": 0,
-   "explicacao": "Pode ser isodenso em anemia grave.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "Hipersinal sulcal no FLAIR pode ocorrer em:",
-   "opcoes": [
-    "HSA, meningite e oxigênio suplementar",
-    "Esclerose mesial",
-    "Cavum do septo",
-    "Espaço perivascular"
-   ],
-   "correta": 0,
-   "explicacao": "Também artefato.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "Espaços perivasculares de Virchow-Robin:",
-   "opcoes": [
-    "Sinal de líquor em todas as sequências",
-    "Restringem difusão",
-    "Realçam",
-    "Hiperintensos no FLAIR sempre"
-   ],
-   "correta": 0,
-   "explicacao": "Variante normal.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "Fluxo do líquor: do terceiro para o quarto ventrículo passa pelo:",
-   "opcoes": [
-    "Aqueduto cerebral",
-    "Forame de Monro",
-    "Forame de Magendie",
-    "Forame de Luschka"
-   ],
-   "correta": 0,
-   "explicacao": "Estenose de aqueduto.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "Forames de saída do quarto ventrículo:",
-   "opcoes": [
-    "Luschka (laterais) e Magendie (mediano)",
+    "Saídas do quarto ventrículo",
     "Monro",
     "Aqueduto",
-    "Forame magno"
+    "Terceiro ventrículo",
+    "Seio reto"
    ],
    "correta": 0,
-   "explicacao": "Para as cisternas.",
+   "explicacao": "**Luschka** (dois, laterais) e **Magendie** (um, mediano). Fecham após **infecção**, sangue ou por membrana. Na **comunicante**, o bloqueio é **depois**: absorção.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Volume total aproximado de líquor no adulto:",
+   "enunciado": "Adulto produz cerca de 500 mL de líquor por dia e tem 150 mL no total. Quantas vezes o líquor é trocado em 24 horas?",
    "opcoes": [
-    "~150 mL",
-    "~1.500 mL",
-    "~15 mL",
-    "~500 mL"
+    "3 a 4",
+    "1",
+    "10",
+    "20",
+    "Menos de 1"
    ],
    "correta": 0,
-   "explicacao": "Produção ~500 mL/dia.",
+   "explicacao": "500 ÷ 150 = **3,3**. Cerca de **25 mL** nos ventrículos. Se o dreno dá **20 mL por hora**, quase toda a produção sai por ele. O **plexo** produz a maior parte.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Apagamento das cisternas perimesencefálicas indica:",
+   "enunciado": "TC de trauma: cisternas em volta do mesencéfalo somem, com pupila esquerda grande. Que lobo desceu, e que nervo foi pressionado?",
    "opcoes": [
-    "Hipertensão intracraniana/herniação",
-    "Atrofia",
-    "Normalidade",
-    "Hidrocefalia de pressão normal"
+    "Temporal; terceiro",
+    "Frontal; segundo",
+    "Occipital; sexto",
+    "Cerebelo; décimo",
+    "Parietal; quarto"
    ],
    "correta": 0,
-   "explicacao": "Emergência.",
+   "explicacao": "Na herniação **uncal**, o **terceiro** nervo e a cerebral **posterior** são comprimidos. O pedúnculo **oposto** pode bater no tentório: sinal **falso** de lado. Emergência.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Sinal do ômega (botão da mão) identifica:",
+   "enunciado": "Mapa pré-operatório: saliência em ômega no axial alto. Tumor está logo atrás do sulco posterior a ela. Que função está em risco?",
    "opcoes": [
-    "Giro pré-central",
-    "Giro do cíngulo",
-    "Ínsula",
-    "Hipocampo"
+    "Sensibilidade da mão",
+    "Movimento da mão",
+    "Fala",
+    "Visão",
+    "Audição"
    ],
    "correta": 0,
-   "explicacao": "Sulco central atrás.",
+   "explicacao": "O **ômega** está no giro **pré-central** (mão **motora**). O sulco **central** fica atrás dele; depois, o **pós-central**: sensibilidade. **RM funcional** e tractografia confirmam.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Lesão extra-axial caracteriza-se por:",
+   "enunciado": "Massa com córtex dobrado para dentro e vasos entre ela e o cérebro. Que lista de hipóteses usar?",
    "opcoes": [
-    "Fenda liquórica, base dural e deslocamento do córtex",
-    "Expansão do giro",
-    "Restrição sempre",
-    "Localização na substância branca"
+    "Meningioma, metástase dural, schwannoma",
+    "Glioma, linfoma, abscesso",
+    "Infarto, desmielinização, encefalite",
+    "Cavernoma, DVA, telangiectasia",
+    "Ependimoma, papiloma, meduloblastoma"
    ],
    "correta": 0,
-   "explicacao": "Meningioma.",
+   "explicacao": "**Extra-axial**: **fenda** de líquor, base na **dura**, córtex **empurrado**. **Intra-axial**: córtex **alargado** e em volta da massa. Define a via e a biópsia.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Cápsula interna separa o núcleo lentiforme do:",
+   "enunciado": "Infarto de 12 mm entre o tálamo e o lentiforme, com fraqueza pura de um lado. Que parte da cápsula?",
    "opcoes": [
-    "Tálamo e caudado",
+    "Ramo posterior",
+    "Ramo anterior",
+    "Joelho",
+    "Externa",
+    "Extrema"
+   ],
+   "correta": 0,
+   "explicacao": "O **ramo posterior** leva o **corticoespinhal** e separa **tálamo** do **lentiforme**. O **anterior** separa **caudado** do lentiforme. **Joelho**: face. Supridos por **lenticuloestriadas** e **corióidea anterior**.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "Lesão no putâmen e no caudado, com globo pálido normal. Que nome conjunto têm os dois doentes?",
+   "opcoes": [
+    "Estriado",
+    "Lentiforme",
+    "Tálamo",
     "Claustro",
-    "Ínsula",
-    "Hipocampo"
+    "Amígdala"
    ],
    "correta": 0,
-   "explicacao": "Ramo posterior: corticoespinhal.",
+   "explicacao": "**Estriado** = **caudado + putâmen** (mesma origem). **Lentiforme** = **putâmen + pálido** (mesma forma). Doenças escolhem: **hipóxia e príon**: estriado; **monóxido**: pálido.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Núcleo lentiforme é formado por:",
+   "enunciado": "Epilepsia do lobo temporal com RM comum normal. O que o protocolo dedicado muda no corte?",
    "opcoes": [
-    "Putâmen e globo pálido",
-    "Caudado e putâmen",
-    "Tálamo e caudado",
-    "Claustro e putâmen"
+    "Coronal ao hipocampo",
+    "Axial de 5 mm",
+    "Sagital da coluna",
+    "Coronal paralelo à face",
+    "Axial da órbita"
    ],
    "correta": 0,
-   "explicacao": "Corpo estriado = caudado + putâmen.",
+   "explicacao": "Cortes **perpendiculares** ao **eixo longo** permitem comparar os lados. **T2** de alta resolução, **FLAIR 3D** e **T1 3D** de 1 mm (protocolo **HARNESS**). Achar também **displasia**.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Melhor plano para avaliar hipocampo na epilepsia:",
+   "enunciado": "Hipocampo esquerdo pequeno, claro em FLAIR, sem camadas visíveis, fórnix fino. O que mais deve ser procurado no mesmo exame?",
    "opcoes": [
-    "Coronal perpendicular ao eixo longo",
-    "Sagital",
-    "Axial paralelo ao palato",
-    "Oblíquo ao corpo caloso"
-   ],
-   "correta": 0,
-   "explicacao": "Esclerose mesial.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "Esclerose mesial temporal na RM:",
-   "opcoes": [
-    "Atrofia + hipersinal T2/FLAIR do hipocampo",
-    "Realce anelar",
-    "Restrição",
-    "Calcificação"
-   ],
-   "correta": 0,
-   "explicacao": "Perda da arquitetura interna.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "Mielinização progride:",
-   "opcoes": [
-    "Caudal→cranial, posterior→anterior, central→periférico",
-    "Cranial→caudal",
-    "Anterior→posterior",
-    "Periférico→central"
-   ],
-   "correta": 0,
-   "explicacao": "Sensitivas antes das motoras.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "Sequência mais útil para avaliar mielinização nos primeiros 6 meses:",
-   "opcoes": [
-    "T1",
-    "T2",
-    "FLAIR",
-    "DWI"
-   ],
-   "correta": 0,
-   "explicacao": "T2 depois de 6 meses.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "Esplênio do corpo caloso mieliniza em T1 por volta de:",
-   "opcoes": [
-    "4 meses",
-    "2 anos",
-    "Ao nascimento",
-    "10 anos"
-   ],
-   "correta": 0,
-   "explicacao": "Joelho ~6 meses.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "No neonato, a substância branca em T2 é:",
-   "opcoes": [
-    "Mais clara que a cinzenta",
-    "Mais escura que a cinzenta",
-    "Igual",
-    "Sem sinal"
-   ],
-   "correta": 0,
-   "explicacao": "Inversão em relação ao adulto.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "Ponto brilhante em T1 na sela corresponde à:",
-   "opcoes": [
-    "Neuro-hipófise",
-    "Adeno-hipófise",
-    "Haste",
-    "Quiasma"
-   ],
-   "correta": 0,
-   "explicacao": "Vasopressina.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "Calcificação pineal é suspeita quando:",
-   "opcoes": [
-    "Antes dos 6 anos",
-    "Após os 10 anos",
-    "Em idosos",
-    "Nunca"
-   ],
-   "correta": 0,
-   "explicacao": "Germinoma, pineoblastoma.",
-   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
-  },
-  {
-   "enunciado": "Granulações aracnoides nos seios venosos podem simular:",
-   "opcoes": [
-    "Trombose venosa",
+    "Segunda lesão",
     "Aneurisma",
-    "Meningioma",
+    "Trombose venosa",
+    "Cisto pineal",
+    "Chiari"
+   ],
+   "correta": 0,
+   "explicacao": "**Esclerose mesial**: **atrofia**, **sinal** alto e perda da **arquitetura**. **Dupla** patologia (displasia, tumor) em cerca de **15%** muda a cirurgia. Pode ser dos **dois** lados.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "RM de bebê: cápsula interna posterior mielinizada, lobo frontal ainda não. Qual é a ordem que explica?",
+   "opcoes": [
+    "De baixo para cima e de trás para a frente",
+    "De cima para baixo e da frente para trás",
+    "Da periferia ao centro",
+    "Da direita para a esquerda",
+    "Toda ao mesmo tempo"
+   ],
+   "correta": 0,
+   "explicacao": "Também do **centro** para a **periferia**, e **sensitivas** antes de motoras. Ao nascer: **tronco** dorsal, **ramo posterior**. **Frontais** e polos **temporais** por último.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "Bebê de 4 meses e outro de 14 meses com suspeita de atraso na mielina. Que sequência avalia melhor cada um?",
+   "opcoes": [
+    "T1; T2",
+    "T2; T1",
+    "FLAIR; T1",
+    "SWI; T2",
+    "Difusão; SWI"
+   ],
+   "correta": 0,
+   "explicacao": "**T1** até **6 a 8 meses** (mielina fica **clara**); **T2** entre **6 e 18 a 24** (fica **escura**). O **FLAIR** engana antes dos **2 anos**. Usar a idade **corrigida** no prematuro.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "Bebê a termo de 7 meses: esplênio e joelho do corpo caloso ainda escuros em T1. O que dizer?",
+   "opcoes": [
+    "Atrasada",
+    "Normal",
+    "Adiantada",
+    "Agenesia",
     "Hemorragia"
    ],
    "correta": 0,
-   "explicacao": "Sinal de líquor.",
+   "explicacao": "Em **T1**: **esplênio** aos **4 meses**, **joelho** aos **6**. Em T2: cerca de **6** e **8**. Aos 7 meses, os dois deviam estar **claros** em T1. Procurar **leucodistrofia** ou lesão ao nascer.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Variante comum do polígono de Willis:",
+   "enunciado": "RM de recém-nascido lida por quem só vê adultos: laudo de leucodistrofia por branca clara em T2. Qual o erro?",
    "opcoes": [
-    "Artéria cerebral posterior fetal",
-    "Ausência da carótida interna",
-    "Duplicação da basilar sempre",
-    "Ausência do polígono"
+    "É normal na idade",
+    "O aparelho falhou",
+    "É edema de parto",
+    "É infecção",
+    "É hemorragia"
    ],
    "correta": 0,
-   "explicacao": "Polígono completo é minoria.",
+   "explicacao": "No **neonato**, a branca tem mais **água** e pouca mielina: **T2 claro** e **T1 escuro**, o **inverso** do adulto. Por volta de **10 a 12 meses**, o contraste se inverte.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Perfusão por RM (DSC) ajuda a diferenciar:",
+   "enunciado": "Criança com muita sede e urina: falta o ponto claro na parte de trás da sela, e a haste mede 5 mm. O que pensar?",
    "opcoes": [
-    "Progressão tumoral de radionecrose",
-    "Cisto de abscesso",
-    "Gordura de sangue",
-    "Cálcio de ar"
+    "Germinoma ou histiocitose",
+    "Adenoma produtor de prolactina",
+    "Meningioma",
+    "Cisto pineal",
+    "Aneurisma"
    ],
    "correta": 0,
-   "explicacao": "rCBV alto no tumor.",
+   "explicacao": "O ponto vem da **vasopressina** na **neuro-hipófise**. Falta no **diabetes insípido** central. **Haste grossa** (acima de **3 mm**): **germinoma**, **histiocitose**. Ponto fora do lugar: neuro-hipófise **ectópica**.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "Espectroscopia em tumor:",
+   "enunciado": "TC de menino de 4 anos com cálcio na pineal de 6 mm. O pai pergunta se é normal como o dele. O que responder?",
    "opcoes": [
-    "Colina elevada e NAA reduzido",
-    "NAA elevado",
-    "Colina reduzida",
-    "Sem alteração"
+    "Nessa idade, precisa de RM",
+    "É normal em qualquer idade",
+    "Só se tiver dor",
+    "Precisa de cirurgia já",
+    "É sinal de infecção"
    ],
    "correta": 0,
-   "explicacao": "Lactato em necrose.",
+   "explicacao": "Antes dos **5 a 6 anos** é incomum. **Pineoblastoma** e **germinativos** calcificam. No **adulto**, é regra. Olhar **hidrocefalia** e o teto do **mesencéfalo**.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "BTIP-BM (2020): sequência T1 pré e pós-contraste recomendada:",
+   "enunciado": "Venografia: falha redonda de 6 mm no seio transverso, com sinal de líquor e veia que entra nela. O que é?",
    "opcoes": [
-    "T1 3D gradiente-eco com inversão-recuperação",
-    "T1 2D spin-echo apenas",
-    "T2* apenas",
-    "FLAIR pós"
+    "Granulação",
+    "Trombo",
+    "Metástase",
+    "Aneurisma dural",
+    "Fístula"
    ],
    "correta": 0,
-   "explicacao": "Parâmetros pareados.",
+   "explicacao": "**Granulação**: **redonda**, **líquor**, na parte **lateral** do transverso. **Trombo**: **alongado**, T1 claro ou SWI escura, alarga o seio. **Hipoplasia** de um seio também engana.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   },
   {
-   "enunciado": "AJR 2024 sobre deposição de gadolínio:",
+   "enunciado": "Oclusão da carótida interna direita e infarto também no lobo occipital direito. Que variante explica?",
    "opcoes": [
-    "Ocorre com todos os agentes, sem efeito adverso demonstrado",
-    "Só ocorre com macrocíclicos",
-    "Causa doença comprovada",
-    "Não existe"
+    "Posterior fetal",
+    "Artéria trigeminal",
+    "Basilar dupla",
+    "Comunicante anterior ausente",
+    "Vertebral fina"
    ],
    "correta": 0,
-   "explicacao": "Lineares depositam mais.",
+   "explicacao": "Na forma **fetal** (**15% a 30%**), a **posterior** vem da **carótida** pela comunicante. O polígono **completo** é minoria. Muda a leitura de **território** e o risco na cirurgia.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "Realce novo no local irradiado há 9 meses: volume sanguíneo relativo de 0,7. O que favorece, e o que faria com 3,5?",
+   "opcoes": [
+    "Radionecrose; pensar em tumor",
+    "Tumor; pensar em necrose",
+    "Infecção; pensar em infarto",
+    "Infarto; pensar em tumor",
+    "Tumor; pensar em abscesso"
+   ],
+   "correta": 0,
+   "explicacao": "A **perfusão** **alta** indica vasos do **tumor**. **Baixa**: **necrose**. Contraste que **vaza** e sangue alteram: usar correção. Mistura dos dois é comum.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "Espectroscopia: colina alta, NAA baixo e pico duplo invertido em 1,3 ppm com eco de 144 ms. O que é o pico?",
+   "opcoes": [
+    "Lactato",
+    "Lipídio",
+    "Creatina",
+    "Mioinositol",
+    "Alanina"
+   ],
+   "correta": 0,
+   "explicacao": "**Colina**: membranas. **NAA**: neurônio. **Lactato**: metabolismo sem oxigênio, **invertido** em eco de **135 a 144**. **Alanina**: meningioma. **2-hidroxiglutarato**: **IDH** mutado.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "Estudo com metástases usa T1 3D antes e spin-eco 2D depois do contraste. Que recomendação do BTIP-BM (2020) foi quebrada?",
+   "opcoes": [
+    "T1 igual antes e depois",
+    "Uso de aparelho de 7 T",
+    "Corte de 5 mm",
+    "Dose dupla",
+    "Exame sem FLAIR nem T2"
+   ],
+   "correta": 0,
+   "explicacao": "Recomenda **T1 3D** gradiente-eco com **inversão**, **igual** antes e depois, com voxel de até **1,5 mm**. Permite **subtração** e medida. **Spin-eco 3D** acha lesões menores.",
+   "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
+  },
+  {
+   "enunciado": "Paciente fez 12 RM com gadolínio e leu que ele fica no cérebro. O que a evidência resumida em 2024 permite dizer?",
+   "opcoes": [
+    "Fica um pouco, sem dano provado",
+    "Não fica nada",
+    "Causa demência",
+    "Só fica com agente macrocíclico",
+    "Causa epilepsia"
+   ],
+   "correta": 0,
+   "explicacao": "Todos deixam **traços**; os **lineares**, mais, em **denteado** e pálido (T1 claro). **Sem** efeito clínico demonstrado. Preferir **macrocíclico** e usar só quando **muda** a conduta.",
    "ref": "Neuroanatomia e técnicas (complementar ao Osborn)"
   }
  ],

@@ -4,15 +4,16 @@
    "id": "img-acm-densa",
    "tema": "AVC isquêmico",
    "modalidade": "TC",
-   "enunciado": "Paciente de 74 anos com hemiparesia direita e afasia de início há 2 horas. TC sem contraste (corte basal à esquerda, corte supraventricular à direita). O achado mais relevante do corte basal indica:",
+   "enunciado": "Observe a artéria densa. Que achado, em outro paciente sem déficit, explicaria artérias densas dos dois lados?",
    "opcoes": [
-    "Trombo no segmento M1 da artéria cerebral média esquerda (sinal da ACM hiperdensa)",
-    "Calcificação aterosclerótica sem significado agudo",
-    "Hemorragia subaracnóidea na fissura sylviana",
-    "Aneurisma gigante trombosado da ACM"
+    "Hematócrito alto",
+    "Trombo duplo",
+    "Anemia",
+    "Hipotensão do líquor",
+    "Baixa glicose"
    ],
    "correta": 0,
-   "explicacao": "A ACM esquerda está espontaneamente hiperdensa, linear, no trajeto de M1: é o trombo agudo. O sinal tem alta especificidade e baixa sensibilidade, indica oclusão de grande vaso e deve levar à angio-TC para avaliar trombectomia. A HSA ocuparia as cisternas e sulcos, e não um segmento tubular.",
+   "explicacao": "O **trombo** em **M1** deixa **um** lado mais denso, com quadro **agudo**. **Hematócrito** alto ou **cálcio** na parede: dois lados. Próximo passo: **angio-TC** e avaliar **trombectomia**.",
    "novidade": "Com a ampliação das janelas de trombectomia (até 24 h com seleção por imagem, e estudos recentes em grandes infartos com ASPECTS baixo), o laudo da TC inicial deve trazer o ASPECTS e apontar o sinal da artéria hiperdensa.",
    "img": {
     "src": "img/neuro_acm_densa.jpg",
@@ -26,15 +27,16 @@
    "id": "img-avc-dwi",
    "tema": "AVC isquêmico",
    "modalidade": "RM",
-   "enunciado": "RM 6 horas após déficit motor súbito no membro superior esquerdo. Sequência de difusão (b = 1000). O achado é mais compatível com:",
+   "enunciado": "Observe a difusão após 6 horas. O FLAIR da mesma área é normal. O que essa diferença permite estimar?",
    "opcoes": [
-    "Infarto agudo cortical e subcortical no território da ACM direita",
-    "Edema vasogênico ao redor de metástase",
-    "Placa desmielinizante aguda",
-    "Encefalite herpética"
+    "Início há até 4,5 horas",
+    "Início há mais de 3 dias",
+    "Lesão antiga",
+    "Lesão por tumor",
+    "Encefalite"
    ],
    "correta": 0,
-   "explicacao": "Hipersinal em difusão restrito a um território arterial, acometendo córtex e substância branca subjacente, com quadro súbito: infarto agudo. A confirmação é o hipossinal no mapa de ADC. O edema vasogênico não restringe; a encefalite herpética acomete o lobo temporal medial e a ínsula.",
+   "explicacao": "O **desencontro** difusão-FLAIR indica infarto **recente** e ajuda no AVC do **despertar** (estudo WAKE-UP). O FLAIR costuma ficar positivo após **4,5 a 6 h**. Conferir **ADC** baixo.",
    "img": {
     "src": "img/neuro_avc_dwi.jpg",
     "fonte": "https://commons.wikimedia.org/wiki/File:DWI_MRI_of_a_cerebral_infarction.jpg",
@@ -44,15 +46,16 @@
    }
   },
   {
-   "enunciado": "RM com hipersinal na difusão e ADC baixo na face medial do lobo frontal esquerdo e TOF com amputação de um vaso. Território e déficit esperado:",
+   "enunciado": "Observe a restrição na face medial do frontal esquerdo. Além da fraqueza da perna direita, que alteração de comportamento é típica?",
    "opcoes": [
-    "ACA esquerda; déficit crural à direita",
-    "ACM esquerda; afasia e déficit braquiofacial",
-    "ACP esquerda; hemianopsia",
-    "PICA; Wallenberg"
+    "Abulia",
+    "Afasia de Wernicke",
+    "Negligência à esquerda",
+    "Alucinação visual",
+    "Riso forçado"
    ],
    "correta": 0,
-   "explicacao": "Face medial frontal = ACA.",
+   "explicacao": "A **cerebral anterior** irriga o **lóbulo paracentral** (perna) e o **cíngulo**: **abulia**, incontinência. **Wernicke**: divisão inferior da **média**. Pode vir de **vasoespasmo** ou herniação **subfalcina**.",
    "ref": "Osborn — Anatomia arterial e acidentes vasculares",
    "img": {
     "src": "img/neuro_infarto_aca.jpg",
@@ -63,15 +66,16 @@
    }
   },
   {
-   "enunciado": "Idosa com vertigem e ataxia. RM mostra restrição à difusão na face inferomedial do hemisfério cerebelar esquerdo. Artéria acometida:",
+   "enunciado": "Observe a restrição no cerebelo inferior. No terceiro dia, sonolência. O que a TC de urgência deve responder?",
    "opcoes": [
-    "Cerebelar posteroinferior (PICA)",
-    "Cerebelar superior",
-    "Cerebral média",
-    "Coroidea anterior"
+    "O quarto ventrículo fechou?",
+    "Há aneurisma?",
+    "Há cálcio na pineal ou plexo?",
+    "Há fratura?",
+    "Há sinusite?"
    ],
    "correta": 0,
-   "explicacao": "Face inferior do cerebelo.",
+   "explicacao": "O **edema** do infarto **cerebelar** comprime o **quarto ventrículo** e o tronco: **hidrocefalia**, descompressão. Território da **PICA**: inferior e **bulbo lateral**. Investigar **dissecção** vertebral.",
    "ref": "Osborn — Anatomia arterial e acidentes vasculares",
    "img": {
     "src": "img/neuro_infarto_pica.jpg",
@@ -82,15 +86,16 @@
    }
   },
   {
-   "enunciado": "TC mostra hipodensidade na face superior do hemisfério cerebelar direito. Território:",
+   "enunciado": "Observe a hipodensidade na parte de cima do cerebelo. De que vaso sai a artéria desse território, e que nervo passa logo acima dela?",
    "opcoes": [
-    "Artéria cerebelar superior",
-    "PICA",
-    "AICA",
-    "Artéria basilar perfurante"
+    "Basilar; oculomotor",
+    "Vertebral; hipoglosso",
+    "Carótida; óptico",
+    "Basilar; facial",
+    "Vertebral; acessório"
    ],
    "correta": 0,
-   "explicacao": "Face superior do cerebelo.",
+   "explicacao": "A **cerebelar superior** sai perto da **ponta da basilar**; o **terceiro nervo** passa entre ela e a cerebral **posterior**. **AICA**: anterior e orelha interna. **PICA**: vertebral, face inferior.",
    "ref": "Osborn — Anatomia arterial e acidentes vasculares",
    "img": {
     "src": "img/neuro_infarto_aca_superior_cerebelar.jpg",
@@ -101,15 +106,16 @@
    }
   },
   {
-   "enunciado": "Paresia isolada aguda do III nervo à direita. RM com pequeno foco de restrição à difusão no mesencéfalo, à frente do aqueduto. Diagnóstico:",
+   "enunciado": "Observe o foco no mesencéfalo. Se a pupila estivesse poupada, em diabético, e a RM fosse normal, qual seria a hipótese?",
    "opcoes": [
-    "Infarto do núcleo do oculomotor",
+    "Isquemia do próprio nervo",
     "Aneurisma da comunicante posterior",
-    "Esclerose múltipla obrigatoriamente",
-    "Tumor da pineal"
+    "Tumor da pineal",
+    "Trombose do cavernoso",
+    "Herniação uncal"
    ],
    "correta": 0,
-   "explicacao": "Infartos pequenos do tronco explicam paresias isoladas.",
+   "explicacao": "O infarto do **núcleo** ou do fascículo aparece na **difusão**. Na neuropatia **diabética**, a **pupila** costuma ser poupada, pois as fibras ficam na **superfície**. **Pupila** grande: excluir **aneurisma**.",
    "ref": "Osborn — Anatomia arterial e acidentes vasculares",
    "img": {
     "src": "img/neuro_isquemia_nucleo_oculomotor.jpg",
@@ -120,15 +126,16 @@
    }
   },
   {
-   "enunciado": "Infarto cortical de alguns dias com restrição à difusão e realce giriforme em T1 com contraste. Interpretação:",
+   "enunciado": "Observe o realce dos giros. Que intervalo desde o déficit combina com esse achado, e o que não confundir com ele?",
    "opcoes": [
-    "Evolução esperada do infarto subagudo (quebra da barreira)",
-    "Tumor infiltrativo",
-    "Encefalite",
-    "Metástase"
+    "Duas semanas; tumor",
+    "Uma hora; hemorragia",
+    "Um ano; cicatriz",
+    "Dez minutos; crise",
+    "Cinco anos; meningite"
    ],
    "correta": 0,
-   "explicacao": "Realce em 2 dias a 2 meses.",
+   "explicacao": "Regra dos **2**: realce começa por volta de **2 dias**, máximo em **2 semanas**, some em **2 meses**. Além disso, suspeitar de outra causa. **Território** e forma de **giro** apontam infarto.",
    "ref": "Osborn — Anatomia arterial e acidentes vasculares",
    "img": {
     "src": "img/neuro_infarto_cortical_realce.jpg",
@@ -139,15 +146,16 @@
    }
   },
   {
-   "enunciado": "Angio-TC mostra segmento A1 da ACA esquerda duplicado em parte do trajeto. Achado:",
+   "enunciado": "Observe o segmento duplicado do A1. Como diferenciar da duplicação verdadeira?",
    "opcoes": [
-    "Fenestração arterial (variante)",
-    "Dissecção",
-    "Vasoespasmo",
-    "Trombo"
+    "Os dois canais se juntam de novo",
+    "Há dois vasos de origens separadas",
+    "Um dos canais tem trombo",
+    "Há veia ao lado",
+    "Há cálcio na parede"
    ],
    "correta": 0,
-   "explicacao": "Variante; aneurisma pode ocorrer na borda.",
+   "explicacao": "**Fenestração**: divisão com origem **única** e reunião. **Duplicação**: origens **distintas**. Pode haver **aneurisma** na borda. Não confundir com **dissecção**. Mais comum na **basilar** e na comunicante anterior.",
    "ref": "Osborn — Anatomia arterial e acidentes vasculares",
    "img": {
     "src": "img/neuro_fenestracao_a1.jpg",
@@ -158,15 +166,16 @@
    }
   },
   {
-   "enunciado": "O ADC do infarto isquêmico pseudonormaliza aproximadamente em:",
+   "enunciado": "RM no 12º dia do déficit: difusão clara, ADC igual ao normal, T2 claro. Como relatar?",
    "opcoes": [
-    "1 a 2 semanas",
-    "1 hora",
-    "6 meses",
-    "24 horas"
+    "Infarto subagudo",
+    "Infarto de 2 horas",
+    "Lesão sem relação com isquemia",
+    "Infarto de 1 ano",
+    "Edema vasogênico puro"
    ],
    "correta": 0,
-   "explicacao": "Difusão pode seguir clara por efeito T2.",
+   "explicacao": "O **ADC** cai em minutos, **pseudonormaliza** entre **7 e 15 dias** e depois sobe. A difusão segue clara por efeito **T2**. **Crônico**: ADC alto e cavidade. **Realce** apoia subagudo.",
    "ref": "Osborn — Anatomia arterial e acidentes vasculares"
   }
  ],

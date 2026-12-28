@@ -122,13 +122,14 @@
   {
    "enunciado": "Um CR com pixel de 0,05 mm e um painel com pixel de 0,10 mm são comparados com a mesma dose. O painel mostrou melhor as calcificações sutis. A explicação é:",
    "opcoes": [
-    "A DQE maior do painel compensa a amostragem grosseira",
-    "O pixel de 0,10 mm tem limite de Nyquist maior que o de 0,05 mm",
-    "O CR não registra fótons abaixo de 20 keV",
-    "O painel aplica compressão adicional à mama"
+    "A DQE maior do painel",
+    "O Nyquist maior do painel",
+    "O pixel menor do CR reduz a nitidez",
+    "A dose maior no painel",
+    "O CR não registra cálcio"
    ],
    "correta": 0,
-   "explicacao": "A visibilidade depende da relação contraste-ruído na frequência do detalhe, não só do tamanho do pixel. O CR aproveita menos fótons e a leitura a laser espalha luz. O Nyquist do pixel de 0,05 mm é maior (10 contra 5 pl/mm), mas isso não basta.",
+   "explicacao": "A visibilidade depende da relação **contraste-ruído** na frequência do detalhe, não só do **pixel**. O CR aproveita menos fótons e a leitura a **laser** espalha luz. O **Nyquist** do pixel de 0,05 mm é maior (**10** contra **5 pl/mm**), mas isso não basta.",
    "ref": "Bases Físicas e Tecnológicas (CBR), cap. 4"
   },
   {
