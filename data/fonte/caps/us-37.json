@@ -16,39 +16,42 @@
  ],
  "questoes": [
   {
-   "enunciado": "Malformação congênita grave mais frequente:",
+   "enunciado": "Entre as malformações graves do recém-nascido, qual a mais frequente e que proporção de nascidos vivos atinge?",
    "opcoes": [
-    "Cardiopatia congênita",
-    "Defeito do tubo neural",
-    "Fenda labial",
-    "Gastrosquise"
+    "Cardiopatia; 6 a 8 por mil",
+    "Defeito do tubo neural; 6 a 8 por mil",
+    "Fenda palatina; 20 por mil",
+    "Cardiopatia; 1 por 10 mil",
+    "Hérnia diafragmática; 5 por mil"
    ],
    "correta": 0,
-   "explicacao": "6-8/1.000.",
+   "explicacao": "A **cardiopatia** atinge **6 a 8 por mil**, cerca de metade com relevância clínica. É importante causa de morte **infantil** e muito perdida no pré-natal sem **vias de saída**.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Por que o rastreamento cardíaco fetal é universal?",
+   "enunciado": "Serviço só examina o coração fetal com cuidado em gestantes diabéticas ou com história familiar. O que se perde?",
    "opcoes": [
-    "A maioria das cardiopatias ocorre em gestações sem fator de risco",
-    "Todas são letais",
-    "Só o pré-natal diagnostica",
-    "É obrigatório por lei apenas"
+    "A maioria dos casos",
+    "Só os casos leves",
+    "Nenhum caso grave",
+    "Só as arritmias",
+    "Só casos com trissomia"
    ],
    "correta": 0,
-   "explicacao": "Baixo risco.",
+   "explicacao": "A maior parte das cardiopatias ocorre em gestação de **baixo risco**. O rastreio é para **todas**: situs, **quatro câmaras, vias de saída, três vasos e traqueia** (ISUOG, 2023).",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Shunt fetal que leva sangue da veia umbilical à VCI desviando do fígado:",
+   "enunciado": "Sangue oxigenado da placenta chega rápido ao coração esquerdo. Por qual sequência de passagens?",
    "opcoes": [
-    "Ducto venoso",
-    "Forame oval",
-    "Canal arterial",
-    "Úraco"
+    "Ducto venoso e forame oval",
+    "Canal arterial e forame oval",
+    "Ducto venoso e canal arterial",
+    "Veia porta e canal arterial",
+    "Veia ázigos e forame oval"
    ],
    "correta": 0,
-   "explicacao": "DV.",
+   "explicacao": "O **ducto venoso** desvia do **fígado** com jato rápido, que cruza o **forame oval** para o átrio esquerdo: cérebro e coração recebem o melhor sangue. O **canal arterial** leva o ventrículo direito à aorta.",
    "ref": "Rumack — Coração fetal"
   },
   {
@@ -72,63 +75,68 @@
    }
   },
   {
-   "enunciado": "Cardiopatias dependentes do canal arterial descompensam:",
+   "enunciado": "Bebê com coração esquerdo hipoplásico nasce rosado e entra em choque no terceiro dia. O que mudou, e que remédio reverte?",
    "opcoes": [
-    "Após o nascimento, com o fechamento do canal",
-    "No primeiro trimestre",
-    "Nunca",
-    "Apenas na adolescência"
+    "O canal fechou; prostaglandina",
+    "O canal abriu; indometacina",
+    "O forame oval abriu; prostaglandina",
+    "O ducto venoso abriu; oxigênio",
+    "A resistência pulmonar subiu; adrenalina"
    ],
    "correta": 0,
-   "explicacao": "Pós-natal.",
+   "explicacao": "Lesões **dependentes do canal** (coração esquerdo, **coarctação crítica**, **atresia pulmonar**) dão choque ou cianose quando ele **fecha**. **Prostaglandina E1** o reabre. O diagnóstico **pré-natal** evita isso.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "No plano de quatro câmaras normal, o coração ocupa cerca de:",
+   "enunciado": "No corte das quatro câmaras, o coração ocupa metade da área do tórax. Que causas pensar?",
    "opcoes": [
-    "1/3 da área do tórax",
-    "2/3 do tórax",
-    "1/10 do tórax",
-    "Metade do abdome"
+    "Anemia, arritmia e Ebstein",
+    "Hérnia, sequestro e derrame",
+    "Restrição leve e data errada",
+    "Fallot e transposição",
+    "Trissomia 18 sem cardiopatia"
    ],
    "correta": 0,
-   "explicacao": "Proporção.",
+   "explicacao": "O normal é **um terço da área** (ou metade da **circunferência**). **Aumento** indica **insuficiência**: anemia, fístula, **vazamento tricúspide**, arritmia. Fallot e transposição têm tamanho **normal**.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Eixo cardíaco fetal normal:",
+   "enunciado": "Coração fetal com ponta para a esquerda a 15 graus da linha média. O que pensar?",
    "opcoes": [
-    "45° ± 20° para a esquerda",
-    "90° para a direita",
-    "0°",
-    "180°"
+    "Eixo desviado para a direita do normal",
+    "Eixo normal",
+    "Eixo desviado para a esquerda do normal",
+    "Inversão completa dos órgãos",
+    "Coração fora do tórax"
    ],
    "correta": 0,
-   "explicacao": "Eixo.",
+   "explicacao": "O normal vai de **25 a 65 graus**. **15 graus** é **menor**: desvio para a linha média, ligado a **heterotaxia, isomerismo** ou pulmão direito pequeno. Pede ecocardiograma.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "No plano de quatro câmaras normal, a valva tricúspide:",
+   "enunciado": "As duas valvas atrioventriculares estão exatamente no mesmo nível no corte das quatro câmaras. Que defeito isso sugere?",
    "opcoes": [
-    "Insere-se discretamente mais apical que a mitral (offset)",
-    "Insere-se no mesmo nível da mitral",
-    "É mais basal que a mitral",
-    "Não é visível"
+    "Defeito atrioventricular",
+    "Anomalia de Ebstein",
+    "Tetralogia de Fallot",
+    "Transposição",
+    "Coarctação"
    ],
    "correta": 0,
-   "explicacao": "Offset normal.",
+   "explicacao": "A **tricúspide** normal insere-se **um pouco mais perto da ponta**. **Perda** do desnível: **defeito atrioventricular**. **Exagero** do desnível: **Ebstein**. É detalhe simples e muito útil.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Estrutura que identifica o ventrículo direito morfológico:",
+   "enunciado": "Em feto com posição trocada dos ventrículos, como reconhecer o direito, mesmo se ele estiver à esquerda?",
    "opcoes": [
-    "Banda moderadora",
-    "Ápice liso",
-    "Continuidade mitroaórtica",
-    "Músculo papilar único"
+    "Pela banda moderadora perto da ponta",
+    "Pela parede mais lisa",
+    "Pelo formato mais alongado",
+    "Pela valva com dois folhetos",
+    "Pela ligação com a aorta"
    ],
    "correta": 0,
-   "explicacao": "VD.",
+   "explicacao": "O **ventrículo direito** tem **banda moderadora**, **trabéculas grossas** e **tricúspide** mais apical. O **esquerdo** é **liso** e longo. A **posição** e o **vaso** que sai não definem a morfologia.",
    "ref": "Rumack — Coração fetal"
   },
   {
@@ -152,111 +160,120 @@
    }
   },
   {
-   "enunciado": "No plano dos três vasos e traqueia, da esquerda para a direita:",
+   "enunciado": "No corte dos três vasos, a aorta é o maior e o tronco pulmonar o menor. O que isso sugere?",
    "opcoes": [
-    "Tronco pulmonar, aorta e veia cava superior, em calibre decrescente",
-    "VCS, aorta, pulmonar",
-    "Aorta, VCS, pulmonar",
-    "Pulmonar, VCS, aorta"
+    "Obstrução da via de saída direita",
+    "Obstrução da via de saída esquerda",
+    "Aspecto normal",
+    "Persistência da cava esquerda",
+    "Interrupção da cava"
    ],
    "correta": 0,
-   "explicacao": "3VT.",
+   "explicacao": "O normal, da esquerda para a direita, é **pulmonar > aorta > cava superior**. **Pulmonar pequena** sugere **Fallot ou atresia pulmonar**. **Aorta pequena** sugere **coarctação** ou coração esquerdo hipoplásico.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Arco aórtico à direita formando um 'U' em torno da traqueia associa-se a:",
+   "enunciado": "Arco da aorta passa à direita da traqueia, com o canal à esquerda, em U. Que gene ou região pesquisar, e que órgão do tórax examinar?",
    "opcoes": [
-    "Deleção 22q11.2",
-    "Trissomia 21 obrigatoriamente",
-    "Turner",
-    "Diabetes"
+    "22q11; timo",
+    "21q; tireoide",
+    "FGFR3; pulmão",
+    "RAS; esôfago",
+    "18p; coração"
    ],
    "correta": 0,
-   "explicacao": "Conotruncais.",
+   "explicacao": "O **arco à direita** associa-se à **deleção 22q11.2**, com **timo pequeno** e cardiopatia **conotruncal**. O **U** forma **anel vascular**, que pode causar estridor depois.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Normalmente, a aorta e o tronco pulmonar:",
+   "enunciado": "Ao varrer do corte das quatro câmaras para cima, os dois grandes vasos saem paralelos. O que falta e qual a doença?",
    "opcoes": [
-    "Cruzam-se ao sair dos ventrículos",
-    "Saem paralelos",
-    "Saem do mesmo ventrículo",
-    "Não são visíveis no feto"
+    "O cruzamento; transposição",
+    "O cruzamento; coarctação",
+    "A valva; Ebstein",
+    "O septo; defeito atrioventricular",
+    "O canal; atresia pulmonar"
    ],
    "correta": 0,
-   "explicacao": "Cruzamento.",
+   "explicacao": "Os vasos normais **cruzam** em cerca de **90 graus**. **Paralelos** indicam **transposição** ou dupla via de saída. O corte das **quatro câmaras** pode ser **normal**.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Indicação materna de ecocardiografia fetal:",
+   "enunciado": "Quatro gestantes: qual tem indicação mais clara de ecocardiograma fetal?",
    "opcoes": [
-    "Diabetes pré-gestacional",
-    "Anemia ferropriva",
-    "Hipotireoidismo subclínico tratado",
-    "Idade de 25 anos"
+    "Diabetes tipo 1 antes da gestação",
+    "Diabetes gestacional de 30 semanas, leve",
+    "Irmã com sopro inocente",
+    "Enxaqueca sem remédio",
+    "Uso de sulfato ferroso"
    ],
    "correta": 0,
-   "explicacao": "Risco aumentado.",
+   "explicacao": "O **diabetes pré-gestacional** aumenta várias vezes o risco. Outras: **filho ou pai com cardiopatia, anti-Ro, lítio, isotretinoína, fertilização, nuca aumentada, gemelar monocoriônica**.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Anticorpos maternos anti-Ro/La associam-se a:",
+   "enunciado": "Gestante com síndrome de Sjögren: o feto tem átrio a 140 e ventrículo a 55 batimentos por minuto. O que ocorreu?",
    "opcoes": [
-    "Bloqueio atrioventricular total fetal",
-    "Taquicardia supraventricular",
-    "Rabdomioma",
-    "Ebstein"
+    "Anticorpo lesou a condução",
+    "Extrassístoles bloquearam o ventrículo",
+    "Remédio da mãe passou ao feto",
+    "Cordão comprimido",
+    "Infecção por CMV"
    ],
    "correta": 0,
-   "explicacao": "Lúpus/Sjögren.",
+   "explicacao": "O **anti-Ro/La** causa **bloqueio atrioventricular total**, em geral entre **18 e 24 semanas**. **Dissociação** entre as câmaras define. Pode haver **fibroelastose**. Sem anticorpo, pensar em **isomerismo esquerdo**.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Cardiopatia mais comum ao nascimento:",
+   "enunciado": "Septo do ventrículo parece falho no corte apical das quatro câmaras. O que fazer antes de laudar comunicação?",
    "opcoes": [
-    "Comunicação interventricular",
-    "Tetralogia de Fallot",
-    "TGA",
-    "Ebstein"
+    "Ver com o feixe perpendicular ao septo",
+    "Aumentar a pressão do transdutor",
+    "Repetir no mesmo corte",
+    "Medir o eixo cardíaco",
+    "Usar modo B com menos ganho"
    ],
    "correta": 0,
-   "explicacao": "CIV.",
+   "explicacao": "A **comunicação interventricular** é a cardiopatia **mais comum**. Com o feixe **paralelo**, o septo membranoso **some** (falha falsa). Confirma-se em corte **lateral** e com **cor**.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Cardiopatia geralmente NÃO diagnosticável no pré-natal:",
+   "enunciado": "Criança tem comunicação interatrial tipo ostium secundum descoberta aos 3 anos. Por que o ecocardiograma fetal foi normal?",
    "opcoes": [
-    "Comunicação interatrial tipo ostium secundum",
-    "DSAV",
-    "SCEH",
-    "Ebstein"
+    "O forame oval é aberto em todo feto",
+    "O defeito só surge após 2 anos",
+    "O septo não existe no feto",
+    "O exame foi feito cedo demais",
+    "A pressão do átrio impede a visão"
    ],
    "correta": 0,
-   "explicacao": "Forame oval aberto.",
+   "explicacao": "No feto, o **forame oval** permite passagem normal da **direita para a esquerda**. Não se distingue de **ostium secundum**. O **ostium primum** (parte do defeito atrioventricular) é visível.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Ausência da cruz do coração com valva AV única:",
+   "enunciado": "Coração fetal com uma só valva entre átrios e ventrículos e falha no centro, com estômago à direita. O cariótipo tende a ser?",
    "opcoes": [
-    "Defeito do septo atrioventricular",
-    "CIV muscular",
-    "TGA",
-    "Coarctação"
-   ],
-   "correta": 0,
-   "explicacao": "Canal AV.",
-   "ref": "Rumack — Coração fetal"
-  },
-  {
-   "enunciado": "Ecocardiograma em quatro câmaras de defeito do septo atrioventricular (imagem). Associação genética mais forte:",
-   "opcoes": [
+    "Normal",
     "Trissomia 21",
     "Turner",
     "Trissomia 13",
     "Triploidia"
    ],
    "correta": 0,
-   "explicacao": "~metade dos casos fetais.",
+   "explicacao": "O **defeito do septo atrioventricular** isolado liga-se a **trissomia 21**. Quando faz parte de **heterotaxia** (estômago à direita), o cariótipo é em geral **normal**, e o caso é mais complexo.",
+   "ref": "Rumack — Coração fetal"
+  },
+  {
+   "enunciado": "Observe o ecocardiograma em quatro câmaras com defeito central. Cerca de que parte dos fetos com esse defeito tem trissomia 21?",
+   "opcoes": [
+    "Metade",
+    "Um em cem",
+    "Um em dez",
+    "Todos",
+    "Nenhum"
+   ],
+   "correta": 0,
+   "explicacao": "Cerca de **metade** no período fetal. Entre fetos com **trissomia 21**, cerca de **40 a 50%** têm cardiopatia, e esse é o defeito mais **típico**. Oferece-se **teste genético**.",
    "ref": "Rumack — Coração fetal",
    "img": {
     "src": "img/eco_dsav_4c.jpg",
@@ -267,15 +284,16 @@
    }
   },
   {
-   "enunciado": "Ilustração (imagem) com ventrículo esquerdo e aorta ascendente muito pequenos:",
+   "enunciado": "Observe a ilustração com ventrículo esquerdo e aorta pequenos. Como a aorta recebe sangue antes do nascimento?",
    "opcoes": [
-    "Síndrome do coração esquerdo hipoplásico",
-    "Tetralogia de Fallot",
-    "Ebstein",
-    "CIV"
+    "Pelo canal arterial, em sentido contrário",
+    "Pela valva mitral",
+    "Pela veia cava superior",
+    "Pelas artérias bronquiais",
+    "Pelo forame oval, da direita para a esquerda"
    ],
    "correta": 0,
-   "explicacao": "SCEH.",
+   "explicacao": "No **coração esquerdo hipoplásico**, o **ventrículo direito** supre tudo: pulmonar, **canal** e **arco em fluxo reverso**. O **forame oval** passa da **esquerda para a direita**. Se for restrito, o prognóstico é pior.",
    "ref": "Rumack — Coração fetal",
    "img": {
     "src": "img/esq_hipoplasia_ve.jpg",
@@ -286,27 +304,29 @@
    }
   },
   {
-   "enunciado": "Achado Doppler típico da SCEH:",
+   "enunciado": "Doppler colorido do corte dos três vasos: o arco da aorta tem cor oposta à do canal. O que isso indica?",
    "opcoes": [
-    "Fluxo reverso no arco aórtico",
-    "Fluxo reverso no tronco pulmonar",
-    "Regurgitação mitral isolada",
-    "Fluxo normal"
+    "Obstrução grave do lado esquerdo",
+    "Exame normal",
+    "Obstrução grave do lado direito",
+    "Arritmia",
+    "Canal fechado"
    ],
    "correta": 0,
-   "explicacao": "Dependente do canal.",
+   "explicacao": "Em geral, aorta e canal têm **mesma direção e cor**. **Fluxo reverso no arco** indica **coração esquerdo hipoplásico** ou estenose crítica. Reversão no **canal** indica obstrução **direita**.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Quatro câmaras com VE balonado e parede hiperecogênica com 26 semanas (imagem):",
+   "enunciado": "Observe o corte das quatro câmaras com ventrículo esquerdo arredondado e parede branca às 26 semanas. O que pode ocorrer nas próximas semanas?",
    "opcoes": [
-    "Estenose aórtica crítica com fibroelastose, podendo evoluir para SCEH",
-    "Ebstein",
-    "CIV",
-    "Normal"
+    "O ventrículo deixa de crescer",
+    "O ventrículo volta ao normal",
+    "O ventrículo direito some",
+    "A valva se abre sozinha",
+    "A aorta dilata"
    ],
    "correta": 0,
-   "explicacao": "Evolução.",
+   "explicacao": "Na **estenose aórtica crítica**, a parede sofre: **fibroelastose** ecogênica e má contração. O ventrículo **não cresce** e evolui para **coração esquerdo hipoplásico**. Seleção para **valvoplastia** fetal.",
    "ref": "Rumack — Coração fetal",
    "img": {
     "src": "img/us_fetal_estenose_aortica_4c.jpg",
@@ -317,15 +337,16 @@
    }
   },
   {
-   "enunciado": "Aorta ascendente medindo 3 mm no mesmo feto com estenose aórtica (imagem) indica:",
+   "enunciado": "Observe a medida de 3 mm da aorta no feto com estenose aórtica. Que comparação torna essa medida útil?",
    "opcoes": [
-    "Hipoplasia da aorta pela obstrução ao fluxo do VE",
-    "Aorta normal",
-    "Dilatação pós-estenótica",
-    "Coarctação isolada"
+    "Calibre da pulmonar",
+    "Diâmetro da cabeça",
+    "Peso estimado apenas",
+    "Frequência cardíaca",
+    "Volume do líquido"
    ],
    "correta": 0,
-   "explicacao": "Fluxo reduzido.",
+   "explicacao": "A aorta **não cresce** sem **fluxo**. A medida vai para **escore Z** da idade e é comparada à **pulmonar**. **Fluxo reverso no arco** mostra que a aorta depende do canal.",
    "ref": "Rumack — Coração fetal",
    "img": {
     "src": "img/us_fetal_aorta_estreita.jpg",
@@ -336,51 +357,55 @@
    }
   },
   {
-   "enunciado": "Terapia fetal intrauterina para estenose aórtica crítica selecionada:",
+   "enunciado": "Feto de 24 semanas com estenose aórtica crítica e ventrículo esquerdo ainda de tamanho normal. Qual o objetivo da valvoplastia fetal?",
    "opcoes": [
-    "Valvoplastia aórtica fetal",
-    "Digoxina materna",
-    "Transfusão intrauterina",
-    "Laser"
+    "Preservar dois ventrículos",
+    "Curar a doença antes do parto",
+    "Evitar parto cesáreo",
+    "Corrigir trissomia",
+    "Fechar o canal arterial"
    ],
    "correta": 0,
-   "explicacao": "Preservar o VE.",
+   "explicacao": "A **valvoplastia aórtica fetal** abre a valva para o ventrículo **seguir crescendo** e permitir circulação **biventricular**. Há risco de **morte fetal** e nem todos se beneficiam.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Desproporção ventricular com VD/pulmonar maiores e istmo aórtico estreito no 3º trimestre sugere:",
+   "enunciado": "Terceiro trimestre: ventrículo direito e pulmonar maiores que o esquerdo e a aorta. Por que o diagnóstico de coarctação só se confirma após o parto?",
    "opcoes": [
-    "Coarctação da aorta",
-    "TGA",
-    "DSAV",
-    "Rabdomioma"
+    "O canal aberto esconde o estreitamento",
+    "O arco não existe no feto",
+    "O ventrículo direito é sempre maior",
+    "O feto não tem pressão arterial",
+    "A aorta só se forma no fim"
    ],
    "correta": 0,
-   "explicacao": "Difícil no pré-natal.",
+   "explicacao": "A **desproporção** é sensível, mas pouco específica: no **terceiro trimestre**, há predomínio direito **normal**. O **istmo** se estreita quando o **canal fecha**. Nasce em centro com **prostaglandina** e controle.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Coarctação da aorta associa-se à síndrome de:",
+   "enunciado": "Recém-nascida com pés inchados, pescoço largo e pulsos fracos nas pernas. Qual a cardiopatia e o cariótipo?",
    "opcoes": [
-    "Turner",
-    "Down",
-    "Edwards",
-    "Patau"
+    "Coarctação; 45,X",
+    "Fallot; deleção 22q11",
+    "Defeito atrioventricular; trissomia 21",
+    "Estenose pulmonar; Noonan",
+    "Transposição; normal"
    ],
    "correta": 0,
-   "explicacao": "45,X.",
+   "explicacao": "**Turner** associa-se a **coarctação e valva aórtica bicúspide**. Ao longo da vida, há risco de **dilatação e dissecção** da aorta: seguimento por RM.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Coração fetal com tricúspide implantada muito apicalmente e AD aumentado (imagem):",
+   "enunciado": "Observe o coração fetal com a tricúspide indicada. Que complicação do tórax decorre do átrio muito grande?",
    "opcoes": [
-    "Anomalia de Ebstein",
-    "DSAV",
-    "SCEH",
-    "Tetralogia"
+    "Pulmões pequenos",
+    "Hérnia do diafragma",
+    "Derrame por infecção",
+    "Costelas fundidas",
+    "Traqueia obstruída"
    ],
    "correta": 0,
-   "explicacao": "Atrialização do VD.",
+   "explicacao": "No **Ebstein**, a tricúspide é **deslocada para a ponta**, com vazamento e **átrio direito enorme**. O **coração grande** comprime os pulmões: **hipoplasia**. Pode haver **hidropisia** e atresia pulmonar funcional.",
    "ref": "Rumack — Coração fetal",
    "img": {
     "src": "img/us_fetal_ebstein.jpg",
@@ -391,39 +416,42 @@
    }
   },
   {
-   "enunciado": "Medicação materna historicamente associada à anomalia de Ebstein:",
+   "enunciado": "Mulher com transtorno bipolar usa lítio e está com 7 semanas. O que explicar sobre o coração do bebê?",
    "opcoes": [
-    "Lítio",
-    "Ácido valproico",
-    "Varfarina",
-    "Isotretinoína"
+    "O risco existe, mas é pequeno",
+    "O risco é de quase 100%",
+    "Não há risco algum",
+    "O risco só existe no fim da gestação",
+    "O risco é de arritmia materna"
    ],
    "correta": 0,
-   "explicacao": "Lítio.",
+   "explicacao": "O **lítio** foi ligado ao **Ebstein**; estudos atuais mostram risco **menor** que o descrito antes. Faz-se **ecocardiograma fetal**, e a retirada é decidida com o **psiquiatra**.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Em cardiopatias conotruncais, o plano de quatro câmaras:",
+   "enunciado": "Corte das quatro câmaras normal às 21 semanas. Que grupo de cardiopatias ainda pode estar presente?",
    "opcoes": [
-    "Costuma ser normal",
-    "Está sempre alterado",
-    "Mostra valva AV única",
-    "Mostra VE hipoplásico"
+    "Fallot, transposição e truncus",
+    "Ebstein e ventrículo único",
+    "Defeito atrioventricular",
+    "Coração esquerdo hipoplásico",
+    "Atresia tricúspide"
    ],
    "correta": 0,
-   "explicacao": "Precisa das vias de saída.",
+   "explicacao": "As **conotruncais** mantêm as **quatro câmaras** normais. As **vias de saída** e os **três vasos** elevam a detecção de cerca de **50%** para **80% ou mais**.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Eco fetal (imagem) com o tronco pulmonar saindo do VE e a aorta do VD, em trajeto paralelo:",
+   "enunciado": "Observe o ecocardiograma fetal com as artérias nomeadas. Qual o risco nas primeiras horas de vida e o procedimento que salva?",
    "opcoes": [
-    "Transposição das grandes artérias",
-    "Tetralogia de Fallot",
-    "Tronco arterioso",
-    "Coração normal"
+    "Cianose; balão no septo",
+    "Choque; fechar o canal",
+    "Sangramento; transfundir",
+    "Infarto; trombólise",
+    "Arritmia; marca-passo"
    ],
    "correta": 0,
-   "explicacao": "TGA.",
+   "explicacao": "Na **transposição**, as circulações são **paralelas**; a mistura depende do **forame oval** e do canal. **Atrioseptostomia com balão** e **prostaglandina** mantêm até a troca das artérias.",
    "ref": "Rumack — Coração fetal",
    "img": {
     "src": "img/us_fetal_tga.jpg",
@@ -434,27 +462,29 @@
    }
   },
   {
-   "enunciado": "No plano 3VT da TGA, observa-se:",
+   "enunciado": "No plano dos três vasos, só se vê um vaso grande e a cava. O que explica a falta da pulmonar no corte?",
    "opcoes": [
-    "Um único vaso grande (aorta anterior) além da VCS",
-    "Três vasos normais",
-    "Arco à direita sempre",
-    "Quatro vasos"
+    "Ela está atrás e abaixo da aorta",
+    "Ela não se formou",
+    "Ela está à direita da cava",
+    "O canal está fechado",
+    "O feto tem heterotaxia"
    ],
    "correta": 0,
-   "explicacao": "Sinal do vaso único.",
+   "explicacao": "Na **transposição**, a **aorta** sai **anterior e mais alta**, e a pulmonar fica **atrás e embaixo**. Dá o aspecto de **dois vasos**. **Truncus e atresia pulmonar** também mostram vaso único.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "TGA é mais frequente em filhos de:",
+   "enunciado": "Gestante diabética com glicada de 9% na concepção. Além da transposição, que alteração do coração aparece no terceiro trimestre?",
    "opcoes": [
-    "Mães diabéticas",
-    "Mães com lúpus",
-    "Mães usuárias de lítio",
-    "Mães hipertensas"
+    "Septo espesso",
+    "Ventrículos dilatados e finos",
+    "Tumores no septo",
+    "Bloqueio total",
+    "Aneurisma da aorta"
    ],
    "correta": 0,
-   "explicacao": "Diabetes.",
+   "explicacao": "O **diabetes** causa **conotruncais** pelo açúcar alto no **primeiro trimestre** e **hipertrofia do septo** no **terceiro**, pela insulina fetal. A hipertrofia **regride** após o parto.",
    "ref": "Rumack — Coração fetal"
   },
   {
@@ -478,27 +508,29 @@
    }
   },
   {
-   "enunciado": "Componentes da tetralogia de Fallot:",
+   "enunciado": "Coração fetal: comunicação alta no septo, aorta sobre ela e pulmonar fina. Que componente da tétrade não costuma aparecer antes do parto?",
    "opcoes": [
-    "CIV, aorta cavalgante, estenose pulmonar e hipertrofia do VD",
-    "CIA, TGA, coarctação, Ebstein",
-    "Valva AV única e CIA",
-    "Atresia mitral e aórtica"
+    "Hipertrofia do ventrículo direito",
+    "Comunicação interventricular",
+    "Aorta cavalgante",
+    "Estenose pulmonar",
+    "Desvio do septo de saída"
    ],
    "correta": 0,
-   "explicacao": "Tétrade.",
+   "explicacao": "No **Fallot**, a **hipertrofia** surge **depois do nascimento**, pois os ventrículos já têm pressão igual no feto. **Pulmonar pequena** e **aorta larga** são as pistas. Testar **22q11**.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Radiografia de tórax pós-natal (imagem) com silhueta cardíaca em bota e pouca trama vascular:",
+   "enunciado": "Observe a radiografia pediátrica com coração em bota. O que explica os pulmões mais escuros que o normal?",
    "opcoes": [
-    "Tetralogia de Fallot",
-    "TGA (ovo deitado)",
-    "Drenagem venosa anômala total (boneco de neve)",
-    "Ebstein (coração em caixa)"
+    "Pouco sangue passa pela pulmonar",
+    "Muito sangue passa pela pulmonar",
+    "Há ar preso nos brônquios",
+    "Há embolia gordurosa",
+    "Há pneumotórax dos dois lados"
    ],
    "correta": 0,
-   "explicacao": "Coeur en sabot.",
+   "explicacao": "No **Fallot**, a **obstrução pulmonar** reduz a **trama vascular**. A **ponta elevada** é do ventrículo direito hipertrofiado, com **arco médio** escavado. Cerca de **25%** têm arco aórtico à **direita**.",
    "ref": "Rumack — Coração fetal",
    "img": {
     "src": "img/rx_coracao_bota_fallot.jpg",
@@ -509,63 +541,68 @@
    }
   },
   {
-   "enunciado": "Tumor cardíaco fetal mais comum, frequentemente múltiplo e hiperecogênico:",
+   "enunciado": "Vários nódulos brancos nos ventrículos do feto. Que exame ajuda a confirmar a doença sistêmica associada?",
    "opcoes": [
-    "Rabdomioma",
-    "Fibroma",
-    "Teratoma",
-    "Mixoma"
+    "RM do cérebro fetal",
+    "TC do tórax",
+    "US da tireoide",
+    "Dosagem de renina",
+    "Radiografia dos ossos"
    ],
    "correta": 0,
-   "explicacao": "Esclerose tuberosa.",
+   "explicacao": "Os **rabdomiomas** múltiplos indicam **esclerose tuberosa** na maioria. A **RM** pode mostrar **nódulos subependimários e túberes**. Crescem até cerca de 32 semanas e **regridem** depois. **Obstrução** e arritmia são os riscos.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Foco ecogênico intracardíaco isolado em gestante de baixo risco:",
+   "enunciado": "Ponto branco no ventrículo esquerdo, na região do músculo papilar, isolado. A gestante quer saber se o coração é defeituoso. O que dizer?",
    "opcoes": [
-    "Não altera significativamente o risco; não exige investigação invasiva",
-    "Indica amniocentese obrigatória",
-    "Indica cardiopatia grave",
-    "Indica rabdomioma"
+    "Não; é calcificação sem efeito",
+    "Sim; é início de tumor",
+    "Sim; é sinal de infarto",
+    "Não; mas exige cirurgia futura",
+    "Sim; é comunicação pequena"
    ],
    "correta": 0,
-   "explicacao": "Soft marker.",
+   "explicacao": "O **foco ecogênico** é **microcalcificação do músculo papilar**, em **3 a 5%** dos fetos. Não é cardiopatia. Com rastreio genético de **baixo risco**, nada mais é feito.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Arritmia fetal mais comum, geralmente benigna:",
+   "enunciado": "Batimento fetal irregular às 30 semanas, com batidas adiantadas e pausas. A causa mais comum e a orientação são:",
    "opcoes": [
-    "Extrassístoles atriais",
-    "BAV total",
-    "Taquicardia ventricular",
-    "Flutter atrial"
+    "Extrassístoles atriais; observar",
+    "Bloqueio total; marca-passo",
+    "Flutter; digoxina",
+    "Sofrimento fetal; parto",
+    "Cardiopatia grave; cirurgia"
    ],
    "correta": 0,
-   "explicacao": "Benigna.",
+   "explicacao": "As **extrassístoles atriais** são **benignas** e somem. Em **1 a 3%**, evoluem para **taquicardia**: ausculta semanal. A mãe reduz **cafeína**. Bloqueadas repetidas simulam bradicardia.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Taquicardia supraventricular fetal sustentada pode causar:",
+   "enunciado": "Feto com 240 batimentos por minuto mantidos e ascite. A gestação tem 27 semanas. Qual o tratamento preferido?",
    "opcoes": [
-    "Hidropisia fetal",
-    "Macrossomia",
-    "Oligoâmnio isolado",
-    "Placenta prévia"
+    "Antiarrítmico para a mãe",
+    "Cesárea no mesmo dia",
+    "Choque elétrico na mãe",
+    "Observação por uma semana",
+    "Corticoide apenas"
    ],
    "correta": 0,
-   "explicacao": "Insuficiência cardíaca.",
+   "explicacao": "A **taquicardia supraventricular** (220 a 260) causa **hidropisia**. **Digoxina, flecainida ou sotalol** pela **mãe** atravessam a placenta. Parto **prematuro** de feto hidrópico tem prognóstico pior.",
    "ref": "Rumack — Coração fetal"
   },
   {
-   "enunciado": "Isomerismo esquerdo associa-se a:",
+   "enunciado": "Feto com vários baços, estômago à direita e vaso duplo atrás do coração. Que arritmia pode ocorrer nesse quadro?",
    "opcoes": [
-    "Poliesplenia, interrupção da VCI com continuação ázigos e BAV",
-    "Asplenia e drenagem anômala",
-    "Trissomia 21",
-    "Ebstein"
+    "Bloqueio atrioventricular",
+    "Flutter atrial",
+    "Fibrilação ventricular",
+    "Extrassístoles atriais apenas",
+    "Nenhuma"
    ],
    "correta": 0,
-   "explicacao": "Heterotaxia.",
+   "explicacao": "No **isomerismo esquerdo**, há **poliesplenia**, **cava interrompida com ázigos** (o vaso duplo, ao lado da aorta) e **bloqueio** por falha do nó. No **direito**: **asplenia**, cardiopatia mais grave e cianose.",
    "ref": "Rumack — Coração fetal"
   }
  ],

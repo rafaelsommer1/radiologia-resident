@@ -16,51 +16,55 @@
  ],
  "questoes": [
   {
-   "enunciado": "Primeiro sinal frequente de massa torácica fetal:",
+   "enunciado": "Exame de 20 semanas: o coração do feto está à direita, com ponta para a esquerda. Qual a primeira causa a procurar?",
    "opcoes": [
-    "Desvio do coração/mediastino",
-    "Polidrâmnio isolado",
-    "Microcefalia",
-    "Pé torto"
+    "Lesão que ocupa o lado esquerdo do tórax",
+    "Lesão que ocupa o lado direito do tórax",
+    "Inversão de todos os órgãos",
+    "Defeito do septo do coração",
+    "Placenta anterior"
    ],
    "correta": 0,
-   "explicacao": "Desvio.",
+   "explicacao": "O **desvio do mediastino** é muitas vezes o **primeiro** sinal de massa: **hérnia, malformação cística, sequestro**. Na **inversão** dos órgãos, a **ponta** vai à direita. Pulmão direito pequeno **puxa** o coração.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Eixo cardíaco fetal normal:",
+   "enunciado": "Coração com eixo de 80 graus para a esquerda, sem massa no tórax. O que isso sugere?",
    "opcoes": [
-    "~45° com ápice à esquerda",
-    "90° à direita",
-    "0°",
-    "180°"
+    "Cardiopatia conotruncal",
+    "Variação normal do eixo",
+    "Hérnia diafragmática esquerda",
+    "Restrição de crescimento",
+    "Erro da idade gestacional"
    ],
    "correta": 0,
-   "explicacao": "Eixo.",
+   "explicacao": "O eixo normal é de **45 graus, com variação de 20**. O **desvio à esquerda** associa-se a **Fallot, truncus, coarctação e Ebstein**. Pede **ecocardiograma fetal**.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Causa NÃO compressiva de hipoplasia pulmonar:",
+   "enunciado": "Feto com pulmões pequenos, sem massa no tórax, com rins ausentes. Que mecanismo explica?",
    "opcoes": [
-    "Oligoâmnio grave prolongado (ex.: agenesia renal)",
-    "HDC",
-    "MCVAP",
-    "Derrame pleural"
+    "Falta de líquido para expandir o pulmão",
+    "Compressão pelo coração",
+    "Falta de sangue na artéria pulmonar",
+    "Infecção do pulmão",
+    "Excesso de líquido no pulmão"
    ],
    "correta": 0,
-   "explicacao": "Oligoâmnio.",
+   "explicacao": "O **oligoâmnio grave** precoce impede a retenção de **líquido pulmonar**: **hipoplasia**. É a sequência de **Potter**. Outras causas não compressivas: **doença neuromuscular** e tórax pequeno.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "US coronal (imagem) com estômago e coração no tórax:",
+   "enunciado": "Observe a US coronal do feto com estômago ao lado do coração. Que outro órgão, se também estiver no tórax, piora mais o prognóstico?",
    "opcoes": [
-    "Hérnia diafragmática congênita",
-    "MCVAP",
-    "Sequestro",
-    "CHAOS"
+    "Fígado",
+    "Baço",
+    "Intestino delgado",
+    "Cólon",
+    "Rim esquerdo"
    ],
    "correta": 0,
-   "explicacao": "HDC.",
+   "explicacao": "Na **hérnia diafragmática**, o **fígado herniado** indica defeito **grande** e **precoce**, com pior hipoplasia. Junto ao **tamanho do pulmão oposto**, define a gravidade.",
    "ref": "Rumack — Tórax fetal",
    "img": {
     "src": "img/us_hdc_fetal.jpg",
@@ -71,87 +75,94 @@
    }
   },
   {
-   "enunciado": "Tipo mais comum de HDC:",
+   "enunciado": "Defeito diafragmático fetal atrás e à esquerda. Como se chama, e qual o oposto, anterior e perto do esterno?",
    "opcoes": [
-    "Bochdalek posterolateral esquerda",
-    "Morgagni anterior",
-    "Bochdalek direita",
-    "Hiatal"
+    "Bochdalek; Morgagni",
+    "Morgagni; Bochdalek",
+    "Bochdalek; hiatal",
+    "Eventração; Bochdalek",
+    "Morgagni; eventração"
    ],
    "correta": 0,
-   "explicacao": "Bochdalek.",
+   "explicacao": "A de **Bochdalek** é **posterolateral**, cerca de **85% à esquerda**. A de **Morgagni** é **anterior**, mais à direita, pequena e de melhor prognóstico.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Por que a HDC direita é mais difícil de diagnosticar?",
+   "enunciado": "Coração empurrado para a esquerda, estômago no abdome e massa sólida homogênea à direita do tórax. Que recurso mostra que é fígado?",
    "opcoes": [
-    "O fígado herniado tem ecogenicidade semelhante ao pulmão",
-    "Não desvia o coração",
-    "É sempre pequena",
-    "Ocorre só após o parto"
+    "Doppler dos vasos hepáticos",
+    "Medida do eixo do coração",
+    "Medida do bolsão de líquido",
+    "Repetição em decúbito lateral",
+    "Modo M do batimento"
    ],
    "correta": 0,
-   "explicacao": "Fígado.",
+   "explicacao": "Na hérnia **direita**, o **fígado** tem ecogenicidade parecida com o **pulmão** e o estômago fica no lugar. **Veias hepáticas e portais** no tórax, e **vesícula** alta, revelam. RM em **T1** mostra fígado claro.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Como identificar fígado herniado na HDC?",
+   "enunciado": "Hérnia esquerda: a veia umbilical faz curva para a esquerda e há vasos portais acima do diafragma. O que isso informa?",
    "opcoes": [
-    "Veia umbilical/ducto venoso desviados e vasos hepáticos acima do diafragma ao Doppler",
-    "Pelo osso nasal",
-    "Pela TN",
-    "Pela bexiga"
+    "O fígado subiu para o tórax",
+    "O estômago está rodado",
+    "O baço está ausente",
+    "A cava está interrompida",
+    "O ducto venoso está ausente"
    ],
    "correta": 0,
-   "explicacao": "Liver up.",
+   "explicacao": "**Desvio da veia umbilical/ducto venoso** e **vasos hepáticos no tórax** indicam **fígado herniado**. Estômago **posterior** no tórax é outro sinal indireto. Pesa na indicação de terapia fetal.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Parâmetro prognóstico ultrassonográfico na HDC isolada:",
+   "enunciado": "Hérnia diafragmática esquerda. Em qual pulmão se mede a relação com a circunferência da cabeça?",
    "opcoes": [
-    "O/E LHR medido no pulmão contralateral",
-    "Comprimento do fêmur",
-    "Índice de pulsatilidade uterino",
-    "TN"
+    "No direito",
+    "No esquerdo",
+    "Nos dois, somados",
+    "No menor dos dois",
+    "No que estiver mais perto da coluna"
    ],
    "correta": 0,
-   "explicacao": "LHR.",
+   "explicacao": "Mede-se o pulmão **contralateral** ao defeito, no plano das **quatro câmaras**, e divide-se pela **cabeça**. O valor **observado/esperado** corrige pela **idade** gestacional.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "O/E LHR que define hipoplasia pulmonar grave:",
+   "enunciado": "Relação pulmão-cabeça medida de 0,7, com esperado de 3,2 para a idade. Qual a gravidade?",
    "opcoes": [
-    "< 25%",
-    "> 45%",
-    "> 80%",
-    "Qualquer valor"
+    "Grave; 22% do esperado",
+    "Moderada; 32% do esperado",
+    "Leve; 46% do esperado",
+    "Grave; 46% do esperado",
+    "Leve; 22% do esperado"
    ],
    "correta": 0,
-   "explicacao": "Grave.",
+   "explicacao": "0,7 ÷ 3,2 = **22%**. **Menor que 25%** é **grave**; **25 a 35%**, moderada; **acima de 35 a 45%**, leve. Com **fígado no tórax**, a sobrevida cai mais.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Polidrâmnio na HDC decorre principalmente de:",
+   "enunciado": "Hérnia diafragmática com muito líquido no terceiro trimestre. Por quê?",
    "opcoes": [
-    "Compressão esofágica",
-    "Poliúria",
-    "Anemia",
-    "Infecção"
+    "O esôfago está comprimido",
+    "O feto urina demais",
+    "O pulmão secreta mais líquido",
+    "A placenta está maior",
+    "A bexiga não esvazia"
    ],
    "correta": 0,
-   "explicacao": "Deglutição.",
+   "explicacao": "O **desvio** comprime o **esôfago** e dobra o **estômago**: o feto **engole menos**. Há risco de **parto prematuro**, que piora o pulmão já pequeno.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Radiografia neonatal (imagem) com gás gástrico e sonda acima do diafragma e desvio do mediastino para a direita:",
+   "enunciado": "Observe a radiografia do recém-nascido com gás no tórax esquerdo. Que manobra da reanimação deve ser evitada?",
    "opcoes": [
-    "HDC esquerda",
-    "Pneumotórax",
-    "MCVAP direita",
-    "Derrame pleural"
+    "Ventilar com máscara",
+    "Passar sonda no estômago",
+    "Intubar logo",
+    "Monitorar a oxigenação",
+    "Aquecer a criança"
    ],
    "correta": 0,
-   "explicacao": "HDC.",
+   "explicacao": "Na **hérnia diafragmática**, a **máscara** enche de **ar as alças** no tórax e piora a compressão. Faz-se **intubação** e **sonda gástrica**. **Malformação cística** imita, mas o gás no abdome é normal.",
    "ref": "Rumack — Tórax fetal",
    "img": {
     "src": "img/rx_hdc_rn.jpg",
@@ -162,15 +173,16 @@
    }
   },
   {
-   "enunciado": "Radiografias antes e depois da cirurgia (imagem) em HDC esquerda. Complicação neonatal mais temida:",
+   "enunciado": "Observe as radiografias antes e depois da cirurgia da hérnia. Por que muitos pioram mesmo com a hérnia corrigida?",
    "opcoes": [
-    "Hipoplasia e hipertensão pulmonar persistente",
-    "Atresia biliar",
-    "Enterocolite",
-    "Insuficiência renal"
+    "Há hipertensão pulmonar",
+    "O estômago volta ao tórax sempre",
+    "O diafragma novo impede respirar",
+    "O fígado para de funcionar",
+    "O coração fica sem espaço"
    ],
    "correta": 0,
-   "explicacao": "HTP.",
+   "explicacao": "A **hipoplasia** e a **hipertensão pulmonar persistente** determinam a sobrevida, não o fechamento. Por isso, **estabiliza-se** primeiro (óxido nítrico, ECMO) e opera-se **depois**.",
    "ref": "Rumack — Tórax fetal",
    "img": {
     "src": "img/rx_hdc_pre_pos.jpg",
@@ -181,87 +193,94 @@
    }
   },
   {
-   "enunciado": "No ensaio TOTAL, a FETO na HDC esquerda grave:",
+   "enunciado": "No ensaio TOTAL (2021), o balão traqueal na hérnia grave deu sobrevida de 40% contra 15%. Quantos fetos tratar para salvar um a mais?",
    "opcoes": [
-    "Aumentou a sobrevida (40% x 15%) com mais prematuridade",
-    "Reduziu a sobrevida",
-    "Não alterou a prematuridade",
-    "Foi feita com 34 semanas"
+    "4",
+    "25",
+    "10",
+    "2",
+    "40"
    ],
    "correta": 0,
-   "explicacao": "Deprest 2021.",
+   "explicacao": "40 − 15 = **25 pontos**; 100 ÷ 25 = **4**. O custo foi mais **ruptura de membranas** e **prematuridade**. Vale para hérnia **esquerda, isolada e grave**, com balão às **27 a 29 semanas**.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Mecanismo da FETO:",
+   "enunciado": "Como tampar a traqueia do feto por semanas pode fazer o pulmão crescer?",
    "opcoes": [
-    "Retenção do líquido pulmonar, estimulando o crescimento pulmonar",
-    "Fechamento do defeito",
-    "Drenagem do tórax",
-    "Redução do polidrâmnio"
+    "O líquido retido distende o pulmão",
+    "O balão libera hormônio de crescimento",
+    "O sangue vai mais para o pulmão",
+    "O estômago volta ao abdome",
+    "O feto passa a respirar mais fundo"
    ],
    "correta": 0,
-   "explicacao": "Oclusão traqueal.",
+   "explicacao": "O pulmão fetal **produz líquido**. Preso, ele **estica** o tecido e estimula o **crescimento**. O balão é retirado por volta de **34 semanas**, para não bloquear o parto.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Associação que obriga oferecer cariótipo na HDC:",
+   "enunciado": "Feto com hérnia diafragmática, dedos sem unhas e face grosseira; cariótipo normal. O que pesquisar?",
    "opcoes": [
-    "Trissomia 18 e síndromes (Fryns, Pallister-Killian)",
-    "Trissomia 21 exclusiva",
-    "Nenhuma",
-    "Turner exclusiva"
+    "Síndrome de Fryns",
+    "Síndrome de Turner",
+    "Síndrome de Noonan",
+    "Síndrome de Down",
+    "Síndrome de Marfan"
    ],
    "correta": 0,
-   "explicacao": "30-40% associadas.",
+   "explicacao": "Cerca de **30 a 40%** têm **outras anomalias**. **Trissomia 18**, **Pallister-Killian** (tetrassomia 12p em mosaico) e **Fryns** (recessiva) são as principais. Pede-se **microarray** e **exoma**.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "MCVAP difere do sequestro por:",
+   "enunciado": "Massa no lobo inferior esquerdo do feto: o Doppler mostra artéria vinda do pulmão, e a lesão liga-se aos brônquios. Que lesão é mais provável?",
    "opcoes": [
-    "Comunicar-se com a árvore brônquica e ter irrigação pulmonar",
-    "Ter artéria sistêmica",
-    "Ser sempre subdiafragmática",
-    "Ser bilateral"
-   ],
-   "correta": 0,
-   "explicacao": "Irrigação.",
-   "ref": "Rumack — Tórax fetal"
-  },
-  {
-   "enunciado": "MCVAP macrocística tem cistos de:",
-   "opcoes": [
-    "≥ 5 mm",
-    "< 1 mm",
-    "Só sólida",
-    "≥ 5 cm obrigatoriamente"
-   ],
-   "correta": 0,
-   "explicacao": "Adzick.",
-   "ref": "Rumack — Tórax fetal"
-  },
-  {
-   "enunciado": "MCVAP microcística aparece ao US como:",
-   "opcoes": [
-    "Massa sólida hiperecogênica homogênea",
-    "Cisto único anecoico",
-    "Calcificação",
-    "Líquido pleural"
-   ],
-   "correta": 0,
-   "explicacao": "Microcistos.",
-   "ref": "Rumack — Tórax fetal"
-  },
-  {
-   "enunciado": "US de 19 semanas (imagem) com massa cística torácica desviando o coração para a direita:",
-   "opcoes": [
-    "MCVAP",
-    "HDC direita",
+    "Malformação cística",
     "Sequestro extralobar",
-    "Derrame pleural"
+    "Hérnia diafragmática",
+    "Teratoma",
+    "Neuroblastoma"
    ],
    "correta": 0,
-   "explicacao": "MCVAP.",
+   "explicacao": "A **malformação cística** tem irrigação **pulmonar** e **comunica-se** com o brônquio. O **sequestro** recebe da **aorta** e não se comunica. A **híbrida** mistura as duas.",
+   "ref": "Rumack — Tórax fetal"
+  },
+  {
+   "enunciado": "Lesão pulmonar do feto com cistos de 4, 7 e 12 mm. Como classificar pela US, e que tratamento fetal é possível se houver hidropisia?",
+   "opcoes": [
+    "Macrocística; derivação do cisto",
+    "Microcística; derivação do cisto",
+    "Macrocística; corticoide na mãe",
+    "Microcística; laser do brônquio",
+    "Macrocística; transfusão"
+   ],
+   "correta": 0,
+   "explicacao": "**Cistos de 5 mm ou mais**: **macrocística**. Cisto dominante pode ser **drenado** por cateter ao líquido amniótico. A **microcística** responde a **corticoide**.",
+   "ref": "Rumack — Tórax fetal"
+  },
+  {
+   "enunciado": "Massa pulmonar fetal toda branca e uniforme, parecendo sólida. Se é malformação cística, por que não se veem cistos?",
+   "opcoes": [
+    "São menores que a resolução",
+    "Estão cheios de ar",
+    "Contêm sangue coagulado",
+    "São calcificados",
+    "Foram reabsorvidos"
+   ],
+   "correta": 0,
+   "explicacao": "Os **microcistos** (menos de 5 mm) geram muitas **interfaces**: aspecto **sólido e claro**. O **Doppler** procura artéria **sistêmica**, para separar de **sequestro**.",
+   "ref": "Rumack — Tórax fetal"
+  },
+  {
+   "enunciado": "Observe a US transversal do tórax fetal com massa cística. O estômago está no abdome. Que medida deve ser repetida para prever hidropisia?",
+   "opcoes": [
+    "Razão volume da lesão-cabeça",
+    "Diâmetro do maior cisto isolado",
+    "Eixo do coração",
+    "Relação pulmão-cabeça",
+    "Diâmetro da aorta"
+   ],
+   "correta": 0,
+   "explicacao": "O **CVR** prevê **hidropisia** e guia a frequência de US. O **estômago no lugar** ajuda a afastar **hérnia**. O crescimento é maior entre **20 e 26 semanas**.",
    "ref": "Rumack — Tórax fetal",
    "img": {
     "src": "img/us_mcvap_transversal.jpg",
@@ -272,75 +291,81 @@
    }
   },
   {
-   "enunciado": "CVR que indica risco alto de hidropisia na MCVAP:",
+   "enunciado": "Dois fetos com malformação cística: A, CVR de 2,1; B, CVR de 0,9, sem cisto dominante. Pelo estudo de Crombleholme (2002), quais os riscos de hidropisia?",
    "opcoes": [
-    "> 1,6",
-    "> 0,1",
-    "> 10",
-    "< 0,5"
+    "A, 75%; B, menor que 3%",
+    "A, menor que 3%; B, 75%",
+    "A, 25%; B, 20%",
+    "A e B, 50%",
+    "A, 100%; B, 30%"
    ],
    "correta": 0,
-   "explicacao": "Crombleholme.",
+   "explicacao": "**CVR acima de 1,6**: cerca de **75%** tiveram **hidropisia**. **Até 1,6 e sem cisto dominante**: **menos de 3%**. A tem controle **semanal ou mais** e avaliação para corticoide.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Fórmula do CVR:",
+   "enunciado": "Lesão pulmonar de 5 × 4 × 4 cm, com circunferência da cabeça de 24 cm. Qual o CVR aproximado?",
    "opcoes": [
-    "Volume da lesão (elipsoide) / circunferência cefálica",
-    "Volume / peso fetal",
-    "Diâmetro / fêmur",
-    "Área / circunferência abdominal"
+    "1,7",
+    "3,3",
+    "0,8",
+    "2,4",
+    "0,5"
    ],
    "correta": 0,
-   "explicacao": "CVR.",
+   "explicacao": "Volume = 5 × 4 × 4 × **0,52** = 41,6. Dividido por **24** = **1,7**, acima de **1,6**: risco **alto** de hidropisia. Esquecer o 0,52 daria 3,3.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "História natural da MCVAP no terceiro trimestre:",
+   "enunciado": "Malformação cística com CVR de 1,0 às 22 semanas mede menos às 33 e quase não é vista. A criança nasce bem. O que fazer?",
    "opcoes": [
-    "Tendência a estabilizar ou regredir",
-    "Sempre cresce",
-    "Sempre maligniza",
-    "Sempre causa hidropisia"
+    "TC do tórax nos primeiros meses",
+    "Alta; a lesão sumiu",
+    "Broncoscopia ao nascer",
+    "US do tórax anual",
+    "Cirurgia no primeiro dia"
    ],
    "correta": 0,
-   "explicacao": "Regressão.",
+   "explicacao": "A lesão **estabiliza ou regride** no terceiro trimestre e fica **isoecoica**, mas em geral **persiste** na **TC**. A radiografia pode ser **normal**. Discute-se retirada pelo risco de **infecção**.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Tratamento fetal da MCVAP microcística grande com hidropisia:",
+   "enunciado": "Malformação microcística com CVR de 2,3 e ascite no feto às 24 semanas. Qual o primeiro tratamento?",
    "opcoes": [
-    "Corticoide materno (betametasona)",
-    "Derivação toracoamniótica",
-    "Laser",
-    "Amnioinfusão"
+    "Betametasona para a mãe",
+    "Cirurgia fetal aberta",
+    "Punção da massa",
+    "Balão na traqueia",
+    "Parto imediato"
    ],
    "correta": 0,
-   "explicacao": "Esteroides.",
+   "explicacao": "O **corticoide** reduz o crescimento e reverte a **hidropisia** em muitos. Falha pode levar a **ressecção fetal** ou parto com **EXIT**, conforme a idade.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Tratamento de MCVAP com macrocisto dominante e hidropisia:",
+   "enunciado": "Malformação com um cisto de 5 cm, desvio do coração e hidropisia. Por que derivação é melhor que corticoide?",
    "opcoes": [
-    "Derivação toracoamniótica",
-    "Corticoide isolado sempre",
-    "FETO",
-    "Parto imediato com 20 semanas"
+    "O volume está no líquido do cisto",
+    "O corticoide não passa pela placenta",
+    "O cisto contém ar",
+    "O corticoide aumenta a hidropisia",
+    "A derivação trata a infecção"
    ],
    "correta": 0,
-   "explicacao": "Shunt.",
+   "explicacao": "A **derivação toracoamniótica** esvazia o **macrocisto** e descomprime o mediastino. O **corticoide** age na forma **microcística**. O cateter pode **deslocar-se**.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Radiografia neonatal (imagem) com grandes cistos no pulmão esquerdo e desvio do mediastino:",
+   "enunciado": "Observe a radiografia do recém-nascido com cistos no pulmão esquerdo. Que detalhe afasta hérnia diafragmática?",
    "opcoes": [
-    "MCVAP macrocística",
-    "Pneumonia",
-    "HDC direita",
-    "Sequestro intralobar"
+    "Gás normal nas alças do abdome",
+    "Desvio do mediastino",
+    "Cistos de vários tamanhos",
+    "Falta de ar ao nascer",
+    "Lado esquerdo afetado"
    ],
    "correta": 0,
-   "explicacao": "CCAM.",
+   "explicacao": "Na **hérnia**, o abdome é **escavado**, com pouco gás. Na **malformação**, o **diafragma** é visto e a **sonda gástrica** fica no abdome. O restante é igual nas duas.",
    "ref": "Rumack — Tórax fetal",
    "img": {
     "src": "img/rx_mcvap_rn.jpg",
@@ -351,27 +376,29 @@
    }
   },
   {
-   "enunciado": "Achado-chave do sequestro broncopulmonar ao Doppler:",
+   "enunciado": "Massa branca na base do pulmão esquerdo fetal. Que vaso, visto ao Doppler, faz o diagnóstico?",
    "opcoes": [
-    "Artéria sistêmica nutridora originada da aorta",
-    "Fluxo da artéria pulmonar",
-    "Ausência de fluxo",
-    "Veia porta"
+    "Artéria que sai da aorta",
+    "Artéria que sai da pulmonar",
+    "Veia que vai ao fígado",
+    "Artéria que sai da carótida",
+    "Veia que vem do cordão"
    ],
    "correta": 0,
-   "explicacao": "Sistêmica.",
+   "explicacao": "A **artéria sistêmica** da **aorta** torácica ou abdominal é a marca do **sequestro**. Também a **lesão híbrida** a tem. O cirurgião precisa saber, para **ligar** o vaso.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "TC (imagem) com lesão no lobo inferior irrigada por artéria da aorta abdominal e drenagem venosa pulmonar:",
+   "enunciado": "Observe a TC com lesão no lobo inferior e vaso vindo da aorta abdominal. A drenagem é para veia pulmonar. Que história é típica desse tipo?",
    "opcoes": [
-    "Sequestro intralobar",
-    "Sequestro extralobar",
-    "MCVAP tipo 1",
-    "Cisto broncogênico"
+    "Pneumonias no mesmo local",
+    "Falta de ar ao nascer",
+    "Hidropisia fetal",
+    "Massa descoberta na adrenal",
+    "Refluxo gastroesofágico grave"
    ],
    "correta": 0,
-   "explicacao": "Intralobar drena para veias pulmonares.",
+   "explicacao": "O **intralobar** fica **dentro da pleura** do lobo e drena para **veias pulmonares**. Aparece em **criança maior ou adulto**, com **infecção repetida**. O **extralobar** é do feto e recém-nascido.",
    "ref": "Rumack — Tórax fetal",
    "img": {
     "src": "img/tc_sequestro_pulmonar_aorta.jpg",
@@ -382,135 +409,146 @@
    }
   },
   {
-   "enunciado": "Sequestro extralobar caracteristicamente:",
+   "enunciado": "Sequestro com pleura própria e veia que drena para a ázigos. Qual o tipo e que associação procurar?",
    "opcoes": [
-    "Tem pleura própria, drenagem venosa sistêmica e é mais à esquerda",
-    "Drena para veias pulmonares",
-    "É sempre intrapulmonar",
-    "É mais comum em adultos"
+    "Extralobar; hérnia diafragmática",
+    "Intralobar; bronquiectasia",
+    "Extralobar; fibrose cística",
+    "Intralobar; hérnia diafragmática",
+    "Extralobar; tuberculose"
    ],
    "correta": 0,
-   "explicacao": "Extralobar.",
+   "explicacao": "O **extralobar** tem **pleura própria** e drenagem **sistêmica**, com cerca de **90% à esquerda**. Associa-se a **hérnia diafragmática** e cardiopatia. Pode **torcer** e causar derrame.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Massa ecogênica triangular no ângulo costofrênico esquerdo com derrame ipsilateral:",
+   "enunciado": "Triângulo branco no fundo do tórax esquerdo do feto com derrame do mesmo lado. O que explica o derrame?",
    "opcoes": [
-    "Sequestro extralobar",
-    "CHAOS",
-    "Teratoma",
-    "Quilotórax primário"
+    "Congestão da lesão",
+    "Ruptura de cisto com ar",
+    "Infecção da pleura",
+    "Insuficiência renal",
+    "Sangramento da aorta"
    ],
    "correta": 0,
-   "explicacao": "Sequestro.",
+   "explicacao": "No **sequestro extralobar**, a **torção** ou congestão do pedículo gera **derrame**, às vezes com **hidropisia**. O **laser** na artéria que o nutre é opção.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Diferencial do sequestro extralobar subdiafragmático:",
+   "enunciado": "Massa branca de 2 cm acima do rim esquerdo do feto às 20 semanas. O que favorece sequestro sobre neuroblastoma?",
    "opcoes": [
-    "Neuroblastoma e hemorragia adrenal",
-    "Cisto de colédoco",
-    "Atresia duodenal",
-    "Onfalocele"
+    "Início cedo, à esquerda, com artéria da aorta",
+    "Início tarde, à direita, com partes císticas",
+    "Metástases no fígado",
+    "Crescimento rápido no terceiro trimestre",
+    "Cálcio e invasão do canal vertebral"
    ],
    "correta": 0,
-   "explicacao": "Suprarrenal.",
+   "explicacao": "O **sequestro subdiafragmático** aparece no **segundo trimestre**, à **esquerda**, sólido e claro. O **neuroblastoma** surge no **terceiro**, mais à **direita** e cístico. **Hemorragia** muda com o tempo.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Pulmões aumentados e hiperecogênicos bilaterais, diafragmas invertidos e via aérea dilatada:",
+   "enunciado": "Os dois pulmões do feto são grandes e brancos, comprimem o coração e invertem o diafragma. A traqueia está larga. Onde está a obstrução?",
    "opcoes": [
-    "CHAOS",
-    "HDC",
-    "MCVAP bilateral leve",
-    "Displasia esquelética"
+    "Laringe ou parte alta da traqueia",
+    "Brônquio do lobo inferior",
+    "Esôfago",
+    "Artéria pulmonar",
+    "Aqueduto do cérebro"
    ],
    "correta": 0,
-   "explicacao": "Obstrução alta.",
+   "explicacao": "No **CHAOS**, o líquido pulmonar **não sai**: pulmões **distendidos e ecogênicos**, traqueia e brônquios **dilatados**, **ascite**. Malformação **bilateral** é o diferencial, muito rara.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Procedimento no parto de feto com CHAOS:",
+   "enunciado": "Feto com atresia da laringe diagnosticada. Como planejar o nascimento?",
    "opcoes": [
-    "EXIT (tratamento intraparto ex utero)",
-    "Fórceps",
-    "Parto normal sem preparo",
-    "Amniodrenagem"
+    "EXIT com traqueostomia",
+    "Parto normal com oxigênio",
+    "Cesárea e intubação pela boca",
+    "Intubação logo após cortar o cordão",
+    "Balão traqueal às 27 semanas"
    ],
    "correta": 0,
-   "explicacao": "EXIT.",
+   "explicacao": "Não há via para **intubar**: a **traqueostomia** é feita com o feto na **circulação placentária**. **RM** define o nível da obstrução.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "Síndrome associada ao CHAOS:",
+   "enunciado": "CHAOS com pálpebras unidas, dedos colados e rins ausentes. Que chance de repetição informar?",
    "opcoes": [
-    "Fraser",
-    "Down",
-    "Beckwith-Wiedemann",
-    "Meckel-Gruber"
-   ],
-   "correta": 0,
-   "explicacao": "Fraser.",
-   "ref": "Rumack — Tórax fetal"
-  },
-  {
-   "enunciado": "Segmento pulmonar ecogênico com brônquio dilatado cheio de líquido:",
-   "opcoes": [
-    "Atresia brônquica",
-    "Cisto broncogênico",
-    "Quilotórax",
-    "HDC"
-   ],
-   "correta": 0,
-   "explicacao": "Mucocele.",
-   "ref": "Rumack — Tórax fetal"
-  },
-  {
-   "enunciado": "Derrame pleural fetal primário é geralmente:",
-   "opcoes": [
-    "Quilotórax, mais à direita",
-    "Hemotórax",
-    "Empiema",
-    "Bilateral por hidropisia imune"
-   ],
-   "correta": 0,
-   "explicacao": "Linfático.",
-   "ref": "Rumack — Tórax fetal"
-  },
-  {
-   "enunciado": "Tratamento de derrame pleural volumoso com hidropisia:",
-   "opcoes": [
-    "Derivação toracoamniótica",
-    "Corticoide",
-    "FETO",
-    "Laser placentário"
-   ],
-   "correta": 0,
-   "explicacao": "Pigtail.",
-   "ref": "Rumack — Tórax fetal"
-  },
-  {
-   "enunciado": "Aneuploidias associadas a derrame pleural/hidropisia:",
-   "opcoes": [
-    "Trissomia 21 e Turner",
-    "Triploidia apenas",
-    "Trissomia 13 apenas",
+    "25%",
+    "50%",
+    "1%",
+    "100%",
     "Nenhuma"
    ],
    "correta": 0,
-   "explicacao": "Associações.",
+   "explicacao": "A **síndrome de Fraser** é **recessiva**: **criptoftalmo, sindactilia, agenesia renal e atresia laríngea**. CHAOS isolado é em geral **esporádico**.",
    "ref": "Rumack — Tórax fetal"
   },
   {
-   "enunciado": "RM fetal (imagem) com coração em posição ectópica e eventração de parte do fígado na linha média:",
+   "enunciado": "Lobo superior esquerdo do feto claro, com tubo cheio de líquido no centro. Na TC do adulto com a mesma doença, o que se vê?",
    "opcoes": [
-    "Pentalogia de Cantrell com ectopia cordis",
-    "HDC de Bochdalek",
-    "CHAOS",
-    "Sequestro"
+    "Tampão de muco com lobo hiperclaro",
+    "Cavidade com nível de líquido",
+    "Massa irrigada pela aorta",
+    "Faveolamento",
+    "Nódulo com gordura"
    ],
    "correta": 0,
-   "explicacao": "Cantrell.",
+   "explicacao": "A **atresia brônquica** retém **líquido** no feto. Após o nascimento, o segmento **aerado por colaterais** fica **hipertransparente**, com **broncocele** em dedo de luva.",
+   "ref": "Rumack — Tórax fetal"
+  },
+  {
+   "enunciado": "Derrame pleural direito no feto, isolado. O líquido tem 95% de linfócitos. Que doença é essa?",
+   "opcoes": [
+    "Quilotórax",
+    "Empiema",
+    "Hemotórax",
+    "Derrame por cardiopatia",
+    "Derrame por anemia"
+   ],
+   "correta": 0,
+   "explicacao": "O **quilotórax** é a causa **primária** mais comum, com **linfócitos acima de 80%**. Antes de comer, o líquido é **claro**, não leitoso. Excluir **trissomia 21, Turner e Noonan**.",
+   "ref": "Rumack — Tórax fetal"
+  },
+  {
+   "enunciado": "Derrame pleural grande às 25 semanas, com mediastino desviado e edema de pele. A punção esvaziou, mas ele voltou em dois dias. O que fazer?",
+   "opcoes": [
+    "Derivação toracoamniótica",
+    "Punções diárias até o parto",
+    "Corticoide para a mãe",
+    "Balão traqueal",
+    "Transfusão no cordão"
+   ],
+   "correta": 0,
+   "explicacao": "O cateter **duplo pigtail** mantém o tórax **vazio**, trata a **hidropisia** e permite o pulmão crescer. A resposta da pele e do líquido mostra melhora.",
+   "ref": "Rumack — Tórax fetal"
+  },
+  {
+   "enunciado": "Derrame pleural dos dois lados e edema da nuca no feto. Antes de pensar em causa local, que exame pedir?",
+   "opcoes": [
+    "Cariótipo",
+    "Radiografia da mãe",
+    "TC do feto",
+    "Cultura do líquido",
+    "Dosagem de cálcio"
+   ],
+   "correta": 0,
+   "explicacao": "**Trissomia 21 e Turner** causam **derrame e hidropisia** por falha **linfática** ou cardiopatia. Também **Noonan**. Prossegue com **ecocardiograma, infecção e anemia**.",
+   "ref": "Rumack — Tórax fetal"
+  },
+  {
+   "enunciado": "Observe a RM fetal com coração fora do lugar e fígado saindo pela linha média. Quais as cinco partes atingidas?",
+   "opcoes": [
+    "Parede, esterno, diafragma, pericárdio e coração",
+    "Parede, bexiga, ânus, coluna e rim",
+    "Crânio, face, coluna, mãos e pés",
+    "Esôfago, traqueia, ânus, rim e vértebra",
+    "Pulmão, rim, bexiga, útero e ânus"
+   ],
+   "correta": 0,
+   "explicacao": "A **pentalogia de Cantrell** soma **onfalocele alta, falha do esterno, do diafragma anterior e do pericárdio, e cardiopatia**. **Ectopia cordis** é o extremo. **Trissomia 18** pode estar presente.",
    "ref": "Rumack — Tórax fetal",
    "img": {
     "src": "img/rm_fetal_cantrell.jpg",
@@ -521,15 +559,16 @@
    }
   },
   {
-   "enunciado": "Corte sagital de MCVAP (imagem). Lesão híbrida significa:",
+   "enunciado": "Observe o corte do tórax fetal com lesão cística. Se o Doppler mostrasse artéria vinda da aorta, como a lesão seria chamada e que efeito isso tem na cirurgia?",
    "opcoes": [
-    "MCVAP com irrigação arterial sistêmica",
-    "HDC com fígado",
-    "CHAOS com derrame",
-    "Sequestro bilateral"
+    "Híbrida; a artéria deve ser ligada",
+    "Híbrida; não se opera",
+    "Sequestro puro; sem risco de sangrar",
+    "Malformação tipo zero; é letal",
+    "Hérnia; fecha-se o diafragma"
    ],
    "correta": 0,
-   "explicacao": "Híbrida.",
+   "explicacao": "A **lesão híbrida** tem **cistos** de malformação e **irrigação sistêmica** do sequestro. A artéria não reconhecida pode **sangrar** muito. A TC mapeia antes de operar.",
    "ref": "Rumack — Tórax fetal",
    "img": {
     "src": "img/us_mcvap_sagital.jpg",

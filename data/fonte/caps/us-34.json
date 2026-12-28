@@ -16,51 +16,55 @@
  ],
  "questoes": [
   {
-   "enunciado": "Os três planos axiais básicos do encéfalo fetal são:",
+   "enunciado": "No exame de 20 semanas, dois planos axiais da cabeça foram obtidos: transventricular e transtalâmico. Que grupo de malformações pode passar sem o terceiro plano?",
    "opcoes": [
-    "Transventricular, transtalâmico e transcerebelar",
-    "Sagital, coronal e oblíquo",
-    "Orbitário, nasal e labial",
-    "Transtalâmico, coronal e sagital"
+    "Fossa posterior",
+    "Corpo caloso",
+    "Córtex frontal",
+    "Órbitas",
+    "Calota craniana"
    ],
    "correta": 0,
-   "explicacao": "Rastreamento básico.",
+   "explicacao": "O **transcerebelar** mostra **cerebelo, vermis e cisterna magna**. É ele que revela **Chiari II** (espinha bífida) e **Dandy-Walker**. Os três planos juntos detectam a maioria das anomalias graves.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "O átrio do ventrículo lateral normal mede:",
+   "enunciado": "Átrio do ventrículo com 9 mm às 20 semanas e 9 mm às 32 semanas. Como interpretar a falta de mudança?",
    "opcoes": [
-    "< 10 mm, estável entre 15 e 40 semanas",
-    "< 20 mm",
-    "< 5 mm e cresce com a IG",
-    "Entre 15 e 20 mm"
+    "Normal; a medida é estável na gestação",
+    "Anormal; deveria crescer com a cabeça",
+    "Anormal; deveria cair pela metade",
+    "Normal só se o feto for masculino",
+    "Anormal; indica atrofia do cérebro"
    ],
    "correta": 0,
-   "explicacao": "Atrial.",
+   "explicacao": "O **átrio** normal é **menor que 10 mm** e **estável** entre **15 e 40 semanas**. O mesmo limite vale em qualquer idade. Meninos têm valores um pouco maiores.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "O átrio ventricular é medido:",
+   "enunciado": "O átrio foi medido na diagonal, com cursores por fora das paredes, e deu 11 mm. Qual o provável erro?",
    "opcoes": [
-    "No nível do glomo do plexo coroide, bordas internas, perpendicular ao eixo",
-    "Nos cornos frontais",
-    "No terceiro ventrículo",
-    "Externamente à calota"
+    "Medida maior que a real",
+    "Medida menor que a real",
+    "Medida do terceiro ventrículo",
+    "Medida da cisterna magna",
+    "Nenhum; essa é a técnica"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "Mede-se no **glomo do plexo**, **perpendicular** ao eixo do ventrículo, nas **bordas internas**. Corte oblíquo ou cursor externo cria **falsa ventriculomegalia**. Usa-se o ventrículo **mais distante** do transdutor.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Plano transcerebelar fetal (imagem) com cerebelo e cisterna magna. Cisterna magna normal mede:",
+   "enunciado": "Observe o plano do cerebelo fetal. Se a cisterna magna não fosse vista e o cerebelo tivesse forma de banana, o que examinar em seguida?",
    "opcoes": [
-    "2 a 10 mm",
-    "0 a 1 mm",
-    "15 a 20 mm",
-    "Mais de 12 mm"
+    "Coluna",
+    "Rins",
+    "Face",
+    "Placenta",
+    "Mãos"
    ],
    "correta": 0,
-   "explicacao": "Normal.",
+   "explicacao": "A **cisterna magna** normal mede **2 a 10 mm**. **Apagada**, com cerebelo em **banana**, indica **Chiari II** por **espinha bífida aberta**. A maior parte dos casos é achada pela **cabeça**.",
    "ref": "Rumack — Encéfalo fetal",
    "img": {
     "src": "img/us_fetal_cerebelo_cisterna.jpg",
@@ -71,75 +75,81 @@
    }
   },
   {
-   "enunciado": "Entre 14 e 22 semanas, o diâmetro transverso do cerebelo em mm aproxima:",
+   "enunciado": "Feto com 20 semanas por data incerta. O cerebelo mede 17 mm; a cabeça e o fêmur, o equivalente a 17 semanas. O que concluir?",
    "opcoes": [
-    "A idade gestacional em semanas",
-    "O dobro da IG",
-    "Metade da IG",
-    "O DBP"
-   ],
-   "correta": 0,
-   "explicacao": "Regra prática.",
-   "ref": "Rumack — Encéfalo fetal"
-  },
-  {
-   "enunciado": "Prega nucal no segundo trimestre considerada aumentada:",
-   "opcoes": [
-    "≥ 6 mm",
-    "≥ 2 mm",
-    "≥ 15 mm",
-    "≥ 1 mm"
-   ],
-   "correta": 0,
-   "explicacao": "Marcador de aneuploidia.",
-   "ref": "Rumack — Encéfalo fetal"
-  },
-  {
-   "enunciado": "Ausência do cavum do septo pelúcido entre 18 e 37 semanas é alerta para:",
-   "opcoes": [
-    "Agenesia do corpo caloso e holoprosencefalia",
-    "Espinha bífida apenas",
-    "Normalidade",
-    "Cisto do plexo coroide"
-   ],
-   "correta": 0,
-   "explicacao": "Linha média.",
-   "ref": "Rumack — Encéfalo fetal"
-  },
-  {
-   "enunciado": "Marcador sérico materno elevado nos defeitos abertos do tubo neural:",
-   "opcoes": [
-    "Alfafetoproteína",
-    "PAPP-A",
-    "Inibina A",
-    "Estriol"
-   ],
-   "correta": 0,
-   "explicacao": "AFP.",
-   "ref": "Rumack — Encéfalo fetal"
-  },
-  {
-   "enunciado": "Medicamento antiepiléptico associado a defeitos do tubo neural:",
-   "opcoes": [
-    "Ácido valproico",
-    "Levetiracetam",
-    "Lamotrigina em dose baixa",
-    "Gabapentina"
-   ],
-   "correta": 0,
-   "explicacao": "Valproato.",
-   "ref": "Rumack — Encéfalo fetal"
-  },
-  {
-   "enunciado": "Feto de 28 semanas (imagem) sem calota craniana acima das órbitas:",
-   "opcoes": [
-    "Anencefalia",
+    "Idade provável de 17 semanas",
+    "Hipoplasia do cerebelo",
+    "Restrição de crescimento grave",
     "Microcefalia",
-    "Holoprosencefalia",
-    "Encefalocele frontal"
+    "Megacisterna magna"
    ],
    "correta": 0,
-   "explicacao": "Letal.",
+   "explicacao": "Entre **14 e 22 semanas**, o **cerebelo em mm** é próximo da **idade em semanas**. É pouco afetado pela **restrição**: se tudo concorda, a **data** é que está errada.",
+   "ref": "Rumack — Encéfalo fetal"
+  },
+  {
+   "enunciado": "Medida de 7 mm atrás do occipital no plano do cerebelo, às 19 semanas. Que nome tem e em que difere da translucência nucal?",
+   "opcoes": [
+    "Prega nucal; mede pele, no segundo trimestre",
+    "Translucência; mede líquido, no segundo trimestre",
+    "Prega nucal; mede líquido, no primeiro trimestre",
+    "Higroma; mede septos, no terceiro trimestre",
+    "Cisterna magna; mede líquor"
+   ],
+   "correta": 0,
+   "explicacao": "A **prega nucal** é medida no **axial**, da borda externa do **osso** à **pele**: **6 mm ou mais** é anormal. A **translucência** é medida no **sagital**, às 11 a 14 semanas.",
+   "ref": "Rumack — Encéfalo fetal"
+  },
+  {
+   "enunciado": "Às 22 semanas, o cavum do septo pelúcido não aparece e os ventrículos são paralelos. Que condições precisam ser buscadas?",
+   "opcoes": [
+    "Agenesia calosa, holoprosencefalia, displasia septo-óptica",
+    "Dandy-Walker, megacisterna magna, cisto aracnoide",
+    "Encefalocele, anencefalia, iniencefalia",
+    "Citomegalovírus, toxoplasmose, rubéola",
+    "Cisto de plexo, hemorragia, teratoma"
+   ],
+   "correta": 0,
+   "explicacao": "O **cavum** é visto entre **18 e 37 semanas**. Sua falta alerta para a **linha média**: **corpo caloso**, **holoprosencefalia lobar** e **displasia septo-óptica**. Os pilares do fórnice não devem ser confundidos com ele.",
+   "ref": "Rumack — Encéfalo fetal"
+  },
+  {
+   "enunciado": "Alfafetoproteína materna muito alta às 17 semanas, com crânio e coluna fetais normais. Que outra anomalia explica?",
+   "opcoes": [
+    "Gastrosquise",
+    "Trissomia 21",
+    "Hérnia diafragmática",
+    "Fenda labial",
+    "Cardiopatia"
+   ],
+   "correta": 0,
+   "explicacao": "A **alfafetoproteína** sobe em **defeitos abertos**: **anencefalia, espinha bífida, gastrosquise, onfalocele**. Também **gemelar, data errada, morte fetal** e nefrose congênita. Na trissomia 21, é **baixa**.",
+   "ref": "Rumack — Encéfalo fetal"
+  },
+  {
+   "enunciado": "Mulher com epilepsia controlada com valproato planeja engravidar. O que orientar antes da concepção?",
+   "opcoes": [
+    "Trocar o remédio e usar ácido fólico em dose alta",
+    "Parar todos os remédios por conta própria",
+    "Manter o valproato e só fazer US",
+    "Usar ácido fólico só após o teste positivo",
+    "Fazer cesárea eletiva"
+   ],
+   "correta": 0,
+   "explicacao": "O **valproato** aumenta **espinha bífida** e atraso cognitivo. Troca-se **antes** da gestação. O **tubo neural fecha até 28 dias**: o **folato** começa **um mês antes ou mais**, em dose alta no risco.",
+   "ref": "Rumack — Encéfalo fetal"
+  },
+  {
+   "enunciado": "Observe o polo cefálico do feto de 28 semanas. Que estrutura não foi formada e qual o prognóstico?",
+   "opcoes": [
+    "Calota craniana; letal",
+    "Corpo caloso; variável",
+    "Vermis; variável",
+    "Órbitas; bom",
+    "Mandíbula; bom com cirurgia"
+   ],
+   "correta": 0,
+   "explicacao": "Na **anencefalia**, falta a **calota acima das órbitas**, com perda do cérebro: face de **sapo**. É **letal**. A base do crânio e as órbitas existem. Bandas amnióticas causam perda **assimétrica**.",
    "ref": "Rumack — Encéfalo fetal",
    "img": {
     "src": "img/us_fetal_anencefalia.jpg",
@@ -150,51 +160,55 @@
    }
   },
   {
-   "enunciado": "A anencefalia pode ser diagnosticada a partir de:",
+   "enunciado": "Às 12 semanas, o feto tem cérebro visível, mas sem osso ao redor. O que se vê às 20 semanas no mesmo feto?",
    "opcoes": [
-    "Exame de 11-14 semanas (acrania/exencefalia)",
-    "Apenas no terceiro trimestre",
-    "Apenas após o nascimento",
-    "Apenas com RM"
+    "Ausência do cérebro acima das órbitas",
+    "Crânio normal, por ossificação tardia",
+    "Hidrocefalia com crânio fino",
+    "Encefalocele occipital pequena",
+    "Megacisterna magna"
    ],
    "correta": 0,
-   "explicacao": "Precoce.",
+   "explicacao": "É a sequência **acrania, exencefalia e anencefalia**: o líquido **destrói** o cérebro exposto. O crânio deve estar **ossificado** desde cerca de **11 a 12 semanas**.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Alteração do líquido amniótico frequente na anencefalia:",
+   "enunciado": "Feto com anencefalia às 30 semanas e útero muito grande para a data. Por quê?",
    "opcoes": [
-    "Polidrâmnio",
-    "Oligoâmnio",
-    "Anidrâmnio",
-    "Sempre normal"
+    "O feto não engole bem o líquido",
+    "O feto urina menos",
+    "A placenta produz mais água",
+    "O feto é macrossômico",
+    "Há gêmeo não visto"
    ],
    "correta": 0,
-   "explicacao": "Deglutição.",
+   "explicacao": "O **polidrâmnio** surge no **terceiro trimestre** por falha da **deglutição**. No **primeiro e segundo**, o líquido costuma ser normal. Pode causar **parto prematuro**.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Encefalocele occipital + rins policísticos grandes + polidactilia:",
+   "enunciado": "Bolsa occipital com cérebro, rins enormes e brancos e seis dedos. Os pais são primos. Que risco tem a próxima gestação?",
    "opcoes": [
-    "Síndrome de Meckel-Gruber",
-    "Síndrome de Potter",
-    "Trissomia 21",
-    "Síndrome de Turner"
+    "25%",
+    "1%",
+    "50%",
+    "5%",
+    "100%"
    ],
    "correta": 0,
-   "explicacao": "Autossômica recessiva.",
+   "explicacao": "A tríade é de **Meckel-Gruber**, **autossômica recessiva** e **letal**. **Trissomia 13** é o diferencial, com risco bem menor de repetição. **Exame genético** permite diagnóstico precoce.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Sinal craniano da espinha bífida aberta que consiste no recorte dos ossos frontais:",
+   "enunciado": "Crânio com recorte dos ossos da frente às 19 semanas. Às 30 semanas, o mesmo feto tem crânio de contorno normal. O defeito da coluna sumiu?",
    "opcoes": [
-    "Sinal do limão",
-    "Sinal da banana",
-    "Sinal do morango",
-    "Sinal do trevo"
+    "Não; o sinal some com a idade",
+    "Sim; o defeito fechou",
+    "Sim; o sinal era artefato",
+    "Não; o crânio foi operado",
+    "Sim; o feto cresceu"
    ],
    "correta": 0,
-   "explicacao": "Até ~24 sem.",
+   "explicacao": "O **sinal do limão** é visto até cerca de **24 semanas**; depois o osso endurece e a hidrocefalia o empurra. A **banana** e a **cisterna apagada** persistem mais. Limão isolado existe em 1% dos normais.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
@@ -218,15 +232,16 @@
    }
   },
   {
-   "enunciado": "Cisterna magna normal no segundo trimestre praticamente exclui:",
+   "enunciado": "Alfafetoproteína alta; às 20 semanas, a cisterna magna mede 5 mm e o cerebelo é normal. A coluna foi vista em parte. O que isso diz sobre espinha bífida aberta?",
    "opcoes": [
-    "Espinha bífida aberta",
-    "Holoprosencefalia",
-    "Cardiopatia",
-    "Agenesia renal"
+    "É muito improvável",
+    "É muito provável",
+    "Não ajuda em nada",
+    "É certa, mas pequena",
+    "Só a RM pode dizer"
    ],
    "correta": 0,
-   "explicacao": "Chiari II ausente.",
+   "explicacao": "A espinha bífida **aberta** quase sempre causa **Chiari II**, com **cisterna apagada**. Cisterna **normal** praticamente **exclui**. A forma **fechada**, coberta por pele, pode ter crânio normal.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
@@ -250,39 +265,42 @@
    }
   },
   {
-   "enunciado": "No ensaio MOMS, a correção intrauterina da mielomeningocele:",
+   "enunciado": "Casal avalia cirurgia fetal de mielomeningocele. No ensaio MOMS, a derivação foi necessária em 40% dos operados antes do parto e em 82% depois. Que custo contrabalança esse ganho?",
    "opcoes": [
-    "Reduziu a necessidade de derivação e melhorou a função motora, com mais prematuridade",
-    "Não trouxe benefício",
-    "Aumentou a necessidade de derivação",
-    "Eliminou todos os riscos"
+    "Mais prematuridade no parto",
+    "Mais mortes do feto na cirurgia",
+    "Pior movimento das pernas",
+    "Mais infecção do líquor",
+    "Mais hidrocefalia"
    ],
    "correta": 0,
-   "explicacao": "40% x 82% de derivação.",
+   "explicacao": "A cirurgia **intrauterina** reduziu **derivação** e melhorou a **função motora**. Trouxe **prematuridade, ruptura de membranas** e **deiscência uterina**: cesárea em todas as gestações seguintes (Adzick, 2011).",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Classificação da ventriculomegalia grave:",
+   "enunciado": "Átrios de 11, 14 e 18 mm em três fetos. Qual a classificação, na ordem?",
    "opcoes": [
-    "Átrio > 15 mm",
-    "Átrio de 10-12 mm",
-    "Átrio de 8 mm",
-    "Átrio de 13 mm"
+    "Leve, moderada, grave",
+    "Normal, leve, moderada",
+    "Leve, leve, grave",
+    "Moderada, grave, grave",
+    "Normal, moderada, grave"
    ],
    "correta": 0,
-   "explicacao": "Grave.",
+   "explicacao": "**10 a 12 mm: leve; 13 a 15: moderada; acima de 15: grave**. Na **leve isolada**, o desenvolvimento é normal em mais de **90%**. **Causa e anomalias associadas** pesam mais que a medida.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Crânio fetal com ventrículos acentuadamente dilatados (imagem). Investigação recomendada:",
+   "enunciado": "Observe o corte do crânio fetal com ventrículos muito dilatados. Que exame de sangue da mãe faz parte da investigação?",
    "opcoes": [
-    "Neurossonografia detalhada, cariótipo/microarray, sorologias e RM fetal",
-    "Apenas repetir em 1 ano",
-    "Nenhuma",
-    "Cesárea imediata"
+    "Sorologia para CMV",
+    "Dosagem de ferritina",
+    "Coagulograma",
+    "Anticorpo anti-Ro",
+    "Beta-hCG"
    ],
    "correta": 0,
-   "explicacao": "Investigação.",
+   "explicacao": "Na **ventriculomegalia**: **neurossonografia, RM, cariótipo ou microarray e infecções**. Com **hemorragia** no feto, buscar **plaquetopenia aloimune** e **COL4A1**. A causa define prognóstico.",
    "ref": "Rumack — Encéfalo fetal",
    "img": {
     "src": "img/us_fetal_hidrocefalia.jpg",
@@ -293,27 +311,29 @@
    }
   },
   {
-   "enunciado": "Estenose do aqueduto ligada ao X em meninos com polegares aduzidos envolve o gene:",
+   "enunciado": "Terceiro menino da família com hidrocefalia, polegares dobrados sobre a palma e aqueduto fechado. Se a próxima gestação for de menina, o que esperar?",
    "opcoes": [
-    "L1CAM",
-    "FGFR3",
-    "CFTR",
-    "PKD1"
+    "Pode ser portadora, em geral sem doença",
+    "Terá a mesma doença grave",
+    "Terá risco zero de portar o gene",
+    "Terá espinha bífida",
+    "Terá trissomia 13"
    ],
    "correta": 0,
-   "explicacao": "Hidrocefalia ligada ao X.",
+   "explicacao": "A **hidrocefalia ligada ao X** é do gene **L1CAM**. Meninos: risco de **50%** se a mãe é portadora. Meninas: **portadoras** em metade, geralmente sem sintomas. **Polegares aduzidos** são a pista.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Plexo coroide que 'cai' para o lado dependente do ventrículo dilatado (imagem de hidrocefalia):",
+   "enunciado": "Observe o corte do crânio fetal com dilatação ventricular. O plexo coroide solto, caído para o lado de baixo, indica o quê?",
    "opcoes": [
-    "Plexo coroide pendente (dangling choroid)",
+    "Excesso de líquido",
+    "Hemorragia do plexo",
+    "Tumor do plexo",
     "Cisto do plexo",
-    "Hemorragia",
-    "Papiloma"
+    "Agenesia do septo"
    ],
    "correta": 0,
-   "explicacao": "Ventriculomegalia acentuada.",
+   "explicacao": "O **plexo** normal enche o átrio e fica quase **paralelo** à linha média. Quando há **líquido em excesso**, ele **pende** pela gravidade (**dangling choroid**). Ajuda em casos limítrofes.",
    "ref": "Rumack — Encéfalo fetal",
    "img": {
     "src": "img/us_fetal_hidrocefalia2.jpg",
@@ -324,27 +344,29 @@
    }
   },
   {
-   "enunciado": "Holoprosencefalia alobar caracteriza-se por:",
+   "enunciado": "Feto com cavidade única em ferradura e tálamos unidos. Que achado, se presente, tornaria o caso semilobar, e não alobar?",
    "opcoes": [
-    "Ventrículo único, tálamos fundidos e ausência da foice",
-    "Ventrículos normais com CSP presente",
-    "Cisto da fossa posterior",
+    "Foice na parte de trás",
+    "Ausência total da foice",
+    "Face normal",
+    "Cerebelo ausente",
     "Calota ausente"
    ],
    "correta": 0,
-   "explicacao": "Forma mais grave.",
+   "explicacao": "**Alobar**: ventrículo **único**, **tálamos fundidos**, **sem foice**. **Semilobar**: há **divisão posterior** parcial. **Lobar**: quase normal, com falta do **septo** e fusão frontal baixa.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Cabeça fetal com 14 semanas sem linha média (imagem):",
+   "enunciado": "Observe a cabeça do feto de 14 semanas. No corte axial normal dessa idade, o que se veria e aqui falta?",
    "opcoes": [
-    "Holoprosencefalia",
-    "Anencefalia",
-    "Hidranencefalia",
-    "Dandy-Walker"
+    "Foice com um plexo de cada lado",
+    "Corpo caloso inteiro",
+    "Vermis completo",
+    "Sulcos profundos",
+    "Cisterna magna de 10 mm"
    ],
    "correta": 0,
-   "explicacao": "Linha média ausente.",
+   "explicacao": "No primeiro trimestre, os **plexos** formam a **borboleta** separada pela **foice**. Sua ausência indica **holoprosencefalia alobar**, já visível às **11 a 14 semanas**.",
    "ref": "Rumack — Encéfalo fetal",
    "img": {
     "src": "img/us_fetal_holoprosencefalia_14s.jpg",
@@ -355,15 +377,16 @@
    }
   },
   {
-   "enunciado": "Crânio com cavidade ventricular única em crescente (imagem). Aneuploidia mais associada:",
+   "enunciado": "Observe o crânio fetal com cavidade única em crescente. A mãe tem diabetes mal controlado e o cariótipo é normal. Qual a relação?",
    "opcoes": [
-    "Trissomia 13",
-    "Trissomia 21",
-    "Monossomia X",
-    "Triploidia"
+    "O diabetes aumenta o risco dessa malformação",
+    "O diabetes só causa macrossomia",
+    "O diabetes protege contra trissomia",
+    "O diabetes causa anencefalia, não esta",
+    "Não há relação possível"
    ],
    "correta": 0,
-   "explicacao": "Patau.",
+   "explicacao": "A **holoprosencefalia** tem como causas **trissomia 13** (a aneuploidia mais comum), genes como **SHH** e **diabetes pré-gestacional**. Cariótipo normal pede **painel genético** e avaliação dos pais.",
    "ref": "Rumack — Encéfalo fetal",
    "img": {
     "src": "img/us_fetal_holoprosencefalia_alobar.jpg",
@@ -374,51 +397,55 @@
    }
   },
   {
-   "enunciado": "Na holoprosencefalia, 'a face prediz o cérebro' refere-se a:",
+   "enunciado": "Feto com um só orifício nasal e olhos muito próximos. O cérebro parece normal em corte rápido. O que o ditado \"a face prediz o cérebro\" recomenda?",
    "opcoes": [
-    "Ciclopia, probóscide, hipotelorismo e fenda mediana",
-    "Macroglossia",
-    "Micrognatia isolada",
-    "Hipertelorismo"
+    "Revisar tálamos, foice e septo",
+    "Aceitar o cérebro como normal",
+    "Medir só o cerebelo",
+    "Repetir após o parto",
+    "Avaliar só a coluna"
    ],
    "correta": 0,
-   "explicacao": "Face mediana.",
+   "explicacao": "**Ciclopia, probóscide, hipotelorismo, narina única e fenda mediana** acompanham a **holoprosencefalia**. O inverso não vale: **face normal** não exclui, sobretudo a forma **lobar**.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Diferença entre hidranencefalia e holoprosencefalia alobar:",
+   "enunciado": "Crânio cheio de líquido, sem córtex, com tronco e foice presentes. Qual a causa provável?",
    "opcoes": [
-    "Na hidranencefalia a foice está presente",
-    "Na hidranencefalia há tálamos fundidos",
-    "Na holoprosencefalia a foice está presente",
-    "Não há diferença"
+    "Isquemia no território carotídeo",
+    "Falha de divisão do prosencéfalo",
+    "Obstrução do aqueduto",
+    "Falha de fechamento do tubo neural",
+    "Cisto da fossa posterior"
    ],
    "correta": 0,
-   "explicacao": "Foice.",
+   "explicacao": "Na **hidranencefalia**, o cérebro foi **destruído** (território das **carótidas**): **foice presente**, **sem manto**. Na **hidrocefalia**, há **córtex fino**. Na **holoprosencefalia alobar**, **falta a foice** e há fusão.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Sinais indiretos de agenesia do corpo caloso:",
+   "enunciado": "Ventrículos paralelos, parte de trás larga e terceiro ventrículo alto. Que artéria, ao Doppler no plano sagital, não faz seu trajeto normal?",
    "opcoes": [
-    "Ausência do CSP, colpocefalia, ventrículos paralelos e III ventrículo elevado",
-    "Cisterna magna obliterada",
-    "Sinal do limão",
-    "Ventrículo único"
+    "Pericalosa",
+    "Basilar",
+    "Cerebral média",
+    "Oftálmica",
+    "Vertebral"
    ],
    "correta": 0,
-   "explicacao": "ACC.",
+   "explicacao": "Na **agenesia do corpo caloso**, a **pericalosa** não faz a curva sobre ele. Também há falta do **cavum** e sulcos **em raios de sol**. A **colpocefalia** em gota é a pista axial.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "US transfontanelar sagital de recém-nascido (imagem) com colpocefalia. A malformação associada é:",
+   "enunciado": "Observe a US transfontanelar do recém-nascido com ventrículos largos atrás. Ao examinar a linha média, que alteração explica o formato?",
    "opcoes": [
-    "Agenesia do corpo caloso",
-    "Espinha bífida",
-    "Anencefalia",
-    "Dandy-Walker"
+    "Falta do corpo caloso",
+    "Falta do vermis",
+    "Falta da foice",
+    "Cisto da bolsa de Blake",
+    "Hemorragia da matriz germinativa"
    ],
    "correta": 0,
-   "explicacao": "Colpocefalia na ACC.",
+   "explicacao": "Sem **corpo caloso**, a substância branca posterior é menor, e o **corno occipital** alarga: **colpocefalia**. Procurar **lipoma, cisto inter-hemisférico** e heterotopia. Epilepsia e síndromes determinam o prognóstico.",
    "ref": "Rumack — Encéfalo fetal",
    "img": {
     "src": "img/us_neonatal_colpocefalia_acc.jpg",
@@ -429,63 +456,68 @@
    }
   },
   {
-   "enunciado": "O corpo caloso completa sua formação por volta de:",
+   "enunciado": "Exame às 17 semanas não mostra o corpo caloso. O que concluir?",
    "opcoes": [
-    "18-20 semanas",
-    "8 semanas",
-    "30 semanas",
-    "Após o nascimento"
+    "Ainda não terminou de se formar",
+    "Agenesia completa",
+    "Agenesia parcial",
+    "Holoprosencefalia lobar",
+    "Infecção congênita"
    ],
    "correta": 0,
-   "explicacao": "Diagnóstico após 20 sem.",
+   "explicacao": "O **corpo caloso** se completa por volta de **18 a 20 semanas**. Diagnóstico de ausência só **depois** disso. A **agenesia parcial** pode ser sutil: comprimento e **transvaginal** ajudam.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Dandy-Walker caracteriza-se por:",
+   "enunciado": "Fossa posterior grande, com cisto que se comunica com o quarto ventrículo. O que na RM diferencia Dandy-Walker de cisto da bolsa de Blake?",
    "opcoes": [
-    "Vermis hipoplásico e rodado, IV ventrículo cístico e fossa posterior aumentada",
-    "Cisterna magna obliterada",
-    "Fossa posterior pequena",
-    "Calcificações periventriculares"
+    "Vermis pequeno e tórcula elevada",
+    "Vermis de tamanho normal, só girado",
+    "Cerebelo em banana",
+    "Cisterna magna apagada",
+    "Tálamos fundidos"
    ],
    "correta": 0,
-   "explicacao": "DW.",
+   "explicacao": "**Dandy-Walker**: **vermis hipoplásico e girado**, **quarto ventrículo cístico**, **tórcula elevada**. Na **bolsa de Blake**, o vermis é **normal**, apenas girado, e o prognóstico é bom.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Antes de 18-20 semanas, a impressão de defeito do vermis:",
+   "enunciado": "Às 16 semanas, o cerebelo parece aberto no meio. O residente laudou falta do vermis. Qual o erro?",
    "opcoes": [
-    "Pode ser normal, pois o vermis ainda não cobre o IV ventrículo",
-    "É sempre Dandy-Walker",
-    "É sempre Chiari II",
-    "Indica anencefalia"
+    "O vermis ainda não cobre o quarto ventrículo",
+    "O vermis só existe após o parto",
+    "O corte mostrava o terceiro ventrículo",
+    "O feto estava pélvico",
+    "O vermis nunca é visto por US"
    ],
    "correta": 0,
-   "explicacao": "Cuidado.",
+   "explicacao": "O **vermis** cresce de cima para baixo e só **cobre** o quarto ventrículo por volta de **18 a 20 semanas**. Corte muito **inclinado** também cria falha falsa. Repetir com plano **sagital**.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Cisterna magna > 10 mm com vermis normal e sem efeito de massa:",
+   "enunciado": "Cisterna magna de 13 mm, vermis íntegro, ventrículos normais e feto sem outras alterações. Como orientar?",
    "opcoes": [
-    "Megacisterna magna",
-    "Dandy-Walker",
-    "Chiari II",
-    "Cisto aracnoide"
+    "Variante com bom prognóstico",
+    "Dandy-Walker com mau prognóstico",
+    "Chiari II com cirurgia fetal",
+    "Cisto aracnoide com derivação",
+    "Trissomia 18 confirmada"
    ],
    "correta": 0,
-   "explicacao": "Variante.",
+   "explicacao": "A **megacisterna magna** isolada tem desenvolvimento **normal** na grande maioria. O **cisto aracnoide** tem **efeito de massa**. Confirmar **vermis** no sagital antes de tranquilizar.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Cisto do plexo coroide isolado (imagem) em gestante de baixo risco:",
+   "enunciado": "Observe o crânio fetal com cisto no plexo. A gestante tem 24 anos e DNA fetal livre de baixo risco; o resto é normal. O que dizer sobre o efeito na criança?",
    "opcoes": [
-    "Variante normal, geralmente transitória",
-    "Indicação de amniocentese obrigatória",
-    "Sinal de trissomia 21",
-    "Tumor"
+    "Nenhum; costuma sumir",
+    "Risco de epilepsia",
+    "Risco de atraso mental",
+    "Risco de tumor",
+    "Risco de hidrocefalia"
    ],
    "correta": 0,
-   "explicacao": "Regride até ~28 sem.",
+   "explicacao": "O **cisto de plexo coroide isolado** é líquido preso entre as vilosidades, **transitório** (some até cerca de **28 semanas**), sem efeito no **desenvolvimento**. Não precisa de controle.",
    "ref": "Rumack — Encéfalo fetal",
    "img": {
     "src": "img/us_fetal_cisto_plexo.jpg",
@@ -496,63 +528,68 @@
    }
   },
   {
-   "enunciado": "Cistos do plexo coroide associados a mãos fechadas com dedos sobrepostos e cardiopatia sugerem:",
+   "enunciado": "Cistos nos dois plexos, mãos fechadas com dedos sobrepostos e comunicação interventricular. Qual a próxima etapa?",
    "opcoes": [
-    "Trissomia 18",
-    "Trissomia 21",
-    "Turner",
-    "Triploidia"
+    "Teste genético invasivo",
+    "US em oito semanas",
+    "Tranquilizar",
+    "RM do crânio isolada",
+    "Sorologia para CMV"
    ],
    "correta": 0,
-   "explicacao": "Edwards.",
+   "explicacao": "A combinação sugere **trissomia 18**. O **cisto** só tem peso **com outros achados**. O tamanho e a bilateralidade do cisto não mudam o risco. **Mãos e coração** são os locais a examinar.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Calcificações periventriculares com ventriculomegalia e microcefalia sugerem principalmente:",
+   "enunciado": "Focos brancos ao lado dos ventrículos, cabeça pequena e fígado grande no feto. Que exame confirma a infecção?",
    "opcoes": [
-    "Citomegalovírus",
-    "Rubéola",
-    "Sífilis",
-    "Parvovírus"
+    "PCR no líquido amniótico",
+    "IgG materna isolada",
+    "Cultura de urina da mãe",
+    "Radiografia do feto",
+    "Biópsia do fígado"
    ],
    "correta": 0,
-   "explicacao": "CMV.",
+   "explicacao": "O **CMV** dá **calcificação periventricular, microcefalia, cistos temporais** e intestino claro. **PCR** no líquido após **21 semanas** e **8 semanas** da infecção. Na **toxoplasmose**, as calcificações são **espalhadas**.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Estrutura anecoica mediana posterior ao III ventrículo com fluxo turbulento e cardiomegalia:",
+   "enunciado": "Estrutura sem ecos na linha média, atrás do terceiro ventrículo, em feto com coração grande. Que recurso evita confundi-la com cisto aracnoide?",
    "opcoes": [
-    "Aneurisma da veia de Galeno",
-    "Cisto aracnoide",
-    "Cisto da glândula pineal",
-    "Dandy-Walker"
+    "Doppler colorido",
+    "US 3D sem cor",
+    "Harmônica",
+    "Medida do átrio",
+    "Punção"
    ],
    "correta": 0,
-   "explicacao": "Alto débito.",
+   "explicacao": "O **aneurisma da veia de Galeno** tem **fluxo turbulento**. O desvio causa **insuficiência cardíaca de alto débito**. **Hidropisia e lesão cerebral** pioram. Trata-se por **embolização** após o parto.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Tumor cerebral fetal mais comum:",
+   "enunciado": "Feto de 30 semanas com massa mista e cálcio que distorce todo o cérebro e aumenta a cabeça. Qual o tumor mais provável?",
    "opcoes": [
     "Teratoma",
     "Meduloblastoma",
+    "Meningioma",
     "Glioblastoma",
-    "Craniofaringioma"
+    "Schwannoma"
    ],
    "correta": 0,
-   "explicacao": "Teratoma.",
+   "explicacao": "O **teratoma** é o tumor cerebral fetal **mais comum**, com crescimento **rápido** e prognóstico ruim. **Hemorragia** pode imitar, mas não tem **fluxo** e muda com o tempo.",
    "ref": "Rumack — Encéfalo fetal"
   },
   {
-   "enunciado": "Microcefalia fetal é definida por CC:",
+   "enunciado": "Circunferência da cabeça 2,3 desvios-padrão abaixo da média, isolada; pais com cabeça pequena. Pode ser chamada de microcefalia?",
    "opcoes": [
-    "< −3 DP (ou < −2 DP com outras anomalias)",
-    "< p50",
-    "< −1 DP",
-    "> +2 DP"
+    "Não; o corte isolado é 3 desvios",
+    "Sim; o corte é 2 desvios sempre",
+    "Sim; o corte é 1 desvio",
+    "Não; o corte é 5 desvios",
+    "Sim; por haver história familiar"
    ],
    "correta": 0,
-   "explicacao": "Definição.",
+   "explicacao": "**Menos de 3 desvios-padrão** define; **menos de 2** só com **outras anomalias**. Entre 2 e 3, seguir **crescimento**, medir os **pais** e pesquisar **zika, CMV** e perda de sulcos.",
    "ref": "Rumack — Encéfalo fetal"
   }
  ],
