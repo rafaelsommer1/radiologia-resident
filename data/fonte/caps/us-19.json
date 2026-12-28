@@ -16,27 +16,29 @@
  ],
  "questoes": [
   {
-   "enunciado": "Nódulo sólido, **muito hipoecoico**, mais alto que largo, margens lisas, sem focos ecogênicos, medindo 0,8 cm. Pelo ACR TI-RADS, a categoria e a conduta são:",
+   "enunciado": "Nódulo sólido, muito hipoecoico, mais alto que largo, liso, sem focos ecogênicos, de 0,8 cm. Quantos pontos soma no ACR TI-RADS e qual a conduta?",
    "opcoes": [
-    "TR5; seguimento ultrassonográfico",
-    "TR5; PAAF",
-    "TR4; PAAF",
-    "TR4; nenhuma conduta"
+    "8 pontos; seguimento por US",
+    "8 pontos; punção imediata",
+    "6 pontos; seguimento por US",
+    "5 pontos; punção imediata",
+    "7 pontos; nenhuma conduta"
    ],
    "correta": 0,
-   "explicacao": "Sólido 2 + muito hipoecoico 3 + mais alto que largo 3 = 8 pontos (TR5). TR5 indica PAAF a partir de 1,0 cm e seguimento a partir de 0,5 cm; com 0,8 cm, seguimento.",
+   "explicacao": "Sólido **2** + muito hipoecoico **3** + mais alto que largo **3** = **8** (**TR5**). Punção a partir de **1,0 cm**; entre **0,5 e 0,9 cm**, **US anual**.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Nódulo espongiforme de 2,8 cm, sem outros achados. Pelo ACR TI-RADS:",
+   "enunciado": "Dois nódulos: A, espongiforme de 2,8 cm; B, sólido isoecoico liso de 2,6 cm. Qual deve ser puncionado pelo ACR TI-RADS?",
    "opcoes": [
-    "TR1; nenhuma conduta",
-    "TR3; PAAF",
-    "TR2; seguimento",
-    "TR4; PAAF"
+    "Só B",
+    "Só A",
+    "A e B",
+    "Nenhum",
+    "O maior deles"
    ],
    "correta": 0,
-   "explicacao": "Espongiforme recebe 0 em composição e, por definição, não soma pontos de ecogenicidade (nódulos espongiformes pontuam 0 no total). É benigno: não precisa de PAAF nem seguimento.",
+   "explicacao": "**Espongiforme** é **TR1**: sem punção em **qualquer tamanho**. Sólido **2** + isoecoico **1** = **3 pontos (TR3)**: punção a partir de **2,5 cm**.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
@@ -60,267 +62,289 @@
    }
   },
   {
-   "enunciado": "Pelo ACR TI-RADS, um nódulo sólido (2), hipoecoico (2), mais largo que alto (0), de margens lisas (0) e sem focos ecogênicos (0) é classificado como:",
+   "enunciado": "Nódulo sólido, hipoecoico, mais largo que alto, liso, sem focos, com 1,3 cm. O que fazer pelo ACR TI-RADS?",
    "opcoes": [
-    "TR4",
-    "TR3",
-    "TR5",
-    "TR2"
+    "TR4; seguimento por US",
+    "TR4; punção",
+    "TR5; punção",
+    "TR3; nenhuma conduta",
+    "TR3; seguimento por US"
    ],
    "correta": 0,
-   "explicacao": "Total de **4 pontos** = **TR4** (moderadamente suspeito, 4-6 pontos). PAAF se ≥ 1,5 cm; seguimento se ≥ 1,0 cm.",
+   "explicacao": "Sólido **2** + hipoecoico **2** = **4 pontos: TR4**. Punção a partir de **1,5 cm** e seguimento a partir de **1,0 cm**, em 1, 2, 3 e 5 anos.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "No ACR TI-RADS, a PAAF de um nódulo TR5 está indicada a partir de:",
+   "enunciado": "Nódulos de 1,2 cm: um TR3, um TR4 e um TR5. Qual tem indicação de punção pelo ACR TI-RADS?",
    "opcoes": [
-    "1,0 cm",
-    "0,5 cm",
-    "1,5 cm",
-    "2,5 cm"
+    "Só o TR5",
+    "TR4 e TR5",
+    "Os três",
+    "Só o TR4",
+    "Nenhum"
    ],
    "correta": 0,
-   "explicacao": "TR5: **PAAF ≥ 1,0 cm**; seguimento anual se ≥ 0,5 cm. TR4: PAAF ≥ 1,5 cm. TR3: PAAF ≥ 2,5 cm.",
+   "explicacao": "Cortes de punção: **TR5 1,0 cm, TR4 1,5 cm, TR3 2,5 cm**. Seguimento: **0,5, 1,0 e 1,5 cm**. O sistema combina **risco e tamanho** para reduzir punções.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "No ACR TI-RADS, qual achado recebe 0 ponto na categoria de focos ecogênicos?",
+   "enunciado": "Nódulo com focos ecogênicos: qual deles, sozinho, mais aumenta a pontuação no ACR TI-RADS?",
    "opcoes": [
-    "Artefato em cauda de cometa grande",
-    "Macrocalcificação",
-    "Calcificação periférica em anel",
-    "Focos ecogênicos puntiformes"
+    "Pontos ecogênicos sem sombra",
+    "Calcificação da borda",
+    "Calcificação grosseira",
+    "Cauda de cometa grande",
+    "Reforço acústico posterior"
    ],
    "correta": 0,
-   "explicacao": "**Cauda de cometa grande** (colóide) vale **0**. Macrocalcificação 1, calcificação periférica 2 e focos puntiformes 3.",
+   "explicacao": "**Puntiformes 3, periférica 2, grosseira 1, cauda de cometa grande 0**. Os pontos podem ser **corpos psamomatosos** do papilífero. Focos de tipos **diferentes** se somam.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Nódulo tireoidiano composto em mais de 50% por pequenos espaços císticos, sem outros achados, é descrito como:",
+   "enunciado": "Nódulo com 30% do volume em pequenos cistos e o restante sólido hipoecoico. Por que não é espongiforme?",
    "opcoes": [
-    "Espongiforme, de 0 ponto na composição",
-    "Misto, de 1 ponto",
-    "Sólido, de 2 pontos",
-    "Cístico complexo, TR4"
+    "Os cistos devem passar de 50%",
+    "Os cistos devem ser maiores que 5 mm",
+    "Deve haver cauda de cometa",
+    "Deve ser mais alto que largo",
+    "Deve estar no istmo"
    ],
    "correta": 0,
-   "explicacao": "O nódulo **espongiforme** (microcistos ocupando > 50% do volume) recebe **0 ponto** na composição e, isoladamente, é considerado benigno (TR1 se nada mais pontuar).",
+   "explicacao": "**Espongiforme** exige **microcistos em mais de 50%** do volume. Aqui, conta-se a **parte sólida**: composição mista ou sólida e **hipoecogenicidade** pontuam. O rótulo errado evita punção necessária.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "A forma \"mais alto que largo\" no ACR TI-RADS:",
+   "enunciado": "Nódulo mede 12 mm (anteroposterior), 10 mm (transverso) e 18 mm (longitudinal). Qual é sua forma no ACR TI-RADS?",
    "opcoes": [
-    "É avaliada no plano transversal e vale 3 pontos",
-    "É avaliada no plano longitudinal e vale 2 pontos",
-    "Vale 1 ponto em qualquer plano",
-    "Não entra na pontuação"
+    "Mais alto que largo; 3 pontos",
+    "Mais largo que alto; 0 ponto",
+    "Mais alto que largo; 1 ponto",
+    "Mais largo que alto; 3 pontos",
+    "Redondo; 2 pontos"
    ],
    "correta": 0,
-   "explicacao": "Mede-se no **plano axial (transversal)**: diâmetro anteroposterior maior que o transverso = **3 pontos**.",
+   "explicacao": "A comparação é no plano **transversal**: **12 > 10**. O eixo longitudinal não conta. O crescimento **contra os planos** do tecido eleva a suspeita.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Qual é a definição de crescimento significativo de nódulo tireoidiano no ACR TI-RADS?",
+   "enunciado": "Nódulo de 10 × 10 × 10 mm mede agora 12 × 12 × 10 mm. Pelo ACR TI-RADS, houve crescimento significativo?",
    "opcoes": [
-    "Aumento ≥ 20% e ≥ 2 mm em pelo menos duas dimensões, ou ≥ 50% de volume",
-    "Aumento de 1 mm em qualquer dimensão",
-    "Aumento ≥ 10% em uma dimensão",
-    "Qualquer aumento de volume"
+    "Sim; 20% e 2 mm em duas dimensões",
+    "Não; precisa crescer em três dimensões",
+    "Não; precisa crescer 5 mm",
+    "Sim; qualquer aumento conta",
+    "Não; precisa dobrar de volume"
    ],
    "correta": 0,
-   "explicacao": "Crescimento significativo: **≥ 20% e ≥ 2 mm em duas dimensões** ou **≥ 50% de volume**.",
+   "explicacao": "O critério é **20% ou mais e 2 mm ou mais em duas dimensões**, ou **50% ou mais no volume**. Mudança para **categoria maior** pede novo US em **um ano**.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Pelo ACR TI-RADS, quantos nódulos devem ser descritos e quantos podem ser puncionados no máximo?",
+   "enunciado": "Glândula com sete nódulos: três preenchem critério de punção. Pelo ACR TI-RADS, qual a melhor estratégia?",
    "opcoes": [
-    "Quatro descritos, dois puncionados",
-    "Todos descritos, todos puncionados",
-    "Dois descritos, um puncionado",
-    "Seis descritos, três puncionados"
+    "Puncionar os dois de maior pontuação",
+    "Puncionar os três no mesmo dia",
+    "Puncionar só o maior em tamanho",
+    "Puncionar todos os sete",
+    "Fazer tireoidectomia direto"
    ],
    "correta": 0,
-   "explicacao": "O ACR recomenda relatar até **4 nódulos** (os de maior pontuação) e puncionar até **2**.",
+   "explicacao": "Descrevem-se até **quatro** nódulos e puncionam-se até **dois**, pela **pontuação**, não pelo tamanho. Conceito de \"**dominante**\" foi abandonado. **Linfonodo suspeito** também é puncionado.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Mulher de 30 anos com tireotoxicose. US: glândula difusamente aumentada e hipoecogênica, com vascularização intensamente aumentada ao Doppler colorido. O diagnóstico mais provável é:",
+   "enunciado": "Mulher de 30 anos com TSH suprimido e glândula grande e escura, com fluxo muito intenso. Que exame de sangue confirma sem precisar de cintilografia?",
    "opcoes": [
-    "Doença de Graves",
-    "Tireoidite subaguda",
-    "Tireoidite indolor",
-    "Tireotoxicose por amiodarona tipo 2"
+    "Anticorpo contra o receptor de TSH",
+    "Anticorpo antitireoglobulina",
+    "Calcitonina",
+    "Tireoglobulina",
+    "Velocidade de sedimentação"
    ],
    "correta": 0,
-   "explicacao": "\"**Thyroid inferno**\" (hipervascularização difusa) em glândula aumentada com tireotoxicose indica **Graves**. Nas tireoidites destrutivas o fluxo é normal ou reduzido.",
+   "explicacao": "Na **doença de Graves**, há **fluxo difuso intenso** e **TRAb positivo**. A **tireoidite destrutiva** dá hormônio alto com **fluxo baixo**. Cintilografia fica para dúvida.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Paciente com dor cervical e febre após quadro viral, tireotoxicose e VHS elevada. O US mostra áreas mal definidas hipoecoicas, dolorosas à compressão, com vascularização reduzida. O diagnóstico é:",
+   "enunciado": "Paciente com dor no pescoço, febre e tireotoxicose após gripe. A US mostra áreas escuras, dolorosas, sem fluxo. Como estaria a captação na cintilografia?",
    "opcoes": [
-    "Tireoidite subaguda de de Quervain",
-    "Carcinoma anaplásico",
-    "Doença de Graves",
-    "Tireoidite de Riedel"
+    "Muito baixa",
+    "Muito alta e difusa",
+    "Alta em um só nódulo",
+    "Normal",
+    "Alta nas áreas escuras"
    ],
    "correta": 0,
-   "explicacao": "**Tireoidite subaguda granulomatosa**: dor, contexto pós-viral, áreas **hipoecoicas mal definidas** com **fluxo reduzido**, que podem migrar entre os lobos e regridem.",
+   "explicacao": "Na **tireoidite subaguda de De Quervain**, há **destruição** e saída de hormônio pronto: **captação baixa**, fluxo **reduzido**, **VHS alta**. Trata-se com **anti-inflamatório ou corticoide**, sem antitireoidiano.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Na tireotoxicose induzida por amiodarona, qual achado ao Doppler favorece o tipo 2?",
+   "enunciado": "Usuário de amiodarona tem tireotoxicose e fluxo ausente na tireoide ao Doppler. Que tratamento esse padrão favorece?",
    "opcoes": [
-    "Vascularização ausente ou reduzida",
-    "Vascularização intensamente aumentada",
-    "Nódulo hiperfuncionante",
-    "Veias jugulares dilatadas"
+    "Corticoide",
+    "Metimazol isolado",
+    "Iodo radioativo",
+    "Levotiroxina",
+    "Etanol no nódulo"
    ],
    "correta": 0,
-   "explicacao": "O **tipo 2** é uma tireoidite **destrutiva**, com fluxo **ausente ou reduzido**; o tipo 1 (excesso de iodo em glândula doente) tem fluxo preservado ou aumentado.",
+   "explicacao": "O **tipo 2** é **destrutivo**, com fluxo **ausente**: responde a **corticoide**. O **tipo 1**, por **iodo** em glândula doente, tem fluxo **alto** e recebe **antitireoidiano**.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Glândula heterogênea e hipoecogênica com micronódulos hipoecoicos e septos ecogênicos, em paciente com anti-TPO elevado. Os nódulos hiperecogênicos pequenos (\"white knight\") nessa glândula correspondem a:",
+   "enunciado": "Tireoidite de Hashimoto com vários nódulos pequenos, todos claros e homogêneos, sem halo. Qual a interpretação mais adequada?",
    "opcoes": [
-    "Pseudonódulos regenerativos benignos",
-    "Carcinoma papilífero multifocal",
-    "Linfoma",
-    "Metástases"
+    "Pseudonódulos regenerativos",
+    "Carcinomas papilíferos múltiplos",
+    "Metástases de rim",
+    "Adenomas tóxicos",
+    "Linfoma nodular"
    ],
    "correta": 0,
-   "explicacao": "No **Hashimoto**, pseudonódulos **hiperecogênicos** (\"white knight\") são **regenerativos e benignos**.",
+   "explicacao": "O **cavaleiro branco** é nódulo **claro e uniforme** em glândula **escura**: benigno, sem punção. **Nódulo hipoecoico diferente** ou com pontos ecogênicos deve ser investigado.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Paciente com Hashimoto de longa data apresenta aumento rápido da tireoide e massa muito hipoecoica, quase pseudocística. A hipótese mais importante é:",
+   "enunciado": "Mulher de 68 anos com Hashimoto há 20 anos: a tireoide dobrou em seis semanas, com massa muito escura e reforço posterior. Que amostra pedir?",
    "opcoes": [
-    "Linfoma primário da tireoide",
-    "Cisto colóide",
-    "Bócio multinodular",
-    "Tireoidite pós-parto"
+    "Fragmentos para imuno-histoquímica",
+    "Aspirado só com citologia simples",
+    "Dosagem de calcitonina no sangue",
+    "Cintilografia com iodo",
+    "Lavado para tireoglobulina"
    ],
    "correta": 0,
-   "explicacao": "O **linfoma primário** da tireoide ocorre quase sempre sobre **Hashimoto** e se apresenta como massa **muito hipoecoica** de **crescimento rápido**.",
+   "explicacao": "O **linfoma primário** surge em **Hashimoto**, com crescimento **rápido** e aspecto **pseudocístico**. **Fragmento** com imuno-histoquímica define o tipo. Diferencial: **anaplásico**.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Criança com abscesso cervical esquerdo recorrente junto à tireoide. Deve-se pesquisar:",
+   "enunciado": "Criança de 6 anos com terceiro abscesso junto ao lobo esquerdo da tireoide. Que exame, após a fase aguda, mostra a causa?",
    "opcoes": [
-    "Fístula do seio piriforme",
-    "Cisto do ducto tireoglosso",
-    "Tireoide lingual",
-    "Doença de Graves"
+    "Esofagograma",
+    "Cintilografia com iodo",
+    "Radiografia do tórax",
+    "Calcitonina",
+    "US do abdome"
    ],
    "correta": 0,
-   "explicacao": "A **tireoidite aguda supurativa** em crianças, geralmente **à esquerda**, associa-se a **fístula do seio piriforme**.",
+   "explicacao": "A **fístula do seio piriforme** (3ª ou 4ª bolsa) é quase sempre à **esquerda**. O **esofagograma** ou a laringoscopia mostram o **trajeto**. Tratar só o abscesso leva a **recidiva**.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Massa cervical na linha média, relacionada ao osso hioide, que se move com a protrusão da língua. O diagnóstico mais provável é:",
+   "enunciado": "Cisto na linha média junto ao hioide tem nódulo sólido com pontos ecogênicos. Que tumor pode haver ali?",
    "opcoes": [
-    "Cisto do ducto tireoglosso",
-    "Cisto branquial do 2º arco",
-    "Linfangioma",
-    "Cisto dermoide da tireoide"
-   ],
-   "correta": 0,
-   "explicacao": "O **cisto do ducto tireoglosso** é mediano, relacionado ao **hioide** e se move com a deglutição e a protrusão da língua. O cisto branquial do 2º arco é **lateral** (anterior ao esternocleidomastóideo).",
-   "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
-  },
-  {
-   "enunciado": "Antes de ressecar uma massa na base da língua em criança com suspeita de tireoide ectópica, qual exame é fundamental?",
-   "opcoes": [
-    "Cintilografia ou US cervical para confirmar se há tecido tireoidiano tópico",
-    "Angio-TC do pescoço",
-    "RM do encéfalo",
-    "Esofagograma"
-   ],
-   "correta": 0,
-   "explicacao": "A **tireoide lingual** pode ser o **único tecido tireoidiano** funcionante: confirmar a presença (ou ausência) da tireoide tópica e a função antes de ressecar.",
-   "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
-  },
-  {
-   "enunciado": "Pela categoria Bethesda, uma PAAF com resultado \"neoplasia folicular\" corresponde a:",
-   "opcoes": [
-    "Categoria IV",
-    "Categoria III",
-    "Categoria V",
-    "Categoria II"
-   ],
-   "correta": 0,
-   "explicacao": "Bethesda 2023: I não diagnóstica, II benigna, III AUS, **IV neoplasia folicular**, V suspeita de malignidade, VI maligna.",
-   "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
-  },
-  {
-   "enunciado": "Por que a PAAF não distingue adenoma folicular de carcinoma folicular?",
-   "opcoes": [
-    "O carcinoma é definido por invasão capsular ou vascular, vista só na histologia",
-    "As células do carcinoma são menores",
-    "O carcinoma folicular não tem células foliculares",
-    "A PAAF não alcança nódulos sólidos"
-   ],
-   "correta": 0,
-   "explicacao": "O diagnóstico de **carcinoma folicular** depende de **invasão capsular ou vascular**, que só a **peça cirúrgica** mostra.",
-   "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
-  },
-  {
-   "enunciado": "O carcinoma medular da tireoide:",
-   "opcoes": [
-    "Origina-se das células C e produz calcitonina",
-    "É o tipo mais comum",
-    "Dissemina-se principalmente por via hematogênica para o osso",
-    "É sempre esporádico"
-   ],
-   "correta": 0,
-   "explicacao": "Origem nas **células C parafoliculares**, produz **calcitonina** e CEA, e 20-25% são hereditários (**NEM 2A/2B**, RET).",
-   "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
-  },
-  {
-   "enunciado": "O carcinoma de tireoide com disseminação predominantemente hematogênica (osso e pulmão) é o:",
-   "opcoes": [
-    "Folicular",
-    "Papilífero",
-    "Medular",
-    "Linfoma"
-   ],
-   "correta": 0,
-   "explicacao": "O **folicular** dissemina-se por via **hematogênica**; o **papilífero**, por via **linfática**.",
-   "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
-  },
-  {
-   "enunciado": "Idoso com massa cervical de crescimento muito rápido, invadindo traqueia e esôfago. A hipótese mais provável é:",
-   "opcoes": [
-    "Carcinoma anaplásico",
     "Carcinoma papilífero",
-    "Adenoma folicular",
-    "Tireoidite de Hashimoto"
+    "Carcinoma medular",
+    "Linfoma",
+    "Paraganglioma",
+    "Carcinoma anaplásico"
    ],
    "correta": 0,
-   "explicacao": "**Carcinoma anaplásico**: idosos, crescimento muito rápido, invasão local, prognóstico muito ruim.",
+   "explicacao": "O **cisto do ducto tireoglosso** pode ter **tireoide ectópica**, com **papilífero** em cerca de 1%. **Medular** não ocorre, pois as células C têm outra origem. A cirurgia de **Sistrunk** retira o meio do hioide.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Qual achado em linfonodo cervical é mais sugestivo de metástase de carcinoma papilífero da tireoide?",
+   "enunciado": "Menina com massa na base da língua, bem vascularizada. A US do pescoço não mostra tireoide. O que ocorreria se a massa fosse retirada?",
    "opcoes": [
-    "Componente cístico com microcalcificações",
-    "Hilo ecogênico gorduroso preservado",
-    "Forma ovalada alongada",
-    "Vascularização hilar"
+    "Hipotireoidismo definitivo",
+    "Hipocalcemia passageira",
+    "Hipertireoidismo",
+    "Paralisia da corda vocal",
+    "Nada, por ser tecido extra"
    ],
    "correta": 0,
-   "explicacao": "**Componente cístico**, **microcalcificações**, **hiperecogenicidade** semelhante à tireoide e **perda do hilo** sugerem metástase de carcinoma papilífero.",
+   "explicacao": "A **tireoide lingual** é muitas vezes o **único tecido** funcionante. Confirma-se com **US e cintilografia**. Trata-se com **levotiroxina**, que reduz o volume.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "O compartimento central do pescoço, primeiro sítio de drenagem linfática da tireoide, corresponde ao nível:",
+   "enunciado": "Punção de nódulo com resultado \"neoplasia folicular\". Qual a categoria Bethesda (2023) e por que se pensa em lobectomia?",
    "opcoes": [
-    "VI",
-    "II",
-    "V",
-    "I"
+    "IV; é preciso ver a cápsula",
+    "III; é preciso repetir a punção",
+    "V; há câncer quase certo",
+    "II; há sintomas de compressão",
+    "VI; há câncer confirmado"
    ],
    "correta": 0,
-   "explicacao": "O **nível VI** (compartimento central) é o primeiro sítio de metástase linfonodal do carcinoma da tireoide.",
+   "explicacao": "A **IV** inclui adenoma e carcinoma **folicular**, que só a **histologia** separa. **Testes moleculares** podem evitar cirurgia. **III** é atipia de significado indeterminado.",
+   "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
+  },
+  {
+   "enunciado": "Nódulo folicular foi puncionado três vezes, sem definição entre adenoma e carcinoma. Que dado a citologia nunca dará?",
+   "opcoes": [
+    "Invasão da cápsula ou de vasos",
+    "Número de células foliculares",
+    "Presença de coloide",
+    "Tamanho dos núcleos",
+    "Presença de linfócitos"
+   ],
+   "correta": 0,
+   "explicacao": "O **carcinoma folicular** é definido por **invasão capsular ou vascular**, vista na peça. Na citologia, os dois têm **células foliculares iguais**. Repetir punção não resolve.",
+   "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
+  },
+  {
+   "enunciado": "Nódulo com calcificações grosseiras e calcitonina de 900. Antes de operar a tireoide, o que é obrigatório excluir?",
+   "opcoes": [
+    "Feocromocitoma",
+    "Aldosteronoma",
+    "Insulinoma",
+    "Prolactinoma",
+    "Gastrinoma"
+   ],
+   "correta": 0,
+   "explicacao": "O **carcinoma medular** nasce das **células C**. Em **20 a 25%** é hereditário, com mutação **RET**: **NEM 2** traz **feocromocitoma**, que se opera **antes**.",
+   "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
+  },
+  {
+   "enunciado": "Mulher de 60 anos com fratura patológica do fêmur; a biópsia mostra folículos de tireoide. Qual o tipo de carcinoma e a via?",
+   "opcoes": [
+    "Folicular; pelo sangue",
+    "Papilífero; pelos linfáticos",
+    "Medular; pelos linfáticos",
+    "Anaplásico; por contiguidade",
+    "Folicular; pelos linfáticos"
+   ],
+   "correta": 0,
+   "explicacao": "O **folicular** vai pelo **sangue** a **osso e pulmão**, com pouca doença nos linfonodos. O **papilífero** prefere **linfonodos** cervicais.",
+   "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
+  },
+  {
+   "enunciado": "Homem de 78 anos com bócio antigo tem massa cervical que dobrou em três semanas, com rouquidão. O que a biópsia deve pesquisar para definir o tratamento?",
+   "opcoes": [
+    "Mutação BRAF V600E",
+    "Mutação RET",
+    "Receptor de estrogênio",
+    "Expressão de PSA",
+    "Mutação do CFTR"
+   ],
+   "correta": 0,
+   "explicacao": "O **anaplásico** cresce em **semanas** e invade **traqueia, esôfago e nervo**. A mutação **BRAF V600E** permite **terapia-alvo**. **Linfoma** é o diferencial tratável.",
+   "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
+  },
+  {
+   "enunciado": "Linfonodo cervical de 9 mm, em nível IV, tem parte cística e pontos ecogênicos. Que exame no lavado da agulha confirma a origem tireoidiana?",
+   "opcoes": [
+    "Tireoglobulina",
+    "Calcitonina",
+    "PTH",
+    "Adenosina deaminase",
+    "Amilase"
+   ],
+   "correta": 0,
+   "explicacao": "**Parte cística, microcalcificação, ecogenicidade de tireoide** e fluxo periférico são muito sugestivos de **papilífero**. A **tireoglobulina** no lavado ajuda quando a citologia é **pobre**.",
+   "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
+  },
+  {
+   "enunciado": "Carcinoma papilífero do lobo direito. Em que área a US pré-operatória é menos sensível, embora seja a primeira a receber metástases?",
+   "opcoes": [
+    "Compartimento central (VI)",
+    "Cadeia jugular alta (II)",
+    "Triângulo posterior (V)",
+    "Região submandibular (I)",
+    "Fossa supraclavicular (IV)"
+   ],
+   "correta": 0,
+   "explicacao": "O **nível VI** é o **primeiro** a drenar, mas **ar da traqueia e a tireoide** o escondem. Os **laterais** (II a V) são bem vistos, e sua metástase muda a cirurgia.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
@@ -344,87 +368,94 @@
    }
   },
   {
-   "enunciado": "Pelo white paper do ACR (2015) para nódulos incidentais em TC, em paciente de 50 anos sem achados suspeitos, o US está indicado para nódulo:",
+   "enunciado": "TC de tórax mostra nódulos na tireoide, sem sinais suspeitos: 1,2 cm em mulher de 30 anos e 1,2 cm em mulher de 60. Pelo ACR (2015), quem precisa de US?",
    "opcoes": [
-    "≥ 1,5 cm",
-    "≥ 0,5 cm",
-    "≥ 1,0 cm",
-    "≥ 2,5 cm"
+    "Só a de 30 anos",
+    "Só a de 60 anos",
+    "As duas",
+    "Nenhuma",
+    "A decisão depende do TSH"
    ],
    "correta": 0,
-   "explicacao": "Incidental em TC/RM: US se **≥ 1,5 cm em ≥ 35 anos**, **≥ 1 cm abaixo de 35 anos**, ou qualquer tamanho com achados suspeitos.",
+   "explicacao": "O corte é **1,0 cm abaixo de 35 anos** e **1,5 cm a partir de 35**. **Invasão, linfonodo anormal** ou captação no PET indicam US em **qualquer tamanho**.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Nódulo tireoidiano com captação focal no PET-FDG, achado incidental em estadiamento de linfoma. A conduta é:",
+   "enunciado": "PET-CT por linfoma mostra dois achados em pacientes diferentes: captação difusa da tireoide e captação em um nódulo. O que cada um sugere?",
    "opcoes": [
-    "US dirigido e, em geral, PAAF",
-    "Ignorar, pois é sempre fisiológico",
-    "Tireoidectomia total imediata",
-    "Repetir o PET em 5 anos"
+    "Tireoidite; possível câncer",
+    "Possível câncer; tireoidite",
+    "Tireoidite nos dois",
+    "Possível câncer nos dois",
+    "Captação normal nos dois"
    ],
    "correta": 0,
-   "explicacao": "Captação **focal** no PET tem risco de malignidade relevante: **US e PAAF** (captação **difusa** costuma ser tireoidite).",
+   "explicacao": "Captação **difusa** é em geral **tireoidite**. **Focal** tem cerca de **um terço** de malignidade: **US e punção** conforme achados. A expectativa de vida pesa.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Paciente com nódulo tireoidiano de 2 cm e TSH suprimido. O próximo passo mais adequado é:",
+   "enunciado": "Nódulo de 2 cm, TSH de 0,05 e cintilografia com captação só no nódulo. O que fazer com a punção?",
    "opcoes": [
-    "Cintilografia para avaliar nódulo hiperfuncionante",
-    "PAAF imediata",
-    "Tireoidectomia",
-    "TC cervical"
+    "Dispensar; tratar o hipertireoidismo",
+    "Fazer; nódulo quente é maligno",
+    "Fazer após iodo radioativo",
+    "Trocar por biópsia de fragmento",
+    "Repetir a cintilografia em um mês"
    ],
    "correta": 0,
-   "explicacao": "TSH **baixo**: fazer **cintilografia**; nódulo **hiperfuncionante (quente)** raramente é maligno e geralmente dispensa PAAF.",
+   "explicacao": "Nódulo **hiperfuncionante** raramente é **maligno**. Trata-se com **iodo, cirurgia ou ablação**. Com **TSH baixo**, a cintilografia vem **antes** da punção.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Pela diretriz ATA 2015, o padrão de \"muito baixa suspeição\" (espongiforme ou parcialmente cístico sem achados suspeitos) tem indicação de PAAF a partir de:",
+   "enunciado": "Nódulo espongiforme de 2,2 cm. O que dizem a ATA (2015) e o ACR TI-RADS sobre punção?",
    "opcoes": [
-    "2 cm (ou observação)",
-    "1 cm",
-    "1,5 cm",
-    "0,5 cm"
+    "ATA permite; ACR não indica",
+    "ACR permite; ATA não indica",
+    "Os dois indicam",
+    "Os dois proíbem",
+    "Os dois exigem cirurgia"
    ],
    "correta": 0,
-   "explicacao": "ATA 2015: alta e intermediária suspeição, ≥ 1 cm; baixa, ≥ 1,5 cm; **muito baixa, ≥ 2 cm ou observação**; cisto puro, sem PAAF.",
+   "explicacao": "Na **ATA 2015**, a suspeição **muito baixa** permite punção a partir de **2 cm** ou só **observar**. No **ACR**, espongiforme é **TR1**, sem punção.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "No EU-TIRADS 5, a PAAF é indicada em nódulos:",
+   "enunciado": "Nódulo de 11 mm, com margem irregular. Outro de 11 mm, levemente hipoecoico, oval e liso. Pelo EU-TIRADS, qual se punciona?",
    "opcoes": [
-    "> 10 mm",
-    "> 20 mm",
-    "> 15 mm",
-    "> 5 mm"
+    "Só o primeiro",
+    "Só o segundo",
+    "Os dois",
+    "Nenhum",
+    "Depende da idade"
    ],
    "correta": 0,
-   "explicacao": "EU-TIRADS: 3 > 20 mm; 4 > 15 mm; **5 > 10 mm**.",
+   "explicacao": "**EU-TIRADS 5** (margem irregular): punção **acima de 10 mm**. **EU-TIRADS 4** (pouco hipoecoico): **acima de 15 mm**. O **3**, acima de **20 mm**.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "A NIFTP (2016) corresponde a:",
+   "enunciado": "Nódulo retirado por lobectomia: tumor folicular encapsulado, sem invasão, com núcleos de papilífero. Qual a conduta seguinte?",
    "opcoes": [
-    "Antiga variante folicular encapsulada não invasiva do carcinoma papilífero, de comportamento indolente",
-    "Novo subtipo agressivo do carcinoma medular",
-    "Linfoma folicular da tireoide",
-    "Tireoidite fibrosante"
+    "Seguimento, sem nova cirurgia",
+    "Totalização da tireoide",
+    "Iodo radioativo",
+    "Esvaziamento do pescoço",
+    "Quimioterapia"
    ],
    "correta": 0,
-   "explicacao": "**NIFTP**: neoplasia folicular **não invasiva** com características nucleares do tipo papilífero, reclassificada por ser **indolente** (Nikiforov, 2016).",
+   "explicacao": "A **NIFTP** foi separada do câncer em **2016** por ser **indolente**. A **lobectomia** basta. Só se diagnostica na **peça inteira**, com toda a cápsula examinada.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Segundo a diretriz da ETA de 2020, a primeira opção de tratamento minimamente invasivo para um cisto tireoidiano benigno recidivante é:",
+   "enunciado": "Cisto puro da tireoide, benigno em duas punções, enche de novo e incomoda. Qual a primeira opção pela ETA (2020)?",
    "opcoes": [
-    "Alcoolização com etanol",
+    "Injeção de etanol",
     "Ablação por radiofrequência",
-    "Tireoidectomia total",
-    "Radioiodo"
+    "Lobectomia",
+    "Iodo radioativo",
+    "Levotiroxina"
    ],
    "correta": 0,
-   "explicacao": "Para cistos e nódulos predominantemente císticos benignos, a **alcoolização** é a primeira escolha; técnicas térmicas são para nódulos sólidos.",
+   "explicacao": "O **etanol** é a primeira escolha em lesões **císticas** que voltam. **Radiofrequência ou laser** servem para nódulos **sólidos** benignos com sintomas. Exige-se **benignidade** comprovada antes.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
@@ -448,39 +479,42 @@
    }
   },
   {
-   "enunciado": "Estrutura arredondada com camadas concêntricas, posterior ao lobo esquerdo da tireoide, que muda de aspecto durante a deglutição. Trata-se de:",
+   "enunciado": "Suposto nódulo atrás do lobo esquerdo, com camadas e ponto claro no centro. Que manobra evita a punção?",
    "opcoes": [
-    "Esôfago",
-    "Adenoma de paratireoide",
-    "Linfonodo do nível VI",
-    "Nódulo tireoidiano exofítico"
+    "Pedir ao paciente para engolir",
+    "Pedir para prender a respiração",
+    "Aplicar Doppler de amplitude",
+    "Comprimir a veia jugular",
+    "Virar a cabeça para a direita"
    ],
    "correta": 0,
-   "explicacao": "O **esôfago** cervical fica posterior e à esquerda, com **assinatura de alça** (camadas) e muda com a deglutição: armadilha clássica.",
+   "explicacao": "O **esôfago** tem **camadas em alvo**, e o **ar e o líquido** se movem com a **deglutição**. O **divertículo de Zenker** também simula nódulo com pontos ecogênicos.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "Em nódulo misto cístico-sólido submetido à PAAF, deve-se amostrar preferencialmente:",
+   "enunciado": "Nódulo misto de 3 cm: a primeira punção tirou só líquido e foi não diagnóstica. O que fazer na próxima?",
    "opcoes": [
-    "O componente sólido",
-    "O líquido do componente cístico",
-    "A cápsula",
-    "O parênquima normal adjacente"
+    "Mirar a parte sólida com fluxo",
+    "Aspirar o líquido por completo",
+    "Usar agulha de 14G no centro",
+    "Aguardar um ano para repetir",
+    "Injetar etanol antes da coleta"
    ],
    "correta": 0,
-   "explicacao": "A amostra deve vir do **componente sólido** (e da área mais suspeita), não do líquido, para evitar resultado não diagnóstico.",
+   "explicacao": "O **líquido** tem poucas células. Mira-se a **parte sólida**, sobretudo **vascularizada** ou com pontos ecogênicos. **Avaliação na sala** reduz nova falha.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   },
   {
-   "enunciado": "A diretriz de 2025 da American Thyroid Association para câncer diferenciado da tireoide, em relação à de 2015, dá mais espaço a:",
+   "enunciado": "Papilífero de 9 mm, dentro da tireoide, sem linfonodos, em mulher de 62 anos. Que opção a ATA (2025) reforça?",
    "opcoes": [
-    "Vigilância ativa e lobectomia nos tumores de baixo risco",
-    "Tireoidectomia total com iodo em todos os casos",
-    "PAAF de todos os nódulos subcentimétricos",
-    "Abandono dos testes moleculares"
+    "Vigilância ativa",
+    "Tireoidectomia total com iodo",
+    "Esvaziamento lateral de rotina",
+    "Radioterapia externa",
+    "Quimioterapia"
    ],
    "correta": 0,
-   "explicacao": "A diretriz de 2025 reforça a individualização (modelo DATA), com vigilância ativa, lobectomia, testes moleculares e seguimento menos intenso no baixo risco.",
+   "explicacao": "A diretriz de **2025** dá mais espaço a **vigilância ativa e lobectomia** no **baixo risco**. **Invasão, contato com a traqueia ou nervo e linfonodo** contraindicam observar.",
    "novidade": "ATA 2025: mais vigilância ativa e lobectomia nos cânceres de baixo risco.",
    "ref": "Rumack — Tireoide; ACR TI-RADS 2017"
   }
