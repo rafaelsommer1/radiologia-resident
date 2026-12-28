@@ -4,51 +4,55 @@
  "referencias": "- Webb WR, Müller NL, Naidich DP. High-Resolution CT of the Lung — glossário ilustrado de termos de TCAR.\n- Bankier AA, MacMahon H, Colby T, et al. Fleischner Society: glossary of terms for thoracic imaging. Radiology. 2024;310(2):e232558. doi:10.1148/radiol.232558\n- Hansell DM, Bankier AA, MacMahon H, et al. Fleischner Society: glossary of terms for thoracic imaging. Radiology. 2008;246(3):697-722. doi:10.1148/radiol.2462070712\n- Hatabu H, Hunninghake GM, Richeldi L, et al. Interstitial lung abnormalities detected incidentally on CT: a position paper from the Fleischner Society. Lancet Respir Med. 2020;8(7):726-737. doi:10.1016/S2213-2600(20)30168-5\n",
  "questoes": [
   {
-   "enunciado": "Vidro fosco é definido como:",
+   "enunciado": "Opacidade em que se veem vasos em A; em B, só o ar dos brônquios. Que termos usar?",
    "opcoes": [
-    "Aumento da atenuação sem apagar vasos e paredes brônquicas",
-    "Aumento da atenuação que apaga os vasos",
-    "Diminuição da atenuação",
-    "Linhas reticulares"
+    "A vidro fosco; B consolidação",
+    "A consolidação; B vidro fosco",
+    "Os dois infiltrado",
+    "A massa; B nódulo",
+    "A cavidade; B cisto"
    ],
    "correta": 0,
-   "explicacao": "Fleischner.",
+   "explicacao": "**Vidro fosco**: vasos **visíveis**. **Consolidação**: **apagados**. Causas do primeiro: líquido parcial, interstício grosso, **expiração**, colapso parcial. **Infiltrado** deve ser evitado.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Consolidação diferencia-se do vidro fosco porque:",
+   "enunciado": "Opacidade branca em lobo inferior: na janela de pulmão, não se veem vasos; com contraste, eles aparecem dentro dela. Isso muda o termo?",
    "opcoes": [
-    "Apaga os contornos de vasos e paredes das vias aéreas",
-    "Preserva os vasos",
-    "É sempre intersticial",
-    "Tem atenuação menor"
+    "Não; segue consolidação",
+    "Sim; é vidro fosco",
+    "Sim; é massa",
+    "Sim; é derrame",
+    "Não; é nódulo"
    ],
    "correta": 0,
-   "explicacao": "Espaços aéreos preenchidos.",
+   "explicacao": "A definição é feita na janela de **pulmão**, **sem** contar o contraste. Vasos íntegros dentro (sinal do **angiograma**): pneumonia, colapso, **linfoma**, adenocarcinoma mucinoso.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Broncograma aéreo indica:",
+   "enunciado": "Lobo opaco sem broncograma aéreo, com volume menor. Outro, opaco com brônquios cheios de ar. Em qual procurar tumor no hilo?",
    "opcoes": [
-    "Vias aéreas pérvias dentro de parênquima opacificado",
-    "Obstrução brônquica central",
-    "Enfisema",
-    "Derrame pleural"
+    "No primeiro",
+    "No segundo",
+    "Nos dois igual",
+    "Em nenhum",
+    "Só com febre"
    ],
    "correta": 0,
-   "explicacao": "Consolidação ou vidro fosco.",
+   "explicacao": "**Falta** de ar nos brônquios com colapso: **obstrução** (tumor, muco, corpo estranho). Broncograma: via **aberta**: pneumonia, colapso passivo, **linfoma**, adenocarcinoma.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "A TC mostra vidro fosco com espessamento poligonal de septos. Esse padrão é chamado:",
+   "enunciado": "Observe o padrão. O início foi há 6 horas, com pressão de 220/120. Qual a causa?",
    "opcoes": [
-    "Pavimentação em mosaico (crazy paving)",
-    "Atenuação em mosaico",
-    "Faveolamento",
-    "Árvore em brotamento"
+    "Edema",
+    "Proteinose",
+    "Adenocarcinoma",
+    "Lipoídica",
+    "Sarcoidose"
    ],
    "correta": 0,
-   "explicacao": "Proteinose, mas inespecífico.",
+   "explicacao": "A **pavimentação** é vidro fosco **mais** linhas. **Horas** com pressão alta: **edema** do coração. **Proteinose**: meses, poucos sintomas. O nome vem das **pedras** de calçada.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado",
    "img": {
     "src": "img/tc_pavimentacao_em_mosaico.jpg",
@@ -59,39 +63,42 @@
    }
   },
   {
-   "enunciado": "Pavimentação em mosaico é:",
+   "enunciado": "Pavimentação em mosaico em quatro pacientes. Em qual proteinose é a primeira hipótese?",
    "opcoes": [
-    "Inespecífica, descrita na proteinose alveolar e em várias outras doenças",
-    "Patognomônica de proteinose",
-    "Sinal de enfisema",
-    "Sinal de bronquiectasia"
+    "Tosse há 5 meses e sílica",
+    "Febre há 3 dias, em ventilação",
+    "Sangue na tosse e rim doente",
+    "HIV com CD4 de 40 e febre",
+    "Infarto há 1 dia"
    ],
    "correta": 0,
-   "explicacao": "Edema, hemorragia, infecção.",
+   "explicacao": "**Subaguda** e com exposição: **proteinose** (também secundária à **sílica**). As outras: **SDRA**, **hemorragia**, **pneumocistose**, **edema**. O padrão **sozinho** não basta.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Cisto pulmonar, pelo glossário, é:",
+   "enunciado": "Espaço redondo de 9 mm com parede de 1 mm, em pulmão normal. Em outro, parede de 6 mm em nódulo. Como chamar?",
    "opcoes": [
-    "Espaço arredondado circunscrito, de parede fina e bem definida",
-    "Área de baixa atenuação sem parede",
-    "Espaço com ar e parede espessa em massa",
-    "Espaço de enfisema > 1 cm"
+    "Cisto; cavidade",
+    "Cavidade; cisto",
+    "Bolha; cisto",
+    "Enfisema; bolha",
+    "Pneumatocele; favo"
    ],
    "correta": 0,
-   "explicacao": "Geralmente < 2 mm de parede.",
+   "explicacao": "**Cisto**: redondo, parede **fina** (em geral **menos de 2 mm**), limite nítido. **Cavidade**: dentro de **nódulo**, massa ou consolidação. O cisto pode conter **líquido**.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "A TCAR mostra cistos múltiplos bilaterais de tamanhos e formas variados em paciente imunossuprimido. Infecção associada a cistos:",
+   "enunciado": "Observe os cistos de formas variadas. O paciente tem HIV e dor súbita no peito. O que pensar?",
    "opcoes": [
-    "Pneumocistose",
-    "Tuberculose miliar",
-    "Pneumonia pneumocócica lobar",
-    "Influenza sem complicações"
+    "Pneumotórax",
+    "Embolia",
+    "Infarto",
+    "Pericardite",
+    "Fratura"
    ],
    "correta": 0,
-   "explicacao": "Pneumatoceles/cistos.",
+   "explicacao": "Cistos ocorrem em até **um terço** da **pneumocistose**, em **lobos superiores**, com **vidro fosco**. Risco de **pneumotórax** difícil de tratar. Podem **regredir**.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado",
    "img": {
     "src": "img/tcar_pcp_cistos.jpg",
@@ -102,15 +109,16 @@
    }
   },
   {
-   "enunciado": "A TC mostra múltiplos cistos de paredes finas com distribuição uniforme em mulher jovem. Hipótese principal:",
+   "enunciado": "Observe os cistos iguais em todo o pulmão. Homem de 60 anos com esse padrão: o que torna LAM improvável?",
    "opcoes": [
-    "Linfangioleiomiomatose",
-    "Histiocitose de Langerhans com predomínio superior",
-    "Enfisema centrolobular",
-    "Faveolamento"
+    "O sexo",
+    "O número de cistos",
+    "A parede fina",
+    "A forma redonda",
+    "A falta de nódulos"
    ],
    "correta": 0,
-   "explicacao": "Distribuição difusa.",
+   "explicacao": "**LAM** é quase só de **mulher**. No homem: **esclerose tuberosa** (rara), **Birt-Hogg-Dubé**, linfoide, **amiloide**. **Histiocitose**: cistos bizarros em cima e **fumo**.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado",
    "img": {
     "src": "img/tc_lam_axial.jpg",
@@ -121,87 +129,94 @@
    }
   },
   {
-   "enunciado": "Enfisema diferencia-se de cisto por:",
+   "enunciado": "Fumante com áreas escuras de 5 a 10 mm; uma delas tem borda fina em parte. Por que ainda pode ser enfisema?",
    "opcoes": [
-    "Ausência de parede visível",
-    "Parede espessa",
-    "Conteúdo líquido",
-    "Localização sempre subpleural"
+    "Septo ou fibrose pode formar borda",
+    "Todo enfisema tem parede grossa",
+    "A borda é artefato sempre",
+    "O cisto não tem borda",
+    "A borda indica câncer"
    ],
    "correta": 0,
-   "explicacao": "Destruição alveolar.",
+   "explicacao": "O enfisema **não** tem parede **própria**, mas **septos** vizinhos e fibrose do fumo desenham borda. Procurar o **ponto** central e a distribuição. Cisto: parede **completa**.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Bolha é um espaço de enfisema com:",
+   "enunciado": "Espaço de 6 cm no ápice com parede de 0,5 mm, em pulmão com enfisema. Como chamar, e quando é gigante?",
    "opcoes": [
-    "Mais de 1 cm e parede fina",
-    "Menos de 3 mm",
-    "Parede espessa",
-    "Conteúdo sólido"
+    "Bolha; acima de um terço do tórax",
+    "Cisto; acima de 2 cm",
+    "Cavidade; acima de 5 cm",
+    "Bleb; acima de 1 cm",
+    "Pneumatocele; acima de 3 cm"
    ],
    "correta": 0,
-   "explicacao": "Subpleural.",
+   "explicacao": "**Bolha**: mais de **1 cm**, parede **menor que 1 mm**. **Bleb**: dentro da pleura, **até 1 cm**: a distinção pouco importa. **Gigante**: **30%** ou mais do hemitórax.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Pneumatocele é:",
+   "enunciado": "Criança em recuperação de pneumonia por estafilococo: espaço de ar de 4 cm e parede fina, sem febre. Que conduta?",
    "opcoes": [
-    "Espaço aéreo de paredes finas, frequentemente transitório, após pneumonia ou trauma",
-    "Cavidade tumoral",
-    "Bolha congênita",
-    "Faveolamento"
+    "Observar",
+    "Drenar",
+    "Operar",
+    "Biopsiar",
+    "Trocar antibiótico já"
    ],
    "correta": 0,
-   "explicacao": "Estafilococo, Pneumocystis.",
+   "explicacao": "A **pneumatocele** vem de **mecanismo de válvula** ou necrose drenada. **Some** em semanas a meses. **Abscesso**: parede grossa, **nível**, febre. Risco: **pneumotórax**.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Cavidade diferencia-se de cisto por:",
+   "enunciado": "Massa com espaço de ar de parede de 18 mm, irregular por dentro. Outra, com parede de 3 mm lisa. Qual sugere câncer?",
    "opcoes": [
-    "Parede mais espessa, dentro de consolidação, massa ou nódulo",
-    "Parede mais fina",
-    "Ausência de ar",
-    "Localização subpleural"
+    "A primeira",
+    "A segunda",
+    "As duas igual",
+    "Nenhuma",
+    "Só com nível"
    ],
    "correta": 0,
-   "explicacao": "Necrose.",
+   "explicacao": "Parede **maior que 15 mm** e **irregular**: câncer mais provável. **Menor que 4 a 5 mm**: benigna na maioria. Há **exceções**: seguir. **Carcinoma escamoso** cavita mais.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Aprisionamento aéreo é reconhecido em:",
+   "enunciado": "Em expiração, três lóbulos juntos seguem escuros em pessoa sem sintomas. É doença?",
    "opcoes": [
-    "Cortes expiratórios",
-    "Cortes com contraste",
-    "Prona",
-    "Janela de mediastino"
+    "Pode ser normal",
+    "É asma grave",
+    "É enfisema",
+    "É bronquiolite obliterante",
+    "É embolia"
    ],
    "correta": 0,
-   "explicacao": "Áreas que não aumentam de atenuação.",
+   "explicacao": "Até **três** lóbulos vizinhos, ou o segmento superior do lobo **inferior**, podem reter ar no **normal**. **Difuso** ou acima de **25%** do volume: anormal. Exige corte em **expiração**.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Faveolamento é definido por:",
+   "enunciado": "Espaços junto à pleura: A em três camadas com paredes comuns nas bases; B em fila única no ápice. O que são?",
    "opcoes": [
-    "Cistos aéreos agrupados subpleurais, parede espessa, em camadas",
-    "Áreas de baixa atenuação sem parede",
-    "Vidro fosco com septos",
-    "Nódulos centrolobulares"
+    "A favo; B parasseptal",
+    "A parasseptal; B favo",
+    "Os dois favo",
+    "Os dois cistos",
+    "A bronquiectasia; B bolha"
    ],
    "correta": 0,
-   "explicacao": "Fibrose terminal.",
+   "explicacao": "**Favo**: **3 a 10 mm**, parede **definida**, em **camadas**, com tração. O leitor deve ser rigoroso: define **PIU**. **Parasseptal**: fila única e maior, sem fibrose.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "A TC mostra espessamento intersticial, distorção, faveolamento e bronquiectasias. Padrão:",
+   "enunciado": "Observe o padrão com favo. Homem de 71 anos sem doença de base. É preciso biópsia?",
    "opcoes": [
-    "Pneumonia intersticial usual (PIU)",
-    "Pneumonia organizante",
-    "Proteinose",
-    "Edema"
+    "Não; o padrão é típico",
+    "Sim; sempre",
+    "Sim; por agulha",
+    "Não; é alergia",
+    "Sim; se tosse"
    ],
    "correta": 0,
-   "explicacao": "Faveolamento.",
+   "explicacao": "**PIU** típica na TC com clínica compatível dispensa **biópsia**. Antes, afastar **artrite reumatoide**, asbesto, **hipersensibilidade** e fármacos. Tratar com **antifibrótico**.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado",
    "img": {
     "src": "img/tc_piu_yale.jpg",
@@ -212,135 +227,146 @@
    }
   },
   {
-   "enunciado": "Bronquiectasia de tração é:",
+   "enunciado": "Brônquios largos e tortos: em A, dentro de reticulado nas bases; em B, com muco e parede grossa, sem fibrose. O que cada um indica?",
    "opcoes": [
-    "Dilatação irregular de brônquios em área de fibrose",
-    "Dilatação por infecção crônica sem fibrose",
-    "Brônquio normal",
-    "Atelectasia"
+    "A fibrose; B infecção",
+    "A infecção; B fibrose",
+    "Os dois infecção",
+    "Os dois fibrose",
+    "A muco; B tração"
    ],
    "correta": 0,
-   "explicacao": "Retração do parênquima.",
+   "explicacao": "Na **tração**, a **fibrose puxa** a parede: **sem** muco e inflamação. Não deve ser tratada como bronquiectasia comum. Quando fina e periférica: **bronquiolectasia**.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Distorção arquitetural indica:",
+   "enunciado": "Vidro fosco nas bases: em A, com brônquios tortos e fissura deslocada; em B, com arquitetura normal. Qual pode melhorar com corticoide?",
    "opcoes": [
-    "Fibrose",
-    "Edema agudo",
-    "Infecção aguda",
-    "Enfisema panlobular"
+    "B",
+    "A",
+    "As duas igual",
+    "Nenhuma",
+    "Só com favo"
    ],
    "correta": 0,
-   "explicacao": "Deslocamento de estruturas.",
+   "explicacao": "A **distorção** indica **fibrose**: vidro fosco nela é muitas vezes fibrose **fina**. **Sem** distorção: **inflamação** provável, reversível. Olhar **fissuras** e trajeto dos vasos.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Espessamento septal nodular sugere:",
+   "enunciado": "Septos com nódulos em contas. O que a biópsia pelo brônquio tem em comum nas duas principais causas?",
    "opcoes": [
-    "Linfangite carcinomatosa ou sarcoidose",
-    "Edema hidrostático",
-    "Proteinose",
-    "Enfisema"
+    "Alto rendimento nas duas",
+    "Baixo rendimento nas duas",
+    "Só serve ao edema",
+    "É proibida",
+    "Só mostra muco"
    ],
    "correta": 0,
-   "explicacao": "Perilinfático.",
+   "explicacao": "**Linfangite** e **sarcoidose** seguem o feixe **broncovascular**: a **biópsia transbrônquica** alcança bem. Na **fibrose**, rende pouco. **Septos lisos**: pensar em edema.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Espessamento septal liso é típico de:",
+   "enunciado": "Septos lisos nas bases, derrame dos dois lados. Dois dias após diurético, seguem iguais. O que pensar agora?",
    "opcoes": [
-    "Edema intersticial",
-    "Sarcoidose nodular",
-    "Silicose",
-    "Metástases hematogênicas"
-   ],
-   "correta": 0,
-   "explicacao": "Também linfangite em parte dos casos.",
-   "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
-  },
-  {
-   "enunciado": "Linhas intralobulares correspondem a:",
-   "opcoes": [
-    "Espessamento do interstício intralobular",
-    "Septos interlobulares",
-    "Fissuras",
-    "Paredes de bolhas"
-   ],
-   "correta": 0,
-   "explicacao": "Fibrose ou inflamação.",
-   "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
-  },
-  {
-   "enunciado": "Linha subpleural curvilínea:",
-   "opcoes": [
-    "Linha fina paralela à pleura a menos de 1 cm dela",
-    "Linha perpendicular de 2 cm",
-    "Banda de 5 cm",
-    "Fissura acessória"
-   ],
-   "correta": 0,
-   "explicacao": "Atelectasia dependente, fibrose ou edema.",
-   "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
-  },
-  {
-   "enunciado": "Banda parenquimatosa:",
-   "opcoes": [
-    "Opacidade linear de 1–3 mm de espessura e 2–5 cm, tocando a pleura",
-    "Linha perpendicular de 1 cm",
-    "Cisto alongado",
-    "Bronquiectasia"
-   ],
-   "correta": 0,
-   "explicacao": "Atelectasia ou fibrose.",
-   "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
-  },
-  {
-   "enunciado": "Limite de tamanho entre nódulo e massa:",
-   "opcoes": [
-    "3 cm",
-    "1 cm",
-    "5 cm",
-    "3 mm"
-   ],
-   "correta": 0,
-   "explicacao": "Massa > 3 cm.",
-   "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
-  },
-  {
-   "enunciado": "Micronódulo é menor que:",
-   "opcoes": [
-    "3 mm",
-    "1 cm",
-    "3 cm",
-    "5 mm"
-   ],
-   "correta": 0,
-   "explicacao": "Fleischner.",
-   "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
-  },
-  {
-   "enunciado": "Nódulo subsólido inclui:",
-   "opcoes": [
-    "Vidro fosco puro e parcialmente sólido",
-    "Apenas sólido calcificado",
-    "Apenas massa",
-    "Apenas cavitado"
-   ],
-   "correta": 0,
-   "explicacao": "Atenuação.",
-   "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
-  },
-  {
-   "enunciado": "A TCAR mostra vidro fosco difuso formado por nódulos centrolobulares. Diagnóstico mais provável:",
-   "opcoes": [
-    "Pneumonite de hipersensibilidade",
+    "Linfangite",
+    "Edema do coração",
     "Sarcoidose",
-    "Metástases",
-    "Silicose"
+    "Fibrose",
+    "Normal"
    ],
    "correta": 0,
-   "explicacao": "Também bronquiolite respiratória.",
+   "explicacao": "O edema **melhora** rápido. **Linfangite** inicial é **lisa** em parte dos casos, sem distorção. Outras: **amiloide**, veno-oclusiva, **Erdheim-Chester**. Rever **câncer** e coração.",
+   "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
+  },
+  {
+   "enunciado": "Rede de malha fina, de 2 a 3 mm, dentro do lóbulo. E malha de 15 mm: que estrutura está espessa?",
+   "opcoes": [
+    "Primeira, intralobular; segunda, septo",
+    "Primeira, septo; segunda, pleura",
+    "As duas septo",
+    "As duas brônquio",
+    "Primeira, artéria do lóbulo; segunda, brônquio"
+   ],
+   "correta": 0,
+   "explicacao": "As linhas **intralobulares** formam rede **fina**: fibrose (PIU, **NSIP**) ou inflamação. **Interlobulares**: polígonos **maiores**. Com **bronquiolectasia**, indicam fibrose.",
+   "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
+  },
+  {
+   "enunciado": "Linha fina curva a 6 mm da pleura, paralela a ela, posterior, em trabalhador com asbesto. Como saber se é fibrose?",
+   "opcoes": [
+    "Repetir em prona",
+    "Dar contraste",
+    "Repetir em expiração",
+    "MIP",
+    "Corte grosso"
+   ],
+   "correta": 0,
+   "explicacao": "A linha **subpleural** fica a menos de **1 cm** da pleura. Se **some** em prona: **atelectasia**. Se fica: fibrose (**asbestose**, esclerose sistêmica) ou edema.",
+   "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
+  },
+  {
+   "enunciado": "Faixa de 3 cm por 2 mm que vai do interior até a pleura, junto a placas. O que é, e em que doença é comum?",
+   "opcoes": [
+    "Banda; asbestose",
+    "Kerley B; edema",
+    "Fissura; normal",
+    "Vaso; embolia",
+    "Brônquio; asma"
+   ],
+   "correta": 0,
+   "explicacao": "A **banda** tem até **5 cm** de comprimento e **1 a 3 mm** de espessura. É cicatriz ou atelectasia. **Kerley B**: **1 a 2 cm**. Também após infecção e **infarto**.",
+   "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
+  },
+  {
+   "enunciado": "Lesão de 32 mm e outra de 28 mm no pulmão. Como chamar, e por que o corte importa?",
+   "opcoes": [
+    "Massa e nódulo; o risco sobe",
+    "Nódulo e massa; muda a dose",
+    "Duas massas; nada muda",
+    "Dois nódulos; nada muda",
+    "Massa e nódulo; um é benigno"
+   ],
+   "correta": 0,
+   "explicacao": "**Acima de 30 mm**: **massa**, câncer até prova em contrário. **Nódulo**: até 30. Regras da **Fleischner** valem para nódulos. O T também muda em **3 cm**.",
+   "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
+  },
+  {
+   "enunciado": "Ponto de 2,5 mm na TC. Que nome o glossário dá, e que ponto maior não o recebe?",
+   "opcoes": [
+    "Micronódulo; 4 mm",
+    "Nódulo; 2 mm",
+    "Massa; 1 mm",
+    "Micronódulo; 2 mm",
+    "Granuloma; 3 mm"
+   ],
+   "correta": 0,
+   "explicacao": "**Micronódulo**: **menos de 3 mm**. Em geral é **linfonodo** intrapulmonar ou granuloma. **Múltiplos**: descrever a **distribuição**. Isolado e sem risco: não precisa seguir.",
+   "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
+  },
+  {
+   "enunciado": "Nódulo de 14 mm: 9 mm em vidro fosco e 5 mm sólido. Outro só em vidro fosco. Que grupo inclui os dois, e qual tem mais chance de invasão?",
+   "opcoes": [
+    "Subsólido; o primeiro",
+    "Subsólido; o segundo",
+    "Sólido; o primeiro",
+    "Micronódulo; o segundo",
+    "Massa; o primeiro"
+   ],
+   "correta": 0,
+   "explicacao": "**Subsólido** = **vidro fosco puro** + **parte sólida**. A parte **sólida** corresponde à **invasão**: define T. **Acima de 6 mm** de parte sólida persistente: alta suspeita.",
+   "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
+  },
+  {
+   "enunciado": "Observe o vidro fosco feito de pontos. Que pergunta sobre a casa leva ao diagnóstico?",
+   "opcoes": [
+    "Há aves ou mofo?",
+    "Há escada?",
+    "Há gás?",
+    "Há vizinhos doentes?",
+    "Há ar-condicionado novo na sala do vizinho?"
+   ],
+   "correta": 0,
+   "explicacao": "Na **hipersensibilidade**, o antígeno chega ao **bronquíolo**. **Penas** em travesseiro contam. **Retirar** a exposição melhora em dias a semanas. Fumante: bronquiolite **respiratória**.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado",
    "img": {
     "src": "img/tcar_pneumonite_hipersensibilidade_2.jpg",
@@ -351,15 +377,16 @@
    }
   },
   {
-   "enunciado": "Sinal do halo em neutropênico febril sugere:",
+   "enunciado": "Neutropênico febril com nódulo e halo. Após 12 dias, o halo sumiu, o nódulo cresceu e há ar em meia-lua. Os neutrófilos subiram. O que dizer?",
    "opcoes": [
-    "Aspergilose angioinvasiva",
-    "Pneumonia organizante",
-    "Edema",
-    "Proteinose"
+    "Evolução favorável",
+    "Falha do remédio",
+    "Novo fungo",
+    "Câncer",
+    "Embolia"
    ],
    "correta": 0,
-   "explicacao": "Hemorragia ao redor.",
+   "explicacao": "Na aspergilose **invasiva**, o **halo** é **hemorragia** e some em 1 semana. O **crescente** surge com a **volta** dos neutrófilos. O nódulo pode **crescer** nos primeiros dias, mesmo com resposta.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
@@ -383,147 +410,159 @@
    }
   },
   {
-   "enunciado": "Doença classicamente associada ao halo invertido:",
+   "enunciado": "Anel denso com centro em vidro fosco. Em qual paciente pensar em pneumonia organizante primeiro?",
    "opcoes": [
-    "Pneumonia organizante",
-    "Enfisema",
-    "Proteinose",
-    "Silicose"
+    "Imunidade normal, 6 semanas de tosse",
+    "Diabetes com cetoacidose, 3 dias",
+    "Neutropenia, febre",
+    "TEP com dor",
+    "Nódulos na parede do anel e cavidade"
    ],
    "correta": 0,
-   "explicacao": "Também mucormicose, TB, infarto.",
+   "explicacao": "O **halo invertido** é clássico na **organizante**, mas não específico. **Grave imunossupressão**: **mucormicose**. **Nódulos** no anel: **tuberculose** ou sarcoidose. **Base**, cunha: infarto.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Sinal do anel de sinete indica:",
+   "enunciado": "Brônquio de 9 mm ao lado de artéria de 6. Em outro, brônquio de 9 e artéria de 4, com mosaico e tronco largo. Por que o segundo pode enganar?",
    "opcoes": [
-    "Bronquiectasia (brônquio maior que a artéria)",
-    "Aspergiloma",
-    "Enfisema",
-    "Linfangite"
+    "A artéria está pequena",
+    "O brônquio está cheio",
+    "A pleura está grossa",
+    "O corte é oblíquo sempre",
+    "Há muco"
    ],
    "correta": 0,
-   "explicacao": "Corte transversal.",
+   "explicacao": "O **anel de sinete** supõe artéria **normal**. Na **embolia crônica**, a artéria **encolhe**. **Altitude** e idade aumentam a razão. Procurar falta de **afilamento** e brônquio perto da pleura.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Sinal do ar crescente:",
+   "enunciado": "Ar em meia-lua: em A, cavidade antiga com massa que se move; em B, neutropênico em recuperação, massa fixa. Quais as doenças?",
    "opcoes": [
-    "Ar em meia-lua entre a parede da cavidade e massa interna",
-    "Ar no mediastino",
-    "Ar subpleural",
-    "Cisto de parede fina"
+    "A bola fúngica; B invasiva",
+    "A invasiva; B bola fúngica",
+    "As duas bola fúngica",
+    "As duas câncer",
+    "A abscesso; B cisto"
    ],
    "correta": 0,
-   "explicacao": "Bola fúngica.",
+   "explicacao": "O glossário reserva **crescente** a esses quadros. **Bola**: mudar de **posição** confirma. **Invasiva**: pulmão **necrosado** que se solta. **Câncer** na cavidade e sangue também simulam.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Sinal da galáxia:",
+   "enunciado": "Nódulo de 2 cm formado por muitos pontos, mais densos no centro. Em outro, os pontos ficam agrupados sem se fundir. Que nomes?",
    "opcoes": [
-    "Pequenos nódulos agrupados formando nódulo maior (sarcoidose, TB)",
-    "Halo de vidro fosco",
-    "Anel de consolidação",
-    "Bronquiectasia"
+    "Galáxia; aglomerado",
+    "Halo; halo invertido",
+    "Aglomerado; galáxia",
+    "Sinete; crescente",
+    "Massa; micronódulo"
    ],
    "correta": 0,
-   "explicacao": "Também sinal do aglomerado.",
+   "explicacao": "**Galáxia**: **sarcoidose** e **tuberculose**, também silicose e câncer. **Aglomerado**: pontos **sem** fusão. Os satélites ajudam a pensar em **granuloma**, não em metástase.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Mistura lobular de vidro fosco, pulmão normal e aprisionamento aéreo (sinal do cabeçote) é típica de:",
+   "enunciado": "TC com lóbulos de três densidades, em inspiração, e fibrose no terço médio. O glossário de 2024 prefere que termo ao de cabeçote?",
    "opcoes": [
-    "Pneumonite de hipersensibilidade",
-    "Sarcoidose",
-    "Edema",
-    "Enfisema"
+    "Três densidades",
+    "Vidro despolido",
+    "Infiltrado misto",
+    "Mosaico simples",
+    "Favo atípico"
    ],
    "correta": 0,
-   "explicacao": "Componente infiltrativo + vias aéreas.",
+   "explicacao": "O **padrão de três densidades** reúne vidro fosco, normal e **ar preso**: **muito** sugestivo de **hipersensibilidade fibrótica**. Exige lóbulos escuros **nítidos**. Citar a exposição.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Anormalidades intersticiais pulmonares (ILA) são:",
+   "enunciado": "Dois achados de reticulado leve: A em TC de rastreio, sem sintomas; B em paciente com esclerose sistêmica e tosse. Qual é ILA?",
    "opcoes": [
-    "Achados incidentais potencialmente compatíveis com doença intersticial em pessoas sem suspeita clínica",
-    "Doença intersticial confirmada",
-    "Enfisema",
-    "Atelectasias laminares"
+    "A",
+    "B",
+    "Os dois",
+    "Nenhum",
+    "Só com favo"
    ],
    "correta": 0,
-   "explicacao": "Fleischner 2020.",
+   "explicacao": "**ILA** é achado **casual**, em quem **não** tem suspeita (Hatabu, 2020). Doença do **tecido conjuntivo** já é **doença** em investigação. Precisa ocupar **5%** de uma zona.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Prevalência de ILA em fumantes segundo a Fleischner (2020):",
+   "enunciado": "Rastreio de 1.500 fumantes. Quantos podem ter ILA, segundo a Fleischner?",
    "opcoes": [
-    "4–9%",
-    "40–60%",
-    "< 0,1%",
-    "25–30%"
+    "60 a 135",
+    "5 a 10",
+    "300 a 450",
+    "700",
+    "15 a 25"
    ],
    "correta": 0,
-   "explicacao": "2–7% em não fumantes.",
+   "explicacao": "**4% a 9%** em fumantes (1.500 × 0,04 a 0,09) e **2% a 7%** em não fumantes (Hatabu, 2020). Associa-se a **mortalidade** e a mais complicações de **radiação** e imunoterapia.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Subtipo de ILA com maior risco de progressão e mortalidade:",
+   "enunciado": "Três ILA: centrolobular em vidro fosco; subpleural sem fibrose; subpleural com bronquiolectasia. Qual controlar de perto?",
    "opcoes": [
-    "Fibrótico subpleural",
-    "Não subpleural",
-    "Centrolobular",
-    "Vidro fosco isolado"
+    "A terceira",
+    "A primeira",
+    "A segunda",
+    "Todas iguais",
+    "Nenhuma"
    ],
    "correta": 0,
-   "explicacao": "Hatabu 2020.",
+   "explicacao": "A **subpleural fibrótica** tem mais **progressão** e **morte**. Fatores: **fumo**, exposição, idade, extensão. **Função pulmonar** e TC em **12 a 24 meses** ou antes, se houver sintomas.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Termo vago que o glossário recomenda evitar:",
+   "enunciado": "Laudo: infiltrado na base direita. Qual a frase melhor, para vasos apagados com brônquios visíveis?",
    "opcoes": [
-    "Infiltrado",
     "Consolidação",
-    "Vidro fosco",
-    "Faveolamento"
+    "Infiltrado alveolar",
+    "Velamento",
+    "Sombra na base",
+    "Processo inflamatório"
    ],
    "correta": 0,
-   "explicacao": "Descrever o achado.",
+   "explicacao": "**Infiltrado** não diz se é vidro fosco, consolidação ou reticulado: **evitar**. Descrever **achado**, local, extensão e depois a **hipótese**. Ajuda na comparação.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Erro comum ao usar o termo faveolamento:",
+   "enunciado": "Dois leitores discordam: favo ou enfisema parasseptal com fibrose. Que plano e que detalhe ajudam?",
    "opcoes": [
-    "Confundir com enfisema parasseptal ou bronquiolectasia de tração",
-    "Usar em fibrose terminal",
-    "Descrever cistos em camadas",
-    "Citar localização subpleural"
+    "Coronal; tubos",
+    "Axial; cor",
+    "3D; superfície",
+    "Expiração; vasos",
+    "Contraste; realce"
    ],
    "correta": 0,
-   "explicacao": "Critérios.",
+   "explicacao": "No **coronal**, a **bronquiolectasia** vira **tubo** contínuo; o **favo** é **cisto** em camadas. **Parasseptal**: fila única, em cima. A concordância no favo é só **moderada**.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "Qual destas NÃO é classificada como doença pulmonar cística difusa?",
+   "enunciado": "Doenças difusas com cistos: qual lista está correta?",
    "opcoes": [
-    "Enfisema centrolobular",
-    "Histiocitose de Langerhans",
-    "PIL",
-    "Birt-Hogg-Dubé"
+    "LAM, histiocitose, Birt-Hogg-Dubé, linfoide",
+    "LAM, enfisema, favo, bronquiectasia",
+    "Enfisema, histiocitose, silicose, asma",
+    "Favo, sarcoidose, linfoide, miliar",
+    "Bronquiectasia, edema, LAM, bolha"
    ],
    "correta": 0,
-   "explicacao": "Enfisema não tem parede.",
+   "explicacao": "**Imitadores**: **enfisema** (sem parede), **favo** (com fibrose), **bronquiectasia** (tubos ligados). Excluir antes. Também císticas: **amiloide**, cadeias leves, pneumocistose.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   },
   {
-   "enunciado": "O glossário Fleischner de 2024 substitui as versões de:",
+   "enunciado": "O serviço usa a lista de termos de 2008. O que muda com o glossário da Fleischner de 2024?",
    "opcoes": [
-    "1984, 1996 e 2008",
-    "2010 e 2015",
-    "2000 apenas",
-    "2018 e 2020"
+    "Definições novas e termos retirados",
+    "Só a língua",
+    "Só as imagens de radiografia",
+    "Só regras de nódulo",
+    "Nada relevante"
    ],
    "correta": 0,
-   "explicacao": "Bankier 2024.",
+   "explicacao": "Substitui **1984, 1996 e 2008** (Bankier, 2024): **atualiza** definições, **aposenta** termos e amplia as **imagens**. Favorece **laudo estruturado** e pesquisa com grandes bases.",
    "ref": "TCAR (Webb, Müller & Naidich) — glossário ilustrado"
   }
  ],

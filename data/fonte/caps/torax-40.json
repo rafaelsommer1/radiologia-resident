@@ -24,147 +24,159 @@
    }
   },
   {
-   "enunciado": "O escore de Agatston é calculado como:",
+   "enunciado": "Placa coronária com cálcio de 6 mm² e pico de 320 UH. Qual a pontuação de Agatston dessa lesão?",
    "opcoes": [
-    "Soma de área × fator de densidade de cada lesão",
-    "Volume total de placa não calcificada",
-    "Porcentagem de estenose",
-    "Número de artérias acometidas"
+    "18",
+    "6",
+    "24",
+    "12",
+    "1.920"
    ],
    "correta": 0,
-   "explicacao": "Fator conforme pico de atenuação.",
+   "explicacao": "Fator: **130 a 199** = 1; **200 a 299** = 2; **300 a 399** = 3; **400** ou mais = 4. 6 × 3 = **18**. Somam-se **todas** as lesões. Corte de **3 mm**, sem contraste.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Escore de cálcio zero em paciente jovem sintomático:",
+   "enunciado": "Homem de 41 anos, fumante, com dor ao esforço e escore de cálcio zero. Por que ainda fazer angio-TC?",
    "opcoes": [
-    "Não exclui placa não calcificada",
-    "Exclui qualquer aterosclerose",
-    "Indica cateterismo",
-    "Indica CAD-RADS 5"
+    "Pode haver placa sem cálcio",
+    "O escore zero é erro",
+    "O cálcio só aparece com contraste",
+    "A dor exclui coronária",
+    "O fumo apaga o cálcio"
    ],
    "correta": 0,
-   "explicacao": "Placa mole.",
+   "explicacao": "Em **jovem** com **sintomas**, a placa **mole** é proporcionalmente mais comum. Em pessoa **sem** sintomas, **zero** indica risco muito **baixo** por anos. Contexto muda o valor.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Cálcio coronariano visto em TC de tórax de rotina (não sincronizada) deve:",
+   "enunciado": "TC de tórax para nódulo: há cálcio em três coronárias em mulher de 55 anos sem sintomas. O que escrever?",
    "opcoes": [
-    "Ser relatado, ao menos qualitativamente",
-    "Ser ignorado",
-    "Gerar sempre cateterismo",
-    "Ser chamado de artefato"
+    "Relatar, com o grau",
+    "Omitir; exame não sincronizado",
+    "Pedir cateterismo",
+    "Dizer que há estenose grave",
+    "Sugerir repetir a TC em 3 meses"
    ],
    "correta": 0,
-   "explicacao": "Ausente, leve, moderado, intenso.",
+   "explicacao": "Relatar **ausente, leve, moderado ou intenso**. A escala visual combina bem com o **Agatston**. Abre conversa sobre **estatina**. **Não** permite graduar estenose.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "A principal força diagnóstica da angio-TC coronariana é:",
+   "enunciado": "Angio-TC com sensibilidade de 95% e especificidade de 80%. Em grupo com 20% de doença, qual a chance de doença após exame normal?",
    "opcoes": [
-    "Alto valor preditivo negativo",
-    "Avaliação perfeita de stents finos",
-    "Ausência de radiação",
-    "Medida direta do fluxo"
+    "Cerca de 1,5%",
+    "Cerca de 5%",
+    "Cerca de 20%",
+    "Cerca de 54%",
+    "Cerca de 10%"
    ],
    "correta": 0,
-   "explicacao": "Exclui doença obstrutiva.",
+   "explicacao": "Em 100: doentes **20** (1 perdido); sãos **80** (64 normais). 1 ÷ 65 = **1,5%**. Alto valor **preditivo negativo**: melhor em probabilidade **baixa a intermediária**.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Sincronização prospectiva ao ECG, em comparação à retrospectiva:",
+   "enunciado": "Paciente com frequência de 56, para coronária. Outro precisa também do movimento de prótese valvar. Que sincronização para cada um?",
    "opcoes": [
-    "Menor dose, sem avaliação de todo o ciclo",
-    "Maior dose",
-    "Permite função ventricular completa",
-    "Não precisa de ECG"
+    "Prospectiva; retrospectiva",
+    "Retrospectiva; prospectiva",
+    "As duas prospectivas",
+    "As duas retrospectivas",
+    "Nenhuma; sem ECG"
    ],
    "correta": 0,
-   "explicacao": "Disparo em uma fase.",
+   "explicacao": "A **prospectiva** irradia só **uma** janela do ciclo: dose menor. A **retrospectiva** cobre **todo** o ciclo, com dose maior: movimento de **valva**, função, arritmia.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Uso de nitrato sublingual antes da angio-TC visa:",
+   "enunciado": "O serviço deixou de dar nitrato antes da angio-TC. Que erro ficará mais comum?",
    "opcoes": [
-    "Dilatar as coronárias epicárdicas",
-    "Reduzir a frequência cardíaca",
-    "Proteger os rins",
-    "Reduzir o cálcio"
+    "Estenose superestimada em vaso fino",
+    "Mais movimento da coronária direita",
+    "Falta de contraste na aorta",
+    "Mais cálcio",
+    "Trombo falso no apêndice"
    ],
    "correta": 0,
-   "explicacao": "Melhora a luz.",
+   "explicacao": "O **nitrato** **dilata** a luz e melhora a leitura de ramos **finos**. Dar cerca de **5 minutos** antes. Pode subir um pouco a **frequência**: por isso o betabloqueador junto.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Contraindicação ao nitrato antes da angio-TC:",
+   "enunciado": "Homem tomou tadalafila ontem e vai fazer angio-TC. O que mudar?",
    "opcoes": [
-    "Uso recente de inibidor da fosfodiesterase-5",
-    "Diabetes",
-    "Asma leve",
-    "Hipertensão controlada"
+    "Não dar nitrato",
+    "Não dar contraste",
+    "Não dar betabloqueador",
+    "Adiar 30 dias",
+    "Nada"
    ],
    "correta": 0,
-   "explicacao": "Hipotensão grave.",
+   "explicacao": "**Fosfodiesterase-5** com nitrato causa **queda grave** da pressão: **24 h** para sildenafila e **48 h** para tadalafila. Também evitar em estenose aórtica grave e **hipertrófica** obstrutiva.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Betabloqueador antes da angio-TC é usado para:",
+   "enunciado": "Angio-TC com frequência de 82. O paciente tem asma grave. Que remédio usar para baixar a frequência?",
    "opcoes": [
-    "Reduzir e regularizar a frequência cardíaca",
-    "Dilatar coronárias",
-    "Reduzir alergia ao contraste",
-    "Aumentar o cálcio"
+    "Ivabradina",
+    "Propranolol",
+    "Adenosina",
+    "Atropina",
+    "Nitrato"
    ],
    "correta": 0,
-   "explicacao": "Melhor qualidade.",
+   "explicacao": "A meta é **60 a 65**. **Betabloqueador** (metoprolol) é o usual; evitar em **broncoespasmo**, bloqueio e choque. **Ivabradina** age no nó sinusal, sem fechar brônquios.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Artefato que superestima estenoses em segmentos muito calcificados:",
+   "enunciado": "TC: placa de cálcio com estenose de 80%; o cateterismo mostra 40%. O que ajuda a evitar esse erro?",
    "opcoes": [
-    "Florescimento (blooming)",
-    "Dark rim",
-    "Aliasing",
-    "Susceptibilidade magnética"
+    "Filtro nítido e janela larga",
+    "Filtro suave e janela estreita",
+    "Corte de 5 mm",
+    "Mais contraste",
+    "Sem nitrato"
    ],
    "correta": 0,
-   "explicacao": "Cálcio.",
+   "explicacao": "O **florescimento** aumenta o cálcio na imagem. **Corte fino**, filtro **nítido**, kV alto, **dupla energia** ou **contagem de fótons** reduzem. Se não der: segmento não avaliável (**N**).",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Reconstrução que NÃO deve ser usada isoladamente para graduar estenose:",
+   "enunciado": "Reconstrução colorida em 3D mostra estreitamento de 70% na descendente. O que fazer antes de laudar?",
    "opcoes": [
-    "Renderização volumétrica",
-    "MPR",
-    "Reconstrução curva",
-    "Cortes transversais"
+    "Medir no corte transversal ao vaso",
+    "Aceitar; o 3D é o melhor",
+    "Medir na projeção de intensidade",
+    "Pedir cateterismo",
+    "Repetir sem contraste"
    ],
    "correta": 0,
-   "explicacao": "Só anatomia.",
+   "explicacao": "O **3D** depende do **limiar** e só mostra **trajeto**. Graduar em **multiplanar** curva e **transversal**. A **projeção de máxima intensidade** esconde a luz atrás do **cálcio**.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "No CAD-RADS 2.0, estenose máxima de 50–69% corresponde a:",
+   "enunciado": "Descendente anterior com 60% e circunflexa com 30%. Qual o CAD-RADS 2.0 do paciente?",
    "opcoes": [
-    "CAD-RADS 3",
-    "CAD-RADS 2",
-    "CAD-RADS 4A",
-    "CAD-RADS 1"
+    "3",
+    "2",
+    "4A",
+    "4B",
+    "1"
    ],
    "correta": 0,
-   "explicacao": "Moderada.",
+   "explicacao": "Vale a **pior** estenose. **0**: 0. **1**: 1% a 24%. **2**: 25% a 49%. **3**: **50% a 69%**. **4A**: 70% a 99%. **5**: oclusão. No **3**, considerar teste **funcional**.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "A angio-TC da figura é intitulada CAD-RADS 4A. Essa categoria corresponde a:",
+   "enunciado": "Observe a angio-TC. Se o tronco da esquerda tivesse 55%, a categoria mudaria?",
    "opcoes": [
-    "Estenose de 70–99% em uma ou duas artérias",
-    "Oclusão total",
-    "Tronco ≥ 50%",
-    "Estenose de 25–49%"
+    "Sim; para 4B",
+    "Não; segue 4A",
+    "Sim; para 3",
+    "Sim; para 5",
+    "Não; tronco não conta"
    ],
    "correta": 0,
-   "explicacao": "Grave.",
+   "explicacao": "**4A**: **70% a 99%** em **um ou dois** vasos. **4B**: **tronco 50%** ou mais, ou **três vasos 70%** ou mais. No 4B, **angiografia** invasiva é recomendada.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica",
    "img": {
     "src": "img/angiotc_coronaria_cadrads_4a.jpg",
@@ -175,171 +187,185 @@
    }
   },
   {
-   "enunciado": "CAD-RADS 4B corresponde a:",
+   "enunciado": "Três angio-TC: A com 75% em três vasos; B com 90% só na direita; C com 45% no tronco. Qual é 4B?",
    "opcoes": [
-    "Tronco ≥ 50% ou doença de três vasos ≥ 70%",
-    "Estenose de 70–99% em uma artéria",
-    "Oclusão total",
-    "Exame não diagnóstico"
+    "A",
+    "B",
+    "C",
+    "A e C",
+    "Nenhuma"
    ],
    "correta": 0,
-   "explicacao": "Alto risco anatômico.",
+   "explicacao": "**A**: três vasos **70%** ou mais: **4B**. **B**: um vaso: **4A**. **C**: tronco **abaixo de 50%**: categoria **2**. O 4B pesa por risco **anatômico** alto.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "CAD-RADS 5 corresponde a:",
+   "enunciado": "Coronária direita ocluída em trecho de 25 mm, com cálcio e colaterais, em paciente com dor estável. Qual a categoria e o tipo?",
    "opcoes": [
-    "Oclusão total de ao menos uma artéria",
-    "Estenose 50–69%",
-    "Sem placa",
-    "Placa de alto risco"
+    "5; oclusão crônica",
+    "4A; oclusão aguda",
+    "4B; oclusão crônica",
+    "5; oclusão aguda",
+    "N; não avaliável"
    ],
    "correta": 0,
-   "explicacao": "Oclusão.",
+   "explicacao": "**100%**: categoria **5**. **Crônica**: trecho **longo**, cálcio, **colaterais**. A TC ajuda a planejar abertura: comprimento, **curva** e cálcio. Avaliar **viabilidade**.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "CAD-RADS 0 corresponde a:",
+   "enunciado": "Angio-TC sem estenose. Em A, não há placa; em B, há placa mole de 10%. Que categorias, e quem precisa de prevenção?",
    "opcoes": [
-    "Ausência de placa e de estenose",
-    "Estenose 1–24%",
-    "Exame não diagnóstico",
-    "Escore de cálcio < 100"
+    "A 0, B 1; B",
+    "A 0, B 0; ninguém",
+    "A 1, B 2; os dois",
+    "A 0, B 2; A",
+    "A N, B 1; B"
    ],
    "correta": 0,
-   "explicacao": "Zero.",
+   "explicacao": "**0** exige **nenhuma** placa. **1**: placa mínima, **1% a 24%**. **B** já tem **aterosclerose**: tratar **fatores de risco** e estatina conforme a carga. Dizer isso no laudo.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "No CAD-RADS 2.0, os descritores P1 a P4 indicam:",
+   "enunciado": "Laudo: CAD-RADS 2/P3. O que o P3 acrescenta?",
    "opcoes": [
-    "Carga de placa",
-    "Grau de estenose",
-    "Número de stents",
-    "Qualidade da imagem"
+    "Muita placa no total",
+    "Placa em três artérias",
+    "Estenose de 30%",
+    "Terceiro exame",
+    "Risco por três sintomas"
    ],
    "correta": 0,
-   "explicacao": "Valor prognóstico.",
+   "explicacao": "**P1**: leve; **P2**: moderada; **P3**: grave; **P4**: extensa. A **carga** prevê eventos além da estenose e pede prevenção **agressiva** (Cury, 2022).",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "O modificador I do CAD-RADS 2.0 refere-se a:",
+   "enunciado": "Descendente com 60% e FFR por TC de 0,74. Como fica o laudo no CAD-RADS 2.0?",
    "opcoes": [
-    "Isquemia por FFR-TC ou perfusão por TC",
-    "Imagem não diagnóstica",
-    "Implante de stent",
-    "Infarto antigo"
+    "3/I+",
+    "3/I-",
+    "4A/I+",
+    "3/HRP",
+    "5/I+"
    ],
    "correta": 0,
-   "explicacao": "I+, I−, I±.",
+   "explicacao": "O **I** indica **isquemia** por FFR-TC ou perfusão: **I+**, **I-**, **I±** (limítrofe). A categoria anatômica **não** muda. **0,75 ou menos**: positivo; **0,76 a 0,80**: limítrofe.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Modificador do CAD-RADS 2.0 para enxerto de revascularização:",
+   "enunciado": "Paciente com ponte de safena, stent e placa de risco. Quais modificadores do CAD-RADS 2.0?",
    "opcoes": [
-    "G",
-    "S",
-    "E",
-    "N"
+    "G, S, HRP",
+    "E, N, I",
+    "S, V, P",
+    "G, I, N",
+    "P1, P2, P3"
    ],
    "correta": 0,
-   "explicacao": "S = stent.",
+   "explicacao": "**G**: enxerto. **S**: stent. **HRP**: placa de alto risco (era **V** na versão antiga). **N**: não avaliável. **E**: exceção, como **dissecção** ou anomalia.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Característica que NÃO é de placa de alto risco na angio-TC:",
+   "enunciado": "Placas na angio-TC: qual é a menos ligada a infarto?",
    "opcoes": [
-    "Calcificação densa e extensa",
-    "Remodelamento positivo",
-    "Placa de baixa atenuação",
-    "Sinal do anel de guardanapo"
+    "Toda densa e grande",
+    "28 UH no centro",
+    "Que expande o vaso",
+    "Com cálcio em pontos",
+    "Com anel em volta"
    ],
    "correta": 0,
-   "explicacao": "Calcificação puntiforme é que conta.",
+   "explicacao": "Risco: **menos de 30 UH**, **remodelamento positivo** (1,1 ou mais), cálcio **puntiforme**, **guardanapo**. **Duas** ou mais: **HRP**. Cálcio **denso** tende à estabilidade.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Sinal do anel de guardanapo (napkin-ring) indica:",
+   "enunciado": "Placa com centro escuro e anel um pouco mais claro, sem contato com a luz. O que o centro representa?",
    "opcoes": [
-    "Placa de alto risco (núcleo de baixa atenuação com anel periférico)",
-    "Stent ocluído",
-    "Ponte miocárdica",
-    "Fístula"
+    "Gordura e necrose",
+    "Cálcio em grão fino",
+    "Sangue na luz",
+    "Músculo",
+    "Ar"
    ],
    "correta": 0,
-   "explicacao": "HRP.",
+   "explicacao": "O sinal do **guardanapo** corresponde a **capa fina** sobre núcleo **necrótico**. Muito **específico**, pouco sensível. Prevê **eventos**, mesmo com estenose leve.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Valor de FFR-TC que sugere estenose funcionalmente significativa:",
+   "enunciado": "Estenose de 55% na descendente. FFR por TC de 0,91 logo após a lesão e 0,79 na ponta do vaso. O que fazer?",
    "opcoes": [
-    "≤ 0,80",
-    "≥ 0,95",
-    "≤ 0,50 apenas",
-    "≥ 1,0"
+    "Valorizar o valor após a lesão",
+    "Operar pelo valor da ponta",
+    "Colocar stent já",
+    "Ignorar os dois",
+    "Repetir com adenosina"
    ],
    "correta": 0,
-   "explicacao": "Distal à lesão.",
+   "explicacao": "O FFR **cai** aos poucos até a **ponta**, mesmo sem lesão focal. Medir **1 a 2 cm** depois da estenose. **0,80 ou menos** sugere isquemia. Não vale após **stent** ou em exame ruim.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "No SCOT-HEART, acrescentar a angio-TC ao cuidado padrão na dor torácica estável:",
+   "enunciado": "SCOT-HEART: morte coronária ou infarto de 2,3% com TC e 3,9% sem. Quantos exames para evitar um evento em 5 anos, e por que o ganho?",
    "opcoes": [
-    "Reduziu morte coronariana ou infarto não fatal em 5 anos",
-    "Aumentou mortalidade",
-    "Aumentou revascularizações em 5 anos de forma importante",
-    "Não mudou nada"
+    "63; mais prevenção",
+    "16; mais stents",
+    "160; mais cirurgia",
+    "6; mais aspirina na dor",
+    "63; mais cateterismo"
    ],
    "correta": 0,
-   "explicacao": "2,3% vs 3,9%.",
+   "explicacao": "3,9 - 2,3 = **1,6 ponto**: 1 ÷ 0,016 = **63**. O número de **revascularizações** foi igual: o ganho vem de **remédio** a quem tinha **placa** (2018).",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "No DISCHARGE, a estratégia inicial com TC comparada à angiografia invasiva teve:",
+   "enunciado": "DISCHARGE: complicações de 0,5% com TC e 1,9% com cateterismo; eventos maiores de 2,1% e 3,0% (IC do risco relativo de 0,46 a 1,07). O que se pode afirmar?",
    "opcoes": [
-    "Eventos maiores semelhantes e menos complicações de procedimento",
-    "Mais eventos",
-    "Mais complicações",
-    "Mais mortes"
+    "A TC teve menos complicações",
+    "A TC reduziu eventos",
+    "O cateterismo é superior",
+    "A TC é pior",
+    "Não se conclui nada"
    ],
    "correta": 0,
-   "explicacao": "0,5% vs 1,9% de complicações.",
+   "explicacao": "O intervalo dos **eventos** inclui **1**: **sem** diferença provada. **Complicações** de procedimento: menos com **TC**. Dor estável e probabilidade **intermediária** (2022).",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "A dominância coronariana é definida pela artéria que origina:",
+   "enunciado": "TC: a circunflexa dá a artéria que corre no sulco posterior entre os ventrículos. Qual a dominância, e quão comum é?",
    "opcoes": [
-    "A descendente posterior",
-    "O ramo do cone",
-    "O primeiro diagonal",
-    "O ramo do nó sinusal"
+    "Esquerda; 10%",
+    "Direita; 80%",
+    "Codominante; 50%",
+    "Esquerda; 60%",
+    "Direita; 10%"
    ],
    "correta": 0,
-   "explicacao": "Direita na maioria.",
+   "explicacao": "Quem dá a **descendente posterior** define. **Direita**: cerca de **80%**. **Esquerda**: **10%**: lesão no tronco é mais grave. **Codominante**: 10%. Direita **pequena** aí é normal.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "O tronco da coronária esquerda bifurca-se em:",
+   "enunciado": "O tronco esquerdo dá três ramos. Qual o nome do ramo do meio, e que parede supre?",
    "opcoes": [
-    "Descendente anterior e circunflexa",
-    "Coronária direita e circunflexa",
-    "Diagonal e marginal",
-    "Descendente posterior e ramo intermédio"
+    "Intermédio; lateral",
+    "Diagonal; septo",
+    "Marginal; inferior",
+    "Conal; VD",
+    "Septal; ponta"
    ],
    "correta": 0,
-   "explicacao": "Às vezes trifurca (ramo intermédio).",
+   "explicacao": "O tronco divide-se em **descendente anterior** e **circunflexa**. O **intermédio** existe em cerca de **20%**, entre os dois. **Diagonais** vêm da descendente; **marginais**, da circunflexa.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "A TC da figura mostra variante da coronária direita. Por que esse trajeto intra-atrial é relevante?",
+   "enunciado": "Observe a coronária direita dentro do átrio. Que procedimento pode feri-la?",
    "opcoes": [
-    "Deve ser considerado em intervenções por cateter no coração direito",
-    "Causa sempre isquemia",
-    "É contraindicação à TC",
-    "Indica cirurgia de urgência"
+    "Ablação ou eletrodo no átrio",
+    "Punção do pericárdio na ponta",
+    "Endoscopia",
+    "Troca da mitral",
+    "Drenagem do tórax"
    ],
    "correta": 0,
-   "explicacao": "Variante normal.",
+   "explicacao": "O trajeto **intra-atrial** é raro (cerca de **0,1%** a 2%) e **sem** sintomas. O vaso fica **cercado** de contraste. Avisar antes de **cateter**, marca-passo ou cirurgia.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica",
    "img": {
     "src": "img/tc_cd_trajeto_intraatrial.jpg",
@@ -350,39 +376,42 @@
    }
   },
   {
-   "enunciado": "Anomalia coronariana associada a morte súbita em jovens no esforço:",
+   "enunciado": "Quatro trajetos anômalos da coronária esquerda. Qual é o maligno?",
    "opcoes": [
-    "Origem anômala com trajeto interarterial",
-    "Trajeto retroaórtico da circunflexa",
-    "Ramo intermédio",
-    "Dominância esquerda"
+    "Entre aorta e tronco pulmonar",
+    "Atrás da aorta",
+    "Na frente do tronco pulmonar",
+    "Dentro do septo, abaixo da valva",
+    "Todos são iguais"
    ],
    "correta": 0,
-   "explicacao": "Entre aorta e tronco pulmonar.",
+   "explicacao": "O **interarterial** da **esquerda** é o mais grave: **morte súbita** no exercício. O **subpulmonar** (septo) parece igual no axial, mas passa **abaixo** da valva: **benigno**.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Trajeto da circunflexa originada do seio direito, passando atrás da aorta, é geralmente:",
+   "enunciado": "Circunflexa nasce do seio direito e dá a volta atrás da aorta. Em que cirurgia isso importa?",
    "opcoes": [
-    "Benigno (retroaórtico)",
-    "Maligno (interarterial)",
-    "Sempre cirúrgico",
-    "Uma fístula"
+    "Troca da valva aórtica",
+    "Retirada do apêndice",
+    "Correção da coarctação",
+    "Implante de marca-passo",
+    "Biópsia do pulmão"
    ],
    "correta": 0,
-   "explicacao": "Pré-pulmonar e septal também benignos.",
+   "explicacao": "O trajeto **retroaórtico** é a anomalia **mais comum** e **benigna**. A **prótese** aórtica ou mitral pode **comprimir** o vaso. **Aterosclerose** nele pode ser precoce.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "ALCAPA é:",
+   "enunciado": "Bebê de 3 meses que chora e sua ao mamar, com coração grande e ondas Q no ECG. O que a TC deve procurar?",
    "opcoes": [
-    "Coronária esquerda originada do tronco pulmonar",
-    "Fístula para o VD",
-    "Ponte miocárdica",
-    "Aneurisma de Kawasaki"
+    "Coronária esquerda na pulmonar",
+    "Canal aberto",
+    "Coarctação",
+    "Anel vascular",
+    "Coronária direita única"
    ],
    "correta": 0,
-   "explicacao": "Colaterais pela CD.",
+   "explicacao": "Na **ALCAPA**, a queda da pressão **pulmonar** com **2 a 3 meses** corta o fluxo: **infarto**. Papilar claro no eco. **Reimplantar**. Fibroelastose e miocardite confundem.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
@@ -406,15 +435,16 @@
    }
   },
   {
-   "enunciado": "A angiografia da figura mostra compressão sistólica de um segmento da DA que some na diástole. O diagnóstico é:",
+   "enunciado": "Observe a compressão na sístole. Por que poucos têm sintomas, se a artéria fecha a cada batimento?",
    "opcoes": [
-    "Ponte miocárdica",
-    "Estenose aterosclerótica fixa",
-    "Dissecção",
-    "Espasmo por cateter"
+    "O fluxo ocorre mais na diástole",
+    "A artéria tem dois ramos",
+    "O músculo relaxa na sístole",
+    "O sangue vem da veia",
+    "O vaso é duplo"
    ],
    "correta": 0,
-   "explicacao": "Mais comum na DA média.",
+   "explicacao": "A **ponte miocárdica** é comum (até **25%** ou mais na TC), na **descendente** média. **Taquicardia** encurta a diástole: isquemia. **Betabloqueador**; evitar **nitrato**. Placa fica **antes** da ponte.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica",
    "img": {
     "src": "img/cate_ponte_miocardica_da.jpg",
@@ -425,15 +455,16 @@
    }
   },
   {
-   "enunciado": "A coronariografia da figura mostra estenose pré-oclusiva da DA proximal. Na angio-TC, essa estenose seria classificada como:",
+   "enunciado": "Observe a estenose no início da descendente. Que achado no ECG, sem dor, costuma acompanhar?",
    "opcoes": [
-    "CAD-RADS 4A (se lesão em uma artéria, sem tronco)",
-    "CAD-RADS 1",
-    "CAD-RADS 2",
-    "CAD-RADS 0"
+    "Onda T bifásica de V2 a V3",
+    "Supradesnível difuso",
+    "Bloqueio de ramo direito novo",
+    "Onda delta",
+    "Onda U"
    ],
    "correta": 0,
-   "explicacao": "70–99%.",
+   "explicacao": "O padrão de **Wellens** indica lesão **crítica** proximal: **não** fazer teste de esforço. Na TC, um vaso com **70% a 99%**: **4A**. Cateterismo com urgência.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica",
    "img": {
     "src": "img/cate_estenose_da_proximal.jpg",
@@ -444,87 +475,94 @@
    }
   },
   {
-   "enunciado": "Stents coronarianos são mais avaliáveis pela angio-TC quando:",
+   "enunciado": "Dois stents: um de 3,5 mm no tronco e um de 2,25 mm em diagonal. Qual a TC avalia bem, e que achado indica reestenose?",
    "opcoes": [
-    "Têm maior diâmetro (sobretudo ≥ 3 mm)",
-    "São muito finos",
-    "Há florescimento intenso",
-    "Há frequência alta"
+    "O maior; tecido escuro dentro",
+    "O menor; tecido escuro dentro",
+    "Os dois; metal grosso",
+    "Nenhum; sem contraste",
+    "O maior; cálcio por fora"
    ],
    "correta": 0,
-   "explicacao": "Hiperplasia intimal = hipoatenuação interna.",
+   "explicacao": "**3 mm** ou mais: avaliação **aceitável**. Hastes **finas**, filtro **nítido** e frequência baixa. **Contraste depois** do stent não prova que está aberto: pode vir de **colaterais**.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Enxertos de veia safena e artéria torácica interna na angio-TC:",
+   "enunciado": "Revascularizado há 8 anos com dor. Por que incluir o tórax desde as clavículas na angio-TC?",
    "opcoes": [
-    "São bem avaliados por serem grandes e pouco móveis",
-    "Não podem ser vistos",
-    "Exigem RM",
-    "São sempre ocluídos"
+    "A mamária nasce da subclávia",
+    "A safena nasce da carótida",
+    "O stent migra",
+    "O pulmão é o alvo",
+    "O arco tem placa"
    ],
    "correta": 0,
-   "explicacao": "Patência e anastomoses.",
+   "explicacao": "A **mamária** esquerda vai à descendente. **Estenose** da **subclávia** antes dela **rouba** o fluxo. Enxertos são **grandes** e móveis pouco: boa leitura; a **anastomose** final é difícil.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Achado miocárdico na angio-TC sugestivo de infarto antigo:",
+   "enunciado": "Angio-TC: subendocárdio anterior com -20 UH e parede fina. Em outro, 40 UH com parede normal. Qual infarto é antigo?",
    "opcoes": [
-    "Afilamento com hipoatenuação gordurosa subendocárdica",
-    "Espessamento difuso",
-    "Realce epicárdico",
-    "Pericárdio espesso"
+    "O primeiro",
+    "O segundo",
+    "Os dois",
+    "Nenhum",
+    "Só com cálcio"
    ],
    "correta": 0,
-   "explicacao": "Gordura.",
+   "explicacao": "**Gordura** e parede **fina**: cicatriz de meses a anos. **Hipodenso** com espessura **normal**: agudo ou isquemia no repouso. **Endurecimento do feixe** na parede inferior engana.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Falso defeito no apêndice atrial esquerdo na angio-TC coronariana deve-se a:",
+   "enunciado": "Angio-TC coronária em fibrilação atrial: ponta do apêndice escura. O exame só tem uma fase. O que recomendar?",
    "opcoes": [
-    "Mistura incompleta de contraste",
-    "Trombo sempre",
-    "Calcificação",
-    "Artefato de stent"
+    "Fase tardia ou eco pelo esôfago",
+    "Cardioversão imediata",
+    "Cirurgia",
+    "Nada; é sempre artefato",
+    "Fechar o apêndice"
    ],
    "correta": 0,
-   "explicacao": "Fase tardia ajuda.",
+   "explicacao": "O sangue **parado** e **trombo** parecem iguais no início. **Trombo** persiste na fase **tardia**. Dizer que **não** foi possível excluir e avisar se há **cardioversão** marcada.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Protocolo triple rule-out avalia:",
+   "enunciado": "Dor torácica na emergência com D-dímero negativo e pulsos iguais. Por que não fazer o protocolo triplo?",
    "opcoes": [
-    "Coronárias, aorta e artérias pulmonares",
-    "Apenas coronárias",
-    "Cérebro, tórax e abdome",
-    "Carótidas e vertebrais"
+    "TEP é improvável",
+    "Falta de tempo",
+    "O contraste é proibido",
+    "Não avalia coronária",
+    "É só para crianças"
    ],
    "correta": 0,
-   "explicacao": "Mais contraste e dose.",
+   "explicacao": "O **triplo** cobre coronárias, **aorta** e **pulmonares** com mais **dose** e **contraste** e pode piorar cada parte. Usar só se as **três** são de fato possíveis.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Escore de cálcio muito alto (cálcio extenso) na angio-TC:",
+   "enunciado": "Escore de cálcio de 1.900 em homem com dor típica. Que exame responde melhor à pergunta?",
    "opcoes": [
-    "Reduz a acurácia para graduar estenose",
-    "Aumenta a especificidade",
-    "Não interfere",
-    "Indica CAD-RADS 0"
+    "Teste funcional",
+    "Angio-TC comum",
+    "Repetir o escore",
+    "Radiografia",
+    "RM do crânio"
    ],
    "correta": 0,
-   "explicacao": "Florescimento.",
+   "explicacao": "Cálcio **extenso** reduz a **especificidade** da TC. **Perfusão** (RM, PET, SPECT) ou **angiografia**. **Contagem de fótons** melhora. O escore já define **alto risco**.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   },
   {
-   "enunciado": "Artéria em que o artefato de movimento mais frequentemente simula estenose:",
+   "enunciado": "Coronária direita média borrada em C, com frequência de 78; as outras estão nítidas. O que tentar antes de repetir?",
    "opcoes": [
-    "Coronária direita média",
-    "Tronco da coronária esquerda",
-    "Primeiro septal",
-    "Ramo do cone apenas"
+    "Outra fase do ciclo",
+    "Mais contraste",
+    "Janela estreita",
+    "Corte grosso",
+    "Laudar estenose"
    ],
    "correta": 0,
-   "explicacao": "Maior movimento.",
+   "explicacao": "A **direita** média é a que **mais** se move. Com frequência **alta**, a fase no fim da **sístole** pode ser melhor. Duplo contorno e forma de **C** ou estrela são **movimento**.",
    "ref": "Webb & Higgins — TC das coronárias e da cardiopatia isquêmica"
   }
  ],

@@ -4,63 +4,68 @@
  "referencias": "- Webb WR, Müller NL, Naidich DP. High-Resolution CT of the Lung — técnica e anatomia do lóbulo pulmonar secundário.\n- Webb WR. Thin-section CT of the secondary pulmonary lobule: anatomy and the image — the 2004 Fleischner lecture. Radiology. 2006;239(2):322-338. doi:10.1148/radiol.2392041968\n- Bankier AA, MacMahon H, Colby T, et al. Fleischner Society: glossary of terms for thoracic imaging. Radiology. 2024;310(2):e232558. doi:10.1148/radiol.232558\n- Hansell DM, Bankier AA, MacMahon H, et al. Fleischner Society: glossary of terms for thoracic imaging. Radiology. 2008;246(3):697-722. doi:10.1148/radiol.2462070712\n",
  "questoes": [
   {
-   "enunciado": "Parâmetros que definem a TCAR:",
+   "enunciado": "Protocolo A: corte de 5 mm, filtro suave. Protocolo B: 1 mm, filtro nítido, campo ajustado ao pulmão. Que achado só o B mostra com segurança?",
    "opcoes": [
-    "Cortes finos e filtro de alta frequência espacial",
-    "Cortes grossos e filtro de partes moles",
-    "Contraste intravenoso obrigatório",
-    "Sincronização ao ECG obrigatória"
+    "Reticulado fino",
+    "Derrame moderado",
+    "Massa de 4 cm",
+    "Consolidação lobar",
+    "Linfonodo aumentado"
    ],
    "correta": 0,
-   "explicacao": "Cerca de 1 mm.",
+   "explicacao": "A **TCAR** usa corte **até 1,5 mm** e filtro de **alta frequência**. Cortes grossos fazem **média** do volume: apagam **septos** e simulam vidro fosco. O filtro nítido aumenta o **ruído**.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "TCAR em decúbito ventral (prona) serve para:",
+   "enunciado": "TC para asbestose: linhas junto à pleura posterior dos dois lados. Em prona, a direita some e a esquerda fica. O que concluir?",
    "opcoes": [
-    "Diferenciar atelectasia dependente de doença intersticial precoce",
-    "Medir aprisionamento aéreo",
-    "Avaliar mediastino",
-    "Substituir o contraste"
+    "Doença só à esquerda",
+    "Doença nos dois lados",
+    "Exame normal",
+    "Doença só à direita",
+    "Edema"
    ],
    "correta": 0,
-   "explicacao": "Opacidade que some em prona é gravitacional.",
+   "explicacao": "A **prona** tira o peso da parte posterior: o que **some** é atelectasia **dependente**. O que **fica** é real. Essencial em doença **inicial** posterior e basal.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "Cortes expiratórios na TCAR detectam:",
+   "enunciado": "Falta de ar com função obstrutiva e TC em inspiração normal. Que aquisição a mais pode achar a doença?",
    "opcoes": [
-    "Aprisionamento aéreo",
-    "Nódulos perilinfáticos",
-    "Derrame pleural",
-    "Linfonodomegalia"
+    "Expiração",
+    "Contraste",
+    "Prona",
+    "Corte de 5 mm",
+    "Dupla energia"
    ],
    "correta": 0,
-   "explicacao": "Pequenas vias aéreas.",
+   "explicacao": "A **expiração** mostra **aprisionamento** mesmo com inspiração **normal**: bronquiolite obliterante, asma, **hipersensibilidade**. Conferir a **traqueia**: a parede posterior curva para dentro.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "Contraste intravenoso na TCAR para doença intersticial:",
+   "enunciado": "Paciente com fibrose piora em dias. Que pergunta justifica TC com contraste?",
    "opcoes": [
-    "Não é necessário",
-    "É obrigatório",
-    "Melhora o vidro fosco",
-    "Substitui a expiração"
+    "Há embolia?",
+    "Há favo?",
+    "Há bronquiectasia?",
+    "Há enfisema?",
+    "Há aprisionamento?"
    ],
    "correta": 0,
-   "explicacao": "Avaliação do parênquima.",
+   "explicacao": "O **parênquima** não precisa de contraste, que pode **aumentar** a densidade e simular vidro fosco. Para **embolia** ou mediastino, sim. O ideal é ter fases **separadas**.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "A TCAR da figura mostra a fissura ázigos. A densidade em gota na base dessa prega corresponde a:",
+   "enunciado": "Observe a linha curva no ápice direito. Quantas camadas de pleura a formam?",
    "opcoes": [
-    "Veia ázigos",
-    "Linfonodo",
-    "Nódulo",
-    "Artéria pulmonar"
+    "4",
+    "2",
+    "1",
+    "6",
+    "3"
    ],
    "correta": 0,
-   "explicacao": "Variante anatômica.",
+   "explicacao": "A **ázigos** desce pelo ápice e leva **duas** camadas de pleura **parietal** e **duas** da **visceral**. A **gota** é a veia. Ocorre em cerca de **0,5% a 1%**. Não é lobo com brônquio próprio.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário",
    "img": {
     "src": "img/tcar_fissura_azigos.jpg",
@@ -71,63 +76,68 @@
    }
   },
   {
-   "enunciado": "O lóbulo pulmonar secundário é delimitado por:",
+   "enunciado": "Numa TC com edema, linhas formam polígonos de 1,5 cm. O que cada polígono é?",
    "opcoes": [
-    "Septos interlobulares",
-    "Fissuras maiores",
-    "Pleura visceral apenas",
-    "Brônquios segmentares"
+    "Um lóbulo",
+    "Um ácino isolado",
+    "Um segmento",
+    "Um alvéolo",
+    "Um lobo"
    ],
    "correta": 0,
-   "explicacao": "Menor unidade delimitada por septos.",
+   "explicacao": "O **lóbulo secundário** (Webb, 2006) é a menor unidade cercada por **septo**. Tem de **3 a 24** ácinos. **Edema** e linfangite tornam os septos visíveis.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "Tamanho aproximado do lóbulo pulmonar secundário:",
+   "enunciado": "Quatro estruturas do pulmão por tamanho: alvéolo, ácino, lóbulo, segmento. Qual mede cerca de 1 a 2,5 cm, e qual mede 6 a 10 mm?",
    "opcoes": [
-    "1 a 2,5 cm",
-    "1 a 2 mm",
-    "5 a 10 cm",
-    "0,1 mm"
+    "Lóbulo; ácino",
+    "Ácino; lóbulo",
+    "Segmento; lóbulo",
+    "Lóbulo; alvéolo",
+    "Ácino; alvéolo"
    ],
    "correta": 0,
-   "explicacao": "Poliédrico.",
+   "explicacao": "O **ácino** (**6 a 10 mm**) não é visto no normal: aparece como nódulo quando **cheio**. O **lóbulo** é a chave da TCAR. **Alvéolo**: cerca de 0,2 mm.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "O centro do lóbulo secundário contém:",
+   "enunciado": "Uma doença inalada chega ao lóbulo. Onde estarão as primeiras lesões, e que vaso corre ali?",
    "opcoes": [
-    "Bronquíolo e ramo da artéria pulmonar",
-    "Veias pulmonares e linfáticos",
-    "Apenas linfáticos",
-    "Pleura"
+    "No centro; artéria pulmonar",
+    "Na borda; veia pulmonar",
+    "No septo; linfático",
+    "Na pleura; intercostal",
+    "Em todo ele; brônquica"
    ],
    "correta": 0,
-   "explicacao": "Estruturas broncoarteriais.",
+   "explicacao": "No **centro**: **bronquíolo** e **artéria**. Doença de **via aérea** e do **vaso** é centrolobular. Na **borda**: **veias** e **linfáticos**: edema, linfangite.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "Os septos interlobulares contêm:",
+   "enunciado": "Falência do coração e linfangite espessam a mesma estrutura. Por que mecanismos?",
    "opcoes": [
-    "Veias pulmonares e linfáticos",
-    "Artérias e bronquíolos",
-    "Apenas alvéolos",
-    "Brônquios segmentares"
+    "Veia cheia; linfático com tumor",
+    "Artéria cheia; brônquio com tumor",
+    "Linfático cheio; artéria com pus",
+    "Alvéolo cheio; veia com ar",
+    "Bronquíolo cheio; pleura com tumor"
    ],
    "correta": 0,
-   "explicacao": "Periferia do lóbulo.",
+   "explicacao": "Os **septos** têm **veias** e **linfáticos**. **Edema**: liso, some rápido. **Tumor**: liso ou **nodular**, fica. **Fibrose**: irregular, com distorção.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "O desenho anatômico da figura mostra parte de um lóbulo secundário. A letra s indica:",
+   "enunciado": "Observe o desenho. Se a doença espessasse a estrutura s, que linhas apareceriam na radiografia?",
    "opcoes": [
-    "Septo entre lóbulos secundários",
-    "Saco alveolar",
-    "Bronquíolo",
-    "Artéria"
+    "Kerley B",
+    "Trilhos de trem",
+    "Broncograma aéreo",
+    "Linha paraespinhal",
+    "Fissura acessória"
    ],
    "correta": 0,
-   "explicacao": "Septos interlobulares.",
+   "explicacao": "A letra **s** marca o **septo interlobular**. Espessado, forma linhas **B** na periferia das bases e polígonos na TC. **Trilho de trem** é parede de **brônquio**.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário",
    "img": {
     "src": "img/dg_lobulo_secundario_gray.jpg",
@@ -138,135 +148,146 @@
    }
   },
   {
-   "enunciado": "O ácino pulmonar corresponde à porção distal ao:",
+   "enunciado": "O bronquíolo terminal é a última via só de condução. Que doença destrói o que vem depois por igual?",
    "opcoes": [
-    "Bronquíolo terminal",
-    "Brônquio lobar",
-    "Brônquio segmentar",
-    "Bronquíolo lobular"
-   ],
-   "correta": 0,
-   "explicacao": "Não individualizado na TCAR.",
-   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
-  },
-  {
-   "enunciado": "Na TCAR normal, a artéria centrolobular aparece:",
-   "opcoes": [
-    "Como ponto ou linha a cerca de 5–10 mm da pleura",
-    "Tocando a pleura",
-    "Nunca visível",
-    "Como linha espessa de 5 mm"
-   ],
-   "correta": 0,
-   "explicacao": "Centro do lóbulo.",
-   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
-  },
-  {
-   "enunciado": "Bronquíolos lobulares normais na TCAR:",
-   "opcoes": [
-    "Não são visíveis",
-    "São sempre visíveis",
-    "Aparecem com paredes espessas",
-    "Aparecem cheios de ar com nível"
-   ],
-   "correta": 0,
-   "explicacao": "Visíveis = doença.",
-   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
-  },
-  {
-   "enunciado": "Muitos septos interlobulares visíveis na TCAR:",
-   "opcoes": [
-    "São anormais",
-    "São normais",
-    "Indicam enfisema",
-    "Indicam técnica inadequada sempre"
-   ],
-   "correta": 0,
-   "explicacao": "Espessamento septal.",
-   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
-  },
-  {
-   "enunciado": "Interstício que envolve brônquios e artérias desde o hilo:",
-   "opcoes": [
-    "Axial (peribroncovascular)",
-    "Periférico (subpleural)",
-    "Intralobular",
-    "Septal"
-   ],
-   "correta": 0,
-   "explicacao": "Divisões do interstício.",
-   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
-  },
-  {
-   "enunciado": "Nódulos distribuídos ao longo de feixes broncovasculares, septos, pleura e fissuras caracterizam distribuição:",
-   "opcoes": [
-    "Perilinfática",
-    "Centrolobular",
-    "Aleatória",
-    "Panlobular"
-   ],
-   "correta": 0,
-   "explicacao": "Sarcoidose, silicose, linfangite.",
-   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
-  },
-  {
-   "enunciado": "Nódulos que poupam a pleura e as fissuras, a alguns milímetros delas, sugerem distribuição:",
-   "opcoes": [
-    "Centrolobular",
-    "Perilinfática",
-    "Aleatória",
-    "Septal"
-   ],
-   "correta": 0,
-   "explicacao": "Doença bronquiolar/vascular.",
-   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
-  },
-  {
-   "enunciado": "Nódulos uniformemente distribuídos, incluindo pleura e fissuras, sem relação com estruturas, sugerem:",
-   "opcoes": [
-    "Distribuição aleatória (hematogênica)",
-    "Distribuição centrolobular",
-    "Bronquiolite",
-    "Edema"
-   ],
-   "correta": 0,
-   "explicacao": "Miliar, metástases.",
-   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
-  },
-  {
-   "enunciado": "Doença classicamente perilinfática:",
-   "opcoes": [
-    "Sarcoidose",
-    "Pneumonite de hipersensibilidade",
-    "Bronquiolite infecciosa",
-    "Tuberculose miliar"
-   ],
-   "correta": 0,
-   "explicacao": "Também silicose.",
-   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
-  },
-  {
-   "enunciado": "Doença classicamente com distribuição aleatória dos nódulos:",
-   "opcoes": [
-    "Tuberculose miliar",
-    "Sarcoidose",
-    "Bronquiolite respiratória",
-    "Pneumonite de hipersensibilidade"
-   ],
-   "correta": 0,
-   "explicacao": "Hematogênica.",
-   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
-  },
-  {
-   "enunciado": "A TC mostra áreas de baixa atenuação no centro dos lóbulos, predominando nos lobos superiores. Diagnóstico:",
-   "opcoes": [
-    "Enfisema centrolobular",
     "Enfisema panlobular",
-    "Faveolamento",
-    "Bronquiectasias"
+    "Bronquite crônica",
+    "Bronquiectasia",
+    "Traqueomalácia",
+    "Asma"
    ],
    "correta": 0,
-   "explicacao": "Tabagismo.",
+   "explicacao": "O **ácino** começa **depois** do bronquíolo **terminal**: bronquíolos **respiratórios**, ductos e alvéolos. **Panlobular**: todo ele. **Centrolobular**: só os bronquíolos **respiratórios**.",
+   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
+  },
+  {
+   "enunciado": "TCAR normal: ponto a 7 mm da pleura. Em outra, há pontos encostados na pleura. O que cada um significa?",
+   "opcoes": [
+    "Artéria; nódulo anormal",
+    "Nódulo; artéria",
+    "Bronquíolo; veia",
+    "Veia; bronquíolo",
+    "Os dois são artérias"
+   ],
+   "correta": 0,
+   "explicacao": "A artéria **centrolobular** para a **5 a 10 mm** da pleura. Ponto **na** pleura ou fissura: nódulo **perilinfático** ou **aleatório**. O **MIP** ajuda a separar vaso de nódulo.",
+   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
+  },
+  {
+   "enunciado": "TCAR: vê-se bronquíolo a 8 mm da pleura com parede nítida. É normal?",
+   "opcoes": [
+    "Não; é doença",
+    "Sim; em todo adulto",
+    "Sim; se for reto",
+    "Não; indica embolia",
+    "Sim; em corte fino"
+   ],
+   "correta": 0,
+   "explicacao": "O bronquíolo **lobular** tem **1 mm**, com parede de **0,15 mm**: **abaixo** da resolução. Visível: parede **grossa**, **dilatado** ou **cheio**. Via aérea a menos de **1 cm** da pleura é anormal.",
+   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
+  },
+  {
+   "enunciado": "Poucos septos anteriores visíveis em adulto sem sintomas; em outro, muitos em todo o pulmão. Qual investigar?",
+   "opcoes": [
+    "O segundo",
+    "O primeiro",
+    "Os dois",
+    "Nenhum",
+    "Só com febre"
+   ],
+   "correta": 0,
+   "explicacao": "**Alguns** septos finos são normais, mais na **frente** e nos **ápices**. **Muitos**: anormal. Definir **liso, nodular, irregular**: edema, sarcoidose ou linfangite, fibrose.",
+   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
+  },
+  {
+   "enunciado": "TC: bainhas grossas em volta dos brônquios desde o hilo, com nódulos. Que compartimento e que doença?",
+   "opcoes": [
+    "Axial; sarcoidose",
+    "Periférico; edema alveolar",
+    "Alveolar; pneumonia",
+    "Pleural; asbestose",
+    "Septal; enfisema"
+   ],
+   "correta": 0,
+   "explicacao": "O interstício **axial** acompanha **brônquio e artéria** do hilo ao centro do lóbulo. **Periférico**: septos e pleura. São ligados pelo **intralobular**. **Sarcoidose** ocupa os dois.",
+   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
+  },
+  {
+   "enunciado": "Nódulos nas fissuras, nos septos e junto aos brônquios. Que três doenças entram, e qual delas tem derrame com frequência?",
+   "opcoes": [
+    "Sarcoidose, silicose, linfangite; a última",
+    "Miliar, metástase, varicela; a primeira",
+    "Hipersensibilidade, bronquiolite, asma; a última",
+    "Enfisema, cisto, favo; a primeira",
+    "Edema, embolia, infarto; a segunda"
+   ],
+   "correta": 0,
+   "explicacao": "A **perilinfática** segue os **linfáticos**. **Linfangite**: septos **nodulares**, um lado, derrame. **Sarcoidose**: brônquios centrais, lobos superiores. **Silicose**: posterior e simétrica.",
+   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
+  },
+  {
+   "enunciado": "MIP: nódulos a 6 mm da pleura, com fissuras lisas, sem ramificação, mal definidos. Qual a distribuição e a causa provável em não fumante?",
+   "opcoes": [
+    "Centrolobular; hipersensibilidade",
+    "Perilinfática; sarcoidose",
+    "Aleatória; miliar",
+    "Centrolobular; tuberculose ativa",
+    "Perilinfática; silicose"
+   ],
+   "correta": 0,
+   "explicacao": "**Poupar** a pleura define **centrolobular**. **Mal definidos**, em vidro fosco: **hipersensibilidade**; no fumante, bronquiolite **respiratória**. **Ramificados** e densos: infecção.",
+   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
+  },
+  {
+   "enunciado": "Nódulos de 2 mm iguais por todo o pulmão, alguns na pleura, sem seguir estrutura. Por que tocam a pleura?",
+   "opcoes": [
+    "Chegam pelo sangue, em qualquer lugar",
+    "Seguem os linfáticos da pleura",
+    "São inalados",
+    "São vasos",
+    "São septos"
+   ],
+   "correta": 0,
+   "explicacao": "A **aleatória** não respeita o lóbulo. **Perilinfática** também toca a pleura, mas em **grupos** e junto a brônquios. **Miliar**: tuberculose, fungo, **metástase** (tireoide, rim).",
+   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
+  },
+  {
+   "enunciado": "Três TCAR com nódulos: na fissura em contas; a 7 mm da pleura; por igual em tudo. Qual é a de sarcoidose?",
+   "opcoes": [
+    "A primeira",
+    "A segunda",
+    "A terceira",
+    "A primeira e a terceira",
+    "Nenhuma"
+   ],
+   "correta": 0,
+   "explicacao": "Fissura em **contas** é marca **perilinfática**. A segunda: **centrolobular**. A terceira: **miliar**. A sarcoidose pode, raramente, parecer **miliar**.",
+   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
+  },
+  {
+   "enunciado": "HIV com febre e nódulos de 2 mm difusos, com pleura e fissuras atingidas por igual. Que exame rápido, além do escarro, pode dar o diagnóstico?",
+   "opcoes": [
+    "Antígeno na urina",
+    "D-dímero",
+    "Fator reumatoide",
+    "TSH",
+    "Eletroforese"
+   ],
+   "correta": 0,
+   "explicacao": "Padrão **aleatório**: **tuberculose miliar**, **histoplasmose**. O escarro pode ser **negativo**. **LAM** na urina é útil no HIV avançado; **histoplasma** também tem antígeno na urina.",
+   "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
+  },
+  {
+   "enunciado": "Observe as áreas escuras no centro dos lóbulos. Que outro sinal do fumo procurar no mesmo exame?",
+   "opcoes": [
+    "Nódulo com espículas",
+    "Placa com cálcio na pleura",
+    "Cisto com gordura",
+    "Linfonodo em casca de ovo",
+    "Baço grande"
+   ],
+   "correta": 0,
+   "explicacao": "O enfisema **centrolobular** é marca do **fumo** e risco **independente** de **câncer**. Também **cálcio** coronário, bronquiolite respiratória e fibrose. Descrever o **grau** (Fleischner 2015).",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário",
    "img": {
     "src": "img/tc_enfisema_centrolobular_coronal.jpg",
@@ -277,27 +298,29 @@
    }
   },
   {
-   "enunciado": "No enfisema centrolobular, um ponto central na área de baixa atenuação corresponde a:",
+   "enunciado": "Área escura de 6 mm com ponto dentro; outra com ponto na borda. O que cada uma é?",
    "opcoes": [
-    "Artéria centrolobular",
-    "Veia septal",
-    "Linfonodo",
-    "Calcificação"
+    "Enfisema; cisto",
+    "Cisto; enfisema",
+    "Bronquiectasia; favo",
+    "Os dois enfisema",
+    "Os dois cistos"
    ],
    "correta": 0,
-   "explicacao": "Centro do lóbulo.",
+   "explicacao": "No **enfisema**, sobra a **artéria** no meio. No **cisto**, o vaso é **empurrado** para fora. **Bronquiectasia**: artéria ao **lado**, parede visível: **anel de sinete**.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "A TC mostra diminuição difusa e uniforme da atenuação com vasos escassos. O enfisema panlobular associa-se a:",
+   "enunciado": "Observe o pulmão escuro com poucos vasos. Que exame de sangue pedir, e que parte do pulmão pesa a favor?",
    "opcoes": [
-    "Deficiência de alfa-1 antitripsina e lobos inferiores",
-    "Tabagismo e lobos superiores sempre",
-    "Silicose",
-    "Sarcoidose"
+    "Alfa-1; bases",
+    "ANCA; ápices",
+    "IgE; centro",
+    "VEGF-D; ápices",
+    "ECA; hilos"
    ],
    "correta": 0,
-   "explicacao": "Destruição de todo o lóbulo.",
+   "explicacao": "**Panlobular** com predomínio nas **bases** em jovem: **deficiência de alfa-1 antitripsina** (menos de **57 mg/dL**). Difícil de ver no início: usar **MinIP** e comparar com o normal.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário",
    "img": {
     "src": "img/tc_enfisema_panlobular.jpg",
@@ -308,27 +331,29 @@
    }
   },
   {
-   "enunciado": "Enfisema parasseptal:",
+   "enunciado": "Jovem alto: fileira única de bolsas junto à pleura do ápice, com paredes finas. O que ele tem risco de ter?",
    "opcoes": [
-    "Espaços aéreos subpleurais em fileira única, pode levar a pneumotórax",
-    "Destruição de todo o lóbulo",
-    "Áreas centrolobulares",
-    "Sempre nas bases"
+    "Pneumotórax",
+    "Hipertensão pulmonar",
+    "Fibrose",
+    "Embolia",
+    "Sarcoidose"
    ],
    "correta": 0,
-   "explicacao": "Bolhas.",
+   "explicacao": "O **parasseptal** fica entre **septos** e pleura, com função em geral **normal**. **Favo**: várias **camadas**, nas bases, com fibrose. Bolsa acima de **1 cm**: **bolha**.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "A figura mostra o sinal da árvore em brotamento, que indica:",
+   "enunciado": "Observe o padrão em galhos. Em outro paciente, o mesmo padrão não vem de via aérea. Que vaso o imita?",
    "opcoes": [
-    "Bronquíolos preenchidos por muco, pus ou líquido",
-    "Septos espessados",
-    "Enfisema",
-    "Edema intersticial"
+    "Artéria com tumor",
+    "Veia com edema",
+    "Linfático com linfa",
+    "Artéria brônquica normal",
+    "Veia ázigos"
    ],
    "correta": 0,
-   "explicacao": "Infecção/aspiração.",
+   "explicacao": "**Árvore em brotamento** é quase sempre **bronquíolo** cheio: infecção, **aspiração**, fibrose cística. **Arteríola** cheia de **tumor** é exceção: câncer e hipertensão pulmonar.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário",
    "img": {
     "src": "img/tc_arvore_em_brotamento.jpg",
@@ -339,15 +364,16 @@
    }
   },
   {
-   "enunciado": "A TC mostra padrão em mosaico por aprisionamento aéreo. Nas áreas mais escuras, espera-se:",
+   "enunciado": "Observe o mosaico. O que a expiração faz com a diferença de densidade entre as áreas?",
    "opcoes": [
-    "Vasos menores e ausência de aumento de atenuação na expiração",
-    "Vasos maiores",
-    "Vidro fosco",
-    "Consolidação"
+    "Aumenta",
+    "Diminui",
+    "Não muda",
+    "Inverte",
+    "Some"
    ],
    "correta": 0,
-   "explicacao": "Pequenas vias aéreas.",
+   "explicacao": "Com **aprisionamento**, a área clara fica mais **densa** e a escura **não muda**. Na doença **vascular**, as duas sobem. Vasos **menores** nas escuras ocorrem nas duas.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário",
    "img": {
     "src": "img/tcar_mosaico_aprisionamento_aereo.jpg",
@@ -358,171 +384,185 @@
    }
   },
   {
-   "enunciado": "Causas do padrão em mosaico:",
+   "enunciado": "Mosaico: vasos de mesmo tamanho nas áreas claras e escuras, sem retenção na expiração. Que área está doente?",
    "opcoes": [
-    "Doença de pequenas vias aéreas, doença vascular e doença infiltrativa",
-    "Apenas edema",
-    "Apenas enfisema",
-    "Apenas fibrose"
+    "A clara",
+    "A escura",
+    "As duas",
+    "Nenhuma",
+    "A pleura"
    ],
    "correta": 0,
-   "explicacao": "Diferenciar com expiração e vasos.",
+   "explicacao": "Vasos **iguais**: a **clara** é **vidro fosco**. Vasos **finos** na escura: **via aérea** (retém) ou **vaso** (não retém). Os **três** podem coexistir na **hipersensibilidade**.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "Nódulos centrolobulares em vidro fosco mal definidos são típicos de:",
+   "enunciado": "Fumante e criador de aves, os dois com nódulos centrolobulares em vidro fosco. O que separa?",
    "opcoes": [
-    "Pneumonite de hipersensibilidade",
-    "Sarcoidose",
-    "Metástases",
-    "Silicose"
+    "Ar preso",
+    "Tamanho de 3 mm",
+    "Forma redonda",
+    "Falta de derrame",
+    "Idade"
    ],
    "correta": 0,
-   "explicacao": "Também bronquiolite respiratória.",
+   "explicacao": "**Hipersensibilidade**: **difusa**, com lóbulos **escuros** e exposição; o fumo a torna menos comum. **Bronquiolite respiratória**: **lobos superiores**, mais leve, com enfisema.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "Artefato de movimento cardíaco na TCAR pode simular:",
+   "enunciado": "TCAR: brônquio duplo na língula, com borda do coração também dupla. O que fazer?",
    "opcoes": [
-    "Bronquiectasias na língula e no lobo médio",
-    "Enfisema panlobular",
-    "Derrame",
-    "Linfonodomegalia"
+    "Repetir com ECG",
+    "Laudar bronquiectasia",
+    "Pedir broncoscopia",
+    "Pedir contraste",
+    "Repetir em expiração"
    ],
    "correta": 0,
-   "explicacao": "Duplo contorno.",
+   "explicacao": "O **movimento** do coração duplica paredes: falsa **bronquiectasia** e vidro fosco. Pista: a **borda** e fissuras duplas no **mesmo** corte. Comparar com cortes **vizinhos**.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "Expiração incompleta durante a aquisição inspiratória pode simular:",
+   "enunciado": "TCAR: vidro fosco difuso, traqueia com parede posterior curva para dentro. Qual o erro provável?",
    "opcoes": [
-    "Vidro fosco difuso",
-    "Enfisema",
-    "Bronquiectasias",
-    "Pneumotórax"
+    "Exame em expiração",
+    "Dose alta",
+    "Janela larga",
+    "Contraste vencido",
+    "Paciente em prona"
    ],
    "correta": 0,
-   "explicacao": "Aumento de densidade.",
+   "explicacao": "Parede **membranosa** para **dentro** mostra **expiração**: pulmão mais **denso**. Repetir com boa **inspiração** antes de laudar. Obesidade e **anemia** também mudam a impressão.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "Janela de pulmão estreita tende a:",
+   "enunciado": "Mesma TC em duas janelas: numa, os brônquios parecem grossos; na outra, normais. Qual a janela certa?",
    "opcoes": [
-    "Exagerar vidro fosco e espessura de paredes",
-    "Esconder nódulos",
-    "Melhorar o mediastino",
-    "Simular enfisema"
+    "Centro -600, largura 1500",
+    "Centro 40, largura 400",
+    "Centro -600, largura 500",
+    "Centro 300, largura 1500",
+    "Centro 0, largura 100"
    ],
    "correta": 0,
-   "explicacao": "Escolha de janela.",
+   "explicacao": "Janela **estreita** **aumenta** contraste: engrossa parede e cria vidro fosco. Usar **1.500** de largura (ou perto) e centro entre **-500 e -700**, **igual** em todos os exames.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "A projeção de intensidade mínima (MinIP) realça:",
+   "enunciado": "Suspeita de bronquiolite obliterante sutil. Que reconstrução torna as áreas escuras mais visíveis?",
    "opcoes": [
-    "Áreas de baixa atenuação e vias aéreas",
-    "Micronódulos",
-    "Calcificações",
-    "Vasos contrastados"
+    "MinIP",
+    "MIP",
+    "3D de superfície",
+    "Janela de osso",
+    "Corte de 10 mm"
    ],
    "correta": 0,
-   "explicacao": "Enfisema, mosaico.",
+   "explicacao": "A **MinIP** mostra o **menor** valor do bloco: **ar**. Serve a **enfisema**, mosaico, vias aéreas e **cistos**. A **MIP** mostra o maior: vasos e **nódulos**.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "A projeção de intensidade máxima (MIP) ajuda a:",
+   "enunciado": "Residente não decide se os pontos são vasos ou nódulos. Que bloco usar, e como o nódulo aparece?",
    "opcoes": [
-    "Detectar micronódulos e sua distribuição",
-    "Ver aprisionamento aéreo",
-    "Medir enfisema",
-    "Ver bronquiolite constritiva"
+    "MIP de 8 mm; ponto isolado",
+    "MinIP de 8 mm; ponto escuro",
+    "MIP de 50 mm; linha",
+    "Corte de 0,5 mm; linha",
+    "3D; esfera azul"
    ],
    "correta": 0,
-   "explicacao": "Nódulos.",
+   "explicacao": "Em **MIP**, vasos viram **linhas** ramificadas; **nódulo** segue **ponto**. Mostra a relação com **pleura** e centro do lóbulo. Bloco **grosso** demais soma vasos e esconde.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "Atenuação maior nas regiões posteriores que desaparece em prona corresponde a:",
+   "enunciado": "TC de rotina em idosa: faixa cinza posterior, simétrica, sem distorção. Antes de falar em doença intersticial inicial, o que fazer?",
    "opcoes": [
-    "Atenuação dependente (gravitacional)",
-    "Fibrose",
-    "Pneumonia",
-    "Edema hidrostático"
+    "Cortes em prona",
+    "Biópsia",
+    "Contraste",
+    "Expiração",
+    "Corticoide"
    ],
    "correta": 0,
-   "explicacao": "Normal.",
+   "explicacao": "A **atenuação dependente** é **atelectasia** e sangue por gravidade. **Some** em prona. Sinais de doença: **não** dependente, reticulado, **bronquiolectasia**. ILA exige excluir dependência.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "A aquisição moderna de TCAR é:",
+   "enunciado": "Protocolo antigo: 1 mm a cada 10 mm. Atual: volume contínuo. Que perda havia no antigo?",
    "opcoes": [
-    "Volumétrica com reconstruções finas contíguas",
-    "Sempre incremental espaçada",
-    "Só em expiração",
-    "Sempre com contraste"
+    "Nódulos entre cortes",
+    "Resolução do corte",
+    "Nitidez do reticulado",
+    "Contraste do ar",
+    "Tempo do exame"
    ],
    "correta": 0,
-   "explicacao": "Permite reformatações.",
+   "explicacao": "O **sequencial** via só **10%** do pulmão, com **menos** dose. O **volume** permite **MIP, MinIP**, coronal e comparação ponto a ponto. Pode ser feito com dose **baixa**.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "Espessamento septal liso associado a vidro fosco em padrão poligonal sugere:",
+   "enunciado": "Vidro fosco com malha de septos e linhas, em ilhas com bordas nítidas. Paciente há 8 meses com tosse e DHL alta. Que doença pensar?",
    "opcoes": [
-    "Pavimentação em mosaico (crazy paving)",
-    "Enfisema",
-    "Árvore em brotamento",
-    "Nódulos aleatórios"
+    "Proteinose",
+    "Edema",
+    "Hemorragia",
+    "Pneumocistose",
+    "SDRA"
    ],
    "correta": 0,
-   "explicacao": "Proteinose, edema, outras.",
+   "explicacao": "A **pavimentação em mosaico** é **inespecífica**: o **tempo** decide. **Horas**: edema. **Dias**: infecção, hemorragia, **SDRA**. **Meses**: **proteinose**, lipoídica, adenocarcinoma.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "Espessamento septal nodular sugere:",
+   "enunciado": "Septos em contas de um só lado, derrame e linfonodo no hilo do mesmo lado. Em outro, dos dois lados, simétrico, sem derrame. O que são?",
    "opcoes": [
-    "Linfangite carcinomatosa ou sarcoidose",
-    "Edema hidrostático puro",
-    "Enfisema",
-    "Bronquiolite"
+    "Linfangite; sarcoidose",
+    "Sarcoidose; linfangite",
+    "Edema; linfangite",
+    "Fibrose; edema",
+    "Linfoma; edema"
    ],
    "correta": 0,
-   "explicacao": "Perilinfático.",
+   "explicacao": "**Nodular** aponta para doença nos **linfáticos**. **Linfangite**: arquitetura **preservada**, assimétrica. **Sarcoidose**: pode **distorcer**, lobos superiores. **Silicose**: exposição.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "Septos interlobulares são mais bem desenvolvidos:",
+   "enunciado": "Por que as linhas septais do edema se veem melhor na parte anterior e lateral?",
    "opcoes": [
-    "Na periferia dos lobos superiores, médio e língula",
-    "No centro dos lobos inferiores",
-    "Junto ao hilo",
-    "Somente nas bases"
+    "Há mais septos ali",
+    "O líquido sobe",
+    "Há mais brônquios",
+    "O pulmão é mais denso",
+    "Há menos linfáticos"
    ],
    "correta": 0,
-   "explicacao": "Anterior e lateral.",
+   "explicacao": "Os septos são mais **completos** na **periferia** anterior e lateral dos lobos superiores, médio e **língula**. No **centro**, os lóbulos são irregulares e mal separados.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "A TCAR com baixa dose:",
+   "enunciado": "Mulher de 38 anos com esclerose sistêmica fará TCAR todo ano. Como reduzir a dose sem perder o essencial?",
    "opcoes": [
-    "É possível para muitos fins, sobretudo no seguimento",
-    "É proibida",
-    "Não mostra o parênquima",
-    "Exige contraste"
+    "Baixa dose",
+    "Trocar por radiografia",
+    "Corte de 5 mm",
+    "Só expiração",
+    "Três fases"
    ],
    "correta": 0,
-   "explicacao": "Ruído pode simular nódulos.",
+   "explicacao": "**Baixa dose** mostra fibrose e vidro fosco moderado. **Ruído** pode esconder vidro fosco **leve** ou simular nódulo. Manter **mesma** técnica. Fazer **prona** e expiração só se mudam a conduta.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   },
   {
-   "enunciado": "No laudo de TCAR, a distribuição deve ser descrita em:",
+   "enunciado": "Laudo: reticulado, mais em bases, junto à pleura, com favo. Que informação de distribuição ainda ajudaria?",
    "opcoes": [
-    "Planos axial, craniocaudal e lobular",
-    "Apenas número de nódulos",
-    "Apenas volume pulmonar",
-    "Apenas lateralidade"
+    "Simetria",
+    "Tamanho da aorta",
+    "Lado do estômago",
+    "Peso do paciente",
+    "Número de costelas"
    ],
    "correta": 0,
-   "explicacao": "Termos da Fleischner.",
+   "explicacao": "Descrever nos planos **axial** (central, periférico, dependente), **craniocaudal** e no **lóbulo**. **Assimetria** ou predomínio **superior** muda a hipótese de **PIU**.",
    "ref": "TCAR (Webb, Müller & Naidich) — técnica e lóbulo pulmonar secundário"
   }
  ],

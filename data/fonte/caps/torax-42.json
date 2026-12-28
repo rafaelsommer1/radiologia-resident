@@ -4,99 +4,107 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Angio-TC para procedimentos cardíacos estruturais.\n- Blanke P, Weir-McCall JR, Achenbach S, et al. Computed tomography imaging in the context of transcatheter aortic valve implantation (TAVI)/transcatheter aortic valve replacement (TAVR): an expert consensus document of the SCCT. J Cardiovasc Comput Tomogr. 2019;13(1):1-20. doi:10.1016/j.jcct.2018.11.008\n- Korsholm K, Berti S, Iriart X, et al. Expert recommendations on cardiac computed tomography for planning transcatheter left atrial appendage occlusion. JACC Cardiovasc Interv. 2020;13(3):277-292. doi:10.1016/j.jcin.2019.08.054\n- Nakatani S. Subclinical leaflet thrombosis after transcatheter aortic valve implantation. Heart. 2017;103(24):1942-1946. doi:10.1136/heartjnl-2017-311818\n- Praz F, Borger MA, Lanz J, et al. 2025 ESC/EACTS Guidelines for the management of valvular heart disease. Eur Heart J. 2025;46(44):4635-4736. doi:10.1093/eurheartj/ehaf194\n",
  "questoes": [
   {
-   "enunciado": "Na angio-TC pré-TAVI, o anel aórtico é definido como:",
+   "enunciado": "Ao medir para TAVI, o residente usa o plano onde os folhetos se prendem no alto, em forma de coroa. Que plano deveria usar?",
    "opcoes": [
-    "Plano virtual que une os pontos mais baixos (nadir) das três cúspides",
-    "Junção sinotubular",
-    "Plano das comissuras",
-    "Óstio da coronária esquerda"
+    "O dos três pontos mais baixos",
+    "O da junção sinotubular",
+    "O dos óstios coronários",
+    "O mais largo dos seios",
+    "O da saída do VE a 10 mm"
    ],
    "correta": 0,
-   "explicacao": "Medir perímetro e área.",
+   "explicacao": "O **anel** é **virtual**: une os **nadires** das três cúspides. A **coroa** é a inserção real. Na **bicúspide**, alinhar com **dois** nadires. Erro leva a prótese **errada**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Medidas do anel aórtico usadas para escolher o tamanho da prótese de TAVI:",
+   "enunciado": "Anel com área de 452 mm² e perímetro de 77 mm. Qual o diâmetro derivado da área?",
    "opcoes": [
-    "Perímetro e área",
-    "Apenas diâmetro anteroposterior",
-    "Altura da junção sinotubular",
-    "Espessura do septo"
+    "24 mm",
+    "21 mm",
+    "27 mm",
+    "12 mm",
+    "36 mm"
    ],
    "correta": 0,
-   "explicacao": "Anel oval.",
+   "explicacao": "Área = π·r²: 452 ÷ 3,14 = 144; r = 12; diâmetro = **24 mm**. Pelo perímetro: 77 ÷ 3,14 = **24,5**. Anel **oval**: um só diâmetro engana. Cada prótese usa **área** ou **perímetro**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Fase do ciclo em que o anel aórtico costuma ser medido na angio-TC pré-TAVI:",
+   "enunciado": "O anel mede 430 mm² na diástole e 468 na sístole. Qual usar, e qual seria o risco do outro?",
    "opcoes": [
-    "Sístole",
-    "Diástole final apenas",
-    "Fase isovolumétrica",
-    "Indiferente"
+    "Sístole; prótese pequena",
+    "Diástole; prótese grande",
+    "Média; nenhum",
+    "Diástole; prótese pequena",
+    "Sístole; ruptura"
    ],
    "correta": 0,
-   "explicacao": "Anel maior na sístole.",
+   "explicacao": "O anel costuma ser **maior** na **sístole** (cerca de **20% a 30%** do ciclo). Medir na diástole **subestima**: **vazamento** e embolização. Exceção: septo grosso.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Achado que aumenta o risco de obstrução coronariana na TAVI:",
+   "enunciado": "Qual paciente tem maior risco de oclusão coronária na TAVI?",
    "opcoes": [
-    "Óstio coronariano baixo e seios de Valsalva rasos",
-    "Óstio alto e seios amplos",
-    "Aorta ascendente dilatada",
-    "Anel circular"
+    "Óstio a 8 mm e seio de 26",
+    "Óstio a 15 mm e seio de 34",
+    "Óstio a 13 mm e seio de 36",
+    "Óstio a 16 mm e seio de 28",
+    "Óstio a 14 mm e seio de 33"
    ],
    "correta": 0,
-   "explicacao": "Altura dos óstios.",
+   "explicacao": "**Altura abaixo de 10 a 12 mm** e **seio abaixo de 30**. Mais em **mulher**, folheto **longo** com cálcio e valva na valva. Proteger com **fio** ou **stent** na coronária.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Calcificação volumosa na via de saída do VE aumenta o risco de:",
+   "enunciado": "TC: cálcio saliente de 9 mm na saída do VE, sob a cúspide esquerda. Prótese de balão 20% maior que o anel é planejada. O que temer?",
    "opcoes": [
-    "Ruptura do anel e vazamento paravalvar",
-    "Obstrução coronariana exclusivamente",
-    "Coarctação",
-    "Estenose mitral"
+    "Ruptura do anel",
+    "Trombose de veia",
+    "Oclusão da carótida",
+    "Rejeição",
+    "Bloqueio do rim"
    ],
    "correta": 0,
-   "explicacao": "Cálcio.",
+   "explicacao": "**Cálcio** na via de saída **e** excesso de tamanho com **balão** são o cenário de **ruptura**. Preferir **autoexpansível**. Também causa **vazamento** ao lado. Descrever **local** e tamanho.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Na TAVI, a angio-TC das ilíacas e femorais avalia principalmente:",
+   "enunciado": "Acesso femoral: ilíaca direita de 5,8 mm com cálcio em anel e curva de 90 graus; esquerda de 6,5 mm, reta, com cálcio em ponto. Qual escolher?",
    "opcoes": [
-    "Diâmetro luminal mínimo, calcificação e tortuosidade",
-    "Escore de cálcio coronariano",
-    "Função do VE",
-    "Valva mitral"
+    "Esquerda",
+    "Direita",
+    "Nenhuma",
+    "As duas iguais",
+    "Só pela subclávia"
    ],
    "correta": 0,
-   "explicacao": "Acesso transfemoral.",
+   "explicacao": "Somam-se **luz mínima**, **cálcio** (em **anel** é o pior) e **curva**. Curva **sem** cálcio pode ser retificada. Ver ainda a **bifurcação** femoral e a parede **anterior** do ponto de punção.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Acesso preferido para TAVI:",
+   "enunciado": "TAVI com femorais adequadas e subclávias também adequadas. Qual a via, e por quê?",
    "opcoes": [
-    "Transfemoral",
-    "Transapical",
-    "Transcarotídeo",
-    "Transcaval"
+    "Femoral; menos complicações",
+    "Subclávia; mais perto",
+    "Ponta do VE; mais reta",
+    "Aorta; mais segura",
+    "Cava; sem sangue"
    ],
    "correta": 0,
-   "explicacao": "Alternativos quando inviável.",
+   "explicacao": "A **transfemoral** tem melhor **sobrevida** e pode ser feita com **sedação**. Alternativas: **subclávia, carótida, transcava**; ponta do VE e aorta caíram em uso.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "A radiografia mostra dispositivo de fechamento na ponta do coração após TAVI. Isso indica acesso:",
+   "enunciado": "Observe o dispositivo na ponta do coração. Que complicação local procurar na TC de controle?",
    "opcoes": [
-    "Transapical",
-    "Transfemoral",
-    "Subclávio",
-    "Transcaval"
+    "Pseudoaneurisma da ponta",
+    "Estenose da ilíaca",
+    "Fístula femoral",
+    "Trombose da poplítea",
+    "Hematoma na virilha"
    ],
    "correta": 0,
-   "explicacao": "Punção da ponta do VE.",
+   "explicacao": "O acesso **transapical** fura o VE por pequena **toracotomia**: **pseudoaneurisma**, derrame, **cicatriz** e perda de função na ponta. Acesso **femoral** tem riscos na **virilha**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais",
    "img": {
     "src": "img/rx_fechamento_apical_tavi.jpg",
@@ -107,87 +115,94 @@
    }
   },
   {
-   "enunciado": "A angio-TC pré-TAVI ajuda no procedimento ao prever:",
+   "enunciado": "A TC dá o ângulo de projeção com as três cúspides em linha. O que isso evita na sala?",
    "opcoes": [
-    "O ângulo fluoroscópico coaxial ao anel",
-    "O escore de cálcio",
-    "O fluxo 4D",
-    "A fração de ejeção do VD"
+    "Prótese torta",
+    "Uso de anestesia",
+    "Punção da artéria",
+    "Fio-guia",
+    "Sutura"
    ],
    "correta": 0,
-   "explicacao": "Menos contraste e tempo.",
+   "explicacao": "O ângulo **coaxial** ao anel vem da TC (curva em S). Reduz **contraste**, tempo e erro de **profundidade**. Na **sobreposição** de cúspides, vê-se melhor a via de saída.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Valva aórtica bicúspide na TAVI:",
+   "enunciado": "TAVI em valva bicúspide com rafe e cálcio grossos. Que resultado é mais provável?",
    "opcoes": [
-    "Tem anatomia mais complexa (rafe, cálcio assimétrico)",
-    "Contraindica sempre a TC",
-    "Facilita o implante",
-    "Não altera o planejamento"
+    "Prótese oval com vazamento",
+    "Resultado idêntico ao tricúspide",
+    "Oclusão de carótida",
+    "Infecção",
+    "Regressão da aorta"
    ],
    "correta": 0,
-   "explicacao": "Morfologia.",
+   "explicacao": "**Rafe** com cálcio impede a expansão **redonda**. Também **ruptura** e **AVC**. Medir além do anel, no nível entre **comissuras**. **Ascendente** dilatada pode pedir **cirurgia**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Aorta em porcelana é relevante porque:",
+   "enunciado": "TC pré-operatória: cálcio em toda a volta da ascendente. Por que a equipe muda de cirurgia para TAVI?",
    "opcoes": [
-    "Dificulta a cirurgia convencional (clampeamento)",
-    "Indica coarctação",
-    "É sinal de dissecção",
-    "Indica valva bicúspide"
+    "Pinçar causa AVC",
+    "O anel é pequeno",
+    "A coronária é baixa",
+    "A ilíaca é fina",
+    "O rim falhou"
    ],
    "correta": 0,
-   "explicacao": "Calcificação da ascendente.",
+   "explicacao": "A **aorta em porcelana** impede **pinça e canulação**: **AVC**. TC **sem** contraste mostra bem. Causas: aterosclerose, **radiação**, Takayasu, **rim**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Trombose subclínica de folhetos após TAVI aparece na TC como:",
+   "enunciado": "TC 45 dias após TAVI: base de dois folhetos escura e grossa; em 4D, eles abrem pela metade. Que nomes têm os dois achados?",
    "opcoes": [
-    "Espessamento hipoatenuante dos folhetos",
-    "Calcificação densa",
-    "Ar nos folhetos",
-    "Realce tardio"
+    "HALT; movimento reduzido",
+    "Pannus; estenose",
+    "Vegetação; perfuração",
+    "Vazamento; migração",
+    "Dissecção; trombo na aorta"
    ],
    "correta": 0,
-   "explicacao": "HALT.",
+   "explicacao": "**HALT** é o espessamento; **RELM** é a **restrição** de movimento. **Gradiente** pode ser normal. Anticoagular se há **sintoma** ou gradiente alto; rotina para todos não.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Comparada ao ecocardiograma, a TC para trombose de folhetos após TAVI é:",
+   "enunciado": "TAVI há 2 meses, sem sintomas, eco normal. A TC mostra HALT. Qual a explicação para a diferença?",
    "opcoes": [
-    "Mais sensível",
-    "Menos sensível",
-    "Equivalente sempre",
-    "Inútil"
+    "A TC vê o folheto melhor",
+    "O eco está errado de paciente",
+    "A TC mostra sempre artefato",
+    "O HALT só ocorre em 1 dia",
+    "O contraste espessa a valva"
    ],
    "correta": 0,
-   "explicacao": "Nakatani 2017.",
+   "explicacao": "A **TC** é mais **sensível** (Nakatani, 2017): o **metal** e o cálcio fazem sombra no **eco**. O eco avalia **gradiente**. Usar TC quando o gradiente **sobe** ou há êmbolo.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Incidência relatada de trombose subclínica de folhetos após TAVI em séries:",
+   "enunciado": "De 60 pacientes com TC 2 meses após TAVI, quantos podem ter trombose de folheto sem sintomas?",
    "opcoes": [
-    "Até cerca de 10–15%",
-    "Mais de 80%",
-    "Menos de 0,01%",
-    "Sempre 50%"
+    "6 a 9",
+    "1",
+    "20 a 30",
+    "45",
+    "0"
    ],
    "correta": 0,
-   "explicacao": "1–3 meses.",
+   "explicacao": "Séries relatam até cerca de **10% a 15%** (60 × 0,10 a 0,15), sobretudo de **1 a 3 meses**. Menos em quem já usa **anticoagulante**. Pode **regredir** sozinha.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "A imagem mostra TAVI dentro de bioprótese degenerada. Esse procedimento é chamado:",
+   "enunciado": "Observe a TAVI dentro da bioprótese. Por que não pôr uma prótese maior para melhorar o gradiente?",
    "opcoes": [
-    "Valve-in-valve",
-    "Valve-in-ring",
-    "Valve-in-MAC",
-    "Borda a borda"
+    "O anel de metal antigo não cede",
+    "O folheto antigo derrete",
+    "A coronária cresce",
+    "O átrio é pequeno",
+    "O cálcio some"
    ],
    "correta": 0,
-   "explicacao": "Mede-se a prótese prévia.",
+   "explicacao": "O espaço é limitado pelo **diâmetro interno** da prótese antiga. Prótese **pequena**: gradiente **alto** depois. Em alguns modelos, o balão **quebra** o anel. Risco de **coronária**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais",
    "img": {
     "src": "img/rx_tc_tavi_valve_in_valve.jpg",
@@ -198,39 +213,42 @@
    }
   },
   {
-   "enunciado": "No valve-in-valve, risco específico avaliado pela TC:",
+   "enunciado": "Valva na valva aórtica: simulação mostra distância de 2,8 mm da valva virtual à coronária esquerda. O que comunicar?",
    "opcoes": [
-    "Obstrução coronariana pelo folheto da prótese antiga deslocado",
-    "Fístula atrioesofágica",
-    "Estenose de veia pulmonar",
-    "Coarctação"
+    "Alto risco de oclusão",
+    "Risco baixo",
+    "Prótese pequena",
+    "Vazamento certo",
+    "Acesso inviável"
    ],
    "correta": 0,
-   "explicacao": "Distância valva-coronária.",
+   "explicacao": "**Abaixo de 4 mm**: **alto** risco. O folheto antigo fica em pé como **parede**. Opções: **cortar** o folheto, proteger com **stent**, cirurgia. Próteses com folheto **externo** são piores.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Distúrbio de condução após TAVI relaciona-se a:",
+   "enunciado": "TC pré-TAVI: septo membranoso de 2 mm. A prótese foi implantada 7 mm abaixo do anel. O que é provável?",
    "opcoes": [
-    "Profundidade do implante na via de saída e septo membranoso curto",
-    "Altura das coronárias",
-    "Diâmetro femoral",
-    "Aorta em porcelana"
+    "Bloqueio AV",
+    "Infarto do VD",
+    "Oclusão da carótida",
+    "Ruptura da ilíaca",
+    "Endocardite"
    ],
    "correta": 0,
-   "explicacao": "BAV.",
+   "explicacao": "O feixe de **His** sai na borda **inferior** do septo membranoso. **Implante mais fundo** que o septo comprime o feixe. **Bloqueio de ramo direito** prévio aumenta: **marca-passo**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "A radiografia mostra clipes na valva mitral. Esse reparo transcateter:",
+   "enunciado": "Observe os clipes na mitral. Após o reparo, o eco mostra gradiente médio de 8 mmHg. O que ocorreu?",
    "opcoes": [
-    "Aproxima os folhetos anterior e posterior (borda a borda)",
-    "Troca a valva",
-    "Comprime o seio coronário",
-    "Oclui o apêndice"
+    "Estenose",
+    "Regurgitação maior",
+    "Trombo no VE",
+    "Clipe solto",
+    "Ruptura do anel"
    ],
    "correta": 0,
-   "explicacao": "Dupla abertura.",
+   "explicacao": "O reparo **borda a borda** cria **dois** orifícios. Risco de **estenose** se a área já era pequena (**menos de 4 cm²**). **Clipe solto** de um lado: regurgitação volta. Imagem: posição **estável**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais",
    "img": {
     "src": "img/rx_mitraclip.jpg",
@@ -241,27 +259,29 @@
    }
   },
   {
-   "enunciado": "Reparo mitral borda a borda é planejado principalmente por:",
+   "enunciado": "Paciente fará clipe na mitral. Qual exame define se o folheto pode ser pego, e o que ele mede?",
    "opcoes": [
-    "Ecocardiograma transesofágico",
-    "Radiografia",
-    "Cintilografia",
-    "RM de fluxo 4D"
+    "Eco esofágico; folheto",
+    "TC sem contraste; pulmão",
+    "Radiografia; tamanho",
+    "RM; T2*",
+    "Cateterismo; pressão"
    ],
    "correta": 0,
-   "explicacao": "TC complementa.",
+   "explicacao": "O **eco pelo esôfago em 3D** planeja e **guia**. Folheto **curto**, cálcio no ponto de pega e **fenda** dificultam. **TC** ajuda no **anel** e na troca; **RM**, no volume regurgitante.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "A radiografia mostra dispositivo no seio coronário para anuloplastia mitral. Estrutura que pode ser comprimida por esse tipo de dispositivo:",
+   "enunciado": "Observe o dispositivo no seio coronário. Durante o implante, surge dor e supradesnível lateral. O que foi comprimido?",
    "opcoes": [
-    "Artéria circunflexa",
+    "Circunflexa",
     "Descendente anterior",
     "Coronária direita",
-    "Veia pulmonar superior direita"
+    "Aorta",
+    "Veia pulmonar"
    ],
    "correta": 0,
-   "explicacao": "Cruza entre seio e anel.",
+   "explicacao": "A anuloplastia **indireta** aperta o anel pela veia. Em grande parte das pessoas, a **circunflexa** cruza **entre** a veia e o anel. **TC** antes mostra o **cruzamento**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais",
    "img": {
     "src": "img/rx_carillon_seio_coronario.jpg",
@@ -272,39 +292,42 @@
    }
   },
   {
-   "enunciado": "Medida-chave da TC no planejamento de troca mitral transcateter:",
+   "enunciado": "Simulação de prótese mitral: espaço livre na saída do VE de 1,2 cm². Que técnica pode torná-la possível?",
    "opcoes": [
-    "Neo-via de saída do VE (neo-LVOT)",
-    "Altura das coronárias",
-    "Escore de cálcio",
-    "Diâmetro femoral"
+    "Reduzir o septo",
+    "Aumentar a prótese",
+    "Usar prótese mais funda",
+    "Dar anticoagulante",
+    "Fechar o átrio"
    ],
    "correta": 0,
-   "explicacao": "Área pequena = obstrução.",
+   "explicacao": "**Neo-via de saída** abaixo de cerca de **1,7 cm²**: alto risco. **Álcool** no septo ou **laceração** do folheto anterior ampliam. Medir na **sístole**, no ponto mais estreito.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Neo-LVOT pequena na simulação de troca mitral transcateter prevê:",
+   "enunciado": "Após prótese mitral por cateter, choque e sopro novo; o VE contrai muito. Que mecanismo?",
    "opcoes": [
-    "Obstrução da via de saída do VE",
-    "Vazamento paravalvar aórtico",
-    "Estenose de veia pulmonar",
-    "Fístula"
+    "Saída do VE fechada",
+    "Infarto por êmbolo na coronária",
+    "Trombo na prótese",
+    "Vazamento ao lado",
+    "Bloqueio"
    ],
    "correta": 0,
-   "explicacao": "Prótese empurra o folheto anterior.",
+   "explicacao": "A **obstrução da via de saída** pode ser **fixa** (armação) ou **dinâmica** (folheto puxado). **Inotrópico** e diurético **pioram**. VE pequeno, septo grosso e ângulo agudo preveem.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "A radiografia mostra prótese mitral implantada por via transapical com calcificação maciça da valva mitral e TAVI. Troca mitral em anel com calcificação maciça é chamada:",
+   "enunciado": "Observe a prótese no anel mitral com cálcio. Que ponto da calcificação faz a prótese se soltar?",
    "opcoes": [
-    "Valve-in-MAC",
-    "Valve-in-valve",
-    "Valve-in-ring",
-    "Borda a borda"
+    "Cálcio só em parte do anel",
+    "Cálcio em toda a volta",
+    "Cálcio grosso",
+    "Cálcio nos dois trígonos",
+    "Cálcio acima de 10 mm"
    ],
    "correta": 0,
-   "explicacao": "MAC = calcificação do anel mitral.",
+   "explicacao": "O **cálcio** é a **âncora**: precisa cobrir boa parte (cerca de **270 graus** ou mais) e ter **espessura**. Outros riscos: **obstrução** da saída e **vazamento**. Alta mortalidade.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais",
    "img": {
     "src": "img/rx_tmvi_transapical.jpg",
@@ -315,39 +338,42 @@
    }
   },
   {
-   "enunciado": "O anel mitral tem forma de:",
+   "enunciado": "O anel mitral é medido em D e não em sela completa. Por que a TC corta a parte da frente?",
    "opcoes": [
-    "D (sela)",
-    "Círculo perfeito",
-    "Triângulo",
-    "Elipse plana sempre"
+    "Ela invade a saída do VE",
+    "Ela tem cálcio",
+    "Ela não existe",
+    "Ela é móvel",
+    "Ela fica no átrio"
    ],
    "correta": 0,
-   "explicacao": "Medidas específicas.",
+   "explicacao": "A forma em **sela** tem ponta **anterior** junto à **aorta**. O **D** vai de **trígono** a trígono e evita **superestimar** a prótese. Dar **área**, perímetro e distância **septolateral**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Na intervenção tricúspide transcateter, a TC avalia a relação do anel com:",
+   "enunciado": "Implante de anel na tricúspide. A TC mostra coronária direita a 1,5 mm do anel. O que pode ocorrer?",
    "opcoes": [
-    "Coronária direita",
-    "Descendente anterior",
-    "Veias pulmonares",
-    "Aorta descendente"
+    "Oclusão da coronária",
+    "Ruptura da aorta",
+    "Embolia cerebral",
+    "Estenose mitral",
+    "Paralisia do frênico"
    ],
    "correta": 0,
-   "explicacao": "E eletrodos que cruzam a valva.",
+   "explicacao": "A **direita** corre no **sulco**, junto ao anel. Risco com **parafusos** (menos de **2 mm**). Descrever também **eletrodo** que cruza a valva, cavas e **veias** do fígado.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "A radiografia mostra oclusor de apêndice atrial esquerdo. Indicação habitual:",
+   "enunciado": "Observe o oclusor. Que paciente é o melhor candidato?",
    "opcoes": [
-    "Alternativa à anticoagulação oral em fibrilação atrial selecionada",
-    "Fechamento de CIA",
-    "Tratamento de estenose mitral",
-    "Insuficiência aórtica"
+    "Fibrilação e sangramentos repetidos",
+    "Fibrilação e estenose mitral reumática",
+    "Ritmo sinusal e AVC",
+    "Fibrilação de baixo risco",
+    "Prótese mecânica"
    ],
    "correta": 0,
-   "explicacao": "Prevenção de AVC.",
+   "explicacao": "Indicado se há alto risco de **AVC** e **contraindicação** ao anticoagulante por longo prazo. Na estenose **mitral** e prótese **mecânica**, o trombo pode surgir **fora** do apêndice.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais",
    "img": {
     "src": "img/rx_oclusor_apendice_atrial.jpg",
@@ -358,171 +384,185 @@
    }
   },
   {
-   "enunciado": "Antes da oclusão do apêndice atrial, a TC mede:",
+   "enunciado": "TC antes de oclusão: zona de pouso de 22 mm e profundidade de 14. O aparelho exige profundidade igual à largura. O que fazer?",
    "opcoes": [
-    "Óstio, zona de ancoragem e profundidade",
-    "Altura das coronárias",
-    "Neo-LVOT",
-    "Anel aórtico"
+    "Buscar outro modelo ou ângulo",
+    "Implantar mesmo assim",
+    "Usar tamanho maior",
+    "Cancelar a anticoagulação",
+    "Fechar a CIA"
    ],
    "correta": 0,
-   "explicacao": "E exclui trombo.",
+   "explicacao": "Medir **óstio**, **zona de pouso** (cerca de 10 mm dentro) e **profundidade** no eixo. Átrio **cheio**: jejum **subestima**. Excluir **trombo** na fase tardia (Korsholm, 2020).",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "No seguimento após oclusão do apêndice, contraste no apêndice distal ao dispositivo indica:",
+   "enunciado": "TC 60 dias após oclusor: contraste no apêndice, com fresta de 4 mm na borda. Em outro, contraste sem fresta. O que explica o segundo?",
    "opcoes": [
-    "Vazamento peridispositivo",
-    "Trombo",
-    "Embolização",
-    "Fístula"
+    "Tecido permeável",
+    "Trombo no aparelho",
+    "Vazamento grande",
+    "Ruptura",
+    "Erro de dose"
    ],
    "correta": 0,
-   "explicacao": "Leak.",
+   "explicacao": "**Vazamento ao lado**: fresta visível. Sem fresta: **cobertura** pelo endotélio incompleta. Fresta maior que **5 mm** pesa para manter o anticoagulante; menores também têm sido valorizadas.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Hipoatenuação na face atrial de um oclusor de apêndice sugere:",
+   "enunciado": "Oclusor de apêndice há 3 meses: camada lisa e fina, contínua com a parede, sobre o disco em A; massa escura saliente de 8 mm em B. O que são?",
    "opcoes": [
-    "Trombo relacionado ao dispositivo",
-    "Vazamento",
-    "Calcificação",
-    "Artefato de mistura sempre"
+    "A cicatriz; B trombo",
+    "A trombo; B cicatriz",
+    "Os dois trombos",
+    "Os dois normais",
+    "A vazamento; B pannus"
    ],
    "correta": 0,
-   "explicacao": "DRT.",
+   "explicacao": "O **trombo** do aparelho (cerca de **3% a 4%**) é **irregular** e saliente: risco de **AVC**. Tratar com **anticoagulante** e repetir. Endotélio normal: **fino** e regular.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Para diferenciar trombo de mistura lenta no apêndice atrial, usa-se:",
+   "enunciado": "TC antes de oclusão do apêndice só com fase arterial: falha na ponta. O que faltou no protocolo?",
    "opcoes": [
-    "Fase tardia",
-    "Escore de cálcio",
-    "Cine RM",
-    "Fluxo 4D"
+    "Fase tardia de 60 a 180 s",
+    "Fase sem contraste",
+    "Corte de 5 mm",
+    "Expiração",
+    "Betabloqueador"
    ],
    "correta": 0,
-   "explicacao": "Repetir aquisição.",
+   "explicacao": "A **tardia** separa **trombo** de fluxo lento, com alto valor **preditivo negativo**. Trombo **confirmado** contraindica o implante no momento. **Eco pelo esôfago** é alternativa.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Morfologias do apêndice atrial esquerdo descritas na literatura:",
+   "enunciado": "Quatro formas do apêndice esquerdo. Qual foi associada a menor risco de AVC, e qual a maior?",
    "opcoes": [
-    "Asa de galinha, biruta, cacto e couve-flor",
-    "Bota, ovo, banana",
-    "Coração de maçã, bico de pássaro",
-    "Estrela, anel"
+    "Asa de galinha; couve-flor",
+    "Couve-flor; asa de galinha",
+    "Cacto; biruta",
+    "Biruta; asa de galinha",
+    "Todas iguais; nenhuma"
    ],
    "correta": 0,
-   "explicacao": "Número de lobos e angulação.",
+   "explicacao": "**Asa de galinha** é a mais comum. **Couve-flor**: curta, com vários lobos. A classificação **varia** entre leitores; para o implante, valem **óstio**, profundidade e **ângulo**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "CIA candidata a fechamento percutâneo com oclusor:",
+   "enunciado": "CIA de 18 mm no meio do septo. Borda inferior, junto à cava inferior, de 1 mm. Que conduta?",
    "opcoes": [
-    "Ostium secundum com bordas suficientes",
-    "Seio venoso",
-    "Ostium primum",
-    "Seio coronário sem teto sempre"
+    "Cirurgia",
+    "Oclusor comum",
+    "Observar sempre",
+    "Stent",
+    "Balão"
    ],
    "correta": 0,
-   "explicacao": "Bordas.",
+   "explicacao": "**Ostium secundum** precisa de bordas de cerca de **5 mm**; a **anterior** (aorta) pode faltar, a da cava **inferior** não. **Embolização** do aparelho. Excluir **veias** anômalas.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Vazamento paravalvar de prótese cirúrgica pode ser tratado por cateter com:",
+   "enunciado": "Prótese mitral cirúrgica com anemia por quebra de hemácias. TC: canal de 5 mm ao lado do anel. O que a TC informa para o reparo?",
    "opcoes": [
-    "Plugues, guiados pela localização na TC",
-    "Clipes mitrais",
-    "TAVI",
-    "Oclusor de apêndice"
+    "Local, forma e trajeto",
+    "Idade da prótese",
+    "Tipo de sangue",
+    "Gradiente do VE",
+    "Marca do plugue"
    ],
    "correta": 0,
-   "explicacao": "Trajeto do vazamento.",
+   "explicacao": "O **vazamento** ao lado causa **hemólise** e falência. **Plugues** fecham defeitos que ocupam **menos de 25% a 30%** do anel, sem **infecção**. Dizer posição em **relógio**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Florescimento do cálcio nas ilíacas na angio-TC pode:",
+   "enunciado": "Ilíaca com cálcio em anel: 4,8 mm na janela comum. Com janela larga e filtro nítido, 6,1. Qual usar?",
    "opcoes": [
-    "Reduzir artificialmente o diâmetro luminal medido",
-    "Aumentar o diâmetro",
-    "Não interferir",
-    "Simular dissecção sempre"
+    "6,1 mm",
+    "4,8 mm",
+    "A soma",
+    "A média",
+    "Nenhuma"
    ],
    "correta": 0,
-   "explicacao": "Janela adequada.",
+   "explicacao": "O **florescimento** do cálcio **reduz** a luz aparente: poderia negar o acesso **femoral** sem motivo. Medir **perpendicular** ao vaso. Cálcio em **anel** segue sendo risco.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Medir o anel aórtico em plano oblíquo inadequado:",
+   "enunciado": "Dois leitores medem o mesmo anel: 410 e 505 mm². Qual a causa mais provável da diferença?",
    "opcoes": [
-    "Leva à escolha errada do tamanho da prótese",
-    "Melhora a precisão",
-    "Não muda nada",
-    "Mede a altura coronária"
+    "Planos diferentes",
+    "Contraste diferente",
+    "Peso do paciente",
+    "Marca da TC",
+    "Idade do leitor"
    ],
    "correta": 0,
-   "explicacao": "Plano do nadir.",
+   "explicacao": "Plano **torto** ou acima do **nadir** muda a área. Diferença de **95 mm²** troca **um ou dois** tamanhos de prótese. Refazer com os **três nadires** e conferir na fase **sistólica**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Na população de TAVI, achados incidentais na TC:",
+   "enunciado": "TC pré-TAVI em idosa de 87 anos: nódulo de pulmão de 14 mm com espículas e cisto renal simples. Como laudar?",
    "opcoes": [
-    "São frequentes e devem ser relatados proporcionalmente ao contexto",
-    "Nunca ocorrem",
-    "Devem ser omitidos",
-    "Contraindicam o procedimento sempre"
+    "Destacar o nódulo",
+    "Destacar os dois",
+    "Omitir os dois",
+    "Cancelar a TAVI",
+    "Destacar só o cisto"
    ],
    "correta": 0,
-   "explicacao": "Idosos.",
+   "explicacao": "Achados são **comuns** (nódulos, massas, **aneurisma**). Relatar os que podem mudar **conduta** ou expectativa de vida. O câncer nem sempre **adia** a valva: decisão da **equipe**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Hipertrofia septal basal na TC pré-intervenção é relevante porque:",
+   "enunciado": "TC pré-TAVI: septo basal de 19 mm em forma de sigma. Depois do implante, o que pode acontecer?",
    "opcoes": [
-    "Pode contribuir para obstrução da via de saída após o implante",
-    "Indica coarctação",
-    "Causa fístula",
-    "Melhora o resultado"
+    "Obstrução dentro do VE",
+    "Dilatação da aorta",
+    "Trombose da veia cava",
+    "Estenose da ilíaca",
+    "Derrame pleural"
    ],
    "correta": 0,
-   "explicacao": "LVOT.",
+   "explicacao": "Ao aliviar a valva, o VE **pequeno** e forte contrai mais e **fecha** a saída. Também **empurra** a prótese para cima. **Betabloqueador** e volume; evitar **inotrópico**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Protocolo habitual da angio-TC pré-TAVI:",
+   "enunciado": "O protocolo pré-TAVI usa ECG só na raiz. Por que não em toda a aorta até a femoral?",
    "opcoes": [
-    "Raiz sincronizada ao ECG + aorta e ilíacofemorais não sincronizadas",
-    "Apenas TC sem contraste",
-    "Apenas raiz sem contraste",
-    "RM obrigatória"
+    "Mais dose e contraste sem ganho",
+    "Falta de resolução",
+    "A aorta não se move nunca",
+    "O ECG impede o contraste",
+    "A ilíaca pulsa mais"
    ],
    "correta": 0,
-   "explicacao": "Um bolus.",
+   "explicacao": "Só a **raiz** exige imagem sem movimento em **todo** o ciclo. Acesso: aquisição **rápida** sem ECG. **Um** só bolo de contraste. **Nitrato** e betabloqueador são evitados.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Pacientes de TAVI frequentemente exigem protocolo com:",
+   "enunciado": "Candidata a TAVI com 84 anos e filtração de 28 mL/min. Como adaptar a TC?",
    "opcoes": [
-    "Volume de contraste reduzido e kV baixo",
-    "Contraste em dose dupla",
-    "Sem ECG",
-    "Alta dose de radiação"
+    "kV baixo e menos contraste",
+    "kV alto e mais contraste",
+    "Suspender o exame",
+    "Só fase sem contraste",
+    "Dobrar as fases"
    ],
    "correta": 0,
-   "explicacao": "Função renal.",
+   "explicacao": "O **kV baixo** realça o **iodo**: bastam cerca de **30 a 50 mL**. **Hidratar** com cuidado. Alternativa: **RM** sem contraste ou eco 3D. Muitas têm **rim** ruim e VE fraco.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   },
   {
-   "enunciado": "Na valve-in-valve, o dado da prótese cirúrgica prévia mais importante para dimensionar a nova valva é:",
+   "enunciado": "Bioprótese cirúrgica com etiqueta 23, diâmetro interno real de 20 mm. Por que usar o 20?",
    "opcoes": [
-    "Diâmetro interno real",
-    "Cor do anel",
-    "Fabricante apenas",
-    "Data do implante"
+    "A etiqueta não é a luz real",
+    "A etiqueta é o peso",
+    "O 20 é a altura",
+    "A luz cresce com o tempo",
+    "O 23 é o da coronária"
    ],
    "correta": 0,
-   "explicacao": "Medida pela TC.",
+   "explicacao": "A **etiqueta** reflete o anel de **fora** ou nominal. O **interno real** define a nova prótese, menor ainda com **folheto** grosso ou **pannus**. TC confirma e há tabelas por **modelo**.",
    "ref": "Webb & Higgins — Angio-TC para procedimentos cardíacos estruturais"
   }
  ],
