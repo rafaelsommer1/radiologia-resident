@@ -4,123 +4,133 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — PET/TC dos órgãos parenquimatosos.\n- Boellaard R, Delgado-Bolton R, Oyen WJ, et al. FDG PET/CT: EANM procedure guidelines for tumour imaging: version 2.0. Eur J Nucl Med Mol Imaging. 2015;42(2):328-354. doi:10.1007/s00259-014-2961-x\n- Bozkurt MF, Virgolini I, Balogova S, et al. Guideline for PET/CT imaging of neuroendocrine neoplasms with 68Ga-DOTA-conjugated somatostatin receptor targeting peptides and 18F-DOPA. Eur J Nucl Med Mol Imaging. 2017;44(9):1588-1601. doi:10.1007/s00259-017-3728-y\n- Cheson BD, Fisher RI, Barrington SF, et al. Recommendations for initial evaluation, staging, and response assessment of Hodgkin and non-Hodgkin lymphoma: the Lugano classification. J Clin Oncol. 2014;32(27):3059-3068. doi:10.1200/JCO.2013.54.8800\n",
  "questoes": [
   {
-   "enunciado": "Energia dos fótons de aniquilação detectados na PET:",
+   "enunciado": "O pósitron emitido pelo flúor-18 encontra um elétron no tecido. O que o anel de detectores registra?",
    "opcoes": [
-    "511 keV",
-    "140 keV",
-    "80 keV",
-    "1 MeV"
+    "Dois fótons de 511 keV em sentidos opostos",
+    "Um fóton de 140 keV em direção única",
+    "Dois fótons de 140 keV em sentidos opostos",
+    "Um elétron acelerado pelo campo magnético",
+    "Um fóton de 364 keV e uma partícula beta"
    ],
    "correta": 0,
-   "explicacao": "Aniquilação.",
+   "explicacao": "A **aniquilação** gera **dois fótons de 511 keV** quase opostos, detectados **em coincidência**. 140 keV é do **tecnécio-99m** (SPECT), e 364 keV, do **iodo-131**.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Funções da TC na PET/TC:",
+   "enunciado": "Prótese metálica do quadril gera captação falsa ao redor dela na PET/TC. Qual função da TC explica o erro?",
    "opcoes": [
-    "Correção de atenuação e localização anatômica",
-    "Só diagnóstico",
-    "Medir glicemia",
-    "Nenhuma"
+    "Correção de atenuação",
+    "Localização anatômica",
+    "Medida da glicemia",
+    "Sincronização cardíaca",
+    "Modulação da corrente"
    ],
    "correta": 0,
-   "explicacao": "TC.",
+   "explicacao": "A TC faz **correção de atenuação** e **localização**. Metal e contraste denso **superestimam a correção**, com captação falsa. A imagem **sem correção** desfaz a dúvida.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Artefato de desalinhamento respiratório típico:",
+   "enunciado": "Foco de FDG aparece na base do pulmão direito, sem nódulo na TC. Paciente com câncer de cólon. O que verificar antes de chamar de metástase pulmonar?",
    "opcoes": [
-    "Lesão da cúpula hepática projetada na base pulmonar",
-    "Captação vesical",
-    "Captação cerebral",
-    "Gordura marrom"
+    "Se é lesão da cúpula do fígado",
+    "Se é linfonodo do hilo esquerdo",
+    "Se é gordura marrom do pescoço",
+    "Se é captação do ventrículo",
+    "Se é refluxo do contraste oral"
    ],
    "correta": 0,
-   "explicacao": "Respiração.",
+   "explicacao": "A TC é feita em segundos e a PET em respiração livre: a lesão da **cúpula hepática** pode ser **projetada no pulmão**. A imagem sem correção e a RM hepática ajudam.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "O SUV normaliza a atividade por:",
+   "enunciado": "Dois pacientes têm lesão de mesma captação real, um com 60 kg e outro com 130 kg. Por que o SUV por peso pode ser maior no obeso?",
    "opcoes": [
-    "Dose injetada e peso (ou massa magra)",
-    "Altura",
-    "Idade",
-    "Glicemia apenas"
+    "A gordura capta pouco FDG",
+    "A gordura capta muito FDG",
+    "A dose injetada não entra no cálculo",
+    "O SUV não depende do peso corporal",
+    "O músculo do obeso não capta FDG"
    ],
    "correta": 0,
-   "explicacao": "SUV.",
+   "explicacao": "O **SUV** divide a atividade pela **dose e peso**. A **gordura** capta pouco, e o peso total **superestima** o valor no obeso. A **massa magra (SUL)** corrige e é usada no PERCIST.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Fatores que alteram o SUV:",
+   "enunciado": "SUV de uma lesão subiu de 6 para 8 entre dois exames. No segundo, a imagem foi feita 95 minutos após a injeção, e não 60. O que concluir?",
    "opcoes": [
-    "Tempo pós-injeção, glicemia, tamanho da lesão e reconstrução",
-    "Cor da pele",
-    "Tipo de mesa",
-    "Nenhum"
+    "O tempo maior pode explicar o aumento",
+    "O tumor progrediu com certeza",
+    "A glicemia mais alta explica o aumento",
+    "O volume parcial explica o aumento",
+    "O peso do paciente certamente caiu"
    ],
    "correta": 0,
-   "explicacao": "Variáveis.",
+   "explicacao": "A captação tumoral **cresce com o tempo**. **Tempo, glicemia, tamanho e reconstrução** alteram o SUV: exames comparados precisam do **mesmo protocolo**. Glicemia alta reduziria o valor.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Efeito de volume parcial na PET:",
+   "enunciado": "Nódulo hepático de 6 mm, suspeito na RM, tem captação igual ao fundo na PET com FDG. Como interpretar?",
    "opcoes": [
-    "Subestima a captação de lesões pequenas",
-    "Superestima sempre",
-    "Não existe",
-    "Só afeta o cérebro"
+    "Não exclui; lesão pequena é subestimada",
+    "Exclui; metástase sempre capta muito",
+    "Exclui; o aparelho resolve até 2 mm",
+    "Não exclui; lesão pequena é superestimada",
+    "Confirma; é cisto simples do fígado"
    ],
    "correta": 0,
-   "explicacao": "Volume parcial.",
+   "explicacao": "No **volume parcial**, lesões **menores que cerca de 10 mm** têm a captação **diluída** pela resolução do aparelho. O movimento respiratório piora. A RM com difusão vê melhor.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Preparo para FDG: jejum mínimo:",
+   "enunciado": "Paciente em jejum há 8 horas bebeu suco com açúcar na sala de espera. Por que o exame com FDG fica prejudicado?",
    "opcoes": [
-    "4-6 horas",
-    "30 minutos",
-    "24 horas",
-    "Nenhum"
+    "A insulina leva glicose ao músculo",
+    "A insulina leva glicose ao tumor",
+    "O açúcar acelera a excreção renal",
+    "O açúcar bloqueia o contraste iodado",
+    "O açúcar aumenta a gordura marrom"
    ],
    "correta": 0,
-   "explicacao": "Jejum.",
+   "explicacao": "São exigidas ao menos **4 a 6 horas de jejum**, com água liberada. O açúcar eleva a **insulina**, que desvia o FDG para **músculo e gordura**, e compete com ele no tumor.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Hiperglicemia no momento da injeção de FDG:",
+   "enunciado": "Glicemia de 260 mg/dL na chegada para PET com FDG. Por que não basta aplicar insulina rápida e injetar logo em seguida?",
    "opcoes": [
-    "Reduz captação tumoral e aumenta muscular",
-    "Aumenta captação tumoral",
-    "Não interfere",
-    "Aumenta captação cerebral"
+    "O FDG iria para os músculos",
+    "O FDG iria todo para o cérebro",
+    "O FDG seria retido no baço",
+    "O FDG perderia radioatividade",
+    "O FDG seria excretado na bile"
    ],
    "correta": 0,
-   "explicacao": "Glicemia.",
+   "explicacao": "A **hiperglicemia** compete com o FDG e **reduz a captação tumoral**; a **insulina** recente desvia para o **músculo**. Remarca-se, ou se espera o intervalo recomendado após a insulina.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Tempo habitual de captação após injeção de FDG:",
+   "enunciado": "Paciente tossiu e andou muito logo após a injeção de FDG. Que período de repouso é padrão antes da imagem e o que se perde ao encurtá-lo?",
    "opcoes": [
-    "~60 minutos",
-    "5 minutos",
-    "6 horas",
-    "24 horas"
+    "60 minutos; contraste entre tumor e fundo",
+    "10 minutos; contraste entre tumor e fundo",
+    "60 minutos; correção de atenuação",
+    "24 horas; eliminação urinária",
+    "4 horas; queda da glicemia"
    ],
    "correta": 0,
-   "explicacao": "Captação.",
+   "explicacao": "Cerca de **60 minutos** permitem captação no tumor e **clareamento do sangue**. Encurtar reduz o contraste e muda o SUV. **Repouso e silêncio** evitam captação em músculos e laringe.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "PET/TC (imagem) com captação supraclavicular e paravertebral simétrica em paciente com frio:",
+   "enunciado": "Observe a PET/TC com captação simétrica no pescoço e ao lado da coluna. O que a TC deve mostrar nesses pontos para confirmar a causa benigna?",
    "opcoes": [
-    "Gordura marrom",
-    "Linfonodos metastáticos",
-    "Músculo",
-    "Timo"
+    "Densidade de gordura",
+    "Linfonodos aumentados",
+    "Músculos contraídos",
+    "Osso com esclerose",
+    "Gânglios calcificados"
    ],
    "correta": 0,
-   "explicacao": "Gordura marrom.",
+   "explicacao": "A **gordura marrom** ativa por **frio** capta FDG de forma **simétrica** e tem densidade de **gordura** (cerca de -50 a -150 UH). Linfonodo é nódulo de partes moles.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos",
    "img": {
     "src": "img/pet_gordura_marrom.jpg",
@@ -131,27 +141,29 @@
    }
   },
   {
-   "enunciado": "Como reduzir a captação da gordura marrom:",
+   "enunciado": "Jovem magra com linfoma teve o exame anterior prejudicado por gordura marrom. Qual medida evita a repetição do problema?",
    "opcoes": [
-    "Ambiente aquecido e repouso",
-    "Jejum prolongado",
-    "Exercício antes do exame",
-    "Insulina"
+    "Aquecer antes e depois da injeção",
+    "Dar insulina antes da injeção",
+    "Caminhar após a injeção",
+    "Reduzir o jejum para duas horas",
+    "Resfriar a sala de repouso"
    ],
    "correta": 0,
-   "explicacao": "Prevenção.",
+   "explicacao": "**Aquecimento** desde antes da injeção é a medida mais simples. **Betabloqueador** é opção. Exercício e insulina aumentam a captação **muscular**.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "PET/TC (imagem) com captação muscular difusa: causas:",
+   "enunciado": "Observe a PET/TC com captação muscular difusa e fígado pálido. Qual conduta prévia explica as duas alterações?",
    "opcoes": [
-    "Esforço recente, insulina ou hiperglicemia",
-    "Metástases musculares sempre",
-    "Gordura marrom",
-    "Infecção"
+    "Insulina pouco antes do FDG",
+    "Jejum prolongado de 14 horas",
+    "Metformina usada até a véspera",
+    "Quimioterapia há três semanas",
+    "Contraste iodado na véspera"
    ],
    "correta": 0,
-   "explicacao": "Músculo.",
+   "explicacao": "A **insulina** (aplicada ou por refeição) leva o FDG ao **músculo**, com menos no fígado e no tumor: o exame pode dar **falso-negativo**. **Exercício** dá captação em grupos musculares usados.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos",
    "img": {
     "src": "img/pet_captacao_muscular.jpg",
@@ -162,63 +174,68 @@
    }
   },
   {
-   "enunciado": "Metformina na PET com FDG:",
+   "enunciado": "PET de paciente diabético mostra captação intensa em todo o cólon e íleo, sem alteração na TC. O que ajustar para o próximo exame?",
    "opcoes": [
-    "Aumenta captação colônica difusa",
-    "Reduz captação cerebral",
-    "Aumenta captação hepática focal",
-    "Sem efeito"
+    "Suspender metformina por 48 horas",
+    "Suspender insulina basal por uma semana",
+    "Trocar o FDG por contraste iodado",
+    "Fazer o exame após refeição leve",
+    "Dar laxante logo após a injeção"
    ],
    "correta": 0,
-   "explicacao": "Metformina.",
+   "explicacao": "A **metformina** aumenta a captação **intestinal difusa** e pode esconder tumor. Suspender por cerca de **48 horas**, com controle da glicemia, reduz. Captação **focal** exige colonoscopia.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Órgão usado como referência de captação de fundo no abdome:",
+   "enunciado": "Laudo informa captação da lesão \"maior que a do fígado\". Por que esse órgão serve de comparação?",
    "opcoes": [
-    "Fígado",
-    "Rim",
-    "Bexiga",
-    "Estômago"
+    "Tem captação estável e homogênea",
+    "Tem captação nula em jejum",
+    "Tem a maior captação do corpo",
+    "Tem captação igual à do cérebro",
+    "Tem captação que varia com a insulina"
    ],
    "correta": 0,
-   "explicacao": "Fígado.",
+   "explicacao": "O **fígado** tem captação **moderada, uniforme e reprodutível**, base de **Deauville** e PERCIST. Doença hepática difusa, insulina e tempo podem alterá-lo.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Por que o trato urinário é difícil de avaliar com FDG:",
+   "enunciado": "Suspeita de tumor urotelial do ureter em PET com FDG. Por que o exame pode falhar mesmo em tumor ávido?",
    "opcoes": [
-    "Excreção urinária do traçador",
-    "Ausência de captação",
-    "Artefato metálico",
-    "Gás"
+    "A urina com FDG esconde a lesão",
+    "O ureter não tem irrigação arterial",
+    "O tumor urotelial não usa glicose",
+    "A TC corrige demais a atenuação",
+    "O músculo psoas capta em excesso"
    ],
    "correta": 0,
-   "explicacao": "Urina.",
+   "explicacao": "O **FDG é excretado na urina**, ao contrário da glicose, com atividade intensa em **rins, ureteres e bexiga**. Diurético, hidratação e imagem tardia reduzem o problema.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Captação intestinal linear e difusa:",
+   "enunciado": "Qual padrão de captação intestinal pode ser aceito como fisiológico, sem outro exame?",
    "opcoes": [
-    "Geralmente fisiológica",
-    "Sempre tumor",
-    "Indica perfuração",
-    "Indica isquemia"
+    "Linear e difusa, com parede normal",
+    "Focal e intensa, com nódulo na TC",
+    "Focal e intensa, sem alteração na TC",
+    "Segmentar, com gordura densa",
+    "Focal no reto, com parede espessa"
    ],
    "correta": 0,
-   "explicacao": "Intestino.",
+   "explicacao": "A captação **linear, difusa e variável** é **fisiológica**. A **focal**, mesmo sem alteração na TC, pode ser **adenoma ou câncer**; a **segmentar** sugere inflamação.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "PET/TC (imagem): captação intensa na parede gástrica. Interpretação:",
+   "enunciado": "Observe a PET/TC com captação intensa na parede do estômago. Qual o próximo passo?",
    "opcoes": [
-    "Pode ser gastrite: FDG capta em inflamação e tumor",
-    "Sempre câncer",
-    "Artefato de metal",
-    "Fisiológica sempre"
+    "Endoscopia com biópsia",
+    "Gastrectomia por linfoma",
+    "Quimioterapia por carcinoma",
+    "Repetir a PET em uma semana",
+    "Nada, pois a captação é normal"
    ],
    "correta": 0,
-   "explicacao": "Inespecífica.",
+   "explicacao": "O FDG se acumula em **inflamação e tumor**. **Gastrite, carcinoma e linfoma** podem ter o mesmo aspecto, e só a **endoscopia com biópsia** separa. O estômago vazio também aparenta captar mais.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos",
    "img": {
     "src": "img/pet_gastrite.jpg",
@@ -229,15 +246,16 @@
    }
   },
   {
-   "enunciado": "TC e PET/TC (imagem): sarcoidose hepatoesplênica com focos hipermetabólicos. Lição:",
+   "enunciado": "Observe a TC e a PET/TC com nódulos hipermetabólicos no fígado e no baço por sarcoidose. Que achado associado sustentaria essa causa, e não linfoma?",
    "opcoes": [
-    "Inflamação granulomatosa simula neoplasia no PET",
-    "PET é específico para câncer",
-    "Sarcoidose não capta",
-    "Baço não capta"
+    "Linfonodos hilares simétricos no tórax",
+    "Massa única do baço com necrose",
+    "Linfonodo mesentérico de 6 cm",
+    "Sudorese noturna com anemia",
+    "Derrame pleural volumoso unilateral"
    ],
    "correta": 0,
-   "explicacao": "Armadilha.",
+   "explicacao": "**Granulomas** captam FDG como tumor. **Linfonodos hilares bilaterais e simétricos** e nódulos pulmonares perilinfáticos apoiam **sarcoidose**, mas a **biópsia** é necessária.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos",
    "img": {
     "src": "img/tc_pet_sarcoidose_figado_baco.jpg",
@@ -248,87 +266,94 @@
    }
   },
   {
-   "enunciado": "Tumor com baixa captação de FDG:",
+   "enunciado": "Cirrótico com nódulo de 3 cm, realce arterial e washout, e PET com FDG negativa. Por que o tumor não captou?",
    "opcoes": [
-    "CHC bem diferenciado",
-    "Linfoma difuso de grandes células B",
-    "Carcinoma escamoso",
-    "Melanoma"
+    "Células bem diferenciadas liberam o FDG",
+    "Células bem diferenciadas não recebem sangue",
+    "O fígado cirrótico absorve todo o FDG",
+    "O tumor contém somente gordura",
+    "O tumor está necrótico no centro"
    ],
    "correta": 0,
-   "explicacao": "Baixa.",
+   "explicacao": "O **hepatocelular bem diferenciado** tem **glicose-6-fosfatase**, que permite a saída do FDG. O **pouco diferenciado** capta e tem pior prognóstico. TC e RM fazem o diagnóstico.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Outro tumor tipicamente pouco ávido por FDG:",
+   "enunciado": "Massa renal de 4 cm com realce arterial intenso não capta FDG. O que esse resultado permite concluir?",
    "opcoes": [
-    "Carcinoma de células claras renal",
-    "Linfoma de Hodgkin",
-    "Câncer de pulmão de pequenas células",
-    "Sarcoma de alto grau"
+    "Não afasta carcinoma de células claras",
+    "Afasta carcinoma de células claras",
+    "Confirma oncocitoma benigno",
+    "Confirma angiomiolipoma sem gordura",
+    "Afasta qualquer lesão maligna"
    ],
    "correta": 0,
-   "explicacao": "Baixa.",
+   "explicacao": "O **carcinoma de células claras** é **pouco ávido**, e a excreção **urinária** atrapalha. O FDG não serve para caracterizar massa renal. O **oncocitoma**, ao contrário, capta sestamibi.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Adenocarcinoma gástrico com captação baixa:",
+   "enunciado": "Câncer gástrico infiltrativo de 8 cm tem captação de FDG quase igual ao fundo. Que histologia explica isso?",
    "opcoes": [
-    "Anel de sinete/mucinoso",
-    "Intestinal sólido",
-    "Linfoma",
-    "GIST"
+    "Células em anel de sinete",
+    "Tipo intestinal bem formado",
+    "Linfoma difuso de grandes células",
+    "Neuroendócrino pouco diferenciado",
+    "Carcinoma epidermoide"
    ],
    "correta": 0,
-   "explicacao": "Mucina.",
+   "explicacao": "O tipo **em anel de sinete e mucinoso** tem poucas células por volume, mucina e **pouco GLUT1**: **falso-negativo**. O linfoma de grandes células capta muito.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Estímulo medular por fatores de crescimento causa:",
+   "enunciado": "PET feita dez dias após quimioterapia com filgrastim mostra medula óssea e baço difusamente captantes. O que isso representa?",
    "opcoes": [
-    "Captação difusa na medula e no baço",
-    "Captação hepática focal",
-    "Captação cerebral reduzida",
-    "Nenhuma"
+    "Estímulo pela medicação",
+    "Infiltração da medula por linfoma",
+    "Metástases ósseas difusas",
+    "Hemocromatose transfusional",
+    "Infecção disseminada por fungo"
    ],
    "correta": 0,
-   "explicacao": "G-CSF.",
+   "explicacao": "O **fator de crescimento (G-CSF)** aumenta a captação **homogênea** da medula e do baço por semanas. **Captação focal** ou heterogênea é que sugere doença. O exame deve ser adiado.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Escala usada na resposta do linfoma ao PET:",
+   "enunciado": "Ao fim da quimioterapia de linfoma de Hodgkin, o linfonodo residual capta mais que o mediastino e menos que o fígado. Qual o escore de Deauville e o significado?",
    "opcoes": [
-    "Deauville (5 pontos)",
-    "RECIST",
-    "Bosniak",
-    "LI-RADS"
+    "3; resposta metabólica completa",
+    "2; resposta metabólica completa",
+    "4; resposta metabólica parcial",
+    "5; doença em progressão",
+    "1; ausência de captação"
    ],
    "correta": 0,
-   "explicacao": "Deauville.",
+   "explicacao": "**1** sem captação, **2** até o mediastino, **3** entre mediastino e **fígado**, **4** moderadamente acima do fígado, **5** muito acima ou lesão nova. De 1 a 3, em geral, é **resposta completa**.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Deauville compara a captação residual com:",
+   "enunciado": "Por que a escala de Deauville usa fígado e mediastino em vez de um valor fixo de SUV?",
    "opcoes": [
-    "Mediastino e fígado",
-    "Cérebro e rim",
-    "Músculo e osso",
-    "Bexiga e intestino"
+    "Compara no mesmo exame e reduz variação",
+    "Dispensa jejum e controle da glicemia",
+    "Mede a perfusão em vez do metabolismo",
+    "Permite usar traçador de somatostatina",
+    "Avalia o tamanho do linfonodo residual"
    ],
    "correta": 0,
-   "explicacao": "Referências.",
+   "explicacao": "As **referências internas** sofrem as mesmas variações de **dose, tempo e aparelho** que a lesão. Isso torna a leitura visual **reprodutível** entre centros.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "RM e PET/TC (imagem): linfoma anaplásico com acometimento pancreático. Achado típico de linfoma na difusão:",
+   "enunciado": "Observe a RM e a PET/TC com linfoma no pâncreas. Que achado ajuda a separá-lo do adenocarcinoma?",
    "opcoes": [
-    "Restrição acentuada",
-    "Sem restrição",
-    "Gordura",
-    "Calcificação"
+    "Ducto pouco dilatado para o tamanho da massa",
+    "Ducto muito dilatado com atrofia da cauda",
+    "Realce pequeno e centro com necrose",
+    "Calcificação grosseira no interior",
+    "Invasão precoce da artéria mesentérica"
    ],
    "correta": 0,
-   "explicacao": "Celularidade.",
+   "explicacao": "O **linfoma** forma massa volumosa, **homogênea, com restrição intensa** e **pouca dilatação ductal**, e linfonodos abaixo das veias renais. O **adenocarcinoma** obstrui o ducto cedo.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos",
    "img": {
     "src": "img/rm_pet_linfoma_pancreas.jpg",
@@ -339,15 +364,16 @@
    }
   },
   {
-   "enunciado": "TC e PET/TC (imagem): linfoma do íleo terminal. Padrão típico na TC:",
+   "enunciado": "Observe a TC e a PET/TC com linfoma do íleo terminal. O tratamento reduziu a captação ao nível do mediastino, mas ainda há parede de 8 mm. Como interpretar?",
    "opcoes": [
-    "Espessamento parietal homogêneo com alargamento da luz",
-    "Estenose curta anelar",
-    "Gordura parietal",
-    "Pneumatose"
+    "Resposta metabólica completa com resíduo",
+    "Doença ativa pelo espessamento",
+    "Progressão, pois a parede não normalizou",
+    "Transformação em adenocarcinoma",
+    "Exame inválido pela persistência"
    ],
    "correta": 0,
-   "explicacao": "Linfoma.",
+   "explicacao": "No linfoma ávido, o **metabolismo** prevalece sobre o tamanho: massa residual **sem captação** (Deauville 1 a 3) é **resposta completa**, em geral por **fibrose**.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos",
    "img": {
     "src": "img/tc_pet_linfoma_ileo_terminal.jpg",
@@ -358,15 +384,16 @@
    }
   },
   {
-   "enunciado": "Uso clássico da PET no câncer colorretal:",
+   "enunciado": "Observe a PET/TC com câncer do reto. Em outro paciente, operado há dois anos, o CEA sobe e a TC é normal. Que papel tem o exame?",
    "opcoes": [
-    "Recidiva com CEA elevado e metástases antes de ressecção",
-    "Rastreamento populacional",
-    "Diagnóstico de pólipos",
-    "Avaliar diverticulite"
+    "Localizar a recidiva não vista",
+    "Medir a profundidade da invasão",
+    "Avaliar a margem do mesorreto",
+    "Substituir a colonoscopia de controle",
+    "Definir mutação do gene KRAS"
    ],
    "correta": 0,
-   "explicacao": "CCR.",
+   "explicacao": "**CEA em alta com TC negativa** é indicação clássica, assim como procurar doença fora do fígado **antes de ressecar metástases**. T local e mesorreto são da **RM**.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos",
    "img": {
     "src": "img/abd_reto_petct.jpg",
@@ -377,15 +404,16 @@
    }
   },
   {
-   "enunciado": "Esofagograma e PET/TC (imagem): pseudoacalasia. Papel do PET:",
+   "enunciado": "Observe o esofagograma e a PET/TC com captação na junção esofagogástrica. Que dado clínico já fazia suspeitar de pseudoacalasia?",
    "opcoes": [
-    "Mostrar tumor metabolicamente ativo na junção",
-    "Diagnosticar acalasia primária",
-    "Medir pressão",
-    "Avaliar refluxo"
+    "Idoso com disfagia há três meses",
+    "Jovem com disfagia há cinco anos",
+    "Adulto com pirose há dez anos",
+    "Criança com engasgo desde o nascimento",
+    "Adulto com dor ao engolir comprimido"
    ],
    "correta": 0,
-   "explicacao": "Pseudoacalasia.",
+   "explicacao": "**Idade avançada, disfagia recente e perda de peso** apontam **tumor da junção**. Na **acalasia primária**, a evolução é longa, e o afilamento é curto e simétrico. Biópsia ou ecoendoscopia confirma.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos",
    "img": {
     "src": "img/abd_esofago_pseudoacalasia_pet.jpg",
@@ -396,27 +424,29 @@
    }
   },
   {
-   "enunciado": "GIST tratado com imatinibe: vantagem do PET:",
+   "enunciado": "GIST metastático tratado com imatinibe há duas semanas: o tamanho aumentou 10%, mas a captação de FDG sumiu. Como avaliar?",
    "opcoes": [
-    "Resposta metabólica precoce antes da redução do tamanho",
-    "Medir o tamanho",
-    "Diagnosticar origem",
-    "Nenhuma"
+    "Resposta ao tratamento",
+    "Progressão pelo tamanho",
+    "Resistência primária ao fármaco",
+    "Doença estável sem resposta",
+    "Hemorragia sem outro efeito"
    ],
    "correta": 0,
-   "explicacao": "GIST.",
+   "explicacao": "A resposta do **GIST** é **metabólica** e de **densidade** antes de ser de tamanho; a lesão pode **crescer** por edema ou degeneração mixoide. Os critérios de **Choi** consideram a densidade.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "PET/TC (imagem) com 68Ga-DOTATOC: indicação:",
+   "enunciado": "Observe a PET/TC com 68Ga-DOTATOC. Paciente com neuroendócrino: captação intensa nas lesões. Além de estadiar, o que esse resultado permite?",
    "opcoes": [
-    "Tumores neuroendócrinos bem diferenciados",
-    "Adenocarcinoma ductal",
-    "CHC",
-    "Linfoma"
+    "Indicar terapia com lutécio-177",
+    "Indicar terapia com iodo-131",
+    "Afastar tumor de alto grau associado",
+    "Medir a função renal do paciente",
+    "Dispensar a biópsia do primário"
    ],
    "correta": 0,
-   "explicacao": "SSTR.",
+   "explicacao": "A captação mostra **receptores de somatostatina**, alvo da terapia com **177Lu-DOTATATE**. Área **sem captação** pode ser de alto grau, e o **FDG** complementa.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos",
    "img": {
     "src": "img/abd_pet_dotatoc.jpg",
@@ -427,27 +457,29 @@
    }
   },
   {
-   "enunciado": "Terapia com radioligantes selecionada por PET de somatostatina:",
+   "enunciado": "Entre estes pacientes com neuroendócrino metastático, qual é candidato ao 177Lu-DOTATATE?",
    "opcoes": [
-    "177Lu-DOTATATE",
-    "Iodo-131",
-    "Rádio-223",
-    "Ítrio-90 em esferas"
+    "Lesões mais captantes que o fígado na PET-DOTA",
+    "Lesões sem captação na PET-DOTA",
+    "Lesões vistas só na PET com FDG",
+    "Carcinoma de pequenas células, sem receptor",
+    "Lesões císticas com função renal ausente"
    ],
    "correta": 0,
-   "explicacao": "Teranóstica.",
+   "explicacao": "A lógica **teranóstica**: o mesmo alvo da imagem leva a radiação. Exige captação **acima do fígado**, além de função **renal e medular** adequadas. Só FDG positivo indica perda do receptor.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "18F-DOPA é útil em:",
+   "enunciado": "Calcitonina em alta após tireoidectomia por carcinoma medular; US e TC sem lesão. Que traçador tem melhor rendimento?",
    "opcoes": [
-    "Feocromocitoma, paraganglioma e carcinoma medular",
-    "Linfoma",
-    "CHC",
-    "Câncer de pâncreas ductal"
+    "18F-DOPA",
+    "18F-fluoreto",
+    "68Ga-PSMA",
+    "99mTc-MDP",
+    "123I-iodeto"
    ],
    "correta": 0,
-   "explicacao": "DOPA.",
+   "explicacao": "A **18F-DOPA** é útil em **carcinoma medular**, **feocromocitoma** e **paraganglioma** (Bozkurt, 2017), que captam precursores de **catecolaminas**. O medular não capta **iodo**.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
@@ -471,87 +503,94 @@
    }
   },
   {
-   "enunciado": "Captação fisiológica do PSMA:",
+   "enunciado": "PET com PSMA mostra captação intensa em parótidas, rins e duodeno, e foco discreto em gânglio celíaco. O que isso representa?",
    "opcoes": [
-    "Glândulas salivares, rins, intestino e fígado",
-    "Cérebro intenso",
-    "Gordura marrom",
-    "Músculo"
+    "Distribuição habitual do traçador",
+    "Metástases de câncer de próstata",
+    "Segundo tumor no pâncreas",
+    "Síndrome de Sjögren associada",
+    "Linfoma com lesões múltiplas"
    ],
    "correta": 0,
-   "explicacao": "PSMA.",
+   "explicacao": "**Glândulas salivares e lacrimais, rins, duodeno, fígado e baço** captam **PSMA** normalmente. Os **gânglios** celíacos e sacrais, em faixa ou gota, são **armadilha** para linfonodo.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Traçador FAPI tem como alvo:",
+   "enunciado": "PET com FAPI mostra captação intensa em pâncreas com câncer, mas também em pâncreas com fibrose. Por quê?",
    "opcoes": [
-    "Fibroblastos associados ao câncer (estroma)",
-    "Receptores de somatostatina",
-    "Transportador de glicose",
-    "Receptor de estrogênio"
+    "O alvo é o fibroblasto ativado",
+    "O alvo é a célula tumoral viável",
+    "O alvo é o receptor de somatostatina",
+    "O alvo é o transportador de glicose",
+    "O alvo é o linfócito T ativado"
    ],
    "correta": 0,
-   "explicacao": "FAPI.",
+   "explicacao": "O **FAPI** se liga à **proteína de ativação do fibroblasto**, no **estroma** de tumores desmoplásicos. **Fibrose, inflamação e cicatrização** também captam, com falso-positivo.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Vantagem do FAPI no abdome:",
+   "enunciado": "Por que a PET com FAPI pode mostrar implantes peritoneais e lesões hepáticas que o FDG não mostra?",
    "opcoes": [
-    "Baixa captação de fundo no fígado e no intestino",
-    "Excreção zero",
-    "Capta só em inflamação",
-    "Nenhuma"
+    "O fundo do fígado e do intestino é baixo",
+    "O traçador não sai pela urina",
+    "O exame dispensa a TC de correção",
+    "O traçador se liga ao ácido úrico",
+    "O fundo do cérebro é mais alto"
    ],
    "correta": 0,
-   "explicacao": "Fundo baixo.",
+   "explicacao": "O **FAPI** tem **fundo baixo** em **fígado, intestino e cérebro**, e não depende da glicemia. É útil em tumores **desmoplásicos** e no tipo em anel de sinete. Há excreção urinária.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "PET/RM é especialmente útil em:",
+   "enunciado": "Criança com linfoma fará várias PETs. Qual a vantagem do aparelho PET/RM sobre o PET/TC?",
    "opcoes": [
-    "Fígado, pelve e pediatria",
-    "Pulmão periférico apenas",
-    "Fraturas",
-    "Cálculos"
+    "Menos radiação e mais contraste de tecidos",
+    "Mais rapidez e menos sedação",
+    "Mais detalhe do parênquima pulmonar",
+    "Menos artefato de movimento respiratório",
+    "Mais precisão na correção de atenuação óssea"
    ],
    "correta": 0,
-   "explicacao": "PET/RM.",
+   "explicacao": "A **PET/RM** elimina a dose da **TC** e mostra melhor **fígado, pelve e medula**. É **mais longa**, pode pedir sedação, vê pior o **pulmão** e a correção pelo osso é mais difícil.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "EANM 2.0 (2015) visa principalmente:",
+   "enunciado": "Estudo multicêntrico vai comparar SUV entre dez hospitais. O que a diretriz da EANM (2015) oferece?",
    "opcoes": [
-    "Padronizar o SUV entre aparelhos e centros",
-    "Abolir o SUV",
-    "Substituir a TC",
-    "Indicar PET para todos"
+    "Padrão de aquisição e controle de qualidade",
+    "Valor de corte único de malignidade",
+    "Dose fixa igual para todo paciente",
+    "Substituição da biópsia por SUV",
+    "Lista de tumores que não captam"
    ],
    "correta": 0,
-   "explicacao": "Boellaard 2015.",
+   "explicacao": "A versão **2.0** da EANM padroniza **preparo, dose, tempo, reconstrução e calibração**, para que o **SUV** seja **repetível e comparável** entre centros. Não define corte de malignidade.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Hiperplasia tímica de rebote após quimioterapia no PET:",
+   "enunciado": "Adolescente curado de linfoma, três meses após quimioterapia: tecido em V no mediastino anterior com captação difusa leve. Qual a conduta?",
    "opcoes": [
-    "Captação tímica difusa em jovens",
-    "Metástase mediastinal sempre",
-    "Gordura marrom",
-    "Artefato"
+    "Acompanhar; é hiperplasia tímica de rebote",
+    "Biopsiar; é recidiva do linfoma",
+    "Reiniciar quimioterapia de resgate",
+    "Operar; é timoma recém-surgido",
+    "Tratar; é mediastinite infecciosa"
    ],
    "correta": 0,
-   "explicacao": "Timo.",
+   "explicacao": "O **timo** cresce de novo após o estresse da quimioterapia, com forma **triangular** e captação **homogênea**. Na dúvida, a RM **fora de fase** mostra queda por **gordura**.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Captação focal no cólon no PET com FDG:",
+   "enunciado": "PET por nódulo pulmonar mostra foco intenso no sigmoide, sem lesão visível na TC. O que fazer?",
    "opcoes": [
-    "Merece colonoscopia (adenoma ou câncer)",
-    "Sempre fisiológica",
-    "Artefato de metformina",
-    "Gordura"
+    "Colonoscopia",
+    "Repetir a PET em um ano",
+    "Enema com bário",
+    "Nenhum exame adicional",
+    "Suspender metformina e observar"
    ],
    "correta": 0,
-   "explicacao": "Focal.",
+   "explicacao": "A captação **focal** do cólon corresponde a **adenoma ou câncer** em grande parte dos casos: **colonoscopia**. A metformina causa captação **difusa**, não focal.",
    "ref": "Gore & Levine — PET/TC dos órgãos parenquimatosos"
   }
  ],

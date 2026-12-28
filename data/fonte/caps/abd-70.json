@@ -4,147 +4,159 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Perfusão por TC e RM no abdome.\n- Miles KA. Perfusion imaging with computed tomography: brain and beyond. Eur Radiol. 2006;16 Suppl 7:M37-43. doi:10.1007/s10406-006-0194-1\n- Miles KA, Lee TY, Goh V, et al. Current status and guidelines for the assessment of tumour vascular support with dynamic contrast-enhanced computed tomography. Eur Radiol. 2012;22(7):1430-1441. doi:10.1007/s00330-012-2379-4\n- Tofts PS, Brix G, Buckley DL, et al. Estimating kinetic parameters from dynamic contrast-enhanced T1-weighted MRI of a diffusable tracer: standardized quantities and symbols. J Magn Reson Imaging. 1999;10(3):223-232. doi:10.1002/(sici)1522-2586(199909)10:3<223::aid-jmri2>3.0.co;2-s\n- Turkbey B, Rosenkrantz AB, Haider MA, et al. Prostate Imaging Reporting and Data System Version 2.1: 2019 update. Eur Urol. 2019;76(3):340-351. doi:10.1016/j.eururo.2019.02.033\n- Ninkova RV, Bottazzi S, Lakhman Y, et al. ESR Essentials: uterine cancers—practice recommendations by the European Society of Urogenital Radiology. Eur Radiol. 2026;36(11):8409-8421. doi:10.1007/s00330-026-12705-2\n",
  "questoes": [
   {
-   "enunciado": "A imagem de perfusão avalia principalmente:",
+   "enunciado": "O que a TC de perfusão acrescenta a uma TC trifásica comum do mesmo tumor?",
    "opcoes": [
-    "Vascularização tecidual ao longo do tempo",
-    "Difusão da água",
-    "Composição de gordura",
-    "Calcificação"
+    "Curva de realce com medidas repetidas",
+    "Maior resolução espacial da lesão",
+    "Menor dose total de radiação",
+    "Imagem sem uso de contraste",
+    "Medida direta do consumo de glicose"
    ],
    "correta": 0,
-   "explicacao": "Perfusão = passagem do contraste no tempo.",
+   "explicacao": "A perfusão adquire **muitas imagens em sequência** no mesmo local, e a **curva** gera **fluxo, volume e permeabilidade**. O custo é **mais dose** e cobertura limitada.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Relação do princípio do volume central:",
+   "enunciado": "Tumor com volume sanguíneo de 5 mL/100 g e fluxo de 60 mL/min/100 g. Qual o tempo de trânsito médio?",
    "opcoes": [
-    "MTT = BV/BF",
-    "BF = MTT/BV",
-    "BV = BF/MTT",
-    "MTT = BF×BV"
+    "5 segundos",
+    "12 segundos",
+    "30 segundos",
+    "60 segundos",
+    "300 segundos"
    ],
    "correta": 0,
-   "explicacao": "Volume central.",
+   "explicacao": "Pelo **princípio do volume central**, **MTT = BV/BF**: 5/60 = 0,083 min, ou **5 segundos**. **Fluxo alto** encurta o trânsito, como em tumores com **curto-circuito**.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Unidade usual do fluxo sanguíneo (BF):",
+   "enunciado": "Mapa de TC de perfusão mostra 90 mL/min/100 g em um nódulo. Que parâmetro é esse?",
    "opcoes": [
-    "mL/min/100 g",
-    "mL/100 g",
-    "segundos",
-    "min⁻¹"
-   ],
-   "correta": 0,
-   "explicacao": "BF.",
-   "ref": "Gore & Levine — Perfusão no abdome"
-  },
-  {
-   "enunciado": "Volume sanguíneo (BV) reflete:",
-   "opcoes": [
-    "Densidade de vasos no tecido",
-    "Permeabilidade",
+    "Fluxo sanguíneo",
+    "Volume sanguíneo",
     "Tempo de trânsito",
-    "Gordura"
+    "Fração extracelular",
+    "Constante de refluxo"
    ],
    "correta": 0,
-   "explicacao": "BV.",
+   "explicacao": "O **fluxo (BF)** é volume **por tempo por massa**: mL/min/100 g. O **volume (BV)** é mL/100 g, o **MTT**, segundos, a fração **ve** não tem unidade, e **kep** é min⁻¹.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "PS (permeabilidade-superfície) representa:",
+   "enunciado": "Após antiangiogênico, o volume sanguíneo do tumor cai pela metade. Que mudança histológica se espera?",
    "opcoes": [
-    "Passagem do contraste do plasma para o interstício",
-    "Fluxo arterial total",
-    "Volume de sangue",
-    "Tempo até o pico"
+    "Menor densidade de vasos",
+    "Maior densidade de vasos",
+    "Maior espaço extracelular",
+    "Maior celularidade tumoral",
+    "Menor quantidade de colágeno"
    ],
    "correta": 0,
-   "explicacao": "PS.",
+   "explicacao": "O **BV** reflete o **leito vascular funcionante** e se correlaciona com a **densidade microvascular**. O espaço extracelular é estimado por **ve**, e a celularidade, pelo ADC.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Ktrans na DCE-MRI é:",
-   "opcoes": [
-    "Constante de transferência de volume (min⁻¹)",
-    "Fração do EES",
-    "Tempo de trânsito",
-    "Volume de sangue"
-   ],
-   "correta": 0,
-   "explicacao": "Tofts 1999.",
-   "ref": "Gore & Levine — Perfusão no abdome"
-  },
-  {
-   "enunciado": "ve na nomenclatura padronizada:",
-   "opcoes": [
-    "Fração de volume do espaço extravascular-extracelular",
-    "Velocidade",
-    "Volume venoso",
-    "Fluxo"
-   ],
-   "correta": 0,
-   "explicacao": "Tofts 1999.",
-   "ref": "Gore & Levine — Perfusão no abdome"
-  },
-  {
-   "enunciado": "Relação entre kep, Ktrans e ve:",
-   "opcoes": [
-    "kep = Ktrans/ve",
-    "kep = ve/Ktrans",
-    "kep = Ktrans×ve",
-    "kep = Ktrans+ve"
-   ],
-   "correta": 0,
-   "explicacao": "Tofts 1999.",
-   "ref": "Gore & Levine — Perfusão no abdome"
-  },
-  {
-   "enunciado": "Em condição de fluxo limitante, Ktrans equivale a:",
-   "opcoes": [
-    "Fluxo plasmático por unidade de volume",
-    "Permeabilidade-superfície",
-    "ve",
-    "MTT"
-   ],
-   "correta": 0,
-   "explicacao": "Tofts 1999.",
-   "ref": "Gore & Levine — Perfusão no abdome"
-  },
-  {
-   "enunciado": "Em condição de permeabilidade limitante, Ktrans equivale a:",
+   "enunciado": "Tumor com vasos imaturos deixa o contraste sair rápido para o interstício. Que parâmetro da TC de perfusão aumenta?",
    "opcoes": [
     "Produto permeabilidade-superfície",
-    "Fluxo plasmático",
-    "ve",
-    "BV"
+    "Tempo de trânsito médio",
+    "Tempo até o pico na aorta",
+    "Densidade sem contraste",
+    "Fração portal da perfusão"
    ],
    "correta": 0,
-   "explicacao": "Tofts 1999.",
+   "explicacao": "O **PS** mede a **passagem unidirecional** do contraste do **plasma ao interstício**, alta em vasos de **angiogênese**. O equivalente na RM é ligado ao **Ktrans**.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Irrigação do fígado normal:",
+   "enunciado": "Na RM dinâmica, um tumor tem Ktrans de 0,4 min⁻¹. O que esse valor descreve?",
    "opcoes": [
-    "Cerca de 75% portal e 25% arterial",
-    "50/50",
-    "100% arterial",
-    "25% portal"
+    "Transferência do plasma para o interstício",
+    "Volta do interstício para o plasma",
+    "Fração do tecido ocupada por plasma",
+    "Tempo de passagem pelos capilares",
+    "Volume de sangue por 100 g de tecido"
    ],
    "correta": 0,
-   "explicacao": "Dupla irrigação.",
+   "explicacao": "**Ktrans** é a **constante de transferência de volume** do plasma ao espaço extravascular extracelular. A volta é **kep**, e a fração de plasma, **vp** (Tofts, 1999).",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Na cirrose, a fração arterial hepática:",
+   "enunciado": "Tumor com necrose e edema tem ve de 0,6. O que isso representa?",
    "opcoes": [
-    "Aumenta",
-    "Diminui",
-    "Não muda",
-    "Zera"
+    "60% do volume é espaço extracelular fora do vaso",
+    "60% do volume é de sangue nos capilares",
+    "60% das células estão mortas",
+    "60% do contraste ficou no plasma",
+    "60% do fluxo é de origem arterial"
    ],
    "correta": 0,
-   "explicacao": "Compensação arterial.",
+   "explicacao": "**ve** é a **fração de volume do espaço extravascular extracelular**, de 0 a 1. É **menor** em tumores muito celulares e maior em **edema e necrose** (Tofts, 1999).",
+   "ref": "Gore & Levine — Perfusão no abdome"
+  },
+  {
+   "enunciado": "Lesão tem Ktrans de 0,3 min⁻¹ e ve de 0,2. Qual o kep, e o que valores altos indicam na curva?",
+   "opcoes": [
+    "1,5 min⁻¹; washout rápido",
+    "0,06 min⁻¹; washout rápido",
+    "1,5 min⁻¹; realce progressivo",
+    "0,5 min⁻¹; ausência de realce",
+    "0,67 min⁻¹; realce progressivo"
+   ],
+   "correta": 0,
+   "explicacao": "**kep = Ktrans/ve** = 0,3/0,2 = **1,5 min⁻¹**. É a volta ao plasma: **alto kep** dá **washout**. Com ve grande, o contraste demora a sair e a curva sobe aos poucos.",
+   "ref": "Gore & Levine — Perfusão no abdome"
+  },
+  {
+   "enunciado": "Em um tumor de vasos muito permeáveis, quase todo o contraste que chega passa ao interstício. O que limita o Ktrans nessa condição?",
+   "opcoes": [
+    "A chegada de sangue",
+    "A área dos capilares",
+    "O tamanho do interstício",
+    "A volta para o plasma",
+    "A celularidade do tumor"
+   ],
+   "correta": 0,
+   "explicacao": "É a condição **limitada por fluxo**: com permeabilidade muito alta, **Ktrans** equivale ao **fluxo plasmático** por volume de tecido (Tofts, 1999). O fator limitante é a **oferta**.",
+   "ref": "Gore & Levine — Perfusão no abdome"
+  },
+  {
+   "enunciado": "Em tecido bem irrigado, mas de capilares pouco permeáveis, o que o Ktrans passa a refletir?",
+   "opcoes": [
+    "O produto permeabilidade-superfície",
+    "O fluxo plasmático por volume",
+    "O volume sanguíneo do tecido",
+    "O tempo de trânsito médio",
+    "A fração arterial do fluxo"
+   ],
+   "correta": 0,
+   "explicacao": "É a condição **limitada por permeabilidade**: há sangue de sobra, e a **parede do capilar** dita a passagem: **Ktrans = PS** (Tofts, 1999).",
+   "ref": "Gore & Levine — Perfusão no abdome"
+  },
+  {
+   "enunciado": "Por que o carcinoma hepatocelular se destaca na fase arterial em um fígado normal ou cirrótico?",
+   "opcoes": [
+    "Recebe só artéria; o fígado recebe mais porta",
+    "Recebe só porta; o fígado recebe mais artéria",
+    "Recebe os dois em partes iguais",
+    "Retém contraste dentro dos hepatócitos",
+    "Drena mais devagar que o fígado"
+   ],
+   "correta": 0,
+   "explicacao": "O fígado normal recebe cerca de **75% da veia porta** e **25% da artéria**. O tumor é suprido por **artérias**: realça antes. É também a base da **quimioembolização**.",
+   "ref": "Gore & Levine — Perfusão no abdome"
+  },
+  {
+   "enunciado": "Na cirrose, o que ocorre com a fração arterial da perfusão hepática, e por quê?",
+   "opcoes": [
+    "Aumenta; o fluxo portal diminui",
+    "Diminui; o fluxo portal aumenta",
+    "Aumenta; as veias hepáticas dilatam",
+    "Diminui; a artéria hepática fecha",
+    "Não muda; os dois caem por igual"
+   ],
+   "correta": 0,
+   "explicacao": "A **resistência portal** cresce, o fluxo portal cai e a **artéria** compensa (**resposta tampão**). O fígado realça mais cedo e pior na portal, o que reduz o contraste das lesões.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
@@ -188,27 +200,29 @@
    }
   },
   {
-   "enunciado": "Antiangiogênicos (ex.: sorafenibe) podem mostrar resposta como:",
+   "enunciado": "Hepatocelular em uso de sorafenibe: após quatro semanas, tamanho igual e fluxo reduzido em 50%. O que concluir?",
    "opcoes": [
-    "Queda da perfusão antes da redução do tamanho",
-    "Aumento do tamanho",
-    "Aumento do BF",
-    "Calcificação"
+    "Há efeito vascular do tratamento",
+    "Há progressão da doença",
+    "Há falha, pois não encolheu",
+    "Há erro de medida do fluxo",
+    "Há trombose da veia porta"
    ],
    "correta": 0,
-   "explicacao": "Funcional antes de morfológico.",
+   "explicacao": "**Antiangiogênicos** reduzem **fluxo e volume** antes do **tamanho**. O **RECIST** daria doença estável. Critérios como **mRECIST** e perfusão mostram o efeito.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "TC (imagem): hemangioma com realce periférico e preenchimento progressivo. Esse padrão acompanha:",
+   "enunciado": "Observe a TC com hemangioma e preenchimento progressivo. Se fosse feita uma curva de perfusão no centro da lesão, como ela seria?",
    "opcoes": [
-    "O pool sanguíneo",
-    "Washout precoce",
-    "Ausência de vasos",
-    "Fibrose"
+    "Subida lenta que se aproxima da aorta tardia",
+    "Subida rápida seguida de lavagem",
+    "Linha reta sem realce algum",
+    "Subida rápida que cai abaixo do fígado",
+    "Pico antes do pico da aorta"
    ],
    "correta": 0,
-   "explicacao": "Hemangioma.",
+   "explicacao": "O **hemangioma** acompanha o **pool sanguíneo**: sangue lento em **lagos vasculares**, com realce tardio **igual ao dos vasos** e sem washout. O hepatocelular teria subida rápida e lavagem.",
    "ref": "Gore & Levine — Perfusão no abdome",
    "img": {
     "src": "img/abd_hemangioma_tc.jpg",
@@ -219,159 +233,172 @@
    }
   },
   {
-   "enunciado": "Função de entrada arterial (AIF) é medida em:",
+   "enunciado": "Na perfusão do pâncreas, a função de entrada arterial foi medida em artéria fina de 3 mm. Qual o erro esperado?",
    "opcoes": [
-    "Artéria grande, como a aorta",
-    "Veia porta apenas",
-    "Baço",
-    "Bexiga"
+    "Pico subestimado por volume parcial",
+    "Pico superestimado por fluxo rápido",
+    "Curva atrasada por refluxo venoso",
+    "Curva invertida por saturação",
+    "Nenhum, pois o calibre não importa"
    ],
    "correta": 0,
-   "explicacao": "AIF.",
+   "explicacao": "A **entrada arterial** é medida em artéria **grande** (aorta), para evitar **volume parcial**. Pico **subestimado** leva a **superestimar** o fluxo do tecido.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "No fígado, além da AIF, a análise usa:",
+   "enunciado": "Por que o cálculo da perfusão do fígado precisa de duas curvas de entrada?",
    "opcoes": [
-    "Entrada portal",
-    "Entrada renal",
-    "Entrada esplênica",
-    "Nenhuma"
+    "Recebe sangue da artéria e da porta",
+    "Recebe sangue de duas artérias renais",
+    "Tem duas veias de drenagem opostas",
+    "Tem dois tipos de célula com contraste",
+    "Tem dois lobos com pressões diferentes"
    ],
    "correta": 0,
-   "explicacao": "Dupla entrada.",
+   "explicacao": "O **modelo de dupla entrada** usa **aorta e veia porta** para separar **fluxo arterial e portal** e calcular o **índice de perfusão hepática**. Usar só a aorta distorce os valores.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Método da inclinação máxima exige:",
+   "enunciado": "Exame de perfusão usou injeção lenta, e o contraste já saía pelas veias antes do pico. Por que o método da inclinação máxima falha?",
    "opcoes": [
-    "Ausência de saída venosa no período analisado",
-    "Fase tardia de 10 min",
-    "Contraste oral",
-    "b alto"
+    "Ele supõe que não há saída venosa",
+    "Ele supõe que o contraste fica no vaso",
+    "Ele supõe que há duas entradas",
+    "Ele supõe que o tecido não realça",
+    "Ele supõe que o T1 é conhecido"
    ],
    "correta": 0,
-   "explicacao": "Maximum slope.",
+   "explicacao": "A **inclinação máxima** calcula o fluxo por **subida do tecido/pico arterial**, sem **saída venosa** no período. Exige **injeção rápida**. A **deconvolução** tolera injeção mais lenta.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Método que calcula a função de resíduo tecidual:",
+   "enunciado": "Qual método separa matematicamente o efeito da injeção do comportamento do tecido?",
    "opcoes": [
     "Deconvolução",
-    "Patlak",
-    "Dixon",
-    "Inclinação máxima"
+    "Inclinação máxima",
+    "Subtração digital",
+    "Análise de Patlak",
+    "Média de regiões"
    ],
    "correta": 0,
-   "explicacao": "Deconvolução.",
+   "explicacao": "A **deconvolução** usa a curva **arterial** e a do **tecido** para obter a **função de resíduo**, que dá **BF, BV e MTT**. É mais sensível a ruído e movimento.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Modelo usado para estimar PS:",
+   "enunciado": "Pesquisador quer estimar permeabilidade supondo que o contraste passa ao interstício sem voltar. Que análise usa essa premissa?",
    "opcoes": [
     "Patlak",
-    "Dixon",
-    "IVIM",
-    "Chemical shift"
+    "Inclinação máxima",
+    "Tofts com kep",
+    "Dupla entrada",
+    "IVIM"
    ],
    "correta": 0,
-   "explicacao": "Patlak.",
+   "explicacao": "O **Patlak** supõe **passagem unidirecional** e gera uma reta: a **inclinação** é a permeabilidade e o **intercepto**, o volume sanguíneo. O **Tofts** inclui a volta (**kep**).",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Curva de realce tipo III na RM:",
+   "enunciado": "Três curvas de realce: (I) subida contínua, (II) platô e (III) queda após o pico. Que ordem de suspeita de malignidade é correta?",
    "opcoes": [
-    "Washout, sugere malignidade",
-    "Progressiva, benigna",
-    "Platô",
-    "Sem realce"
+    "III maior que II, maior que I",
+    "I maior que II, maior que III",
+    "II maior que III, maior que I",
+    "I igual a III, maior que II",
+    "As três têm o mesmo valor"
    ],
    "correta": 0,
-   "explicacao": "Curvas.",
+   "explicacao": "A **III (washout)** sugere **malignidade**, a **II** é intermediária e a **I**, mais benigna. Há **sobreposição**: fibrose e tumores desmoplásicos têm realce progressivo.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "kV mais usado na TC de perfusão:",
+   "enunciado": "Por que a TC de perfusão costuma usar 80 a 100 kV?",
    "opcoes": [
-    "80-100 kV",
-    "140 kV sempre",
-    "40 kV",
-    "Indiferente"
+    "Realça mais o iodo com menos dose",
+    "Penetra melhor em paciente obeso",
+    "Reduz o ruído da imagem final",
+    "Elimina o artefato de movimento",
+    "Permite injetar contraste mais lento"
    ],
    "correta": 0,
-   "explicacao": "kV baixo aumenta realce.",
+   "explicacao": "**Baixo kV** aproxima o feixe da **borda K do iodo**, e o mesmo contraste dá **mais UH**, com dose menor nas várias passagens. O **ruído aumenta**, sobretudo em obesos.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Principal limitação da TC de perfusão:",
+   "enunciado": "Em paciente jovem com exames repetidos, qual limitação da TC de perfusão pesa mais, e que métodos a evitam?",
    "opcoes": [
-    "Dose de radiação",
-    "Custo do contraste oral",
-    "Uso de gadolínio",
-    "Tempo de 1 hora"
+    "Radiação; RM dinâmica e US com contraste",
+    "Radiação; PET-CT e cintilografia",
+    "Contraste iodado; angio-TC de baixa dose",
+    "Resolução baixa; radiografia seriada",
+    "Custo; TC trifásica repetida"
    ],
    "correta": 0,
-   "explicacao": "Dose.",
+   "explicacao": "A **dose** das aquisições repetidas é a **principal limitação**. **RM dinâmica e US com microbolhas** não irradiam. O consenso pede otimizar kV, mAs e número de fases (Miles, 2012).",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Maior problema técnico da perfusão no abdome:",
+   "enunciado": "Mapa de perfusão de nódulo no segmento VIII tem bordas duplicadas e valores absurdos. Qual a causa mais provável?",
    "opcoes": [
-    "Movimento respiratório",
-    "Gordura",
-    "Ferro",
-    "Metal ortopédico"
+    "A respiração tirou o nódulo do pixel",
+    "A função de entrada foi feita na aorta",
+    "O contraste foi injetado muito rápido",
+    "O nódulo tem gordura intracelular",
+    "O kV foi baixo para o paciente"
    ],
    "correta": 0,
-   "explicacao": "Movimento.",
+   "explicacao": "O cálculo supõe que cada pixel vê o **mesmo tecido** o tempo todo. O **movimento respiratório** quebra a curva. **Registro das imagens, faixa abdominal e respiração suave** corrigem.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Para quantificar DCE-MRI é necessário:",
+   "enunciado": "Por que não se converte diretamente o sinal da RM dinâmica em concentração de gadolínio, como se faz com UH e iodo na TC?",
    "opcoes": [
-    "Mapa de T1 basal para converter sinal em concentração",
-    "Difusão",
-    "Contraste oral",
-    "Mapa de ADC"
+    "O sinal não é linear; depende do T1 basal",
+    "O sinal é linear; depende do peso",
+    "O gadolínio não altera o T1 do tecido",
+    "O gadolínio emite sinal próprio",
+    "O sinal só depende do valor de b"
    ],
    "correta": 0,
-   "explicacao": "T1 basal.",
+   "explicacao": "Na TC, a **UH é proporcional ao iodo**. Na RM, a relação é **não linear** e exige **mapa de T1 basal**. Sem ele, só se fazem medidas **semiquantitativas**, como inclinação e pico.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Perfusão por RM sem contraste:",
+   "enunciado": "Paciente com transplante renal e TFG de 15: deseja-se medir a perfusão do enxerto sem contraste. Que técnica usar?",
    "opcoes": [
-    "ASL",
-    "DCE",
-    "DSC com gadolínio",
-    "CEUS"
+    "Marcação dos spins arteriais",
+    "RM dinâmica com gadolínio",
+    "TC de perfusão em baixa dose",
+    "Difusão com b de 1.000",
+    "Espectroscopia de prótons"
    ],
    "correta": 0,
-   "explicacao": "ASL.",
+   "explicacao": "A **ASL (arterial spin labeling)** marca magneticamente a **água do sangue**, sem contraste. O rim, com **fluxo alto**, é bom alvo. O **sinal é baixo** e sofre com movimento.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Adenocarcinoma ductal do pâncreas na perfusão:",
+   "enunciado": "TC de perfusão de lesão na cabeça do pâncreas mostra fluxo e volume muito menores que os do pâncreas ao redor. Qual a causa provável?",
    "opcoes": [
-    "BF e BV baixos",
-    "BF muito alto",
-    "Igual ao parênquima",
-    "Sem dados"
+    "Adenocarcinoma ductal",
+    "Tumor neuroendócrino",
+    "Baço acessório",
+    "Metástase de rim",
+    "Cistoadenoma seroso sólido"
    ],
    "correta": 0,
-   "explicacao": "Hipovascular.",
+   "explicacao": "O **adenocarcinoma ductal** tem **estroma denso e poucos vasos**: **BF e BV baixos**. As outras lesões são **hipervasculares**. A **pancreatite focal** tem queda menos marcada.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "TC (imagem): TNE pancreático com realce. Perfusão dos TNE:",
+   "enunciado": "Observe a TC com neuroendócrino do pâncreas e realce intenso. Que situação faz esse tumor ter perfusão baixa?",
    "opcoes": [
-    "Alta",
-    "Baixa",
-    "Nula",
-    "Igual ao adenocarcinoma"
+    "Grau alto, com fibrose e necrose",
+    "Grau baixo, com menos de 1 cm",
+    "Tumor produtor de insulina pequeno",
+    "Tumor com receptor de somatostatina",
+    "Tumor na cauda, sem metástase"
    ],
    "correta": 0,
-   "explicacao": "TNE hipervascular.",
+   "explicacao": "O **neuroendócrino bem diferenciado** é **muito perfundido**. **Perfusão baixa**, necrose e bordas mal definidas se associam a **grau maior e pior prognóstico**.",
    "ref": "Gore & Levine — Perfusão no abdome",
    "img": {
     "src": "img/abd_tne_pancreas.jpg",
@@ -382,15 +409,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): infarto renal. Na perfusão, o tecido infartado mostra:",
+   "enunciado": "Observe a TC com infarto renal. O que explica a borda fina que ainda realça na periferia da área?",
    "opcoes": [
-    "Ausência de fluxo",
-    "Fluxo aumentado",
-    "Washout",
-    "Hiperemia"
+    "Artérias capsulares preservadas",
+    "Recanalização da artéria renal",
+    "Edema da medular adjacente",
+    "Extravasamento sob a cápsula",
+    "Realce tardio do tecido morto"
    ],
    "correta": 0,
-   "explicacao": "Infarto.",
+   "explicacao": "O tecido infartado tem **fluxo zero**. O **sinal da borda cortical** vem de **colaterais capsulares** e ajuda a separar infarto de **pielonefrite**. Aparece após algumas horas ou dias.",
    "ref": "Gore & Levine — Perfusão no abdome",
    "img": {
     "src": "img/tc_infarto_renal.jpg",
@@ -401,99 +429,107 @@
    }
   },
   {
-   "enunciado": "Carcinoma renal de células claras na perfusão:",
+   "enunciado": "Massa renal com fluxo muito alto e outra com fluxo baixo e realce lento. Qual par de subtipos combina?",
    "opcoes": [
-    "Hipervascular, BF alto",
-    "Hipovascular",
-    "Sem realce",
-    "Igual a cisto"
+    "Células claras e papilar",
+    "Papilar e células claras",
+    "Cromófobo e células claras",
+    "Papilar e oncocitoma",
+    "Cisto simples e papilar"
    ],
    "correta": 0,
-   "explicacao": "CCR.",
+   "explicacao": "O **de células claras** tem rica rede vascular (via do **VHL/VEGF**): fluxo **alto**. O **papilar** é **hipovascular**. O oncocitoma também pode ter fluxo alto.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Consenso ECMC 2012 sobre DCE-CT:",
+   "enunciado": "Oncologista pergunta se a TC dinâmica já pode ser usada como desfecho em ensaios. O que concluiu o consenso de Miles et al. (2012)?",
    "opcoes": [
-    "Atingiu maturidade técnica para ensaios terapêuticos em oncologia",
-    "É experimental sem utilidade",
-    "Substitui o RECIST",
-    "Contraindicada"
+    "Sim; há maturidade técnica para ensaios",
+    "Não; falta qualquer padrão de medida",
+    "Sim; substitui o RECIST na rotina",
+    "Não; a dose impede uso em humanos",
+    "Sim; dispensa controle de qualidade"
    ],
    "correta": 0,
-   "explicacao": "Miles 2012.",
+   "explicacao": "O grupo considerou que a **TC dinâmica** tem **maturidade técnica para ensaios terapêuticos em oncologia**, com **controle de qualidade** e protocolo definido. Não propôs trocar o RECIST na rotina.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Itens das diretrizes ECMC 2012:",
+   "enunciado": "Centro quer aderir ao consenso de TC dinâmica (Miles, 2012). Qual item faz parte das diretrizes?",
    "opcoes": [
-    "Controle de qualidade, dosimetria, aquisição, terminologia e relatório",
-    "Apenas o contraste",
-    "Somente o laudo",
-    "Somente o software"
+    "Terminologia e unidades padronizadas",
+    "Valor único de fluxo que define câncer",
+    "Dose de contraste igual para todos",
+    "Uso de um só modelo de aparelho",
+    "Biópsia obrigatória após cada exame"
    ],
    "correta": 0,
-   "explicacao": "Miles 2012.",
+   "explicacao": "As diretrizes tratam de **aparelho, controle de qualidade, dosimetria, preparo, contraste, aquisição, terminologia, processamento e relatório**. Não fixam um corte diagnóstico.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Por que a perfusão complementa o RECIST:",
+   "enunciado": "Metástases tratadas com bevacizumabe: RECIST estável, porém com menos realce. Por que o RECIST não captou o efeito?",
    "opcoes": [
-    "RECIST mede só diâmetro; perfusão mostra efeito vascular",
-    "RECIST mede perfusão",
-    "Perfusão mede diâmetro",
-    "São iguais"
+    "Mede só o maior diâmetro",
+    "Mede só o volume total",
+    "Mede só a densidade média",
+    "Mede só a captação de glicose",
+    "Mede só o número de lesões"
    ],
    "correta": 0,
-   "explicacao": "Funcional.",
+   "explicacao": "O **RECIST** usa **diâmetro**, e fármacos **antiangiogênicos** causam mudança **funcional** antes. **Choi** (densidade), **mRECIST** (realce) e **perfusão** complementam.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "PI-RADS v2.1: papel da DCE:",
+   "enunciado": "Lesão da zona periférica da próstata tem escore 3 na difusão e realce focal precoce. Qual a categoria final no PI-RADS v2.1?",
    "opcoes": [
-    "Eleva lesão da zona periférica de 3 para 4 quando positiva",
-    "Define categoria na zona de transição",
-    "É a sequência dominante",
-    "Foi abolida"
+    "4",
+    "3",
+    "5",
+    "2",
+    "1"
    ],
    "correta": 0,
-   "explicacao": "Turkbey 2019.",
+   "explicacao": "A **DCE positiva** sobe a zona **periférica** de **3 para 4**. Na zona de **transição**, a sequência principal é o **T2**, e a difusão é que pode mudar a categoria. A DCE não a altera.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "ESUR 2026 (cânceres uterinos): protocolo de RM inclui:",
+   "enunciado": "Protocolo de RM para câncer do endométrio. Segundo a ESUR (Ninkova, 2026), quais sequências compõem a base?",
    "opcoes": [
-    "T2 de alta resolução, difusão e DCE quando apropriado",
-    "Só T1",
-    "Só TC",
-    "Só PET"
+    "T2 de alta resolução e difusão, com DCE se apropriado",
+    "T1 em fase e fora de fase, com T2* se apropriado",
+    "T2 single-shot e CPRM, com difusão se apropriada",
+    "T1 com gadoxetato e fase hepatobiliar",
+    "Difusão isolada, sem sequência anatômica"
    ],
    "correta": 0,
-   "explicacao": "Ninkova 2026.",
+   "explicacao": "O protocolo é **multiparamétrico**: **T2 de alta resolução**, no plano do útero, **difusão** e **DCE quando apropriada**, útil para medir **invasão do miométrio**.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "ESUR 2026: maior acurácia para linfonodos e metástases no câncer de colo:",
+   "enunciado": "Câncer do colo de 5 cm na RM. Para linfonodos e metástases à distância, qual exame a ESUR (2026) aponta como o de maior acurácia?",
    "opcoes": [
-    "PET-FDG",
-    "US",
-    "Radiografia",
-    "TC sem contraste"
+    "PET com FDG",
+    "TC com contraste",
+    "RM com difusão",
+    "US transvaginal",
+    "Cintilografia óssea"
    ],
    "correta": 0,
-   "explicacao": "Ninkova 2026.",
+   "explicacao": "A **RM** é a escolha para o **tumor local**, e a **PET com FDG** tem a **maior acurácia** para **linfonodos e metástases**. A TC fica para avaliação sistêmica (Ninkova, 2026).",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "CEUS (imagem) de CHC. Vantagem do CEUS quantitativo:",
+   "enunciado": "Observe o US com contraste de um hepatocelular. Que limitação o método tem ao quantificar a perfusão, em relação à TC?",
    "opcoes": [
-    "Sem radiação e sem nefrotoxicidade",
-    "Usa iodo",
-    "Exige gadolínio",
-    "Mede ADC"
+    "Avalia um plano ou lesão por vez",
+    "Expõe o paciente à radiação",
+    "Usa contraste tóxico para o rim",
+    "Não registra a fase arterial",
+    "Mede o contraste no interstício"
    ],
    "correta": 0,
-   "explicacao": "CEUS.",
+   "explicacao": "O **US com microbolhas** não irradia nem é **nefrotóxico**, com ótima resolução **temporal**. Limites: **uma região por injeção**, dependência de **janela** e do operador, e ausência de PS, por ser intravascular.",
    "ref": "Gore & Levine — Perfusão no abdome",
    "img": {
     "src": "img/us_ceus_chc.jpg",
@@ -504,27 +540,29 @@
    }
   },
   {
-   "enunciado": "Toda TC multifásica do fígado é uma perfusão simplificada porque:",
+   "enunciado": "Um nódulo realça na fase arterial, lava na portal e tem cápsula tardia. Que propriedade fisiológica está por trás do washout?",
    "opcoes": [
-    "O realce arterial/portal/tardio traduz a vascularização",
-    "Mede ADC",
-    "Usa ASL",
-    "Mede gordura"
+    "Perda do suprimento portal no nódulo",
+    "Aumento do suprimento portal no nódulo",
+    "Captação do contraste por hepatócitos",
+    "Retenção de contraste na fibrose",
+    "Trombose das artérias do nódulo"
    ],
    "correta": 0,
-   "explicacao": "LI-RADS.",
+   "explicacao": "Na hepatocarcinogênese, o nódulo **perde tratos portais** e ganha **artérias**: realça antes e fica **escuro** quando o fígado recebe contraste pela porta. A TC multifásica é uma **perfusão simplificada**.",
    "ref": "Gore & Levine — Perfusão no abdome"
   },
   {
-   "enunciado": "Pancreatite aguda grave: perfusão muito reduzida na fase precoce pode:",
+   "enunciado": "No primeiro dia de pancreatite grave, a TC comum não mostra necrose, mas a perfusão mostra área com fluxo muito baixo. O que isso prevê?",
    "opcoes": [
-    "Antecipar necrose",
-    "Indicar edema simples",
-    "Indicar tumor",
-    "Não ter significado"
+    "Evolução para necrose nessa área",
+    "Formação de pseudocisto em 24 horas",
+    "Resolução sem sequelas",
+    "Presença de carcinoma oculto",
+    "Hemorragia no retroperitônio"
    ],
    "correta": 0,
-   "explicacao": "Necrose.",
+   "explicacao": "A **isquemia** precede a **necrose**, que a TC comum define melhor após **72 horas**. A perfusão pode **antecipar**, mas não é rotina, e raramente muda a conduta inicial.",
    "ref": "Gore & Levine — Perfusão no abdome"
   }
  ],

@@ -4,63 +4,68 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Difusão no abdome.\n- Koh DM, Collins DJ. Diffusion-weighted MRI in the body: applications and challenges in oncology. AJR Am J Roentgenol. 2007;188(6):1622-1635. doi:10.2214/AJR.06.1403\n- Taouli B, Koh DM. Diffusion-weighted MR imaging of the liver. Radiology. 2010;254(1):47-66. doi:10.1148/radiol.09090021\n- Padhani AR, Liu G, Koh DM, et al. Diffusion-weighted magnetic resonance imaging as a cancer biomarker: consensus and recommendations. Neoplasia. 2009;11(2):102-125. doi:10.1593/neo.81328\n- De Visschere P, Bertolotto M, Belfield J, et al. Abdominopelvic imaging in the follow-up of testicular germ-cell tumors in adults: recommendations of the Scrotal and Penile Imaging Working Group of the European Society of Urogenital Radiology. Eur Radiol. 2025;35(7):4057-4067. doi:10.1007/s00330-025-11380-z\n",
  "questoes": [
   {
-   "enunciado": "A DWI mede:",
+   "enunciado": "Em qual destes meios a água se move com mais liberdade e perde mais sinal quando o valor de b aumenta?",
    "opcoes": [
-    "Movimento browniano das moléculas de água",
-    "Fluxo sanguíneo arterial",
-    "Concentração de ferro",
-    "Gordura intracelular"
+    "Bile dentro da vesícula",
+    "Pus dentro de abscesso",
+    "Linfonodo com linfoma",
+    "Baço de pessoa sadia",
+    "Implante peritoneal sólido"
    ],
    "correta": 0,
-   "explicacao": "Difusão.",
+   "explicacao": "A difusão mede o **movimento browniano**. Em **líquido simples** ele é livre: o sinal **cai rápido** com o b e o **ADC é alto**. Pus e tecido celular limitam o movimento.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Fatores teciduais que restringem a difusão:",
+   "enunciado": "Após quimioterapia eficaz, o ADC do tumor sobe antes da redução de tamanho. O que mudou no tecido?",
    "opcoes": [
-    "Alta celularidade e membranas íntegras",
-    "Edema e líquido livre",
-    "Necrose",
-    "Cistos"
+    "Membranas rompidas e menos células",
+    "Membranas íntegras e mais células",
+    "Mais fibrose e menos água livre",
+    "Mais gordura dentro das células",
+    "Mais vasos e menos interstício"
    ],
    "correta": 0,
-   "explicacao": "Celularidade.",
+   "explicacao": "A restrição vem de **alta celularidade e membranas íntegras**. A **morte celular** amplia o espaço extracelular, e a água se move mais: **ADC maior**. Fibrose tende a reduzi-lo.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "O valor b expressa:",
+   "enunciado": "O operador aumenta o valor de b de 400 para 1.000. O que muda na imagem do abdome?",
    "opcoes": [
-    "Força e duração dos gradientes de difusão",
-    "Tempo de eco",
-    "Espessura de corte",
-    "Campo magnético"
+    "Mais peso em difusão e menos sinal",
+    "Mais peso em difusão e mais sinal",
+    "Menos peso em difusão e mais sinal",
+    "Menos distorção e mais resolução",
+    "Mais influência da perfusão capilar"
    ],
    "correta": 0,
-   "explicacao": "b.",
+   "explicacao": "O **b** depende da **força, duração e intervalo** dos gradientes. Quanto maior, **mais ponderação**, **menos sinal** e mais ruído. A **perfusão** influencia os valores **baixos**.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Restrição verdadeira à difusão:",
+   "enunciado": "Três lesões: (1) clara em b alto, ADC baixo; (2) clara em b alto, ADC alto; (3) escura nos dois. Qual tem restrição verdadeira?",
    "opcoes": [
-    "Sinal alto em b alto e ADC baixo",
-    "Sinal baixo em b alto e ADC alto",
-    "Sinal alto em ambos",
-    "Sinal baixo em ambos"
+    "Apenas a 1",
+    "Apenas a 2",
+    "Apenas a 3",
+    "A 1 e a 2",
+    "A 1 e a 3"
    ],
    "correta": 0,
-   "explicacao": "Restrição.",
+   "explicacao": "A **1** é **restrição**. A **2** é **T2 shine-through**, comum em cistos e hemangiomas. A **3** é **T2 blackout**, por ferro, fibrose ou sangue. O **mapa de ADC** é indispensável.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "RM (imagem) DWI de adenocarcinoma do duodeno. Para confirmar restrição verdadeira deve-se:",
+   "enunciado": "Observe a difusão com lesão clara no duodeno. Se o ADC da lesão fosse alto, qual seria a leitura?",
    "opcoes": [
-    "Avaliar o mapa de ADC",
-    "Avaliar só o b alto",
-    "Ignorar o ADC",
-    "Avaliar o T1 fora de fase"
+    "Líquido no lúmen, com efeito de T2",
+    "Tumor muito celular da parede",
+    "Linfonodo metastático vizinho",
+    "Hematoma subagudo da parede",
+    "Fibrose depois de radioterapia"
    ],
    "correta": 0,
-   "explicacao": "ADC.",
+   "explicacao": "Sinal alto com **ADC alto** é efeito do **T2 longo**, como **líquido** no duodeno. O **adenocarcinoma** tem **ADC baixo** e corresponde a parede espessa no T2.",
    "ref": "Gore & Levine — Difusão no abdome",
    "img": {
     "src": "img/rm_dwi_adenocarcinoma_duodeno.jpg",
@@ -71,15 +76,16 @@
    }
   },
   {
-   "enunciado": "RM (imagem): mapa de ADC. Em lesão com restrição verdadeira o ADC é:",
+   "enunciado": "Observe o mapa de ADC com lesão escura do duodeno. Antes de concluir por restrição, que outra causa de sinal baixo no ADC deve ser descartada no T2?",
    "opcoes": [
-    "Baixo (escuro)",
-    "Alto (claro)",
-    "Igual à água",
-    "Ausente"
+    "Material muito escuro, como ferro ou sangue",
+    "Material muito claro, como água",
+    "Gordura mal suprimida do mesentério",
+    "Movimento da peristalse duodenal",
+    "Contraste oral de baixa concentração"
    ],
    "correta": 0,
-   "explicacao": "ADC.",
+   "explicacao": "No **T2 blackout**, o sinal é tão baixo (**hemossiderina, fibrose, gás**) que o ADC fica **falsamente baixo**, sem brilho em b alto. **Restrição** exige os dois achados.",
    "ref": "Gore & Levine — Difusão no abdome",
    "img": {
     "src": "img/rm_adc_adenocarcinoma_duodeno.jpg",
@@ -90,159 +96,172 @@
    }
   },
   {
-   "enunciado": "ADC calculado com b muito baixo superestima a difusão por causa de:",
+   "enunciado": "ADC do fígado calculado com b de 0 e 100 deu valor maior que com b de 200 e 800. Por quê?",
    "opcoes": [
-    "Perfusão capilar (pseudodifusão)",
-    "Gordura",
-    "Ferro",
-    "Movimento cardíaco"
+    "O sangue dos capilares soma sinal perdido",
+    "O ferro do fígado reduz o sinal inicial",
+    "A gordura do fígado eleva o sinal final",
+    "O ruído predomina nos valores baixos",
+    "O movimento respiratório some em b baixo"
    ],
    "correta": 0,
-   "explicacao": "IVIM.",
+   "explicacao": "Em **b menor que 100 a 150**, o **sangue nos capilares** se comporta como difusão rápida (**pseudodifusão**) e **superestima o ADC**. Por isso se usam valores acima de 100.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Modelo que separa difusão verdadeira e perfusão:",
+   "enunciado": "Pesquisador quer separar o quanto da queda de sinal se deve ao sangue e quanto à água do tecido, sem contraste. Que modelo usar?",
    "opcoes": [
-    "IVIM",
-    "Dixon",
-    "PDFF",
-    "ASL"
+    "IVIM, com vários valores de b baixos",
+    "Curtose, com vários valores de b altos",
+    "Tofts, com função de entrada arterial",
+    "Patlak, com medida de permeabilidade",
+    "Dixon, com ecos em fase e fora de fase"
    ],
    "correta": 0,
-   "explicacao": "IVIM.",
+   "explicacao": "O **IVIM** usa **vários b**, sobretudo abaixo de 200, e fornece **D** (difusão), **D*** (pseudodifusão) e **f** (fração de perfusão). A **curtose** usa b muito altos.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Sequência básica da DWI no abdome:",
+   "enunciado": "Por que a difusão do abdome usa EPI single-shot com supressão de gordura?",
    "opcoes": [
-    "EPI single-shot com saturação de gordura",
-    "Spin-eco convencional",
-    "Gradiente-eco 3D T1",
-    "FLAIR"
+    "Congela o movimento e evita desvio da gordura",
+    "Aumenta a resolução e elimina a distorção",
+    "Elimina a suscetibilidade e o ruído",
+    "Mede o realce e a permeabilidade",
+    "Permite apneia longa e cortes finos"
    ],
    "correta": 0,
-   "explicacao": "EPI.",
+   "explicacao": "A **EPI single-shot** lê a imagem em **frações de segundo**. A **gordura** sofre grande **desvio químico** nessa sequência e deve ser suprimida. O preço é **distorção** e baixa resolução.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Valores de b típicos no abdome:",
+   "enunciado": "Serviço quer um protocolo de difusão para fígado. Que conjunto de valores de b é adequado?",
    "opcoes": [
-    "0-50, 400-500 e 800-1000 s/mm²",
-    "5000 s/mm² apenas",
-    "Somente 0",
-    "10-20"
+    "50, 400 e 800",
+    "0, 10 e 20",
+    "0, 50 e 100",
+    "1.500, 2.000 e 3.000",
+    "2.000, 2.500 e 3.000"
    ],
    "correta": 0,
-   "explicacao": "b.",
+   "explicacao": "Usam-se **0 a 50** (detecção), **400 a 500** e **800 a 1.000** (caracterização e ADC). No fígado, de **T2 curto**, valores muito altos ficam sem sinal. Próstata usa 1.400 ou mais.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Consenso NCI (2009) para ADC monoexponencial:",
+   "enunciado": "Qual par de valores de b atende ao consenso de 2009 (Padhani) para calcular ADC monoexponencial?",
    "opcoes": [
-    "Ao menos 2 b: um > 100 e outro entre 500 e 1000",
-    "Só b 0",
-    "Um único b de 50",
-    "b acima de 3000"
+    "150 e 800",
+    "0 e 50",
+    "0 e 100",
+    "50 e 100",
+    "1.200 e 2.000"
    ],
    "correta": 0,
-   "explicacao": "Padhani 2009.",
+   "explicacao": "São pelo menos **dois valores**: um **acima de 100** e outro **entre 500 e 1.000**. Assim se reduz o efeito da **perfusão** nos valores baixos e do **ruído** nos muito altos.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Consenso NCI sobre respiração:",
+   "enunciado": "Para medir ADC em ensaio clínico, que estratégia de respiração o consenso de 2009 (Padhani) considera melhor?",
    "opcoes": [
-    "Respiração livre com múltiplas aquisições é superior a gating complexo",
-    "Apneia obrigatória",
-    "Gating sempre",
-    "Indiferente"
+    "Respiração livre com várias médias",
+    "Uma apneia única de 25 segundos",
+    "Sincronização complexa pelo diafragma",
+    "Apneias curtas em inspiração variável",
+    "Respiração assistida por ventilador"
    ],
    "correta": 0,
-   "explicacao": "Padhani 2009.",
+   "explicacao": "A **respiração livre com múltiplas aquisições** foi considerada **superior** às técnicas complexas de sincronização, pela **relação sinal-ruído e reprodutibilidade** do ADC.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Limitação da DWI EPI:",
+   "enunciado": "Difusão da pelve com reto cheio de gás mostra a parede anterior deformada. O que reduz o problema?",
    "opcoes": [
-    "Distorção e artefatos de suscetibilidade",
-    "Alta resolução espacial",
-    "Uso de contraste",
-    "Radiação"
+    "Esvaziar o gás do reto",
+    "Aumentar o valor de b",
+    "Passar de 1,5 T para 3 T",
+    "Aumentar o tempo de eco",
+    "Retirar a supressão de gordura"
    ],
    "correta": 0,
-   "explicacao": "EPI.",
+   "explicacao": "A **EPI** é muito sensível à **suscetibilidade** na interface com **gás e metal**. Ajudam **esvaziar o reto, TE curto, imagem paralela e segmentação da leitura**. Em 3 T, o artefato cresce.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Artefato de pulsação cardíaca na DWI afeta mais:",
+   "enunciado": "O lobo esquerdo do fígado perdeu sinal na difusão e o ADC ficou alto, sem lesão no T2. Qual a causa?",
    "opcoes": [
-    "Lobo esquerdo do fígado",
-    "Rim direito",
-    "Baço inferior",
-    "Pelve"
+    "Movimento transmitido pelo coração",
+    "Esteatose focal junto ao falciforme",
+    "Fibrose do segmento lateral",
+    "Trombose do ramo portal esquerdo",
+    "Sobrecarga de ferro localizada"
    ],
    "correta": 0,
-   "explicacao": "Coração.",
+   "explicacao": "A **pulsação cardíaca** causa perda de sinal no **lobo esquerdo** e **ADC falsamente alto**, e pode **esconder metástases**. Direções extras e sincronização cardíaca ajudam.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Técnica de campo de visão reduzido na DWI:",
+   "enunciado": "Tumor pequeno da cabeça do pâncreas não se define na difusão convencional. Que técnica melhora o detalhe?",
    "opcoes": [
-    "ZOOMit/FOCUS",
-    "Dixon",
-    "SPIR",
-    "HASTE"
+    "Campo de visão reduzido",
+    "Matriz menor com corte espesso",
+    "Valor de b acima de 2.000",
+    "Supressão de sinal do sangue",
+    "Uso de gadolínio antes da difusão"
    ],
    "correta": 0,
-   "explicacao": "rFOV.",
+   "explicacao": "O **campo reduzido** (excitação seletiva) permite **pixels menores** com **menos distorção** e sem dobra. Útil em pâncreas, próstata, reto e colo uterino. Perde-se sinal e cobertura.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "T2 shine-through:",
+   "enunciado": "Hemangioma hepático brilha em b de 800. Como ele se comporta no ADC em comparação a uma metástase sólida?",
    "opcoes": [
-    "Brilho em b alto por T2 longo, ADC normal/alto",
-    "ADC baixo verdadeiro",
-    "Escuro em b alto",
-    "Gordura"
+    "ADC mais alto que o da metástase",
+    "ADC mais baixo que o da metástase",
+    "ADC igual, por isso não ajuda",
+    "ADC nulo, por ausência de água",
+    "ADC negativo, por fluxo lento"
    ],
    "correta": 0,
-   "explicacao": "Shine-through.",
+   "explicacao": "O brilho do hemangioma tem contribuição do **T2 longo** (**shine-through**), com ADC em geral **maior** que o do tumor sólido. Há sobreposição, e o **realce dinâmico** decide.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "T2 blackout:",
+   "enunciado": "Nódulo em fígado com sobrecarga de ferro aparece escuro em b de 800 e escuro no ADC. O que isso significa?",
    "opcoes": [
-    "Escuro em b alto e ADC por T2 muito curto",
-    "Brilho por T2 longo",
-    "Restrição verdadeira",
-    "Gordura"
+    "T2 blackout, sem prova de restrição",
+    "Restrição verdadeira de tumor",
+    "T2 shine-through de cisto",
+    "Necrose com difusão livre",
+    "Perfusão aumentada do nódulo"
    ],
    "correta": 0,
-   "explicacao": "Blackout.",
+   "explicacao": "Com **T2 ou T2* muito curto** (ferro, fibrose), falta sinal em **todas** as imagens, e o ADC é **enganosamente baixo**. Nódulo **siderótico** é benigno na maioria.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Órgão com restrição fisiológica à difusão:",
+   "enunciado": "Qual órgão aparece normalmente mais claro em b de 800 e serve de comparação para lesões abdominais?",
    "opcoes": [
     "Baço",
-    "Vesícula",
-    "Cisto renal",
-    "Bexiga cheia"
+    "Fígado",
+    "Pâncreas",
+    "Rim",
+    "Estômago"
    ],
    "correta": 0,
-   "explicacao": "Fisiológico.",
+   "explicacao": "O **baço** tem polpa branca **celular** e **T2 mais longo** que o fígado: é o mais claro. **Linfonodos, testículos, endométrio e medula em jovens** também restringem.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Outra estrutura com restrição fisiológica:",
+   "enunciado": "RM mostra vários linfonodos inguinais de 6 mm, claros em b alto e com hilo de gordura, em paciente sem câncer. Como relatar?",
    "opcoes": [
-    "Linfonodos",
-    "Líquor",
-    "Bile",
-    "Urina"
+    "Aspecto normal na difusão",
+    "Suspeita de linfoma folicular",
+    "Metástase de sítio oculto",
+    "Infecção por micobactéria",
+    "Biópsia do maior linfonodo"
    ],
    "correta": 0,
-   "explicacao": "Linfonodos.",
+   "explicacao": "**Linfonodos normais** têm **restrição**, por serem celulares. **Forma, tamanho e hilo de gordura** definem suspeita. A difusão **localiza**, não caracteriza.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
@@ -266,99 +285,107 @@
    }
   },
   {
-   "enunciado": "Abscesso × tumor necrótico na DWI:",
+   "enunciado": "Lesão hepática de 5 cm com realce em anel. O centro é muito claro em b de 800 e tem ADC de 0,6. O que é mais provável?",
    "opcoes": [
-    "Pus restringe; necrose tumoral não",
-    "Ambos restringem igual",
-    "Necrose restringe mais",
-    "Nenhum restringe"
+    "Abscesso piogênico",
+    "Metástase com necrose",
+    "Cisto hemorrágico antigo",
+    "Hemangioma com cicatriz",
+    "Hepatocelular com gordura"
    ],
    "correta": 0,
-   "explicacao": "Diferença.",
+   "explicacao": "O **pus viscoso** restringe no **centro**. Na **metástase necrótica**, o centro tem **ADC alto**, e a **borda** celular restringe. Há sobreposição, e clínica e punção decidem.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Tumores malignos com pouca restrição:",
+   "enunciado": "Tumor maligno do cólon com lagos de mucina tem ADC alto. Que erro essa característica pode causar após o tratamento?",
    "opcoes": [
-    "Mucinosos e necróticos",
-    "Linfoma",
-    "Tumores de pequenas células",
-    "Metástases sólidas celulares"
+    "Confundir mucina sem células com tumor",
+    "Confundir fibrose com gordura",
+    "Confundir edema com linfonodo",
+    "Confundir gás com calcificação",
+    "Confundir necrose com sangue"
    ],
    "correta": 0,
-   "explicacao": "Mucina.",
+   "explicacao": "Tumores **mucinosos** restringem **pouco**. Após tratamento, a **mucina acelular** segue clara em T2 e com ADC alto, e pode ser **resposta completa**. A difusão ajuda menos nesses casos.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Sequência isolada mais sensível para metástases hepáticas pequenas:",
+   "enunciado": "Paciente com câncer de cólon não pode receber contraste. Qual sequência isolada detecta mais metástases hepáticas menores que 1 cm?",
    "opcoes": [
-    "DWI (b baixo/intermediário)",
-    "T1 sem contraste",
-    "T2 HASTE",
-    "Fora de fase"
+    "Difusão com b baixo ou intermediário",
+    "T1 em fase e fora de fase",
+    "T2 single-shot sem supressão",
+    "T2* com vários ecos",
+    "T1 com saturação de gordura"
    ],
    "correta": 0,
-   "explicacao": "DWI.",
+   "explicacao": "Na **difusão com b baixo ou intermediário**, os **vasos ficam escuros** e as lesões, claras. Supera o T2 e o T1 sem contraste. Subcapsulares e do lobo esquerdo podem escapar.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Maior sensibilidade para metástases hepáticas:",
+   "enunciado": "Antes de ressecar metástases colorretais, o cirurgião quer a detecção mais sensível de lesões pequenas. Qual combinação pedir?",
    "opcoes": [
-    "DWI + fase hepatobiliar do gadoxetato",
-    "TC sem contraste",
-    "US",
-    "Radiografia"
+    "Difusão com gadoxetato em fase hepatobiliar",
+    "Difusão com T2 sem uso de contraste",
+    "TC portal com imagem de baixa energia",
+    "PET com FDG e TC sem contraste",
+    "US com Doppler e elastografia"
    ],
    "correta": 0,
-   "explicacao": "Combinação.",
+   "explicacao": "**Difusão e fase hepatobiliar** juntas têm a **maior sensibilidade**, sobretudo abaixo de **1 cm**: uma mostra celularidade e a outra, falta de hepatócitos. Muda o plano cirúrgico.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Cistos e hemangiomas hepáticos no ADC:",
+   "enunciado": "Três lesões hepáticas têm ADC (×10⁻³ mm²/s) de 2,8, 1,8 e 0,9. Qual sequência de diagnósticos é a mais coerente?",
    "opcoes": [
-    "ADC alto",
-    "ADC muito baixo",
-    "ADC zero",
-    "Sem sinal"
+    "Cisto, hemangioma, metástase",
+    "Metástase, cisto, hemangioma",
+    "Hemangioma, metástase, cisto",
+    "Cisto, metástase, hemangioma",
+    "Metástase, hemangioma, cisto"
    ],
    "correta": 0,
-   "explicacao": "ADC alto.",
+   "explicacao": "O **cisto** tem o ADC **mais alto**, o **hemangioma**, intermediário a alto, e a **metástase sólida**, baixo. Faixas se sobrepõem, e hiperplasia nodular focal e adenoma ficam no meio.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "No LI-RADS, a restrição à difusão é:",
+   "enunciado": "Nódulo de 15 mm em cirrótico: sem realce arterial, com restrição à difusão. Pelo LI-RADS, o que a restrição permite?",
    "opcoes": [
-    "Característica auxiliar de malignidade",
-    "Critério maior",
-    "Critério de benignidade",
-    "Irrelevante"
+    "Subir a categoria até LR-4 no máximo",
+    "Subir a categoria direto para LR-5",
+    "Substituir o washout como critério maior",
+    "Classificar como LR-M de imediato",
+    "Excluir carcinoma hepatocelular"
    ],
    "correta": 0,
-   "explicacao": "Auxiliar.",
+   "explicacao": "A **restrição** é **característica auxiliar** de malignidade: sobe **uma** categoria, **até LR-4**. **LR-5** depende dos critérios **maiores**. Restrição em alvo é que sugere LR-M.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Avaliação de fibrose pelo ADC hepático:",
+   "enunciado": "Clínico pergunta se o ADC do fígado pode acompanhar a fibrose no lugar da biópsia. O que responder?",
    "opcoes": [
-    "Pouco reprodutível; elastografia é preferida",
-    "Padrão-ouro",
-    "Melhor que biópsia",
-    "Impossível"
+    "Preferir elastografia; o ADC varia muito",
+    "Usar o ADC; ele supera a elastografia",
+    "Usar o ADC; ele não sofre com ferro",
+    "Preferir a biópsia; não há alternativa",
+    "Preferir o T2; ele mede colágeno"
    ],
    "correta": 0,
-   "explicacao": "Fibrose.",
+   "explicacao": "O ADC tende a **cair** na fibrose, mas **perfusão, gordura e ferro** interferem, com **baixa reprodutibilidade**. A **elastografia por RM ou US** é o método não invasivo preferido.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "RM e PET (imagem): linfoma pancreático. Linfoma na DWI:",
+   "enunciado": "Observe a RM e a PET de linfoma no pâncreas. O que, no tecido, explica o ADC tão baixo desse tumor?",
    "opcoes": [
-    "Restrição acentuada (muito celular)",
-    "Sem restrição",
-    "Gordura",
-    "Ferro"
+    "Células densas e pouco interstício",
+    "Fibrose densa e poucos vasos",
+    "Necrose extensa e muita água",
+    "Mucina abundante e poucas células",
+    "Gordura intracelular em excesso"
    ],
    "correta": 0,
-   "explicacao": "Linfoma.",
+   "explicacao": "O **linfoma** tem células **pequenas, compactas**, com pouco citoplasma e estroma: ADC entre os **mais baixos**. O **adenocarcinoma** restringe por fibrose e células, em menor grau.",
    "ref": "Gore & Levine — Difusão no abdome",
    "img": {
     "src": "img/rm_pet_linfoma_pancreas.jpg",
@@ -369,147 +396,159 @@
    }
   },
   {
-   "enunciado": "Pancreatite autoimune na DWI:",
+   "enunciado": "Pâncreas aumentado, com restrição difusa e IgG4 alta. Após quatro semanas de corticoide, o que se espera na difusão?",
    "opcoes": [
-    "Restrição intensa que tende a normalizar com corticoide",
-    "Sem restrição",
-    "Gordura",
-    "Calcificação"
+    "Queda do brilho e aumento do ADC",
+    "Aumento do brilho e queda do ADC",
+    "Nenhuma mudança por seis meses",
+    "Surgimento de necrose com ADC alto",
+    "Restrição limitada à cabeça"
    ],
    "correta": 0,
-   "explicacao": "PAI.",
+   "explicacao": "Na **pancreatite autoimune**, o infiltrado inflamatório restringe e **normaliza com corticoide**, em paralelo à redução de tamanho. **Falta de resposta** deve levantar **câncer**.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Doença de Crohn ativa na enterografia por RM:",
+   "enunciado": "Entero-RM sem contraste em gestante com Crohn. Que achado sustenta inflamação ativa?",
    "opcoes": [
-    "Segmentos inflamados restringem",
-    "Nunca restringem",
-    "Só a gordura restringe",
-    "DWI é contraindicada"
+    "Segmento espesso com restrição à difusão",
+    "Segmento distendido com ADC alto",
+    "Alça colapsada clara, sem espessamento",
+    "Linfonodos de 5 mm claros em b alto",
+    "Gordura submucosa escura com supressão"
    ],
    "correta": 0,
-   "explicacao": "Crohn.",
+   "explicacao": "A **difusão** substitui parte da informação do **gadolínio**, evitado na gravidez. **Espessura, edema em T2 e restrição** indicam atividade. Alça **colapsada** restringe sem doença.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Câncer de reto após quimiorradioterapia: ausência de restrição no leito sugere:",
+   "enunciado": "RM oito semanas após quimiorradioterapia por câncer do reto: leito escuro em T2, sem foco claro em b alto. O que mais é preciso para propor conduta sem cirurgia?",
    "opcoes": [
-    "Resposta completa",
-    "Tumor viável",
-    "Abscesso",
-    "Linfoma"
+    "Toque e endoscopia sem tumor",
+    "PET-CT com captação leve no leito",
+    "CEA acima do valor inicial",
+    "Biópsia com displasia de alto grau",
+    "Linfonodo mesorretal de 9 mm"
    ],
    "correta": 0,
-   "explicacao": "Resposta.",
+   "explicacao": "**T2 escuro** (fibrose) **sem restrição** sugere **resposta completa**. A vigilância ativa exige também **toque e endoscopia** normais e seguimento rigoroso. Linfonodo suspeito a contraindica.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Implantes peritoneais na DWI:",
+   "enunciado": "Por que implantes peritoneais ficam tão evidentes na difusão em paciente com ascite?",
    "opcoes": [
-    "Brilhantes em b alto contra fundo escuro",
-    "Invisíveis",
-    "Escuros em b alto",
-    "Só vistos na TC"
+    "O líquido e a gordura perdem sinal",
+    "O líquido e a gordura ganham sinal",
+    "O gadolínio se acumula nos implantes",
+    "O movimento das alças fica maior",
+    "O peritônio normal também brilha"
    ],
    "correta": 0,
-   "explicacao": "Carcinomatose.",
+   "explicacao": "Em **b alto**, **ascite, conteúdo intestinal e gordura** ficam **escuros**, e os implantes celulares, **claros**. Implantes **mucinosos** podem não aparecer. Compara-se com T2 e fase tardia.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "DWI e linfonodos:",
+   "enunciado": "Linfonodo pélvico de 9 mm tem ADC baixo em paciente com câncer do colo. O que o ADC permite afirmar?",
    "opcoes": [
-    "Ajuda a encontrar, mas não diferencia reativo de metastático pelo ADC",
-    "Diferencia sempre",
-    "Não mostra linfonodos",
-    "Só mostra calcificados"
+    "Pouco; reativos também têm ADC baixo",
+    "Metástase; ADC baixo é específico",
+    "Benigno; metástase tem ADC alto",
+    "Necrose; o ADC baixo é típico",
+    "Linfoma; exclui carcinoma"
    ],
    "correta": 0,
-   "explicacao": "Linfonodos.",
+   "explicacao": "A difusão **encontra** os linfonodos, mas o ADC de **reativos e metastáticos** se sobrepõe. **Forma, borda, sinal igual ao do tumor e PET** ajudam na decisão.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Tratamento eficaz de tumor causa no ADC:",
+   "enunciado": "Tumor hepático tratado por quimioembolização: ADC subiu de 1,0 para 1,9 em um mês, com mesmo tamanho. O que isso sugere?",
    "opcoes": [
-    "Aumento",
-    "Redução",
-    "Sem mudança",
-    "ADC zero"
+    "Necrose e resposta ao tratamento",
+    "Progressão com mais células",
+    "Falha técnica do procedimento",
+    "Fibrose densa sem necrose",
+    "Nova lesão satélite no local"
    ],
    "correta": 0,
-   "explicacao": "Resposta.",
+   "explicacao": "O **aumento do ADC** reflete **morte celular**, antes da redução de tamanho. Queda do ADC ou foco novo com restrição sugere **doença viável**. O **realce arterial** residual confirma.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "RM de corpo inteiro com difusão é usada em:",
+   "enunciado": "Paciente com mieloma múltiplo precisa avaliar todo o esqueleto. Que vantagem a RM de corpo inteiro com difusão tem sobre a radiografia?",
    "opcoes": [
-    "Mieloma múltiplo e metástases ósseas",
-    "Apendicite",
-    "Cálculo renal",
-    "Fratura de punho"
+    "Mostra infiltração antes da lise óssea",
+    "Mostra melhor as fraturas de costela",
+    "Mostra a proteína monoclonal no sangue",
+    "Mostra apenas lesões já escleróticas",
+    "Mostra lesões sem exigir cortes axiais"
    ],
    "correta": 0,
-   "explicacao": "WB-DWI.",
+   "explicacao": "A **difusão de corpo inteiro** detecta **infiltração medular** antes da destruição do osso e avalia **resposta** pelo ADC. A radiografia requer grande perda de osso para mostrar **lise**.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Vantagem da DWI na insuficiência renal grave:",
+   "enunciado": "Paciente com TFG de 12 e suspeita de abscesso hepático. Que informação a RM pode dar sem contraste?",
    "opcoes": [
-    "Não exige contraste",
-    "Usa iodo",
-    "Usa radiação",
-    "Exige gadolínio"
+    "Restrição no centro da lesão",
+    "Realce em anel da parede",
+    "Washout na fase portal",
+    "Permeabilidade dos capilares",
+    "Excreção biliar aos 20 minutos"
    ],
    "correta": 0,
-   "explicacao": "Sem contraste.",
+   "explicacao": "A **difusão não exige contraste** e mostra o **pus** com restrição. As outras opções dependem de **gadolínio**. É vantagem também na **gravidez**.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "ESUR 2025 no seguimento de TCGT estádio I:",
+   "enunciado": "Homem de 28 anos, tumor testicular em estádio I, em vigilância com exames repetidos. O que a ESUR (2025) prefere para os linfonodos retroperitoneais?",
    "opcoes": [
-    "RM com DWI preferida à TC para linfonodos retroperitoneais",
-    "TC sempre",
-    "PET obrigatório",
-    "US apenas"
+    "RM com difusão",
+    "TC com contraste",
+    "PET-CT com FDG",
+    "US do abdome",
+    "Linfografia"
    ],
    "correta": 0,
-   "explicacao": "De Visschere 2025.",
+   "explicacao": "A ESUR prefere a **RM** à TC no **estádio I**: **evita radiação** em jovens e a **difusão** aumenta a detecção sem contraste. A **TC** continua na doença **avançada**.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "ESUR 2025: requisitos mínimos da RM no seguimento de TCGT:",
+   "enunciado": "Protocolo de RM para seguimento de tumor testicular tem T2 axial e coronal, difusão axial, com cortes de 6 mm do diafragma às cristas ilíacas. O que não atende ao mínimo da ESUR (2025)?",
    "opcoes": [
-    "Sequência anatômica axial e coronal + DWI axial, cortes ≤ 4 mm do diafragma ao períneo",
-    "Só DWI",
-    "Só T1 com contraste",
-    "Cortes de 10 mm"
+    "Espessura e cobertura",
+    "Falta de gadolínio",
+    "Falta de sequência sagital",
+    "Uso de T2 em lugar de T1",
+    "Difusão no plano axial"
    ],
    "correta": 0,
-   "explicacao": "De Visschere 2025.",
+   "explicacao": "O mínimo pede cortes contíguos de **até 4 mm** do **diafragma ao períneo**, uma sequência anatômica **T1 ou T2** axial e coronal e **difusão axial**. Contraste não é exigido.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Pielonefrite aguda na DWI:",
+   "enunciado": "Mulher com febre e dor lombar, alérgica a iodo, tem RM com áreas em cunha no rim, claras em b alto e com ADC baixo. O que afasta infarto?",
    "opcoes": [
-    "Áreas em cunha com restrição",
-    "Sem alteração",
-    "Gordura",
-    "Calcificação"
+    "Febre com piúria",
+    "Forma em cunha das áreas",
+    "ADC baixo dentro das áreas",
+    "Base voltada para a cápsula",
+    "Mais de uma área acometida"
    ],
    "correta": 0,
-   "explicacao": "Pielonefrite.",
+   "explicacao": "**Pielonefrite e infarto** dão **cunhas com restrição**. A **clínica infecciosa** e a urina decidem; no infarto, há dor súbita, DHL alta e fonte de êmbolos, com ausência completa de realce.",
    "ref": "Gore & Levine — Difusão no abdome"
   },
   {
-   "enunciado": "Carcinoma papilar × células claras no ADC:",
+   "enunciado": "Dois tumores renais sólidos têm ADC de 0,8 e de 1,7. O primeiro é escuro em T2 e o segundo, claro. Como associar?",
    "opcoes": [
-    "Papilar tem ADC menor",
-    "Células claras tem ADC menor sempre",
-    "Iguais",
-    "Papilar não aparece"
+    "Papilar e células claras",
+    "Células claras e papilar",
+    "Oncocitoma e papilar",
+    "Células claras e linfoma",
+    "Angiomiolipoma e cisto"
    ],
    "correta": 0,
-   "explicacao": "Rim.",
+   "explicacao": "O **papilar** tem ADC **baixo** e T2 **escuro**, por papilas densas. O **de células claras** tem T2 **claro** e ADC mais alto. **Angiomiolipoma sem gordura** imita o papilar.",
    "ref": "Gore & Levine — Difusão no abdome"
   }
  ],
