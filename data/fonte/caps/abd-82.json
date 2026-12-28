@@ -64,39 +64,42 @@
    }
   },
   {
-   "enunciado": "Gás na parede da vesícula em diabético:",
+   "enunciado": "Diabético séptico. A radiografia mostra anel de gás no hipocôndrio direito; a US, faixa brilhante com sombra suja. Qual diagnóstico, e por que a cirurgia é urgente?",
    "opcoes": [
-    "Colecistite enfisematosa",
-    "Pneumobilia",
-    "Adenomiomatose",
-    "Porcelana"
+    "Enfisematosa; perfura mais",
+    "Porcelana; vira câncer",
+    "Litíase simples; obstrui",
+    "Adenomiomatose; sangra",
+    "Pneumobilia; embolia"
    ],
    "correta": 0,
-   "explicacao": "Enfisematosa.",
+   "explicacao": "A **colecistite enfisematosa** vem de isquemia e germes **produtores de gás**. Perfura e mata mais que a comum. **Porcelana** tem sombra **limpa**. Pneumobilia fica nos **ductos**.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial"
   },
   {
-   "enunciado": "Colecistite alitiásica ocorre tipicamente em:",
+   "enunciado": "Colecistite em paciente entubado há 10 dias, com nutrição venosa. Não há cálculo. Qual é o mecanismo principal?",
    "opcoes": [
-    "Pacientes graves em UTI",
-    "Jovens saudáveis",
-    "Gestantes",
-    "Crianças com cálculo"
+    "Estase e isquemia",
+    "Cálculo que já passou",
+    "Refluxo do pâncreas",
+    "Tumor do cístico",
+    "Alergia a antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Crítico.",
+   "explicacao": "Jejum, **nutrição parenteral**, choque e opioide causam **estase**, bile espessa e **isquemia**. Gangrena é frequente. A **colecistostomia** é a saída no paciente grave.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial"
   },
   {
-   "enunciado": "Cálculo no colo comprimindo o ducto hepático comum:",
+   "enunciado": "Icterícia com ductos dilatados acima do hepático comum e cálculo preso no infundíbulo, com fístula que toma metade do ducto. Na classificação de Csendes, essa Mirizzi é tipo:",
    "opcoes": [
-    "Síndrome de Mirizzi",
-    "Caroli",
-    "Klatskin",
-    "Bouveret"
+    "III",
+    "I",
+    "II",
+    "IV",
+    "Va"
    ],
    "correta": 0,
-   "explicacao": "Mirizzi.",
+   "explicacao": "**I**: só compressão. **II**: fístula até **1/3** da circunferência. **III**: até **2/3**. **IV**: ducto todo destruído. **V**: com fístula ao **intestino**. O tipo muda a cirurgia.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial"
   },
   {
@@ -120,34 +123,16 @@
    }
   },
   {
-   "enunciado": "US (imagem): pólipos de 3 a 7 mm fixos. Pela diretriz europeia, pólipo ≤5 mm sem fatores de risco:",
+   "enunciado": "Observe a US com pólipos fixos na parede. Mulher de 40 anos, sem fatores de risco nem sintomas, com o maior de 4 mm. Pela diretriz europeia de 2022:",
    "opcoes": [
-    "Não precisa de seguimento",
-    "Colecistectomia",
-    "US mensal",
-    "RM"
-   ],
-   "correta": 0,
-   "explicacao": "Foley 2022.",
-   "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
-   "img": {
-    "src": "img/abd_vesicula_polipos_us.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Gallbladder_polyps_110848156.jpg",
-    "credito": "Nevit Dilmen · Wikimedia Commons",
-    "licenca": "CC BY-SA 3.0",
-    "alt": "US com pólipos da vesícula"
-   }
-  },
-  {
-   "enunciado": "Pólipo de 7 mm séssil em paciente com CEP:",
-   "opcoes": [
-    "Colecistectomia",
     "Sem seguimento",
-    "US em 5 anos",
-    "Ignorar"
+    "US em 6 meses",
+    "US anual por 5 anos",
+    "Colecistectomia",
+    "TC com contraste"
    ],
    "correta": 0,
-   "explicacao": "Fatores de risco.",
+   "explicacao": "Pólipo **≤ 5 mm** sem fatores de risco **não** precisa de controle. **≥ 10 mm**: cirurgia. Fatores: idade **> 60**, **colangite esclerosante**, etnia asiática e pólipo **séssil** ou parede focal > 4 mm.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_vesicula_polipos_us.jpg",
@@ -158,15 +143,36 @@
    }
   },
   {
-   "enunciado": "Pólipo de 6-9 mm sem fatores de risco: seguimento por US em",
+   "enunciado": "Observe a US com pólipos. Se um deles medisse 7 mm, fosse séssil e o paciente tivesse colangite esclerosante, a conduta seria:",
+   "opcoes": [
+    "Colecistectomia",
+    "US em 1 ano",
+    "Sem seguimento",
+    "Ácido ursodesoxicólico",
+    "Punção do pólipo"
+   ],
+   "correta": 0,
+   "explicacao": "De **6 a 9 mm** com **um** fator de risco já se indica **cirurgia** no paciente apto (europeia, **2022**). Na **colangite esclerosante**, pólipos têm mais câncer mesmo pequenos.",
+   "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
+   "img": {
+    "src": "img/abd_vesicula_polipos_us.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Gallbladder_polyps_110848156.jpg",
+    "credito": "Nevit Dilmen · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "US com pólipos da vesícula"
+   }
+  },
+  {
+   "enunciado": "Observe a US com pólipos fixos. Homem de 45 anos, sem fatores de risco, com o maior de 7 mm. Qual é o plano de US pela diretriz europeia de 2022?",
    "opcoes": [
     "6 meses, 1 e 2 anos",
-    "1 mês",
-    "10 anos",
-    "Sem seguimento"
+    "A cada 3 meses, sem fim",
+    "Só em 5 anos",
+    "Anual por 10 anos",
+    "Nenhum"
    ],
    "correta": 0,
-   "explicacao": "Foley 2022.",
+   "explicacao": "De **6 a 9 mm** sem risco: US em **6 meses**, **1** e **2 anos**; depois, parar se estável. Chegar a **10 mm** indica cirurgia. Crescimento **≥ 2 mm** pede reavaliar com os fatores de risco.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_vesicula_polipos_us.jpg",
@@ -177,15 +183,16 @@
    }
   },
   {
-   "enunciado": "Diferença entre cálculo e pólipo no US:",
+   "enunciado": "Observe a US da vesícula. Há duas imagens de 5 mm: uma cai para o fundo ao virar o paciente e faz sombra; a outra não muda. Elas são:",
    "opcoes": [
-    "Cálculo móvel com sombra; pólipo fixo sem sombra",
-    "Pólipo tem sombra",
-    "Ambos móveis",
-    "Cálculo sem sombra sempre"
+    "Cálculo e pólipo",
+    "Pólipo e cálculo",
+    "Dois pólipos",
+    "Dois cálculos",
+    "Barro e gás"
    ],
    "correta": 0,
-   "explicacao": "Clássico.",
+   "explicacao": "**Mobilidade** e **sombra** indicam cálculo. O **pólipo** é fixo e sem sombra. Cálculo **preso** à parede ou muito pequeno confunde: usar harmônica, frequência **alta** e Doppler.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_vesicula_polipos_us.jpg",
@@ -196,39 +203,42 @@
    }
   },
   {
-   "enunciado": "Artefatos em cauda de cometa na parede da vesícula:",
+   "enunciado": "US de rotina: focos brilhantes na parede anterior da vesícula, com rastro em V que afina, e parede de 6 mm no fundo. O artefato surge de:",
    "opcoes": [
-    "Adenomiomatose",
-    "Carcinoma",
-    "Colecistite enfisematosa",
-    "Pólipo adenomatoso"
+    "Cristais nos seios da parede",
+    "Gás na luz",
+    "Cálcio em toda a parede",
+    "Vasos do tumor",
+    "Clipe cirúrgico"
    ],
    "correta": 0,
-   "explicacao": "Seios de Rokitansky-Aschoff.",
+   "explicacao": "Cristais de **colesterol** nos seios de **Rokitansky-Aschoff** dão **cauda de cometa**: adenomiomatose, benigna. **Gás** gera rastro sujo e móvel, com doença grave. Dúvida com câncer: **RM**.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial"
   },
   {
-   "enunciado": "Sinal do colar de pérolas na RM T2:",
+   "enunciado": "Parede espessa no fundo da vesícula. Na RM, T2 mostra pontos claros em fila dentro da parede. O que isso muda na suspeita de câncer?",
    "opcoes": [
-    "Adenomiomatose",
-    "CEP",
-    "Caroli",
-    "Mirizzi"
+    "Favorece adenomiomatose",
+    "Confirma câncer",
+    "Indica metástase",
+    "Indica gangrena",
+    "Não ajuda"
    ],
    "correta": 0,
-   "explicacao": "Seios em T2.",
+   "explicacao": "O **colar de pérolas** são os **seios** com bile, muito específico de adenomiomatose. No **câncer**, a parede é irregular, com **difusão** restrita e invasão. Câncer mucinoso pode imitar, raramente.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial"
   },
   {
-   "enunciado": "TC (imagem): carcinoma da vesícula. Forma de apresentação mais comum:",
+   "enunciado": "Observe a TC com massa no lugar da vesícula. Que achado ajuda a dizer que ela veio da vesícula, e não do fígado?",
    "opcoes": [
-    "Massa substituindo a vesícula",
-    "Pólipo pequeno",
-    "Espessamento estriado",
-    "Gás"
+    "Cálculo englobado pela massa",
+    "Realce arterial intenso",
+    "Cápsula fina",
+    "Gordura na lesão",
+    "Cicatriz central"
    ],
    "correta": 0,
-   "explicacao": "Massa.",
+   "explicacao": "A **massa** que substitui a vesícula é a forma mais comum do câncer. **Cálculo preso** no meio, vesícula ausente e invasão dos segmentos **IV e V** são pistas. Ver **ducto** hepático e linfonodos.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_vesicula_carcinoma.jpg",
@@ -239,15 +249,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): vesícula de porcelana. Importância:",
+   "enunciado": "Observe a TC com parede calcificada. Que padrão de parede, associado a esse cálcio, muda o laudo de achado crônico para suspeita de câncer?",
    "opcoes": [
-    "Associação com carcinoma da vesícula",
-    "Sempre benigna sem relevância",
-    "Causa Mirizzi",
-    "Indica CEP"
+    "Massa que realça",
+    "Cálcio contínuo e fino",
+    "Cálculos na luz",
+    "Bile densa",
+    "Vesícula pequena"
    ],
    "correta": 0,
-   "explicacao": "Fator de risco.",
+   "explicacao": "A vesícula em **porcelana** se associa a câncer, com risco hoje estimado bem **menor** que no passado. **Massa**, espessamento irregular ou **interrupção** do cálcio pedem cirurgia ampliada.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_vesicula_porcelana_tc.jpg",
@@ -258,15 +269,16 @@
    }
   },
   {
-   "enunciado": "Colangio-RM (imagem): cálculos no colédoco. Aparência em T2:",
+   "enunciado": "Observe a colangio-RM. O laudo da reconstrução MIP foi normal, mas os cortes finos mostram cálculo de 4 mm. Por que o MIP falhou?",
    "opcoes": [
-    "Falhas hipointensas",
-    "Hiperintensas",
-    "Isointensas à bile",
-    "Invisíveis"
+    "A bile clara encobriu o cálculo",
+    "O cálculo é claro em T2",
+    "O MIP não mostra bile",
+    "O cálculo sumiu entre as séries",
+    "O contraste apagou o cálculo"
    ],
    "correta": 0,
-   "explicacao": "Hipossinal.",
+   "explicacao": "O **MIP** mostra o **maior** sinal de cada linha: a bile esconde falha pequena. Os cortes **finos** axiais e coronais são obrigatórios. Cálculo fica na parte **de baixo**; gás, em cima.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_cprm_coledocolitiase.jpg",
@@ -277,34 +289,16 @@
    }
   },
   {
-   "enunciado": "Pseudocálculo na colangio-RM pode ser causado por:",
+   "enunciado": "Observe a colangio-RM. Em outro paciente, há falha redonda na parte de cima do colédoco, com nível, após papilotomia. É mais provável:",
    "opcoes": [
-    "Bolha de gás, fluxo, compressão vascular ou esfíncter contraído",
-    "Apenas cálculo verdadeiro",
-    "Somente tumor",
-    "Contraste hepatoespecífico"
-   ],
-   "correta": 0,
-   "explicacao": "Armadilhas.",
-   "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
-   "img": {
-    "src": "img/abd_cprm_coledocolitiase.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:MRCP_Choledocholithiasis.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 3.0",
-    "alt": "CPRM com cálculos"
-   }
-  },
-  {
-   "enunciado": "Sinal do menisco na colangiografia indica:",
-   "opcoes": [
-    "Cálculo intraductal",
+    "Gás",
+    "Cálculo",
     "Tumor",
-    "Estenose benigna",
-    "Ascaris"
+    "Coágulo",
+    "Verme"
    ],
    "correta": 0,
-   "explicacao": "Contraste contornando.",
+   "explicacao": "**Gás** flutua para a parte **anterior**; cálculo desce. Outras armadilhas: **fluxo** no centro do ducto, artéria hepática **direita** que comprime e **esfíncter** contraído, que muda em nova série.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_cprm_coledocolitiase.jpg",
@@ -315,15 +309,36 @@
    }
   },
   {
-   "enunciado": "Sinal do duplo ducto (colédoco e Wirsung dilatados):",
+   "enunciado": "Observe a imagem do colédoco. A borda do líquido claro acima da falha tem forma de meia-lua. Se a parada fosse em bico abrupto, com ombro, pensaríamos em:",
    "opcoes": [
-    "Carcinoma da cabeça do pâncreas ou ampuloma",
-    "Klatskin",
-    "CEP",
-    "Mirizzi"
+    "Tumor",
+    "Cálculo",
+    "Gás",
+    "Fluxo",
+    "Esfíncter normal"
    ],
    "correta": 0,
-   "explicacao": "Obstrução distal.",
+   "explicacao": "O **menisco** é a bile em volta do **cálculo**. **Ombro** e parada irregular indicam **tumor**. **Afilamento** liso e longo sugere pancreatite crônica ou inflamação.",
+   "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
+   "img": {
+    "src": "img/abd_cprm_coledocolitiase.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:MRCP_Choledocholithiasis.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "CPRM com cálculos"
+   }
+  },
+  {
+   "enunciado": "Observe a TC com vias biliares dilatadas por tumor da cabeça do pâncreas. Se só o colédoco estivesse dilatado, com Wirsung normal, qual tumor seria mais provável?",
+   "opcoes": [
+    "Colangiocarcinoma distal",
+    "Adenocarcinoma da cabeça",
+    "Ampuloma",
+    "Tumor mucinoso do ducto principal",
+    "Metástase no corpo do pâncreas"
+   ],
+   "correta": 0,
+   "explicacao": "O **duplo ducto** sugere câncer da **cabeça** ou da **ampola**. O **colangiocarcinoma distal** pode poupar o Wirsung no início. Pancreatite crônica também dá duplo ducto: procurar **massa**.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_pdac_cabeca.jpg",
@@ -334,27 +349,29 @@
    }
   },
   {
-   "enunciado": "Calibre normal aproximado do colédoco no adulto:",
+   "enunciado": "US de homem de 82 anos, com vesícula retirada há 10 anos: colédoco de 9 mm, sem dor e com enzimas normais. A conduta é:",
    "opcoes": [
-    "Até 6 mm",
-    "Até 2 mm",
-    "Até 12 mm",
-    "Até 15 mm"
+    "Nada mais",
+    "CPRE",
+    "Papilotomia",
+    "Colangio-RM urgente",
+    "Ecoendoscopia"
    ],
    "correta": 0,
-   "explicacao": "Normal.",
+   "explicacao": "O normal é até **6 mm**, com cerca de 1 mm a mais por **década** após os 60 e até **10 mm** após colecistectomia. **Enzimas** alteradas, dor ou dilatação **intra-hepática** mudam a conduta.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial"
   },
   {
-   "enunciado": "Colangiografia (imagem): estenose da confluência. Tumor de Klatskin caracteriza-se por:",
+   "enunciado": "Observe a colangiografia com estenose na confluência. Como estão a vesícula e o colédoco nesse tipo de tumor?",
    "opcoes": [
-    "Dilatação intra-hepática sem dilatação do colédoco",
-    "Colédoco muito dilatado",
-    "Duplo ducto",
-    "Pneumobilia"
+    "Normais ou vazios",
+    "Muito distendidos",
+    "Cheios de cálculos",
+    "Com gás",
+    "Ausentes"
    ],
    "correta": 0,
-   "explicacao": "Hilar.",
+   "explicacao": "No tumor de **Klatskin**, a obstrução fica **acima** do cístico: ductos dilatados no **fígado**, colédoco e vesícula finos. Vesícula **distendida** (Courvoisier) indica obstrução **distal**.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_klatskin.jpg",
@@ -365,15 +382,16 @@
    }
   },
   {
-   "enunciado": "Esquema (imagem): classificação de Bismuth-Corlette avalia:",
+   "enunciado": "Observe o esquema das estenoses hilares. Um tumor que toma a confluência e sobe pelo ducto direito até os ramos secundários é:",
    "opcoes": [
-    "Extensão do colangiocarcinoma hilar aos ductos",
-    "Cistos de colédoco",
-    "Colecistite",
-    "Pólipos"
+    "IIIa",
+    "I",
+    "II",
+    "IIIb",
+    "IV"
    ],
    "correta": 0,
-   "explicacao": "Bismuth.",
+   "explicacao": "**I**: hepático comum. **II**: confluência. **IIIa**: sobe pelo **direito**. **IIIb**: pelo **esquerdo**. **IV**: os dois lados. Não inclui **vasos**, linfonodos nem atrofia, também decisivos.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_bismuth_corlette.jpg",
@@ -384,15 +402,16 @@
    }
   },
   {
-   "enunciado": "Estenose biliar com características de malignidade:",
+   "enunciado": "Observe a CPRE. Qual conjunto de achados, em estenose de 18 mm, mais aumenta a suspeita de câncer?",
    "opcoes": [
-    "Longa, irregular, assimétrica, com ombros",
-    "Curta e lisa",
-    "Afilada gradual",
-    "Simétrica"
+    "Assimetria e ombros",
+    "Afilamento liso e simétrico",
+    "Várias estenoses curtas",
+    "Falha móvel com menisco",
+    "Compressão externa lisa"
    ],
    "correta": 0,
-   "explicacao": "Maligna.",
+   "explicacao": "Estenose **longa**, **irregular**, assimétrica, com **ombro** e muita dilatação acima sugere câncer. Imagem não basta: **escovado** ou biópsia com colangioscopia. **IgG4** pode imitar.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_colangiocarcinoma_cpre.jpg",
@@ -403,15 +422,16 @@
    }
   },
   {
-   "enunciado": "Estenose lisa, longa e afilada do colédoco intrapancreático:",
+   "enunciado": "Observe a TC com pancreatite crônica. O colédoco afina de forma lisa ao passar pela cabeça. Que achado exigiria biópsia?",
    "opcoes": [
-    "Pancreatite crônica",
-    "Colangiocarcinoma",
-    "Ampuloma",
-    "Klatskin"
+    "Massa e parada abrupta do ducto",
+    "Cálcios difusos",
+    "Ducto pancreático irregular",
+    "Atrofia do pâncreas",
+    "Afilamento longo"
    ],
    "correta": 0,
-   "explicacao": "Benigna.",
+   "explicacao": "A **fibrose** da cabeça afila o colédoco de forma **longa** e lisa. **Parada** abrupta, massa sem cálcio ou CA 19-9 em alta levantam **câncer**, cujo risco é maior na pancreatite crônica.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_pancrcronica.jpg",
@@ -422,15 +442,16 @@
    }
   },
   {
-   "enunciado": "Colangiografia (imagem): estenoses curtas alternando com dilatações. Diagnóstico:",
+   "enunciado": "Observe a colangiografia com estenoses e dilatações alternadas. O paciente tem p-ANCA e colonoscopia normal, sem biópsias. O próximo passo é:",
    "opcoes": [
-    "Colangite esclerosante primária",
-    "Caroli",
-    "Coledocolitíase",
-    "IgG4"
+    "Biópsias seriadas do cólon",
+    "Repetir a colangiografia em 1 mês",
+    "Corticoide por 1 ano",
+    "Colecistectomia em todos",
+    "Quimioterapia"
    ],
    "correta": 0,
-   "explicacao": "Contas de rosário.",
+   "explicacao": "É o aspecto de **colangite esclerosante primária**. Cerca de **70%** têm doença inflamatória, muitas vezes com cólon de aspecto **normal**: as biópsias mostram. Afastar causas **secundárias** e IgG4.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_cep_colangio.jpg",
@@ -441,15 +462,16 @@
    }
   },
   {
-   "enunciado": "CEP associa-se a:",
+   "enunciado": "Observe a colangiografia. No mesmo paciente, uma das estenoses piorou rápido, com perda de peso e CA 19-9 alto. O que afastar?",
    "opcoes": [
-    "Retocolite ulcerativa e colangiocarcinoma",
-    "Crohn exclusivamente",
-    "Pancreatite aguda",
-    "Ascaris"
+    "Colangiocarcinoma",
+    "Cálculo pigmentado",
+    "Hepatite viral",
+    "Cisto hidático",
+    "Adenoma hepático"
    ],
    "correta": 0,
-   "explicacao": "Associação.",
+   "explicacao": "Na **colangite esclerosante**, o risco de **colangiocarcinoma** ao longo da vida é de cerca de 10 a 20%. RM anual e escovado na suspeita. Com **retocolite**, também sobe o risco de câncer de **cólon**.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_cep_colangio.jpg",
@@ -460,39 +482,42 @@
    }
   },
   {
-   "enunciado": "Colangite IgG4 difere da CEP por:",
+   "enunciado": "Homem de 68 anos com estenose longa do colédoco, parede lisa e espessa mesmo onde não há estenose, e pâncreas em salsicha. O tratamento de teste é:",
    "opcoes": [
-    "Estenoses mais longas com espessamento liso e pancreatite autoimune",
-    "Contas de rosário",
-    "Divertículos",
-    "Sem resposta a corticoide"
+    "Corticoide",
+    "Quimioterapia",
+    "Stent metálico descoberto",
+    "Transplante",
+    "Antiparasitário"
    ],
    "correta": 0,
-   "explicacao": "IgG4.",
+   "explicacao": "A **colangite por IgG4** tem parede **espessa**, estenose **longa** e pancreatite **autoimune**, em homem mais velho. Responde a **corticoide** em semanas. Excluir **câncer** antes. Na esclerosante, faixas são **curtas**.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial"
   },
   {
-   "enunciado": "Colangite piogênica recorrente:",
+   "enunciado": "Imigrante do Sudeste Asiático com febres repetidas. TC: ductos do lobo esquerdo muito largos, cheios de cálculos, e periferia sem ductos. O diagnóstico é:",
    "opcoes": [
-    "Ductos muito dilatados com cálculos intra-hepáticos, lobo esquerdo",
-    "Estenose hilar isolada",
-    "Pólipos",
-    "Gás portal"
+    "Colangite piogênica recorrente",
+    "Doença de Caroli",
+    "Colangite esclerosante",
+    "Cisto hidático",
+    "Colangiocarcinoma distal"
    ],
    "correta": 0,
-   "explicacao": "Oriental.",
+   "explicacao": "Ductos **centrais** largos que afilam de repente, cálculos **pigmentados** intra-hepáticos e predomínio no lobo **esquerdo**. Liga-se a **parasitas**. Risco de abscesso, atrofia e **colangiocarcinoma**.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial"
   },
   {
-   "enunciado": "TC (imagem): microabscessos hepáticos na colangiossepse. Associação:",
+   "enunciado": "Observe a TC com vários focos pequenos no fígado, em paciente com cálculo no colédoco e febre. O que resolve os focos?",
    "opcoes": [
-    "Colangite aguda",
-    "Caroli",
-    "Pólipo",
-    "Adenomiomatose"
+    "Desobstruir o ducto",
+    "Drenar cada foco por cateter",
+    "Ressecar o lobo",
+    "Quimioterapia",
+    "Só observar"
    ],
    "correta": 0,
-   "explicacao": "Infecção ascendente.",
+   "explicacao": "**Microabscessos** da colangite são muitos e pequenos demais para dreno. O tratamento é **drenar o ducto**. Abscesso **> 3 a 5 cm** pode precisar de cateter. Metástase não some com antibiótico.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_microabscessos_colangite.jpg",
@@ -503,15 +528,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): aerobilia após anastomose. Distribuição da pneumobilia:",
+   "enunciado": "Observe a TC com gás no fígado após anastomose. Por que ele se acumula mais no lobo esquerdo?",
    "opcoes": [
-    "Central, sem alcançar a cápsula",
-    "Periférica até a cápsula",
-    "Só na vesícula",
-    "Só no pâncreas"
+    "É a parte mais anterior",
+    "Tem ductos mais finos",
+    "Recebe mais sangue portal",
+    "Fica mais perto do baço",
+    "Não tem veias"
    ],
    "correta": 0,
-   "explicacao": "Fluxo biliar centrípeto.",
+   "explicacao": "O gás **sobe**: em decúbito dorsal, o lobo **esquerdo** é anterior. A bile corre para o **hilo** e o mantém **central**. O gás **portal** segue o sangue até a **periferia**.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_aerobilia_anastomose.jpg",
@@ -522,34 +548,36 @@
    }
   },
   {
-   "enunciado": "Gás periférico até a cápsula hepática sugere:",
+   "enunciado": "Observe a TC com gás central nos ductos. Em outro paciente, o gás chega à cápsula do fígado, e há gás na veia mesentérica. A suspeita principal é:",
    "opcoes": [
-    "Gás portal",
-    "Pneumobilia",
-    "Esfincterotomia",
-    "Stent"
-   ],
-   "correta": 0,
-   "explicacao": "Fluxo portal.",
-   "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
-   "img": {
-    "src": "img/abd_aerobilia_anastomose.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Aerobilie_bei_biliodigestiver_Anastomose_48M_-_CT_axial_KM_pv_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Aerobilia"
-   }
-  },
-  {
-   "enunciado": "TC (imagem): tríade de Rigler. Diagnóstico:",
-   "opcoes": [
+    "Isquemia intestinal",
+    "Stent biliar aberto",
+    "Papilotomia antiga",
     "Íleo biliar",
-    "Colangite",
-    "Klatskin",
-    "Mirizzi"
+    "Colecistite crônica"
    ],
    "correta": 0,
-   "explicacao": "Pneumobilia + obstrução + cálculo.",
+   "explicacao": "Gás **portal** é periférico. Com **pneumatose** e gás na **mesentérica**, pensar em isquemia e olhar **realce** da alça e vasos. Causas benignas exigem paciente **bem** e exame normal.",
+   "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
+   "img": {
+    "src": "img/abd_aerobilia_anastomose.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Aerobilie_bei_biliodigestiver_Anastomose_48M_-_CT_axial_KM_pv_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Aerobilia"
+   }
+  },
+  {
+   "enunciado": "Observe a TC com gás biliar, alça dilatada e cálculo na luz. Onde o cálculo costuma parar?",
+   "opcoes": [
+    "Íleo terminal",
+    "Ângulo de Treitz",
+    "Cólon ascendente",
+    "Reto",
+    "Piloro"
+   ],
+   "correta": 0,
+   "explicacao": "O **íleo biliar** nasce de **fístula** entre vesícula e duodeno. O cálculo, em geral **> 2 a 2,5 cm**, para no **íleo** terminal, mais estreito. Parada no **duodeno**: Bouveret. Procurar **segundo** cálculo.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/abd_rigler.jpg",
@@ -560,15 +588,16 @@
    }
   },
   {
-   "enunciado": "Esquema (imagem): tipo mais comum de cisto de colédoco (Todani):",
+   "enunciado": "Observe o esquema das dilatações biliares. O tipo mais comum afeta o colédoco em fuso. Por que ele é operado mesmo sem sintomas?",
    "opcoes": [
-    "Tipo I (fusiforme)",
-    "Tipo III",
-    "Tipo V",
-    "Tipo II"
+    "Risco de câncer",
+    "Risco de cirrose viral",
+    "Risco de diabetes",
+    "Risco de aneurisma",
+    "Por estética do ducto"
    ],
    "correta": 0,
-   "explicacao": "Tipo I.",
+   "explicacao": "O tipo **I** de Todani é o mais comum. O **refluxo** pancreático inflama a mucosa, com risco de **colangiocarcinoma** que cresce com a idade. Trata-se com **ressecção** e hepaticojejunostomia.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/esq_cistos_coledoco.jpg",
@@ -579,15 +608,16 @@
    }
   },
   {
-   "enunciado": "Colangio-RM (imagem): doença de Caroli. Sinal típico na TC/RM:",
+   "enunciado": "Observe a colangio-RM com dilatações saculares que se ligam aos ductos. Após contraste, um ponto realça dentro delas. O que é o ponto?",
    "opcoes": [
-    "Sinal do ponto central",
-    "Contas de rosário",
-    "Duplo ducto",
-    "Menisco"
+    "Ramo da veia porta",
+    "Cálculo",
+    "Tumor da parede",
+    "Gás",
+    "Parasita"
    ],
    "correta": 0,
-   "explicacao": "Ramo portal no cisto.",
+   "explicacao": "O sinal do **ponto central** é o feixe **portal** cercado pelo ducto dilatado, típico de **Caroli**. Nos **cistos** simples e na doença policística não há ligação com ductos. Procurar **fibrose** e rins.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/cprm_caroli.jpg",
@@ -598,15 +628,16 @@
    }
   },
   {
-   "enunciado": "Coledococele corresponde ao Todani tipo:",
+   "enunciado": "Observe o esquema. Paciente com pancreatites tem cisto na parede do duodeno, na ponta do colédoco. O tipo e o tratamento habitual são:",
    "opcoes": [
-    "III",
-    "I",
-    "IV",
-    "V"
+    "III; esfincterotomia",
+    "I; hepaticojejunostomia",
+    "II; ressecção do divertículo",
+    "IV; transplante",
+    "V; hepatectomia"
    ],
    "correta": 0,
-   "explicacao": "Todani.",
+   "explicacao": "A **coledococele** é o tipo **III**, dentro da parede do duodeno. Risco de câncer **menor**; trata-se por **endoscopia**. **II** é divertículo do colédoco; **V** é a doença de **Caroli**.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/esq_cistos_coledoco.jpg",
@@ -617,27 +648,29 @@
    }
   },
   {
-   "enunciado": "Falha linear no colédoco em área endêmica:",
+   "enunciado": "Criança com dor biliar. US: imagem tubular no colédoco, com duas linhas brilhantes e centro escuro, que se move. Qual é o tratamento inicial?",
    "opcoes": [
-    "Ascaris",
-    "Cálculo",
-    "Coágulo",
-    "Gás"
+    "Antiparasitário",
+    "Stent metálico",
+    "Quimioterapia",
+    "Hepatectomia",
+    "Corticoide"
    ],
    "correta": 0,
-   "explicacao": "Parasita.",
+   "explicacao": "O **áscaris** sobe pela papila. A **linha dupla** com centro escuro é o tubo digestivo do verme. A maioria sai com **antiparasitário**; **CPRE** se persistir ou houver colangite. **Stent** tem paredes regulares e não se move.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial"
   },
   {
-   "enunciado": "Radiografia (imagem): stent biliar. Achado esperado:",
+   "enunciado": "Observe a radiografia com stent biliar. Qual achado na TC indicaria que ele está entupido?",
    "opcoes": [
-    "Pneumobilia",
-    "Gás portal",
-    "Pneumoperitônio",
-    "Calcificação vesicular"
+    "Ductos dilatados e sem gás",
+    "Gás no lobo esquerdo",
+    "Vesícula pequena",
+    "Ponta no duodeno",
+    "Clipes na loja"
    ],
    "correta": 0,
-   "explicacao": "Comunicação.",
+   "explicacao": "**Pneumobilia** é esperada com stent **aberto**. Sem gás, com ductos **dilatados** e bilirrubina em alta, pensar em **oclusão**. Migração se vê pela mudança de **posição**.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/rx_stent_biliar.jpg",
@@ -648,15 +681,16 @@
    }
   },
   {
-   "enunciado": "Estenose biliar após colecistectomia:",
+   "enunciado": "Observe a TC com clipes cirúrgicos. Icterícia surge 4 meses após a colecistectomia, com estenose curta no hepático comum, sem massa. A causa provável é:",
    "opcoes": [
-    "Iatrogênica (benigna)",
-    "Sempre maligna",
-    "CEP",
-    "Caroli"
+    "Lesão térmica ou isquêmica",
+    "Colangiocarcinoma",
+    "Metástase no hilo",
+    "Colangite por IgG4",
+    "Cisto de colédoco"
    ],
    "correta": 0,
-   "explicacao": "Lesão cirúrgica.",
+   "explicacao": "Estenose **tardia** vem de calor do **bisturi**, isquemia ou clipe próximo. É curta e **lisa**, junto aos clipes. **CPRE** com próteses plásticas seguidas trata muitos casos; na falha, **cirurgia**.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/tc_clipes_colecistectomia.jpg",
@@ -667,27 +701,29 @@
    }
   },
   {
-   "enunciado": "Hemobilia:",
+   "enunciado": "TC sem contraste após biópsia hepática: material denso que molda os ductos. Na fase arterial, não há realce dentro dele. Isso é:",
    "opcoes": [
-    "Coágulo intraductal (falha de enchimento)",
-    "Gás",
-    "Pólipo",
-    "Adenomiomatose"
+    "Coágulo por hemobilia",
+    "Tumor intraductal",
+    "Cálculo de colesterol",
+    "Lama biliar",
+    "Contraste retido"
    ],
    "correta": 0,
-   "explicacao": "Sangue.",
+   "explicacao": "**Coágulo** tem 50 a 70 UH, **molda** o ducto e não realça. **Tumor** realça. Procurar **pseudoaneurisma** na fase arterial, que pode ser pequeno. Embolização se houver.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial"
   },
   {
-   "enunciado": "Junção pancreatobiliar anômala associa-se a:",
+   "enunciado": "Colangio-RM: colédoco e Wirsung se unem 2 cm antes da parede do duodeno. O colédoco tem calibre normal. Que cirurgia preventiva considerar?",
    "opcoes": [
-    "Cisto de colédoco e carcinoma da vesícula",
-    "Adenomiomatose",
-    "Hemangioma",
-    "Mirizzi"
+    "Colecistectomia",
+    "Duodenopancreatectomia",
+    "Hepatectomia",
+    "Esplenectomia",
+    "Gastrectomia"
    ],
    "correta": 0,
-   "explicacao": "Refluxo pancreático.",
+   "explicacao": "A **junção anômala** tem canal comum **> 1,5 cm** e permite **refluxo** pancreático. Sem dilatação, o risco maior é câncer de **vesícula**. Com cisto de colédoco, resseca-se também o **ducto**.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial"
   }
  ],

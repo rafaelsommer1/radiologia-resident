@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Intervenção nas vias biliares.\n- Mori Y, Itoi T, Baron TH, et al. Tokyo Guidelines 2018: management strategies for gallbladder drainage in patients with acute cholecystitis (with videos). J Hepatobiliary Pancreat Sci. 2018;25(1):87-95. doi:10.1002/jhbp.504\n- Dumonceau JM, Tringali A, Papanikolaou IS, et al. Endoscopic biliary stenting: indications, choice of stents, and results: European Society of Gastrointestinal Endoscopy (ESGE) clinical guideline — updated October 2017. Endoscopy. 2018;50(9):910-930. doi:10.1055/a-0659-9864\n- Manes G, Paspatis G, Aabakken L, et al. Endoscopic management of common bile duct stones: European Society of Gastrointestinal Endoscopy (ESGE) guideline. Endoscopy. 2019;51(5):472-491. doi:10.1055/a-0862-0346\n",
  "questoes": [
   {
-   "enunciado": "Colangiografia percutânea trans-hepática (imagem). Agulha usada na punção inicial:",
+   "enunciado": "Observe a colangiografia obtida por punção do fígado. Por que a punção inicial é feita com agulha de 21 a 22 G e não com o dreno já montado?",
    "opcoes": [
-    "Agulha fina tipo Chiba",
-    "Trocarte de 14 G",
-    "Agulha de biópsia óssea",
-    "Cateter venoso central"
+    "Várias passagens com menos sangramento",
+    "Coleta de fragmento para histologia",
+    "Retirada de cálculos pela agulha",
+    "Passagem direta de stent metálico",
+    "Dispensa de antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Agulha fina.",
+   "explicacao": "A agulha fina tipo **Chiba** permite várias tentativas até achar um ducto **periférico**. Depois se troca por fio e sistema maior. O acesso **periférico** evita os vasos grandes do hilo.",
    "ref": "Gore & Levine — Intervenção nas vias biliares",
    "img": {
     "src": "img/rf_ptc_colangiografia.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Indicação clássica de drenagem biliar percutânea:",
+   "enunciado": "Observe a colangiografia percutânea. Em qual paciente com icterícia obstrutiva essa via costuma ser a primeira escolha, e não a CPRE?",
    "opcoes": [
-    "Falha ou impossibilidade da CPRE (ex.: Y de Roux)",
-    "Coledocolitíase simples com papila normal",
-    "Pólipo de vesícula",
-    "Esteatose"
+    "Anastomose em Y de Roux",
+    "Cálculo distal, sem cirurgias",
+    "Tumor de papila, sem cirurgias",
+    "Câncer da cabeça do pâncreas distal",
+    "Estenose do colédoco intrapancreático"
    ],
    "correta": 0,
-   "explicacao": "Anatomia alterada.",
+   "explicacao": "No **Y de Roux** longo, o endoscópio comum não chega à papila ou à anastomose. Falha da **CPRE** e obstrução **hilar** complexa são outras indicações. Na obstrução **distal** com anatomia normal, a CPRE vem antes.",
    "ref": "Gore & Levine — Intervenção nas vias biliares",
    "img": {
     "src": "img/rf_ptc_colangiografia.jpg",
@@ -42,63 +44,68 @@
    }
   },
   {
-   "enunciado": "Acesso percutâneo esquerdo às vias biliares:",
+   "enunciado": "Drenagem pelo lobo esquerdo guiada por US. Qual vantagem prática esse acesso tem sobre o intercostal direito?",
    "opcoes": [
-    "Subxifoide guiado por US, sem atravessar a pleura",
-    "Intercostal alto",
-    "Translombar",
-    "Transgástrico endoscópico"
+    "Não cruza a pleura",
+    "Drena mais da metade do fígado",
+    "Evita sempre a artéria hepática",
+    "Dispensa fluoroscopia",
+    "Não precisa de antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Esquerdo.",
+   "explicacao": "O acesso **subxifoide** evita o recesso **pleural**, dói menos e facilita o uso de **US**, até com ascite. O lado direito drena, em geral, mais **volume**. As mãos do operador ficam mais perto do feixe.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Risco do acesso direito intercostal alto:",
+   "enunciado": "Dreno biliar direito passado pelo 7º espaço intercostal. No dia seguinte, há derrame pleural direito, e o líquido puncionado é verde. O que ocorreu?",
    "opcoes": [
-    "Pneumotórax e fístula biliopleural",
-    "Pancreatite",
-    "Perfuração do cólon sempre",
-    "Hemorragia retiniana"
+    "Trajeto pelo recesso pleural",
+    "Ruptura do esôfago",
+    "Perfuração do duodeno",
+    "Insuficiência cardíaca",
+    "Embolia pulmonar"
    ],
    "correta": 0,
-   "explicacao": "Recesso pleural.",
+   "explicacao": "O acesso **alto** cruza o recesso **pleural**: bile, ar ou sangue na pleura. Deve-se entrar abaixo do **10º arco** na linha axilar média, sob fluoroscopia, e checar a excursão do pulmão.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Drenagem biliar externa:",
+   "enunciado": "Dreno com ponta acima de estenose hilar que não foi vencida. Débito de 900 mL por dia na bolsa. Que problema vigiar?",
    "opcoes": [
-    "Cateter termina acima da obstrução e drena para bolsa",
-    "Cateter atravessa até o duodeno",
-    "Stent metálico",
-    "Colecistostomia"
+    "Perda de sódio e bicarbonato",
+    "Refluxo de alimento para a bile",
+    "Pancreatite pelo dreno",
+    "Oclusão da papila pelo cateter",
+    "Hipercalcemia"
    ],
    "correta": 0,
-   "explicacao": "Externa.",
+   "explicacao": "Na drenagem **externa**, toda a bile sai: há perda de **água**, sódio, **bicarbonato** e sais biliares. Repor e tentar cruzar a estenose dias depois, quando o **edema** diminui.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Drenagem externa-interna:",
+   "enunciado": "Cateter com furos acima e abaixo da estenose e ponta no duodeno. Após 3 dias sem febre, o que se pode fazer para a bile voltar ao intestino?",
    "opcoes": [
-    "Cateter multiperfurado atravessa a obstrução até o duodeno",
-    "Termina acima da obstrução",
-    "Drena só a vesícula",
-    "É sempre definitiva"
+    "Fechar a torneira externa",
+    "Retirar o cateter",
+    "Trocar por agulha fina",
+    "Aspirar de hora em hora",
+    "Injetar álcool"
    ],
    "correta": 0,
-   "explicacao": "Fisiológica.",
+   "explicacao": "A drenagem **externa-interna** permite **ocluir** a saída externa e restaurar o fluxo. Se surgir **febre**, dor ou vazamento, **reabrir** e checar por colangiografia.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Colangiografia endoscópica (imagem): estenose da confluência hilar. Vantagem da via percutânea em obstrução hilar complexa:",
+   "enunciado": "Observe a estenose da confluência, com ductos dilatados dos dois lados. Por que a via percutânea costuma ser melhor que a CPRE neste nível?",
    "opcoes": [
-    "Escolher o setor a drenar e evitar contaminar ductos não drenados",
-    "Menor risco de sangramento que qualquer outro método",
-    "Dispensa imagem prévia",
-    "Sempre drena todo o fígado"
+    "Escolhe o setor e contamina menos",
+    "Não tem risco de sangramento",
+    "Dispensa exame de imagem prévio",
+    "Drena os dois lobos com uma só punção",
+    "Cura o tumor"
    ],
    "correta": 0,
-   "explicacao": "Hilar.",
+   "explicacao": "Na obstrução **hilar** complexa, a punção escolhe o **setor** útil. A CPRE pode injetar contraste em ductos que não serão drenados, o que causa **colangite**. O plano vem da **colangio-RM**.",
    "ref": "Gore & Levine — Intervenção nas vias biliares",
    "img": {
     "src": "img/abd_klatskin.jpg",
@@ -109,15 +116,16 @@
    }
   },
   {
-   "enunciado": "Ao planejar drenagem em tumor hilar, deve-se evitar drenar:",
+   "enunciado": "Observe a colangiografia com estenose hilar. A TC mostra lobo esquerdo pequeno, com ductos amontoados e porta esquerda ocluída. Qual lado drenar?",
    "opcoes": [
-    "Lobo atrófico",
-    "Lobo com maior volume funcional",
-    "Lobo esquerdo sempre",
-    "Segmentos opacificados na colangite"
+    "O direito, com mais volume",
+    "O esquerdo, por estar mais doente",
+    "Os dois, em todos os casos",
+    "O caudado",
+    "Nenhum, pois não há benefício"
    ],
    "correta": 0,
-   "explicacao": "Pouca função.",
+   "explicacao": "Lobo **atrófico** ou sem **porta** contribui pouco para a função. Drená-lo traz risco sem baixar a bilirrubina. A exceção é **colangite** no segmento isolado, que deve ser aliviada.",
    "ref": "Gore & Levine — Intervenção nas vias biliares",
    "img": {
     "src": "img/abd_klatskin.jpg",
@@ -128,27 +136,29 @@
    }
   },
   {
-   "enunciado": "Volume hepático cuja drenagem geralmente alivia a icterícia:",
+   "enunciado": "Obstrução hilar tipo Bismuth II em paciente que não será operado. Quanto de fígado viável drenar para reduzir a icterícia?",
    "opcoes": [
-    "Cerca de metade do fígado funcional",
-    "5% do fígado",
-    "Todo o fígado obrigatoriamente",
-    "Apenas o lobo caudado"
+    "Pelo menos 50%",
+    "Pelo menos 10%",
+    "Pelo menos 20%",
+    "Sempre 100%",
+    "Só o segmento I"
    ],
    "correta": 0,
-   "explicacao": "Planejamento.",
+   "explicacao": "Drenar **≥ 50%** do volume **funcional** se associa a melhor resposta. Pode exigir **dois** cateteres ou stents. Antes de grande **ressecção**, o alvo é o **remanescente** futuro.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Radiografia (imagem): stents metálicos no colédoco e no duodeno em câncer de pâncreas. Tipo de stent preferido na obstrução hilar maligna (ESGE):",
+   "enunciado": "Observe a radiografia com stents metálicos. Em obstrução HILAR maligna sem cirurgia possível, por que se prefere stent sem cobertura?",
    "opcoes": [
-    "Metálico descoberto",
-    "Metálico totalmente recoberto",
-    "Plástico único",
-    "Nenhum"
+    "Não fecha os ductos laterais",
+    "É retirado com mais facilidade",
+    "Não cresce tumor pela malha",
+    "Custa menos que o plástico",
+    "Não precisa de imagem prévia"
    ],
    "correta": 0,
-   "explicacao": "Não ocluir ramos.",
+   "explicacao": "A malha **aberta** deixa a bile dos **ramos** passar. O stent **coberto** fecharia ductos no hilo. O preço é o **crescimento** do tumor pela malha. No colédoco **distal**, a cobertura é opção.",
    "ref": "Gore & Levine — Intervenção nas vias biliares",
    "img": {
     "src": "img/rx_stents_metalicos_coledoco_duodeno.jpg",
@@ -159,87 +169,94 @@
    }
   },
   {
-   "enunciado": "Stent metálico descoberto deve ser evitado em:",
+   "enunciado": "Icterícia por estenose do colédoco, com biópsia inconclusiva e suspeita de doença por IgG4. Qual dispositivo NÃO deve ser colocado?",
    "opcoes": [
-    "Estenose benigna ou de etiologia não confirmada",
-    "Câncer de pâncreas irressecável",
-    "Colangiocarcinoma hilar paliativo",
-    "Metástases hilares"
-   ],
-   "correta": 0,
-   "explicacao": "ESGE 2018.",
-   "ref": "Gore & Levine — Intervenção nas vias biliares"
-  },
-  {
-   "enunciado": "Tratamento de estenose benigna de anastomose biliodigestiva por via percutânea:",
-   "opcoes": [
-    "Dilatação com balão repetida e drenagem prolongada",
-    "Stent descoberto definitivo",
-    "Embolização portal",
-    "Nada"
-   ],
-   "correta": 0,
-   "explicacao": "Benigna.",
-   "ref": "Gore & Levine — Intervenção nas vias biliares"
-  },
-  {
-   "enunciado": "Causas de oclusão de stent biliar:",
-   "opcoes": [
-    "Lama biliar, crescimento tumoral e migração",
-    "Calcificação aguda",
-    "Gás",
-    "Contraste"
-   ],
-   "correta": 0,
-   "explicacao": "Oclusão.",
-   "ref": "Gore & Levine — Intervenção nas vias biliares"
-  },
-  {
-   "enunciado": "Drenagem biliar pré-operatória de rotina na obstrução maligna extra-hepática, segundo a ESGE:",
-   "opcoes": [
-    "Não recomendada; reservar para colangite, icterícia grave, cirurgia adiada ou neoadjuvância",
-    "Sempre recomendada",
-    "Obrigatória com stent plástico",
-    "Contraindicada em qualquer caso"
-   ],
-   "correta": 0,
-   "explicacao": "Dumonceau 2018.",
-   "ref": "Gore & Levine — Intervenção nas vias biliares"
-  },
-  {
-   "enunciado": "Stent recomendado pela ESGE quando a drenagem pré-operatória extra-hepática é indicada:",
-   "opcoes": [
-    "Metálico autoexpansível de 10 mm",
-    "Plástico de 7 Fr",
-    "Nenhum",
-    "Dreno externo"
-   ],
-   "correta": 0,
-   "explicacao": "ESGE.",
-   "ref": "Gore & Levine — Intervenção nas vias biliares"
-  },
-  {
-   "enunciado": "Fístula biliar que não decorre de secção do colédoco: tratamento endoscópico recomendado:",
-   "opcoes": [
-    "Stent(s) plástico(s)",
     "Stent metálico descoberto",
-    "Colecistostomia",
-    "Hepatectomia"
+    "Stent plástico",
+    "Dreno externo-interno",
+    "Stent metálico coberto removível",
+    "Dreno nasobiliar"
    ],
    "correta": 0,
-   "explicacao": "ESGE.",
+   "explicacao": "O **descoberto** se prende ao tecido e quase não sai. Só cabe em doença **maligna confirmada**. Na dúvida ou em estenose **benigna**: plástico ou coberto **removível**.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Colangiografia pelo trajeto do dreno em T pode permitir:",
+   "enunciado": "Estenose de hepaticojejunostomia 2 anos após lesão da via biliar. O plano percutâneo usual é:",
    "opcoes": [
-    "Retirada percutânea de cálculos residuais",
-    "Biópsia renal",
-    "Embolização esplênica",
-    "Gastrostomia"
+    "Balão repetido e dreno por meses",
+    "Stent metálico descoberto definitivo",
+    "Uma só dilatação, sem dreno",
+    "Embolização do ducto",
+    "Drenagem externa definitiva"
    ],
    "correta": 0,
-   "explicacao": "Trajeto maduro.",
+   "explicacao": "A cicatriz tende a **voltar**: dilata-se em **várias sessões** e mantém-se cateter calibroso por **meses**. **Cirurgia** é opção na falha. Stent **metálico** fixo traz oclusão e colangite a longo prazo.",
+   "ref": "Gore & Levine — Intervenção nas vias biliares"
+  },
+  {
+   "enunciado": "Stent metálico descoberto no colédoco há 7 meses por câncer. A icterícia voltou, e a TC mostra tecido que realça dentro da malha. A causa e a solução são:",
+   "opcoes": [
+    "Crescimento do tumor; novo stent",
+    "Migração; retirar o stent",
+    "Lama; trocar o stent metálico",
+    "Hemobilia; embolizar",
+    "Fratura; observar"
+   ],
+   "correta": 0,
+   "explicacao": "O tumor **atravessa** a malha do descoberto. Trata-se com outro stent **por dentro**. **Lama** não realça e predomina no **plástico**. **Migração** é mais comum no coberto.",
+   "ref": "Gore & Levine — Intervenção nas vias biliares"
+  },
+  {
+   "enunciado": "Câncer da cabeça do pâncreas ressecável, bilirrubina de 8 mg/dL, sem febre, com cirurgia em 5 dias. Segundo a ESGE, a drenagem biliar antes é:",
+   "opcoes": [
+    "Dispensável",
+    "Obrigatória por CPRE",
+    "Obrigatória por via percutânea",
+    "Indicada para baixar o CA 19-9",
+    "Indicada para coletar bile"
+   ],
+   "correta": 0,
+   "explicacao": "A drenagem de **rotina** aumenta **complicações**. Fica para **colangite**, icterícia intensa com sintomas, cirurgia **adiada** ou quimioterapia **neoadjuvante**. A TC de estadiamento deve vir **antes** do stent.",
+   "ref": "Gore & Levine — Intervenção nas vias biliares"
+  },
+  {
+   "enunciado": "Câncer de pâncreas limítrofe vai a 4 meses de quimioterapia antes da cirurgia. Está ictérico. Pela ESGE, qual stent escolher?",
+   "opcoes": [
+    "Metálico de 10 mm",
+    "Plástico de 7 Fr, trocado mensalmente",
+    "Plástico de 5 Fr",
+    "Dreno externo",
+    "Nenhum stent"
+   ],
+   "correta": 0,
+   "explicacao": "O **metálico** de **10 mm** fica aberto por mais tempo e evita interromper a **quimioterapia**. O curto não atrapalha a cirurgia. O **plástico** entope em cerca de 3 meses.",
+   "ref": "Gore & Levine — Intervenção nas vias biliares"
+  },
+  {
+   "enunciado": "Fístula do coto cístico após colecistectomia, com colédoco íntegro na CPRE. Por que basta um stent plástico por algumas semanas?",
+   "opcoes": [
+    "Reduz a pressão, e o orifício fecha",
+    "Cola o orifício com calor",
+    "Impede o fígado de produzir bile",
+    "Retira o coto cístico",
+    "Drena a coleção para fora"
+   ],
+   "correta": 0,
+   "explicacao": "O stent vence a resistência do **esfíncter**, e a bile segue para o duodeno. **Secção** completa do ducto não se resolve assim: pede reparo **cirúrgico**. A **coleção** deve ser drenada à parte.",
+   "ref": "Gore & Levine — Intervenção nas vias biliares"
+  },
+  {
+   "enunciado": "Observe a colangiografia pelo dreno em T, com cálculo que ficou no colédoco. Por que esperar 4 a 6 semanas antes de retirá-lo pelo trajeto?",
+   "opcoes": [
+    "Para o trajeto formar parede",
+    "Para o cálculo se dissolver",
+    "Para o dreno cair sozinho",
+    "Para a bilirrubina subir",
+    "Para o colédoco fechar"
+   ],
+   "correta": 0,
+   "explicacao": "O trajeto precisa **amadurecer** para aceitar bainha e cesta sem **vazar** no peritônio. **CPRE** com papilotomia é a alternativa. Cálculos **pequenos** podem passar sozinhos.",
    "ref": "Gore & Levine — Intervenção nas vias biliares",
    "img": {
     "src": "img/rx_colangio_dreno_t.jpg",
@@ -290,51 +307,55 @@
    }
   },
   {
-   "enunciado": "Situação que favorece colecistostomia transperitoneal:",
+   "enunciado": "Colecistostomia em paciente com ascite, metástases em volta da vesícula e INR alto. Qual trajeto pode ser preferido, e qual é a sua desvantagem?",
    "opcoes": [
-    "Coagulopatia ou doença hepática difusa",
-    "Vesícula intra-hepática",
-    "Ascite volumosa",
-    "Paciente jovem saudável"
+    "Transperitoneal; vaza mais",
+    "Trans-hepático; vaza mais",
+    "Transpleural; dói menos",
+    "Transgástrico; sangra menos",
+    "Transcólico; infecta menos"
    ],
    "correta": 0,
-   "explicacao": "Evitar fígado.",
+   "explicacao": "O **transperitoneal** evita o fígado **doente**, mas o cateter se desloca mais e a bile pode **vazar**. O **trans-hepático** é o padrão, por fixar melhor e amadurecer mais cedo.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Antes de retirar o dreno de colecistostomia, avalia-se:",
+   "enunciado": "Paciente melhorou 4 semanas após colecistostomia. A colangiografia pelo dreno mostra ducto cístico que não enche. Se o dreno for retirado, o que se espera?",
    "opcoes": [
-    "Perviedade do ducto cístico por colangiografia pelo dreno, após o trajeto amadurecer",
-    "Somente a febre",
-    "Função renal",
-    "Nada"
+    "Nova colecistite",
+    "Icterícia por cirrose",
+    "Fechamento definitivo da vesícula",
+    "Melhora da drenagem",
+    "Pancreatite crônica"
    ],
    "correta": 0,
-   "explicacao": "Retirada.",
+   "explicacao": "**Cístico** fechado mantém a vesícula sem saída. Retirar só com cístico e colédoco **abertos** e trajeto **maduro** (2 a 6 semanas), ou manter até a **colecistectomia**.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Alternativas endoscópicas à colecistostomia percutânea (TG18):",
+   "enunciado": "Colecistite aguda em paciente sem condição de cirurgia, com ascite volumosa e anticoagulação que não pode parar. Que alternativa TG18 evita punção pela pele?",
    "opcoes": [
-    "Drenagem transpapilar e drenagem guiada por ecoendoscopia",
-    "Gastrostomia",
-    "Colonoscopia",
-    "Broncoscopia"
+    "Drenagem por endoscopia",
+    "Colecistectomia aberta",
+    "Litotripsia externa",
+    "Radioembolização",
+    "Drenagem lombar"
    ],
    "correta": 0,
-   "explicacao": "Centros experientes.",
+   "explicacao": "A via **transpapilar** (pelo cístico) sangra pouco e serve ao anticoagulado. A guiada por **ecoendoscopia** cria passagem com stent do estômago ou duodeno. Ambas pedem centro **experiente**.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "TC (imagem): prótese entre colédoco e duodeno colocada por ecoendoscopia, com aerobilia. Interpretação da aerobilia:",
+   "enunciado": "Observe a TC coronal com prótese entre colédoco e duodeno e gás na via biliar. Se em nova TC o gás desaparecer e os ductos dilatarem, isso indica:",
    "opcoes": [
-    "Perviedade da prótese",
-    "Perfuração",
-    "Abscesso",
-    "Fístula pancreática"
+    "Oclusão da prótese",
+    "Melhora do tumor",
+    "Funcionamento normal",
+    "Gás portal reabsorvido",
+    "Perfuração do cólon"
    ],
    "correta": 0,
-   "explicacao": "Esperada.",
+   "explicacao": "A **aerobilia** mostra que a prótese está **aberta**. Seu sumiço com **dilatação** sugere obstrução por alimento, lama ou tumor. A coledocoduodenostomia por **ecoendoscopia** serve quando a CPRE falha.",
    "ref": "Gore & Levine — Intervenção nas vias biliares",
    "img": {
     "src": "img/tc_stent_axios_coledocoduodenal.jpg",
@@ -345,63 +366,68 @@
    }
   },
   {
-   "enunciado": "Hemobilia após drenagem percutânea: causa típica e tratamento:",
+   "enunciado": "Dez dias após dreno biliar, sangue vermelho pela bolsa, com queda da hemoglobina. A angio-TC mostra foco que realça junto ao cateter. O tratamento é:",
    "opcoes": [
-    "Pseudoaneurisma de ramo da artéria hepática; embolização",
-    "Varizes esofágicas; ligadura",
-    "Úlcera gástrica; IBP",
-    "Coagulopatia sempre; plasma"
+    "Embolizar a artéria hepática lesada",
+    "Só lavar o cateter",
+    "Retirar o dreno e observar",
+    "Trocar por cateter mais fino",
+    "Anticoagular"
    ],
    "correta": 0,
-   "explicacao": "Arterial.",
+   "explicacao": "Sangue **vivo**, em pulsos e tardio sugere **pseudoaneurisma** de ramo da artéria hepática. O cateter pode **tamponar**: a arteriografia pode exigir recuá-lo sobre fio. Confirmar que a **porta** está aberta.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Sangramento venoso pelo dreno biliar logo após a passagem, sem instabilidade:",
+   "enunciado": "Sangue escuro no dreno 1 hora após a passagem. Pressão normal. A colangiografia mostra um furo lateral do cateter fora do ducto, com contraste na porta. A conduta é:",
    "opcoes": [
-    "Fístula portobiliar, geralmente resolvida com reposicionamento do cateter",
-    "Indicação de hepatectomia",
-    "Pseudoaneurisma sempre",
-    "Normal sempre"
+    "Reposicionar o cateter",
+    "Embolizar a artéria hepática",
+    "Operar",
+    "Retirar o cateter sem fio",
+    "Fazer TIPS"
    ],
    "correta": 0,
-   "explicacao": "Venoso.",
+   "explicacao": "A **fístula portobiliar** tem sangue **venoso**. Avançar ou trocar por cateter **mais calibroso**, com furos dentro do ducto, tampona. Se persistir ou houver queda da pressão, buscar causa **arterial**.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Antibiótico profilático na drenagem biliar percutânea:",
+   "enunciado": "Por que se usa antibiótico antes de drenagem biliar percutânea, mesmo sem febre?",
    "opcoes": [
-    "Recomendado, pois a bile costuma estar colonizada",
-    "Proibido",
-    "Indiferente",
-    "Só após a alta"
+    "Bile obstruída costuma ter bactérias",
+    "A pele não pode ser limpa",
+    "O contraste é contaminado",
+    "O fígado não filtra antibióticos",
+    "O cateter libera toxina"
    ],
    "correta": 0,
-   "explicacao": "Colonização.",
+   "explicacao": "Bile **parada**, com stent, cálculo ou anastomose, costuma estar **colonizada**. Injetar sob pressão leva germes ao **sangue**. Por isso, aspirar antes e injetar **pouco** contraste.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Ascite volumosa antes de drenagem biliar percutânea:",
+   "enunciado": "Icterícia maligna e ascite volumosa. Vai ser drenada pelo lado direito. Que preparo reduz vazamento em volta do cateter?",
    "opcoes": [
-    "Aumenta risco de vazamento e deslocamento; considerar paracentese",
-    "Facilita o procedimento",
-    "Indiferente",
-    "Indica acesso transperitoneal da vesícula"
+    "Drenar a ascite antes",
+    "Dar mais soro venoso",
+    "Usar cateter sem fixação",
+    "Fazer o acesso mais alto",
+    "Suspender o antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Risco.",
+   "explicacao": "A **ascite** afasta o fígado da parede: o cateter **sai** do lugar e o líquido vaza. **Paracentese** antes e acesso **esquerdo** ajudam. Preferir via **endoscópica** quando possível.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "TC (imagem): aerobilia com anastomose biliodigestiva. Significado:",
+   "enunciado": "Observe a TC com gás nos ductos biliares em paciente com anastomose biliodigestiva. Em qual paciente a mesma imagem seria sinal de doença?",
    "opcoes": [
-    "Esperada",
-    "Sinal de perfuração",
-    "Colangite enfisematosa obrigatória",
-    "Fístula"
+    "Sem cirurgia ou endoscopia prévia",
+    "Com stent biliar aberto",
+    "Com esfincterotomia recente",
+    "Com hepaticojejunostomia antiga",
+    "Com coledocoduodenostomia"
    ],
    "correta": 0,
-   "explicacao": "Anastomose.",
+   "explicacao": "Após **anastomose**, stent ou papilotomia, a aerobilia é **esperada**. Sem isso, pensar em **fístula** por cálculo (íleo biliar), úlcera, tumor ou infecção por germe **produtor de gás**.",
    "ref": "Gore & Levine — Intervenção nas vias biliares",
    "img": {
     "src": "img/abd_aerobilia_anastomose.jpg",
@@ -412,147 +438,159 @@
    }
   },
   {
-   "enunciado": "Hepatolitíase em paciente com hepaticojejunostomia: via de tratamento frequentemente usada:",
+   "enunciado": "Cálculos dentro do fígado em paciente com hepaticojejunostomia e estenose da anastomose. Tratar só os cálculos teria qual resultado?",
    "opcoes": [
-    "Percutânea, com colangioscopia e litotripsia",
-    "CPRE convencional",
-    "Colonoscopia",
-    "Nenhuma"
+    "Recidiva, pela estenose",
+    "Cura definitiva",
+    "Cirrose imediata",
+    "Pancreatite",
+    "Aneurisma portal"
    ],
    "correta": 0,
-   "explicacao": "Acesso difícil.",
+   "explicacao": "A via **percutânea** com colangioscopia e **litotripsia** remove cálculos onde a CPRE não chega. Sem **dilatar** a estenose, a bile para e os cálculos **voltam**. Ductos de longa data: vigiar **colangiocarcinoma**.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Empurrar cálculos para o duodeno por via percutânea exige geralmente:",
+   "enunciado": "Pelo dreno percutâneo, o radiologista quer empurrar cálculos de 8 mm para o duodeno. O que fazer antes?",
    "opcoes": [
-    "Dilatação da papila com balão",
-    "Embolização",
-    "Esclerose",
-    "Stent descoberto"
+    "Dilatar a papila com balão",
+    "Colocar stent descoberto",
+    "Embolizar o cístico",
+    "Injetar álcool",
+    "Fechar a papila"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "O **balão** na papila abre a saída e permite empurrar o cálculo. Usa-se diâmetro próximo ao do **ducto**. Cálculo maior pede **litotripsia** antes. Risco: **pancreatite**, menor que na CPRE.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Procedimento biliar percutâneo é classificado quanto ao sangramento como:",
+   "enunciado": "Na lista de procedimentos da SIR, em qual grupo de sangramento entra a drenagem biliar com trajeto novo, e o que isso exige?",
    "opcoes": [
-    "Alto risco",
-    "Baixo risco",
-    "Risco nulo",
-    "Igual à paracentese"
+    "Alto risco; checar INR e plaquetas",
+    "Baixo risco; nenhum exame",
+    "Baixo risco; manter anticoagulante",
+    "Alto risco; transfundir sempre",
+    "Sem categoria definida"
    ],
    "correta": 0,
-   "explicacao": "SIR.",
+   "explicacao": "O trajeto novo cruza **parênquima** e vasos: **alto** risco. Metas usuais: INR **≤ 1,5 a 1,8** e plaquetas **> 50 mil**. **Troca** de cateter em trajeto maduro é de **baixo** risco.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Complicação infecciosa grave logo após manipulação de bile infectada:",
+   "enunciado": "Vinte minutos após colangiografia percutânea com bastante contraste, há calafrios, febre e pressão de 80/50. A bile era turva. O mecanismo é:",
    "opcoes": [
-    "Sepse/colangite",
-    "Pancreatite crônica",
-    "Hérnia",
-    "Pólipo"
+    "Bactérias no sangue",
+    "Alergia ao dreno",
+    "Hemorragia do baço",
+    "Embolia gordurosa",
+    "Hipoglicemia"
    ],
    "correta": 0,
-   "explicacao": "Bacteriemia.",
+   "explicacao": "A **pressão** no ducto infectado força refluxo para as **veias** e linfáticos. Na colangite, **aspirar**, injetar o mínimo e deixar o estudo completo para **depois** da melhora. Tratar **sepse**.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Biloma após intervenção biliar na TC:",
+   "enunciado": "Terceiro dia após dreno biliar: dor e coleção de 7 cm e 8 UH abaixo do fígado. O dreno está dobrado e não drena. O que é, e como tratar?",
    "opcoes": [
-    "Coleção líquida perihepática ou ao longo do trajeto",
-    "Calcificação",
-    "Massa sólida com realce",
-    "Gás portal"
+    "Biloma; drenar e reposicionar",
+    "Hematoma; embolizar",
+    "Abscesso amebiano; metronidazol",
+    "Cisto simples; observar",
+    "Seroma; anti-inflamatório"
    ],
    "correta": 0,
-   "explicacao": "Vazamento.",
+   "explicacao": "Bile fora dos ductos forma **biloma**: líquido de baixa densidade. Tratar a **coleção** e a causa, restabelecendo o fluxo. **Sangue** recente teria mais de 30 UH.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Indicação de colecistostomia além da calculosa:",
+   "enunciado": "Queimado grave na UTI com sepse sem foco e vesícula distendida, sem cálculos. Se a colecistostomia não trouxer melhora em 72 horas, a conclusão é:",
    "opcoes": [
-    "Colecistite acalculosa em paciente crítico",
-    "Pólipo de 5 mm",
-    "Adenomiomatose",
-    "Vesícula em porcelana assintomática"
+    "O foco pode ser outro",
+    "A vesícula era a causa certa",
+    "O dreno deve ser lavado com álcool",
+    "A colecistite virou câncer",
+    "A sepse era viral"
    ],
    "correta": 0,
-   "explicacao": "Acalculosa.",
+   "explicacao": "A **colecistite acalculosa** é difícil de provar. A drenagem é também um **teste**: sem melhora, buscar outro foco, **gangrena** ou perfuração. A bile pode ser **estéril** em parte dos casos.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Drenagem biliar na colangite grave inicial com obstrução intransponível:",
+   "enunciado": "Choque por colangite, com estenose hilar que o fio não cruza em 5 minutos. O melhor a fazer é:",
    "opcoes": [
-    "Externa",
-    "Externa-interna obrigatória",
-    "Stent metálico imediato",
-    "Nenhuma"
+    "Deixar dreno externo e parar",
+    "Insistir por 1 hora",
+    "Dilatar às cegas",
+    "Injetar contraste até cruzar",
+    "Suspender e dar alta"
    ],
    "correta": 0,
-   "explicacao": "Descompressão.",
+   "explicacao": "Na urgência, o alvo é **descomprimir**, não resolver a estenose. **Manipular** mais espalha a infecção. Cruzar e internalizar em **2 a 5 dias**, com o paciente estável.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Exame prévio essencial antes de drenagem percutânea:",
+   "enunciado": "Icterícia por tumor hilar. O colega quer puncionar já, só com a US. Que informação da TC ou da RM falta para escolher o lado?",
    "opcoes": [
-    "TC ou CPRM para nível da obstrução e atrofia",
-    "Cintilografia óssea",
-    "Ecocardiograma",
-    "Radiografia de tórax isolada"
+    "Atrofia dos lobos",
+    "Tamanho do baço",
+    "Densidade da bile",
+    "Número de costelas",
+    "Calibre da aorta"
    ],
    "correta": 0,
-   "explicacao": "Planejamento.",
+   "explicacao": "**Nível** da obstrução, setores **isolados**, **atrofia**, porta e ascite definem a rota. A imagem **antes** do dreno também estadia melhor: depois, ductos vazios e inflamação confundem.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Stent percutâneo metálico na obstrução maligna geralmente é colocado:",
+   "enunciado": "Obstrução maligna com colangite. O dreno percutâneo foi passado hoje. Por que muitos deixam o stent metálico para outra sessão?",
    "opcoes": [
-    "Muitas vezes após alguns dias de drenagem",
-    "Sempre antes da colangiografia",
-    "Nunca",
-    "Só cirurgicamente"
+    "Para controlar a infecção antes",
+    "Para o tumor crescer",
+    "Para o stent custar menos",
+    "Para a bilirrubina subir",
+    "Para o ducto se estreitar"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "Dias de **drenagem** baixam a infecção e tiram **coágulos**. Sem infecção e com passagem fácil, dá para fazer em **uma** sessão. Pode-se manter um cateter fino de **segurança** por 24 a 48 horas.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   },
   {
-   "enunciado": "Refluxo de conteúdo intestinal para as vias biliares é desvantagem de:",
+   "enunciado": "Dreno que cruza a papila, há 2 meses, com colangites repetidas, mesmo aberto. O que explica a infecção?",
    "opcoes": [
-    "Drenagem externa-interna",
-    "Drenagem externa",
+    "Refluxo do intestino",
+    "Perda de bile para fora",
+    "Falta de vitamina K",
+    "Contraste retido",
+    "Fístula arterial"
+   ],
+   "correta": 0,
+   "explicacao": "O cateter **externo-interno** liga o duodeno aos ductos, e **bactérias** e alimento sobem. Opções: ponta **acima** da papila, quando possível, calibre maior e **troca** a cada 2 a 3 meses.",
+   "ref": "Gore & Levine — Intervenção nas vias biliares"
+  },
+  {
+   "enunciado": "Dreno biliar com débito que caiu de 400 para 20 mL, com dor e bile em volta da pele. O primeiro passo é:",
+   "opcoes": [
+    "Colangiografia pelo dreno",
+    "Retirar o dreno",
+    "Antibiótico e aguardar",
+    "Injetar 60 mL com força",
+    "Dosar CA 19-9"
+   ],
+   "correta": 0,
+   "explicacao": "Queda **súbita** com vazamento indica dreno **fora** do lugar, dobrado ou **obstruído**. A colangiografia mostra. Não retirar sem **fio**: perder o trajeto obriga a nova punção.",
+   "ref": "Gore & Levine — Intervenção nas vias biliares"
+  },
+  {
+   "enunciado": "Câncer de pâncreas metastático, icterícia e prurido, estômago e duodeno normais. Expectativa de vida de 8 meses. Qual drenagem oferecer primeiro?",
+   "opcoes": [
+    "CPRE com stent metálico",
+    "Dreno percutâneo externo",
+    "Derivação cirúrgica",
     "Colecistostomia",
-    "Biópsia"
+    "CPRE com stent plástico fino"
    ],
    "correta": 0,
-   "explicacao": "Comunicação.",
-   "ref": "Gore & Levine — Intervenção nas vias biliares"
-  },
-  {
-   "enunciado": "Deslocamento do dreno biliar percebido por queda súbita do débito e dor:",
-   "opcoes": [
-    "Verificar posição com colangiografia pelo dreno ou TC",
-    "Ignorar",
-    "Retirar sempre",
-    "Embolizar"
-   ],
-   "correta": 0,
-   "explicacao": "Controle.",
-   "ref": "Gore & Levine — Intervenção nas vias biliares"
-  },
-  {
-   "enunciado": "Na obstrução maligna distal, a via preferida de drenagem paliativa quando possível:",
-   "opcoes": [
-    "Endoscópica com stent metálico",
-    "Percutânea externa definitiva",
-    "Cirúrgica sempre",
-    "Nenhuma"
-   ],
-   "correta": 0,
-   "explicacao": "CPRE primeiro.",
+   "explicacao": "Na obstrução **distal**, a **CPRE** evita dreno na pele. O **metálico** dura mais e compensa se a sobrevida passa de **3 meses**. Na falha: ecoendoscopia ou via **percutânea**.",
    "ref": "Gore & Levine — Intervenção nas vias biliares"
   }
  ],
