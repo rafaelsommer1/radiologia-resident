@@ -4,39 +4,42 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — RM do tórax.\n- Hatabu H, Ohno Y, Gefter WB, et al. Expanding applications of pulmonary MRI in the clinical evaluation of lung disorders: Fleischner Society position paper. Radiology. 2020;297(2):286-301. doi:10.1148/radiol.2020201138\n- Paulo TG, da Fonseca JM, Corrêa LF, et al. Pulmonary MRI in interstitial lung disease: a systematic review and meta-analysis. J Magn Reson Imaging. 2026;64(5):1424-1441. doi:10.1002/jmri.70397\n- Ackman JB. MR imaging of mediastinal masses. Magn Reson Imaging Clin N Am. 2015;23(2):141-164. doi:10.1016/j.mric.2015.01.002\n- Madan R, Ratanaprasatporn L, Ratanaprasatporn L, Carter BW, Ackman JB. Cystic mediastinal masses and the role of MRI. Clin Imaging. 2018;50:68-77. doi:10.1016/j.clinimag.2017.12.011\n- Hwang EJ, Paek M, Yoon SH, et al. Quantitative thoracic magnetic resonance criteria for the differentiation of cysts from solid masses in the anterior mediastinum. Korean J Radiol. 2019;20(5):854-861. doi:10.3348/kjr.2018.0699\n- Expert Panel on Thoracic Imaging; Ackman JB, Chung JH, Walker CM, et al. ACR Appropriateness Criteria imaging of mediastinal masses. J Am Coll Radiol. 2021;18(5S):S37-S51. doi:10.1016/j.jacr.2021.01.007\n- Lorca MCN, Lanuti M, Ackman JB. Why magnetic resonance imaging is invaluable for the evaluation of thymic masses. Semin Thorac Cardiovasc Surg. 2026;38(4):268-277. doi:10.1053/j.semtcvs.2025.11.002\n- Tomalieh BT, Torres Luna JD, Murugesan K, et al. PET/CT vs PET/MRI in lung cancer: a narrative review. Cureus. 2025;17(9):e93427. doi:10.7759/cureus.93427\n- Priola AM, Priola SM, Gned D, et al. Comparison of CT and chemical-shift MRI for differentiating thymoma from non-thymomatous conditions in myasthenia gravis. Clin Radiol. 2016;71(3):e157-169. doi:10.1016/j.crad.2015.12.009\n- Weinreb JC, Naidich DP. Thoracic magnetic resonance imaging. Clin Chest Med. 1991;12(1):33-54.\n",
  "questoes": [
   {
-   "enunciado": "Principais motivos do baixo sinal do parênquima pulmonar na RM:",
+   "enunciado": "Por que o pulmão normal quase não aparece na RM comum?",
    "opcoes": [
-    "Baixa densidade de prótons e suscetibilidade magnética (T2* curto)",
-    "Excesso de gordura",
-    "Alto teor de cálcio",
-    "Fluxo sanguíneo lento"
+    "Tem pouca água e muito ar",
+    "Tem muita gordura",
+    "Tem sangue rápido demais",
+    "Tem cálcio nos alvéolos",
+    "Move-se devagar demais"
    ],
    "correta": 0,
-   "explicacao": "Interfaces ar-tecido.",
+   "explicacao": "Há poucos **prótons**, e as inúmeras **interfaces ar-tecido** encurtam o **T2***. **Derrame, tumor e consolidação** aparecem bem, por trocarem o ar por água. Por isso, a RM vê melhor o **anormal**.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Técnicas de RM que captam o sinal do parênquima pulmonar antes de ele desaparecer:",
+   "enunciado": "Serviço quer avaliar fibrose cística sem radiação. Que sequência capta o sinal antes que ele desapareça?",
    "opcoes": [
-    "Eco ultracurto (UTE) e eco zero (ZTE)",
-    "Time-of-flight",
-    "FLAIR",
-    "Espectroscopia"
+    "Eco ultracurto",
+    "Spin-eco longo",
+    "Difusão",
+    "Cine",
+    "Angiografia por tempo de voo"
    ],
    "correta": 0,
-   "explicacao": "Tempos de eco muito curtos.",
+   "explicacao": "**UTE** e **ZTE** leem o sinal em **microssegundos**. Mostram **brônquios** e **interstício** perto da TC. O exame é mais longo e usa **respiração livre** com sincronização.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Imagem: localizador coronal de RM. Por que os pulmões aparecem escuros?",
+   "enunciado": "Observe o localizador coronal da RM com pulmões escuros. Que doença do pulmão ficaria clara em T2 nesse exame?",
    "opcoes": [
-    "Pouca densidade de prótons e decaimento rápido do sinal",
-    "Saturação de gordura",
-    "Gadolínio",
-    "Artefato de dobra"
+    "Edema",
+    "Enfisema",
+    "Bolha",
+    "Pneumotórax",
+    "Ar preso"
    ],
    "correta": 0,
-   "explicacao": "Parênquima quase sem sinal.",
+   "explicacao": "O pulmão é escuro por **poucos prótons** e **T2*** curto. **Edema, derrame, pneumonia** e tumor trazem **água**: brilham. **Enfisema** e pneumotórax seguem escuros.",
    "ref": "Webb & Higgins — RM do tórax",
    "img": {
     "src": "img/rm_localizador_coronal_torax.jpg",
@@ -47,27 +50,29 @@
    }
   },
   {
-   "enunciado": "Recursos para reduzir o artefato cardíaco e respiratório na RM do tórax, EXCETO:",
+   "enunciado": "RM do mediastino borrada por movimento. Qual ajuste piora a imagem?",
    "opcoes": [
-    "Aumentar o tempo de aquisição sem sincronização",
-    "Apneia",
-    "Sincronização com o ECG",
-    "Sequências radiais em respiração livre"
+    "Aquisição longa sem sincronizar",
+    "Disparo pelo eletrocardiograma",
+    "Apneia curta",
+    "Navegador do diafragma",
+    "Sequência em um só disparo"
    ],
    "correta": 0,
-   "explicacao": "Gating, navegador, apneia, sequências rápidas.",
+   "explicacao": "**Sincronização cardíaca e respiratória**, **apneia** e sequências **rápidas** reduzem borrão. **Radial** (estrela) também. O tempo **longo** sem controle soma movimento.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Sequência de RM que mostra o sangue brilhante e é a base da cine:",
+   "enunciado": "Observe o cine em quatro câmaras. O sangue é claro sem contraste. O que determina esse brilho no SSFP?",
    "opcoes": [
-    "SSFP (balanced steady-state free precession)",
-    "T1 spin-eco com pré-saturação",
-    "STIR",
-    "DWI"
+    "Relação entre T2 e T1",
+    "Velocidade do fluxo apenas",
+    "Gadolínio",
+    "Densidade do ar",
+    "Gordura"
    ],
    "correta": 0,
-   "explicacao": "Sangue escuro = spin-eco com pré-saturação.",
+   "explicacao": "No **SSFP**, o contraste depende de **T2/T1**: **líquidos** são claros, parados ou em movimento. Mede **volumes e fração de ejeção**. **Metal** gera faixas escuras.",
    "ref": "Webb & Higgins — RM do tórax",
    "img": {
     "src": "img/rm_cine_4_camaras.jpg",
@@ -78,99 +83,107 @@
    }
   },
   {
-   "enunciado": "Sequência que identifica gordura microscópica pela queda de sinal:",
+   "enunciado": "Massa tímica: queda de sinal de 40% na imagem fora de fase. O que esse teste detecta?",
    "opcoes": [
-    "Gradiente-eco fora de fase (desvio químico)",
-    "T2 com saturação de gordura",
-    "STIR",
-    "SSFP"
+    "Água e gordura juntas",
+    "Gordura pura isolada",
+    "Sangue",
+    "Fibrose",
+    "Ferro"
    ],
    "correta": 0,
-   "explicacao": "Comparar com a fase.",
+   "explicacao": "A fora de fase **subtrai** água e gordura do **mesmo voxel**: gordura **microscópica**. A **pura** quase não cai no centro, só na borda (**tinta nanquim**). **Saturação** de gordura mostra a pura.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Timo com queda de sinal fora de fase em relação à fase sugere:",
+   "enunciado": "Mulher de 35 anos com timo aumentado e sinal bem menor fora de fase. Qual a conduta?",
    "opcoes": [
-    "Timo normal ou hiperplasia",
-    "Timoma",
-    "Carcinoma tímico",
-    "Linfoma"
+    "Acompanhar sem operar",
+    "Timectomia ampliada",
+    "Biópsia",
+    "Radioterapia",
+    "Quimioterapia"
    ],
    "correta": 0,
-   "explicacao": "Tumores não perdem sinal.",
+   "explicacao": "A **queda** indica **timo normal ou hiperplasia**: evita cirurgia. **Timoma, linfoma e carcinoma** em geral **não** perdem sinal. Doença da **tireoide** e estresse podem causar hiperplasia.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Cisto mediastinal com 35 UH na TC. Achado de RM que confirma lesão cística:",
+   "enunciado": "Nódulo do mediastino com 35 UH na TC sem contraste, com 36 UH após contraste. Na RM, T2 muito alto e nada na subtração. O que é?",
    "opcoes": [
-    "T2 muito alto e ausência de realce na subtração",
-    "Queda de sinal fora de fase",
-    "Restrição à difusão intensa",
-    "Realce precoce intenso"
+    "Cisto proteico",
+    "Tumor sólido",
+    "Linfonodo",
+    "Aneurisma",
+    "Lipoma"
    ],
    "correta": 0,
-   "explicacao": "Conteúdo proteináceo/hemorrágico eleva UH na TC.",
+   "explicacao": "**Proteína ou sangue** elevam a densidade do **cisto**, que parece sólido na TC. **Sem realce** define. A **subtração** é essencial quando o conteúdo já é claro em **T1**.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Cisto broncogênico com alto teor proteico pode aparecer na RM como:",
+   "enunciado": "Lesão junto à carina, clara em T1 antes do contraste. O que evita chamar esse brilho de realce?",
    "opcoes": [
-    "Brilhante em T1, sem realce",
-    "Escuro em T2 com realce intenso",
-    "Com queda de sinal fora de fase",
-    "Com restrição e realce nodular"
+    "Fazer a subtração",
+    "Aumentar o contraste",
+    "Medir só em T2",
+    "Repetir em 3 meses",
+    "Fazer difusão apenas"
    ],
    "correta": 0,
-   "explicacao": "Continua sem realce.",
+   "explicacao": "O **broncogênico** com **proteína** é claro em **T1**. Comparar **antes e depois** ou **subtrair** mostra que não realça. Pode ter **nível**. **Infecção** engrossa e realça a parede.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Critério quantitativo que melhor separou cisto de massa sólida no mediastino anterior (Hwang 2019):",
+   "enunciado": "Lesão do mediastino anterior com razão de realce relativo de 12%. Pelo estudo de Hwang (2019), o que sugere?",
    "opcoes": [
-    "Razão de realce relativo abaixo de ~26%",
-    "Diâmetro máximo",
-    "Sinal T1 normalizado",
-    "Localização"
+    "Cisto; abaixo de 26%",
+    "Sólida; abaixo de 26%",
+    "Cisto; acima de 5%",
+    "Sólida; acima de 10%",
+    "Indefinida"
    ],
    "correta": 0,
-   "explicacao": "nADC e nT2 menos específicos.",
+   "explicacao": "O corte foi cerca de **26%**: **abaixo**, cisto. Foi **melhor** que o **ADC** e o **T2** normalizados. Tumor **cístico** tem partes que realçam: medir **parede e septos**.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Exame de escolha para avaliar plexo braquial, vasos subclávios e coluna no tumor do sulco superior:",
+   "enunciado": "Fumante com dor no ombro e mão fraca; massa no ápice. Que raiz comprometida acima de qual nível costuma contraindicar a cirurgia?",
    "opcoes": [
-    "RM",
-    "Radiografia",
-    "Ultrassonografia",
-    "Cintilografia"
+    "C8",
+    "T1",
+    "T2",
+    "T3",
+    "T4"
    ],
    "correta": 0,
-   "explicacao": "Define ressecabilidade do Pancoast.",
+   "explicacao": "A **RM** mostra **plexo, subclávia e canal**. **T1** isolada pode ser ressecada; **C8 ou acima** deixa a mão sem função. Invasão da **vértebra** ampla também pesa.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Na cine-RM, sinal sugestivo de invasão da parede torácica por tumor periférico:",
+   "enunciado": "Tumor encosta na costela. A TC é duvidosa. O que a RM em movimento mostra se não houver invasão?",
    "opcoes": [
-    "Ausência de deslizamento do tumor em relação à parede",
-    "Movimento livre do tumor com a respiração",
-    "Sinal alto em T1",
-    "Queda de sinal fora de fase"
+    "O tumor desliza na respiração",
+    "O tumor fica parado",
+    "O tumor realça mais",
+    "O tumor restringe",
+    "A costela se move com o tumor"
    ],
    "correta": 0,
-   "explicacao": "Também perda do plano de gordura extrapleural.",
+   "explicacao": "**Deslizamento** praticamente **afasta** invasão; a falta pode ser **aderência**. O **plano de gordura** perdido e massa na parede são sinais mais específicos.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Tumor neurogênico paravertebral: informação pré-operatória mais importante da RM:",
+   "enunciado": "Schwannoma ao lado de T6. O cirurgião torácico fará videotoracoscopia. Que achado muda a equipe?",
    "opcoes": [
-    "Extensão pelo forame para o canal (tumor em halter)",
-    "Calcificação",
-    "Gordura microscópica",
-    "Captação de FDG"
+    "Parte dentro do canal",
+    "Área cística",
+    "Realce forte",
+    "Tamanho de 3 cm",
+    "Costela afinada"
    ],
    "correta": 0,
-   "explicacao": "Muda a abordagem cirúrgica.",
+   "explicacao": "No tumor em **halter**, retirar só a parte torácica pode causar **sangramento no canal** e lesão da **medula**. Entra o **neurocirurgião**. Localizar a artéria de **Adamkiewicz** ajuda nos baixos.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
@@ -194,195 +207,211 @@
    }
   },
   {
-   "enunciado": "Paciente com alergia grave a iodo e hilo aumentado na radiografia. Melhor exame para separar vaso de linfonodo:",
+   "enunciado": "Paciente com reação grave a iodo e hilo grande. Que técnica sem contraste já diferencia?",
    "opcoes": [
-    "RM",
+    "Spin-eco com sangue escuro",
     "TC sem contraste",
-    "Radiografia em perfil",
-    "PET-CT sem TC"
+    "Radiografia oblíqua",
+    "Tomografia por emissão",
+    "Fluoroscopia"
    ],
    "correta": 0,
-   "explicacao": "Fluxo escuro/brilhante conforme a sequência.",
+   "explicacao": "No **sangue escuro**, o vaso fica **preto** e o linfonodo, **cinza**. No **SSFP**, o vaso é **claro**. A **RM** equivale à TC com contraste nessa pergunta.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Lesão residual após tratamento de linfoma, com sinal baixo em T2 e pouco realce, sugere:",
+   "enunciado": "Massa residual de 3 cm após tratamento de linfoma: escura em T2, sem captação no PET. O que é mais provável?",
    "opcoes": [
     "Fibrose",
     "Tumor ativo",
+    "Abscesso",
     "Cisto",
-    "Hemorragia aguda"
+    "Hematoma recente"
    ],
    "correta": 0,
-   "explicacao": "Fibrose é escura em T2.",
+   "explicacao": "A **fibrose** madura tem pouca **água**: **escura em T2**, com realce **fraco e tardio**. **Tumor ativo** é claro ou intermediário e capta. **Hodgkin** esclerosante pode ter fibrose no início.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Gordura macroscópica (lipoma, teratoma) na RM:",
+   "enunciado": "Massa clara em T1. Que passo separa gordura de sangue ou proteína?",
    "opcoes": [
-    "Brilhante em T1 e apagada com saturação de gordura",
-    "Escura em T1 e T2",
-    "Brilhante só na difusão",
-    "Queda de sinal só fora de fase"
+    "Saturação de gordura",
+    "Contraste",
+    "Difusão",
+    "Cine",
+    "Tempo de eco curto"
    ],
    "correta": 0,
-   "explicacao": "Microscópica = queda fora de fase.",
+   "explicacao": "A **gordura** **apaga** com saturação; **sangue e proteína** continuam **claros**. Gordura **pura** com dentes: **teratoma**. Gordura no ângulo cardiofrênico: **coxim** ou hérnia de **Morgagni**.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Tumores muito celulares (linfoma, carcinoma) na difusão mostram:",
+   "enunciado": "Duas lesões mediastinais claras em T2: ADC de 0,8 e de 2,9 (× 10⁻³). Qual é o cisto?",
    "opcoes": [
-    "Restrição com ADC baixo",
-    "ADC muito alto",
-    "Ausência de sinal em todas as b",
-    "Queda fora de fase"
+    "A de 2,9",
+    "A de 0,8",
+    "As duas",
+    "Nenhuma",
+    "Só o T1 diz"
    ],
    "correta": 0,
-   "explicacao": "Cistos têm ADC alto.",
+   "explicacao": "**ADC alto**: água **livre**, cisto. **Baixo**: muita **célula**, como linfoma e carcinoma. **Pus** e cisto muito **espesso** também podem ter ADC baixo.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Segundo a Fleischner (2020), a RM pulmonar é especialmente adequada para:",
+   "enunciado": "Em qual paciente a RM pulmonar traz maior ganho em relação à TC?",
    "opcoes": [
-    "Crianças, gestantes e seguimento seriado",
-    "Rastreamento populacional de câncer de pulmão",
-    "Pacientes com marca-passo não condicional",
-    "Avaliação de calcificação coronária"
+    "Menina de 9 anos com exames anuais",
+    "Homem de 75 anos, exame único",
+    "Vítima de trauma instável",
+    "Paciente com nódulo de 3 mm",
+    "Paciente com claustrofobia grave"
    ],
    "correta": 0,
-   "explicacao": "Ausência de radiação.",
+   "explicacao": "A **Fleischner (2020)** destaca **crianças, gestantes** e **seguimento repetido**. Em **trauma** e nódulo **pequeno**, a **TC** é melhor. Exame único em idoso tem pouco risco de radiação.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "A posição da Fleischner (2020) classificou as aplicações da RM pulmonar em:",
+   "enunciado": "A Fleischner organizou os usos da RM pulmonar em três grupos. A avaliação do câncer do ápice e a da fibrose cística ficam em qual?",
    "opcoes": [
-    "Uso clínico atual, promissoras dependentes de validação e pesquisa",
-    "Obrigatórias e proibidas",
-    "Apenas pediátricas",
-    "Só cardíacas"
+    "Uso clínico atual",
+    "Só pesquisa",
+    "Contraindicados",
+    "Promissores sem uso",
+    "Abandonados"
    ],
    "correta": 0,
-   "explicacao": "Três categorias.",
+   "explicacao": "Os grupos são: **uso clínico atual**, **promissores** que precisam de validação e **pesquisa** (como gases hiperpolarizados). Ajuda a decidir o que pedir hoje.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Metanálise 2026 da RM na doença intersticial: sensibilidade e especificidade globais:",
+   "enunciado": "Metanálise de 2026: RM para doença intersticial com sensibilidade de 0,91 e especificidade de 0,86; com cortes finos UTE/ZTE, 0,93 e 0,92. O que mais melhora?",
    "opcoes": [
-    "0,91 e 0,86",
-    "0,50 e 0,50",
-    "0,99 e 0,99",
-    "0,70 e 0,40"
+    "A especificidade",
+    "A sensibilidade",
+    "As duas por igual",
+    "Nenhuma",
+    "O custo"
    ],
    "correta": 0,
-   "explicacao": "UTE/ZTE: 0,93 e 0,92.",
+   "explicacao": "A **especificidade** sobe **6 pontos**, e a sensibilidade, **2**. A referência foi a **TC** (Paulo, 2026). A RM ainda detalha menos o **faveolamento** fino.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Em relação à PET-CT, a PET-RM no câncer de pulmão:",
+   "enunciado": "Paciente com câncer e suspeita de invasão do mediastino. A PET-RM foi proposta no lugar da PET-CT. Que perda esperar?",
    "opcoes": [
-    "Avalia melhor invasão pleural, parietal e mediastinal, mas perde nódulos pequenos/subsólidos",
-    "É sempre superior em tudo",
-    "Não tem papel",
-    "Detecta melhor nódulos subsólidos"
+    "Nódulos subsólidos",
+    "Invasão da pleura",
+    "Metástase no cérebro",
+    "Invasão da parede",
+    "Metástase no fígado"
    ],
    "correta": 0,
-   "explicacao": "PET-CT segue como padrão.",
+   "explicacao": "A **PET-RM** dá mais confiança em **invasão**, mas vê pior nódulos **menores que 1 cm** e **vidro fosco**. A **PET-CT** segue o **padrão** (Tomalieh, 2025).",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Agentes de gadolínio com menor risco de fibrose sistêmica nefrogênica:",
+   "enunciado": "Taxa de filtração de 22 mL/min; o contraste na RM é necessário. Que escolha reduz o risco?",
    "opcoes": [
-    "Macrocíclicos (grupo II)",
-    "Lineares de alta dose",
-    "Todos têm o mesmo risco",
-    "Iodados"
+    "Agente macrocíclico",
+    "Agente linear do grupo I",
+    "Dose dupla",
+    "Iodo na veia",
+    "Repetir a dose em 24 horas"
    ],
    "correta": 0,
-   "explicacao": "FSN associada a lineares na IR grave.",
+   "explicacao": "Os agentes do **grupo II**, sobretudo **macrocíclicos**, têm risco muito **baixo** de **fibrose sistêmica nefrogênica**. Usa-se a **menor dose**. **Diálise** já programada pode ser ajustada.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Na gestante, a conduta preferencial para RM do tórax é:",
+   "enunciado": "Gestante de 18 semanas com massa mediastinal. O que orientar sobre a RM?",
    "opcoes": [
-    "RM sem contraste; gadolínio só com benefício claro",
-    "Sempre com gadolínio",
-    "Contraindicada em qualquer fase",
-    "Preferir TC com contraste"
+    "Fazer sem contraste",
+    "Fazer com gadolínio de rotina",
+    "Adiar até o parto",
+    "Trocar por TC com contraste",
+    "Trocar por PET"
    ],
    "correta": 0,
-   "explicacao": "Evitar gadolínio.",
+   "explicacao": "A **RM** é segura em **qualquer trimestre** quando indicada. O **gadolínio** atravessa a placenta: só com **benefício claro**. **SSFP, T2 e difusão** respondem à maioria das dúvidas.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Vantagem principal da RM sobre a TC no mediastino:",
+   "enunciado": "Massa do timo na TC: não se sabe se é cisto, hiperplasia ou tumor. O que a RM acrescenta?",
    "opcoes": [
-    "Contraste de partes moles e caracterização tecidual",
-    "Resolução espacial para nódulos pequenos",
+    "Tipo de tecido",
+    "Resolução do pulmão",
+    "Cálcio fino",
     "Rapidez",
-    "Menor custo"
+    "Costelas"
    ],
    "correta": 0,
-   "explicacao": "TC ainda melhor no parênquima.",
+   "explicacao": "A **RM** separa **líquido, gordura, sangue e fibrose**. A **TC** é melhor para **cálcio, pulmão** e osso fino. É a **ferramenta de solução** para o mediastino.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Sequência T2 rápida, single-shot, útil em pacientes pouco colaborativos:",
+   "enunciado": "Idoso com falta de ar não consegue apneia. Que sequência T2 salva o exame?",
    "opcoes": [
-    "HASTE/SSFSE",
-    "Time-of-flight",
+    "Disparo único",
+    "Spin-eco convencional",
+    "Volumétrica de 6 minutos",
     "Espectroscopia",
-    "T1 spin-eco convencional longo"
+    "Perfusão"
    ],
    "correta": 0,
-   "explicacao": "Apneia curta ou respiração livre.",
+   "explicacao": "**HASTE/SSFSE** adquire cada corte em **menos de 1 segundo**: congela o movimento. Tem menos **nitidez**. Mostra bem **derrame, consolidação** e cisto.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Sequência T1 3D com saturação de gordura em respiração livre com amostragem radial serve para:",
+   "enunciado": "Realce de massa junto ao diafragma borrado na T1 em apneia. Que alternativa?",
    "opcoes": [
-    "Realce com menos artefato de movimento",
-    "Medir gordura microscópica",
-    "Avaliar fluxo",
-    "Substituir a difusão"
+    "T1 radial em respiração livre",
+    "T1 em apneia mais longa",
+    "T2 com sincronização",
+    "Cine",
+    "Difusão"
    ],
    "correta": 0,
-   "explicacao": "'Stack-of-stars'.",
+   "explicacao": "A amostragem em **estrela** passa sempre pelo **centro** do espaço K, que tolera movimento. Permite **pós-contraste** com saturação sem apneia.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "O STIR é útil no tórax porque:",
+   "enunciado": "Junto a fios de esternotomia, a saturação de gordura falhou. Que técnica usar?",
    "opcoes": [
-    "Suprime gordura de modo robusto mesmo com campo heterogêneo",
-    "Mostra o sangue brilhante",
-    "Mede a perfusão",
-    "Detecta calcificações"
+    "STIR",
+    "Saturação espectral",
+    "Fora de fase",
+    "SPAIR",
+    "Difusão"
    ],
    "correta": 0,
-   "explicacao": "Líquido e edema brilhantes.",
+   "explicacao": "O **STIR** anula a gordura pelo **T1**, sem depender do **campo homogêneo**. **Não** se usa **após contraste**, pois pode apagar o que realça. **Dixon** é outra opção.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Na RM, cisto tímico multilocular com septos espessos ou componente sólido realçante sugere:",
+   "enunciado": "Cisto do timo com septos grossos e nódulo que realça. O que fazer?",
    "opcoes": [
-    "Tumor (por exemplo, timoma cístico)",
-    "Cisto simples",
-    "Timo normal",
-    "Hiperplasia"
+    "Cirurgia",
+    "Punção e alta",
+    "Observar por 10 anos",
+    "Antibiótico",
+    "Corticoide"
    ],
    "correta": 0,
-   "explicacao": "Unilocular líquido puro = benigno.",
+   "explicacao": "Cisto **unilocular** de líquido puro é **benigno**. **Nódulo, septo grosso** e realce sugerem **timoma cístico**, seminoma ou Hodgkin. **Inflamatório** (HIV, Sjögren) é multilocular.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Achado de RM que favorece espessamento pleural maligno:",
+   "enunciado": "Pleura espessa após exposição ao amianto. Em T2, o sinal é mais alto que o do músculo, e a fáscia está interrompida. O que sugere?",
    "opcoes": [
-    "Sinal alto em T2, realce e invasão da parede",
-    "Sinal baixo em T2 sem realce",
-    "Calcificação",
-    "Queda fora de fase"
+    "Mesotelioma",
+    "Placa pleural",
+    "Fibrose antiga",
+    "Gordura extrapleural",
+    "Hemotórax antigo"
    ],
    "correta": 0,
-   "explicacao": "Também estadiamento do mesotelioma.",
+   "explicacao": "**Benigno** tende a ser **escuro** em T2. **Maligno**: **claro**, com **realce**, forma nodular e **invasão**. A RM vê melhor **parede e diafragma** que a TC.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
@@ -406,75 +435,81 @@
    }
   },
   {
-   "enunciado": "Doença em que a RM pulmonar é usada no seguimento seriado para evitar radiação acumulada:",
+   "enunciado": "Jovem de 14 anos com fibrose cística em uso de modulador. Que achado a RM acompanha sem radiação, além de brônquios?",
    "opcoes": [
-    "Fibrose cística",
-    "Pneumotórax espontâneo agudo",
-    "Fratura de costela",
-    "Pneumonia lobar no adulto"
+    "Perfusão e muco",
+    "Fraturas",
+    "Cálcio coronário",
+    "Enfisema fino",
+    "Micronódulo de 1 mm"
    ],
    "correta": 0,
-   "explicacao": "Crianças, exames repetidos.",
+   "explicacao": "A RM mostra **muco** (T2), **parede** com inflamação e **perfusão** reduzida, que respondem ao tratamento. Vias aéreas **finas** ainda são melhores na **TC**.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Sinal de sangue no hematoma subagudo (meta-hemoglobina) em T1:",
+   "enunciado": "Hematoma do mediastino de 10 dias. Qual o sinal em T1 e que substância o explica?",
    "opcoes": [
-    "Brilhante",
-    "Escuro",
-    "Ausente",
-    "Igual ao músculo sempre"
+    "Alto; meta-hemoglobina",
+    "Baixo; hemossiderina",
+    "Baixo; oxi-hemoglobina",
+    "Alto; gordura",
+    "Baixo; ar"
    ],
    "correta": 0,
-   "explicacao": "Hemossiderina = escura.",
+   "explicacao": "**Agudo**: desoxi-hemoglobina, escuro em **T2**. **Subagudo**: **meta-hemoglobina**, claro em **T1**. **Crônico**: **anel** escuro de hemossiderina. **Aorta** deve ser examinada.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Massa tímica incidental indeterminada na TC: para reduzir timectomias desnecessárias, o próximo passo mais útil:",
+   "enunciado": "TC de rastreio acha nódulo de 1,8 cm no timo, com 28 UH. O que pedir para evitar cirurgia sem necessidade?",
    "opcoes": [
-    "RM do tórax com desvio químico",
-    "Timectomia imediata",
-    "PET-CT obrigatória",
-    "Radiografia em 6 meses"
+    "RM com desvio químico",
+    "Timectomia",
+    "PET apenas",
+    "Radiografia em um ano",
+    "Punção às cegas"
    ],
    "correta": 0,
-   "explicacao": "Lorca 2026; Priola 2016.",
+   "explicacao": "Boa parte são **cistos** ou **hiperplasia**. A RM reduz **timectomia** sem doença (Lorca, 2026). O **PET** tem falsos positivos em **hiperplasia**.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Na TC sem contraste, o ponto de corte ótimo de atenuação para separar timoma de hiperplasia/timo normal (Priola 2016) foi:",
+   "enunciado": "Paciente com miastenia: timo com 8 UH na TC sem contraste. Pelo corte de Priola (2016), o que favorece?",
    "opcoes": [
-    "20 UH",
-    "100 UH",
-    "0 UH",
-    "-50 UH"
+    "Timo com hiperplasia",
+    "Timoma",
+    "Linfoma",
+    "Carcinoma",
+    "Teratoma imaturo"
    ],
    "correta": 0,
-   "explicacao": "MRI mais acurada (96,4%).",
+   "explicacao": "**20 UH** foi o corte: **menor** indica **gordura** misturada. **Maior** favorece **timoma**, mas há sobreposição. A **RM** teve acurácia de **96,4%**.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Fluxo sanguíneo rápido nas sequências de sangue escuro aparece:",
+   "enunciado": "Aorta preta em uma sequência e branca em outra. Na preta, há área cinza junto à parede. Que duas hipóteses?",
    "opcoes": [
-    "Escuro (vazio de fluxo)",
-    "Brilhante",
-    "Com queda fora de fase",
-    "Com restrição"
+    "Trombo ou fluxo lento",
+    "Gordura ou ar",
+    "Cálcio ou osso",
+    "Gadolínio ou metal",
+    "Cisto ou músculo"
    ],
    "correta": 0,
-   "explicacao": "No SSFP é brilhante.",
+   "explicacao": "Sangue **rápido** sai do corte: **vazio**. Fluxo **lento** gera sinal e **imita trombo**. **SSFP** ou **contraste** resolvem. Vale também na **falsa luz** da dissecção.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Imagem: corte de RM do coração. Elemento de segurança obrigatório antes de qualquer RM do tórax:",
+   "enunciado": "Observe a RM do coração. O paciente trabalha com solda e tem implante antigo não identificado. O que fazer antes?",
    "opcoes": [
-    "Triagem de dispositivos e corpos estranhos metálicos",
-    "Jejum de 24 h",
-    "Dosagem de cálcio",
-    "Teste de esforço"
+    "Identificar metal e implante",
+    "Fazer com metade da potência",
+    "Fazer sem contraste",
+    "Sedar",
+    "Nada; só marca-passo importa"
    ],
    "correta": 0,
-   "explicacao": "Marca-passos condicionais seguem protocolo.",
+   "explicacao": "**Fragmento no olho** pede radiografia da **órbita**. O **modelo** do implante define se é **seguro ou condicional**. Muitos **marca-passos** atuais podem ser examinados com protocolo.",
    "ref": "Webb & Higgins — RM do tórax",
    "img": {
     "src": "img/rm_torax_axial_coracao.jpg",
@@ -485,27 +520,29 @@
    }
   },
   {
-   "enunciado": "A RM pode diferenciar o tumor hilar obstrutivo central do pulmão colapsado periférico porque:",
+   "enunciado": "Tumor do hilo com lobo colapsado. Em T2, uma parte é mais clara. Qual é, e por que isso ajuda a radioterapia?",
    "opcoes": [
-    "O contraste tecidual separa tumor de parênquima atelectásico",
-    "Mede a densidade em UH",
-    "Mostra calcificação melhor",
-    "Não sofre movimento"
+    "Colapso; reduz o campo",
+    "Tumor; amplia o campo",
+    "Derrame; exige dreno",
+    "Fibrose; suspende",
+    "Vaso; contraindica"
    ],
    "correta": 0,
-   "explicacao": "Também avalia encarceramento vascular.",
+   "explicacao": "O **colapso** tem **muco e água**: mais **claro** que o tumor em T2. Definir o limite evita irradiar **pulmão**. **PET** e **difusão** fazem o mesmo.",
    "ref": "Webb & Higgins — RM do tórax"
   },
   {
-   "enunciado": "Limitação clássica da RM do tórax em relação à TC:",
+   "enunciado": "Paciente com sarcoma quer trocar as TC de controle por RM. Que lesão pode passar despercebida?",
    "opcoes": [
-    "Pior detecção de nódulos pulmonares pequenos",
-    "Pior contraste de partes moles",
-    "Usa radiação",
-    "Não avalia vasos"
+    "Nódulo de 4 mm",
+    "Massa da parede",
+    "Derrame",
+    "Nódulo de 2 cm",
+    "Linfonodo do mediastino"
    ],
    "correta": 0,
-   "explicacao": "UTE/ZTE melhoram.",
+   "explicacao": "A RM detecta bem nódulos **acima de 6 a 8 mm**. Os **menores** e calcificados escapam. **UTE** melhora. Em **jovem**, alternar exames reduz radiação.",
    "ref": "Webb & Higgins — RM do tórax"
   }
  ],

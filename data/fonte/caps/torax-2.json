@@ -4,123 +4,133 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Mediastino normal.\n- Carter BW, Benveniste MF, Madan R, et al. ITMIG classification of mediastinal compartments and multidisciplinary approach to mediastinal masses. Radiographics. 2017;37(2):413-436. doi:10.1148/rg.2017160095\n- Nakazono T, Yamaguchi K, Egashira R, et al. CT-based mediastinal compartment classifications and differential diagnosis of mediastinal tumors. Jpn J Radiol. 2019;37(2):117-134. doi:10.1007/s11604-018-0777-5\n- Askani E, Schlett CL, Bamberg F, Agarwal P. Lesions of the prevascular mediastinum [alemão]. Radiologie (Heidelb). 2023;63(3):160-171. doi:10.1007/s00117-023-01125-8\n- Tomiyama N. Approach to the prevascular mass. Mediastinum. 2019;3:17. doi:10.21037/med.2019.04.05\n- Priola AM, Priola SM, Gned D, et al. Comparison of CT and chemical-shift MRI for differentiating thymoma from non-thymomatous conditions in myasthenia gravis. Clin Radiol. 2016;71(3):e157-169. doi:10.1016/j.crad.2015.12.009\n- Priola AM, Gned D, Marci V, et al. Diffusion-weighted MRI in a case of nonsuppressing rebound thymic hyperplasia on chemical-shift MRI. Jpn J Radiol. 2015;33(3):158-163. doi:10.1007/s11604-014-0388-8\n- Sreedher G, Tadros SS, Janitz E. Pediatric mediastinal masses. Pediatr Radiol. 2022;52(10):1935-1947. doi:10.1007/s00247-022-05409-4\n- Mikail N, Khalil A, Rouzet F. Mediastinal masses: 18F-FDG-PET/CT features based on the ITMIG classification. Semin Nucl Med. 2021;51(1):79-97. doi:10.1053/j.semnuclmed.2020.07.007\n- Whitten CR, Khan S, Munneke GJ, Grubnic S. A diagnostic approach to mediastinal abnormalities. Radiographics. 2007;27(3):657-671. doi:10.1148/rg.273065136\n- El-Sherief AH, Lau CT, Carter BW, Wu CC. Staging lung cancer: regional lymph node classification. Radiol Clin North Am. 2018;56(3):399-409. doi:10.1016/j.rcl.2018.01.008\n- Jawad H, Chung JH. Pulmonologist's road map to mediastinal lymph node imaging. Clin Chest Med. 2018;39(1):17-30. doi:10.1016/j.ccm.2017.10.002\n",
  "questoes": [
   {
-   "enunciado": "A classificação dos compartimentos mediastinais adotada como padrão atual (ITMIG) baseia-se em:",
+   "enunciado": "Dois radiologistas discordam: a massa é anterior ou média? Um usa o perfil; o outro, a TC. Que método é o atual padrão?",
    "opcoes": [
-    "Cortes transversais de TC",
-    "Radiografia em perfil",
-    "Radiografia em PA",
-    "Ultrassonografia"
+    "ITMIG, pela TC axial",
+    "Felson, pelo perfil",
+    "Fraser, pelo perfil",
+    "Shields, pela cirurgia",
+    "Fleischner, pela RM"
    ],
    "correta": 0,
-   "explicacao": "ITMIG = TC multidetectores; pré-vascular, visceral e paravertebral.",
+   "explicacao": "A **ITMIG** define **pré-vascular, visceral e paravertebral** por **limites anatômicos** na TC. O perfil usa linhas **arbitrárias**. O diferencial depende do compartimento.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Os três compartimentos da ITMIG são:",
+   "enunciado": "Três massas: no timo, junto à carina e ao lado da coluna. Quais os compartimentos, na ordem?",
    "opcoes": [
-    "Pré-vascular, visceral e paravertebral",
-    "Superior, médio e inferior",
-    "Anterior, superior e posterior",
-    "Tímico, cardíaco e esofágico"
+    "Pré-vascular, visceral, paravertebral",
+    "Visceral, pré-vascular, paravertebral",
+    "Pré-vascular, paravertebral, visceral",
+    "Paravertebral, visceral, pré-vascular",
+    "Visceral, paravertebral, pré-vascular"
    ],
    "correta": 0,
-   "explicacao": "Equivalem grosso modo a anterior, médio e posterior.",
+   "explicacao": "**Pré-vascular**: timo, teratoma, linfoma, bócio. **Visceral**: linfonodo, cisto broncogênico, esôfago, vasos. **Paravertebral**: tumor **neurogênico**.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Na classificação da ITMIG, a aorta torácica descendente pertence ao compartimento:",
-   "opcoes": [
-    "Visceral",
-    "Paravertebral",
-    "Pré-vascular",
-    "Nenhum, é extramediastinal"
-   ],
-   "correta": 0,
-   "explicacao": "Visceral inclui estruturas vasculares, inclusive aorta descendente.",
-   "ref": "Webb & Higgins — Mediastino normal"
-  },
-  {
-   "enunciado": "Na classificação da ITMIG, o esôfago fica no compartimento:",
+   "enunciado": "Aneurisma da aorta descendente. Muitos o chamam de massa do mediastino posterior. E pela ITMIG?",
    "opcoes": [
     "Visceral",
     "Paravertebral",
     "Pré-vascular",
-    "Superior"
+    "Fora do mediastino",
+    "Hilar"
    ],
    "correta": 0,
-   "explicacao": "Visceral não vascular: traqueia, carina, esôfago, linfonodos.",
+   "explicacao": "O compartimento **visceral** tem **coração, aorta inteira, traqueia e esôfago**. O **paravertebral** só começa **1 cm atrás** da borda anterior das vértebras. É a diferença mais comum entre os modelos.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "O limite posterior do compartimento visceral na ITMIG é:",
+   "enunciado": "Leiomioma do esôfago visto na TC. Em que compartimento da ITMIG e com que outra estrutura sem vaso ele divide espaço?",
    "opcoes": [
-    "Linha vertical 1 cm atrás da borda anterior dos corpos vertebrais",
-    "Face anterior do pericárdio",
-    "Face posterior do esterno",
-    "Processos transversos"
+    "Visceral; traqueia",
+    "Paravertebral; nervo",
+    "Pré-vascular; timo",
+    "Paravertebral; costela",
+    "Visceral; timo"
    ],
    "correta": 0,
-   "explicacao": "Atrás dela começa o paravertebral.",
+   "explicacao": "**Esôfago, traqueia, carina** e linfonodos são os conteúdos **não vasculares** do visceral. No modelo antigo, o esôfago variava entre **médio e posterior**.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "O limite posterior do compartimento pré-vascular é:",
+   "enunciado": "Massa que fica 2 cm atrás da borda anterior da vértebra, ao lado do corpo. Qual o compartimento?",
    "opcoes": [
-    "A face anterior do pericárdio",
-    "A traqueia",
-    "A aorta descendente",
-    "A coluna torácica"
+    "Paravertebral",
+    "Visceral",
+    "Pré-vascular",
+    "Retrocrural apenas",
+    "Extrapleural"
    ],
    "correta": 0,
-   "explicacao": "Pré-vascular: entre esterno e pericárdio.",
+   "explicacao": "A linha divisória vertical passa **1 cm atrás** da borda **anterior** das vértebras. **À frente** dela: visceral. **Atrás**: paravertebral. Vale do ápice ao diafragma.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Estrutura venosa contida no compartimento pré-vascular:",
+   "enunciado": "Cisto pericárdico no ângulo cardiofrênico. Em que compartimento se inclui, e que limite define isso?",
+   "opcoes": [
+    "Pré-vascular; face anterior do pericárdio",
+    "Visceral; face anterior do pericárdio",
+    "Visceral; esterno",
+    "Paravertebral; coluna",
+    "Pré-vascular; carina"
+   ],
+   "correta": 0,
+   "explicacao": "O **pré-vascular** vai do **esterno** ao **pericárdio anterior**. A gordura e a maioria dos **cistos pericárdicos** no ângulo ficam nele. O coração e o derrame ficam no **visceral**.",
+   "ref": "Webb & Higgins — Mediastino normal"
+  },
+  {
+   "enunciado": "TC sem contraste: faixa oblíqua à frente dos ramos da aorta, de um lado ao outro. Que vaso pode ser tomado por linfonodo ou timo?",
    "opcoes": [
     "Veia braquiocefálica esquerda",
     "Veia ázigos",
-    "Veia cava inferior",
+    "Artéria subclávia direita",
+    "Ducto torácico",
     "Veia hemiázigos"
    ],
    "correta": 0,
-   "explicacao": "Timo, gordura, linfonodos e VBC esquerda.",
+   "explicacao": "A **veia braquiocefálica esquerda** cruza no **pré-vascular**. Seguir os cortes mostra o **trajeto** até a cava. Também estão ali **timo, gordura** e linfonodos.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "A maioria das massas do compartimento paravertebral é de origem:",
+   "enunciado": "Massa paravertebral arredondada, com forame alargado, em adulto sem sintomas. O que perguntar sobre a pele?",
    "opcoes": [
-    "Neurogênica",
-    "Tímica",
-    "Germinativa",
-    "Tireoidiana"
+    "Manchas claras de café",
+    "Icterícia recente",
+    "Púrpura",
+    "Alopecia",
+    "Urticária"
    ],
    "correta": 0,
-   "explicacao": "Conteúdo: coluna e partes moles paravertebrais com nervos.",
+   "explicacao": "A maioria é **neurogênica**: **schwannoma e neurofibroma** no adulto. **Neurofibromatose tipo 1** dá lesões múltiplas e **meningocele lateral**. Alongada e vertical sugere tumor de **gânglio simpático**.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Para atribuir uma massa a um compartimento da ITMIG, usa-se principalmente:",
+   "enunciado": "Massa de 12 cm ocupa dois compartimentos. Como definir a origem pela ITMIG?",
    "opcoes": [
-    "O centro da lesão no corte axial em que ela é maior",
-    "O ponto mais cranial da lesão",
-    "A borda mais posterior",
-    "A localização no perfil"
+    "Centro no maior corte",
+    "Borda mais anterior",
+    "Densidade em UH",
+    "Tamanho dos linfonodos",
+    "Lado em que é maior"
    ],
    "correta": 0,
-   "explicacao": "Método do centro; ferramenta de deslocamento para lesões grandes.",
+   "explicacao": "O **método do centro** usa o ponto médio no axial em que a lesão é **maior**. Nas enormes, a **ferramenta de deslocamento** vê o que foi **empurrado**.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Massa que desloca a traqueia e o esôfago posteriormente, centrada à frente do pericárdio, provavelmente é:",
+   "enunciado": "Massa grande empurra traqueia e coração para trás. O diferencial inicial inclui:",
    "opcoes": [
-    "Pré-vascular",
-    "Visceral",
-    "Paravertebral",
-    "Pleural"
+    "Timoma, linfoma e teratoma",
+    "Schwannoma e abscesso da coluna",
+    "Cisto broncogênico e acalasia",
+    "Hérnia de hiato e varizes",
+    "Aneurisma descendente"
    ],
    "correta": 0,
-   "explicacao": "Ferramenta de deslocamento: empurra estruturas viscerais para trás.",
+   "explicacao": "Deslocar o conteúdo **visceral para trás** aponta origem **pré-vascular**. **Idade, sexo, gordura, cálcio** e **marcadores** afinam. Se empurrasse **para a frente**, seria paravertebral.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
@@ -164,87 +174,94 @@
    }
   },
   {
-   "enunciado": "Principal limitação dos modelos clássicos de compartimentos:",
+   "enunciado": "Uma massa está na linha traçada entre o mediastino anterior e o médio no perfil. Que problema isso mostra?",
    "opcoes": [
-    "Limites arbitrários traçados na radiografia lateral",
-    "Exigem RM",
-    "Não incluem o coração",
-    "Só valem para crianças"
+    "O limite é arbitrário",
+    "A massa é maligna",
+    "O exame foi mal feito",
+    "A massa é do pulmão",
+    "A TC é desnecessária"
    ],
    "correta": 0,
-   "explicacao": "Por isso a ITMIG, baseada em TC.",
+   "explicacao": "As linhas do **perfil** são **arbitrárias**, e os autores usam modelos diferentes. A **TC** usa **estruturas reais**, o que melhora a concordância entre radiologista e cirurgião.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "A linha de junção anterior:",
+   "enunciado": "Linha fina à frente da traqueia na radiografia. Ela começa abaixo das clavículas. Quantas camadas de pleura e que linha é?",
    "opcoes": [
-    "Não se estende acima do manúbrio/clavículas",
-    "Sobe acima das clavículas",
-    "Fica atrás do esôfago",
-    "É formada por duas camadas de pleura"
+    "Quatro; junção anterior",
+    "Duas; junção anterior",
+    "Quatro; junção posterior",
+    "Duas; paratraqueal",
+    "Uma; paraespinhal"
    ],
    "correta": 0,
-   "explicacao": "Quatro camadas de pleura, à frente da aorta ascendente.",
+   "explicacao": "Os dois pulmões se tocam **à frente** da aorta: **quatro** camadas. **Não passa** do manúbrio. Se **espessa ou convexa**, pensar em timo, linfonodo ou **gordura**.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "A linha de junção posterior:",
+   "enunciado": "Linha vertical sobre a traqueia que segue acima das clavículas. Entre que estruturas os pulmões se encontram?",
    "opcoes": [
-    "Pode subir acima das clavículas, atrás do esôfago",
-    "Fica atrás do esterno",
-    "Termina no manúbrio",
-    "É formada pela veia ázigos"
+    "Atrás do esôfago, à frente da coluna",
+    "Atrás do esterno, à frente da aorta",
+    "Entre traqueia e ázigos",
+    "Entre aorta e pulmonar",
+    "Entre coração e fígado"
    ],
    "correta": 0,
-   "explicacao": "O pulmão vai mais alto posteriormente.",
+   "explicacao": "É a **junção posterior**. Os pulmões vão mais **alto atrás** que na frente. Alarga em **massa do esôfago** e subclávia **aberrante**.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Base anatômica do sinal cervicotorácico:",
+   "enunciado": "Bócio que desce ao tórax: na radiografia, a borda some na altura da clavícula. Por quê?",
    "opcoes": [
-    "Atrás, o pulmão sobe acima das clavículas; à frente, não",
-    "A traqueia desvia para trás",
-    "O timo é posterior",
-    "O esôfago é anterior"
+    "Fica à frente, no pescoço",
+    "Fica atrás, cercado de ar",
+    "Contém gordura",
+    "Está calcificado",
+    "Está no pulmão"
    ],
    "correta": 0,
-   "explicacao": "Contorno nítido acima da clavícula = lesão posterior.",
+   "explicacao": "A parte **anterior** do ápice pulmonar **termina na clavícula**. Acima dela, a massa anterior toca **partes moles**: borda **apagada**. Massa **posterior** é nítida acima.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Espessura normal aproximada da faixa paratraqueal direita:",
+   "enunciado": "Faixa à direita da traqueia com 7 mm. Qual a causa isolada mais comum desse alargamento em jovem com adenopatia hilar?",
    "opcoes": [
-    "Até cerca de 4 mm",
-    "Até 15 mm",
-    "Até 25 mm",
-    "Não se vê normalmente"
+    "Linfonodos paratraqueais",
+    "Tumor da traqueia",
+    "Bócio",
+    "Aneurisma",
+    "Gordura"
    ],
    "correta": 0,
-   "explicacao": "Alargamento: linfonodos, derrame, hemorragia, tumor.",
+   "explicacao": "O normal é até **4 mm**. **Linfonodos** (sarcoidose, linfoma) são causa comum; **sangue, tumor e derrame** também. A faixa **esquerda** raramente é vista. Termina no arco da **ázigos**.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Na radiografia em pé, arco da ázigos com diâmetro maior que 1 cm sugere, entre outras causas:",
+   "enunciado": "Radiografia em pé: arco da ázigos de 16 mm, sem edema. A TC mostra ázigos larga e falta da cava no fígado. Qual a variação e o que ela associa?",
    "opcoes": [
-    "Sobrecarga de volume ou continuação ázigos da VCI",
-    "Hiperplasia tímica",
-    "Enfisema",
-    "Pneumotórax"
+    "Continuação ázigos; poliesplenia",
+    "Cava inferior dupla; asplenia",
+    "Cava esquerda; Turner",
+    "Trombose; câncer",
+    "Lobo ázigos; nada"
    ],
    "correta": 0,
-   "explicacao": "Em decúbito é maior normalmente.",
+   "explicacao": "O normal em pé é até **1 cm**. **Sobrecarga, gestação, hipertensão portal** e **continuação ázigos** aumentam. A variante importa em **cirurgia** e em cateter: a TC mostra a **cava interrompida**.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "No adulto, convexidade lateral do recesso ázigo-esofágico sugere:",
+   "enunciado": "Recesso ázigo-esofágico convexo para a direita, com nível de ar e líquido. Qual a causa provável?",
    "opcoes": [
-    "Massa subcarinal, hérnia de hiato ou esôfago dilatado",
-    "Achado normal",
-    "Derrame pleural livre",
-    "Atelectasia do lobo superior"
+    "Hérnia de hiato",
+    "Linfonodo",
+    "Cisto broncogênico",
+    "Átrio esquerdo",
+    "Timoma"
    ],
    "correta": 0,
-   "explicacao": "Normal: côncavo ou reto (jovens podem ser levemente convexos).",
+   "explicacao": "O recesso é **côncavo ou reto**. **Convexo**: linfonodo **subcarinal**, átrio grande, cisto, **esôfago**. O **nível** indica **hérnia** ou esôfago dilatado.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
@@ -268,63 +285,68 @@
    }
   },
   {
-   "enunciado": "Contorno convexo da janela aortopulmonar no PA indica mais provavelmente:",
+   "enunciado": "Janela aortopulmonar convexa e rouquidão nova. Que nervo passa ali?",
    "opcoes": [
-    "Linfonodomegalia ou massa",
-    "Achado normal",
-    "Pneumomediastino",
-    "Atelectasia"
+    "Laríngeo recorrente esquerdo",
+    "Frênico direito",
+    "Laríngeo recorrente direito",
+    "Hipoglosso",
+    "Acessório"
    ],
    "correta": 0,
-   "explicacao": "Estação 5 (subaórtica).",
+   "explicacao": "O **recorrente esquerdo** contorna o **arco da aorta** junto ao **ligamento arterioso**. Linfonodo **5** ou tumor o lesa. A janela normal é **côncava** ou reta. O **direito** contorna a subclávia.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "A linha paraespinhal mais frequentemente visível é a:",
+   "enunciado": "Após trauma, a linha paraespinhal esquerda está larga e a direita passou a aparecer. O que pensar?",
    "opcoes": [
-    "Esquerda, pelo afastamento do pulmão pela aorta descendente",
-    "Direita",
-    "Ambas igualmente",
-    "Nenhuma em adultos"
+    "Fratura da coluna",
+    "Enfisema",
+    "Derrame pequeno",
+    "Timo grande",
+    "Pneumonia"
    ],
    "correta": 0,
-   "explicacao": "Desvio localizado: massa paravertebral, hematoma, osteófitos.",
+   "explicacao": "A linha **esquerda** é a mais visível, por causa da **aorta**. Alargamento **novo** indica **hematoma** por fratura ou lesão da aorta. **Osteófitos** e **hematopoese** são causas crônicas.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Vasos hilares visíveis através de uma opacidade mediastinal (sinal do hilo encoberto) indicam:",
+   "enunciado": "Mediastino largo; os vasos do hilo direito são vistos dentro da opacidade. Que doença fica menos provável?",
    "opcoes": [
-    "Opacidade anterior ou posterior ao hilo, e não hilar",
-    "Massa hilar",
-    "Artéria pulmonar dilatada",
-    "Derrame pericárdico"
+    "Linfonodomegalia do hilo",
+    "Timoma",
+    "Linfoma pré-vascular",
+    "Teratoma",
+    "Massa posterior"
    ],
    "correta": 0,
-   "explicacao": "Distingue massa mediastinal de cardiomegalia/hilo aumentado.",
+   "explicacao": "No **hilo encoberto**, a massa está **à frente ou atrás**. Se fosse **hilar**, **apagaria** os vasos. **Cardiomegalia** e derrame pericárdico empurram o hilo para o lado.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Fatores técnicos que alargam falsamente o mediastino no PA, EXCETO:",
+   "enunciado": "Mediastino de 9 cm em radiografia de leito. O que mais contribui para o falso alargamento?",
    "opcoes": [
-    "Incidência PA em pé com boa inspiração",
-    "Incidência AP",
-    "Decúbito",
-    "Rotação"
+    "Feixe pela frente e pouca inspiração",
+    "Feixe por trás e boa inspiração",
+    "Tubo a 1,80 m",
+    "Paciente em pé",
+    "Uso de grade"
    ],
    "correta": 0,
-   "explicacao": "AP, decúbito, rotação e inspiração pobre alargam.",
+   "explicacao": "**AP, deitado, perto do tubo, pouca inspiração e rotação** ampliam. Em trauma, o **contorno do arco** e outros sinais pesam mais que a largura. A **TC** resolve.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Opacidade no espaço claro retroesternal no perfil sugere massa:",
+   "enunciado": "Observe o perfil normal. Se o espaço atrás do esterno estivesse opaco em adolescente com suor noturno, qual o diagnóstico mais provável?",
    "opcoes": [
-    "Pré-vascular",
-    "Paravertebral",
-    "Visceral posterior",
-    "Esofágica"
+    "Linfoma",
+    "Bócio",
+    "Cisto broncogênico",
+    "Schwannoma",
+    "Hérnia de hiato"
    ],
    "correta": 0,
-   "explicacao": "Normal: claro pelos pulmões à frente da aorta.",
+   "explicacao": "O espaço claro é **pulmão** à frente da **aorta**. Opaco: massa **pré-vascular** ou **ventrículo direito** grande (parte de baixo). **Linfoma de Hodgkin** é a causa mais comum no **adolescente**.",
    "ref": "Webb & Higgins — Mediastino normal",
    "img": {
     "src": "img/rx_torax_normal_perfil.jpg",
@@ -335,171 +357,185 @@
    }
   },
   {
-   "enunciado": "Sinais radiográficos de timo normal no lactente:",
+   "enunciado": "Lactente com mediastino largo de borda ondulada nas costelas. Por que não irradiar com TC?",
    "opcoes": [
-    "Sinal da vela e sinal da onda",
-    "Sinal do S de Golden",
-    "Sinal do crescente aéreo",
-    "Sinal do halo"
+    "É timo, mole e sem compressão",
+    "É linfoma, sempre tratável",
+    "É coração, visto no eco",
+    "É pulmão, que expande",
+    "É artefato da roupa"
    ],
    "correta": 0,
-   "explicacao": "Timo macio, não comprime.",
+   "explicacao": "O sinal da **onda** é a marca das **costelas** no timo **mole**. A **vela** é o outro. A **US** tira a dúvida. **Traqueia empurrada** ou falta de ar mudam a conduta.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Com a involução, o timo do adulto (por volta dos 40 anos):",
+   "enunciado": "TC de mulher de 60 anos: nódulo sólido de 2 cm no local do timo. Por que não aceitar como normal?",
    "opcoes": [
-    "É substituído quase todo por gordura",
-    "Calcifica-se por completo",
-    "Torna-se cístico",
-    "Aumenta de volume"
+    "Nessa idade só há gordura",
+    "O timo sempre realça",
+    "O timo cresce com a idade",
+    "O timo fica no pescoço",
+    "O timo é cístico"
    ],
    "correta": 0,
-   "explicacao": "Restam estrias finas em meio à gordura.",
+   "explicacao": "Após os **40 anos**, o timo é quase todo **gordura**, com traços finos. **Nódulo** ou massa focal sugere **timoma**. **Cisto** pode simular na TC: a **RM** resolve.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Aumento difuso do timo, com forma preservada, meses após quimioterapia, sugere:",
-   "opcoes": [
-    "Hiperplasia de rebote",
-    "Recidiva de linfoma, obrigatoriamente",
-    "Timoma",
-    "Teratoma"
-   ],
-   "correta": 0,
-   "explicacao": "Ocorre na recuperação; RM com desvio químico ajuda.",
-   "ref": "Webb & Higgins — Mediastino normal"
-  },
-  {
-   "enunciado": "Na RM com desvio químico, perda de sinal fora de fase no timo indica:",
-   "opcoes": [
-    "Gordura microscópica: timo normal ou hiperplasia",
-    "Timoma",
-    "Linfoma",
-    "Carcinoma tímico"
-   ],
-   "correta": 0,
-   "explicacao": "Tumores não perdem sinal.",
-   "ref": "Webb & Higgins — Mediastino normal"
-  },
-  {
-   "enunciado": "Em pacientes com miastenia, para diferenciar timoma de hiperplasia/timo normal, foi mais acurada (Priola 2016):",
+   "enunciado": "Mulher de 24 anos, seis meses após quimioterapia para linfoma: timo maior, simétrico, com captação leve. Que exame evita biópsia?",
    "opcoes": [
     "RM com desvio químico",
-    "TC sem contraste",
     "Radiografia",
-    "Ultrassonografia"
+    "US do pescoço",
+    "Cintilografia",
+    "TC sem contraste"
    ],
    "correta": 0,
-   "explicacao": "96,4% x 86,7% (qualitativo).",
+   "explicacao": "O **rebote** surge **meses** após o tratamento e **perde sinal** fora de fase, por ter **gordura** no meio. **Recidiva** é **focal**, não perde sinal e capta mais.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Limite usual de normalidade do eixo curto de linfonodos mediastinais na TC:",
+   "enunciado": "Massa do timo com sinal igual em fase e fora de fase. O que fica mais provável?",
    "opcoes": [
-    "1 cm",
-    "2 cm",
-    "5 mm",
-    "3 cm"
+    "Tumor",
+    "Timo normal",
+    "Hiperplasia",
+    "Rebote",
+    "Lipoma"
    ],
    "correta": 0,
-   "explicacao": "Tamanho normal não exclui metástase.",
+   "explicacao": "Sem **perda de sinal**, não há **gordura microscópica**: favorece **timoma ou linfoma**. **Timolipoma** tem gordura macroscópica. Em **jovem**, timo normal pode não perder sinal: a **difusão** ajuda.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "No mapa da IASLC, a estação 7 corresponde aos linfonodos:",
+   "enunciado": "Miastenia e timo de aspecto duvidoso na TC. Pelo estudo de Priola (2016), quais as acurácias da RM com desvio químico e da TC?",
    "opcoes": [
-    "Subcarinais",
-    "Paratraqueais inferiores",
-    "Subaórticos",
-    "Hilares"
+    "96,4% e 86,7%",
+    "86,7% e 96,4%",
+    "75% e 50%",
+    "100% e 99%",
+    "60% e 90%"
    ],
    "correta": 0,
-   "explicacao": "8 paraesofágicos; 9 ligamento pulmonar.",
+   "explicacao": "A **RM** foi melhor para separar **timoma** de **hiperplasia** ou normal em **83** pacientes. Na TC, o corte foi **20 UH**: **abaixo** favorece timo com gordura.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "No mapa da IASLC, a estação 5 corresponde aos linfonodos:",
+   "enunciado": "Fumante com nódulo de pulmão e linfonodo 4R de 8 mm no eixo curto, com captação no PET. O tamanho normal exclui metástase?",
    "opcoes": [
-    "Subaórticos (janela aortopulmonar)",
-    "Para-aórticos",
-    "Pré-vasculares",
-    "Retrotraqueais"
+    "Não; é preciso amostra",
+    "Sim; menor que 1 cm",
+    "Sim; o PET falha sempre",
+    "Não; já é N3",
+    "Sim; se tiver hilo"
    ],
    "correta": 0,
-   "explicacao": "6 = para-aórticos.",
+   "explicacao": "**1 cm** no eixo **curto** é o corte usual, mas **metástase** ocorre em linfonodo **menor**. O contrário também: grande pode ser **reação**. **EBUS** confirma antes de decidir.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "O limite entre as estações 2R e 4R é:",
+   "enunciado": "Linfonodo abaixo da bifurcação da traqueia, em tumor do lobo inferior. Qual a estação e o N?",
    "opcoes": [
-    "A borda inferior da veia braquiocefálica esquerda cruzando a traqueia",
-    "A carina",
-    "O arco da ázigos",
-    "O ápice pulmonar"
+    "7; N2",
+    "8; N2",
+    "10; N1",
+    "7; N3",
+    "4; N2"
    ],
    "correta": 0,
-   "explicacao": "Direita x esquerda: borda lateral esquerda da traqueia.",
+   "explicacao": "A **7** (subcarinal) é da **linha média**: **N2** para tumor de qualquer lado. **8**: esôfago; **9**: ligamento. É alcançada por **EBUS e EUS**.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "As estações 10 a 14 da IASLC são:",
+   "enunciado": "Tumor do lobo superior esquerdo com linfonodo lateral ao ligamento arterioso. Qual a estação, e que exame a alcança mal?",
    "opcoes": [
-    "Hilares e intrapulmonares (N1)",
-    "Mediastinais (N2)",
-    "Supraclaviculares (N3 sempre)",
-    "Cervicais"
+    "5; EBUS",
+    "6; TC",
+    "4L; PET",
+    "7; EUS",
+    "10L; EBUS"
    ],
    "correta": 0,
-   "explicacao": "N1.",
+   "explicacao": "A **5** (subaórtica) fica **lateral** ao ligamento, na **janela**. A **6** é **à frente** da aorta. O **EBUS** não vence esses vasos; usa-se **mediastinotomia** ou videotoracoscopia.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Na TC acima do arco, a sequência dos ramos aórticos da direita para a esquerda é:",
+   "enunciado": "Linfonodo paratraqueal direito logo abaixo do ponto em que a veia braquiocefálica esquerda cruza a traqueia. Qual a estação?",
    "opcoes": [
-    "Tronco braquiocefálico, carótida comum esquerda, subclávia esquerda",
-    "Subclávia esquerda, carótida, tronco",
-    "Carótida direita, carótida esquerda, vertebral",
-    "Tronco, subclávia esquerda, carótida esquerda"
+    "4R",
+    "2R",
+    "4L",
+    "1",
+    "10R"
    ],
    "correta": 0,
-   "explicacao": "A VBC esquerda cruza à frente.",
+   "explicacao": "O limite **2R/4R** é a **borda inferior** dessa **veia**. O limite inferior da 4R é a borda da **ázigos**. A linha entre direita e esquerda é a borda **lateral esquerda** da traqueia.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "Estrutura alongada com atenuação de líquido, junto à aorta ascendente, sem realce, na TC:",
+   "enunciado": "Tumor do pulmão direito com linfonodos nas estações 10R e 12R. Qual o N?",
    "opcoes": [
-    "Recesso pericárdico superior",
-    "Linfonodo metastático",
-    "Dissecção aórtica",
-    "Timoma"
+    "N1",
+    "N0",
+    "N2",
+    "N3",
+    "M1"
    ],
    "correta": 0,
-   "explicacao": "Pré-aórtico/retroaórtico; não confundir com linfonodo.",
+   "explicacao": "**10 a 14** do **mesmo lado** são **N1**. **2 a 9** do mesmo lado ou subcarinal: **N2**. **Lado oposto** ou **supraclavicular**: **N3**. A diferença 4R/10R é a borda da **ázigos**.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "A artéria subclávia direita aberrante passa tipicamente:",
+   "enunciado": "TC acima do arco: só dois vasos saem, e o primeiro dá origem também à carótida esquerda. Qual a variação?",
    "opcoes": [
-    "Atrás do esôfago",
-    "À frente da traqueia",
-    "Entre traqueia e esôfago, sempre",
-    "No pré-vascular"
+    "Tronco comum (arco bovino)",
+    "Subclávia aberrante",
+    "Arco duplo",
+    "Arco à direita",
+    "Coarctação"
    ],
    "correta": 0,
-   "explicacao": "Impressão posterior no esofagograma.",
+   "explicacao": "O normal: **tronco braquiocefálico, carótida comum esquerda, subclávia esquerda**. O **arco bovino** é a variante **mais comum**. Também pode a **vertebral esquerda** sair do arco.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {
-   "enunciado": "A veia cava superior esquerda persistente drena geralmente no:",
+   "enunciado": "Imagem em meia-lua atrás da aorta ascendente, com 10 UH e sem realce, em paciente com câncer. Como laudar?",
    "opcoes": [
-    "Seio coronário",
-    "Átrio esquerdo",
-    "Veia ázigos",
-    "Veia porta"
+    "Recesso do pericárdio",
+    "Linfonodo necrótico",
+    "Dissecção",
+    "Cisto broncogênico",
+    "Hematoma"
    ],
    "correta": 0,
-   "explicacao": "Relevante para cateteres e marca-passo.",
+   "explicacao": "O **recesso superior** contorna a **aorta**, tem **líquido** e forma de **crescente**. Pode ser tomado por linfonodo **4R** e mudar o estádio. **Sem massa** e sem efeito.",
+   "ref": "Webb & Higgins — Mediastino normal"
+  },
+  {
+   "enunciado": "Esofagograma com impressão oblíqua por trás e dificuldade para engolir. Que vaso e como se chama o sintoma?",
+   "opcoes": [
+    "Subclávia direita; disfagia lusória",
+    "Arco duplo; estridor",
+    "Artéria pulmonar esquerda; tosse",
+    "Ázigos; azia",
+    "Carótida esquerda; rouquidão"
+   ],
+   "correta": 0,
+   "explicacao": "Ela sai como **último ramo** e cruza **atrás do esôfago**. Dilatação na origem é o divertículo de **Kommerell**. A artéria pulmonar **esquerda anômala** passa **entre** traqueia e esôfago.",
+   "ref": "Webb & Higgins — Mediastino normal"
+  },
+  {
+   "enunciado": "Cateter na jugular esquerda desce reto à esquerda da coluna na radiografia. O gás no sangue é venoso. Onde está a ponta?",
+   "opcoes": [
+    "Cava superior esquerda",
+    "Aorta ascendente",
+    "Pleura",
+    "Ázigos",
+    "Veia mamária"
+   ],
+   "correta": 0,
+   "explicacao": "A **cava superior esquerda** existe em **0,3 a 0,5%** e drena no **seio coronário**, que fica **largo**. Deve ser separada de punção **arterial**. Em geral não causa sintoma.",
    "ref": "Webb & Higgins — Mediastino normal"
   },
   {

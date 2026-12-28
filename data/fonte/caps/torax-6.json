@@ -4,39 +4,42 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Metástases.\n- Zullo L, Filippiadis D, Hendriks LEL, et al. Lung metastases. Nat Rev Dis Primers. 2025;11(1):60. doi:10.1038/s41572-025-00642-1\n- Kim J, Dabiri B, Hammer MM. Micronodular lung disease on high-resolution CT: patterns and differential diagnosis. Clin Radiol. 2021;76(6):399-406. doi:10.1016/j.crad.2020.12.025\n- Nunes AG, Rodrigues MC, Carneiro C, Costa AC. Pulmonary cavitary lesions: a captivating visual review. J Thorac Dis. 2025;17(8):6296-6308. doi:10.21037/jtd-2025-235\n- Seo JB, Im JG, Goo JM, et al. Atypical pulmonary metastases: spectrum of radiologic findings. Radiographics. 2001;21(2):403-417. doi:10.1148/radiographics.21.2.g01mr17403\n- Ergun O, Birgi E, Hekimoğlu A, et al. Percutaneous ablation treatment in metastatic lung tumors: a single-center experience. Acta Radiol. 2023;64(8):2416-2423. doi:10.1177/02841851231175657\n- Malhaire C, Lecouvet F, Bereby-Kahane M, et al. Imaging patterns and diagnostic challenges in metastatic invasive lobular carcinoma. Eur J Radiol. 2026;204:113152. doi:10.1016/j.ejrad.2026.113152\n- Fong KM, Rosenthal A, Giroux DJ, et al. Proposals for the revision of the M descriptors in the forthcoming ninth edition of the TNM classification for lung cancer. J Thorac Oncol. 2024;19(5):786-802. doi:10.1016/j.jtho.2024.01.019\n",
  "questoes": [
   {
-   "enunciado": "Via mais comum de metástase para o pulmão:",
+   "enunciado": "Mulher com câncer de mama e nódulos nos dois pulmões. Por que o pulmão é tão atingido?",
    "opcoes": [
-    "Hematogênica",
-    "Endobrônquica",
-    "Contiguidade",
-    "Transdiafragmática"
+    "Filtra o sangue venoso",
+    "Tem mais oxigênio",
+    "É vizinho da mama",
+    "Tem poucos vasos",
+    "Tem muito cálcio"
    ],
    "correta": 0,
-   "explicacao": "Nódulos múltiplos periféricos.",
+   "explicacao": "As células chegam pelas **veias** e param no primeiro **leito capilar**. A via **hematogênica** é a mais comum; **linfática, aérea** e pleural são menos. Tumores do intestino param antes no **fígado**.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Distribuição típica das metástases hematogênicas:",
+   "enunciado": "Nódulos lisos, de tamanhos variados, predominam nas bases e na periferia. Por que nas bases?",
    "opcoes": [
-    "Periférica e basal, aleatória em relação ao lóbulo",
-    "Apical e central",
-    "Centrolobular com árvore em brotamento",
-    "Perilinfática peribroncovascular"
+    "Recebem mais sangue",
+    "Recebem mais ar",
+    "Têm mais linfonodos",
+    "Movem-se menos",
+    "Têm mais muco"
    ],
    "correta": 0,
-   "explicacao": "Maior fluxo nas bases.",
+   "explicacao": "O **fluxo** é maior nas **bases** pela gravidade. A distribuição é **aleatória** no lóbulo, às vezes com **vaso nutridor**. **Sarcoidose** e silicose predominam em **cima**.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Imagem: múltiplos nódulos redondos bilaterais em paciente com câncer de pâncreas. Padrão:",
+   "enunciado": "Observe a radiografia com vários nódulos redondos em paciente com câncer de pâncreas. Que tipo de nódulo ele também pode ter, parecido com pneumonia?",
    "opcoes": [
-    "Metástases hematogênicas",
-    "Linfangite carcinomatosa",
-    "Sarcoidose",
-    "Pneumonia lobar"
+    "Consolidação lepídica",
+    "Nódulo com cálcio",
+    "Cisto",
+    "Nódulo com gordura",
+    "Massa pleural única"
    ],
    "correta": 0,
-   "explicacao": "Port-a-cath para quimioterapia.",
+   "explicacao": "Os tumores do **trato digestivo** podem crescer **pelos alvéolos**: **consolidação e vidro fosco**. Se antibiótico não resolve, biopsiar. O **cateter** com reservatório indica quimioterapia.",
    "ref": "Webb & Higgins — Metástases",
    "img": {
     "src": "img/rx_metastases_pulmonares_pancreas.jpg",
@@ -47,15 +50,16 @@
    }
   },
   {
-   "enunciado": "Imagem: TC com MIP coronal de 20 mm. Vantagem da MIP na busca de metástases:",
+   "enunciado": "Observe a MIP coronal de 20 mm. Se a espessura fosse de 40 mm, o que aconteceria?",
    "opcoes": [
-    "Aumenta a detecção de nódulos pequenos e os separa dos vasos",
-    "Mede o realce",
-    "Mostra calcificações melhor que a janela óssea",
-    "Reduz a dose"
+    "Vasos cobririam nódulos",
+    "Nódulos ficariam maiores",
+    "A radiação aumentaria",
+    "O ruído aumentaria",
+    "Nada"
    ],
    "correta": 0,
-   "explicacao": "Cortes finos + MIP.",
+   "explicacao": "A **MIP** de **5 a 10 mm** é boa para **nódulos pequenos**: ficam redondos entre vasos **lineares**. Muito **grossa**, há sobreposição. A **minIP** serve para **enfisema**. Não muda a dose.",
    "ref": "Webb & Higgins — Metástases",
    "img": {
     "src": "img/tc_metastases_tireoide_folicular_mip.jpg",
@@ -66,15 +70,16 @@
    }
   },
   {
-   "enunciado": "Padrão miliar de metástases é típico de:",
+   "enunciado": "Pulmões com incontáveis pontos de 2 mm em mulher com nódulo de tireoide. A biópsia do pulmão mostra câncer papilífero. O que esperar?",
    "opcoes": [
-    "Tireoide (papilífero/medular), melanoma e rim",
-    "Carcinoma epidermoide de cabeça e pescoço",
-    "Seminoma",
-    "Adenocarcinoma de próstata apenas"
+    "Boa resposta ao iodo",
+    "Morte em semanas",
+    "Cavitação",
+    "Pneumotórax",
+    "Resposta a antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Diferencial: TB miliar.",
+   "explicacao": "O padrão **miliar** ocorre em **tireoide, melanoma e rim**. No **papilífero** jovem, a sobrevida é longa, com **iodo-131**. **Tuberculose miliar** cursa com febre e perda de peso rápida.",
    "ref": "Webb & Higgins — Metástases",
    "img": {
     "src": "img/tc_metastases_tireoide_papilifero.jpg",
@@ -85,87 +90,94 @@
    }
   },
   {
-   "enunciado": "Metástases em 'bala de canhão' (nódulos grandes) são típicas de:",
+   "enunciado": "Homem de 25 anos com nódulos de até 6 cm nos pulmões e hemoptise. Que exame do corpo e do sangue pedir?",
    "opcoes": [
-    "Sarcomas, rim, cólon, melanoma e coriocarcinoma",
-    "Tireoide papilífera",
-    "Linfangite de mama",
-    "Tuberculose"
+    "Testículo e hCG",
+    "Tireoide e TSH",
+    "Próstata e PSA",
+    "Mama e CA 15-3",
+    "Estômago e gastrina"
    ],
    "correta": 0,
-   "explicacao": "Nódulos volumosos.",
+   "explicacao": "**Bala de canhão**: **sarcoma, rim, cólon, melanoma, células germinativas**. Em **jovem**, o **testículo** é obrigatório: doença **curável**. Na mulher, **coriocarcinoma** após gestação.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Linfangite carcinomatosa na TC caracteriza-se por:",
+   "enunciado": "Mulher com câncer de mama: septos espessos com contas, lóbulos de forma mantida e derrame. O que afasta fibrose?",
    "opcoes": [
-    "Espessamento liso ou nodular dos septos com arquitetura lobular preservada",
-    "Faveolamento basal",
-    "Nódulos centrolobulares com árvore em brotamento",
-    "Cistos de parede fina"
+    "Arquitetura preservada",
+    "Septos visíveis",
+    "Falta de ar",
+    "Lesão nas bases",
+    "Derrame ausente"
    ],
    "correta": 0,
-   "explicacao": "Mama, estômago, pulmão, pâncreas, próstata.",
+   "explicacao": "A **linfangite carcinomatosa** espessa **septos** e bainhas **sem distorcer**. **Fibrose** traz **distorção** e bronquiectasia de tração. **Edema** dá septos **lisos** e some com diurético.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Linfangite carcinomatosa unilateral sugere primário de:",
+   "enunciado": "Septos espessos e nodulares só no pulmão direito, em fumante. Onde está o tumor?",
    "opcoes": [
-    "Pulmão",
+    "No pulmão direito",
+    "Na mama esquerda",
+    "No estômago",
+    "No pâncreas",
+    "Na próstata"
+   ],
+   "correta": 0,
+   "explicacao": "A forma de **um lado** ou de **um lobo** sugere **carcinoma de pulmão** com invasão linfática. **Bilateral**: mama, estômago, pâncreas, próstata. **Broncoscopia** com biópsia confirma.",
+   "ref": "Webb & Higgins — Metástases"
+  },
+  {
+   "enunciado": "Paciente com câncer gástrico tem falta de ar intensa e radiografia quase normal. A angio-TC não mostra embolia. O que reavaliar na TC?",
+   "opcoes": [
+    "Septos interlobulares",
+    "Arcos costais e esterno",
     "Tireoide",
-    "Rim",
-    "Osteossarcoma"
+    "Costelas",
+    "Esôfago apenas"
    ],
    "correta": 0,
-   "explicacao": "Bilateral: mama, estômago etc.",
+   "explicacao": "A **linfangite** causa **dispneia** desproporcional. Também **microangiopatia trombótica tumoral**: vasos periféricos em **rosário**, com hipertensão pulmonar rápida. A radiografia pode ser **normal** em metade.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Clínica típica da linfangite carcinomatosa:",
+   "enunciado": "Micronódulos nas fissuras e ao longo dos brônquios. Dois diagnósticos disputam. Que dado favorece a sarcoidose?",
    "opcoes": [
-    "Dispneia desproporcional à radiografia",
-    "Hemoptise maciça",
-    "Febre alta e calafrios",
-    "Assintomática sempre"
+    "Hilos grandes e iguais",
+    "Derrame",
+    "Doença de um só lado",
+    "Câncer de mama conhecido",
+    "Septos muito espessos"
    ],
    "correta": 0,
-   "explicacao": "Radiografia pode ser quase normal.",
+   "explicacao": "Os dois são **perilinfáticos**. **Sarcoidose**: **simétrica**, campos **superiores**, poucos septos. **Linfangite**: **septos** marcados, **derrame**, basal ou unilateral. **Silicose** também entra.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Micronódulos perilinfáticos (septos, fissuras, peribroncovascular) sugerem:",
+   "enunciado": "Micronódulos tocam pleura e fissuras, sem relação com brônquios, espalhados por igual. Qual a via de chegada?",
    "opcoes": [
-    "Sarcoidose ou linfangite carcinomatosa",
-    "Metástase hematogênica",
-    "Bronquiolite infecciosa",
-    "Pneumonite de hipersensibilidade"
+    "Sangue",
+    "Ar inalado",
+    "Linfa",
+    "Contato direto",
+    "Pleura"
    ],
    "correta": 0,
-   "explicacao": "Kim 2021.",
+   "explicacao": "O padrão **aleatório** vem do **sangue**: **metástase miliar, tuberculose, fungo**. O **centrolobular** **poupa** a pleura e vem das **vias aéreas**. O **perilinfático** é **agrupado** nas fissuras.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Micronódulos de distribuição aleatória sugerem:",
+   "enunciado": "Observe as metástases em paciente com carcinoma epidermoide. Um nódulo tem cavidade de parede irregular. Que outra causa de cavidade surge no paciente em tratamento?",
    "opcoes": [
-    "Metástases hematogênicas ou infecção miliar",
-    "Sarcoidose",
-    "Bronquiolite respiratória",
-    "Silicose"
+    "Antiangiogênico",
+    "Vitamina",
+    "Corticoide tópico",
+    "Anti-hipertensivo",
+    "Contraste"
    ],
    "correta": 0,
-   "explicacao": "Kim 2021.",
-   "ref": "Webb & Higgins — Metástases"
-  },
-  {
-   "enunciado": "Tipo histológico mais comum de metástase cavitada:",
-   "opcoes": [
-    "Carcinoma epidermoide",
-    "Adenocarcinoma de próstata",
-    "Carcinoma papilífero",
-    "Seminoma"
-   ],
-   "correta": 0,
-   "explicacao": "Cabeça e pescoço, colo uterino, pênis.",
+   "explicacao": "O **epidermoide** (cabeça e pescoço, colo) é o que mais **cavita**. **Adenocarcinoma, sarcoma** e tratamento **antiangiogênico** também. **Infecção** precisa ser excluída no neutropênico.",
    "ref": "Webb & Higgins — Metástases",
    "img": {
     "src": "img/tc_metastases_pulmonares_penis.jpg",
@@ -176,147 +188,159 @@
    }
   },
   {
-   "enunciado": "Metástases pulmonares calcificadas ou ossificadas são clássicas de:",
+   "enunciado": "Jovem com tumor no fêmur: nódulos do pulmão com cálcio denso. O residente laudou granulomas. Qual o erro?",
    "opcoes": [
-    "Osteossarcoma",
-    "Carcinoma de células renais",
-    "Melanoma",
-    "Carcinoma de pequenas células"
+    "Ignorar o osteossarcoma",
+    "Ignorar a tuberculose",
+    "Medir em corte grosso",
+    "Não usar contraste",
+    "Chamar cálcio de gordura"
    ],
    "correta": 0,
-   "explicacao": "Também condrossarcoma, adenocarcinomas mucinosos.",
+   "explicacao": "O **osteossarcoma** forma **osso** nas metástases, que imitam **granuloma**. **Condrossarcoma, mucinosos** e tireoide também calcificam. No **oncológico**, cálcio não garante benignidade.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Pneumotórax espontâneo em paciente oncológico jovem sugere metástases de:",
+   "enunciado": "Rapaz de 17 anos, amputado por tumor ósseo, tem pneumotórax sem trauma. O que a TC deve procurar?",
    "opcoes": [
-    "Osteossarcoma",
-    "Carcinoma de tireoide",
-    "Carcinoma de próstata",
-    "Carcinoma basocelular"
+    "Nódulo junto à pleura",
+    "Bolha no ápice apenas",
+    "Enfisema",
+    "Fratura",
+    "Cisto congênito"
    ],
    "correta": 0,
-   "explicacao": "Necrose subpleural.",
+   "explicacao": "A metástase **subpleural** **necrosa** e abre a pleura. O **osteossarcoma** é o clássico; **angiossarcoma** também. No jovem **sem** câncer, bolha é a causa.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Nódulos com halo de vidro fosco por hemorragia são típicos de metástases de:",
+   "enunciado": "Nódulos com anel de vidro fosco em homem com tumor vascular do couro cabeludo. O que é o halo?",
    "opcoes": [
-    "Coriocarcinoma, angiossarcoma e melanoma",
-    "Carcinoma papilífero de tireoide",
-    "Adenocarcinoma de próstata",
-    "Carcinoma basocelular"
+    "Sangue",
+    "Edema por infecção",
+    "Tumor lepídico",
+    "Fibrose",
+    "Ar"
    ],
    "correta": 0,
-   "explicacao": "Hipervasculares.",
+   "explicacao": "Em **angiossarcoma, coriocarcinoma e melanoma**, os vasos **frágeis** sangram. **Aspergilose** no neutropênico dá o mesmo sinal. No **lepídico**, o halo é **tumor**.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Consolidação/vidro fosco com crescimento lepídico como metástase sugere primário:",
+   "enunciado": "Paciente operado de câncer de cólon: consolidação com broncograma que cresce em 4 meses. O que explica a aparência?",
    "opcoes": [
-    "Gastrointestinal (cólon, pâncreas, estômago)",
-    "Osteossarcoma",
-    "Melanoma",
-    "Tireoide"
+    "Tumor forra os alvéolos",
+    "Pus nos alvéolos",
+    "Sangue nos alvéolos",
+    "Fibrose",
+    "Colapso"
    ],
    "correta": 0,
-   "explicacao": "Seo 2001.",
+   "explicacao": "O crescimento **lepídico** preserva a estrutura: **vidro fosco, consolidação**. É típico de metástase **digestiva** (Seo, 2001). **Adenocarcinoma primário** é igual: **CK20/CDX2** separam.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Metástase endobrônquica manifesta-se tipicamente como:",
+   "enunciado": "Mulher tratada de câncer de rim há 8 anos: lobo inferior colapsado e massa no brônquio que realça muito. Que risco na biópsia?",
    "opcoes": [
-    "Atelectasia distal",
-    "Cavitação",
-    "Calcificação",
-    "Pneumotórax"
+    "Sangramento",
+    "Infecção",
+    "Pneumonia química",
+    "Embolia gasosa",
+    "Alergia"
    ],
    "correta": 0,
-   "explicacao": "Rim, mama, cólon, melanoma.",
+   "explicacao": "A metástase **endobrônquica** vem de **rim, mama, cólon, melanoma**. A renal é muito **vascular** e pode ser **tardia**. **Carcinoide** é diferencial e também sangra.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Embolia tumoral pulmonar pode aparecer na TC como:",
+   "enunciado": "Câncer gástrico com hipertensão pulmonar que piora em dias. A TC mostra ramos periféricos em contas e árvore em brotamento. Por que antibiótico não resolve?",
    "opcoes": [
-    "Artérias periféricas dilatadas em rosário e árvore em brotamento vascular",
-    "Faveolamento",
-    "Cistos apicais",
-    "Calcificação em casca de ovo"
+    "Os ramos são vasos com tumor",
+    "O germe é resistente",
+    "É fungo",
+    "É muco espesso",
+    "É tuberculose"
    ],
    "correta": 0,
-   "explicacao": "Microangiopatia trombótica tumoral.",
+   "explicacao": "Na **embolia tumoral** e na **microangiopatia trombótica**, as **artérias** centrolobulares alargam. Não há **secreção**. A **árvore em brotamento** é em geral **infecciosa**: a clínica decide.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Leiomiomatose metastática benigna origina-se de:",
+   "enunciado": "Mulher de 44 anos, histerectomia por miomas; vários nódulos lisos no pulmão, sem sintomas. A biópsia mostra músculo liso sem atipia. O que pode reduzir as lesões?",
    "opcoes": [
-    "Leiomioma uterino",
-    "Lipoma",
-    "Hemangioma hepático",
-    "Fibroadenoma"
+    "Bloqueio hormonal",
+    "Antibiótico",
+    "Iodo",
+    "Corticoide",
+    "Antifúngico"
    ],
    "correta": 0,
-   "explicacao": "Também tumor de células gigantes ósseo.",
+   "explicacao": "A **leiomiomatose metastática benigna** tem **receptores hormonais** e regride na **menopausa** ou com bloqueio. **Leiomiossarcoma** tem atipia. **Tumor de células gigantes** é outro benigno que metastatiza.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Paciente com câncer conhecido e nódulo pulmonar novo de 6 mm. Conduta quanto às diretrizes da Fleischner:",
+   "enunciado": "Paciente em tratamento de câncer de cólon: nódulo novo de 6 mm. O laudo cita Fleischner e TC em 12 meses. Qual o erro?",
    "opcoes": [
-    "Não se aplicam; seguir protocolo oncológico",
-    "Aplicar Fleischner como em qualquer adulto",
-    "Ignorar o nódulo",
-    "Biópsia sempre"
+    "A diretriz não vale em câncer",
+    "O prazo é de 24 meses",
+    "O nódulo é grande demais",
+    "A diretriz pede biópsia",
+    "O nódulo deveria ter 8 mm"
    ],
    "correta": 0,
-   "explicacao": "Fleischner é para nódulos incidentais em não oncológicos.",
+   "explicacao": "A **Fleischner** é para nódulo **incidental** em adulto de **35 anos ou mais**, sem câncer nem **imunossupressão**. No oncológico, controle em cerca de **3 meses**.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Nódulo pulmonar solitário em paciente com melanoma ou sarcoma é mais provavelmente:",
+   "enunciado": "Nódulo único de 2 cm: paciente A teve sarcoma; paciente B, fumante, teve câncer de laringe. Qual a origem mais provável em cada um?",
    "opcoes": [
-    "Metástase",
-    "Primário de pulmão",
-    "Granuloma",
-    "Hamartoma"
+    "A, metástase; B, primário",
+    "A, primário; B, metástase",
+    "Os dois, metástase",
+    "Os dois, primário",
+    "A, granuloma; B, cisto"
    ],
    "correta": 0,
-   "explicacao": "Em cabeça e pescoço e fumantes, primário é frequente.",
+   "explicacao": "**Sarcoma e melanoma**: nódulo único é quase sempre **metástase**. **Cabeça e pescoço, bexiga, mama**: **primário** é frequente, pelo **fumo**. Precisa de tecido antes de definir tratamento.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Achados que sugerem linfonodo intrapulmonar benigno em paciente oncológico:",
+   "enunciado": "Paciente com câncer de mama: nódulo de 6 mm, triangular, junto à fissura, com linha até a pleura. Como descrever?",
    "opcoes": [
-    "Perifissural/subpleural, triangular ou oval, com septo associado",
-    "Espiculado e central",
-    "Cavitado de parede espessa",
-    "Crescimento rápido"
+    "Provável linfonodo",
+    "Metástase provável",
+    "Primário provável",
+    "Granuloma ativo",
+    "Infarto"
    ],
    "correta": 0,
-   "explicacao": "Comum e benigno.",
+   "explicacao": "**Triangular ou oval, liso, a até 15 mm da pleura, com septo**: **linfonodo intrapulmonar**. Pode **crescer** e ainda ser benigno. No oncológico, repete-se no **controle já previsto**.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Após quimioterapia, uma metástase residual sem crescimento:",
+   "enunciado": "Metástases de tumor germinativo: após quimioterapia, restou nódulo de 2 cm; hCG normal. O que a TC permite dizer?",
    "opcoes": [
-    "Não pode ser distinguida de tumor viável pela morfologia",
-    "É sempre fibrose",
-    "É sempre tumor viável",
-    "Desaparece em 1 mês"
+    "Não separa cicatriz de tumor",
+    "É cicatriz com certeza",
+    "É tumor com certeza",
+    "É infecção",
+    "É teratoma sempre"
    ],
    "correta": 0,
-   "explicacao": "Seo 2001.",
+   "explicacao": "A **morfologia** não distingue **necrose, fibrose, teratoma** e tumor vivo (Seo, 2001). Resíduo **maior que 1 cm** costuma ser **retirado**. **Teratoma** pode crescer com marcador normal.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Imagem: TC de carcinoma de células renais metastático. Característica das metástases renais:",
+   "enunciado": "Observe a TC de metástases de câncer de rim. Dez anos após a nefrectomia, surge nódulo no pâncreas que realça muito. O que é provável?",
    "opcoes": [
-    "Nódulos grandes hipervasculares, endobrônquicos e tardios",
-    "Sempre miliares calcificados",
-    "Sempre cavitadas",
-    "Linfangite exclusiva"
+    "Metástase tardia",
+    "Adenocarcinoma novo",
+    "Cisto",
+    "Pancreatite",
+    "Abscesso"
    ],
    "correta": 0,
-   "explicacao": "Podem surgir anos após nefrectomia.",
+   "explicacao": "O carcinoma de **células claras** recidiva **tarde**, em locais incomuns: **pâncreas, tireoide, brônquio**. As lesões são **hipervasculares**. **Imunoterapia** e cirurgia de lesão única prolongam a vida.",
    "ref": "Webb & Higgins — Metástases",
    "img": {
     "src": "img/tc_metastases_carcinoma_renal.jpg",
@@ -327,39 +351,42 @@
    }
   },
   {
-   "enunciado": "Metástases de tireoide papilífera/folicular podem ser tratadas e detectadas com:",
+   "enunciado": "Câncer folicular de tireoide: nódulos no pulmão que captam iodo; outros, novos, não captam, mas são claros no PET. O que mudou?",
    "opcoes": [
-    "Iodo radioativo",
-    "Gálio-68 PSMA",
-    "Tecnécio-MIBI apenas",
-    "Octreotida"
+    "O tumor perdeu diferenciação",
+    "O tumor curou",
+    "O iodo estava vencido",
+    "São infecções",
+    "São cistos"
    ],
    "correta": 0,
-   "explicacao": "Captação de iodo.",
+   "explicacao": "No fenômeno **flip-flop**, a perda da captação de **iodo** com ganho de **glicose** indica tumor **menos diferenciado**: iodo não trata. Usam-se **inibidores de tirosina-quinase**.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "O carcinoma lobular invasivo de mama, em comparação ao ductal, metastatiza MENOS para:",
+   "enunciado": "Câncer lobular de mama em seguimento: TC do pulmão normal, dor abdominal e marcador em alta. Onde procurar?",
    "opcoes": [
-    "Pulmão",
-    "Peritônio",
-    "Ovário",
-    "Trato gastrointestinal"
+    "Peritônio, ovário e estômago",
+    "Pulmão, com cortes finos",
+    "Tireoide",
+    "Pele das mãos",
+    "Baço apenas"
    ],
    "correta": 0,
-   "explicacao": "Malhaire 2026.",
+   "explicacao": "O **lobular** vai mais ao **peritônio, trato digestivo, ovário e meninge**, e **menos ao pulmão** (Malhaire, 2026). É **infiltrativo** e capta pouco **FDG**: PET normal não exclui.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Imagem: espessamento pleural por carcinoma de mama. Sinais de malignidade pleural na TC:",
+   "enunciado": "Observe a pleura espessa por câncer de mama. Dos quatro critérios de Leung, qual tem a forma mais fácil de confundir com sequela de empiema?",
    "opcoes": [
-    "Espessamento nodular, > 1 cm, circunferencial e da pleura mediastinal",
-    "Placas calcificadas diafragmáticas",
-    "Espessamento liso < 3 mm",
-    "Derrame sem espessamento sempre benigno"
+    "Espessamento em toda a volta",
+    "Nódulos na pleura",
+    "Pleura do mediastino",
+    "Mais de 1 cm",
+    "Nenhum"
    ],
    "correta": 0,
-   "explicacao": "Critérios de Leung.",
+   "explicacao": "Critérios: **circunferencial, nodular, mais de 1 cm, pleura mediastinal**. O **empiema** antigo também pode ser espesso e **circular**, mas é **liso**, com **cálcio** e poupa o mediastino.",
    "ref": "Webb & Higgins — Metástases",
    "img": {
     "src": "img/tc_carcinomatose_pleural_mama.jpg",
@@ -370,135 +397,146 @@
    }
   },
   {
-   "enunciado": "Causas mais frequentes de carcinomatose pleural:",
+   "enunciado": "Mulher de 58 anos com derrame e nódulos na pleura, sem primário conhecido. Quais as duas origens a buscar primeiro?",
    "opcoes": [
-    "Mama e pulmão",
-    "Próstata e bexiga",
-    "Tireoide e rim",
-    "Melanoma e sarcoma"
+    "Pulmão e mama",
+    "Rim e bexiga",
+    "Tireoide e pele",
+    "Útero e cólon",
+    "Esôfago e boca"
    ],
    "correta": 0,
-   "explicacao": "Também ovário, estômago, linfoma.",
+   "explicacao": "**Pulmão e mama** somam mais da **metade**; depois **linfoma, ovário, estômago**. A **citologia** acerta em cerca de **60%**; **toracoscopia** resolve. **Mesotelioma** exige marcadores.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Metástases pulmonares isoladas sem metástase hepática são mais típicas do câncer de:",
+   "enunciado": "Câncer do reto baixo com metástase no pulmão e fígado livre. Qual a rota?",
    "opcoes": [
-    "Reto distal (drenagem venosa sistêmica)",
-    "Cólon direito",
-    "Estômago",
-    "Pâncreas"
+    "Veias retais inferiores à cava",
+    "Veia mesentérica à porta",
+    "Ducto torácico",
+    "Artérias retais",
+    "Peritônio"
    ],
    "correta": 0,
-   "explicacao": "Drenagem pelas veias retais médias/inferiores.",
+   "explicacao": "O **reto distal** drena em parte pela **ilíaca interna** para a **cava**, sem passar pela **porta**. No **cólon**, o **fígado** é o primeiro filtro. Por isso, TC de tórax é essencial no reto.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Critério clássico para metastasectomia pulmonar:",
+   "enunciado": "Quatro pacientes com metástases pulmonares. Qual o melhor candidato à retirada?",
    "opcoes": [
-    "Primário controlado e todas as lesões ressecáveis com reserva pulmonar adequada",
-    "Mais de 20 nódulos bilaterais",
-    "Derrame pleural maligno",
-    "Linfangite difusa"
+    "Duas lesões periféricas, primário controlado",
+    "Doze lesões, primário controlado",
+    "Uma lesão, primário ativo",
+    "Duas lesões e metástase no fígado sem tratamento",
+    "Uma lesão, reserva pulmonar muito baixa"
    ],
    "correta": 0,
-   "explicacao": "Oligometástases.",
+   "explicacao": "Exige-se **primário controlado**, **ressecção completa** possível, **reserva** e sem doença fora sem controle. **Intervalo longo** e poucas lesões favorecem. **Ablação e radiocirurgia** são alternativas.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Na ablação percutânea de metástases pulmonares (Ergun 2023), principal preditor de sucesso:",
+   "enunciado": "Em 35 pacientes com 70 metástases tratadas por ablação (Ergun, 2023), quem teve maior tempo sem progressão?",
    "opcoes": [
-    "Número de lesões",
-    "Idade",
-    "Sexo",
-    "Lado do pulmão"
+    "Quem tinha lesão única",
+    "Quem tinha seis lesões",
+    "Quem usou micro-ondas",
+    "Quem era mais jovem",
+    "Quem tinha câncer de cólon"
    ],
    "correta": 0,
-   "explicacao": "Menos lesões, melhor.",
+   "explicacao": "O **número de lesões** foi o principal fator: melhor com **uma** e com **até três**. O sucesso técnico foi de **98,6%**. Tamanho **menor que 3 cm** também favorece.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Após ablação de nódulo pulmonar, achado esperado no primeiro mês:",
+   "enunciado": "Trinta dias após ablação de nódulo de 1,2 cm, a TC mostra área de 3,5 cm. O paciente está bem. O que dizer?",
    "opcoes": [
-    "Zona de consolidação/vidro fosco maior que o tumor original",
-    "Desaparecimento completo imediato",
-    "Realce nodular periférico crescente",
-    "Cavidade com nível sempre"
+    "Efeito esperado",
+    "Recidiva",
+    "Abscesso",
+    "Falha técnica",
+    "Novo tumor"
    ],
    "correta": 0,
-   "explicacao": "Regride em meses.",
+   "explicacao": "A zona deve **ultrapassar** o tumor em **5 a 10 mm** de margem. O tamanho **cai** a partir de **3 meses**. **Vidro fosco** em volta some. Esse exame vira a **nova base**.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Após ablação, sinal suspeito de recidiva local:",
+   "enunciado": "Seis meses após ablação, a cicatriz ganhou nódulo que realça na borda. O que é e o que ainda se pode oferecer?",
    "opcoes": [
-    "Crescimento da zona ablacional ou realce nodular após 3 meses",
-    "Halo de vidro fosco nas primeiras semanas",
-    "Pequeno derrame pleural transitório",
-    "Bolhas de gás no primeiro dia"
+    "Recidiva; nova ablação",
+    "Fibrose; nada",
+    "Infecção; antibiótico",
+    "Sangue; observar",
+    "Granuloma; corticoide"
    ],
    "correta": 0,
-   "explicacao": "Também captação focal de FDG.",
+   "explicacao": "**Crescimento** ou **realce nodular** após **3 meses** e captação **focal** no PET indicam recidiva. A ablação pode ser **repetida**, vantagem sobre a cirurgia. Realce **fino** no início é normal.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Fator que reduz o risco de um micronódulo ser metástase em paciente oncológico:",
+   "enunciado": "Micronódulo de 3 mm em pacientes com câncer. Em qual a chance de metástase é menor?",
    "opcoes": [
-    "Tumor primário de baixo risco e estádio inicial, com nódulo estável",
-    "Melanoma",
-    "Nódulo novo",
-    "Crescimento no seguimento"
+    "Mama estádio I, nódulo estável",
+    "Melanoma estádio III, nódulo novo",
+    "Osteossarcoma, nódulo novo",
+    "Cólon estádio IV, nódulo novo",
+    "Sarcoma, três nódulos novos"
    ],
    "correta": 0,
-   "explicacao": "Contexto oncológico importa.",
+   "explicacao": "O **tipo e estádio** do primário, o **número** e a **mudança** definem o risco. **Estável** e estádio **inicial** favorecem benigno. Evita atrasar o tratamento curativo.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "TNM 9 do câncer de pulmão: o que separou o prognóstico entre pacientes com múltiplas metástases extratorácicas?",
+   "enunciado": "A: cinco metástases no osso. B: uma no osso e uma no fígado. Pela 9ª edição, qual tem categoria pior?",
    "opcoes": [
-    "Número de sistemas de órgãos acometidos",
-    "Número exato de lesões",
-    "Tamanho da maior lesão",
-    "Lado do pulmão"
+    "B; dois sistemas de órgãos",
+    "A; mais lesões",
+    "Iguais; M1c",
+    "A; osso é pior",
+    "B; fígado conta em dobro"
    ],
    "correta": 0,
-   "explicacao": "M1c1 x M1c2.",
+   "explicacao": "**M1c1**: várias em **um** sistema (A). **M1c2**: em **mais de um** (B). O **número de lesões** piora de forma contínua, sem corte (Fong, 2024).",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Coriocarcinoma metastático para o pulmão caracteriza-se por:",
+   "enunciado": "Mulher de 26 anos, aborto há 3 meses, com hemoptise e nódulos com halo. Por que evitar biópsia?",
    "opcoes": [
-    "Nódulos hemorrágicos com halo e resposta drástica à quimioterapia",
-    "Linfangite unilateral",
-    "Calcificação densa",
-    "Cistos de parede fina sem nódulos"
+    "Risco de hemorragia; o hCG basta",
+    "Risco de espalhar infecção",
+    "O tumor é benigno",
+    "A biópsia é sempre negativa",
+    "O nódulo some sozinho"
    ],
    "correta": 0,
-   "explicacao": "β-hCG elevado.",
+   "explicacao": "O **coriocarcinoma** é muito **vascular**. **hCG** alto com o quadro dá o diagnóstico. A **quimioterapia** cura a maioria, mesmo com metástases. Procurar no **cérebro** e na pelve.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Diferencial principal do padrão miliar metastático:",
+   "enunciado": "Miliar em paciente com câncer de rim, febre há 3 semanas e queda de peso. Antes de mudar o tratamento do tumor, o que excluir?",
    "opcoes": [
-    "Tuberculose miliar",
-    "Enfisema centrolobular",
-    "Bronquiectasias",
-    "Pneumotórax"
+    "Tuberculose",
+    "Sarcoidose",
+    "Silicose",
+    "Linfangite",
+    "Proteinose"
    ],
    "correta": 0,
-   "explicacao": "Também fungos.",
+   "explicacao": "**Tuberculose miliar** e metástase têm **a mesma** imagem. **Febre**, imunossupressão e linfonodo **necrótico** favorecem infecção. **Lavado, cultura** e biópsia transbrônquica decidem.",
    "ref": "Webb & Higgins — Metástases"
   },
   {
-   "enunciado": "Proporção aproximada de pacientes com câncer metastático que desenvolvem metástases pulmonares (Zullo 2025):",
+   "enunciado": "Entre 200 pacientes com câncer metastático, quantos terão metástase no pulmão, pela estimativa de Zullo (2025)?",
    "opcoes": [
-    "Até 50%",
-    "Menos de 1%",
-    "Cerca de 5%",
-    "Quase 100%"
+    "Até 100",
+    "Até 20",
+    "Até 180",
+    "Até 10",
+    "Todos"
    ],
    "correta": 0,
-   "explicacao": "Pior prognóstico.",
+   "explicacao": "**Até 50%** desenvolvem, com **pior** prognóstico. Por isso, a **TC do tórax** faz parte do estadiamento da maioria. **Biópsia** é necessária quando há dúvida com **primário** de pulmão.",
    "ref": "Webb & Higgins — Metástases"
   }
  ],

@@ -4,63 +4,68 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Câncer de pulmão e neoplasias broncopulmonares.\n- Rami-Porta R, Nishimura KK, Giroux DJ, et al. Proposals for revision of the TNM stage groups in the forthcoming (ninth) edition of the TNM classification for lung cancer. J Thorac Oncol. 2024;19(7):1007-1027. doi:10.1016/j.jtho.2024.02.011\n- Fong KM, Rosenthal A, Giroux DJ, et al. Proposals for the revision of the M descriptors in the forthcoming ninth edition of the TNM classification for lung cancer. J Thorac Oncol. 2024;19(5):786-802. doi:10.1016/j.jtho.2024.01.019\n- Detterbeck FC, Woodard GA, Bader AS, et al. The proposed ninth edition TNM classification of lung cancer. Chest. 2024;166(4):882-895. doi:10.1016/j.chest.2024.05.026\n- Klug M, Kirshenboim Z, Truong MT, et al. Proposed ninth edition TNM staging system for lung cancer: guide for radiologists. Radiographics. 2024;44(12):e240057. doi:10.1148/rg.240057\n- Christensen J, Prosper AE, Wu CC, et al. ACR Lung-RADS v2022: assessment categories and management recommendations. Chest. 2024;165(3):738-753. doi:10.1016/j.chest.2023.10.028\n- Agrawal R, Ahuja J, Strange CD, et al. Lung-RADS v2022 update. Radiol Clin North Am. 2025;63(4):507-516. doi:10.1016/j.rcl.2024.12.007\n- US Preventive Services Task Force. Screening for lung cancer: recommendation statement. JAMA. 2021;325(10):962-970. doi:10.1001/jama.2021.1117\n- Nicholson AG, Tsao MS, Beasley MB, et al. The 2021 WHO classification of lung tumors: impact of advances since 2015. J Thorac Oncol. 2022;17(3):362-387. doi:10.1016/j.jtho.2021.11.003\n- Kim SY, Park HS, Chiang AC. Small cell lung cancer: a review. JAMA. 2025;333(21):1906-1917. doi:10.1001/jama.2025.0560\n",
  "questoes": [
   {
-   "enunciado": "Tipo histológico de câncer de pulmão mais comum, inclusive em não fumantes:",
+   "enunciado": "Mulher de 48 anos que nunca fumou tem massa periférica. Qual o tipo mais provável e que teste pedir na biópsia?",
    "opcoes": [
-    "Adenocarcinoma",
-    "Carcinoma epidermoide",
-    "Pequenas células",
-    "Grandes células"
+    "Adenocarcinoma; EGFR e ALK",
+    "Escamoso; PTHrP",
+    "Pequenas células; ACTH",
+    "Carcinoide; serotonina",
+    "Grandes células; CEA"
    ],
    "correta": 0,
-   "explicacao": "Geralmente periférico.",
+   "explicacao": "O **adenocarcinoma** é o mais comum em todos, e domina em **não fumantes**. **EGFR, ALK, ROS1** têm **terapia-alvo**. **PD-L1** guia imunoterapia. A amostra deve ser suficiente.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Adenocarcinoma in situ caracteriza-se por:",
+   "enunciado": "Vidro fosco puro de 18 mm, estável há 2 anos, retirado: crescimento só ao longo dos alvéolos, sem invasão. Qual o nome e a sobrevida esperada?",
    "opcoes": [
-    "Até 3 cm, crescimento lepídico puro, em geral vidro fosco",
-    "Componente invasivo de 1 cm",
-    "Cavitação",
-    "Localização endobrônquica"
+    "In situ; perto de 100%",
+    "Minimamente invasivo; 50%",
+    "Lepídico invasivo; 70%",
+    "Mucinoso; 40%",
+    "Hiperplasia atípica; 100%"
    ],
    "correta": 0,
-   "explicacao": "Pré-invasivo.",
+   "explicacao": "O **in situ** tem **até 3 cm**, padrão **lepídico puro**. **Hiperplasia atípica**: em geral **até 5 mm**. A parte **sólida** na TC aponta **invasão**. Crescimento é muito **lento**.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Adenocarcinoma minimamente invasivo: componente invasivo máximo de:",
+   "enunciado": "Nódulo de 22 mm quase todo lepídico, com foco de invasão de 4 mm. Como classificar?",
    "opcoes": [
-    "5 mm",
-    "10 mm",
-    "20 mm",
-    "1 mm"
+    "Minimamente invasivo",
+    "In situ",
+    "Invasivo",
+    "Hiperplasia atípica",
+    "Metástase"
    ],
    "correta": 0,
-   "explicacao": "Lesão até 3 cm, predominantemente lepídica.",
+   "explicacao": "**Invasão de até 5 mm** em lesão de **até 3 cm**: **minimamente invasivo**, com sobrevida de quase **100%**. **Mais de 5 mm**: **invasivo**. Pleura, vaso ou necrose excluem a categoria.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "No adenocarcinoma parcialmente sólido, o tamanho usado para o T é:",
+   "enunciado": "Nódulo de 28 mm com parte sólida de 9 mm. Que tamanho define o T clínico?",
    "opcoes": [
-    "O do componente invasivo (sólido)",
-    "O total, incluindo vidro fosco",
-    "O maior diâmetro do vidro fosco",
-    "O volume do lobo"
+    "9 mm; T1a",
+    "28 mm; T1c",
+    "18,5 mm; T1b",
+    "9 mm; T1b",
+    "37 mm; T2a"
    ],
    "correta": 0,
-   "explicacao": "OMS 2021 / TNM 8-9.",
+   "explicacao": "Vale a parte **sólida**, que estima a **invasão**: **até 10 mm** = **T1a**. O laudo traz **os dois** números. No patológico, usa-se a invasão medida.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Imagem: pseudonódulos em vidro fosco multifocais (antigo carcinoma bronquioloalveolar). Hoje esse padrão se enquadra no espectro do:",
+   "enunciado": "Observe a TC com áreas de vidro fosco em vários pontos. Se cada foco tiver mutação diferente, como interpretar?",
    "opcoes": [
-    "Adenocarcinoma",
-    "Carcinoma epidermoide",
-    "Carcinoide",
-    "Linfoma"
+    "Vários primários",
+    "Metástases de um só",
+    "Infecção",
+    "Edema",
+    "Hemorragia"
    ],
    "correta": 0,
-   "explicacao": "Lepídico/mucinoso.",
+   "explicacao": "O antigo **carcinoma bronquioloalveolar** foi **abolido**: hoje, espectro do **adenocarcinoma**. Focos **lepídicos múltiplos** são muitas vezes **primários** distintos. Trata-se a lesão **dominante** e vigia-se o resto.",
    "ref": "Webb & Higgins — Câncer de pulmão",
    "img": {
     "src": "img/tc_adenocarcinoma_vidro_fosco_multifocal.jpg",
@@ -71,27 +76,29 @@
    }
   },
   {
-   "enunciado": "Consolidação multifocal com broncograma e sinal do angiograma que não resolve com antibiótico sugere:",
+   "enunciado": "Mulher com consolidação há 3 meses e muito escarro claro. A TC mostra vasos normais dentro da área de baixa densidade. Que mutação é comum nesse tumor?",
    "opcoes": [
-    "Adenocarcinoma mucinoso invasivo",
-    "Carcinoide típico",
-    "Hamartoma",
-    "Sequestro"
+    "KRAS",
+    "EGFR",
+    "ALK",
+    "HER2",
+    "RET"
    ],
    "correta": 0,
-   "explicacao": "Imita pneumonia.",
+   "explicacao": "O **adenocarcinoma mucinoso** imita **pneumonia**: **broncograma** e **angiograma**. O escarro abundante é a **broncorreia**. Espalha-se pelo **ar** a outros lobos. O PET pode ser fraco.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Tipo histológico que mais cavita:",
+   "enunciado": "Observe o carcinoma cavitado. Por que esse tipo forma cavidade com mais frequência?",
    "opcoes": [
-    "Carcinoma epidermoide",
-    "Adenocarcinoma in situ",
-    "Carcinoide",
-    "Pequenas células"
+    "Sofre necrose",
+    "Produz ar",
+    "Contém gordura",
+    "Segrega muco",
+    "Calcifica"
    ],
    "correta": 0,
-   "explicacao": "Parede espessa e irregular.",
+   "explicacao": "A **necrose central** do **escamoso** sai pelo **brônquio**. Parede **irregular** e grossa. **Abscesso, tuberculose** e **vasculite** são diferenciais. O risco de **hemoptise** contraindica alguns antiangiogênicos.",
    "ref": "Webb & Higgins — Câncer de pulmão",
    "img": {
     "src": "img/tc_carcinoma_epidermoide_cavitado.jpg",
@@ -102,27 +109,29 @@
    }
   },
   {
-   "enunciado": "Hipercalcemia paraneoplásica por PTHrP associa-se mais ao:",
+   "enunciado": "Dois fumantes: A com cálcio de 13,5 e B com sódio de 118. Quais os tipos prováveis?",
    "opcoes": [
-    "Carcinoma epidermoide",
-    "Adenocarcinoma",
-    "Pequenas células",
-    "Carcinoide"
+    "A, escamoso; B, pequenas células",
+    "A, pequenas células; B, escamoso",
+    "A, carcinoide; B, adenocarcinoma",
+    "A, adenocarcinoma; B, carcinoide",
+    "Os dois, escamosos"
    ],
    "correta": 0,
-   "explicacao": "SIADH/ACTH = pequenas células.",
+   "explicacao": "O **escamoso** produz **PTHrP**. **Pequenas células**: **SIADH, ACTH, Lambert-Eaton**. **Osteoartropatia** é mais do **adenocarcinoma**. Cálcio alto também vem de metástase óssea.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Imagem: massa no lobo superior direito em fumante idoso. Localização típica do carcinoma epidermoide:",
+   "enunciado": "Observe a massa no lobo superior direito. Que lesão antes do câncer ocorre no brônquio do fumante?",
    "opcoes": [
-    "Central, brônquios principais e lobares",
-    "Subpleural basal sempre",
-    "Intracístico",
-    "Mediastinal posterior"
+    "Displasia escamosa",
+    "Hiperplasia adenomatosa atípica",
+    "Metaplasia óssea",
+    "Hamartoma",
+    "Tumorlet"
    ],
    "correta": 0,
-   "explicacao": "Atelectasia/pneumonia obstrutiva.",
+   "explicacao": "O **escamoso** nasce em brônquios **centrais**: **metaplasia, displasia, in situ**. Causa **colapso** e hemoptise. A **hiperplasia adenomatosa** precede o adenocarcinoma. O **tumorlet** é neuroendócrino.",
    "ref": "Webb & Higgins — Câncer de pulmão",
    "img": {
     "src": "img/rx_carcinoma_epidermoide_lsd.jpg",
@@ -133,15 +142,16 @@
    }
   },
   {
-   "enunciado": "Imagem: grande massa central envolvendo estruturas mediastinais, com atelectasia e metástases abdominais. Tipo mais provável:",
+   "enunciado": "Observe a massa central com metástases no abdome. Já com doença fora do tórax no diagnóstico, qual o tratamento de base?",
    "opcoes": [
-    "Carcinoma de pequenas células",
-    "Adenocarcinoma in situ",
-    "Hamartoma",
-    "Carcinoide típico"
+    "Quimioterapia com imunoterapia",
+    "Lobectomia",
+    "Radiocirurgia do tumor",
+    "Observação",
+    "Ablação"
    ],
    "correta": 0,
-   "explicacao": "Metastatiza cedo.",
+   "explicacao": "O **pequenas células** é **extenso** em cerca de **70%** no diagnóstico (Kim, 2025). Cresce rápido e responde no início. **RM do cérebro** é parte do estadiamento: **15%** já têm lesão.",
    "ref": "Webb & Higgins — Câncer de pulmão",
    "img": {
     "src": "img/tc_carcinoma_pequenas_celulas.jpg",
@@ -152,51 +162,55 @@
    }
   },
   {
-   "enunciado": "Síndromes paraneoplásicas típicas do carcinoma de pequenas células:",
+   "enunciado": "Fumante com fraqueza nas coxas que melhora com o esforço. Que síndrome e que exame de imagem?",
    "opcoes": [
-    "SIADH, Cushing por ACTH ectópico e Lambert-Eaton",
-    "Hipercalcemia por PTHrP e osteoartropatia apenas",
-    "Ginecomastia isolada",
-    "Policitemia"
+    "Lambert-Eaton; TC do tórax",
+    "Miastenia; RM do timo",
+    "SIADH; TC do crânio",
+    "Cushing; US da tireoide",
+    "Horner; radiografia da mão"
    ],
    "correta": 0,
-   "explicacao": "Neuroendócrino de alto grau.",
+   "explicacao": "**Lambert-Eaton**: anticorpos contra canais de **cálcio**; força **melhora** ao repetir. Na **miastenia**, **piora**. O tumor pode surgir até **2 anos** depois: repetir a imagem.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Tumor endobrônquico com realce intenso, componente extrabrônquico maior (iceberg) e PET pouco ávida sugere:",
+   "enunciado": "Jovem de 32 anos, não fumante, com pneumonia no mesmo lobo e nódulo liso no brônquio que realça muito. Que PET é mais útil?",
    "opcoes": [
-    "Carcinoide",
-    "Carcinoma epidermoide",
-    "Linfoma",
-    "Metástase de melanoma"
+    "Com gálio-DOTATATE",
+    "Com glicose",
+    "Com flúor ósseo",
+    "Com colina",
+    "Com PSMA"
    ],
    "correta": 0,
-   "explicacao": "Tumor neuroendócrino bem diferenciado.",
+   "explicacao": "O **carcinoide típico** é bem diferenciado: **FDG** fraco e **receptor de somatostatina** forte. Parte **fora** do brônquio pode ser maior (**iceberg**). Cálcio em **um terço**. Biópsia pode **sangrar**.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Atelectasia do lobo superior direito com abaulamento convexo central pela massa:",
+   "enunciado": "Colapso do lobo superior direito com parte medial convexa. O PET capta na massa e pouco no lobo. Como isso muda o T?",
    "opcoes": [
-    "S de Golden",
-    "Sinal do Luftsichel",
-    "Sinal do halo",
-    "Sinal de Hampton"
+    "Mede-se só a massa",
+    "Mede-se o lobo todo",
+    "Passa a T4",
+    "Passa a T1a",
+    "O T não se aplica"
    ],
    "correta": 0,
-   "explicacao": "Massa hilar + colapso.",
+   "explicacao": "O **S de Golden** traz **massa central** e colapso. O **PET** separa os dois e define o **tamanho**. **Atelectasia** ou pneumonite obstrutiva até o **hilo** já é ao menos **T2a**.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Imagem: espessamento apical à direita. Sintomas clássicos do tumor do sulco superior:",
+   "enunciado": "Observe o espessamento do ápice direito. O paciente tem a pálpebra caída e a pupila pequena à direita. Que estrutura foi atingida?",
    "opcoes": [
-    "Dor no ombro/braço (C8-T1) e síndrome de Horner",
-    "Hemoptise maciça e febre",
-    "Disfagia isolada",
-    "Hipotensão postural"
+    "Gânglio estrelado",
+    "Nervo frênico",
+    "Raiz C5",
+    "Nervo vago",
+    "Terceiro par"
    ],
    "correta": 0,
-   "explicacao": "Plexo braquial e cadeia simpática.",
+   "explicacao": "A **síndrome de Horner** (ptose, miose, anidrose) vem do **simpático**. **Dor no braço ulnar**: **C8-T1**. O espessamento apical **assimétrico** maior que **5 mm** não deve ser chamado de sequela.",
    "ref": "Webb & Higgins — Câncer de pulmão",
    "img": {
     "src": "img/rx_tumor_pancoast.jpg",
@@ -207,15 +221,16 @@
    }
   },
   {
-   "enunciado": "Imagem: TC coronal de tumor de Pancoast. Exame complementar de escolha para plexo braquial e vasos subclávios:",
+   "enunciado": "Observe a TC coronal do tumor de Pancoast. A RM mostra invasão de T1, sem C8 nem vasos. Qual a estratégia?",
    "opcoes": [
-    "RM",
-    "Ultrassonografia",
-    "Cintilografia",
-    "Radiografia em perfil"
+    "Quimiorradiação e cirurgia",
+    "Só cuidados paliativos",
+    "Cirurgia sem outro tratamento",
+    "Radioterapia única de alta dose",
+    "Observação"
    ],
    "correta": 0,
-   "explicacao": "Define ressecabilidade.",
+   "explicacao": "O tumor do **sulco superior** é ao menos **T3**. **Indução** com quimiorradioterapia seguida de **ressecção** é padrão se **ressecável**. **T4** por vasos, corpo vertebral ou C8 exige seleção.",
    "ref": "Webb & Higgins — Câncer de pulmão",
    "img": {
     "src": "img/tc_tumor_pancoast_coronal.jpg",
@@ -226,303 +241,328 @@
    }
   },
   {
-   "enunciado": "Rouquidão em paciente com câncer de pulmão sugere comprometimento do:",
+   "enunciado": "Câncer do pulmão esquerdo e voz rouca há um mês. Qual a categoria T por essa invasão?",
    "opcoes": [
-    "Nervo laríngeo recorrente esquerdo na janela aortopulmonar",
-    "Nervo frênico direito",
-    "Nervo vago direito no pescoço",
-    "Plexo braquial"
-   ],
-   "correta": 0,
-   "explicacao": "T4.",
-   "ref": "Webb & Higgins — Câncer de pulmão"
-  },
-  {
-   "enunciado": "Parede de cavidade com mais de 15 mm de espessura favorece:",
-   "opcoes": [
-    "Malignidade",
-    "Lesão benigna",
-    "Pneumatocele",
-    "Bolha"
-   ],
-   "correta": 0,
-   "explicacao": "Até 4 mm favorece benignidade.",
-   "ref": "Webb & Higgins — Câncer de pulmão"
-  },
-  {
-   "enunciado": "Padrão de calcificação que NÃO exclui câncer:",
-   "opcoes": [
-    "Excêntrica ou pontilhada",
-    "Difusa",
-    "Laminada",
-    "Em pipoca"
-   ],
-   "correta": 0,
-   "explicacao": "Padrões benignos: difusa, central, laminada, pipoca.",
-   "ref": "Webb & Higgins — Câncer de pulmão"
-  },
-  {
-   "enunciado": "Tempo de duplicação típico de nódulos sólidos malignos:",
-   "opcoes": [
-    "Cerca de 20 a 400 dias",
-    "Menos de 7 dias",
-    "Mais de 3 anos sempre",
-    "Exatamente 1 ano"
-   ],
-   "correta": 0,
-   "explicacao": "Subsólidos podem ser mais lentos.",
-   "ref": "Webb & Higgins — Câncer de pulmão"
-  },
-  {
-   "enunciado": "TNM 9: tumor de 2,5 cm cercado por pulmão, sem outros achados, é:",
-   "opcoes": [
-    "T1c",
-    "T1b",
-    "T2a",
-    "T1a"
-   ],
-   "correta": 0,
-   "explicacao": "T1c > 2 e ≤ 3 cm.",
-   "ref": "Webb & Higgins — Câncer de pulmão"
-  },
-  {
-   "enunciado": "TNM 9: tumor de 4,5 cm é:",
-   "opcoes": [
-    "T2b",
-    "T2a",
-    "T3",
-    "T1c"
-   ],
-   "correta": 0,
-   "explicacao": "T2b > 4 e ≤ 5 cm.",
-   "ref": "Webb & Higgins — Câncer de pulmão"
-  },
-  {
-   "enunciado": "TNM 9: invasão da parede torácica (inclusive tumor do sulco superior) classifica como:",
-   "opcoes": [
-    "T3",
-    "T2",
     "T4",
+    "T1",
+    "T2",
+    "T3",
     "M1a"
    ],
    "correta": 0,
-   "explicacao": "Também frênico e pericárdio parietal.",
+   "explicacao": "A invasão do **recorrente** é **T4**; a do **frênico**, **T3**. À **esquerda**, o nervo passa na **janela aortopulmonar**. Linfonodo que o comprime também é causa. Confirma-se com laringoscopia.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "TNM 9: nódulo tumoral separado em outro lobo do mesmo pulmão é:",
+   "enunciado": "Duas cavidades: paredes de 3 mm e de 18 mm. A segunda é irregular. Quais as chances de malignidade?",
    "opcoes": [
-    "T4",
+    "Baixa; alta",
+    "Alta; baixa",
+    "Altas nas duas",
+    "Baixas nas duas",
+    "Sem relação"
+   ],
+   "correta": 0,
+   "explicacao": "**Até 4 mm**: em geral **benigna**. **5 a 15 mm**: indefinida. **Mais de 15 mm**: em geral **maligna**. **Cisto** com parede que **engrossa** com o tempo também é suspeito.",
+   "ref": "Webb & Higgins — Câncer de pulmão"
+  },
+  {
+   "enunciado": "Nódulo com cálcio. Qual padrão não permite parar a investigação?",
+   "opcoes": [
+    "Pontos na borda",
+    "Central",
+    "Em camadas",
+    "Em pipoca",
+    "Difuso"
+   ],
+   "correta": 0,
+   "explicacao": "**Difuso, central, laminado e pipoca** são **benignos** (granuloma, hamartoma). **Excêntrico ou pontilhado** pode ser câncer que **engloba** granuloma. **Sarcoma ósseo** pode dar cálcio difuso.",
+   "ref": "Webb & Higgins — Câncer de pulmão"
+  },
+  {
+   "enunciado": "Nódulo sólido passou de 8 para 10 mm em 100 dias. Qual o tempo de duplicação aproximado?",
+   "opcoes": [
+    "100 dias",
+    "50 dias",
+    "400 dias",
+    "200 dias",
+    "25 dias"
+   ],
+   "correta": 0,
+   "explicacao": "O volume dobra com aumento de **26%** no diâmetro: 8 × 1,26 = **10**. Logo, **100 dias**, dentro da faixa **maligna (20 a 400)**. Menos de **20** sugere infecção. **Subsólido** pode passar de **600**.",
+   "ref": "Webb & Higgins — Câncer de pulmão"
+  },
+  {
+   "enunciado": "Quatro tumores cercados por pulmão, de 0,9; 1,6; 2,5 e 3,4 cm. Quais os T, na ordem?",
+   "opcoes": [
+    "T1a, T1b, T1c, T2a",
+    "T1a, T1a, T1b, T1c",
+    "T1b, T1c, T2a, T2b",
+    "T1a, T1b, T2a, T3",
+    "T1c, T1b, T1a, T2a"
+   ],
+   "correta": 0,
+   "explicacao": "**T1a**: até 1; **T1b**: mais de 1 a 2; **T1c**: mais de 2 a 3; **T2a**: mais de 3 a 4 cm. **Pleura visceral** ou brônquio principal passam a **T2** mesmo pequeno.",
+   "ref": "Webb & Higgins — Câncer de pulmão"
+  },
+  {
+   "enunciado": "Tumor de 4,5 cm e outro de 5,5 cm, sem invasão. Quais as categorias?",
+   "opcoes": [
+    "T2b e T3",
+    "T2a e T2b",
+    "T2b e T4",
+    "T3 e T4",
+    "T2a e T3"
+   ],
+   "correta": 0,
+   "explicacao": "**T2b**: mais de 4 a **5** cm. **T3**: mais de 5 a **7**. **T4**: mais de **7**. Os cortes do T foram **mantidos** da 8ª para a 9ª edição.",
+   "ref": "Webb & Higgins — Câncer de pulmão"
+  },
+  {
+   "enunciado": "Tumor de 2 cm que destrói a terceira costela. Qual o T?",
+   "opcoes": [
     "T3",
-    "M1a",
+    "T1b",
+    "T2a",
+    "T4",
     "M1b"
    ],
    "correta": 0,
-   "explicacao": "Mesmo lobo = T3; contralateral = M1a.",
+   "explicacao": "A invasão da **parede**, **frênico** ou **pericárdio parietal** é **T3**, sem depender do tamanho. **Vértebra, coração, grandes vasos, traqueia, diafragma** e recorrente: **T4**.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "TNM 9: invasão da pleura visceral em tumor de 2 cm é:",
+   "enunciado": "Mesmo tumor primário com nódulos em: mesmo lobo; outro lobo do mesmo lado; pulmão oposto. Quais as categorias?",
    "opcoes": [
-    "T2",
-    "T1b",
-    "T3",
-    "T4"
+    "T3, T4, M1a",
+    "T4, T3, M1b",
+    "T2, T3, T4",
+    "M1a, M1b, M1c",
+    "T3, M1a, M1b"
    ],
    "correta": 0,
-   "explicacao": "T2 (a).",
+   "explicacao": "**Mesmo lobo: T3. Outro lobo ipsilateral: T4. Contralateral: M1a**. Precisa separar de **segundo primário** e de lesões **lepídicas** múltiplas, em que cada uma é estadiada.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "TNM 9: derrame pleural maligno é:",
+   "enunciado": "Tumor de 2 cm que puxa e atravessa a pleura visceral. Qual o T e que sinal de TC sugere?",
    "opcoes": [
+    "T2a; contato amplo",
+    "T1b; contato pontual",
+    "T3; costela normal",
+    "T4; derrame",
+    "T1c; nada"
+   ],
+   "correta": 0,
+   "explicacao": "A **pleura visceral** eleva a **T2**. **Cauda pleural** com **componente sólido** e contato **largo** sugere. A confirmação é com coloração **elástica** na peça.",
+   "ref": "Webb & Higgins — Câncer de pulmão"
+  },
+  {
+   "enunciado": "Tumor de 3 cm com derrame. Duas punções foram negativas, e o líquido é seroso, por insuficiência cardíaca. Como estadiar?",
+   "opcoes": [
+    "T1c",
     "M1a",
     "T4",
     "M1b",
     "N3"
    ],
    "correta": 0,
-   "explicacao": "Também nódulos pleurais/pericárdicos e nódulo contralateral.",
+   "explicacao": "O derrame **maligno** é **M1a**. Se **citologia** repetida é **negativa**, sem sangue nem exsudato, e a clínica explica, ele **não conta**. Nódulo **pleural** também é M1a.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "TNM 9: subdivisão nova do N2:",
+   "enunciado": "Tumor direito com metástase nas estações 4R e 7. Outro só na 4R. Quais os N na 9ª edição?",
    "opcoes": [
-    "N2a (uma estação) e N2b (várias estações)",
-    "N2 hilar e N2 cervical",
-    "N2i e N2ii por tamanho",
-    "Não houve mudança"
+    "N2b e N2a",
+    "N2a e N2b",
+    "N3 e N2a",
+    "N2a e N1",
+    "N1 e N2b"
    ],
    "correta": 0,
-   "explicacao": "Rami-Porta 2024.",
+   "explicacao": "**N2a**: **uma** estação mediastinal ou subcarinal do mesmo lado. **N2b**: **várias**. O prognóstico difere, e a decisão de cirurgia também (Rami-Porta, 2024). O laudo cita **cada estação**.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "TNM 9: múltiplas metástases extratorácicas em vários sistemas de órgãos:",
+   "enunciado": "A: três lesões só no fígado. B: uma lesão no fígado e uma no osso. C: uma lesão no cérebro. Quais os M?",
    "opcoes": [
-    "M1c2",
-    "M1c1",
-    "M1b",
-    "M1a"
+    "M1c1, M1c2, M1b",
+    "M1c2, M1c1, M1a",
+    "M1b, M1b, M1a",
+    "M1c1, M1c1, M1b",
+    "M1a, M1c2, M1c1"
    ],
    "correta": 0,
-   "explicacao": "Um sistema = M1c1.",
+   "explicacao": "**M1b**: **única** fora do tórax. **M1c1**: **várias** em **um** sistema. **M1c2**: em **mais de um** sistema. O **número de sistemas** separou o prognóstico (Fong, 2024).",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "TNM 9: linfonodo supraclavicular metastático de qualquer lado é:",
+   "enunciado": "Tumor do pulmão direito com linfonodo de 9 mm acima da clavícula direita, positivo. Qual o N, e qual o melhor local de biópsia?",
    "opcoes": [
-    "N3",
-    "N2b",
-    "N1",
-    "M1b"
+    "N3; a clavícula",
+    "N2; o tumor",
+    "N1; o hilo",
+    "M1b; o fígado",
+    "N2; a carina"
    ],
    "correta": 0,
-   "explicacao": "Também mediastinal/hilar contralateral.",
+   "explicacao": "**Supraclavicular ou escaleno** de **qualquer lado** é **N3**. Biópsia guiada por **US** diagnostica e **estadia** de uma vez: escolhe-se o local de **maior estádio**.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "TNM 9: o grupo T1N1M0 passou a ser estádio:",
+   "enunciado": "Tumor de 2,2 cm com linfonodo 10R positivo, sem outros. Qual o estádio na 9ª edição e na 8ª?",
    "opcoes": [
-    "IIA",
-    "IIB",
-    "IIIA",
-    "IB"
+    "IIA; IIB",
+    "IIB; IIA",
+    "IIIA; IIB",
+    "IB; IIA",
+    "IIB; IIIA"
    ],
    "correta": 0,
-   "explicacao": "Antes IIB.",
+   "explicacao": "**T1N1M0** desceu de **IIB** para **IIA**, por sobrevida melhor. **T1N2a** passou a **IIB**. O tratamento segue as diretrizes, não só o número.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Falso-negativo clássico da PET-CT no câncer de pulmão:",
+   "enunciado": "Nódulo com PET sem captação. Em qual caso o resultado menos tranquiliza?",
    "opcoes": [
-    "Adenocarcinoma in situ/minimamente invasivo e carcinoide",
-    "Carcinoma epidermoide de 4 cm",
-    "Pequenas células volumoso",
-    "Metástase óssea lítica"
+    "Subsólido de 14 mm",
+    "Sólido de 25 mm, liso",
+    "Com gordura e pipoca",
+    "Calcificado no centro",
+    "Estável há 5 anos, sólido"
    ],
    "correta": 0,
-   "explicacao": "Também mucinoso e lesões < 8 mm.",
+   "explicacao": "**Falsos negativos**: **lepídico, mucinoso, carcinoide** e lesões **menores que 8 mm**. O **subsólido** segue por **TC**. Decisão por **tamanho sólido** e crescimento.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Falso-positivo da PET-CT na avaliação de linfonodos mediastinais:",
+   "enunciado": "Tumor de 2 cm com linfonodos do mediastino simétricos e calcificados, SUV de 5. O PET diz N3. O que fazer antes de negar cirurgia?",
    "opcoes": [
-    "Sarcoidose, tuberculose e linfonodos reativos",
-    "Adenocarcinoma in situ",
-    "Carcinoide",
-    "Lesão em vidro fosco"
+    "EBUS com biópsia",
+    "Quimioterapia paliativa",
+    "Repetir o PET amanhã",
+    "Radioterapia",
+    "Aceitar o N3"
    ],
    "correta": 0,
-   "explicacao": "Confirmar com EBUS quando muda conduta.",
+   "explicacao": "**Sarcoidose, silicose, tuberculose** e reação captam **glicose**. **Simetria e cálcio** fazem suspeitar. Nunca se nega cura só pelo **PET**: precisa de **tecido**.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Critérios USPSTF 2021 para rastreamento com TC de baixa dose:",
+   "enunciado": "Quem é elegível ao rastreio pela USPSTF (2021)?",
    "opcoes": [
-    "50-80 anos, 20 maços-ano, fumante ou parou há até 15 anos",
-    "55-74 anos, 30 maços-ano",
-    "40-75 anos, qualquer carga",
-    "Apenas sintomáticos"
+    "52 anos, 22 maços-ano, fuma",
+    "48 anos, 40 maços-ano, fuma",
+    "70 anos, 30 maços-ano, parou há 20 anos",
+    "65 anos, 10 maços-ano, fuma",
+    "84 anos, 50 maços-ano, fuma"
    ],
    "correta": 0,
-   "explicacao": "Recomendação B.",
+   "explicacao": "**50 a 80 anos, 20 maços-ano ou mais**, fuma ou parou há **até 15 anos**. Antes: 55 e 30 maços-ano. **Parar de fumar** faz parte do programa. Sem saúde para tratar: não rastrear.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Lung-RADS v2022: nódulo sólido de 7 mm no exame inicial:",
+   "enunciado": "Primeiro exame de rastreio: nódulos sólidos de 5, 7 e 10 mm em três pessoas. Quais as categorias do Lung-RADS 2022?",
    "opcoes": [
-    "Categoria 3: TC em 6 meses",
-    "Categoria 2: TC anual",
-    "Categoria 4A: TC em 3 meses",
-    "Categoria 4B"
+    "2, 3 e 4A",
+    "2, 2 e 3",
+    "3, 4A e 4B",
+    "1, 2 e 3",
+    "2, 4A e 4B"
    ],
    "correta": 0,
-   "explicacao": "6 a < 8 mm = 3.",
+   "explicacao": "No **inicial**: menor que **6** = **2**; **6 a menos de 8** = **3** (6 meses); **8 a menos de 15** = **4A** (3 meses); **15 ou mais** = **4B**. Nódulo **novo** tem cortes menores.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Lung-RADS v2022: nódulo sólido de 10 mm no exame inicial:",
+   "enunciado": "Nódulo sólido de 10 mm no exame inicial. Qual a conduta da categoria?",
    "opcoes": [
-    "Categoria 4A",
-    "Categoria 3",
-    "Categoria 2",
-    "Categoria 4X"
+    "TC em 3 meses ou PET",
+    "TC em 12 meses",
+    "Alta",
+    "Cirurgia direta",
+    "TC em 24 meses"
    ],
    "correta": 0,
-   "explicacao": "8 a < 15 mm.",
+   "explicacao": "**4A**: risco de **5 a 15%**. **TC em 3 meses**; **PET-CT** é opção se houver parte **sólida de 8 mm** ou mais. Estável no controle: passa a **3** (manejo **escalonado**).",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Lung-RADS v2022: nódulo sólido de 18 mm no exame inicial:",
+   "enunciado": "Nódulo sólido de 18 mm, novo, em pessoa com febre e consolidação. Como o Lung-RADS 2022 permite agir?",
    "opcoes": [
-    "Categoria 4B",
-    "Categoria 4A",
-    "Categoria 3",
-    "Categoria 2"
+    "0; em 1 a 3 meses",
+    "4B; cirurgia já",
+    "1; em um ano",
+    "3; em 6 meses",
+    "2; em um ano"
    ],
    "correta": 0,
-   "explicacao": "≥ 15 mm.",
+   "explicacao": "**15 mm ou mais** seria **4B**. Se há suspeita de **infecção ou inflamação**, usa-se **0** e repete-se em **1 a 3 meses**. Evita biópsia de **pneumonia**.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Lung-RADS v2022: nódulo em vidro fosco puro de 20 mm:",
+   "enunciado": "Vidro fosco puro de 20 mm no exame inicial. Qual a categoria e o próximo exame?",
    "opcoes": [
-    "Categoria 2",
-    "Categoria 4A",
-    "Categoria 4B",
-    "Categoria 3"
+    "2; em 12 meses",
+    "4B; biópsia",
+    "3; em 6 meses",
+    "4A; em 3 meses",
+    "1; em 24 meses"
    ],
    "correta": 0,
-   "explicacao": "Vidro fosco < 30 mm = 2.",
+   "explicacao": "**Vidro fosco menor que 30 mm** é **2**. **30 mm ou mais** é **3**. Surgimento de parte **sólida** muda a categoria. Crescimento é **lento**: cirurgia raramente é urgente.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Lung-RADS v2022: nódulo endobrônquico segmentar ou mais proximal:",
+   "enunciado": "Nódulo sólido dentro de brônquio segmentar no exame inicial. Com três meses, sumiu. O que era e qual a categoria no início?",
    "opcoes": [
-    "Categoria 4A",
-    "Categoria 2",
-    "Categoria 1",
-    "Modificador S"
+    "Muco; 4A",
+    "Carcinoide; 2",
+    "Muco; 1",
+    "Tumor; 4X",
+    "Corpo estranho; 0"
    ],
    "correta": 0,
-   "explicacao": "Nódulo de via aérea.",
+   "explicacao": "Nódulo de via aérea **segmentar ou mais central** é **4A**; se **persiste**, **4B**. **Subsegmentar** e muco são **2**. **Ar** dentro e forma alongada sugerem secreção.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Lung-RADS: categoria 4X significa:",
+   "enunciado": "Nódulo de 7 mm, com espículas e linfonodo do mediastino de 2 cm. Como se escreve no Lung-RADS?",
    "opcoes": [
-    "Categoria 3 ou 4 com achado adicional suspeito",
-    "Achado incidental não pulmonar",
-    "Exame incompleto",
-    "Benigno"
+    "4X",
+    "3",
+    "4A",
+    "2S",
+    "0"
    ],
    "correta": 0,
-   "explicacao": "Ex.: espiculação.",
+   "explicacao": "A **4X** eleva **3 ou 4** com **achado suspeito**: **espícula, adenopatia, metástase**, vidro fosco que dobra em um ano. A conduta passa a ser como **4B**.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Lung-RADS: o modificador S indica:",
+   "enunciado": "Exame de rastreio sem nódulo, com aneurisma da aorta de 5,2 cm. Qual a categoria?",
    "opcoes": [
-    "Achado clinicamente significativo não relacionado ao câncer de pulmão",
-    "Nódulo sólido",
-    "Nódulo subsólido",
-    "Suspeita de câncer"
+    "1S",
+    "1",
+    "4S",
+    "0",
+    "2X"
    ],
    "correta": 0,
-   "explicacao": "Ex.: aneurisma, calcificação coronária importante.",
+   "explicacao": "O **S** soma-se a **qualquer** categoria para achado **importante** não ligado a câncer de pulmão. **Cálcio coronário** intenso, enfisema e massa de outro órgão são exemplos. O laudo indica conduta.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   },
   {
-   "enunciado": "Após radioterapia estereotáxica, achado que sugere recidiva:",
+   "enunciado": "Quatorze meses após radiocirurgia, a consolidação cresce, com borda convexa e brônquios sumindo. O que fazer?",
    "opcoes": [
-    "Crescimento persistente após 12 meses com abaulamento e perda do broncograma",
-    "Consolidação nos primeiros 3 meses",
-    "Fibrose linear estável",
-    "Perda de volume do lobo"
+    "PET e biópsia",
+    "Alta",
+    "Corticoide apenas",
+    "Antibiótico",
+    "Repetir em 2 anos"
    ],
    "correta": 0,
-   "explicacao": "Alterações esperadas evoluem por meses.",
+   "explicacao": "**Recidiva**: **crescimento após 12 meses**, borda **abaulada**, perda do **broncograma**, extensão para cima e para baixo. A **fibrose** esperada **retrai** e é estável. SUV **acima de 5** após 6 a 12 meses ajuda.",
    "ref": "Webb & Higgins — Câncer de pulmão"
   }
  ],

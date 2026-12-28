@@ -4,15 +4,16 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Hilos pulmonares.\n- Roy SG, Digumarthy SR. Imaging evaluation of mediastinal and hilar lymphadenopathy: approach, classification, and differential diagnosis. Semin Roentgenol. 2025;60(2):105-122. doi:10.1053/j.ro.2025.02.007\n- Truong QA, Massaro JM, Rogers IS, et al. Reference values for normal pulmonary artery dimensions by noncontrast cardiac computed tomography: the Framingham Heart Study. Circ Cardiovasc Imaging. 2012;5(1):147-154. doi:10.1161/CIRCIMAGING.111.968610\n- Melzig C, Rengier F. Increased pulmonary arterial and venous pressure [alemão]. Radiologe. 2022;62(2):120-129. doi:10.1007/s00117-021-00951-y\n- Sève P, Pacheco Y, Durupt F, et al. Sarcoidosis: a clinical overview from symptoms to diagnosis. Cells. 2021;10(4):766. doi:10.3390/cells10040766\n- Kim SY, Park HS, Chiang AC. Small cell lung cancer: a review. JAMA. 2025;333(21):1906-1917. doi:10.1001/jama.2025.0560\n- Weinreb JC, Naidich DP. Thoracic magnetic resonance imaging. Clin Chest Med. 1991;12(1):33-54.\n- El-Sherief AH, Lau CT, Carter BW, Wu CC. Staging lung cancer: regional lymph node classification. Radiol Clin North Am. 2018;56(3):399-409. doi:10.1016/j.rcl.2018.01.008\n",
  "questoes": [
   {
-   "enunciado": "Na radiografia, a maior parte da opacidade hilar normal é formada por:",
+   "enunciado": "Hilo mais denso na radiografia de adulto sadio. De que é formada a sombra normal?",
    "opcoes": [
-    "Artérias e veias pulmonares",
+    "Vasos",
     "Linfonodos",
     "Brônquios",
-    "Gordura"
+    "Gordura",
+    "Nervos"
    ],
    "correta": 0,
-   "explicacao": "Linfonodos normais são pequenos demais para serem vistos.",
+   "explicacao": "A **artéria pulmonar e as veias superiores** formam quase toda a sombra. Linfonodos **normais** não aparecem. **Brônquios** contêm ar. Por isso, forma **lobulada** sugere massa.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
@@ -56,123 +57,133 @@
    }
   },
   {
-   "enunciado": "Relação normal da altura dos hilos no PA:",
+   "enunciado": "Radiografia com o hilo direito 1 cm acima do esquerdo. Qual a leitura?",
    "opcoes": [
-    "Esquerdo mais alto que o direito, na maioria",
-    "Direito mais alto que o esquerdo",
-    "Sempre no mesmo nível",
-    "Varia com a fase respiratória apenas"
+    "Anormal; volume perdido",
+    "Normal em 97%",
+    "Normal em idosos",
+    "Rotação sempre",
+    "Variante comum sem valor"
    ],
    "correta": 0,
-   "explicacao": "Direito acima do esquerdo é anormal.",
+   "explicacao": "O **esquerdo** é mais **alto** em cerca de **97%**, porque a artéria passa **sobre** o brônquio. Podem ser **iguais**. **Direito mais alto** sugere volume perdido em cima à direita ou embaixo à esquerda.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Hilo direito acima do esquerdo sugere:",
+   "enunciado": "Hilo esquerdo mais baixo que o direito; opacidade triangular atrás do coração. Que lobo perdeu volume?",
    "opcoes": [
-    "Perda de volume do lobo superior direito ou do lobo inferior esquerdo",
-    "Achado normal frequente",
-    "Derrame pleural direito",
-    "Dextrocardia"
+    "Inferior esquerdo",
+    "Superior esquerdo",
+    "Superior direito",
+    "Médio",
+    "Inferior direito"
    ],
    "correta": 0,
-   "explicacao": "Retração/atelectasia.",
+   "explicacao": "O **lobo inferior** colapsado **puxa o hilo para baixo**. À direita, hilo **alto** aponta para o lobo **superior**. Avaliar **fissuras** e diafragma juntos.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Calibre máximo aproximado da artéria interlobar direita normal na radiografia PA do adulto:",
+   "enunciado": "Artéria interlobar direita de 21 mm em mulher com falta de ar. O que isso sugere?",
    "opcoes": [
-    "Cerca de 16 mm",
-    "Cerca de 30 mm",
-    "Cerca de 8 mm",
-    "Cerca de 40 mm"
-   ],
-   "correta": 0,
-   "explicacao": "Medida lateral ao brônquio intermediário.",
-   "ref": "Webb & Higgins — Hilos pulmonares"
-  },
-  {
-   "enunciado": "O ponto hilar é definido pelo cruzamento entre:",
-   "opcoes": [
-    "Veia pulmonar superior e artéria do lobo inferior",
-    "Aorta e traqueia",
-    "Ázigos e brônquio principal",
-    "Artéria brônquica e esôfago"
-   ],
-   "correta": 0,
-   "explicacao": "Referência de altura do hilo.",
-   "ref": "Webb & Higgins — Hilos pulmonares"
-  },
-  {
-   "enunciado": "Contorno hilar lateral normal no PA:",
-   "opcoes": [
-    "Côncavo",
-    "Lobulado",
-    "Convexo",
-    "Espiculado"
-   ],
-   "correta": 0,
-   "explicacao": "Convexo ou lobulado sugere linfonodos/massa.",
-   "ref": "Webb & Higgins — Hilos pulmonares"
-  },
-  {
-   "enunciado": "Dois hilos de mesmo tamanho, mas um claramente mais denso, sugerem:",
-   "opcoes": [
-    "Massa sobreposta à frente ou atrás do hilo",
-    "Achado normal",
     "Hipertensão pulmonar",
-    "Pneumotórax"
+    "Valor normal",
+    "Embolia crônica excluída",
+    "Estenose da pulmonar direita",
+    "Sarcoidose certa"
    ],
    "correta": 0,
-   "explicacao": "Confirmar no perfil/TC.",
+   "explicacao": "O limite é cerca de **16 mm** no homem e **15** na mulher. **Artéria larga e lisa** sugere **hipertensão**; **lobulada**, linfonodo. **Ecocardiograma** é o passo seguinte.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "No perfil, a artéria pulmonar direita aparece como:",
+   "enunciado": "O ângulo do hilo direito, antes aberto e côncavo, está preenchido. O que forma esse ângulo?",
    "opcoes": [
-    "Opacidade oval à frente do brônquio intermediário",
-    "Arco acima do brônquio do lobo superior esquerdo",
-    "Linha atrás da coluna",
-    "Transparência redonda"
+    "Veia superior e artéria inferior",
+    "Brônquio e esôfago",
+    "Ázigos e traqueia",
+    "Aorta e cava",
+    "Veia inferior e brônquio"
    ],
    "correta": 0,
-   "explicacao": "A esquerda forma arco acima e atrás do brônquio do LSE.",
+   "explicacao": "O **ponto hilar** é o cruzamento da **veia pulmonar superior** com a **artéria do lobo inferior**. Preenchimento ou **convexidade** sugere **linfonodo ou massa**. A altura do ponto mede desvios.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "No perfil, a transparência redonda de brônquio de topo quase sempre visível é a do:",
+   "enunciado": "Dois hilos grandes: A tem borda convexa e em lóbulos; B segue a forma de vasos que se ramificam. Qual sugere linfonodos?",
    "opcoes": [
-    "Brônquio do lobo superior esquerdo",
-    "Brônquio do lobo médio",
-    "Brônquio do lobo inferior direito",
-    "Brônquio intermediário"
+    "A",
+    "B",
+    "Os dois",
+    "Nenhum",
+    "Depende do sexo"
    ],
    "correta": 0,
-   "explicacao": "O do LSD é mais alto e nem sempre visível.",
+   "explicacao": "**Lobulado e convexo**: **linfonodo**. **Liso e ramificado**, com vasos que **convergem**: **artéria**. Comparar com radiografia **antiga** é o passo mais útil.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Opacidade lobulada maior que 1 cm na janela hilar inferior, no perfil, sugere:",
+   "enunciado": "Os hilos têm o mesmo tamanho, mas o direito é mais branco. O paciente não está rodado. O que procurar no perfil?",
    "opcoes": [
-    "Linfonodomegalia hilar ou subcarinal",
-    "Achado normal",
-    "Derrame pericárdico",
-    "Hérnia de Morgagni"
+    "Massa à frente ou atrás",
+    "Cálcio na aorta",
+    "Hérnia de hiato",
+    "Fratura",
+    "Timo"
    ],
    "correta": 0,
-   "explicacao": "Janela hilar inferior normalmente sem opacidades grandes.",
+   "explicacao": "**Densidade** desigual com tamanho **igual** indica algo **sobreposto**, como nódulo no segmento **superior do lobo inferior**. **Rotação** deve ser excluída. A TC confirma.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Imagem: radiografia em perfil com anel completo de partes moles ao redor da transparência brônquica. Esse é o sinal:",
+   "enunciado": "No perfil, imagem oval à frente da coluna de ar, na altura do hilo. Que vaso é, e como o esquerdo aparece?",
    "opcoes": [
-    "Do doughnut, por linfonodos subcarinais/hilares",
-    "Da silhueta",
-    "Do crescente aéreo",
-    "Do S de Golden"
+    "Pulmonar direita; esquerda em arco acima",
+    "Pulmonar esquerda; direita em arco",
+    "Aorta; cava atrás",
+    "Ázigos; hemiázigos",
+    "Átrio esquerdo; veias"
    ],
    "correta": 0,
-   "explicacao": "Normalmente a ferradura é aberta embaixo.",
+   "explicacao": "A **direita** corre **à frente** do brônquio intermediário: **oval**. A **esquerda** passa **sobre** o brônquio do lobo superior e faz um **arco** menor que o da aorta.",
+   "ref": "Webb & Higgins — Hilos pulmonares"
+  },
+  {
+   "enunciado": "No perfil há um círculo escuro bem definido no meio do hilo. Que brônquio é, e por que aparece tão bem?",
+   "opcoes": [
+    "Superior esquerdo; vasos o cercam",
+    "Superior direito; está mais baixo",
+    "Médio; corre reto",
+    "Inferior direito; tem parede grossa",
+    "Lingular; tem muco"
+   ],
+   "correta": 0,
+   "explicacao": "O brônquio do **lobo superior esquerdo** é visto de **topo**, com a **artéria** por cima. O **superior direito** é mais **alto** e menos visível. Se este ficar muito nítido, há **linfonodo** em volta.",
+   "ref": "Webb & Higgins — Hilos pulmonares"
+  },
+  {
+   "enunciado": "Perfil: massa lobulada na região sem vasos, abaixo e à frente dos brônquios. O que essa janela costuma mostrar no normal?",
+   "opcoes": [
+    "Quase nada maior que 1 cm",
+    "A artéria pulmonar esquerda",
+    "O arco da aorta",
+    "A ázigos",
+    "Linfonodos normais"
+   ],
+   "correta": 0,
+   "explicacao": "A **janela hilar inferior** não tem estrutura grande. Opacidade **maior que 1 cm** é **linfonodo** ou tumor, com alta precisão. Veias podem dar sombra menor.",
+   "ref": "Webb & Higgins — Hilos pulmonares"
+  },
+  {
+   "enunciado": "Observe o perfil com anel completo em torno do brônquio. Que parte do anel é normal e qual é anormal?",
+   "opcoes": [
+    "Superior normal; inferior anormal",
+    "Inferior normal; superior anormal",
+    "As duas normais",
+    "As duas anormais",
+    "Lateral normal; medial anormal"
+   ],
+   "correta": 0,
+   "explicacao": "A **metade de cima** é formada pelas **artérias** pulmonares e pela aorta. A **de baixo** preenchida por **linfonodos** completa o **doughnut**. Confirma-se por TC.",
    "ref": "Webb & Higgins — Hilos pulmonares",
    "img": {
     "src": "img/rx_sinal_doughnut_perfil.jpg",
@@ -183,39 +194,42 @@
    }
   },
   {
-   "enunciado": "Vasos pulmonares que convergem para uma opacidade hilar e saem dela indicam:",
+   "enunciado": "Hilo grande; os vasos nascem da borda da opacidade. Qual a origem e o próximo exame?",
    "opcoes": [
-    "Artéria pulmonar dilatada",
-    "Massa mediastinal anterior",
-    "Linfonodomegalia",
-    "Cisto broncogênico"
+    "Artéria dilatada; eco",
+    "Linfonodo; biópsia",
+    "Timo; RM",
+    "Massa anterior; punção",
+    "Derrame; US"
    ],
    "correta": 0,
-   "explicacao": "Sinal da convergência hilar.",
+   "explicacao": "No sinal da **convergência**, os vasos **partem** da sombra: ela **é** a **artéria**. No **hilo encoberto**, os vasos passam **através** da massa. O ecocardiograma estima a pressão.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Vasos hilares vistos através de uma opacidade, sem convergir para ela, indicam:",
+   "enunciado": "Opacidade sobre o hilo; a artéria interlobar é vista inteira por dentro. O perfil mostra massa atrás do esterno. Qual sinal o PA mostrou?",
    "opcoes": [
-    "Massa anterior ou posterior ao hilo (hilo encoberto)",
-    "Hipertensão pulmonar",
-    "Hilo normal",
-    "Atelectasia"
+    "Hilo encoberto",
+    "Convergência",
+    "S de Golden",
+    "Cervicotorácico",
+    "Doughnut"
    ],
    "correta": 0,
-   "explicacao": "Sinal do hilo encoberto.",
+   "explicacao": "Os vasos vistos **através** provam que a massa **não toca** o hilo. É **anterior ou posterior**. Aqui, o **perfil** a situa no **pré-vascular**.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Artérias pulmonares centrais grandes com afilamento abrupto na periferia sugerem:",
+   "enunciado": "Observe as artérias centrais grandes com queda brusca de calibre. Que medida na TC apoia o mesmo diagnóstico?",
    "opcoes": [
-    "Hipertensão arterial pulmonar",
-    "Hiperfluxo por shunt sempre",
-    "Sarcoidose",
-    "Linfoma"
+    "Tronco maior que a aorta",
+    "Aorta maior que o tronco",
+    "Veias pulmonares largas",
+    "Cava fina",
+    "Átrio esquerdo grande"
    ],
    "correta": 0,
-   "explicacao": "Podamento.",
+   "explicacao": "O **podamento** é típico da **hipertensão arterial pulmonar**. Razão **tronco/aorta maior que 0,9 a 1** apoia. **Ventrículo direito** espesso e refluxo na cava somam. Tamanho normal **não** exclui.",
    "ref": "Webb & Higgins — Hilos pulmonares",
    "img": {
     "src": "img/rx_tc_hipertensao_arterial_pulmonar.jpg",
@@ -226,51 +240,55 @@
    }
   },
   {
-   "enunciado": "Estenose valvar pulmonar causa dilatação pós-estenótica característica do:",
+   "enunciado": "Jovem com sopro: tronco pulmonar e artéria esquerda grandes, artéria direita normal. Por que só a esquerda?",
    "opcoes": [
-    "Tronco e artéria pulmonar esquerda",
-    "Artéria pulmonar direita apenas",
-    "Veias pulmonares",
-    "Arco aórtico"
+    "O jato segue na sua direção",
+    "A direita está obstruída",
+    "A esquerda tem trombo",
+    "A direita é menor em todos",
+    "A aorta comprime a direita"
    ],
    "correta": 0,
-   "explicacao": "Hilo esquerdo grande.",
+   "explicacao": "Na **estenose valvar pulmonar**, o **jato** bate no **tronco e na esquerda**, que continua em linha reta. Na **hipertensão**, **as duas** dilatam. O fluxo pulmonar é normal.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Na TC, valores de referência (Framingham) para o tronco da artéria pulmonar:",
+   "enunciado": "Mulher com tronco pulmonar de 28 mm na TC. E se fosse homem? Use os valores de Framingham.",
    "opcoes": [
-    "29 mm em homens e 27 mm em mulheres",
-    "20 mm em ambos",
-    "35 mm em homens e 32 mm em mulheres",
-    "40 mm em ambos"
+    "Alto na mulher; normal no homem",
+    "Normal nos dois",
+    "Alto nos dois",
+    "Normal na mulher; alto no homem",
+    "Baixo nos dois"
    ],
    "correta": 0,
-   "explicacao": "Razão AP/Ao 0,9.",
+   "explicacao": "Limites: **27 mm** na mulher e **29 mm** no homem (Truong, 2012). A média geral foi **25 mm**. A **razão** com a aorta ajuda em corpos pequenos.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Razão tronco da artéria pulmonar/aorta ascendente sugestiva de hipertensão pulmonar:",
+   "enunciado": "Tronco pulmonar de 30 mm e aorta ascendente de 30 mm, em homem de 45 anos. Qual a razão e a leitura?",
    "opcoes": [
-    "Acima de 0,9",
-    "Acima de 0,5",
-    "Abaixo de 0,7",
-    "Acima de 2"
+    "1,0; sugere hipertensão",
+    "1,0; normal",
+    "0,5; normal",
+    "2,0; aneurisma",
+    "0,9; exclui a doença"
    ],
    "correta": 0,
-   "explicacao": "Truong 2012.",
+   "explicacao": "30 ÷ 30 = **1,0**, acima de **0,9**. Em idosos, a **aorta dilatada** reduz a razão e **mascara**. É achado de triagem: confirmar com **ecocardiograma** e cateterismo.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Imagem: linfonodomegalia hilar bilateral e simétrica num homem jovem. Diagnóstico mais provável:",
+   "enunciado": "Observe os hilos grandes e simétricos em homem jovem, sem sintomas. Que diagnóstico diferencial fica mais fraco pela simetria?",
    "opcoes": [
+    "Linfoma",
     "Sarcoidose",
-    "Tuberculose primária",
-    "Carcinoma epidermoide",
-    "Hipertensão pulmonar"
+    "Hipertensão pulmonar",
+    "Silicose",
+    "Fungo endêmico"
    ],
    "correta": 0,
-   "explicacao": "Com paratraqueal direita: tríade de Garland/sinal 1-2-3.",
+   "explicacao": "**Bilateral e simétrica**, com espaço entre o linfonodo e o **coração**, é típica de **sarcoidose** (estádio I). O **linfoma** é **assimétrico** e **pré-vascular**. Pode dispensar biópsia se o quadro for típico.",
    "ref": "Webb & Higgins — Hilos pulmonares",
    "img": {
     "src": "img/rx_linfonodomegalia_bihilar_sarcoidose.jpg",
@@ -281,99 +299,107 @@
    }
   },
   {
-   "enunciado": "Sinal 1-2-3 (tríade de Garland) corresponde a:",
+   "enunciado": "Quais três grupos formam o sinal 1-2-3 na radiografia?",
    "opcoes": [
-    "Linfonodos paratraqueais direitos e hilares bilaterais",
-    "Três nódulos pulmonares",
-    "Derrame, atelectasia e massa",
-    "Três costelas fraturadas"
+    "Paratraqueal direito e os dois hilos",
+    "Paratraqueal esquerdo e subcarinal",
+    "Pré-vascular e os dois hilos",
+    "Subcarinal e supraclaviculares",
+    "Paracardíaco e hilares"
    ],
    "correta": 0,
-   "explicacao": "Típico de sarcoidose.",
+   "explicacao": "É a tríade de **Garland**, da **sarcoidose**. O grupo da **janela aortopulmonar** também é comum. **Linfonodo só mediastinal**, sem hilos, é atípico.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Linfonodomegalia hilar unilateral em criança com consolidação sugere:",
+   "enunciado": "Menino de 4 anos com hilo direito grande e consolidação do lobo médio há cinco semanas. Que exame etiológico?",
    "opcoes": [
-    "Tuberculose primária",
-    "Sarcoidose",
-    "Silicose",
-    "Hipertensão pulmonar"
+    "Teste tuberculínico",
+    "Dosagem de ECA",
+    "Biópsia da medula",
+    "Sorologia para HIV apenas",
+    "Anticorpo antinuclear"
    ],
    "correta": 0,
-   "explicacao": "TB primária: unilateral.",
+   "explicacao": "A **tuberculose primária** da criança dá **linfonodo unilateral**, com centro **necrótico** e realce **periférico**. Pode **comprimir** o brônquio. Buscar o **adulto** fonte.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Linfonodomegalia assimétrica com predomínio mediastinal pré-vascular sugere:",
+   "enunciado": "Mulher de 27 anos com massa pré-vascular grande, linfonodos desiguais e coceira. O que diferencia de sarcoidose?",
    "opcoes": [
-    "Linfoma",
-    "Sarcoidose",
-    "Hipertensão pulmonar",
-    "Swyer-James"
+    "Predomínio à frente e assimetria",
+    "Hilos iguais",
+    "Nódulos perilinfáticos",
+    "Cálcio antes do tratamento",
+    "Fibrose nos ápices"
    ],
    "correta": 0,
-   "explicacao": "Sarcoidose é simétrica.",
+   "explicacao": "**Linfoma de Hodgkin** acomete o **pré-vascular** e é **contíguo**. **Coceira, febre e suor** são comuns. **Cálcio** é raro **antes** do tratamento. A biópsia é obrigatória.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Calcificação em casca de ovo de linfonodos hilares é clássica de:",
+   "enunciado": "Trabalhador de jateamento com linfonodos de borda calcificada. Que doença comum precisa ser rastreada nele?",
    "opcoes": [
-    "Silicose",
-    "Tuberculose primária ativa",
-    "Hipertensão pulmonar",
-    "Pneumonia lobar"
+    "Tuberculose",
+    "Hepatite",
+    "Sífilis",
+    "Malária",
+    "Toxoplasmose"
    ],
    "correta": 0,
-   "explicacao": "Também sarcoidose e linfoma tratado.",
+   "explicacao": "A **casca de ovo** é clássica da **silicose** e do pó de carvão. A sílica prejudica o **macrófago**: risco de **silicotuberculose**. **Sarcoidose** e linfoma **irradiado** também calcificam assim.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Carcinoma de pulmão que se apresenta tipicamente como massa hilar central com linfonodomegalia mediastinal:",
+   "enunciado": "Fumante com massa hilar, mediastino tomado, sódio baixo e face inchada. Que tumor explica tudo?",
    "opcoes": [
     "Pequenas células",
-    "Adenocarcinoma lepídico",
-    "Hamartoma",
-    "Carcinoide periférico"
+    "Adenocarcinoma",
+    "Carcinoide",
+    "Escamoso",
+    "Mesotelioma"
    ],
    "correta": 0,
-   "explicacao": "Hilar central em ~85% (Kim 2025).",
+   "explicacao": "O **carcinoma de pequenas células** é **central** (linfonodo hilar em **85%** e mediastinal em **75%**; Kim, 2025). **SIADH** e **síndrome da cava superior** são típicos. O **escamoso** causa **cálcio alto**.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Hilo pequeno com pulmão hipertransparente e aprisionamento aéreo sugere:",
+   "enunciado": "Pulmão esquerdo mais escuro, hilo pequeno; na expiração, o mediastino vai para a direita. O que explica?",
    "opcoes": [
-    "Síndrome de Swyer-James (MacLeod)",
-    "Sarcoidose",
-    "Edema pulmonar",
+    "Ar preso por bronquiolite antiga",
+    "Embolia aguda",
+    "Falta da mama",
+    "Agenesia da artéria sem ar preso",
+    "Pneumotórax"
+   ],
+   "correta": 0,
+   "explicacao": "Em **Swyer-James**, infecção da infância causa **bronquiolite obliterante**: **aprisionamento** e vasos finos. Na **interrupção da artéria**, **não** há ar preso. **Corpo estranho** é diferencial na criança.",
+   "ref": "Webb & Higgins — Hilos pulmonares"
+  },
+  {
+   "enunciado": "Pulmão direito pequeno, sem hilo visível, com linhas junto à pleura e costelas marcadas. Não há ar preso. O que alimenta esse pulmão?",
+   "opcoes": [
+    "Artérias da circulação sistêmica",
+    "Veias pulmonares",
+    "Artéria pulmonar esquerda",
+    "Veia cava",
+    "Linfáticos"
+   ],
+   "correta": 0,
+   "explicacao": "Na **interrupção proximal**, **brônquicas e intercostais** suprem. Fica do lado **oposto** ao arco da aorta. Risco de **hemoptise** e **hipertensão pulmonar**. Marcas nas **costelas** são das colaterais.",
+   "ref": "Webb & Higgins — Hilos pulmonares"
+  },
+  {
+   "enunciado": "Observe os hilos puxados para cima por tuberculose antiga. Se houvesse massas simétricas nos lobos superiores e trabalho em pedreira, qual o diagnóstico?",
+   "opcoes": [
+    "Fibrose maciça",
+    "Tumor bilateral",
+    "Pneumonia",
+    "Edema",
     "Linfoma"
    ],
    "correta": 0,
-   "explicacao": "Também interrupção proximal da artéria pulmonar.",
-   "ref": "Webb & Higgins — Hilos pulmonares"
-  },
-  {
-   "enunciado": "Interrupção proximal da artéria pulmonar caracteriza-se por:",
-   "opcoes": [
-    "Pulmão menor, hilo pequeno e colaterais sistêmicas",
-    "Hilo grande e lobulado",
-    "Derrame pleural maciço",
-    "Pneumotórax hipertensivo"
-   ],
-   "correta": 0,
-   "explicacao": "Diferencial de hilo pequeno.",
-   "ref": "Webb & Higgins — Hilos pulmonares"
-  },
-  {
-   "enunciado": "Imagem: hilos retraídos para cima por tuberculose antiga. Outras causas de hilo elevado:",
-   "opcoes": [
-    "Sarcoidose estádio IV, silicose com fibrose maciça e radioterapia",
-    "Atelectasia do lobo inferior",
-    "Derrame subpulmonar",
-    "Hérnia diafragmática"
-   ],
-   "correta": 0,
-   "explicacao": "Fibrose dos lobos superiores.",
+   "explicacao": "A **fibrose maciça progressiva** migra para o **hilo** e deixa **enfisema** por fora. **Sarcoidose IV, radioterapia, espondilite** e fungo também retraem para **cima**.",
    "ref": "Webb & Higgins — Hilos pulmonares",
    "img": {
     "src": "img/rx_retracao_hilar_tuberculose.jpg",
@@ -384,135 +410,146 @@
    }
   },
   {
-   "enunciado": "Hilo rebaixado sugere:",
+   "enunciado": "Hilo direito 3 cm abaixo do esquerdo e fissura horizontal baixa. Que outro sinal esperar?",
    "opcoes": [
-    "Atelectasia do lobo inferior",
-    "Fibrose apical",
-    "Hipertensão pulmonar",
-    "Pneumotórax apical"
+    "Triângulo que apaga o diafragma",
+    "Borda do coração apagada apenas",
+    "Véu no lado esquerdo",
+    "Traqueia para a esquerda",
+    "Diafragma baixo"
    ],
    "correta": 0,
-   "explicacao": "Perda de volume inferior.",
+   "explicacao": "O colapso do lobo **inferior direito** puxa **hilo e fissura** para baixo. A artéria **interlobar** some na opacidade. **Diafragma sobe**. Também ocorre após **lobectomia inferior**.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Exame que separa diretamente vaso de linfonodo no hilo:",
+   "enunciado": "Radiografia com hilo direito duvidoso; função renal normal. Que exame e que fase separam vaso de linfonodo?",
    "opcoes": [
     "TC com contraste",
-    "Radiografia em perfil",
-    "TC sem contraste com janela de pulmão",
-    "Ultrassonografia"
-   ],
-   "correta": 0,
-   "explicacao": "Sem contraste possível: RM.",
-   "ref": "Webb & Higgins — Hilos pulmonares"
-  },
-  {
-   "enunciado": "Na TC, a parede posterior do brônquio intermediário normalmente:",
-   "opcoes": [
-    "É fina, em contato com o pulmão do recesso ázigo-esofágico",
-    "Mede mais de 1 cm",
-    "Fica em contato com a aorta",
-    "Não é visível"
-   ],
-   "correta": 0,
-   "explicacao": "Espessada: linfonodo/tumor.",
-   "ref": "Webb & Higgins — Hilos pulmonares"
-  },
-  {
-   "enunciado": "Espessamento de partes moles atrás do brônquio intermediário na TC sugere:",
-   "opcoes": [
-    "Linfonodo ou tumor",
-    "Achado normal",
-    "Recesso pericárdico",
-    "Veia ázigos normal"
-   ],
-   "correta": 0,
-   "explicacao": "Parede normal até cerca de 3 mm.",
-   "ref": "Webb & Higgins — Hilos pulmonares"
-  },
-  {
-   "enunciado": "À esquerda, a divisão lingular sai do:",
-   "opcoes": [
-    "Brônquio do lobo superior esquerdo",
-    "Brônquio do lobo inferior esquerdo",
-    "Brônquio principal direito",
-    "Brônquio intermediário"
-   ],
-   "correta": 0,
-   "explicacao": "Língula pertence ao LSE.",
-   "ref": "Webb & Higgins — Hilos pulmonares"
-  },
-  {
-   "enunciado": "No paciente com insuficiência renal e hilo suspeito na radiografia, método que diferencia vaso de massa sem contraste iodado:",
-   "opcoes": [
-    "RM",
     "TC sem contraste",
-    "Radiografia em decúbito",
-    "Cintilografia óssea"
+    "Radiografia em expiração",
+    "Cintilografia",
+    "US do tórax"
    ],
    "correta": 0,
-   "explicacao": "Weinreb & Naidich.",
+   "explicacao": "O **vaso realça** como a artéria; o **linfonodo**, muito menos. **Sem contraste**, linfonodo hilar é difícil de ver. A **RM** é a opção se houver contraindicação.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Armadilha na TC do hilo que pode simular linfonodo:",
+   "enunciado": "TC: tecido de 7 mm atrás do brônquio intermediário, onde o pulmão costuma tocar. O que fazer?",
    "opcoes": [
-    "Veias pulmonares e recesso pericárdico",
-    "Costelas cervicais",
-    "Clavícula",
-    "Escápula"
+    "Investigar linfonodo ou tumor",
+    "Considerar normal",
+    "Repetir em cinco anos",
+    "Diagnosticar bronquite",
+    "Pedir esofagograma"
    ],
    "correta": 0,
-   "explicacao": "Usar contraste e cortes contíguos.",
+   "explicacao": "A **parede posterior** tem até cerca de **3 mm** e toca o **recesso ázigo-esofágico**. **Espessa ou lobulada**: **linfonodo ou tumor**. Uma **veia** que passa atrás é variante: seguir os cortes.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   },
   {
-   "enunciado": "Tromboembolia aguda pode dilatar uma artéria pulmonar central, sinal conhecido como:",
+   "enunciado": "Fumante com parede posterior do brônquio intermediário lisa e espessada nos dois lados do hilo, com septos espessos e derrame. Que causa não tumoral é provável?",
    "opcoes": [
-    "Sinal de Fleischner",
-    "Sinal de Westermark",
-    "Corcova de Hampton",
-    "Sinal do doughnut"
-   ],
-   "correta": 0,
-   "explicacao": "Westermark = oligoemia; Hampton = infarto.",
-   "ref": "Webb & Higgins — Hilos pulmonares"
-  },
-  {
-   "enunciado": "Hiperfluxo pulmonar por shunt esquerda-direita mostra na radiografia:",
-   "opcoes": [
-    "Artérias centrais e periféricas dilatadas",
-    "Podamento periférico",
-    "Hilos pequenos",
-    "Hipertransparência unilateral"
-   ],
-   "correta": 0,
-   "explicacao": "Diferente da hipertensão com podamento.",
-   "ref": "Webb & Higgins — Hilos pulmonares"
-  },
-  {
-   "enunciado": "Na sarcoidose, a frequência aproximada de acometimento intratorácico é:",
-   "opcoes": [
-    "Cerca de 90%",
-    "Cerca de 10%",
-    "Cerca de 30%",
-    "Cerca de 50%"
-   ],
-   "correta": 0,
-   "explicacao": "Sève 2021.",
-   "ref": "Webb & Higgins — Hilos pulmonares"
-  },
-  {
-   "enunciado": "Linfonodomegalia hilar unilateral em adulto fumante com atelectasia do lobo superior direito (S de Golden):",
-   "opcoes": [
-    "Carcinoma central",
+    "Edema do coração",
     "Sarcoidose",
-    "Hipertensão pulmonar",
-    "Swyer-James"
+    "Tuberculose",
+    "Silicose",
+    "Amiloidose"
    ],
    "correta": 0,
-   "explicacao": "Massa hilar + colapso.",
+   "explicacao": "O **edema** engrossa a parede de forma **lisa**, junto a **septos** e derrame. **Tumor** é **irregular** e focal. Some com **diurético**. É sinal também do perfil na radiografia.",
+   "ref": "Webb & Higgins — Hilos pulmonares"
+  },
+  {
+   "enunciado": "Broncoscopia: ramo que sai do brônquio superior esquerdo, para a frente e para baixo. Que segmentos ele ventila?",
+   "opcoes": [
+    "Superior e inferior da língula",
+    "Medial e lateral do lobo médio",
+    "Apical e posterior",
+    "Anterior e apical",
+    "Basais"
+   ],
+   "correta": 0,
+   "explicacao": "O brônquio **superior esquerdo** divide-se em ramo **superior** (apicoposterior e anterior) e **lingular**. À direita, o **médio** nasce do **intermediário**. O carcinoma no ramo **apaga** a borda do coração.",
+   "ref": "Webb & Higgins — Hilos pulmonares"
+  },
+  {
+   "enunciado": "Creatinina muito alta e hilo suspeito. Que aspecto do vaso na RM spin-eco o separa de massa?",
+   "opcoes": [
+    "Ausência de sinal",
+    "Sinal muito alto em T1",
+    "Realce tardio",
+    "Restrição à difusão",
+    "Anel escuro"
+   ],
+   "correta": 0,
+   "explicacao": "O sangue **rápido** some na sequência **spin-eco** (sangue preto); a **massa** tem sinal. A precisão é **igual** à da TC (Weinreb e Naidich, 1991). Fluxo **lento** pode simular massa.",
+   "ref": "Webb & Higgins — Hilos pulmonares"
+  },
+  {
+   "enunciado": "TC sem contraste descreve linfonodo atrás da artéria pulmonar direita. Na TC com contraste, ele enche junto do átrio esquerdo. O que era?",
+   "opcoes": [
+    "Veia pulmonar",
+    "Artéria brônquica",
+    "Linfonodo vascular",
+    "Recesso do pericárdio",
+    "Trombo"
+   ],
+   "correta": 0,
+   "explicacao": "**Veias pulmonares** e **recessos** são as armadilhas. O **recesso** não realça e tem **líquido**. **Reformatação** mostra o trajeto. Evita estadiar errado o câncer.",
+   "ref": "Webb & Higgins — Hilos pulmonares"
+  },
+  {
+   "enunciado": "Dor súbita: artéria pulmonar direita larga na radiografia, com pulmão mais escuro além dela. Quais os sinais, na ordem?",
+   "opcoes": [
+    "Fleischner; Westermark",
+    "Westermark; Hampton",
+    "Hampton; Palla",
+    "Golden; Fleischner",
+    "Palla; Hampton"
+   ],
+   "correta": 0,
+   "explicacao": "**Fleischner**: artéria **central** larga. **Westermark**: **oligoemia** adiante. **Hampton**: **infarto** em cunha na pleura. São **pouco sensíveis**: radiografia normal não exclui.",
+   "ref": "Webb & Higgins — Hilos pulmonares"
+  },
+  {
+   "enunciado": "Mulher com artérias grandes no centro e na periferia, inclusive nas bases. O que indica e o que ocorre se virar hipertensão grave?",
+   "opcoes": [
+    "Mais fluxo; periferia afina",
+    "Menos fluxo; periferia alarga",
+    "Embolia; tudo some",
+    "Edema; vasos somem",
+    "Estenose; tronco afina"
+   ],
+   "correta": 0,
+   "explicacao": "No **shunt** (comunicação interatrial), os vasos são largos **até a periferia**. Com **Eisenmenger**, a resistência sobe, a periferia **afina** e o centro **dilata** mais. Surge cianose.",
+   "ref": "Webb & Higgins — Hilos pulmonares"
+  },
+  {
+   "enunciado": "Paciente com sarcoidose de pele e olho e radiografia normal. Dado que 90% têm doença no tórax, o que fazer?",
+   "opcoes": [
+    "TC do tórax",
+    "Excluir doença do pulmão",
+    "Cintilografia óssea",
+    "Repetir em cinco anos",
+    "Broncoscopia de rotina"
+   ],
+   "correta": 0,
+   "explicacao": "Cerca de **90%** têm linfonodo ou pulmão (Sève, 2021). A **TC** mostra **micronódulos perilinfáticos** e linfonodos não vistos. Ajuda a escolher local de **biópsia**. Avaliar também o **coração**.",
+   "ref": "Webb & Higgins — Hilos pulmonares"
+  },
+  {
+   "enunciado": "Fissura em S à direita com massa no hilo, em fumante. Qual o próximo passo para diagnóstico?",
+   "opcoes": [
+    "TC e broncoscopia",
+    "Antibiótico e retorno",
+    "Fisioterapia",
+    "Radiografia em 3 meses",
+    "Punção pela parede"
+   ],
+   "correta": 0,
+   "explicacao": "O **S de Golden** no adulto indica **carcinoma central**, em geral **escamoso** ou de pequenas células. A lesão é alcançada por **broncoscopia**. PET ajuda a separar **tumor** de colapso.",
    "ref": "Webb & Higgins — Hilos pulmonares"
   }
  ],
