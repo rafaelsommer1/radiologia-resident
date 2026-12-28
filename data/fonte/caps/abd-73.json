@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Vias biliares: anatomia normal e técnicas de exame.\n- Expert Panel on Gastrointestinal Imaging; Russo GK, Zaheer A, Kamel IR, et al. ACR Appropriateness Criteria® right upper quadrant pain: 2022 update. J Am Coll Radiol. 2023;20(5S):S211-S223. doi:10.1016/j.jacr.2023.02.011\n- Yokoe M, Hata J, Takada T, et al. Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis. J Hepatobiliary Pancreat Sci. 2018;25(1):41-54. doi:10.1002/jhbp.515\n- Foley KG, Lahaye MJ, Thoeni RF, et al. Management and follow-up of gallbladder polyps: updated joint guidelines between the ESGAR, EAES, EFISDS and ESGE. Eur Radiol. 2022;32(5):3358-3368. doi:10.1007/s00330-021-08384-w\n",
  "questoes": [
   {
-   "enunciado": "Esquema (imagem) das vias biliares. O ducto cístico (5) une-se ao ducto hepático comum (4) para formar:",
+   "enunciado": "Observe o esquema das vias biliares. Um cálculo parado logo abaixo da junção dos ductos 4 e 5 causa qual combinação?",
    "opcoes": [
-    "O colédoco",
-    "O ducto pancreático",
-    "O ducto hepático direito",
-    "A ampola"
+    "Icterícia com vesícula distensível",
+    "Vesícula distendida sem icterícia",
+    "Icterícia só do lobo esquerdo",
+    "Dilatação apenas do Wirsung",
+    "Atrofia do lobo direito do fígado"
    ],
    "correta": 0,
-   "explicacao": "Colédoco.",
+   "explicacao": "A junção do **cístico (5)** com o **hepático comum (4)** forma o **colédoco**. Obstrução **abaixo** dela dilata **toda a árvore e a vesícula**. No cístico, só a vesícula sofre.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas",
    "img": {
     "src": "img/esq_vias_biliares_numerado.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Esquema (imagem): estrutura que controla a saída da bile na papila maior:",
+   "enunciado": "Observe o esquema das vias biliares. O que o jejum faz no esfíncter da papila maior e na vesícula?",
    "opcoes": [
-    "Esfíncter de Oddi",
-    "Valvas de Heister",
-    "Piloro",
-    "Válvula ileocecal"
+    "Contrai o esfíncter e enche a vesícula",
+    "Relaxa o esfíncter e esvazia a vesícula",
+    "Contrai o esfíncter e esvazia a vesícula",
+    "Relaxa o esfíncter e enche a vesícula",
+    "Não altera o esfíncter nem a vesícula"
    ],
    "correta": 0,
-   "explicacao": "Oddi.",
+   "explicacao": "No **jejum**, o **esfíncter de Oddi** fechado desvia a bile para a **vesícula**. Após a refeição, a **colecistocinina** relaxa o esfíncter e contrai a vesícula. É a base do preparo para US.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas",
    "img": {
     "src": "img/esq_vias_biliares_numerado.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Esquema (imagem): o ducto pancreático acessório (16) drena na:",
+   "enunciado": "Observe o esquema com o ducto pancreático acessório (16). Em qual variante ele passa a drenar a maior parte do pâncreas?",
    "opcoes": [
-    "Papila menor",
-    "Papila maior junto ao colédoco sempre",
-    "Vesícula",
-    "Jejuno"
+    "Pâncreas divisum",
+    "Pâncreas anular",
+    "Pâncreas ectópico",
+    "Junção biliopancreática longa",
+    "Agenesia do pâncreas dorsal"
    ],
    "correta": 0,
-   "explicacao": "Santorini.",
+   "explicacao": "O **ducto de Santorini** abre na **papila menor**. No **pâncreas divisum**, por falta de fusão, ele drena o **pâncreas dorsal** (corpo, cauda e parte da cabeça). Na agenesia dorsal, ele falta.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas",
    "img": {
     "src": "img/esq_vias_biliares_numerado.jpg",
@@ -61,27 +64,29 @@
    }
   },
   {
-   "enunciado": "Ducto hepático posterior direito drena os segmentos:",
+   "enunciado": "Ductos dos segmentos VI e VII estão dilatados, e os demais são normais. Qual ducto está obstruído?",
    "opcoes": [
-    "VI e VII",
-    "V e VIII",
-    "II e III",
-    "IV"
+    "Posterior direito",
+    "Anterior direito",
+    "Hepático esquerdo",
+    "Hepático comum",
+    "Do lobo caudado"
    ],
    "correta": 0,
-   "explicacao": "Posterior.",
+   "explicacao": "O **posterior direito** drena **VI e VII**, e o **anterior direito**, **V e VIII**. Dilatação **segmentar** pode vir com bilirrubina **normal**. Lesão cirúrgica de ducto aberrante é causa clássica.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Ducto hepático esquerdo drena os segmentos:",
+   "enunciado": "Tumor obstrui o ducto hepático esquerdo na origem. Quais segmentos ficam com ductos dilatados?",
    "opcoes": [
     "II, III e IV",
+    "V, VI e VII",
     "V e VIII",
     "VI e VII",
-    "I apenas"
+    "I, V e VIII"
    ],
    "correta": 0,
-   "explicacao": "Esquerdo.",
+   "explicacao": "O **hepático esquerdo** drena **II, III e IV**. O tempo leva à **atrofia do lobo** com ductos agrupados. O **caudado** drena para os dois lados.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
@@ -125,111 +130,120 @@
    }
   },
   {
-   "enunciado": "Valvas espirais de Heister localizam-se no:",
+   "enunciado": "Cateter não avança no ducto cístico durante exame contrastado, e o ducto tem aspecto espiralado normal. O que explica?",
    "opcoes": [
-    "Ducto cístico",
-    "Colédoco distal",
-    "Ducto pancreático",
-    "Hepático esquerdo"
+    "Valvas espirais de Heister",
+    "Esfíncter de Oddi contraído",
+    "Seios de Rokitansky-Aschoff",
+    "Bolsa de Hartmann redundante",
+    "Ductos de Luschka múltiplos"
    ],
    "correta": 0,
-   "explicacao": "Cístico.",
+   "explicacao": "As **valvas de Heister** são pregas em espiral do **cístico**, que dificultam o cateter e podem **reter cálculos**. Na US, podem simular sombra ou cálculo no colo.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Bolsa de Hartmann corresponde ao:",
+   "enunciado": "Cálculo de 2 cm preso no infundíbulo da vesícula deixa o hepático comum comprimido. Em que estrutura está o cálculo e qual a síndrome?",
    "opcoes": [
-    "Infundíbulo da vesícula",
-    "Fundo",
-    "Colédoco distal",
-    "Ducto cístico"
+    "Bolsa de Hartmann; Mirizzi",
+    "Bolsa de Hartmann; Bouveret",
+    "Barrete frígio; Mirizzi",
+    "Ampola de Vater; Lemmel",
+    "Ducto de Luschka; Bouveret"
    ],
    "correta": 0,
-   "explicacao": "Colo.",
+   "explicacao": "A **bolsa de Hartmann** é o **infundíbulo**, onde cálculos se impactam. A **compressão do hepático comum** é **Mirizzi**. **Bouveret** é obstrução do duodeno, e **Lemmel**, por divertículo.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Seios de Rokitansky-Aschoff existem porque a parede da vesícula não tem:",
+   "enunciado": "Por que o carcinoma da vesícula invade cedo a camada externa e a mucosa forma divertículos na parede?",
    "opcoes": [
-    "Muscular da mucosa e submucosa",
-    "Mucosa",
-    "Serosa",
-    "Camada muscular"
+    "Faltam muscular da mucosa e submucosa",
+    "Faltam serosa e lâmina própria",
+    "Falta camada muscular em todo o fundo",
+    "Sobra tecido linfoide na submucosa",
+    "Sobra colágeno na muscular própria"
    ],
    "correta": 0,
-   "explicacao": "Invaginações.",
+   "explicacao": "A vesícula **não tem muscular da mucosa nem submucosa**. A mucosa se invagina na muscular (**seios de Rokitansky-Aschoff**), e o tumor alcança cedo o tecido perimuscular.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Barrete frígio:",
+   "enunciado": "US mostra vesícula com o fundo dobrado sobre o corpo, parede fina e sem cálculos. Qual a conduta?",
    "opcoes": [
-    "Dobra do fundo da vesícula, variante normal",
-    "Tumor",
-    "Cálculo",
-    "Colecistite"
+    "Nenhuma; é variante anatômica",
+    "Colecistectomia; há risco de câncer",
+    "CPRM; há suspeita de duplicação",
+    "Cintilografia; há risco de discinesia",
+    "Controle em seis meses; há pólipo"
    ],
    "correta": 0,
-   "explicacao": "Variante.",
+   "explicacao": "O **barrete frígio** é **dobra do fundo**, sem significado clínico. Pode simular **septo, massa ou cálculo**; mudar o decúbito e seguir a parede contínua resolve.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Triângulo de Calot é limitado por:",
+   "enunciado": "Durante a colecistectomia, o cirurgião disseca o triângulo entre cístico, hepático comum e fígado. Qual artéria procura ali?",
    "opcoes": [
-    "Ducto cístico, ducto hepático comum e borda inferior do fígado",
-    "Colédoco, duodeno e pâncreas",
-    "Veia porta, cava e aorta",
-    "Cístico, colédoco e duodeno"
-   ],
-   "correta": 0,
-   "explicacao": "Contém a artéria cística.",
-   "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
-  },
-  {
-   "enunciado": "Artéria cística origina-se mais comumente da:",
-   "opcoes": [
-    "Artéria hepática direita",
+    "Artéria cística",
+    "Artéria hepática esquerda",
     "Artéria gastroduodenal",
-    "Artéria esplênica",
-    "Artéria mesentérica inferior"
+    "Artéria gástrica direita",
+    "Artéria pancreática dorsal"
    ],
    "correta": 0,
-   "explicacao": "Hepática direita.",
+   "explicacao": "O **triângulo hepatocístico (de Calot)** contém a **artéria cística** e, muitas vezes, a **hepática direita**. A **visão crítica de segurança** só permite cortar após ver duas estruturas entrando na vesícula.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Drenagem venosa direta da vesícula para o fígado explica:",
+   "enunciado": "Colecistite com sangue na bile: a TC mostra pseudoaneurisma na parede da vesícula. Qual vaso o radiologista deve cateterizar primeiro para chegar à artéria provável?",
    "opcoes": [
-    "Invasão hepática precoce do câncer de vesícula",
-    "Cálculos",
-    "Pólipos",
-    "Adenomiomatose"
+    "Hepática direita",
+    "Hepática esquerda",
+    "Gastroduodenal",
+    "Mesentérica inferior",
+    "Esplênica"
    ],
    "correta": 0,
-   "explicacao": "Câncer.",
+   "explicacao": "A **artéria cística** nasce mais comumente da **hepática direita**. **Pseudoaneurisma** por inflamação causa **hemobilia**, tratada por embolização. Há origem variante da hepática comum ou gastroduodenal.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Espessura normal da parede da vesícula distendida:",
+   "enunciado": "Carcinoma da vesícula de 2 cm já infiltra os segmentos IVb e V. Que característica anatômica explica essa via precoce?",
    "opcoes": [
-    "Até cerca de 3 mm",
-    "Até 10 mm",
-    "Até 1 cm sempre",
-    "Não mensurável"
+    "Veias da vesícula drenam direto no fígado",
+    "Artéria cística nasce da hepática direita",
+    "Linfáticos drenam para o hilo esplênico",
+    "Ducto cístico tem valvas espirais",
+    "Fundo tem cápsula peritoneal dupla"
    ],
    "correta": 0,
-   "explicacao": "Referência.",
+   "explicacao": "As **veias císticas** entram direto no **leito hepático**, e **não há serosa** entre a vesícula e o fígado. Por isso o câncer do lado hepático tem prognóstico pior que o do lado peritoneal.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "US (imagem) de vesícula de aspecto normal. Para avaliar a parede, o paciente deve estar:",
+   "enunciado": "Três pacientes têm parede da vesícula de 5 mm: um comeu há uma hora, outro tem cirrose com ascite e outro tem cálculo impactado com Murphy positivo. Em qual a medida indica colecistite?",
    "opcoes": [
-    "Em jejum, com a vesícula distendida",
-    "Logo após refeição gordurosa",
-    "Com bexiga vazia",
-    "Em apneia expiratória forçada"
+    "No que tem cálculo e Murphy",
+    "No que comeu há uma hora",
+    "No que tem cirrose e ascite",
+    "Nos três, pois passa de 3 mm",
+    "Em nenhum, pois o limite é 8 mm"
    ],
    "correta": 0,
-   "explicacao": "Falso espessamento pós-prandial.",
+   "explicacao": "A parede normal, **distendida**, mede até **3 mm**. **Contração, ascite, hipoalbuminemia, insuficiência cardíaca e hepatite** a espessam. **Cálculo e Murphy ecográfico** dão o contexto.",
+   "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
+  },
+  {
+   "enunciado": "Observe a US de vesícula normal. Paciente chega após o almoço e a parede aparece com 5 mm em vesícula pequena. O que fazer?",
+   "opcoes": [
+    "Repetir o exame em jejum",
+    "Laudar colecistite crônica",
+    "Laudar adenomiomatose difusa",
+    "Pedir TC com contraste",
+    "Pedir marcador tumoral"
+   ],
+   "correta": 0,
+   "explicacao": "A vesícula **contraída** tem **falso espessamento** e pode esconder cálculos. O exame é feito com **6 a 8 horas de jejum**. Persistindo, pensar em causa real.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas",
    "img": {
     "src": "img/us_vesicula_normal_duplicacao.jpg",
@@ -260,99 +274,107 @@
    }
   },
   {
-   "enunciado": "Achados do cálculo biliar no US:",
+   "enunciado": "Foco ecogênico no colo da vesícula sem sombra e imóvel. Que manobra e ajuste ajudam a separar cálculo de pólipo?",
    "opcoes": [
-    "Foco ecogênico, móvel, com sombra acústica posterior",
-    "Lesão hipoecoica fixa com fluxo",
-    "Hiperecoico sem sombra fixo à parede",
-    "Anecoico"
+    "Mudar o decúbito e focar com alta frequência",
+    "Encher a vesícula com água e baixar a frequência",
+    "Dar gordura e usar o modo M",
+    "Aumentar o ganho e a profundidade",
+    "Usar contraste oral e o modo panorâmico"
    ],
    "correta": 0,
-   "explicacao": "Cálculo.",
+   "explicacao": "O **cálculo** é **móvel** e tem **sombra**, que pode faltar nos **menores que 3 mm** ou com foco e frequência ruins. O **pólipo** é fixo e sem sombra. O impactado não se move.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Vesícula preenchida por cálculos produz o sinal:",
+   "enunciado": "Fossa da vesícula com duas linhas ecogênicas paralelas e sombra atrás. Como distinguir vesícula cheia de cálculos de vesícula em porcelana?",
    "opcoes": [
-    "WES (parede-eco-sombra)",
-    "Duplo ducto",
-    "Ponto central",
-    "Alvo"
+    "Há linha escura fina entre parede e cálculo",
+    "Há reverberação suja abaixo da linha",
+    "Há líquido abundante ao redor da linha",
+    "Há mudança com a respiração profunda",
+    "Há fluxo ao Doppler dentro da linha"
    ],
    "correta": 0,
-   "explicacao": "WES.",
+   "explicacao": "O sinal **parede-eco-sombra (WES)** mostra **parede, fina faixa de bile e cálculo**. Na **porcelana**, a **própria parede** é que calcifica. O gás dá **sombra suja**.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Sinal dos canos paralelos no US:",
+   "enunciado": "US mostra dois tubos paralelos junto a cada trato portal, em estrela no hilo. Como confirmar qual deles é o ducto?",
    "opcoes": [
-    "Ducto intra-hepático dilatado ao lado do ramo portal",
-    "Veia porta duplicada",
-    "Artéria hepática dilatada",
-    "Colédoco normal"
+    "Doppler; o ducto não tem fluxo",
+    "Doppler; o ducto tem fluxo venoso",
+    "Compressão; o ducto não se comprime",
+    "Harmônica; o ducto fica ecogênico",
+    "Valsalva; o ducto aumenta de calibre"
    ],
    "correta": 0,
-   "explicacao": "Dilatação.",
+   "explicacao": "Os **canos paralelos** são **ducto dilatado** e **ramo portal**. O ducto **não tem sinal ao Doppler** e tem trajeto tortuoso com reforço posterior. Acima de 2 mm ou 40% da porta é anormal.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Colédoco no hilo hepático ao US situa-se:",
+   "enunciado": "No hilo, a US mostra três estruturas redondas em \"Mickey\". Onde está o colédoco em relação à veia porta e à artéria?",
    "opcoes": [
-    "Anterior à veia porta",
-    "Posterior à cava",
-    "Dentro do pâncreas",
-    "Lateral ao rim"
+    "À frente da porta, à direita da artéria",
+    "Atrás da porta, à direita da artéria",
+    "À frente da porta, à esquerda da artéria",
+    "Atrás da porta, junto à cava",
+    "Dentro da artéria hepática comum"
    ],
    "correta": 0,
-   "explicacao": "Relação.",
+   "explicacao": "No ligamento hepatoduodenal, o **colédoco** fica **anterior e lateral (direita)**, a **artéria hepática**, anterior e medial, e a **veia porta**, **atrás**. O Doppler separa os três.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Calibre do colédoco considerado normal em adulto (referência usual):",
+   "enunciado": "Mulher de 82 anos, colecistectomizada, assintomática e com enzimas normais, tem colédoco de 9 mm. Como interpretar?",
    "opcoes": [
-    "Até cerca de 6 mm",
-    "Até 15 mm",
-    "Até 2 mm",
-    "Até 20 mm"
+    "Aceitável pela idade e cirurgia",
+    "Obstrução certa por cálculo",
+    "Cisto de colédoco tipo I",
+    "Tumor da ampola em fase inicial",
+    "Colangite esclerosante"
    ],
    "correta": 0,
-   "explicacao": "Varia com idade e colecistectomia.",
+   "explicacao": "O normal é **até cerca de 6 mm**, e pode aumentar com **idade** e **após colecistectomia**. **Sintomas, enzimas alteradas** ou aumento progressivo pedem CPRM ou ecoendoscopia.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Por que a TC é menos sensível que o US para colelitíase?",
+   "enunciado": "Paciente com cólica biliar típica e TC normal. Por que ainda pedir US?",
    "opcoes": [
-    "Muitos cálculos são isodensos à bile",
-    "A TC não vê a vesícula",
-    "Cálculos sempre calcificam",
-    "Por artefato de movimento"
+    "Muitos cálculos têm a densidade da bile",
+    "Muitos cálculos ficam fora da vesícula",
+    "A TC não mostra a parede da vesícula",
+    "A TC só vê cálculo com contraste oral",
+    "A US detecta melhor cálculo do ureter"
    ],
    "correta": 0,
-   "explicacao": "Isodensos.",
+   "explicacao": "Cálculos de **colesterol** podem ser **isodensos** à bile e invisíveis na TC. A **US** tem sensibilidade acima de 95% na vesícula. A TC é melhor para **complicações**.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Gás em fissuras de cálculo na TC forma o sinal:",
+   "enunciado": "TC mostra linhas radiadas de densidade negativa dentro da vesícula, em paciente sem febre. O que é?",
    "opcoes": [
-    "Estrela de Mercedes",
-    "Duplo ducto",
-    "Alvo",
-    "Redemoinho"
+    "Gás em fissuras de cálculos",
+    "Colecistite enfisematosa",
+    "Fístula com o duodeno",
+    "Gordura de um lipoma",
+    "Contraste excretado na bile"
    ],
    "correta": 0,
-   "explicacao": "Mercedes.",
+   "explicacao": "O **sinal da estrela de Mercedes** é **gás (nitrogênio) nas fissuras** de cálculo de colesterol, sem infecção. Na **colecistite enfisematosa**, há gás na **parede ou luz** e quadro grave.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Radiografia simples na doença biliar mostra bem:",
+   "enunciado": "Observe a radiografia com calcificação no quadrante superior direito. Qual desses diagnósticos biliares a radiografia costuma deixar passar?",
    "opcoes": [
-    "Vesícula de porcelana e gás (enfisema, aerobilia)",
-    "Todos os cálculos",
-    "Colédoco",
-    "Pólipos"
+    "Colelitíase por colesterol",
+    "Vesícula em porcelana",
+    "Colecistite enfisematosa",
+    "Aerobilia após esfincterotomia",
+    "Íleo biliar com cálculo calcificado"
    ],
    "correta": 0,
-   "explicacao": "Limitada.",
+   "explicacao": "Só **10 a 20%** dos cálculos têm cálcio suficiente. A radiografia mostra bem **calcificação da parede e gás**. Para cálculo, o exame é a **US**.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas",
    "img": {
     "src": "img/abd_vesicula_porcelana_rx.jpg",
@@ -363,15 +385,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): densidade aumentada da bile por contraste de exame anterior. Fenômeno:",
+   "enunciado": "Observe a TC com bile densa por contraste de exame anterior. Que dado laboratorial costuma acompanhar esse fenômeno?",
    "opcoes": [
-    "Excreção vicariante",
-    "Hemobilia",
-    "Lama",
-    "Colecistite"
+    "Creatinina elevada",
+    "Amilase elevada",
+    "Plaquetas baixas",
+    "Cálcio elevado",
+    "Hemoglobina baixa"
    ],
    "correta": 0,
-   "explicacao": "Vicariante.",
+   "explicacao": "Na **excreção vicariante**, o fígado elimina **iodo** quando a excreção **renal** está reduzida ou a dose foi alta. Diferencial: **sangue, leite de cálcio e lama**. A história de contraste recente resolve.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas",
    "img": {
     "src": "img/tc_excrecao_vicariante_vesicula.jpg",
@@ -402,87 +425,94 @@
    }
   },
   {
-   "enunciado": "Radiofármaco da cintilografia hepatobiliar:",
+   "enunciado": "Paciente com bilirrubina de 15 mg/dL precisa de cintilografia hepatobiliar. Por que se prefere mebrofenina entre os derivados do IDA?",
    "opcoes": [
-    "Derivados do ácido iminodiacético (IDA) com Tc-99m",
-    "Pertecnetato livre",
-    "FDG",
-    "Gálio-67"
+    "Tem maior captação hepática com icterícia",
+    "Tem excreção só pela urina",
+    "Tem energia maior que a do tecnécio",
+    "Tem captação pelas células de Kupffer",
+    "Tem ação que relaxa o Oddi"
    ],
    "correta": 0,
-   "explicacao": "Mebrofenin.",
+   "explicacao": "Os **IDA marcados com 99mTc** entram no hepatócito como a **bilirrubina** e competem com ela. A **mebrofenina** tem a **maior extração** e funciona melhor na icterícia. O coloide é que vai às células de Kupffer.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Cintilografia hepatobiliar normal: vesícula visualizada em até:",
+   "enunciado": "Cintilografia hepatobiliar aos 45 minutos: vesícula, colédoco e duodeno visíveis. O que isso afasta?",
    "opcoes": [
-    "Cerca de 1 hora",
-    "5 minutos obrigatoriamente",
-    "24 horas",
-    "Nunca"
+    "Obstrução do ducto cístico",
+    "Cálculos na vesícula",
+    "Pólipo da vesícula",
+    "Carcinoma da vesícula",
+    "Adenomiomatose do fundo"
    ],
    "correta": 0,
-   "explicacao": "Normal.",
+   "explicacao": "A vesícula visível em **até 1 hora** prova **cístico pérvio** e praticamente exclui **colecistite aguda**. Não informa sobre **cálculos, pólipos ou tumores**.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Não visualização da vesícula na cintilografia após morfina/imagens tardias indica:",
+   "enunciado": "Vesícula não aparece em 60 minutos, nem 30 minutos após morfina, com duodeno visível. Paciente em jejum há 6 horas. Qual o diagnóstico?",
    "opcoes": [
-    "Colecistite aguda (obstrução do cístico)",
-    "Vesícula normal",
-    "Hepatite",
-    "Pancreatite"
+    "Colecistite aguda",
+    "Colecistite crônica",
+    "Obstrução do colédoco",
+    "Hepatite aguda grave",
+    "Exame normal em jejum"
    ],
    "correta": 0,
-   "explicacao": "Cístico obstruído.",
+   "explicacao": "A **não visualização** após morfina ou em **4 horas** indica **cístico obstruído**. Na **crônica**, a vesícula aparece **tarde**. **Jejum maior que 24 horas** e nutrição parenteral dão **falso-positivo**.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Morfina na cintilografia hepatobiliar:",
+   "enunciado": "Por que a morfina encurta a cintilografia hepatobiliar, e em que situação não deve ser dada?",
    "opcoes": [
-    "Contrai o esfíncter de Oddi e favorece o enchimento da vesícula se o cístico for pérvio",
-    "Relaxa o esfíncter",
-    "Bloqueia a captação hepática",
-    "Acelera o trânsito intestinal"
+    "Contrai o Oddi; se o duodeno não aparece",
+    "Relaxa o Oddi; se o duodeno aparece",
+    "Contrai a vesícula; se há cálculo",
+    "Acelera o fígado; se há icterícia",
+    "Relaxa o cístico; se há febre"
    ],
    "correta": 0,
-   "explicacao": "Aumento.",
+   "explicacao": "A morfina **eleva a pressão no colédoco** e empurra a bile para a vesícula **se o cístico for pérvio**. Só é usada com atividade no **intestino**, para não piorar uma obstrução do colédoco.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Sinal da borda (rim sign) na cintilografia:",
+   "enunciado": "Cintilografia: vesícula ausente e faixa de maior atividade no fígado ao redor da fossa. Que risco essa faixa indica?",
    "opcoes": [
-    "Captação aumentada ao redor da fossa da vesícula, sugerindo colecistite grave",
-    "Captação renal",
-    "Vesícula normal",
-    "Fístula"
+    "Gangrena ou perfuração",
+    "Discinesia da vesícula",
+    "Tumor do leito hepático",
+    "Hemangioma vizinho",
+    "Fístula com o cólon"
    ],
    "correta": 0,
-   "explicacao": "Gravidade.",
+   "explicacao": "O **sinal da borda** reflete **hiperemia e má excreção** no fígado inflamado e se liga a **colecistite gangrenosa ou perfurada**. TC ajuda a planejar a cirurgia.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Fração de ejeção da vesícula com colecistocinina reduzida sugere:",
+   "enunciado": "Mulher com cólica biliar típica, US repetida sem cálculos e fração de ejeção da vesícula de 18% após colecistocinina. O que indica?",
    "opcoes": [
-    "Discinesia biliar (colecistopatia acalculosa crônica)",
-    "Colelitíase obrigatória",
-    "Câncer",
-    "Normalidade"
+    "Discinesia biliar",
+    "Colecistite aguda acalculosa",
+    "Disfunção da papila por tumor",
+    "Vesícula normal em jejum",
+    "Colangite esclerosante"
    ],
    "correta": 0,
-   "explicacao": "CCK.",
+   "explicacao": "**Fração baixa** (em geral menor que **35 a 38%**), com sintomas típicos e sem cálculos, sugere **discinesia**. Opioides, diabetes e doença aguda também a reduzem.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Colangiografia (imagem) percutânea trans-hepática. Indicação atual:",
+   "enunciado": "Observe a colangiografia percutânea. Paciente com Y de Roux antiga tem colangite por obstrução. Por que esta via, e não a CPRE comum?",
    "opcoes": [
-    "Quando a via endoscópica falha ou é inviável",
-    "Rastreamento",
-    "Primeira linha para colelitíase",
-    "Avaliar pólipos"
+    "O endoscópio não alcança a papila",
+    "O contraste iodado é contraindicado",
+    "A obstrução é no ducto cístico",
+    "O fígado tem ductos de calibre normal",
+    "A bilirrubina está acima de 10"
    ],
    "correta": 0,
-   "explicacao": "Alternativa.",
+   "explicacao": "A via **trans-hepática** é usada quando a **endoscópica falha ou é inviável** (Y de Roux, obstrução hilar alta). Permite **drenar**. Ductos dilatados facilitam. A ecoendoscopia terapêutica é alternativa.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas",
    "img": {
     "src": "img/rf_ptc_colangiografia.jpg",
@@ -493,75 +523,81 @@
    }
   },
   {
-   "enunciado": "Método mais sensível para cálculos pequenos do colédoco distal:",
+   "enunciado": "CPRM normal, mas o paciente segue com colestase flutuante e microcálculos na vesícula. Que exame procurar em seguida?",
    "opcoes": [
     "Ecoendoscopia",
-    "Radiografia",
-    "TC sem contraste",
-    "Cintilografia"
+    "TC com contraste venoso",
+    "US abdominal com Doppler",
+    "Cintilografia com morfina",
+    "Colangiografia venosa"
    ],
    "correta": 0,
-   "explicacao": "EUS.",
+   "explicacao": "A **ecoendoscopia** é a mais sensível para cálculos **menores que 5 mm** no **colédoco distal**, onde a CPRM falha. Evita CPRE só diagnóstica e seu risco de **pancreatite**.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Fissura interlobar principal ao US serve para:",
+   "enunciado": "Vesícula não é encontrada na US. Que linha ecogênica do fígado guia até a fossa?",
    "opcoes": [
-    "Localizar a vesícula (liga a fossa da vesícula à veia cava)",
-    "Medir o colédoco",
-    "Ver o pâncreas",
-    "Identificar o rim"
+    "Fissura interlobar principal",
+    "Ligamento falciforme",
+    "Ligamento venoso",
+    "Fissura do ligamento redondo",
+    "Cápsula do lobo caudado"
    ],
    "correta": 0,
-   "explicacao": "Guia.",
+   "explicacao": "A **fissura interlobar principal** liga o **ramo portal direito** à **fossa da vesícula**, no plano da veia hepática média. Vesícula **contraída** aparece ali como foco com sombra.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Exame inicial de imagem na suspeita de colecistite aguda (TG18 e ACR):",
+   "enunciado": "Mulher com febre e dor no quadrante superior direito, Murphy positivo. Qual o exame inicial, e em que caso a TC é preferida?",
    "opcoes": [
-    "Ultrassom",
-    "TC",
-    "RM",
-    "Cintilografia"
+    "US; se há suspeita de complicação",
+    "US; se há suspeita de cálculo pequeno",
+    "TC; se há suspeita de cálculo pequeno",
+    "RM; se há suspeita de complicação",
+    "Cintilografia; se o US é positivo"
    ],
    "correta": 0,
-   "explicacao": "US.",
+   "explicacao": "As **TG18** e o **ACR** indicam **US** primeiro. A **TC** ajuda em **gangrena, enfisema, perfuração, abscesso** e em diagnósticos alternativos. A cintilografia serve quando a US é duvidosa.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "ACR 2022 para dor no quadrante superior direito lembra de considerar:",
+   "enunciado": "Dor no quadrante superior direito com US biliar normal. Conforme o ACR (2022), qual lista reúne causas extrabiliares a considerar?",
    "opcoes": [
-    "Causas extrabiliares como pancreatite, úlcera, abscesso e hepatite",
-    "Somente cálculo",
-    "Somente apendicite",
-    "Somente cólica renal"
+    "Pancreatite, úlcera, abscesso e hepatite",
+    "Colecistite, colangite, cálculo e pólipo",
+    "Apendicite, volvo, isquemia e hérnia",
+    "Discinesia, Mirizzi, fístula e porcelana",
+    "Embolia, infarto, pericardite e dissecção"
    ],
    "correta": 0,
-   "explicacao": "Russo 2023.",
+   "explicacao": "O documento reforça **pancreatite, úlcera péptica, abscesso hepático, hepatite e tumores hepáticos dolorosos** (Russo, 2023). **TC ou RM** seguem conforme a clínica.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Lobo caudado drena a bile:",
+   "enunciado": "Colangiocarcinoma hilar será operado, e o cirurgião inclui o lobo caudado na ressecção. Por quê?",
    "opcoes": [
-    "Por ductos próprios para os dois lados",
-    "Só pelo ducto direito",
-    "Só pelo esquerdo",
-    "Direto no duodeno"
+    "Seus ductos abrem junto à confluência",
+    "Sua veia drena na porta esquerda",
+    "Sua artéria nasce da cística",
+    "Seu volume é maior que o do lobo direito",
+    "Seu tecido não regenera após a cirurgia"
    ],
    "correta": 0,
-   "explicacao": "Caudado.",
+   "explicacao": "Os **ductos do caudado** drenam para os **dois lados**, bem na **confluência**, e são invadidos cedo no tumor de **Klatskin**. Retirá-lo reduz recidiva e margem positiva.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   },
   {
-   "enunciado": "Canal comum do colédoco com o ducto pancreático normalmente:",
+   "enunciado": "CPRM mostra colédoco e Wirsung unidos 18 mm antes do duodeno. O que essa configuração permite?",
    "opcoes": [
-    "É curto e dentro da parede duodenal",
-    "É longo e extraduodenal",
-    "Não existe",
-    "Fica no fígado"
+    "Refluxo de suco pancreático para a bile",
+    "Refluxo de bile para o ducto cístico só",
+    "Drenagem do pâncreas pela papila menor",
+    "Drenagem do caudado pelo Wirsung",
+    "Fluxo de suco gástrico para a bile"
    ],
    "correta": 0,
-   "explicacao": "Normal × JPBA.",
+   "explicacao": "O canal comum normal é **curto**, dentro da parede do duodeno. Se **longo** (em geral 15 mm ou mais), há **junção anômala**, com **cisto de colédoco e câncer de vesícula**.",
    "ref": "Gore & Levine — Vias biliares: anatomia e técnicas"
   }
  ],
