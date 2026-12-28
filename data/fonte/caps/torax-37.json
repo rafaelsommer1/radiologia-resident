@@ -4,147 +4,159 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Angio-TC das cardiopatias congênitas.\n- Han BK, Rigsby CK, Hlavacek A, et al. Computed tomography imaging in patients with congenital heart disease part I: rationale and utility. An expert consensus document of the SCCT. J Cardiovasc Comput Tomogr. 2015;9(6):475-492. doi:10.1016/j.jcct.2015.07.004\n- Gurvitz M, Krieger EV, Fuller S, et al. 2025 ACC/AHA/HRS/ISACHD/SCAI guideline for the management of adults with congenital heart disease. Circulation. 2026;153(8):e115-e251. doi:10.1161/CIR.0000000000001402\n- Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554\n",
  "questoes": [
   {
-   "enunciado": "Vantagem da angio-TC sobre a RM nas cardiopatias congênitas:",
+   "enunciado": "Lactente com estridor e cardiopatia: é preciso ver traqueia e vasos em segundos. Outro paciente quer medir a regurgitação. Que exame para cada um?",
    "opcoes": [
-    "Resolução espacial, rapidez e avaliação de vias aéreas e portadores de dispositivos",
-    "Ausência de radiação",
-    "Melhor quantificação de fluxo",
-    "Melhor caracterização de fibrose"
+    "TC; RM",
+    "RM; TC",
+    "TC; TC",
+    "RM; RM",
+    "Radiografia; TC"
    ],
    "correta": 0,
-   "explicacao": "RM é melhor para função e fluxo.",
+   "explicacao": "A **TC** é **rápida**, detalha **vias aéreas**, coronárias e metal. A **RM** mede **fluxo e função** sem radiação. Marca-passo antigo e stent favorecem a TC.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Pelo consenso da SCCT, a TC em cardiopatia congênita deve ser usada quando:",
+   "enunciado": "Adolescente com Fallot corrigido pede controle anual. A RM está disponível e não há metal. Pelo consenso da SCCT, a TC é adequada?",
    "opcoes": [
-    "Trouxer informação única ou menor risco que as alternativas",
-    "Sempre como primeiro exame",
-    "Nunca em crianças",
-    "Apenas após cateterismo"
+    "Não; não traz informação única",
+    "Sim; por ser mais rápida",
+    "Sim; por ter menor custo",
+    "Não; a TC é proibida até os 18 anos",
+    "Sim; em todos os controles"
    ],
    "correta": 0,
-   "explicacao": "Han 2015.",
+   "explicacao": "A TC cabe se der **informação única** ou **menor risco** que as alternativas (Han, 2015): **coronária** antes de operar, **stent**, falha de sedação. Exames **repetidos** somam dose.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Estratégia de redução de dose em TC pediátrica cardíaca:",
+   "enunciado": "TC cardíaca em bebê de 5 kg. Que ajuste mais reduz a dose e ainda melhora o contraste do iodo?",
    "opcoes": [
-    "kV baixo, alta velocidade e reconstrução iterativa",
-    "kV alto fixo",
-    "Múltiplas fases sem necessidade",
-    "Cobertura ampla do abdome"
+    "kV de 70 a 80",
+    "kV de 140",
+    "Corte de 5 mm",
+    "Duas fases a mais",
+    "Rotação lenta"
    ],
    "correta": 0,
-   "explicacao": "Baixa dose.",
+   "explicacao": "O **kV baixo** aproxima-se da borda K do iodo: mais brilho e menos dose. Somar **alta velocidade**, disparo **prospectivo**, reconstrução **iterativa** e uma **só** fase.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Na circulação de Fontan, falha de enchimento no conduto pode ser:",
+   "enunciado": "Fontan: angio-TC pela veia do braço com falha grande no conduto. Como evitar o erro?",
    "opcoes": [
-    "Mistura de contraste com sangue não contrastado, simulando trombo",
-    "Sempre trombo",
-    "Sempre tumor",
-    "Artefato de metal"
+    "Fase tardia",
+    "Repetir pela mesma veia",
+    "Reduzir o contraste",
+    "Usar expiração",
+    "Anticoagular sem repetir"
    ],
    "correta": 0,
-   "explicacao": "Fase tardia ou dupla injeção.",
+   "explicacao": "A **cava superior** traz contraste e a **inferior** não: a mistura simula **trombo**. Imagem com **60 a 90 s** ou injeção **dupla**. Trombo real é comum no Fontan: não ignorar.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Marcador morfológico do ventrículo direito:",
+   "enunciado": "TC: o ventrículo ligado à aorta tem banda moderadora e músculo entre as duas valvas. Que ventrículo é, e qual o nome?",
    "opcoes": [
-    "Banda moderadora e infundíbulo muscular",
-    "Continuidade mitroaórtica",
-    "Parede lisa",
-    "Dois músculos papilares grandes"
+    "Direito; discordância",
+    "Esquerdo; concordância",
+    "Direito; normal",
+    "Esquerdo; discordância",
+    "Único; atresia"
    ],
    "correta": 0,
-   "explicacao": "VE tem continuidade fibrosa mitroaórtica.",
+   "explicacao": "O **VD** tem **banda moderadora**, trabéculas grossas e **infundíbulo**. No **VE**, as valvas **mitral e aórtica** se tocam. VD com aorta: **transposição**. A **posição** não define o ventrículo.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "O apêndice atrial morfologicamente esquerdo é:",
+   "enunciado": "TC: a aurícula dos dois lados é larga e triangular. Que conjunto isso sugere, e o que falta no abdome?",
    "opcoes": [
-    "Estreito e tubular",
-    "Largo e triangular",
-    "Ausente",
-    "Igual ao direito"
+    "Isomerismo direito; baço",
+    "Isomerismo esquerdo; baço",
+    "Situs normal; rim",
+    "Situs inverso; fígado",
+    "Isomerismo direito; vesícula"
    ],
    "correta": 0,
-   "explicacao": "Direito é largo e triangular.",
+   "explicacao": "Aurícula **direita**: larga, triangular. **Esquerda**: estreita, em **dedo**. Duas direitas: **asplenia**, brônquios curtos, cardiopatia grave. Duas esquerdas: **poliesplenia**.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Na abordagem segmentar, a primeira etapa é definir:",
+   "enunciado": "Laudo de cardiopatia complexa. Qual a sequência correta da análise segmentar?",
    "opcoes": [
-    "O situs",
-    "A conexão ventriculoarterial",
-    "As coronárias",
-    "As valvas"
+    "Situs, conexão AV, conexão VA",
+    "Conexão VA, situs, conexão AV",
+    "Conexão AV, valvas, situs",
+    "Aorta, veias, situs",
+    "Coronárias, conexão AV, situs"
    ],
    "correta": 0,
-   "explicacao": "Depois conexões AV e VA.",
+   "explicacao": "Primeiro o **situs** (átrios, brônquios, abdome); depois **ventrículos** e conexão **AV**; depois **grandes artérias**. Só então **defeitos** associados, veias e arco.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "CIA associada à drenagem anômala das veias pulmonares superiores direitas para a VCS:",
+   "enunciado": "VD dilatado; o eco não acha CIA. A TC mostra três ramos da veia superior direita na cava. Onde procurar o defeito?",
    "opcoes": [
-    "Seio venoso superior",
-    "Ostium secundum",
-    "Ostium primum",
-    "Seio coronário sem teto"
+    "No teto, junto à cava",
+    "Na fossa oval",
+    "Perto da tricúspide",
+    "No seio coronário",
+    "No septo dos ventrículos"
    ],
    "correta": 0,
-   "explicacao": "Associação clássica.",
+   "explicacao": "O **seio venoso superior** fica acima da **fossa oval**, com **drenagem anômala** direita. Não fecha com **oclusor** comum. Há forma **inferior**, junto à outra cava.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Seio coronário sem teto associa-se a:",
+   "enunciado": "TC: a cava superior esquerda entra no átrio esquerdo e falta a parede do seio coronário. Que risco há em infusão no braço esquerdo?",
    "opcoes": [
-    "VCS esquerda persistente",
-    "Coarctação",
-    "Fallot",
-    "Ebstein"
+    "Embolia no cérebro",
+    "Embolia no pulmão",
+    "Trombose da porta",
+    "Arritmia da ponta",
+    "Edema da perna"
    ],
    "correta": 0,
-   "explicacao": "Defeito atrial raro.",
+   "explicacao": "O **seio coronário sem teto** acompanha a **cava superior esquerda**: sangue **venoso** vai direto ao lado **esquerdo**: AVC, **abscesso** cerebral. Leva a hipóxia leve.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "CIV mais comum:",
+   "enunciado": "CIV junto à valva aórtica e à tricúspide. Qual o tipo, e que complicação de valva buscar?",
    "opcoes": [
-    "Perimembranosa",
-    "Muscular apical",
-    "Via de entrada",
-    "Subarterial"
+    "Perimembranosa; insuficiência aórtica",
+    "Muscular; estenose mitral",
+    "De entrada; prolapso mitral",
+    "Muscular; estenose pulmonar",
+    "Perimembranosa; atresia tricúspide"
    ],
    "correta": 0,
-   "explicacao": "Perimembranosa.",
+   "explicacao": "A **perimembranosa** é cerca de **80%**. A cúspide aórtica pode **cair** no defeito: **insuficiência**. A **muscular** fecha mais. A de **entrada** liga-se a **Down**.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Estenose aórtica supravalvar associa-se a:",
+   "enunciado": "Criança muito sociável, cálcio alto e estreitamento logo acima dos seios da aorta. Que outros vasos rever?",
    "opcoes": [
-    "Síndrome de Williams",
-    "Síndrome de Down",
-    "Turner",
-    "Marfan"
+    "Renais e coronárias",
+    "Veias cavas e porta",
+    "Ilíacas e femorais",
+    "Veias pulmonares",
+    "Artérias dos dedos"
    ],
    "correta": 0,
-   "explicacao": "Associação clássica.",
+   "explicacao": "A síndrome de **Williams** (falta de **elastina**, 7q11) dá estenose **supravalvar**, das **pulmonares** periféricas e **renais**. Risco de morte em **anestesia** por coronária.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "A TC da figura mostra drenagem anômala do lobo superior esquerdo. Para onde drena tipicamente essa veia?",
+   "enunciado": "Observe a veia anômala do lobo superior esquerdo. O que a separa de cava superior esquerda persistente?",
    "opcoes": [
-    "Veia vertical para a veia braquiocefálica esquerda",
-    "Veia cava inferior",
-    "Seio coronário",
-    "Átrio esquerdo"
+    "O vaso no hilo",
+    "O lado do tórax",
+    "A cor do contraste",
+    "O tamanho do coração",
+    "A idade do paciente"
    ],
    "correta": 0,
-   "explicacao": "Achado frequente em adultos.",
+   "explicacao": "A veia sobe pela **vertical** até a **braquiocefálica** esquerda. Na anomalia, **falta** a veia superior à frente do brônquio. Na **cava** persistente, ela está lá, e a cava desce ao **seio coronário**.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas",
    "img": {
     "src": "img/tc_drenagem_anomala_parcial_lse.jpg",
@@ -155,75 +167,81 @@
    }
   },
   {
-   "enunciado": "Síndrome da cimitarra caracteriza-se por:",
+   "enunciado": "Adulto com veia curva que desce até abaixo do diafragma, pulmão direito pequeno. O que calcular e que artéria buscar?",
    "opcoes": [
-    "Veia pulmonar direita drenando para a VCI, hipoplasia do pulmão direito e dextroposição",
-    "Veia vertical esquerda",
-    "Arco à direita",
-    "CIV"
+    "Qp:Qs; ramo da aorta",
+    "Escore de cálcio; coronária",
+    "Índice de Haller; mamária",
+    "Volume do VE; carótida",
+    "Gradiente; subclávia"
    ],
    "correta": 0,
-   "explicacao": "Às vezes suprimento sistêmico.",
+   "explicacao": "**Cimitarra**: veia direita na **cava inferior**. **Hipoplasia** do pulmão, coração à **direita**, artéria **sistêmica** à base. **Relação** acima de 1,5 com VD grande: operar.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Drenagem venosa anômala total quase sempre obstruída:",
+   "enunciado": "Dois recém-nascidos com drenagem anômala total: A drena na inominada; B, na porta. Quem opera hoje?",
    "opcoes": [
-    "Infracardíaca",
-    "Supracardíaca",
-    "Cardíaca ao seio coronário",
-    "Mista"
+    "B",
+    "A",
+    "Os dois amanhã",
+    "Nenhum",
+    "A, só após 1 ano"
    ],
    "correta": 0,
-   "explicacao": "Edema no recém-nascido.",
+   "explicacao": "A **infracardíaca** passa pelo **diafragma** e pelo fígado: quase sempre **obstruída**, com **edema** e choque. A **supracardíaca** costuma ter mais tempo. **TC** mostra o trajeto.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Forma mais comum de drenagem venosa anômala total:",
+   "enunciado": "As quatro veias pulmonares se juntam atrás do coração e sobem. Qual o tipo, e qual drena no seio coronário?",
    "opcoes": [
-    "Supracardíaca",
-    "Infracardíaca",
-    "Cardíaca",
-    "Mista"
+    "Supracardíaca; cardíaca",
+    "Cardíaca; infracardíaca",
+    "Infracardíaca; supracardíaca",
+    "Mista; supracardíaca",
+    "Cimitarra; mista"
    ],
    "correta": 0,
-   "explicacao": "Veia vertical.",
+   "explicacao": "**Supracardíaca**: cerca de **metade**. **Cardíaca**: seio coronário ou átrio direito. **Infracardíaca**: porta. **Mista**: a menos comum. Todas exigem **CIA** para viver.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Membrana dividindo o átrio esquerdo caracteriza:",
+   "enunciado": "TC: linha fina divide o átrio esquerdo; as veias ficam na parte de cima e a aurícula na de baixo. O que é, e o que imita na clínica?",
    "opcoes": [
-    "Cor triatriatum",
-    "Ebstein",
-    "Rede de Chiari",
-    "Crista terminal"
+    "Cor triatriatum; estenose mitral",
+    "Anel supravalvar; prolapso",
+    "Mixoma; endocardite",
+    "Trombo; embolia",
+    "Fossa oval; CIA"
    ],
    "correta": 0,
-   "explicacao": "Obstrução ao retorno.",
+   "explicacao": "Aurícula **abaixo** da membrana: **cor triatriatum**. No **anel supravalvar mitral**, a aurícula fica **acima**. Os dois causam **congestão** do pulmão com VE normal.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Estenose de veia pulmonar no adulto pode ocorrer após:",
+   "enunciado": "Homem com tosse e sangue 4 meses após ablação de fibrilação. TC: consolidação e septos só no lobo inferior esquerdo. O que rever?",
    "opcoes": [
-    "Ablação de fibrilação atrial",
-    "Colecistectomia",
-    "Angioplastia coronária",
-    "TAVI"
+    "Veia pulmonar desse lobo",
+    "Brônquio desse lobo",
+    "Artéria mamária",
+    "Seio coronário",
+    "Esôfago"
    ],
    "correta": 0,
-   "explicacao": "Complicação conhecida.",
+   "explicacao": "A **estenose** da veia dá **congestão** e **infarto** venoso local: confunde com **pneumonia**. **V/Q** mostra falha. **Stent** ou balão. **Fístula** com esôfago ocorre em **2 a 6 semanas**.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "A figura mostra VCS esquerda persistente com cateter. Essa veia drena tipicamente para:",
+   "enunciado": "Observe o cateter do lado esquerdo do coração. Antes de usar como acesso central, o que confirmar?",
    "opcoes": [
-    "Seio coronário (dilatado)",
-    "Átrio esquerdo sempre",
-    "Veia ázigo",
-    "VCI"
+    "Se drena no seio coronário",
+    "Se há pneumonia",
+    "Se a aorta é normal",
+    "Se o baço existe",
+    "Se há cálcio"
    ],
    "correta": 0,
-   "explicacao": "Raramente para o AE.",
+   "explicacao": "A **cava esquerda persistente** vai ao **seio coronário** dilatado e ao átrio direito. Em poucos casos, vai ao **esquerdo**: risco de êmbolo. Diferencial: **artéria** ou mediastino.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas",
    "img": {
     "src": "img/rx_tc_vcs_esquerda_persistente.jpg",
@@ -234,39 +252,42 @@
    }
   },
   {
-   "enunciado": "Anomalia venosa sistêmica mais comum:",
+   "enunciado": "Eco com seio coronário de 20 mm. Injeta-se soro agitado no braço esquerdo. O que aparece primeiro na anomalia mais provável?",
    "opcoes": [
-    "VCS esquerda persistente",
-    "Interrupção da VCI",
-    "Drenagem da VCI no AE",
-    "Ausência de VCS direita"
+    "Seio coronário",
+    "Átrio esquerdo",
+    "Aorta",
+    "Ventrículo esquerdo",
+    "Veia pulmonar"
    ],
    "correta": 0,
-   "explicacao": "Seio coronário dilatado.",
+   "explicacao": "A **cava superior esquerda** persistente (**0,3% a 0,5%**) enche o **seio** antes do átrio direito. Dificulta **marca-passo**. **Pressão alta** à direita também dilata o seio.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Continuação ázigo da VCI associa-se a:",
+   "enunciado": "TC: massa redonda ao lado da traqueia direita, que segue como vaso até o abdome, onde falta a cava no fígado. O que é?",
    "opcoes": [
-    "Heterotaxia com poliesplenia",
-    "Asplenia",
-    "Coarctação",
-    "Fallot"
+    "Ázigos no lugar da cava",
+    "Linfonodo",
+    "Aneurisma",
+    "Cisto broncogênico",
+    "Varizes"
    ],
    "correta": 0,
-   "explicacao": "Ázigo calibrosa.",
+   "explicacao": "A **continuação pela ázigos** leva o sangue das pernas à **cava superior**. Associa-se a **poliesplenia**. Importa para **cateter** pela virilha e filtro. As veias do **fígado** vão ao átrio.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "O esofagograma e a TC da figura mostram impressão posterior no esôfago por:",
+   "enunciado": "Observe a marca atrás do esôfago. Em arco à direita com subclávia esquerda aberrante, o que mais fecharia um anel?",
    "opcoes": [
-    "Artéria subclávia direita aberrante (lusória)",
-    "Duplo arco",
-    "Sling da pulmonar",
-    "Canal arterial"
+    "Ligamento arterial",
+    "Veia ázigos",
+    "Nervo vago",
+    "Timo",
+    "Ducto torácico"
    ],
    "correta": 0,
-   "explicacao": "Cruza atrás do esôfago.",
+   "explicacao": "Na **lusória** com arco à esquerda, não há anel. No arco à **direita** com subclávia **esquerda** aberrante, o **ligamento** à esquerda completa o anel: compressão da **traqueia**.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas",
    "img": {
     "src": "img/ef_tc_arteria_lusoria.jpg",
@@ -277,39 +298,42 @@
    }
   },
   {
-   "enunciado": "No duplo arco aórtico, geralmente:",
+   "enunciado": "Duplo arco em bebê. O cirurgião quer saber por que lado entrar. O que responder na maioria?",
    "opcoes": [
-    "O arco direito é maior e mais alto",
-    "O arco esquerdo é maior",
-    "Os dois são atrésicos",
-    "Não há compressão traqueal"
+    "Pela esquerda; o arco esquerdo é menor",
+    "Pela direita; o arco direito é menor",
+    "Pela esquerda; os arcos são iguais",
+    "Pelo esterno; sempre",
+    "Pelo pescoço; é alto"
    ],
    "correta": 0,
-   "explicacao": "Anel completo.",
+   "explicacao": "O arco **direito** é maior e mais **alto** em cerca de **70% a 80%**. Corta-se o **menor**, às vezes **atrésico** (só cordão). TC mostra cada arco com sua **carótida e subclávia**.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Sling da artéria pulmonar caracteriza-se por:",
+   "enunciado": "Bebê com chiado: vaso passa entre a traqueia e o esôfago. Que outra lesão da traqueia decide a cirurgia?",
    "opcoes": [
-    "Pulmonar esquerda nascendo da direita e passando entre traqueia e esôfago",
-    "Subclávia aberrante",
-    "Arco cervical",
-    "Ausência da pulmonar"
+    "Anéis completos com estenose longa",
+    "Traqueomalácia por refluxo",
+    "Divertículo",
+    "Pólipo",
+    "Fístula"
    ],
    "correta": 0,
-   "explicacao": "Anéis traqueais completos.",
+   "explicacao": "No **sling**, a pulmonar **esquerda** nasce da **direita**. Única que passa **entre** os dois: marca **anterior** no esôfago. **Anéis completos** em cerca de **metade**: traqueoplastia.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Interrupção do arco tipo B associa-se a:",
+   "enunciado": "Recém-nascido com choque ao fechar o canal: aorta termina após a carótida esquerda. Cálcio baixo. Qual o tipo e o gene?",
    "opcoes": [
-    "Deleção 22q11",
-    "Turner",
-    "Down",
-    "Marfan"
+    "B; 22q11",
+    "A; 7q11",
+    "C; trissomia 21",
+    "B; 45,X",
+    "A; 22q11"
    ],
    "correta": 0,
-   "explicacao": "Entre carótida e subclávia esquerdas.",
+   "explicacao": "**A**: depois da **subclávia**. **B**: entre **carótida e subclávia** (o mais comum e ligado a **DiGeorge**). **C**: entre as carótidas. **Prostaglandina** até operar. CIV é regra.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
@@ -333,15 +357,16 @@
    }
   },
   {
-   "enunciado": "Na PCA, o canal comunica:",
+   "enunciado": "TC de adulto: vaso curto com cálcio une a parte de baixo do istmo à origem da pulmonar esquerda. Em que sentido vai o jato na fase inicial?",
    "opcoes": [
-    "Face inferior do arco/istmo com a origem da pulmonar esquerda",
-    "Aorta ascendente com VCS",
-    "Aorta descendente com veia ázigo",
-    "Tronco braquiocefálico com pulmonar direita"
+    "Da aorta à pulmonar",
+    "Da pulmonar à aorta",
+    "Nos dois sentidos",
+    "Não há fluxo",
+    "Da aorta à veia"
    ],
    "correta": 0,
-   "explicacao": "Jato aorta-pulmonar.",
+   "explicacao": "É o **canal arterial**. O sentido **inverte** se houver **Eisenmenger**: pés **azuis**, mãos rosadas. Cálcio importa para o **oclusor**. Pequena bolsa sem fluxo: **divertículo**.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
@@ -365,15 +390,16 @@
    }
   },
   {
-   "enunciado": "Na RM/TC da figura, a coarctação localiza-se tipicamente:",
+   "enunciado": "Observe a coarctação. Que diferença há entre a forma do recém-nascido e a do adulto?",
    "opcoes": [
-    "No istmo",
-    "Na raiz",
-    "Na aorta abdominal",
-    "No arco proximal entre tronco e carótida"
+    "No bebê, depende do canal",
+    "No bebê, há entalhes nas costelas",
+    "No adulto, o arco é sempre ausente",
+    "No adulto, o canal está aberto",
+    "São iguais"
    ],
    "correta": 0,
-   "explicacao": "Justaductal.",
+   "explicacao": "A lesão é no **istmo**. **Bebê**: **choque** quando o **canal** fecha; arco **hipoplásico**. **Adulto**: pressão alta e **colaterais**. TC informa **diâmetros** para **stent**.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas",
    "img": {
     "src": "img/rm_tc_coarctacao_aorta.jpg",
@@ -384,147 +410,159 @@
    }
   },
   {
-   "enunciado": "Anomalia coronariana associada a morte súbita em jovens:",
+   "enunciado": "Atleta de 17 anos desmaia no jogo. TC: coronária esquerda nasce do seio direito e passa entre aorta e pulmonar. Conduta?",
    "opcoes": [
-    "Origem no seio oposto com trajeto interarterial",
-    "Trajeto pré-pulmonar",
-    "Trajeto retroaórtico da circunflexa",
-    "Dominância esquerda"
+    "Cirurgia",
+    "Observar",
+    "Só betabloqueador",
+    "Stent em todos",
+    "Antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Sobretudo coronária esquerda do seio direito.",
+   "explicacao": "A **esquerda** do seio **direito** com trajeto **interarterial** tem o maior risco. A **direita** do seio **esquerdo** é mais comum: depende de **isquemia** e sintomas. Afastar do esporte.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Sinais de alto risco em coronária com origem anômala:",
+   "enunciado": "Coronária direita anômala entre os vasos em mulher de 35 anos. Que descrição na TC pesa a favor de risco?",
    "opcoes": [
-    "Óstio em fenda, ângulo agudo e trajeto intramural",
-    "Trajeto retroaórtico",
-    "Óstio redondo amplo",
-    "Trajeto pré-pulmonar"
+    "Óstio em fenda e trecho na parede",
+    "Óstio redondo e ângulo reto",
+    "Trajeto atrás da aorta",
+    "Trajeto à frente da pulmonar",
+    "Cálcio leve na ponta"
    ],
    "correta": 0,
-   "explicacao": "Compressão.",
+   "explicacao": "**Fenda**, ângulo **agudo**, trecho **intramural** (elíptico) e longo. **Retroaórtico**, **pré-pulmonar** e **subpulmonar** costumam ser benignos. Somar **teste de isquemia**.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "ALCAPA no adulto mostra:",
+   "enunciado": "Mulher de 40 anos com sopro: coronária direita de 9 mm, colaterais no septo, e a esquerda ligada à artéria pulmonar. Para onde vai o sangue?",
    "opcoes": [
-    "Coronária direita muito dilatada e colaterais extensas",
-    "Coronárias normais",
-    "Ausência de coronária direita",
-    "Calcificação pericárdica"
+    "Da aorta à pulmonar",
+    "Da pulmonar para o VE",
+    "Da aorta para a esquerda",
+    "Do VD para a direita",
+    "Do átrio para a aorta"
    ],
    "correta": 0,
-   "explicacao": "Bland-White-Garland.",
+   "explicacao": "Na **ALCAPA**, a pressão baixa da **pulmonar** **rouba** sangue das coronárias. No **bebê**: infarto e insuficiência mitral. **Adulto**: sobrevive pelas **colaterais**; operar.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Fístulas coronarianas drenam mais frequentemente para:",
+   "enunciado": "TC: coronária direita dilatada e tortuosa até o seio coronário. Por que ela dilata?",
    "opcoes": [
-    "Câmaras ou vasos do lado direito",
-    "Aorta",
-    "Veias pulmonares",
-    "Átrio esquerdo apenas"
+    "Fluxo muito alto",
+    "Placa que estreita",
+    "Vasculite",
+    "Dissecção",
+    "Trombo antigo"
    ],
    "correta": 0,
-   "explicacao": "Baixa pressão.",
+   "explicacao": "A **fístula** drena para o lado **direito** em cerca de **90%**. **Roubo** de sangue, endocardite, **aneurisma**. Fechar se grande ou com sintomas. **Kawasaki**: aneurisma sem drenagem.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Shunt de Blalock-Taussig conecta:",
+   "enunciado": "Bebê com atresia pulmonar recebe tubo de 3,5 mm do tronco braquiocefálico à pulmonar. Piora súbita da cianose. O que pensar?",
    "opcoes": [
-    "Subclávia (ou tronco braquiocefálico) à artéria pulmonar",
-    "VCS à pulmonar",
-    "VCI às pulmonares",
-    "Aorta ascendente ao VD"
+    "Trombose do tubo",
+    "Excesso de fluxo",
+    "Pneumonia",
+    "Refluxo",
+    "Estenose mitral"
    ],
    "correta": 0,
-   "explicacao": "Paliação.",
+   "explicacao": "O **Blalock-Taussig** modificado leva sangue **sistêmico** ao pulmão. **Trombose** é emergência. Fluxo **demais**: edema e pulmão brilhante. Avaliar estenose na **ponta** da pulmonar.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Cirurgia de Glenn conecta:",
+   "enunciado": "Ventrículo único: primeira cirurgia ligou a cava superior à pulmonar; a segunda, a cava inferior. Quais os nomes?",
    "opcoes": [
-    "Veia cava superior à artéria pulmonar",
-    "VCI às pulmonares",
-    "Aorta à pulmonar",
-    "VD à pulmonar por conduto"
+    "Glenn; Fontan",
+    "Fontan; Glenn",
+    "Norwood; Rastelli",
+    "Mustard; Jatene",
+    "Ross; Glenn"
    ],
    "correta": 0,
-   "explicacao": "Fontan completa com a VCI.",
+   "explicacao": "O **Glenn** é feito por volta de **4 a 6 meses**; o **Fontan** com **2 a 4 anos**. O fluxo pulmonar fica **passivo**. A TC precisa encher as **duas** cavas.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Manobra de Lecompte, no switch arterial, coloca:",
+   "enunciado": "RM: as duas pulmonares passam à frente da aorta, uma de cada lado. Que cirurgia houve, e o que estreita com frequência?",
    "opcoes": [
-    "As artérias pulmonares à frente da aorta, 'montadas' sobre ela",
-    "A aorta à frente das pulmonares",
-    "A VCS no AE",
-    "As coronárias na pulmonar"
+    "Jatene; pulmonares",
+    "Fontan; o conduto da cava",
+    "Ross; a aorta nativa",
+    "Mustard; as cavas",
+    "Rastelli; a mitral"
    ],
    "correta": 0,
-   "explicacao": "Jatene.",
+   "explicacao": "A manobra de **Lecompte** faz parte da troca arterial (**Jatene**) na **transposição**. O estiramento causa **estenose** das pulmonares. Ver também **coronárias** e raiz **dilatada**.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Operações de Mustard e Senning fazem:",
+   "enunciado": "Adulto operado na infância por transposição tem edema da cabeça e braços. TC: túnel venoso estreito no átrio. Que operação foi, e que ventrículo bombeia para o corpo?",
    "opcoes": [
-    "Redirecionamento atrial com baffles",
-    "Troca das grandes artérias",
-    "Conduto VD-pulmonar",
-    "Fechamento de CIV"
+    "Mustard; direito",
+    "Jatene; esquerdo",
+    "Fontan; único",
+    "Ross; esquerdo",
+    "Glenn; direito"
    ],
    "correta": 0,
-   "explicacao": "Complicações: estenose e vazamento do baffle.",
+   "explicacao": "**Mustard/Senning** **trocam** os retornos dentro dos **átrios** com **túneis**. Complicações: **estenose**, **vazamento**, arritmia, falência do **VD** sistêmico e da **tricúspide**.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "MAPCAs são:",
+   "enunciado": "Atresia pulmonar com CIV: vasos tortos saem da descendente para os pulmões. O que a TC deve dizer de cada um?",
    "opcoes": [
-    "Colaterais aortopulmonares maiores na atresia pulmonar",
-    "Anomalias coronarianas",
-    "Veias anômalas",
-    "Shunts cirúrgicos"
+    "Origem, segmento e estenose",
+    "Só o número",
+    "Só o calibre da aorta",
+    "A idade do vaso",
+    "O fluxo em litros"
    ],
    "correta": 0,
-   "explicacao": "TC mapeia antes da unifocalização.",
+   "explicacao": "As **MAPCAs** suprem segmentos, sozinhas ou junto com as **pulmonares** nativas. A cirurgia de **unifocalização** precisa do **mapa**. **Estenose** protege de hipertensão pulmonar.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Operação de Ross consiste em:",
+   "enunciado": "Jovem operado de valva aórtica com a própria valva pulmonar. Que dois lugares vigiar?",
    "opcoes": [
-    "Autoenxerto pulmonar em posição aórtica e homoenxerto pulmonar",
-    "Troca mitral mecânica",
-    "Fontan",
-    "Switch atrial"
+    "Raiz da aorta e tubo pulmonar",
+    "Mitral e tricúspide",
+    "Coronária e veia cava",
+    "Canal e istmo",
+    "Septo e ponta"
    ],
    "correta": 0,
-   "explicacao": "Ross.",
+   "explicacao": "Na cirurgia de **Ross**, o **autoenxerto** pode **dilatar** na pressão da aorta; o **homoenxerto** pulmonar **estreita** e calcifica. Vantagem: **sem** anticoagulante e **cresce** na criança.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "Complicação a procurar após Fontan, além de trombose:",
+   "enunciado": "Homem de 26 anos com Fontan. A RM mostra nódulo de 2,5 cm no fígado com realce arterial e lavagem. Por que não chamar logo de hepatocarcinoma?",
    "opcoes": [
-    "Doença hepática associada ao Fontan e colaterais",
-    "Calcificação mitral",
-    "Coarctação nova",
-    "Estenose pulmonar valvar"
+    "Nódulo benigno também lava no Fontan",
+    "O fígado do Fontan é normal",
+    "O contraste não chega ao fígado",
+    "Jovem não tem câncer",
+    "A RM não vê fígado"
    ],
    "correta": 0,
-   "explicacao": "Avaliar fígado.",
+   "explicacao": "A congestão crônica gera **fibrose** e nódulos **hiperplásicos**, que podem ter **lavagem**. O **LI-RADS** **não** se aplica a doença **vascular**. **Alfafetoproteína** e biópsia.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   },
   {
-   "enunciado": "A diretriz ACC/AHA 2025 para adultos com cardiopatia congênita substituiu a de:",
+   "enunciado": "Mulher de 30 anos com transposição corrigida troca de serviço. Que mudança da diretriz de 2025 em relação à de 2018 interessa à imagem?",
    "opcoes": [
-    "2018",
-    "2008",
-    "2021",
-    "2023"
+    "Atualiza seguimento e reintervenção",
+    "Proíbe a TC",
+    "Dispensa o eco",
+    "Encerra o controle aos 30 anos",
+    "Limita-se a crianças"
    ],
    "correta": 0,
-   "explicacao": "Gurvitz 2025.",
+   "explicacao": "A **ACC/AHA 2025** (Gurvitz) substitui a de **2018**: imagem, intervalos e indicações em **coronária anômala**, coarctação, transposição e **Fallot**. O seguimento é por **toda a vida**.",
    "ref": "Webb & Higgins — Angio-TC das cardiopatias congênitas"
   }
  ],

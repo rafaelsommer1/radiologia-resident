@@ -4,27 +4,29 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — RM das cardiopatias congênitas.\n- Bissell MM, Raimondi F, Ait Ali L, et al. 4D flow cardiovascular magnetic resonance consensus statement: 2023 update. J Cardiovasc Magn Reson. 2023;25(1):40. doi:10.1186/s12968-023-00942-z\n- Kramer CM, Barkhausen J, Bucciarelli-Ducci C, et al. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1\n- Gurvitz M, Krieger EV, Fuller S, et al. 2025 ACC/AHA/HRS/ISACHD/SCAI guideline for the management of adults with congenital heart disease. Circulation. 2026;153(8):e115-e251. doi:10.1161/CIR.0000000000001402\n",
  "questoes": [
   {
-   "enunciado": "Principal vantagem da RM no seguimento das cardiopatias congênitas:",
+   "enunciado": "Paciente de 12 anos fará imagem do coração a cada 2 anos até os 60. O que pesa a favor da RM?",
    "opcoes": [
-    "Função e fluxo sem radiação ionizante",
-    "Melhor resolução espacial que a TC",
+    "Função e fluxo sem radiação",
     "Exame mais rápido",
-    "Dispensa sedação em lactentes"
+    "Melhor detalhe do cálcio",
+    "Menor custo",
+    "Não exige colaboração"
    ],
    "correta": 0,
-   "explicacao": "Exames repetidos ao longo da vida.",
+   "explicacao": "São mais de **20** exames. A **RM** dá volumes, **fluxo**, tecido e anatomia. Limites: tempo, **sedação**, metal. **TC** fica para perguntas pontuais.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "A figura mostra corte de quatro câmaras em SSFP. Essa sequência é usada principalmente para:",
+   "enunciado": "Observe o corte de quatro câmaras em cine. Para medir o volume do VD, que plano é usado, e qual o erro comum?",
    "opcoes": [
-    "Volumes, massa e fração de ejeção",
-    "Quantificar fluxo",
-    "Fibrose",
-    "Angiografia sem contraste das coronárias apenas"
+    "Eixo curto; errar o corte da base",
+    "Coronal; errar a ponta",
+    "Sagital; errar a aorta",
+    "Radial; errar o fígado",
+    "Axial único; errar o tempo"
    ],
    "correta": 0,
-   "explicacao": "Cine sangue claro.",
+   "explicacao": "A **SSFP** tem **sangue claro**. Somam-se as áreas no **eixo curto**. A **base** move-se na sístole: principal erro. No **VD** muito dilatado, o **axial** pode ser mais reprodutível.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas",
    "img": {
     "src": "img/rm_quatro_camaras_ssfp.jpg",
@@ -35,159 +37,172 @@
    }
   },
   {
-   "enunciado": "Sequência de RM que quantifica velocidade e fluxo:",
+   "enunciado": "Que medida só o contraste de fase dá, sem precisar de cálculo pelos volumes?",
    "opcoes": [
-    "Contraste de fase",
-    "Realce tardio",
-    "Sangue escuro",
-    "STIR"
+    "Fluxo para trás",
+    "Massa do VE",
+    "Espessura do septo",
+    "T2 do miocárdio",
+    "Fibrose"
    ],
    "correta": 0,
-   "explicacao": "Volume sistólico efetivo, Qp:Qs.",
+   "explicacao": "A **fase** do sinal é proporcional à **velocidade**. Multiplica-se pela **área**. Dá volume **para a frente e para trás**, **Qp:Qs** e velocidade de pico. O plano deve ser **perpendicular**.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Qp:Qs na RM é calculado como:",
+   "enunciado": "RM: pulmonar 105 mL por batimento, aorta 60 mL. Há CIA. Qual o Qp:Qs? E num canal arterial, a conta seria direta?",
    "opcoes": [
-    "Fluxo no tronco pulmonar dividido pelo fluxo na aorta",
-    "Volume do VE dividido pelo VD",
-    "Fração de ejeção do VD dividida pela do VE",
-    "Massa do VD dividida pela do VE"
+    "1,75; não",
+    "0,57; sim",
+    "1,75; sim",
+    "1,05; não",
+    "0,57; não"
    ],
    "correta": 0,
-   "explicacao": "Contraste de fase.",
+   "explicacao": "105 ÷ 60 = **1,75**. No **canal arterial**, o desvio fica **depois** da valva: o fluxo na **aorta** ascendente passa a ser o do **pulmão**. A conta se **inverte**.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Qp:Qs geralmente considerado significativo:",
+   "enunciado": "Mulher com CIA, Qp:Qs de 1,7, VD dilatado e pressão pulmonar normal. O que recomendar?",
    "opcoes": [
-    "1,5 ou mais",
-    "1,0",
-    "0,8",
-    "0,5"
+    "Fechar o defeito",
+    "Repetir em 10 anos",
+    "Só diurético",
+    "Transplante",
+    "Anticoagular"
    ],
    "correta": 0,
-   "explicacao": "Apoia fechamento de CIA com sobrecarga de VD.",
+   "explicacao": "**1,5** ou mais com **VD** sobrecarregado indica fechamento, mesmo com poucos **sintomas**. Antes, excluir **hipertensão pulmonar** grave e **veias** anômalas.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Em ausência de shunt e regurgitação, espera-se que:",
+   "enunciado": "RM sem shunt conhecido: VE ejeta 82 mL, VD 84, aorta 80 e pulmonar 124. O que está errado?",
    "opcoes": [
-    "Volumes sistólicos do VE e VD e fluxos aórtico e pulmonar sejam iguais",
-    "Fluxo pulmonar seja o dobro do aórtico",
-    "VD tenha o dobro do volume sistólico",
-    "Não haja relação"
+    "A medida da pulmonar",
+    "A medida do VE",
+    "Há CIA",
+    "Há CIV",
+    "Há insuficiência mitral"
    ],
    "correta": 0,
-   "explicacao": "Coerência interna.",
+   "explicacao": "Se houvesse **CIA**, o **VD** ejetaria também **124**. Só um valor destoa: **erro** de plano, limite de velocidade ou **fluxo de fundo**. A **coerência** interna deve ser feita sempre.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Sequência de sangue escuro é útil para:",
+   "enunciado": "Fallot com stent na pulmonar: a cine clara mostra buraco preto no local. Que sequência tentar?",
    "opcoes": [
-    "Paredes, vias aéreas e regiões com metal",
-    "Quantificar fluxo",
-    "Medir fração de ejeção",
-    "Mapas T1"
+    "Spin-eco de sangue escuro",
+    "Cine com mais ângulo",
+    "Eco de gradiente com TE longo",
+    "Difusão",
+    "Espectroscopia"
    ],
    "correta": 0,
-   "explicacao": "Menos afetada por metal.",
+   "explicacao": "O **spin-eco** refocaliza e sofre **menos** com metal; o **gradiente** sofre mais. Mesmo assim, a **luz do stent** se avalia melhor na **TC**. Também mostra **vias aéreas**.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Uma CIA causa sobrecarga de volume principalmente de:",
+   "enunciado": "RM: VD de 160 mL/m², átrio direito grande e VE normal, sem valva doente. Que defeito é o mais provável?",
    "opcoes": [
-    "Átrio e ventrículo direitos",
-    "Átrio e ventrículo esquerdos",
-    "Aorta",
-    "Veias pulmonares"
+    "CIA",
+    "CIV",
+    "Canal arterial",
+    "Estenose aórtica",
+    "Coarctação"
    ],
    "correta": 0,
-   "explicacao": "CIV e PCA sobrecarregam o lado esquerdo.",
+   "explicacao": "Sobrecarga **antes** da tricúspide: **CIA** ou **veia** anômala. **CIV** e **canal** dilatam o lado **esquerdo**. **Insuficiência pulmonar** e tricúspide também dilatam o VD.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Problema principal no adulto com tetralogia de Fallot corrigida:",
+   "enunciado": "Adulto com Fallot operado aos 2 anos com remendo na valva pulmonar. Por que a cine mostra VD enorme sem sopro forte?",
    "opcoes": [
-    "Insuficiência pulmonar com dilatação do VD",
-    "Estenose mitral",
-    "Coarctação",
-    "Insuficiência tricúspide primária"
+    "Refluxo livre",
+    "A CIV reabriu",
+    "A tricúspide fechou",
+    "A aorta estreitou",
+    "O VE falhou"
    ],
    "correta": 0,
-   "explicacao": "Após ampliação transanular.",
+   "explicacao": "Sem valva, o sangue volta com **baixa** velocidade: jato pouco visível. Só o **contraste de fase** mostra a fração (muitas vezes **30% a 50%**). **QRS acima de 180 ms**: arritmia.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Na tetralogia corrigida, a RM orienta principalmente:",
+   "enunciado": "Fallot corrigido: em 4 anos, o VD foi de 128 para 158 mL/m² e a ejeção de 50% para 44%. O que a tendência indica?",
    "opcoes": [
-    "O momento da troca valvar pulmonar",
-    "A troca mitral",
-    "O fechamento de CIA",
-    "A ablação de fibrilação atrial"
+    "Discutir a troca",
+    "Alta do serviço",
+    "Repetir em 10 anos",
+    "Fechar a CIA",
+    "Cirurgia da mitral"
    ],
    "correta": 0,
-   "explicacao": "Volumes do VD, fração regurgitante.",
+   "explicacao": "Trocar **antes** que o VD não volte ao normal: volume diastólico perto de **160**, sistólico perto de **80 mL/m²**, **sintomas**. A **mudança** pesa. Avaliar **coronária** perto da valva.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Após switch arterial (Jatene), complicação típica:",
+   "enunciado": "Vinte anos após troca arterial, dor ao exercício. A RM mostra falha de perfusão na parede anterior. Que passo da cirurgia explica?",
    "opcoes": [
-    "Estenose das artérias pulmonares e das coronárias reimplantadas",
-    "Estenose dos baffles atriais",
-    "VD sistêmico",
-    "Insuficiência tricúspide sistêmica"
+    "Reimplante das coronárias",
+    "Remendo no septo",
+    "Corte do canal",
+    "Túnel dos átrios",
+    "Fechamento do esterno"
    ],
    "correta": 0,
-   "explicacao": "Manobra de Lecompte.",
+   "explicacao": "As **coronárias** são transferidas para a nova aorta: **estenose** ou torção no óstio. Também: **pulmonares** estreitas, **raiz** dilatada. **TC** coronária no início da vida adulta.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Após Mustard/Senning, o ventrículo sistêmico é o:",
+   "enunciado": "Paciente de 42 anos com túnel atrial (Senning): VD de 130 mL/m², ejeção de 38%. Por que é grave?",
    "opcoes": [
-    "Ventrículo direito",
-    "Ventrículo esquerdo",
-    "Ventrículo único",
-    "Átrio direito"
+    "O VD sustenta o corpo",
+    "O VD bombeia ao pulmão",
+    "O VE falhou",
+    "A mitral está ausente",
+    "A aorta sai do VE"
    ],
    "correta": 0,
-   "explicacao": "Risco de disfunção.",
+   "explicacao": "O **VD** foi feito para baixa pressão: **falha** após décadas, com insuficiência **tricúspide**. **Morte súbita** por arritmia. Avaliar o **túnel** e vazamentos.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Transposição congenitamente corrigida caracteriza-se por:",
+   "enunciado": "Homem de 45 anos com bloqueio AV: a TC mostra o átrio direito ligado a ventrículo liso, e este à pulmonar. O que é?",
    "opcoes": [
-    "Dupla discordância com VD sistêmico",
-    "Concordância total",
-    "Ventrículo único",
-    "Atresia tricúspide"
+    "Dupla discordância",
+    "D-transposição comum",
+    "Fallot",
+    "Ebstein isolado",
+    "Truncus"
    ],
    "correta": 0,
-   "explicacao": "Ebstein da tricúspide e BAV associados.",
+   "explicacao": "É a transposição **congenitamente corrigida**: o sangue segue caminho **certo** por ventrículos **trocados**. **VD** é o sistêmico. **CIV**, estenose pulmonar, **Ebstein** e **bloqueio** progressivo.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "No Fontan, falha de sinal/realce no conduto na angio-RM com gadolínio pode ser:",
+   "enunciado": "Angio-RM de Fontan com falha no conduto. A sequência sem contraste mostra a luz toda clara. O que era?",
    "opcoes": [
-    "Mistura de sangue contrastado e não contrastado",
-    "Sempre trombo",
-    "Sempre tumor",
-    "Calcificação"
+    "Mistura de fluxo",
+    "Trombo",
+    "Estenose",
+    "Fístula",
+    "Metal"
    ],
    "correta": 0,
-   "explicacao": "Usar sequências sem contraste ou tardias.",
+   "explicacao": "O **gadolínio** chega só pela cava **superior**. Sequência **SSFP** ou fase **tardia** mostra a luz. **Trombo** aparece como falha em **todas**. Risco real: até **20%** em alguns grupos.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "No Fontan, além do conduto, deve-se avaliar:",
+   "enunciado": "Seguimento de Fontan há 15 anos. O protocolo cobre o conduto e o ventrículo. O que falta?",
    "opcoes": [
-    "Fígado (congestão, fibrose, nódulos) e colaterais",
-    "Apenas a valva aórtica",
-    "Apenas as coronárias",
-    "Pericárdio isolado"
+    "Fígado e colaterais",
+    "Joelhos",
+    "Seios da face",
+    "Tireoide",
+    "Cristalino"
    ],
    "correta": 0,
-   "explicacao": "Doença hepática associada.",
+   "explicacao": "**Congestão** gera **fibrose** e nódulos no fígado. **Colaterais** da aorta sobrecarregam o ventrículo; das veias, dão **cianose**. **Linfáticos** dilatados: bronquite plástica e perda de proteína.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
@@ -211,15 +226,16 @@
    }
   },
   {
-   "enunciado": "Após correção de coarctação com remendo, complicação típica na RM/TC (como no painel D da figura):",
+   "enunciado": "Observe a aorta após correção com remendo. Que parede cede e por quê?",
    "opcoes": [
-    "Aneurisma ou pseudoaneurisma",
-    "Estenose mitral",
-    "Trombose venosa",
-    "Pericardite"
+    "A oposta, mais elástica",
+    "O remendo, por derreter",
+    "A ascendente, por infecção",
+    "A do arco, por placa",
+    "Nenhuma; é pulso"
    ],
    "correta": 0,
-   "explicacao": "Também recoarctação.",
+   "explicacao": "A diferença de **rigidez** concentra a força na parede em frente: **aneurisma**, em parte silencioso. **Febre** ou sangue na tosse: pseudoaneurisma ou **fístula**. Controle com **RM**.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas",
    "img": {
     "src": "img/rm_tc_coarctacao_aorta.jpg",
@@ -230,39 +246,42 @@
    }
   },
   {
-   "enunciado": "Valva aórtica bicúspide associada a coarctação exige seguimento de:",
+   "enunciado": "Coarctação corrigida com stent há 10 anos, valva bicúspide. A RM do istmo é ótima. O que ainda pode levar à dissecção?",
    "opcoes": [
-    "Aorta ascendente",
-    "Veias pulmonares",
-    "Artérias renais apenas",
-    "Seio coronário"
+    "Ascendente dilatada",
+    "Subclávia",
+    "Veia cava",
+    "Pulmonar",
+    "Descendente baixa"
    ],
    "correta": 0,
-   "explicacao": "Aortopatia.",
+   "explicacao": "A **aortopatia** da **bicúspide** segue seu curso após a correção. Medir **raiz e ascendente** em cada exame. **Hipertensão** residual acelera.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Na anomalia de Ebstein, a RM quantifica:",
+   "enunciado": "RM de Ebstein antes da cirurgia em cone. Que volume o cirurgião mais quer saber?",
    "opcoes": [
-    "VD atrializado, VD funcional e insuficiência tricúspide",
-    "Apenas a valva aórtica",
-    "Coarctação",
-    "Fluxo coronário"
+    "Do VD que funciona",
+    "Do átrio esquerdo",
+    "Do pericárdio",
+    "Da aorta",
+    "Do fígado"
    ],
    "correta": 0,
-   "explicacao": "Planejamento do reparo em cone.",
+   "explicacao": "O **VD funcional** (abaixo dos folhetos) sustenta o reparo. Separar da parte **atrializada**. **Regurgitação**, ejeção dos **dois** ventrículos, **CIA**. O plano **axial** ajuda.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "A RM da figura mostra aneurisma do seio de Valsalva da válvula não coronariana para o AD, com valva bicúspide. A complicação temida é:",
+   "enunciado": "Observe a bolsa que sai do seio não coronariano. Dor súbita e sopro contínuo surgem. Para onde rompeu?",
    "opcoes": [
-    "Ruptura para câmara direita (fístula aorta-AD/VD)",
-    "Coarctação",
-    "Estenose mitral",
-    "Trombose de VCS"
+    "Átrio direito",
+    "Átrio esquerdo",
+    "Pericárdio",
+    "Ventrículo esquerdo",
+    "Mediastino"
    ],
    "correta": 0,
-   "explicacao": "Sobrecarga de volume.",
+   "explicacao": "O aneurisma do **seio de Valsalva** não coronariano rompe no átrio **direito**; o coronariano direito, no **VD**. **Fístula** com falência aguda. Fechar por **cateter** ou cirurgia.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas",
    "img": {
     "src": "img/rm_aneurisma_seio_valsalva.jpg",
@@ -273,27 +292,29 @@
    }
   },
   {
-   "enunciado": "Seios mais acometidos por aneurisma do seio de Valsalva:",
+   "enunciado": "Dos três seios da aorta, qual quase nunca forma aneurisma, e por quê?",
    "opcoes": [
-    "Coronariano direito e não coronariano",
-    "Coronariano esquerdo",
-    "Pulmonares",
-    "Seio coronário venoso"
+    "Esquerdo; fica longe do VD",
+    "Direito; tem mais músculo",
+    "Não coronariano; é menor",
+    "Todos formam igual",
+    "Direito; não tem coronária"
    ],
    "correta": 0,
-   "explicacao": "Rompem para câmaras direitas.",
+   "explicacao": "**Direito** (cerca de **70% a 90%**) e **não coronariano** ficam junto a **VD** e átrio direito. Falta de fusão da **média** com o **anel**. Mais comum em **asiáticos**, com **CIV**.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Vantagem do fluxo 4D sobre o contraste de fase 2D:",
+   "enunciado": "Observe o fluxo 4D. O exame terminou e o médico quer medir o fluxo numa veia não planejada. É possível?",
    "opcoes": [
-    "Medir fluxo em qualquer plano após a aquisição",
-    "Não precisar de ECG",
-    "Dispensar pós-processamento",
-    "Ter resolução maior que a TC"
+    "Sim; o volume inteiro foi medido",
+    "Não; é preciso novo plano",
+    "Só com contraste",
+    "Só na sístole",
+    "Não; mede só artérias"
    ],
    "correta": 0,
-   "explicacao": "Visualização de padrões.",
+   "explicacao": "O **4D** guarda velocidade em **três direções**, em todo o **volume** e ciclo. Desvantagens: **tempo**, menor resolução e pós-processamento. O **2D** segue padrão para um **só** vaso.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas",
    "img": {
     "src": "img/rm_fluxo_4d.jpg",
@@ -304,219 +325,237 @@
    }
   },
   {
-   "enunciado": "Na RM do Fontan, a angiografia em fase tardia ajuda a:",
+   "enunciado": "Angio-RM de Fontan: na primeira fase, conduto escuro; em 3 minutos, claro. Como laudar?",
    "opcoes": [
-    "Reduzir falsos defeitos por mistura de contraste",
-    "Medir o escore de cálcio",
-    "Avaliar a valva aórtica",
-    "Substituir o cine"
+    "Sem trombo; era mistura",
+    "Trombo agudo",
+    "Trombo crônico",
+    "Estenose crítica",
+    "Exame perdido"
    ],
    "correta": 0,
-   "explicacao": "Mistura de fluxo.",
+   "explicacao": "Na fase de **equilíbrio**, o contraste chega pelas **duas** cavas. Contraste que fica no **sangue** ajuda. Se a falha **persiste**, é **trombo**. Programar a fase tardia **sempre**.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Aplicação típica do fluxo 4D:",
+   "enunciado": "No Fontan, um pulmão recebe quase todo o sangue da cava inferior. Que exame mostra, e o que ocorre no outro?",
    "opcoes": [
-    "Distribuição do fluxo nos condutos de Fontan",
-    "Escore de cálcio",
-    "Mapas T2*",
-    "Biópsia guiada"
+    "Fluxo 4D; fístulas arteriovenosas",
+    "Cintilografia óssea; cálcio",
+    "TC sem contraste; enfisema",
+    "US; derrame",
+    "Radiografia; fibrose"
    ],
    "correta": 0,
-   "explicacao": "Também shunts complexos.",
+   "explicacao": "O pulmão sem sangue do **fígado** perde um fator que evita **fístulas**: **cianose**. O **4D** mostra a **distribuição** e ajuda a planejar a correção do conduto.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "O consenso de fluxo 4D de 2023:",
+   "enunciado": "Um serviço inicia fluxo 4D. Para que serve o consenso de 2023?",
    "opcoes": [
-    "Padroniza aquisição, pós-processamento e controle de qualidade",
-    "Proíbe o uso clínico",
-    "Trata apenas de TC",
-    "Substitui o ecocardiograma"
+    "Padronizar aquisição e controle",
+    "Definir preço",
+    "Substituir o eco",
+    "Proibir uso em crianças",
+    "Indicar cirurgia"
    ],
    "correta": 0,
-   "explicacao": "Bissell 2023.",
+   "explicacao": "O documento (Bissell, 2023) atualiza o de **2015**: sequência, **resolução**, correções, **qualidade** e lista de verificação. Facilita comparar **centros** e exames ao longo do tempo.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Pela atualização SCMR 2020, os protocolos de cardiopatia congênita:",
+   "enunciado": "O residente procura o protocolo de Fallot no documento da SCMR de 2020 e não acha. Por quê?",
    "opcoes": [
-    "Estão em documento separado",
-    "Foram excluídos da RM",
-    "Usam apenas TC",
-    "São idênticos aos de adultos"
+    "Está em documento separado",
+    "Fallot não se faz em RM",
+    "Foi retirado por erro",
+    "Só há em TC",
+    "Está no de fluxo 4D"
    ],
    "correta": 0,
-   "explicacao": "Kramer 2020.",
+   "explicacao": "A atualização de **2020** (Kramer) traz técnicas **gerais**, isquemia, massas e uma seção de **dispositivos**. **Congênita** tem texto **próprio**.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Erro de medida de fluxo por VENC abaixo da velocidade de pico causa:",
+   "enunciado": "Contraste de fase na coarctação: limite de 200 cm/s; o centro do jato aparece preto, cercado de branco. O que fazer?",
    "opcoes": [
-    "Aliasing",
-    "Artefato de suscetibilidade",
-    "Volume parcial",
-    "Artefato de dobra espacial apenas"
+    "Subir o limite para 400",
+    "Baixar o limite para 100",
+    "Repetir igual",
+    "Trocar a bobina",
+    "Dar contraste"
    ],
    "correta": 0,
-   "explicacao": "Ajustar VENC.",
+   "explicacao": "A velocidade **passou** do limite e o sinal **dobrou** para o lado oposto. Usar cerca de **10% a 25%** acima do pico. Limite **alto demais** aumenta o **ruído**.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Fluxo de fundo (background phase offset) afeta principalmente:",
+   "enunciado": "RM: fração regurgitante aórtica de 8% em valva normal no eco. O que verificar antes de laudar?",
    "opcoes": [
-    "Frações regurgitantes pequenas",
-    "Volumes ventriculares",
-    "Realce tardio",
-    "Massa do VE"
+    "Fluxo de fundo",
+    "Dose de contraste",
+    "Peso do paciente",
+    "Idade do aparelho",
+    "Função renal"
    ],
    "correta": 0,
-   "explicacao": "Checar coerência interna.",
+   "explicacao": "O **desvio de fase** de fundo soma pequeno erro em **todos** os quadros: muda frações **pequenas**. Medir no **centro** do ímã e corrigir com **fantoma** ou tecido parado.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Artefato de stent ou mola na RM pode:",
+   "enunciado": "RM: vaso some no local de mola metálica antiga. Os ramos depois dela têm fluxo normal. O que concluir?",
    "opcoes": [
-    "Simular estenose ou oclusão",
-    "Aumentar o fluxo medido",
-    "Não ter efeito",
-    "Melhorar a imagem"
+    "Artefato; confirmar com TC",
+    "Oclusão; operar",
+    "Trombo; anticoagular",
+    "Ausência congênita",
+    "Dissecção"
    ],
    "correta": 0,
-   "explicacao": "Confirmar com TC.",
+   "explicacao": "O metal cria **vazio** de sinal que simula **oclusão**. Fluxo normal **depois** torna isso improvável. Ver **radiografia** antes do exame ajuda a prever. **TC** esclarece.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Sedação em lactentes pode ser evitada em alguns casos com:",
+   "enunciado": "RM em bebê de 2 meses, estável. Como tentar evitar anestesia?",
    "opcoes": [
-    "Técnica de alimentar e embrulhar (feed and wrap)",
-    "Contraste iodado",
-    "Apneia prolongada",
-    "Aquisição em alto kV"
+    "Alimentar e envolver antes",
+    "Dar café à mãe",
+    "Usar campo de 7 T",
+    "Fazer sem protetor de ouvido",
+    "Prolongar o exame"
    ],
    "correta": 0,
-   "explicacao": "Recém-nascidos.",
+   "explicacao": "A técnica de **alimentar e envolver** funciona até cerca de **3 a 6 meses**, com exame **curto** e proteção **auditiva**. **Movimento livre** e quadros rápidos reduzem sedação depois.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Agente de gadolínio preferido:",
+   "enunciado": "Criança fará muitas RM com contraste. Que tipo de gadolínio, e por quê?",
    "opcoes": [
-    "Macrocíclico",
-    "Linear",
-    "Iodado",
-    "Bário"
+    "Macrocíclico; retém menos",
+    "Linear; é mais barato",
+    "Linear; sai pela bile",
+    "Macrocíclico; não sai",
+    "Qualquer; são iguais"
    ],
    "correta": 0,
-   "explicacao": "Segurança.",
+   "explicacao": "O **macrocíclico** prende melhor o metal: menos **depósito** e menor risco de **fibrose nefrogênica**. Usar só se **muda** a conduta: fluxo e função **não** precisam.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Na RM, a angio-RM sem contraste das coronárias é útil:",
+   "enunciado": "Menino de 10 anos com dúvida na origem da coronária. Qual exame começar, e qual se for preciso ver placa ou ramos finos?",
    "opcoes": [
-    "Em crianças e jovens, para origem e trajeto proximal sem radiação",
-    "Para escore de cálcio",
-    "Para placas distais",
-    "Para stents"
+    "RM sem contraste; TC",
+    "TC; RM",
+    "Cateterismo; RM",
+    "Cintilografia; TC",
+    "Eco pelo esôfago; PET"
    ],
    "correta": 0,
-   "explicacao": "TC tem maior resolução.",
+   "explicacao": "A **RM** com navegador mostra **origem** e trecho **proximal** sem radiação. A **TC** tem maior **resolução**: óstio em **fenda**, trecho na parede, **ramos** distais.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Para pesquisar shunt em VD dilatado sem causa aparente, o protocolo de RM deve incluir:",
+   "enunciado": "VD dilatado, eco sem defeito. A RM mostra Qp:Qs de 1,8. Que sequência não pode faltar para achar a causa?",
    "opcoes": [
-    "Qp:Qs e angio-RM das veias pulmonares (DVPAP)",
-    "Apenas realce tardio",
-    "Apenas T2*",
-    "Apenas perfusão"
+    "Angio-RM das veias pulmonares",
+    "Difusão do fígado",
+    "T2* do septo",
+    "Marcação do miocárdio",
+    "Espectroscopia"
    ],
    "correta": 0,
-   "explicacao": "Seio venoso.",
+   "explicacao": "**1,8** prova desvio. O **eco** perde **veia anômala** e **seio venoso**. Contar as **veias** e ver a **cava superior**. Se tudo normal com 1,0: valva, **arritmogênica** ou atleta.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Realce tardio na via de saída do VD em Fallot corrigido corresponde a:",
+   "enunciado": "Fallot corrigido: realce tardio na saída do VD. É infarto? O que muda se for extenso?",
    "opcoes": [
-    "Cicatriz cirúrgica (ventriculotomia, remendo)",
-    "Miocardite aguda",
-    "Amiloidose",
-    "Trombo"
+    "Não; mais arritmia",
+    "Sim; mais angina",
+    "Não; nada muda",
+    "Sim; cateterismo já",
+    "Não; indica infecção"
    ],
    "correta": 0,
-   "explicacao": "Marcador de risco arrítmico.",
+   "explicacao": "É **cicatriz** da cirurgia e do **remendo**. **Extensa**: arritmia **ventricular** e pior função. Realce na **inserção** do VD é comum. Realce no **VE** também pesa.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Após correção de drenagem venosa anômala total, complicação que a RM acompanha:",
+   "enunciado": "Drenagem anômala total corrigida há 5 meses: bebê com falta de ar. O que a imagem deve procurar?",
    "opcoes": [
-    "Estenose das veias pulmonares e anastomoses",
+    "Veias pulmonares estreitas",
     "Coarctação",
-    "Insuficiência aórtica",
-    "Estenose mitral reumática"
+    "Trombo na cava inferior",
+    "Fístula coronária",
+    "Estenose da pulmonar direita"
    ],
    "correta": 0,
-   "explicacao": "Pode ser progressiva.",
+   "explicacao": "A **estenose** das **veias** ou da junção ocorre em cerca de **10% a 20%**, em geral nos primeiros **6 meses**. Pode **progredir** para dentro do pulmão. **TC** é rápida.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Na RM congênita, a análise mais importante no seguimento é:",
+   "enunciado": "Fallot: VD de 142 mL/m² hoje. Há exame de 2 anos antes, com 121, em outro serviço. Antes de dizer que piorou, o que fazer?",
    "opcoes": [
-    "A tendência comparada com exames anteriores",
-    "Um valor isolado",
-    "A dose de radiação",
-    "O escore de cálcio"
+    "Medir os dois do mesmo modo",
+    "Ignorar o antigo",
+    "Usar a média",
+    "Repetir em 1 semana",
+    "Indicar cirurgia"
    ],
    "correta": 0,
-   "explicacao": "Tendência.",
+   "explicacao": "Incluir ou não **trabéculas** e escolha da **base** mudam **10% a 20%**. Reler o exame antigo com o **mesmo** método. A **tendência** real guia a troca da valva.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Shunt que sobrecarrega o átrio e ventrículo esquerdos:",
+   "enunciado": "RM: átrio e ventrículo esquerdos dilatados, VD normal, Qp:Qs de 2. Qual o desvio, e como separar as duas opções?",
    "opcoes": [
-    "CIV ou canal arterial",
-    "CIA",
-    "DVPAP",
-    "Seio venoso"
+    "CIV ou canal; aorta grande no canal",
+    "CIA ou veia; cava grande",
+    "CIV ou CIA; VD grande",
+    "Canal ou Fallot; ponta alta",
+    "Veia ou truncus; arco direito"
    ],
    "correta": 0,
-   "explicacao": "Shunt distal à mitral.",
+   "explicacao": "O sangue a mais volta às **veias pulmonares** e ao lado **esquerdo**. No **canal**, a **ascendente** leva fluxo alto; na **CIV**, a aorta é normal ou pequena.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "Antes do implante percutâneo de valva pulmonar em conduto, deve-se avaliar:",
+   "enunciado": "Antes de valva pulmonar por cateter em conduto: TC mostra coronária esquerda a 2 mm do conduto. Por que testar com balão?",
    "opcoes": [
-    "Risco de compressão coronariana",
-    "Valva mitral",
-    "Função renal apenas",
-    "Seio de Valsalva esquerdo"
+    "Pode fechar a coronária",
+    "Pode soltar trombo",
+    "Mede o fluxo",
+    "Mede o cálcio",
+    "Evita o contraste"
    ],
    "correta": 0,
-   "explicacao": "TC ou angiografia com balão.",
+   "explicacao": "O balão **simula** a expansão com **coronariografia** ao mesmo tempo. Compressão em cerca de **5%**: **contraindica**. TC ajuda a escolher quem tem risco e mede o conduto.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "No reparo de canal AV, complicação acompanhada pela RM:",
+   "enunciado": "Defeito do septo atrioventricular corrigido há 20 anos, com sopro sistólico na ponta. O que é mais provável?",
    "opcoes": [
-    "Insuficiência da valva AV esquerda",
-    "Estenose pulmonar valvar isolada",
+    "Refluxo na AV",
+    "Estenose pulmonar",
+    "CIV nova",
     "Coarctação",
-    "Aneurisma do seio de Valsalva"
+    "Prolapso da aórtica"
    ],
    "correta": 0,
-   "explicacao": "Também obstrução da via de saída do VE.",
+   "explicacao": "A valva **esquerda** tem **três** folhetos, com **fenda**: não é mitral normal. É a causa principal de **reoperação**. Depois: obstrução na **via de saída** longa do VE.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   },
   {
-   "enunciado": "A diretriz ACC/AHA 2025 para adultos com cardiopatia congênita substituiu a de:",
+   "enunciado": "Adulto com coarctação corrigida está há 9 anos sem imagem. O que dizem as diretrizes atuais (ACC/AHA 2025)?",
    "opcoes": [
-    "2018",
-    "2010",
-    "2020",
-    "2023"
+    "Seguimento por toda a vida",
+    "Alta se sem sintomas",
+    "Imagem só se pressão alta",
+    "Só radiografia",
+    "Só na gestação"
    ],
    "correta": 0,
-   "explicacao": "Gurvitz 2025.",
+   "explicacao": "Cardiopatia **corrigida** não é **curada**. RM ou TC **periódicas** mesmo sem sintomas. A diretriz substitui a de **2018** (Gurvitz) e organiza intervalos por **lesão** e gravidade.",
    "ref": "Webb & Higgins — RM das cardiopatias congênitas"
   }
  ],
