@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Intervenção no pâncreas.\n- Banks PA, Bollen TL, Dervenis C, et al. Classification of acute pancreatitis — 2012: revision of the Atlanta classification and definitions by international consensus. Gut. 2013;62(1):102-111. doi:10.1136/gutjnl-2012-302779\n- van Santvoort HC, Besselink MG, Bakker OJ, et al. A step-up approach or open necrosectomy for necrotizing pancreatitis. N Engl J Med. 2010;362(16):1491-1502. doi:10.1056/NEJMoa0908821\n- van Brunschot S, van Grinsven J, van Santvoort HC, et al. Endoscopic or surgical step-up approach for infected necrotising pancreatitis: a multicentre randomised trial. Lancet. 2018;391(10115):51-58. doi:10.1016/S0140-6736(17)32404-2\n- Arvanitakis M, Dumonceau JM, Albert J, et al. Endoscopic management of acute necrotizing pancreatitis: ESGE evidence-based multidisciplinary guidelines. Endoscopy. 2018;50(5):524-546. doi:10.1055/a-0588-5365\n",
  "questoes": [
   {
-   "enunciado": "TC (imagem): pancreatite intersticial edematosa com líquido peripancreático na 1ª semana. Nome da coleção:",
+   "enunciado": "Observe a TC da 1ª semana: pâncreas realça por inteiro, com líquido sem parede ao redor. Se houvesse falta de realce em parte do pâncreas, a coleção se chamaria:",
    "opcoes": [
-    "Coleção líquida aguda peripancreática",
+    "Coleção necrótica aguda",
+    "Coleção líquida aguda",
     "Pseudocisto",
     "Necrose encapsulada",
-    "Coleção necrótica aguda"
+    "Abscesso"
    ],
    "correta": 0,
-   "explicacao": "Atlanta.",
+   "explicacao": "Pancreatite **intersticial** até 4 semanas: **coleção líquida aguda**. Com **necrose**: **coleção necrótica aguda**. Após 4 semanas, com parede: **pseudocisto** e **necrose encapsulada**.",
    "ref": "Gore & Levine — Intervenção no pâncreas",
    "img": {
     "src": "img/abd_pa_aguda.jpg",
@@ -23,27 +24,29 @@
    }
   },
   {
-   "enunciado": "Tempo que define pseudocisto e necrose encapsulada:",
+   "enunciado": "TC no 16º dia após pancreatite intersticial: líquido em torno da cauda, sem cápsula completa. Chamar de pseudocisto é errado porque:",
    "opcoes": [
-    "Mais de 4 semanas",
-    "Mais de 48 horas",
-    "Mais de 6 meses",
-    "1 semana"
+    "Faltam tempo e parede",
+    "Falta gás",
+    "Falta sangue",
+    "Faltam detritos",
+    "Falta febre"
    ],
    "correta": 0,
-   "explicacao": "4 semanas.",
+   "explicacao": "O **pseudocisto** exige mais de **4 semanas** e **cápsula**. A maioria das coleções líquidas agudas **some** sozinha. O termo errado leva a drenagem **sem necessidade**.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "TC (imagem): coleção de parede bem definida, conteúdo líquido homogêneo, 6 semanas após pancreatite intersticial:",
+   "enunciado": "Observe a TC da coleção de 6 semanas. Antes de aceitar pseudocisto, que história é indispensável?",
    "opcoes": [
-    "Pseudocisto",
-    "Necrose encapsulada",
-    "Coleção necrótica aguda",
-    "Abscesso hepático"
+    "Pancreatite prévia",
+    "Viagem recente",
+    "Uso de anticoncepcional",
+    "Alergia alimentar",
+    "Cirurgia de tireoide"
    ],
    "correta": 0,
-   "explicacao": "Pseudocisto.",
+   "explicacao": "Sem **pancreatite** prévia, um cisto com parede pode ser neoplasia **mucinosa**. Pseudocisto verdadeiro é raro: muitos têm necrose ao redor. **RM** e amilase alta no líquido ajudam.",
    "ref": "Gore & Levine — Intervenção no pâncreas",
    "img": {
     "src": "img/abd_pseudocisto.jpg",
@@ -54,147 +57,159 @@
    }
   },
   {
-   "enunciado": "Coleção heterogênea com detritos após 4 semanas de pancreatite necrosante:",
+   "enunciado": "Seis semanas após necrose do pâncreas: coleção com cápsula, líquido e pedaços de gordura. Por que um dreno fino pode falhar?",
    "opcoes": [
-    "Necrose encapsulada (WON)",
-    "Pseudocisto",
-    "Coleção líquida aguda",
-    "Ascite"
+    "O sólido entope o dreno",
+    "O líquido coagula",
+    "A cápsula fecha o dreno",
+    "O pâncreas cresce",
+    "O dreno dissolve"
    ],
    "correta": 0,
-   "explicacao": "WON.",
+   "explicacao": "É **necrose encapsulada**. O **sólido** não sai por cateter fino: usar **calibre** maior, lavagem ou **necrosectomia**. No **pseudocisto**, só líquido, drenar basta.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Método melhor que a TC para mostrar detritos sólidos em coleção pancreática:",
+   "enunciado": "TC mostra coleção homogênea de 9 cm. O endoscopista precisa saber quanto sólido há. O melhor exame é:",
    "opcoes": [
-    "RM (ou US)",
+    "RM em T2",
+    "TC sem contraste",
     "Radiografia",
-    "Cintilografia",
-    "Angiografia"
+    "PET-CT",
+    "Trânsito"
    ],
    "correta": 0,
-   "explicacao": "Detritos.",
+   "explicacao": "A **TC** subestima o **sólido**. Em **T2**, ele é escuro dentro do líquido claro. **Ecoendoscopia** e US também mostram. A fração define se precisará de **necrosectomia**.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Gás em coleção necrótica sem intervenção prévia sugere:",
+   "enunciado": "Coleção necrótica com bolhas de gás no 20º dia, sem procedimento prévio. O paciente tem febre. Além de infecção, o que pode explicar o gás?",
    "opcoes": [
-    "Infecção",
-    "Normalidade",
-    "Pseudocisto estéril",
-    "Hemorragia"
+    "Fístula com o intestino",
+    "Contraste antigo",
+    "Gordura",
+    "Cálcio",
+    "Trombose"
    ],
    "correta": 0,
-   "explicacao": "Infecção.",
+   "explicacao": "**Gás** indica **infecção** ou **fístula** com cólon, duodeno ou estômago. Pode drenar sozinha para o estômago. A punção para cultura só se usa em caso **duvidoso**.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Principal indicação de intervenção na pancreatite necrosante:",
+   "enunciado": "Três pacientes com necrose encapsulada: A, sem sintomas, 12 cm; B, com febre e gás; C, com amilase alta. Quem precisa de intervenção?",
    "opcoes": [
-    "Necrose infectada",
-    "Coleção estéril assintomática grande",
-    "Edema peripancreático",
-    "Elevação de lipase"
+    "B",
+    "A",
+    "C",
+    "A e C",
+    "Todos"
    ],
    "correta": 0,
-   "explicacao": "Infecção.",
+   "explicacao": "**Infecção** é a principal indicação. **Tamanho** e amilase não são. Outras: obstrução do **estômago** ou da via biliar, dor persistente e ducto **desconectado** com sintomas.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Momento ideal da intervenção na necrose infectada:",
+   "enunciado": "Necrose infectada no 14º dia, com paciente estável em antibiótico. O que ganhamos ao esperar até a 4ª semana?",
    "opcoes": [
-    "Adiar até encapsulação (~4 semanas), se possível",
-    "Primeiras 24 horas",
-    "Nunca intervir",
-    "No dia do diagnóstico"
+    "Necrose encapsulada",
+    "Queda da amilase sérica",
+    "Queda da amilase",
+    "Fechamento do ducto",
+    "Menos contraste"
    ],
    "correta": 0,
-   "explicacao": "Tardia.",
+   "explicacao": "Com **encapsulação**, a necrose se separa e há menos **sangramento** e fístula. Se piora, **dreno** percutâneo antes. O ensaio **POINTER** (2021) mostrou que drenar já **não** foi melhor; 39% só com antibiótico.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Primeiro passo da abordagem step-up:",
+   "enunciado": "Na abordagem por etapas da necrose infectada, o dreno não basta em 72 horas. O passo seguinte é:",
    "opcoes": [
-    "Drenagem percutânea ou endoscópica transmural",
-    "Necrosectomia aberta",
-    "Pancreatectomia",
-    "Esplenectomia"
+    "Otimizar a drenagem",
+    "Laparotomia aberta imediata",
+    "Suspender o antibiótico",
+    "Pancreatectomia total",
+    "Embolização"
    ],
    "correta": 0,
-   "explicacao": "Step-up.",
+   "explicacao": "**Step-up**: drenar (pele ou estômago), **otimizar** o dreno e só então **necrosectomia** minimamente invasiva (retroperitoneal por vídeo ou endoscópica). A aberta tem mais falência de órgão.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "PANTER (2010) comparou step-up com:",
+   "enunciado": "O estudo PANTER (2010) comparou a abordagem em etapas com necrosectomia aberta. O resultado principal foi:",
    "opcoes": [
-    "Necrosectomia aberta primária",
-    "Antibiótico isolado",
-    "CPRE",
-    "Observação"
+    "Menos desfechos graves",
+    "Mais fístulas biliares",
+    "Mesma taxa em tudo",
+    "Mais mortes",
+    "Mais diabetes"
    ],
    "correta": 0,
-   "explicacao": "van Santvoort.",
+   "explicacao": "Complicação grave ou morte: **40%** nas etapas e **69%** na aberta. Também menos hérnia e **diabetes** novo. A **mortalidade** isolada foi parecida. Mudou a prática.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "No PANTER, fração tratada só com drenagem percutânea:",
+   "enunciado": "A família pergunta se o dreno poderá evitar a retirada da necrose. No PANTER, isso ocorreu em cerca de:",
    "opcoes": [
-    "Cerca de um terço",
+    "1 em cada 3",
+    "1 em cada 10",
+    "9 em cada 10",
     "Nenhum",
-    "Todos",
-    "Menos de 1%"
+    "2 em cada 3"
    ],
    "correta": 0,
-   "explicacao": "~35%.",
+   "explicacao": "**35%** foram tratados só com **drenagem** percutânea. Drenos **calibrosos**, lavados várias vezes ao dia e trocados aumentam a chance. Muita necrose e gás reduzem.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "TENSION (2018): endoscópica × cirúrgica step-up:",
+   "enunciado": "TENSION (2018): etapas por endoscopia ou por cirurgia. O que favoreceu a endoscopia?",
    "opcoes": [
-    "Sem diferença em complicações graves/morte; menos fístulas na endoscópica",
-    "Endoscópica muito mais letal",
-    "Cirúrgica sem fístulas",
-    "Ambas inferiores à aberta"
+    "Menos fístulas e menos internação",
+    "Menos mortes",
+    "Menos sangramento",
+    "Menos exames",
+    "Menor taxa de complicação grave"
    ],
    "correta": 0,
-   "explicacao": "van Brunschot.",
+   "explicacao": "Não houve diferença em **complicação grave ou morte** (43% e 45%). A endoscópica teve menos **fístula pancreática** e menos dias de hospital. A escolha depende do **local** da coleção.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Trajeto percutâneo preferido para drenagem de necrose pancreática:",
+   "enunciado": "Necrose infectada que desce pelo flanco esquerdo, longe do estômago. Por onde drenar e pensar na próxima etapa?",
    "opcoes": [
-    "Retroperitoneal pelo flanco esquerdo",
-    "Transpleural",
-    "Transvesical",
-    "Transretal"
+    "Flanco esquerdo",
+    "Pela frente, pelo cólon",
+    "Pelo reto",
+    "Pelo fígado",
+    "Pela via transpleural"
    ],
    "correta": 0,
-   "explicacao": "Retroperitoneal.",
+   "explicacao": "O trajeto **retroperitoneal** entre baço, rim e **cólon** não contamina o peritônio e serve de guia à **necrosectomia** por vídeo. Coleção **central** encostada no estômago: endoscopia.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Vantagem do trajeto retroperitoneal esquerdo:",
+   "enunciado": "Dreno de 14 Fr passado pela frente, através do peritônio. O cirurgião lamenta a via. Por quê?",
    "opcoes": [
-    "Evita o peritônio e permite necrosectomia videoassistida",
-    "Passa pelo cólon",
-    "É mais curto pelo fígado",
-    "Evita o rim sempre"
+    "Não guia a etapa por vídeo",
+    "Causa sempre pneumotórax",
+    "Causa pneumotórax",
+    "Impede antibiótico",
+    "Fecha o ducto"
    ],
    "correta": 0,
-   "explicacao": "VARD.",
+   "explicacao": "O **VARD** segue o trajeto do dreno pelo flanco **esquerdo**. A via anterior pode espalhar infecção e cruzar **alças**. Planejar a via com a equipe **antes**.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "TC (imagem) de controle após drenagem guiada: o que verificar no seguimento:",
+   "enunciado": "Observe a TC de controle após drenagem. A coleção não diminuiu e o dreno está no lugar, com débito de 5 mL. O próximo passo é:",
    "opcoes": [
-    "Posição do dreno e regressão da coleção",
-    "Densidade óssea",
-    "Calcificação vascular",
-    "Tamanho do baço"
+    "Trocar por dreno maior",
+    "Retirar o dreno",
+    "Dar alta",
+    "Só trocar antibiótico",
+    "Repetir em 30 dias"
    ],
    "correta": 0,
-   "explicacao": "Seguimento.",
+   "explicacao": "Débito **baixo** com coleção igual indica **entupimento** ou material sólido. Lavar, **trocar** por maior ou somar outro. Coleção que some e débito < 10 a 20 mL: pensar em **retirar**.",
    "ref": "Gore & Levine — Intervenção no pâncreas",
    "img": {
     "src": "img/tc_drenagem_abscesso.jpg",
@@ -205,51 +220,55 @@
    }
   },
   {
-   "enunciado": "Por que usar drenos calibrosos na necrose:",
+   "enunciado": "Dreno de 8 Fr em necrose infectada parou de drenar em 2 dias. O erro mais provável foi:",
    "opcoes": [
-    "Material necrótico espesso obstrui drenos finos",
-    "Para reduzir dor",
-    "Para evitar irrigação",
-    "Exigência legal"
+    "Calibre pequeno",
+    "Uso de TC",
+    "Antibiótico cedo",
+    "Via pelo flanco",
+    "Falta de heparina"
    ],
    "correta": 0,
-   "explicacao": "Calibre.",
+   "explicacao": "Restos **sólidos** pedem **12 a 14 Fr** ou mais, com troca progressiva até **20 a 28 Fr**, e **lavagem** com salina a cada 8 horas. Mais de um dreno permite irrigação contínua.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Débito alto e persistente rico em amilase pelo dreno sugere:",
+   "enunciado": "Coleção resolvida, mas o dreno segue com 250 mL por dia de líquido claro, com amilase de 40.000, há 5 semanas. O exame que define a causa é:",
    "opcoes": [
-    "Fístula pancreática / ducto desconectado",
-    "Fístula biliar",
-    "Ascite quilosa",
-    "Urinoma"
+    "Colangio-RM com secretina",
+    "TC sem contraste",
+    "Endoscopia alta",
+    "Cintilografia óssea",
+    "Cultura"
    ],
    "correta": 0,
-   "explicacao": "Fístula.",
+   "explicacao": "**Fístula** persistente sugere ducto lesado ou **desconectado**. A secretina mostra ducto e vazamento. **Prótese** se há continuidade; se desconectado, drenagem **interna** ou ressecção.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Síndrome do ducto desconectado: cenário típico:",
+   "enunciado": "Necrose do colo com cauda viva. Após retirar a prótese transmural, a coleção voltou em 1 mês. Uma opção para evitar isso é:",
    "opcoes": [
-    "Necrose do colo/corpo com cauda viável drenando para a coleção",
-    "Pâncreas divisum",
-    "IPMN",
-    "Lipomatose"
+    "Manter próteses plásticas",
+    "Repetir antibiótico",
+    "Embolizar a esplênica",
+    "Dieta sem gordura",
+    "Colecistectomia"
    ],
    "correta": 0,
-   "explicacao": "Desconexão.",
+   "explicacao": "No **ducto desconectado**, a cauda produz suco sem saída. **Próteses plásticas** duplo J transmurais mantêm o caminho. A metálica de aposição deve sair em **3 a 4 semanas**, pelo risco de sangrar.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Requisito para drenagem endoscópica transmural:",
+   "enunciado": "Observe a TC do pseudocisto junto ao estômago. Que distância entre a coleção e a luz é aceita para drenagem endoscópica?",
    "opcoes": [
-    "Coleção encapsulada adjacente ao estômago/duodeno",
-    "Coleção na pelve",
-    "Ascite livre",
-    "Coleção intra-hepática"
+    "Até cerca de 10 mm",
+    "Até 30 mm",
+    "Até 50 mm",
+    "Qualquer distância",
+    "Só se houver cálcio"
    ],
    "correta": 0,
-   "explicacao": "Adjacência.",
+   "explicacao": "Exige coleção **madura** e encostada, em geral **≤ 10 mm**. Ver também **varizes** e pseudoaneurisma no trajeto. Longe da parede: via **percutânea**.",
    "ref": "Gore & Levine — Intervenção no pâncreas",
    "img": {
     "src": "img/abd_pseudocisto.jpg",
@@ -260,15 +279,16 @@
    }
   },
   {
-   "enunciado": "Prótese metálica de aposição luminal (LAMS) permite:",
+   "enunciado": "Observe a TC com prótese de aposição entre estômago e coleção. Por que deve ser retirada em cerca de 4 semanas?",
    "opcoes": [
-    "Passar o endoscópio para necrosectomia direta",
-    "Embolizar artérias",
-    "Medir pressão portal",
-    "Biópsia hepática"
+    "Pode corroer um vaso",
+    "Dissolve após 4 semanas",
+    "Vira tumor",
+    "Fecha o piloro",
+    "Perde o brilho"
    ],
    "correta": 0,
-   "explicacao": "LAMS.",
+   "explicacao": "A prótese larga permite **necrosectomia** direta. Quando a cavidade some, a borda encosta em **vasos**: sangramento, enterro na parede. Fazer **TC** em 3 a 4 semanas para programar a retirada.",
    "ref": "Gore & Levine — Intervenção no pâncreas",
    "img": {
     "src": "img/tc_stent_axios_coledocoduodenal.jpg",
@@ -279,27 +299,29 @@
    }
   },
   {
-   "enunciado": "Achado de imagem a relatar antes de drenagem transgástrica:",
+   "enunciado": "TC antes de drenagem pelo estômago: veia esplênica trombosada e vasos tortuosos na parede gástrica. O alerta é:",
    "opcoes": [
-    "Vasos interpostos (varizes) e pseudoaneurisma",
-    "Densidade óssea",
-    "Tamanho da próstata",
-    "Volume tireoidiano"
+    "Sangramento de varizes",
+    "Embolia de gordura",
+    "Hérnia",
+    "Fístula biliar",
+    "Pneumotórax"
    ],
    "correta": 0,
-   "explicacao": "Segurança.",
+   "explicacao": "A trombose **esplênica** cria **varizes gástricas** no trajeto. Usar **ecoendoscopia** com Doppler para evitar vasos. **Pseudoaneurisma** deve ser embolizado **antes** de drenar.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "TC (imagem): pseudocisto com sangramento. Causa a pesquisar:",
+   "enunciado": "Observe a TC do pseudocisto com sangue. A fase arterial mostra foco redondo que realça. A ordem correta é:",
    "opcoes": [
-    "Pseudoaneurisma",
-    "Cálculo biliar",
-    "Lipoma",
-    "Baço acessório"
+    "Embolizar e depois drenar",
+    "Drenar e depois embolizar",
+    "Só drenar",
+    "Só observar",
+    "Operar sem imagem"
    ],
    "correta": 0,
-   "explicacao": "Pseudoaneurisma.",
+   "explicacao": "**Drenar** antes tira a compressão e pode causar hemorragia **fatal**. A **embolização** resolve a maioria. Sem foco: sangramento **venoso** ou da parede, com vigilância.",
    "ref": "Gore & Levine — Intervenção no pâncreas",
    "img": {
     "src": "img/tc_pseudocisto_hemorragico.jpg",
@@ -310,87 +332,94 @@
    }
   },
   {
-   "enunciado": "Artéria mais frequentemente envolvida por pseudoaneurisma na pancreatite:",
+   "enunciado": "Hemorragia em pancreatite. Se só um vaso puder ser examinado primeiro na arteriografia, qual tem maior chance?",
    "opcoes": [
     "Esplênica",
     "Renal",
-    "Femoral",
-    "Ilíaca"
+    "Mesentérica inferior",
+    "Gástrica esquerda",
+    "Lombar"
    ],
    "correta": 0,
-   "explicacao": "Esplênica.",
+   "explicacao": "A **esplênica** corre junto ao pâncreas. Seguem **gastroduodenal** e pancreaticoduodenais. A **angio-TC** antes guia o cateter. O suco pancreático **digere** a parede do vaso.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Tratamento de escolha do pseudoaneurisma pancreático sangrante:",
+   "enunciado": "Pseudoaneurisma da artéria hepática comum após pancreatite. Fechar o vaso com molas é ruim aqui. A alternativa é:",
    "opcoes": [
-    "Embolização angiográfica",
-    "Observação",
-    "Drenagem percutânea",
-    "CPRE"
+    "Stent revestido",
+    "Balão simples",
+    "Heparina",
+    "Stent biliar",
+    "Radioterapia"
    ],
    "correta": 0,
-   "explicacao": "Embolização.",
+   "explicacao": "A **embolização** é o padrão na esplênica e na gastroduodenal, com molas **dos dois lados**. Na **hepática**, o stent **revestido** mantém o fluxo. **Trombina** direta é outra opção.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Trombose da veia esplênica na pancreatite causa:",
+   "enunciado": "Pancreatite crônica, fígado normal, varizes só no fundo do estômago, com sangramento repetido. O tratamento que resolve é:",
    "opcoes": [
-    "Hipertensão portal segmentar com varizes gástricas",
-    "Ascite quilosa",
-    "Budd-Chiari",
-    "Hidronefrose"
+    "Esplenectomia",
+    "TIPS",
+    "Transplante",
+    "Beta-bloqueador isolado",
+    "Ligadura do ducto"
    ],
    "correta": 0,
-   "explicacao": "Sinistra.",
+   "explicacao": "A hipertensão **esquerda** vem de trombose da **esplênica**: sangue do baço passa pelas gástricas curtas. A porta é **normal**: TIPS não ajuda. **Esplenectomia** ou embolização esplênica resolvem.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Método de escolha para biópsia de massa pancreática:",
+   "enunciado": "Massa de 3 cm na cabeça do pâncreas, limítrofe. É preciso histologia. Por que preferir ecoendoscopia à via pela pele?",
    "opcoes": [
-    "Punção guiada por ecoendoscopia",
-    "Biópsia cirúrgica aberta",
-    "CPRE com escova obrigatória",
-    "Biópsia transretal"
+    "Menor risco de semear",
+    "Não usa nenhuma agulha",
+    "Trata o tumor",
+    "Dispensa sedação",
+    "Vê metástases do pulmão"
    ],
    "correta": 0,
-   "explicacao": "EUS-FNA/FNB.",
+   "explicacao": "A agulha passa pelo **duodeno**, que sairá na cirurgia. Agulha de **histologia** (FNB) dá mais tecido para teste **molecular**. Sensibilidade de 85 a 90%: resultado **negativo** não afasta.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Quando preferir biópsia percutânea no câncer de pâncreas:",
+   "enunciado": "Massa no corpo do pâncreas e lesão de 2 cm no segmento V do fígado. Qual alvo biopsiar?",
    "opcoes": [
-    "Metástase hepática acessível (diagnóstico e estadiamento)",
-    "Massa pequena na cabeça sem metástase",
-    "Sempre",
-    "Nunca"
+    "A lesão do fígado",
+    "A massa do pâncreas",
+    "O baço",
+    "Um linfonodo inguinal",
+    "As duas, sempre"
    ],
    "correta": 0,
-   "explicacao": "Metástase.",
+   "explicacao": "Uma punção na **metástase** dá diagnóstico e **estádio** IV. A via é simples por **US**. Biopsiar só o pâncreas deixaria a dúvida. O tecido serve também a **BRCA** e outros alvos.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Biópsia é necessária antes de:",
+   "enunciado": "Dois pacientes com imagem típica de câncer do pâncreas: um vai direto à cirurgia; outro fará quimioterapia antes. Quem precisa de biópsia?",
    "opcoes": [
-    "Terapia neoadjuvante",
-    "Toda colecistectomia",
-    "CPRM",
-    "US de controle"
+    "Só o da quimioterapia",
+    "Só o da cirurgia",
+    "Os dois",
+    "Nenhum",
+    "Só se o CA 19-9 for normal"
    ],
    "correta": 0,
-   "explicacao": "Neoadjuvância.",
+   "explicacao": "Lesão **ressecável** e típica pode ir à cirurgia **sem** histologia. Antes de **neoadjuvância** ou tratamento paliativo, é **obrigatória**. Na dúvida com pancreatite **autoimune**, também.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "TC (imagem): bloqueio do plexo celíaco em câncer de pâncreas. Localização do plexo:",
+   "enunciado": "Observe a TC do bloqueio celíaco. A ponta da agulha deve ficar, em relação à aorta e ao diafragma:",
    "opcoes": [
-    "Em torno da origem do tronco celíaco, anterior à aorta (T12-L1)",
-    "No hilo renal",
-    "Na pelve",
-    "Junto ao baço"
+    "À frente da aorta e do diafragma",
+    "Atrás da aorta, no canal",
+    "À direita da cava",
+    "Dentro do pâncreas",
+    "Atrás dos corpos vertebrais"
    ],
    "correta": 0,
-   "explicacao": "Plexo.",
+   "explicacao": "O **plexo celíaco** cerca o tronco celíaco, em **T12-L1**, **à frente** da aorta e dos pilares. **Atrás** dos pilares, atinge os **nervos esplâncnicos**, opção quando tumor ocupa o plexo.",
    "ref": "Gore & Levine — Intervenção no pâncreas",
    "img": {
     "src": "img/tc_bloqueio_celiaco.jpg",
@@ -401,51 +430,55 @@
    }
   },
   {
-   "enunciado": "Agente neurolítico habitual na neurólise celíaca:",
+   "enunciado": "Dor por câncer de pâncreas sem controle com opioide. Um teste com anestésico deu alívio por 1 dia. Para alívio de meses, injeta-se:",
    "opcoes": [
-    "Álcool absoluto (ou fenol)",
-    "Gadolínio",
-    "Bário",
-    "Iodo radioativo"
+    "Álcool absoluto",
+    "Corticoide isolado",
+    "Mais lidocaína",
+    "Contraste",
+    "Salina gelada"
    ],
    "correta": 0,
-   "explicacao": "Álcool.",
+   "explicacao": "O **álcool** (50 a 100%) ou **fenol** destrói as fibras. Alívio em 70 a 90%, por **3 a 6 meses**. O álcool **dói**: dar anestésico antes. Em pancreatite **crônica**, o efeito é menor e mais curto.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Efeitos colaterais esperados e transitórios da neurólise celíaca:",
+   "enunciado": "Após neurólise celíaca, o paciente tem diarreia e tontura ao se levantar. A explicação é:",
    "opcoes": [
-    "Hipotensão ortostática e diarreia",
-    "Hipertensão e constipação",
-    "Febre alta",
-    "Hipoglicemia"
+    "Bloqueio do simpático",
+    "Hemorragia",
+    "Infecção do plexo",
+    "Lesão do cólon",
+    "Alergia ao álcool"
    ],
    "correta": 0,
-   "explicacao": "Simpático.",
+   "explicacao": "Sem **simpático**, os vasos do abdome dilatam (**hipotensão** postural) e o **parassimpático** predomina (**diarreia**). Duram dias. Dar **volume** antes. Queda da hemoglobina exige TC.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Complicação rara e grave da neurólise celíaca:",
+   "enunciado": "Neurólise celíaca por trás. Horas depois, o paciente não move as pernas. O mecanismo é:",
    "opcoes": [
-    "Paraplegia por lesão da artéria de Adamkiewicz",
-    "Pneumotórax hipertensivo comum",
-    "Infarto do miocárdio",
-    "Cegueira"
+    "Isquemia da medula",
+    "Fratura vertebral",
+    "Hérnia de disco",
+    "Acidente vascular cerebral",
+    "Hipocalemia"
    ],
    "correta": 0,
-   "explicacao": "Rara.",
+   "explicacao": "O álcool pode atingir ou contrair a artéria de **Adamkiewicz** (T8 a L1, mais à esquerda). É raro (< 1%). A via **anterior** e testar com contraste reduzem o risco.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Por que misturar contraste ao álcool na neurólise:",
+   "enunciado": "Observe a TC da neurólise. O álcool foi misturado a contraste, que se espalhou só à esquerda da aorta. O que fazer?",
    "opcoes": [
-    "Conferir a distribuição em torno do tronco celíaco",
-    "Aumentar o efeito",
-    "Reduzir a dor",
-    "Evitar hipotensão"
+    "Injetar também à direita",
+    "Encerrar, basta um lado",
+    "Retirar o álcool",
+    "Dobrar a dose à esquerda",
+    "Dar heparina"
    ],
    "correta": 0,
-   "explicacao": "Distribuição.",
+   "explicacao": "O **contraste** mostra a distribuição. Alívio é maior quando o álcool cerca o tronco celíaco dos **dois** lados. Também revela injeção em **vaso** ou no psoas.",
    "ref": "Gore & Levine — Intervenção no pâncreas",
    "img": {
     "src": "img/tc_ca_pancreas_dor.jpg",
@@ -456,75 +489,81 @@
    }
   },
   {
-   "enunciado": "Via de neurólise celíaca guiada por ecoendoscopia:",
+   "enunciado": "A ecoendoscopia faz a neurólise celíaca pela parede do estômago. Qual vantagem essa via tem sobre a posterior?",
    "opcoes": [
-    "Transgástrica",
-    "Transvaginal",
-    "Transpleural",
-    "Transretal"
+    "Não passa perto da medula",
+    "Dispensa sedação",
+    "Usa menos álcool sempre",
+    "Alívio definitivo",
+    "Não precisa de jejum"
    ],
    "correta": 0,
-   "explicacao": "EUS.",
+   "explicacao": "A via **transgástrica** chega pela **frente**, com Doppler. Pode ser feita junto com a **punção** do tumor. Efeitos como diarreia e hipotensão ocorrem do mesmo modo.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Atlanta revisada: gravidade grave definida por:",
+   "enunciado": "Pancreatite com creatinina de 3 mg/dL por 5 dias. A TC mostra só edema. Pela Atlanta revisada, é:",
    "opcoes": [
-    "Falência orgânica persistente (> 48 h)",
-    "Lipase > 10 vezes",
-    "Pâncreas > 3 cm",
-    "Presença de cálculo"
+    "Grave",
+    "Leve",
+    "Moderadamente grave",
+    "Indefinida sem necrose",
+    "Leve, pois não há coleção"
    ],
    "correta": 0,
-   "explicacao": "Banks 2013.",
+   "explicacao": "A **falência de órgão** por mais de **48 horas** define **grave**, com ou sem **necrose**. A imagem não basta. Escore de **Marshall** ≥ 2: rim, pulmão ou circulação.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Atlanta revisada: moderadamente grave:",
+   "enunciado": "Pancreatite com coleção necrótica estéril e sem falência de órgão. Pela Atlanta revisada:",
    "opcoes": [
-    "Falência orgânica transitória e/ou complicações locais",
-    "Sem complicação",
-    "Falência persistente",
-    "Óbito"
+    "Moderada",
+    "Leve",
+    "Grave",
+    "Crítica",
+    "Sem classe"
    ],
    "correta": 0,
-   "explicacao": "Gravidade.",
+   "explicacao": "Complicação **local** ou falência que dura **< 48 horas** é **moderadamente grave**. **Leve** não tem nenhuma das duas. \"Crítica\" é de outra classificação, com necrose **infectada** e falência.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Coleção líquida aguda peripancreática estéril e assintomática:",
+   "enunciado": "Coleção líquida de 8 cm no 6º dia, sem febre, e o paciente come bem. O colega quer puncionar. O risco de puncionar é:",
    "opcoes": [
-    "Não drenar",
-    "Drenar sempre",
-    "Ressecar",
-    "Embolizar"
+    "Infectar coleção estéril",
+    "Curar cedo demais",
+    "Causar diabetes",
+    "Romper o baço",
+    "Criar pseudocisto calcificado"
    ],
    "correta": 0,
-   "explicacao": "Conservador.",
+   "explicacao": "A maioria das coleções **agudas** some. Punção ou dreno pode levar **bactéria**. Controlar por imagem só se há sintoma. **Tamanho** não é indicação.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "ESGE 2018 sobre necrose infectada:",
+   "enunciado": "Necrose infectada. Segundo a ESGE (2018), qual primeira intervenção escolher se a coleção está encapsulada e colada ao estômago?",
    "opcoes": [
-    "Adiar até encapsulação e usar step-up minimamente invasivo",
-    "Necrosectomia aberta precoce",
-    "Drenagem cirúrgica imediata",
-    "Antibiótico profilático para todos"
+    "Drenagem endoscópica",
+    "Necrosectomia aberta",
+    "Pancreatectomia distal",
+    "Só dieta",
+    "Embolização"
    ],
    "correta": 0,
-   "explicacao": "Arvanitakis.",
+   "explicacao": "A **ESGE** apoia adiar por **4 semanas** se possível e começar por drenagem **endoscópica** ou **percutânea**, conforme o local. **Necrosectomia** depois, só se não melhorar.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   },
   {
-   "enunciado": "Complicação típica da drenagem endoscópica com LAMS:",
+   "enunciado": "Terceira semana de prótese metálica entre estômago e necrose. Vômito com sangue e queda da pressão. Que exame pedir?",
    "opcoes": [
-    "Sangramento (pseudoaneurisma)",
-    "Pneumotórax",
-    "Fratura costal",
-    "Hidronefrose"
+    "Angio-TC",
+    "Radiografia",
+    "Colangio-RM",
+    "US",
+    "Trânsito"
    ],
    "correta": 0,
-   "explicacao": "LAMS.",
+   "explicacao": "**Pseudoaneurisma** ou vaso corroído pela borda da **prótese** é a complicação temida. **Angio-TC** localiza; **embolização** trata. Retirar a prótese sem embolizar pode piorar.",
    "ref": "Gore & Levine — Intervenção no pâncreas"
   }
  ],
