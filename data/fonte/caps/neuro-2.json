@@ -4,15 +4,16 @@
    "id": "img-lad",
    "tema": "Trauma · lesão axonal difusa",
    "modalidade": "RM",
-   "enunciado": "Jovem após acidente de moto em alta velocidade, com Glasgow 6 e TC inicial quase normal. RM no 3º dia (T1, FLAIR, difusão e T2*). Diagnóstico mais provável:",
+   "enunciado": "Observe as lesões no T2*, FLAIR e difusão. O paciente segue em coma. Que local de lesão adicional mais pioraria o prognóstico?",
    "opcoes": [
-    "Lesão axonal difusa",
-    "Hematoma subdural crônico",
-    "Encefalopatia hipóxico-isquêmica",
-    "Esclerose múltipla"
+    "Parte dorsal do tronco",
+    "Lobo frontal",
+    "Joelho do caloso",
+    "Polo temporal",
+    "Centro semioval"
    ],
    "correta": 0,
-   "explicacao": "Coma desproporcional à TC, com focos de hipossinal em T2* (micro-hemorragias) e alteração no joelho do corpo caloso e na transição córtico-subcortical: lesão axonal difusa. Locais típicos: junção substância branca-cinzenta, corpo caloso (esplênio mais que joelho) e tronco dorsolateral.",
+   "explicacao": "A classificação de **Adams** vai de **lobar** (1) a **corpo caloso** (2) e **tronco** (3). Lesão **bilateral** da ponte ou mesencéfalo pesa mais. TC quase normal com coma sugere **lesão axonal**.",
    "novidade": "A sequência de suscetibilidade magnética (SWI) detecta várias vezes mais micro-hemorragias que o gradiente-eco convencional (T2*) e é hoje a sequência recomendada na suspeita de lesão axonal.",
    "img": {
     "src": "img/neuro_lad.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Motociclista com Glasgow baixo. A TC mostra pequena hiperdensidade junto ao corpo caloso, que aumenta pouco em 6 h. Hipótese principal e próximo exame:",
+   "enunciado": "Observe o pequeno foco denso junto ao corpo caloso. A TC de 6 horas pouco mudou, e o coma persiste. O que explica a diferença entre imagem e clínica?",
    "opcoes": [
-    "Lesão axonal difusa; RM com SWI",
-    "Contusão cortical isolada; nenhum exame",
-    "Hematoma epidural; cirurgia imediata",
-    "Hemorragia hipertensiva; angiografia"
+    "A TC perde muitas lesões",
+    "O paciente está sedado apenas",
+    "Há hidrocefalia tardia",
+    "O foco é cálcio antigo",
+    "O sangue já foi absorvido"
    ],
    "correta": 0,
-   "explicacao": "A TC subestima a lesão axonal difusa; a SWI mostra as micro-hemorragias.",
+   "explicacao": "Na lesão **axonal difusa**, a TC pode ser **normal** em mais da metade. A **RM** com **SWI**, **difusão** e **FLAIR** revela a carga. Hemorragia **intraventricular** no trauma é pista indireta.",
    "ref": "Osborn — Efeitos primários do trauma no SNC",
    "img": {
     "src": "img/neuro_lad_tc_6h.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Idosa após queda. A TC mostra faixa hiperdensa paralela à foice à esquerda, sem cruzar a linha média. Diagnóstico:",
+   "enunciado": "Observe a faixa densa ao lado da foice. Como separá-la da foice normal densa do idoso?",
    "opcoes": [
-    "Hematoma subdural parafalcino",
-    "Hemorragia subaracnóidea aneurismática",
-    "Foice calcificada normal",
-    "Hematoma epidural do vértex"
+    "É assimétrica",
+    "É simétrica e fina",
+    "Tem cálcio no centro",
+    "Entra em todos os sulcos",
+    "Realça com contraste"
    ],
    "correta": 0,
-   "explicacao": "Subdural pode seguir a foice e o tentório.",
+   "explicacao": "O **subdural** parafalcino tem lado **medial** reto e lado **lateral** convexo ou irregular. A **foice** é fina e simétrica. Na hemorragia **subaracnóidea**, o sangue entra nos **sulcos**. Na criança pequena, pensar em **maus-tratos**.",
    "ref": "Osborn — Efeitos primários do trauma no SNC",
    "img": {
     "src": "img/neuro_hsd_parafalcino.jpg",
@@ -61,15 +64,16 @@
    }
   },
   {
-   "enunciado": "TC após trauma mostra sangue no plexo coroide esquerdo, ausente em exame semanas antes. Por que comparar com exames antigos?",
+   "enunciado": "Observe o sangue no plexo do átrio esquerdo. Sem exame antigo, que medida ajudaria a separar de calcificação?",
    "opcoes": [
-    "Porque o plexo do átrio calcifica normalmente e pode simular sangue",
-    "Porque o plexo nunca sangra",
-    "Para medir a pressão intracraniana",
-    "Para excluir hidrocefalia congênita"
+    "Densidade em UH",
+    "Diâmetro do átrio",
+    "Largura do sulco",
+    "Índice de Evans",
+    "Espessura da foice"
    ],
    "correta": 0,
-   "explicacao": "Calcificação fisiológica do plexo é comum.",
+   "explicacao": "**Cálcio** costuma passar de **100 UH**, é grumoso e muitas vezes **bilateral**. **Sangue**: **50 a 80 UH** e muda no controle. A comparação com exame **antigo** resolve. Sangue no ventrículo pode indicar **lesão axonal**.",
    "ref": "Osborn — Efeitos primários do trauma no SNC",
    "img": {
     "src": "img/neuro_hemorragia_plexo_coroide_trauma.jpg",
@@ -80,15 +84,16 @@
    }
   },
   {
-   "enunciado": "Na lesão axonal difusa, a sequência mais sensível para micro-hemorragias é:",
+   "enunciado": "Trauma grave: a SWI mostra 20 focos e o T2* convencional do mesmo dia, 8. Qual a leitura correta?",
    "opcoes": [
-    "SWI",
-    "T1 sem contraste",
-    "Difusão",
-    "FLAIR"
+    "A SWI vê focos menores",
+    "Houve novo sangramento",
+    "O T2* está errado e deve ser refeito",
+    "São artefatos de osso",
+    "São veias normais"
    ],
    "correta": 0,
-   "explicacao": "SWI > T2* convencional.",
+   "explicacao": "A **SWI** usa **magnitude e fase**, em 3D, e detecta mais **micro-hemorragias**. Seguir lesões com a **mesma** sequência. **Veias** são lineares em cortes seguidos. Lesões **sem sangue** exigem difusão.",
    "ref": "Osborn — Efeitos primários do trauma no SNC"
   }
  ],

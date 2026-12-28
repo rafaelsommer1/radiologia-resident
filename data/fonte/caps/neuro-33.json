@@ -7,15 +7,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "RM mostra pequenos cistos de sinal liquórico alinhados na face lateral do hipocampo direito, sem outras alterações. Interpretação:",
+   "enunciado": "Observe os cistos em fila no hipocampo. O paciente tem epilepsia. O laudo pode atribuir as crises a eles?",
    "opcoes": [
-    "Restos do sulco hipocampal, variante normal",
-    "Esclerose mesial temporal",
-    "Neurocisticercose",
-    "Infartos lacunares"
+    "Não; são variantes",
+    "Sim; são displasia",
+    "Sim; são tumor",
+    "Não; são infartos",
+    "Sim; são cisticercos"
    ],
    "correta": 0,
-   "explicacao": "Sem significado patológico.",
+   "explicacao": "Os **restos do sulco hipocampal** são cavidades **normais**, com sinal de **líquor**. A epilepsia exige outra causa: **esclerose mesial**, **displasia**, **DNET** (cistos no **córtex**, FLAIR com borda).",
    "ref": "Osborn — Demências e degenerações cerebrais",
    "img": {
     "src": "img/neuro_restos_sulco_hipocampal.jpg",
@@ -26,27 +27,29 @@
    }
   },
   {
-   "enunciado": "Hipocampo pequeno com hipersinal em T2/FLAIR e perda da arquitetura interna em paciente com epilepsia:",
+   "enunciado": "Epilepsia desde a infância com crise febril prolongada. RM: hipocampo direito 35% menor, claro em FLAIR. Que estruturas do mesmo lado costumam afinar junto?",
    "opcoes": [
-    "Esclerose mesial temporal",
-    "Doença de Alzheimer",
-    "Restos do sulco hipocampal",
-    "Encefalite límbica crônica obrigatoriamente"
+    "Fórnix e corpo mamilar",
+    "Caudado e putâmen",
+    "Tálamo e ponte",
+    "Cerebelo e bulbo",
+    "Quiasma e hipófise"
    ],
    "correta": 0,
-   "explicacao": "Epilepsia do lobo temporal.",
+   "explicacao": "O circuito de **Papez** degenera: **fórnix**, **corpo mamilar**. A **esclerose mesial** responde à **cirurgia** (cerca de **60% a 70%** sem crises). Buscar **dupla** patologia.",
    "ref": "Osborn — Demências e degenerações cerebrais"
   },
   {
-   "enunciado": "Sinal do beija-flor (atrofia do mesencéfalo) sugere:",
+   "enunciado": "Homem de 68 anos cai para trás, não olha para baixo. No sagital, mesencéfalo pequeno com ponte normal. Que índice ajuda no laudo?",
    "opcoes": [
-    "Paralisia supranuclear progressiva",
-    "Atrofia de múltiplos sistemas",
-    "Doença de Huntington",
-    "Doença de Creutzfeldt-Jakob"
+    "Índice MRPI",
+    "Índice de Evans",
+    "Escala de Fazekas",
+    "Escore de Loes",
+    "Escala de Fisher"
    ],
    "correta": 0,
-   "explicacao": "Mesencéfalo afilado no sagital.",
+   "explicacao": "**Paralisia supranuclear**: **beija-flor**, mesencéfalo **abaixo de 9,35 mm**. O índice (**MRPI**) usa ponte, mesencéfalo e pedúnculos e fica **alto**. **Atrofia multissistêmica**: ponte pequena, **cruz**.",
    "ref": "Osborn — Demências e degenerações cerebrais"
   }
  ],

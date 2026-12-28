@@ -4,15 +4,16 @@
    "id": "img-gbm",
    "tema": "Tumores gliais",
    "modalidade": "RM",
-   "enunciado": "Homem de 62 anos com hemiparesia progressiva. RM axial T1 pós-contraste. O diagnóstico mais provável é:",
+   "enunciado": "Observe a massa necrótica com realce. A biópsia mostrou glioma IDH selvagem sem necrose. Que alteração molecular ainda permitiria chamá-lo de glioblastoma?",
    "opcoes": [
-    "Glioblastoma, IDH-selvagem",
-    "Abscesso cerebral",
-    "Astrocitoma pilocítico",
-    "Linfoma primário do SNC"
+    "Mutação do promotor de TERT",
+    "Codeleção 1p/19q",
+    "Mutação de BRAF V600E",
+    "Fusão KIAA1549",
+    "Perda de NF2"
    ],
    "correta": 0,
-   "explicacao": "Massa profunda com realce periférico espesso e irregular e centro necrótico, em adulto mais velho: glioblastoma. O abscesso tem cápsula fina e lisa e restrição à difusão no centro; o linfoma costuma ter realce homogêneo e restrição; o pilocítico é tumor de crianças, típico do cerebelo.",
+   "explicacao": "Pela **OMS 2021**, IDH **selvagem** com **TERT**, **EGFR** amplificado ou **+7/-10** é **glioblastoma**, mesmo sem necrose. **1p/19q** com IDH mutado: **oligodendroglioma**. **Abscesso** restringe no centro.",
    "novidade": "Na classificação da OMS de 2021 (CNS5), \"glioblastoma\" é sempre IDH-selvagem; o diagnóstico pode ser feito mesmo sem necrose quando há mutação do promotor TERT, amplificação do EGFR ou ganho do cromossomo 7 com perda do 10.",
    "img": {
     "src": "img/neuro_gbm.jpg",
@@ -43,39 +44,42 @@
    }
   },
   {
-   "enunciado": "Na perfusão, o que separa glioblastoma de metástase solitária?",
+   "enunciado": "Massa única com realce em anel. A área clara em FLAIR fora do anel tem volume sanguíneo de 2,3. O que é mais provável?",
    "opcoes": [
-    "rCBV alto no hipersinal peritumoral do glioblastoma",
-    "rCBV baixo no centro do glioblastoma",
-    "rCBV igual nos dois",
-    "Ausência de realce na metástase"
+    "Glioblastoma",
+    "Metástase",
+    "Abscesso",
+    "Desmielinização",
+    "Hematoma antigo"
    ],
    "correta": 0,
-   "explicacao": "Infiltração peritumoral.",
+   "explicacao": "Em volta do **glioblastoma** há **tumor infiltrando**: volume sanguíneo e colina altos. Na **metástase**, só edema **vasogênico**: volume baixo. O volume **dentro** do anel não separa os dois.",
    "ref": "Osborn — Astrocitomas"
   },
   {
-   "enunciado": "Pela OMS 2021, glioblastoma no adulto é definido como glioma difuso:",
+   "enunciado": "Glioma difuso com necrose, IDH mutado e sem codeleção 1p/19q, em homem de 38 anos. Qual o nome pela OMS 2021?",
    "opcoes": [
-    "IDH-tipo selvagem",
-    "IDH-mutado com codeleção 1p/19q",
-    "Com mutação H3 K27",
-    "Circunscrito"
+    "Astrocitoma, IDH-mutado, grau 4",
+    "Glioblastoma, IDH-mutado",
+    "Oligodendroglioma, grau 3",
+    "Glioma difuso da linha média",
+    "Astrocitoma pilocítico"
    ],
    "correta": 0,
-   "explicacao": "IDH-mutados são astrocitomas.",
+   "explicacao": "O termo **glioblastoma** ficou só para **IDH selvagem**. Perda de **CDKN2A/B** em homozigose também dá **grau 4**. **T2-FLAIR mismatch** aponta astrocitoma **IDH mutado**.",
    "ref": "Osborn — Astrocitomas"
   },
   {
-   "enunciado": "Abscesso difere de glioblastoma necrótico por:",
+   "enunciado": "Duas massas em anel: na primeira, ADC do centro de 0,5 e parede lisa; na segunda, ADC de 2,0 e parede de 9 mm. Qual vai primeiro ao antibiótico?",
    "opcoes": [
-    "Centro com difusão restrita e parede fina e lisa",
-    "Realce espesso irregular",
-    "rCBV alto na parede",
-    "Ausência de edema"
+    "A primeira",
+    "A segunda",
+    "As duas",
+    "Nenhuma",
+    "Depende só da idade"
    ],
    "correta": 0,
-   "explicacao": "Pus restringe.",
+   "explicacao": "**Pus** restringe; **necrose** de tumor, em geral, não. Parede **fina** e lisa e **duplo halo** na SWI: **abscesso**. **Perfusão** alta na borda: tumor. Exceção: necrose com **sangue**.",
    "ref": "Osborn — Astrocitomas"
   }
  ],

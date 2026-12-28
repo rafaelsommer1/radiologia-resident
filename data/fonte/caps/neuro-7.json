@@ -4,15 +4,16 @@
    "id": "img-cavernoma",
    "tema": "Malformações vasculares",
    "modalidade": "RM",
-   "enunciado": "Achado incidental em homem de 59 anos. RM (T2, difusão, FLAIR sagital, T1, T1 pós-contraste e SWI). O diagnóstico mais provável é:",
+   "enunciado": "Observe a lesão com halo escuro. A angiografia digital foi normal. Isso muda a hipótese?",
    "opcoes": [
-    "Malformação cavernosa (cavernoma)",
-    "Malformação arteriovenosa",
-    "Metástase hemorrágica de melanoma",
-    "Oligodendroglioma calcificado"
+    "Não; o fluxo é lento",
+    "Sim; é malformação arterial",
+    "Sim; é aneurisma",
+    "Não; é fístula",
+    "Sim; é tumor"
    ],
    "correta": 0,
-   "explicacao": "Lesão em \"pipoca\" com sinal misto no centro e halo completo de hemossiderina (hipossinal em T2), com grande \"blooming\" na SWI e sem edema nem realce significativo: cavernoma (Zabramski tipo II). A MAV tem flow voids e veias de drenagem; a metástase tem edema e realce.",
+   "explicacao": "O **cavernoma** tem fluxo **muito lento**, sem artéria nutridora. Halo de **hemossiderina** e centro em **pipoca** bastam. **Metástase** com sangue: edema e halo **incompleto**. **Múltiplos**: pensar em forma familiar.",
    "img": {
     "src": "img/neuro_cavernoma.jpg",
     "fonte": "https://commons.wikimedia.org/wiki/File:Kavernom_rechts_parietal_59M_-_MR_-_001.jpg",
@@ -22,15 +23,16 @@
    }
   },
   {
-   "enunciado": "RM T1 com contraste mostra veias radiadas no cerebelo convergindo para uma veia coletora. Conduta adequada:",
+   "enunciado": "Observe as veias que convergem no cerebelo. A paciente fez biópsia estereotáxica pedida em outro serviço para essa lesão. Por que a indicação foi errada?",
    "opcoes": [
-    "Não tratar; é uma anomalia do desenvolvimento venoso que drena parênquima normal",
-    "Ressecção cirúrgica",
-    "Embolização urgente",
-    "Radiocirurgia"
+    "As veias drenam tecido normal",
+    "O cerebelo não pode ser biopsiado",
+    "Era aneurisma",
+    "Era abscesso",
+    "A lesão já tinha cálcio"
    ],
    "correta": 0,
-   "explicacao": "Procure cavernoma associado.",
+   "explicacao": "A **anomalia venosa** é variante de drenagem. Lesá-la causa **infarto venoso**. Procurar **cavernoma** com SWI. Raramente, **trombose** da veia coletora provoca sintomas.",
    "ref": "Osborn — Malformações vasculares",
    "img": {
     "src": "img/neuro_dva_cerebelo.jpg",
@@ -41,15 +43,16 @@
    }
   },
   {
-   "enunciado": "Criança com múltiplos flow voids em T2 na transição craniocervical, com vasos realçados. Diagnóstico:",
+   "enunciado": "Observe os vazios de fluxo na transição craniocervical. Que exame define nutridoras, nidus e drenagem?",
    "opcoes": [
-    "Malformação arteriovenosa",
-    "Cavernoma",
-    "Telangiectasia capilar",
-    "Hemangioblastoma sem vasos"
+    "Angiografia digital",
+    "TC sem contraste",
+    "Doppler do pescoço",
+    "RM com espectroscopia",
+    "Mielografia"
    ],
    "correta": 0,
-   "explicacao": "Flow voids = fluxo rápido.",
+   "explicacao": "A **malformação arteriovenosa** tem **nidus** e veia **precoce**. A **angiografia** mostra o tempo do fluxo e **aneurismas**. **Fístula** dural: sem nidus, na dura. A **SWI** mostra sangue antigo.",
    "ref": "Osborn — Malformações vasculares",
    "img": {
     "src": "img/neuro_mav_craniocervical.jpg",
@@ -60,15 +63,16 @@
    }
   },
   {
-   "enunciado": "Realce tênue em pincelada na ponte, sem efeito de massa nem edema, com leve hipossinal na SWI:",
+   "enunciado": "Observe o realce tênue da ponte. O que se espera na RM de controle em um ano, se houver?",
    "opcoes": [
-    "Telangiectasia capilar",
-    "Glioma de tronco",
-    "Desmielinização ativa",
-    "Metástase"
+    "Nenhuma mudança",
+    "Crescimento de 50%",
+    "Necrose central",
+    "Realce em anel",
+    "Edema novo"
    ],
    "correta": 0,
-   "explicacao": "Benigna, incidental.",
+   "explicacao": "A **telangiectasia** é estável. Realce em **pincelada**, **SWI** levemente escura, **T2** quase normal. **Glioma**: expande a ponte. **Desmielinização**: T2 claro e evolução. Não precisa de seguimento.",
    "ref": "Osborn — Malformações vasculares",
    "img": {
     "src": "img/rm_telangiectasia_capilar_ponte.jpg",
@@ -79,27 +83,29 @@
    }
   },
   {
-   "enunciado": "Paciente com DVA e hemorragia adjacente. Fonte mais provável do sangramento:",
+   "enunciado": "Hematoma cerebelar em jovem. O contraste mostra veias em raio na borda do sangue. Após 3 meses, o que procurar na RM de controle?",
    "opcoes": [
-    "Cavernoma associado",
-    "A própria DVA",
-    "Aneurisma intranidal",
-    "Seio venoso"
+    "Cavernoma na borda do hematoma",
+    "Aneurisma na ponta da basilar",
+    "Tumor da pineal",
+    "Trombose da carótida",
+    "Displasia cortical"
    ],
    "correta": 0,
-   "explicacao": "Associação frequente.",
+   "explicacao": "A **DVA** raramente sangra: o culpado é o **cavernoma** vizinho, **escondido** pelo sangue agudo. A **RM** tardia, com **SWI**, mostra o halo. Na cirurgia, **preservar** a DVA.",
    "ref": "Osborn — Malformações vasculares"
   },
   {
-   "enunciado": "Fator que aumenta o risco de hemorragia de uma MAV:",
+   "enunciado": "Quatro malformações arteriovenosas não rotas. Qual tem o maior risco de sangrar?",
    "opcoes": [
-    "Drenagem venosa profunda exclusiva",
-    "Localização cortical superficial",
-    "Nidus pequeno sem aneurisma",
-    "Drenagem superficial"
+    "Drenagem só profunda e aneurisma no nidus",
+    "Lobar, com drenagem superficial",
+    "Pequena, com três veias superficiais",
+    "Frontal, sem aneurisma",
+    "Com calcificação na borda"
    ],
    "correta": 0,
-   "explicacao": "Também aneurismas associados.",
+   "explicacao": "Fatores: hemorragia **prévia** (o mais forte), drenagem **profunda** exclusiva, local **profundo**, **aneurisma** associado. **Spetzler-Martin** (tamanho, eloquência, drenagem) estima risco **cirúrgico**, não de sangrar.",
    "ref": "Osborn — Malformações vasculares"
   }
  ],

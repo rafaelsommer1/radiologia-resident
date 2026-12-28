@@ -7,15 +7,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "TC sem contraste de paciente com derivação ventricular mostra área hipodensa parietal adjacente ao cateter, com efeito de massa no corno occipital. Próximo passo mais útil para caracterizar a lesão:",
+   "enunciado": "Observe a área escura junto ao cateter. Na RM, o centro não restringe, não há realce e o sinal é de líquor ao longo do trajeto. O que é?",
    "opcoes": [
-    "RM com difusão e contraste",
-    "Nenhum exame",
-    "Radiografia de crânio",
-    "Angiografia"
+    "Líquor extravasado",
+    "Abscesso",
+    "Glioblastoma",
+    "Hematoma novo do trajeto",
+    "Metástase"
    ],
    "correta": 0,
-   "explicacao": "Abscesso tem anel fino e centro com difusão restrita.",
+   "explicacao": "A falha **distal** da derivação pode forçar **líquor** pelo trajeto: coleção sem realce. **Abscesso**: anel fino, **restrição**, febre. Avaliar **ventrículos** e série radiográfica do sistema.",
    "ref": "Osborn — Infecções congênitas, piogênicas e virais",
    "img": {
     "src": "img/neuro_abscesso_tc.jpg",
@@ -26,39 +27,42 @@
    }
   },
   {
-   "enunciado": "Parede de abscesso cerebral tende a ser mais fina na face:",
+   "enunciado": "Abscesso no lobo frontal com parede mais fina do lado do ventrículo. Que complicação essa parede favorece?",
    "opcoes": [
-    "Medial/ventricular",
-    "Cortical",
-    "Superior",
-    "Lateral sempre"
+    "Ruptura para o ventrículo",
+    "Fístula para a pele",
+    "Aneurisma",
+    "Trombose da carótida",
+    "Fratura"
    ],
    "correta": 0,
-   "explicacao": "Menor vascularização da substância branca profunda.",
+   "explicacao": "A face **medial** recebe menos vasos: cápsula com menos **colágeno**. A ruptura dá **ventriculite**, com alta mortalidade. **Tumor**: parede grossa e irregular em toda a volta.",
    "ref": "Osborn — Infecções congênitas, piogênicas e virais"
   },
   {
-   "enunciado": "Achado na RM que favorece abscesso sobre tumor necrótico:",
+   "enunciado": "Lesão em anel: centro com ADC de 0,5 e borda dupla na SWI, escura por fora e clara por dentro. O que é?",
    "opcoes": [
-    "Centro com difusão restrita",
-    "Centro com ADC alto",
-    "Realce nodular espesso",
-    "rCBV alto na parede"
+    "Abscesso",
+    "Glioblastoma",
+    "Metástase",
+    "Infarto antigo",
+    "Cisto aracnoide"
    ],
    "correta": 0,
-   "explicacao": "Pus viscoso.",
+   "explicacao": "O **pus** é viscoso: **ADC baixo**. O **duplo halo** na SWI favorece **abscesso**. **Glioblastoma**: centro com ADC **alto** e perfusão alta na borda. Metástase **hemorrágica** pode restringir.",
    "ref": "Osborn — Infecções congênitas, piogênicas e virais"
   },
   {
-   "enunciado": "Nível no corno occipital e realce ependimário em paciente com abscesso sugerem:",
+   "enunciado": "Abscesso occipital em tratamento; piora com febre. RM: epêndima realça e há nível que restringe. Que tratamento se soma ao antibiótico endovenoso?",
    "opcoes": [
-    "Ruptura intraventricular (ventriculite)",
-    "Hidrocefalia benigna",
-    "Hemorragia subaracnóidea",
-    "Achado normal"
+    "Drenagem ventricular",
+    "Radioterapia",
+    "Trombólise",
+    "Corticoide apenas",
+    "Observação"
    ],
    "correta": 0,
-   "explicacao": "Piora o prognóstico.",
+   "explicacao": "É **ventriculite** por **ruptura**. **Drenagem** externa e, às vezes, antibiótico **intraventricular**. Pode seguir com **hidrocefalia** e septos. Sangue também dá nível: ver **SWI**.",
    "ref": "Osborn — Infecções congênitas, piogênicas e virais"
   }
  ],

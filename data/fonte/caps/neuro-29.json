@@ -9,15 +9,16 @@
  "referencias": "- Nolan JP, Sandroni C, Cariou A, et al. European Resuscitation Council and European Society of Intensive Care Medicine guidelines 2025: post-resuscitation care. Intensive Care Med. 2025;51(12):2213-2288. doi:10.1007/s00134-025-08117-3\n",
  "questoes": [
   {
-   "enunciado": "TC (imagem) de adulto assintomático com calcificação na linha média posterior ao III ventrículo. Interpretação:",
+   "enunciado": "Observe a calcificação. Que tamanho faz pensar em doença no adulto?",
    "opcoes": [
-    "Calcificação pineal fisiológica",
-    "Pineoblastoma",
-    "Germinoma",
-    "Cisticercose"
+    "Acima de 10 mm",
+    "Acima de 2 mm",
+    "Acima de 3 mm",
+    "Qualquer",
+    "Acima de 40 mm"
    ],
    "correta": 0,
-   "explicacao": "Achado comum.",
+   "explicacao": "A **pineal** calcifica em grande parte dos adultos. **Acima de 1 cm**, ou em criança **pequena**, investigar. A posição na **linha média** ajuda a ver **desvio**. **Trombo** na veia fica ao lado.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/tc_calcificacao_pineal_fisiologica.jpg",
@@ -28,15 +29,16 @@
    }
   },
   {
-   "enunciado": "Calcificação que é fisiológica em adultos:",
+   "enunciado": "Observe a pineal. Entre os locais, qual calcificação não é comum no adulto saudável?",
    "opcoes": [
-    "Plexo coroide e pineal",
-    "Núcleo denteado extensa",
-    "Substância branca subcortical difusa",
-    "Córtex giral"
+    "Giro de um lado",
+    "Plexo coroide",
+    "Foice",
+    "Globo pálido leve",
+    "Habênula"
    ],
    "correta": 0,
-   "explicacao": "Normal.",
+   "explicacao": "**Fisiológicas**: pineal, **habênula**, **plexo**, **foice**, dura e pálidos após **40 anos**. **Giro** calcificado: **Sturge-Weber**, infarto antigo, tumor de baixo grau, infecção.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/tc_calcificacao_pineal_fisiologica.jpg",
@@ -47,15 +49,16 @@
    }
   },
   {
-   "enunciado": "Calcificação pineal em criança muito pequena merece atenção porque:",
+   "enunciado": "Observe a imagem. O mesmo achado em menina de 3 anos. Que exame pedir?",
    "opcoes": [
-    "Tumores pineais tendem a calcificar",
-    "É sempre normal",
-    "Indica hidrocefalia",
-    "Indica trauma"
+    "RM com contraste",
+    "Nada",
+    "TC mensal",
+    "Radiografia",
+    "Eletroencefalograma"
    ],
    "correta": 0,
-   "explicacao": "Idade.",
+   "explicacao": "Cálcio pineal **antes de 5 a 6 anos** é raro: excluir **pineoblastoma** e tumor de **células germinativas**. No tumor germinativo, o cálcio fica **dentro**; no pineal, **na borda**.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/tc_calcificacao_pineal_fisiologica.jpg",
@@ -66,15 +69,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): calcificações simétricas nos núcleos da base, denteados e substância branca. Primeira investigação laboratorial:",
+   "enunciado": "Observe os cálcios simétricos. O exame mostra cálcio de 6,8, fósforo alto e PTH baixo. Que cirurgia o paciente pode ter feito?",
    "opcoes": [
-    "Cálcio, fósforo e PTH",
-    "Cobre e ceruloplasmina",
-    "Amônia",
-    "Glicemia"
+    "Da tireoide",
+    "Da coluna",
+    "Do fígado",
+    "Do ouvido",
+    "Da próstata"
    ],
    "correta": 0,
-   "explicacao": "Hipoparatireoidismo.",
+   "explicacao": "**Hipoparatireoidismo** (pós **tireoidectomia**) é causa **tratável**. Pseudo-hipoparatireoidismo: PTH **alto**. Também **mitocondrial**, HIV congênito e **radiação**. Repor cálcio.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/tc_fahr_calcificacao.jpg",
@@ -85,15 +89,16 @@
    }
   },
   {
-   "enunciado": "Com metabolismo do cálcio normal, calcificações estriatopalidodenteadas extensas sugerem:",
+   "enunciado": "Observe as calcificações. Exames normais; pai e irmã têm o mesmo achado, com tremor. O que é, e como se herda?",
    "opcoes": [
-    "Calcificação cerebral primária familiar",
-    "Doença de Wilson",
-    "Encefalopatia hepática",
-    "CO"
+    "Forma familiar; dominante",
+    "Wilson; recessiva",
+    "Mitocondrial; materna",
+    "Hipoparatireoidismo; ligada ao X",
+    "Toxoplasmose; não se herda"
    ],
    "correta": 0,
-   "explicacao": "Antiga 'Fahr'.",
+   "explicacao": "A antiga **Fahr**: genes **SLC20A2**, PDGFB. Parkinsonismo, alteração **psiquiátrica**, ou sem sintomas. É diagnóstico de **exclusão**. **TC** nos parentes. Há formas recessivas (MYORG).",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/tc_fahr_calcificacao.jpg",
@@ -104,15 +109,16 @@
    }
   },
   {
-   "enunciado": "Melhor exame para caracterizar calcificação intracraniana:",
+   "enunciado": "Observe a TC. Na RM do mesmo paciente, os núcleos são claros em T1. O colega sugere manganês. O que resolve?",
    "opcoes": [
-    "TC",
-    "RM T1",
-    "RM T2",
-    "DWI"
+    "A densidade na TC",
+    "Contraste",
+    "Repetir a RM",
+    "Eletroencefalograma",
+    "Perfusão"
    ],
    "correta": 0,
-   "explicacao": "Densidade.",
+   "explicacao": "O **cálcio** pode ser **claro** ou escuro em T1, conforme a forma do cristal. **TC** decide. **Manganês**: TC **normal**, pálidos, cirrose. **SWI com fase** também ajuda.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/tc_fahr_calcificacao.jpg",
@@ -123,15 +129,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem) após parada cardíaca: perda da diferenciação cinzenta-branca difusa. Diagnóstico:",
+   "enunciado": "Observe a TC 18 horas após parada. Que medida, entre putâmen e cápsula interna, dá número ao que se vê?",
    "opcoes": [
-    "Lesão hipóxico-isquêmica grave",
-    "Encefalite",
-    "Edema vasogênico tumoral",
-    "Normal"
+    "Razão cinzenta/branca",
+    "Diferença entre os lados",
+    "Volume do ventrículo",
+    "Índice de Evans",
+    "Desvio da linha média"
    ],
    "correta": 0,
-   "explicacao": "Lesão global.",
+   "explicacao": "Normal: cerca de **1,3**. **Abaixo de 1,1 a 1,2** sugere lesão **grave**. Nunca usar **sozinha**. TC feita nas primeiras **2 a 6 h** pode ser normal.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/tc_lesao_hipoxica_difusa.jpg",
@@ -142,15 +149,16 @@
    }
   },
   {
-   "enunciado": "Sinal do cerebelo branco na TC:",
+   "enunciado": "Observe a perda de diferença. Em outra TC, cerebelo e tronco parecem brancos em relação ao resto. O que mudou de densidade?",
    "opcoes": [
-    "Cerebelo relativamente hiperdenso em relação aos hemisférios edemaciados",
-    "Calcificação cerebelar",
-    "Infarto cerebelar",
-    "Hemorragia cerebelar"
+    "Os hemisférios escureceram",
+    "O cerebelo sangrou",
+    "O contraste vazou",
+    "O cerebelo calcificou",
+    "O osso endureceu"
    ],
    "correta": 0,
-   "explicacao": "Hipóxia grave.",
+   "explicacao": "O **cerebelo branco** é relativo: o **supratentorial** tem **edema** difuso; a circulação **posterior** foi mais poupada. Na criança, pensar em **hipóxia** e **maus-tratos**. Mau prognóstico.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/tc_lesao_hipoxica_difusa.jpg",
@@ -161,15 +169,16 @@
    }
   },
   {
-   "enunciado": "Pseudo-HSA na lesão hipóxica decorre de:",
+   "enunciado": "Observe a TC. As cisternas parecem ter sangue. Que consequência prática tem chamar isso de hemorragia?",
    "opcoes": [
-    "Edema cerebral difuso com congestão venosa nas cisternas",
-    "Ruptura de aneurisma",
-    "Trauma",
-    "Contraste"
+    "Angiografia à toa",
+    "Dar mais oxigênio",
+    "Nenhuma",
+    "Repetir a TC",
+    "Aquecer o paciente"
    ],
    "correta": 0,
-   "explicacao": "Diferencial.",
+   "explicacao": "O erro leva a **angiografia** e a suspender **anticoagulante** do coração. Mecanismo: **edema** do encéfalo e **veias** cheias. Medir: **menos de 40 UH**. Rever a diferença cinzenta/branca.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/tc_lesao_hipoxica_difusa.jpg",
@@ -180,15 +189,16 @@
    }
   },
   {
-   "enunciado": "Na lesão hipóxica, a difusão após cerca de uma semana pode:",
+   "enunciado": "Observe a TC. A RM foi feita no décimo dia e a difusão está quase normal. Isso é bom sinal?",
    "opcoes": [
-    "Pseudonormalizar",
-    "Ficar mais brilhante",
-    "Mostrar calcificação",
-    "Mostrar realce"
+    "Não; pode ser falso normal",
+    "Sim; recuperou",
+    "Sim; não houve lesão",
+    "Não; indica infecção",
+    "Sim; dar alta"
    ],
    "correta": 0,
-   "explicacao": "Evolução temporal.",
+   "explicacao": "A **difusão** é melhor entre **2 e 7 dias**. Depois, **pseudonormaliza**. Ver **T2/FLAIR** e **realce** do córtex. A substância **branca** pode alterar **mais tarde**.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/tc_lesao_hipoxica_difusa.jpg",
@@ -199,15 +209,16 @@
    }
   },
   {
-   "enunciado": "Áreas mais vulneráveis à hipóxia global no adulto:",
+   "enunciado": "Observe a TC de hipóxia grave. Em caso leve, que locais adoecem primeiro no adulto?",
    "opcoes": [
-    "Córtex, núcleos da base, hipocampos e cerebelo",
-    "Substância branca periventricular apenas",
-    "Tronco apenas",
-    "Corpo caloso"
+    "Hipocampo e núcleos da base",
+    "Substância branca profunda",
+    "Ponte",
+    "Corpo caloso",
+    "Medula"
    ],
    "correta": 0,
-   "explicacao": "Alta demanda metabólica.",
+   "explicacao": "Locais de grande gasto: **CA1**, **putâmen/caudado**, córtex **perirrolândico** e occipital, **Purkinje**. Queda de **pressão** sem parada: **zonas de fronteira**. No recém-nascido a termo: **tálamo** e putâmen.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/tc_lesao_hipoxica_difusa.jpg",
@@ -218,15 +229,16 @@
    }
   },
   {
-   "enunciado": "RM (imagem): restrição à difusão em caudado/putâmen e faixa cortical, demência rapidamente progressiva. Diagnóstico:",
+   "enunciado": "Observe a difusão no estriado e no córtex. Que exame de líquor é o mais específico hoje?",
    "opcoes": [
-    "Doença de Creutzfeldt-Jakob",
-    "Encefalite herpética",
-    "Wilson",
-    "Encefalopatia hepática"
+    "RT-QuIC",
+    "Bandas oligoclonais",
+    "PCR para herpes",
+    "Glicose",
+    "VDRL"
    ],
    "correta": 0,
-   "explicacao": "DCJ.",
+   "explicacao": "**Demência** em **meses**, mioclonia e **difusão** no **caudado/putâmen** e córtex: **Creutzfeldt-Jakob**. **RT-QuIC**: especificidade perto de **100%**. **14-3-3** é menos específica.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/rm_creutzfeldt_jakob.jpg",
@@ -237,15 +249,16 @@
    }
   },
   {
-   "enunciado": "Sinal do pulvinar caracteriza:",
+   "enunciado": "Observe o painel com o pulvinar claro. Que idade e que início clínico combinam com essa variante?",
    "opcoes": [
-    "Variante da DCJ",
-    "DCJ esporádica clássica",
-    "Wernicke",
-    "Wilson"
+    "Jovem; sintomas psiquiátricos",
+    "Idoso; ataxia rápida",
+    "Criança; crises febris",
+    "Idoso; surdez",
+    "Adulto; febre alta"
    ],
    "correta": 0,
-   "explicacao": "vCJD.",
+   "explicacao": "A **variante** (ligada à doença da **vaca louca**) começa perto dos **30 anos**, com evolução maior. **Pulvinar** mais claro que o **putâmen**. Também na doença de **Fabry** (T1) e Wernicke: contexto difere.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/rm_creutzfeldt_jakob.jpg",
@@ -256,15 +269,16 @@
    }
   },
   {
-   "enunciado": "Sequência mais sensível para DCJ:",
+   "enunciado": "Observe as imagens. O FLAIR do paciente parece normal. Qual sequência decide, e por que a TC não ajuda?",
    "opcoes": [
-    "Difusão (DWI)",
-    "T1",
-    "TC",
-    "T1 com contraste"
+    "Difusão; a TC é normal",
+    "T1; a TC tem artefato",
+    "SWI; a TC mostra sangue",
+    "Perfusão; a TC é lenta",
+    "T2; a TC não vê osso"
    ],
    "correta": 0,
-   "explicacao": "Mais sensível.",
+   "explicacao": "A **difusão** é a mais sensível e precoce. A **TC** serve para excluir **outras** causas. O sinal pode **sumir** no fim da doença. **ADC** baixo ajuda a separar de efeito T2.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/rm_creutzfeldt_jakob.jpg",
@@ -275,15 +289,16 @@
    }
   },
   {
-   "enunciado": "Diferencial de faixa cortical em DWI, além da DCJ:",
+   "enunciado": "Observe a faixa cortical. O paciente teve crise prolongada há 1 dia. Que dado favorece crise e não príon?",
    "opcoes": [
-    "Estado de mal epiléptico e hipoglicemia",
-    "Esclerose múltipla",
-    "Meningioma",
-    "AAC"
+    "Some em dias e realça",
+    "Fica por meses",
+    "É dos dois lados",
+    "Poupa o tálamo",
+    "Há demência antiga"
    ],
    "correta": 0,
-   "explicacao": "Ribboning.",
+   "explicacao": "**Estado de mal**: um lado, **perfusão** alta, **pulvinar** do mesmo lado, **reversível**. **Hipoglicemia**, **hipóxia**, amônia alta e **MELAS** também dão faixa. **Príon**: progride.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/rm_creutzfeldt_jakob.jpg",
@@ -294,15 +309,16 @@
    }
   },
   {
-   "enunciado": "Giro tipicamente poupado na faixa cortical da DCJ:",
+   "enunciado": "Observe a faixa cortical. Que giro normal, no meio da faixa doente, reforça doença por príon?",
    "opcoes": [
     "Pré-central",
+    "Temporal superior",
     "Cíngulo",
-    "Insula",
-    "Occipital"
+    "Occipital",
+    "Frontal inferior"
    ],
    "correta": 0,
-   "explicacao": "Classicamente.",
+   "explicacao": "O córtex **perirrolândico** costuma ser **poupado**. Na **hipóxia**, ele é **atingido** cedo. Na hiperamonemia: **ínsula** e **cíngulo**. O lado mais claro costuma ter mais sintomas.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS",
    "img": {
     "src": "img/rm_creutzfeldt_jakob.jpg",
@@ -313,87 +329,94 @@
    }
   },
   {
-   "enunciado": "T1 hiperintenso simétrico nos globos pálidos em cirrótico:",
+   "enunciado": "Homem com cirrose e shunt: pálidos claros em T1, TC normal, sem sintomas agudos. O que acontece após transplante de fígado?",
    "opcoes": [
-    "Depósito de manganês (encefalopatia hepática crônica)",
-    "Hemorragia",
-    "Calcificação",
-    "Gordura"
+    "O sinal some em meses",
+    "O sinal cresce",
+    "Vira cálcio",
+    "Vira infarto",
+    "Surge realce"
    ],
    "correta": 0,
-   "explicacao": "Manganês.",
+   "explicacao": "O **manganês** não é eliminado pela **bile**. Também em **nutrição** pela veia por longo tempo e **soldadores**. **Encefalopatia aguda** por amônia: **ínsula** e cíngulo na difusão.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS"
   },
   {
-   "enunciado": "Necrose bilateral dos globos pálidos sugere:",
+   "enunciado": "Família achada desacordada com aquecedor a gás: pálidos escuros na TC dos dois lados. Que piora pode ocorrer 3 semanas depois?",
    "opcoes": [
-    "Intoxicação por monóxido de carbono",
-    "Wilson",
-    "Wernicke",
-    "DCJ"
+    "Desmielinização tardia",
+    "Hemorragia no cerebelo",
+    "Aneurisma",
+    "Hidrocefalia por bloqueio",
+    "Trombose do seio"
    ],
    "correta": 0,
-   "explicacao": "CO.",
+   "explicacao": "O **monóxido de carbono** ataca os **pálidos**. **Síndrome tardia** em **2 a 6 semanas**: substância **branca** periventricular. **Metanol**: **putâmen** com sangue. **Cianeto**: putâmen.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS"
   },
   {
-   "enunciado": "Encefalopatia de Wernicke acomete:",
+   "enunciado": "Mulher com vômitos da gravidez, confusa, olhos que não se movem bem. A RM é normal. O que fazer?",
    "opcoes": [
-    "Corpos mamilares, tálamos mediais e substância cinzenta periaquedutal",
-    "Globos pálidos",
-    "Córtex occipital",
-    "Putâmen lateral"
+    "Dar tiamina na veia já",
+    "Dar glicose antes",
+    "Esperar nova RM",
+    "Antiviral",
+    "Corticoide"
    ],
    "correta": 0,
-   "explicacao": "Tiamina.",
+   "explicacao": "**Wernicke** é diagnóstico **clínico**: RM com sensibilidade de cerca de **50%**. Locais: **corpos mamilares**, tálamo **medial**, volta do **aqueduto**. **Glicose** antes da tiamina **piora**.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS"
   },
   {
-   "enunciado": "Desmielinização osmótica pontina tipicamente:",
+   "enunciado": "Sódio subiu de 108 para 130 em 24 horas. Cinco dias depois, tetraplegia. A RM de hoje é normal. O que orientar?",
    "opcoes": [
-    "Lesão central em tridente poupando tratos corticospinais",
-    "Lesão periférica da ponte",
-    "Realce em anel",
-    "Hemorragia"
+    "Repetir em 1 a 2 semanas",
+    "Excluir o diagnóstico",
+    "Anticoagular",
+    "Punção lombar",
+    "Antiviral"
    ],
    "correta": 0,
-   "explicacao": "Correção rápida de sódio.",
+   "explicacao": "A RM pode **atrasar**; a **difusão** altera antes. Centro da **ponte** em **tridente**, poupa **corticoespinhais** e periferia. **Extrapontina**: estriado, tálamo. Corrigir até **8 a 10 mEq/L** em 24 h.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS"
   },
   {
-   "enunciado": "Sinal da face do panda gigante:",
+   "enunciado": "Jovem de 19 anos com tremor, fígado doente e RM com mesencéfalo em face de panda. Que exame do olho pedir?",
    "opcoes": [
-    "Doença de Wilson",
-    "DCJ",
-    "Wernicke",
-    "Leigh"
+    "Lâmpada de fenda",
+    "Campo visual",
+    "Tonometria",
+    "Fundo com contraste",
+    "OCT"
    ],
    "correta": 0,
-   "explicacao": "Mesencéfalo.",
+   "explicacao": "Na doença de **Wilson** (**ATP7B**), o **panda** é núcleo rubro e substância nigra **escuros** com o resto **claro**. **Kayser-Fleischer** na córnea. **Ceruloplasmina** baixa. Putâmen em T2.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS"
   },
   {
-   "enunciado": "Estriado hiperdenso na TC e hiperintenso em T1 em diabético com coreia:",
+   "enunciado": "Idosa diabética com movimentos bruscos do braço esquerdo, glicose de 520. TC: putâmen direito denso. O residente pensa em hemorragia. O que afasta?",
    "opcoes": [
-    "Estriatopatia diabética (hiperglicemia não cetótica)",
-    "Hemorragia",
-    "Calcificação",
-    "Wilson"
+    "Sem massa e segue o núcleo",
+    "Densidade de 90 UH",
+    "Edema em volta",
+    "Sangue no ventrículo",
+    "Dor intensa"
    ],
    "correta": 0,
-   "explicacao": "Muitas vezes unilateral.",
+   "explicacao": "A **estriatopatia diabética**: **T1 claro**, sem edema nem efeito de massa, **reversível** com controle da **glicose**. **Hemorragia** ultrapassa o limite do núcleo.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS"
   },
   {
-   "enunciado": "ERC-ESICM 2025: a imagem do encéfalo após parada cardíaca serve principalmente para:",
+   "enunciado": "Família de paciente em coma 3 dias após parada pede decisão. A TC mostra edema difuso. Pela diretriz ERC-ESICM de 2025, como usar o exame?",
    "opcoes": [
-    "Compor a avaliação prognóstica multimodal",
-    "Decidir sozinha a retirada de suporte",
-    "Substituir o exame neurológico",
-    "Datar a parada"
+    "Junto com clínica, EEG e biomarcador",
+    "Sozinho, para suspender suporte",
+    "Não usar imagem",
+    "Só RM decide",
+    "Repetir por 1 ano"
    ],
    "correta": 0,
-   "explicacao": "Nolan 2025.",
+   "explicacao": "O prognóstico é **multimodal**, a partir de **72 h** e sem sedação (Nolan, 2025). Concordam: pupilas, **N20** ausente, EEG, **NSE**, TC ou RM. Se **discordam**: esperar.",
    "ref": "Osborn — Abordagem dos distúrbios tóxicos, metabólicos, degenerativos e do LCS"
   }
  ],

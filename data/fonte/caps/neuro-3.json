@@ -7,15 +7,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Paciente reanimado após parada cardíaca. A TC mostra edema difuso e cisternas e foice aparentemente hiperdensas. Interpretação mais provável:",
+   "enunciado": "Observe a TC após reanimação. Que combinação confirma que não há sangue nas cisternas?",
    "opcoes": [
-    "Pseudo-hemorragia subaracnóidea por edema difuso",
-    "Hemorragia subaracnóidea aneurismática",
-    "Meningite",
-    "Trombose venosa"
+    "Cisternas abaixo de 40 UH e edema difuso",
+    "Cisternas de 65 UH e sulcos largos",
+    "Nível nos ventrículos",
+    "Sangue na fissura silviana",
+    "Aneurisma na angio-TC"
    ],
    "correta": 0,
-   "explicacao": "Encéfalo hipodenso faz cisternas parecerem densas.",
+   "explicacao": "Na **pseudo-hemorragia**, o encéfalo **escuro** e as veias cheias fazem a cisterna **parecer** densa. **Sangue** verdadeiro: **50 a 70 UH**. Perda da diferença **cinzenta-branca** marca lesão grave.",
    "ref": "Osborn — Efeitos secundários e sequelas do trauma",
    "img": {
     "src": "img/neuro_pseudo_hsa_hipoxia.jpg",
@@ -26,15 +27,16 @@
    }
   },
   {
-   "enunciado": "Jovem após hipóxia generalizada. A TC mostra hipodensidade dos globos pálidos. Por que essa região é afetada?",
+   "enunciado": "Observe os globos pálidos. Que história, sem parada cardíaca, daria imagem parecida?",
    "opcoes": [
-    "Alta demanda metabólica, sensível à hipóxia",
-    "Território limítrofe arterial exclusivo",
-    "Drenagem venosa profunda deficiente",
-    "Lesão desmielinizante prévia"
+    "Exposição a gás de aquecedor",
+    "Trauma na nuca",
+    "Sódio corrigido rápido",
+    "Pressão muito alta",
+    "Vômitos da gravidez"
    ],
    "correta": 0,
-   "explicacao": "Também tálamos, hipocampos e córtex.",
+   "explicacao": "O **monóxido de carbono** lesa os **pálidos**. Sódio corrigido rápido: **ponte**. Pressão alta: **PRES**, posterior. Vômitos: **Wernicke**, tálamo medial. **Opioides** também causam lesão dos pálidos.",
    "ref": "Osborn — Efeitos secundários e sequelas do trauma",
    "img": {
     "src": "img/neuro_hipoxia_globos_palidos.jpg",
@@ -45,27 +47,29 @@
    }
   },
   {
-   "enunciado": "O sinal do cerebelo branco na TC após hipóxia indica:",
+   "enunciado": "TC de criança após afogamento: cerebelo e tálamos mais claros que os hemisférios. O residente chama o cerebelo de doente. Qual o erro?",
    "opcoes": [
-    "Lesão hipóxica grave e prognóstico ruim",
-    "Achado normal",
-    "Infarto cerebelar isolado",
-    "Hemorragia cerebelar"
+    "O doente é o supratentorial",
+    "O cerebelo tem sangue",
+    "Falta contraste",
+    "É padrão normal da idade",
+    "É trombose do seio reto"
    ],
    "correta": 0,
-   "explicacao": "Hemisférios edemaciados mais hipodensos.",
+   "explicacao": "O **cerebelo branco** é aparência **relativa**: os hemisférios têm **edema** e perderam densidade. Indica lesão **grave**, com mau prognóstico. Em lactente sem história clara, lembrar **maus-tratos**.",
    "ref": "Osborn — Efeitos secundários e sequelas do trauma"
   },
   {
-   "enunciado": "Além da hipóxia, causa clássica de lesão bilateral dos globos pálidos:",
+   "enunciado": "Casal achado confuso em banheiro com aquecedor. TC: pálidos escuros. Oximetria de pulso de 98%. Que exame falta?",
    "opcoes": [
-    "Intoxicação por monóxido de carbono",
-    "Encefalite herpética",
-    "Esclerose múltipla",
-    "Trombose do seio sagital"
+    "Carboxiemoglobina",
+    "Amônia",
+    "Ceruloplasmina",
+    "Glicose",
+    "Lactato no líquor"
    ],
    "correta": 0,
-   "explicacao": "Carboxiemoglobina.",
+   "explicacao": "O **oxímetro** comum não separa **carboxiemoglobina** de oxi-hemoglobina: valor **falso normal**. Tratar com **oxigênio**. **Metanol**: **putâmen**. Pode haver piora **tardia** da substância branca.",
    "ref": "Osborn — Efeitos secundários e sequelas do trauma"
   }
  ],

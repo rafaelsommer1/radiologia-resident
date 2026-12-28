@@ -7,15 +7,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "RM de adulto com câncer renal mostra lesões cerebelares com realce e edema. Diagnóstico mais provável:",
+   "enunciado": "Observe as lesões do cerebelo. Que tumor vascular benigno entra no diferencial de quem tem câncer renal, e que síndrome liga os dois?",
    "opcoes": [
-    "Metástases",
-    "Hemangioblastoma obrigatoriamente",
-    "Meduloblastoma",
-    "Infarto"
+    "Hemangioblastoma; VHL",
+    "Cavernoma; CCM",
+    "Meningioma; NF2",
+    "Papiloma; Li-Fraumeni",
+    "Glioma; Turcot"
    ],
    "correta": 0,
-   "explicacao": "Massa cerebelar no adulto: metástase primeiro.",
+   "explicacao": "**Von Hippel-Lindau** dá câncer **renal** de células claras e **hemangioblastoma**: cisto com **nódulo** e vazios de fluxo. **Metástase** segue a massa cerebelar mais comum no **adulto**.",
    "ref": "Osborn — Metástases e síndromes paraneoplásicas",
    "img": {
     "src": "img/neuro_metastases_cerebelares_rim.jpg",
@@ -26,15 +27,16 @@
    }
   },
   {
-   "enunciado": "Paciente com metástase cerebral de melanoma piora subitamente; T2 mostra grande hematoma com nível líquido-líquido. Mecanismo:",
+   "enunciado": "Observe o nível dentro do hematoma. Se o paciente não tivesse câncer conhecido, que sinais na RM sugeririam tumor por trás do sangue?",
    "opcoes": [
-    "Hemorragia intratumoral (metástase hemorrágica)",
-    "Infarto venoso",
-    "Abscesso",
-    "Radionecrose"
+    "Realce fora do sangue",
+    "Halo escuro completo",
+    "Sangue de uma só idade",
+    "Redução em 6 semanas",
+    "Falta de edema"
    ],
    "correta": 0,
-   "explicacao": "Melanoma sangra com frequência.",
+   "explicacao": "Tumor: **realce** sem sangue, halo **incompleto**, evolução **lenta** e **edema** persistente. **Melanoma**, **renal**, **tireoide** e **coriocarcinoma** sangram mais. Nível também em **coagulopatia**.",
    "ref": "Osborn — Metástases e síndromes paraneoplásicas",
    "img": {
     "src": "img/neuro_metastase_melanoma_hemorragica.jpg",
@@ -45,15 +47,16 @@
    }
   },
   {
-   "enunciado": "FLAIR mostra lesão com edema extenso desproporcional ao tamanho na junção cinzenta-branca. Esse edema é:",
+   "enunciado": "Observe o edema em dedos. Por que ele poupa o córtex, e como fica o ADC?",
    "opcoes": [
-    "Vasogênico",
-    "Citotóxico",
-    "Intersticial",
-    "Osmótico"
+    "Segue a branca; ADC alto",
+    "Segue a artéria; ADC baixo",
+    "Segue a veia; ADC zero",
+    "Segue o córtex; ADC baixo",
+    "Segue o líquor; ADC normal"
    ],
    "correta": 0,
-   "explicacao": "Típico de metástase.",
+   "explicacao": "O edema **vasogênico** é água **fora** das células, por barreira **aberta**: **ADC alto**, responde a **corticoide**. **Citotóxico**: córtex e branca, ADC **baixo**. Glioma: edema **e** tumor.",
    "ref": "Osborn — Metástases e síndromes paraneoplásicas",
    "img": {
     "src": "img/neuro_metastase_flair_edema.jpg",
@@ -64,15 +67,16 @@
    }
   },
   {
-   "enunciado": "Metástases cerebrais tipicamente hemorrágicas incluem:",
+   "enunciado": "Quatro primários com metástase no cérebro. Qual, embora sangre menos por lesão, é causa frequente de metástase hemorrágica por ser muito comum?",
    "opcoes": [
-    "Melanoma, renal, tireoide e coriocarcinoma",
-    "Próstata e bexiga",
-    "Cólon e estômago",
-    "Mama sempre"
+    "Pulmão",
+    "Tireoide",
+    "Coriocarcinoma",
+    "Melanoma",
+    "Próstata"
    ],
    "correta": 0,
-   "explicacao": "Mnemônico clássico.",
+   "explicacao": "**Melanoma**, **renal**, **tireoide** e **coriocarcinoma** sangram com maior **proporção**. **Pulmão** e **mama** respondem por muitos casos em **número**. Próstata costuma ir à **dura** e ao osso.",
    "ref": "Osborn — Metástases e síndromes paraneoplásicas"
   }
  ],

@@ -7,15 +7,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Criança com vômitos e ataxia. RM T1 com contraste mostra massa mediana na fossa posterior. Hipótese principal e achado que a reforça:",
+   "enunciado": "Observe a massa mediana. O ADC é baixo. Que tumor da mesma região teria ADC alto e cisto com nódulo?",
    "opcoes": [
-    "Meduloblastoma; difusão restrita",
-    "Astrocitoma pilocítico; difusão restrita intensa",
-    "Ependimoma; cisto com nódulo",
-    "Hemangioblastoma; idade pediátrica"
+    "Astrocitoma pilocítico",
+    "Tumor rabdoide",
+    "Linfoma",
+    "Pineoblastoma",
+    "Metástase de neuroblastoma"
    ],
    "correta": 0,
-   "explicacao": "Tumor hipercelular do teto do 4º ventrículo.",
+   "explicacao": "O **meduloblastoma** é **hipercelular**: denso na TC, **ADC baixo**. **Pilocítico**: ADC **alto**. **Ependimoma**: intermediário, sai pelos forames. **Rabdoide**: menor de **3 anos**, ADC baixo.",
    "ref": "Osborn — Tumores embrionários e neuroblásticos",
    "img": {
     "src": "img/neuro_meduloblastoma_rm.jpg",
@@ -26,39 +27,42 @@
    }
   },
   {
-   "enunciado": "Quando estadiar o neuroeixo no meduloblastoma, idealmente?",
+   "enunciado": "Meduloblastoma operado há 2 dias, sem RM da coluna antes. Quando fazer, para evitar falso positivo?",
    "opcoes": [
-    "Antes da cirurgia",
-    "Só após 6 meses",
-    "Somente se houver sintomas medulares",
-    "Nunca é necessário"
+    "Após 2 semanas",
+    "No mesmo dia",
+    "Nas primeiras 24 h",
+    "Só em 1 ano",
+    "Nunca"
    ],
    "correta": 0,
-   "explicacao": "Pós-operatório imediato gera falsos positivos.",
+   "explicacao": "O **sangue** e a reação após a cirurgia imitam **semeadura**. O ideal é **antes** da cirurgia. Usar **T1** com contraste e, se possível, difusão. O **líquor** também se colhe após **14 dias**.",
    "ref": "Osborn — Tumores embrionários e neuroblásticos"
   },
   {
-   "enunciado": "Subtipo molecular de meduloblastoma mais associado a localização hemisférica cerebelar em adolescentes e adultos:",
+   "enunciado": "Mulher de 24 anos com massa na lateral do hemisfério cerebelar, ADC baixo. Que subgrupo é provável, e que via sinaliza o tumor?",
    "opcoes": [
-    "SHH",
-    "WNT",
-    "Grupo 3",
-    "Grupo 4"
+    "SHH; Sonic hedgehog",
+    "WNT; beta-catenina",
+    "Grupo 3; MYC",
+    "Grupo 4; NOTCH1",
+    "BRAF; MAPK"
    ],
    "correta": 0,
-   "explicacao": "Lateral.",
+   "explicacao": "**SHH**: **hemisfério**, lactente e **adulto**. **WNT**: linha média ou pedúnculo, **bom** prognóstico. **Grupo 3**: linha média, realce forte, semeadura. **Grupo 4**: pouco realce.",
    "ref": "Osborn — Tumores embrionários e neuroblásticos"
   },
   {
-   "enunciado": "Massa da fossa posterior que se estende pelos forames de Luschka e Magendie, com calcificações:",
+   "enunciado": "Criança de 4 anos: tumor com cálcio, sangue, cisto, que desce pelo Magendie até C2. De onde ele nasce, em geral?",
    "opcoes": [
-    "Ependimoma",
-    "Meduloblastoma",
-    "Astrocitoma pilocítico",
-    "Papiloma do plexo"
+    "Assoalho do quarto ventrículo",
+    "Teto do quarto ventrículo",
+    "Hemisfério cerebelar",
+    "Dura do clivo",
+    "Nervo vestibular"
    ],
    "correta": 0,
-   "explicacao": "Tumor plástico.",
+   "explicacao": "**Ependimoma**: **assoalho**, plástico, **cálcio** em cerca de metade. **Meduloblastoma**: **teto**. **Pilocítico**: hemisfério. **PFA** (lactente, lateral) tem pior evolução que **PFB**.",
    "ref": "Osborn — Tumores embrionários e neuroblásticos"
   }
  ],

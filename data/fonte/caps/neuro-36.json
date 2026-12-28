@@ -7,15 +7,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Adolescente com cefaleia occipital à tosse. RM T2 sagital mostra tonsilas cerebelares pontiagudas abaixo do forame magno. Diagnóstico e o que procurar a seguir:",
+   "enunciado": "Observe as tonsilas. Que medida e que sequência a mais ajudam a indicar a cirurgia?",
    "opcoes": [
-    "Chiari tipo 1; siringomielia",
-    "Chiari tipo 2; mielomeningocele",
-    "Dandy-Walker; hidrocefalia",
-    "Hipotensão liquórica; nada mais"
+    "Descida de 5 mm ou mais; fluxo do líquor",
+    "Descida de 1 mm; SWI",
+    "Descida de 2 mm; difusão",
+    "Ângulo de 90 graus; espectroscopia",
+    "Largura de 5 cm; perfusão"
    ],
    "correta": 0,
-   "explicacao": "Siringe na medula.",
+   "explicacao": "**Chiari 1**: **5 mm** ou mais abaixo do **forame magno**, tonsila **pontiaguda**. **Contraste de fase**: fluxo bloqueado. **RM da coluna**: **siringe** e escoliose. Afastar **hipotensão**.",
    "ref": "Osborn — Malformações da fossa posterior",
    "img": {
     "src": "img/neuro_chiari1_t2.jpg",
@@ -26,27 +27,29 @@
    }
   },
   {
-   "enunciado": "Tonsilas baixas com realce paquimeníngeo difuso e ingurgitamento venoso sugerem:",
+   "enunciado": "Mulher operada de Chiari piorou. O exame antigo mostrava dura espessa, hipófise grande e ângulo pontomesencefálico estreito. O que foi perdido?",
    "opcoes": [
-    "Hipotensão liquórica",
-    "Chiari tipo 1 clássico",
-    "Meningite bacteriana",
-    "Linfoma"
+    "Fuga de líquor na coluna",
+    "Tumor da ponte",
+    "Aneurisma",
+    "Trombose da jugular",
+    "Cisto aracnoide"
    ],
    "correta": 0,
-   "explicacao": "Descompressão piora.",
+   "explicacao": "A **hipotensão** faz as tonsilas **descerem**. A **descompressão** agrava. Localizar a fuga por **mielografia** e tratar com **tampão** de sangue, cirurgia ou embolização de fístula venosa.",
    "ref": "Osborn — Malformações da fossa posterior"
   },
   {
-   "enunciado": "Malformação de Chiari tipo 2 associa-se tipicamente a:",
+   "enunciado": "Feto com ventrículos grandes, crânio em limão e cerebelo em banana. Que lesão procurar, e onde?",
    "opcoes": [
-    "Mielomeningocele",
-    "Siringe isolada",
-    "Encefalocele occipital alta",
-    "Holoprosencefalia"
+    "Defeito aberto; lombar",
+    "Cisto; fossa média",
+    "Tumor; pineal",
+    "Fenda; lábio",
+    "Hérnia com alça; diafragma"
    ],
    "correta": 0,
-   "explicacao": "Bico tectal, fossa posterior pequena.",
+   "explicacao": "São sinais de **Chiari 2**, ligado à **mielomeningocele**. Fossa posterior **pequena**, **bico** do teto do mesencéfalo, vermis descido. **Correção intrauterina** reduz a necessidade de derivação.",
    "ref": "Osborn — Malformações da fossa posterior"
   }
  ],

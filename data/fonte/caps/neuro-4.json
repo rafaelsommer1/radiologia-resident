@@ -9,15 +9,16 @@
  "referencias": "- Ziai WC, Sheth KN, Mack WJ, et al. 2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association. Stroke. 2026. doi:10.1161/STR.0000000000000541\n- Charidimou A, Boulouis G, Frosch MP, et al. The Boston criteria version 2.0 for cerebral amyloid angiopathy: a multicentre, retrospective, MRI-neuropathology diagnostic accuracy study. Lancet Neurol. 2022;21(8):714-725. doi:10.1016/S1474-4422(22)00208-3\n",
  "questoes": [
   {
-   "enunciado": "Homem de 63 anos com cefaleia súbita. TC sem contraste e angio-TC (imagem). Qual o diagnóstico?",
+   "enunciado": "Observe a TC e a angio-TC. Se a angio-TC fosse normal com esse padrão de sangue, qual o próximo exame?",
    "opcoes": [
-    "HSA por aneurisma da artéria cerebral média",
-    "HSA perimesencefálica não aneurismática",
-    "Hemorragia hipertensiva putaminal",
-    "HSA traumática de convexidade"
+    "Angiografia digital",
+    "Alta",
+    "RM em 6 meses",
+    "Eletroencefalograma",
+    "Doppler das pernas"
    ],
    "correta": 0,
-   "explicacao": "Sangue nas cisternas e fissura silviana; a angio-TC mostra o aneurisma da ACM.",
+   "explicacao": "A hemorragia **difusa** com angio-TC negativa pede **angiografia** com 3D e, se normal, **repetir** em 1 a 2 semanas. Só **perimesencefálica**: a causa costuma ser benigna.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/tc_hsa_aneurisma_acm_angiotc.jpg",
@@ -28,15 +29,16 @@
    }
   },
   {
-   "enunciado": "Na HSA aneurismática, sangue predominante na fissura silviana sugere aneurisma de:",
+   "enunciado": "Observe o sangue na fissura silviana direita. Há dois aneurismas: 7 mm na cerebral média direita e 4 mm na comunicante anterior. Qual rompeu?",
    "opcoes": [
-    "Artéria cerebral média",
-    "Comunicante anterior",
-    "Topo da basilar",
-    "PICA"
+    "Da média direita",
+    "Da comunicante anterior",
+    "Os dois",
+    "Nenhum",
+    "Não há como supor"
    ],
    "correta": 0,
-   "explicacao": "A distribuição aponta o vaso.",
+   "explicacao": "O **coágulo** maior aponta o culpado. Também contam **tamanho**, forma **irregular** e **bolsa** filha. **Fissura inter-hemisférica**: comunicante anterior. **Quarto ventrículo**: cerebelar posterior inferior.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/tc_hsa_aneurisma_acm_angiotc.jpg",
@@ -47,15 +49,16 @@
    }
   },
   {
-   "enunciado": "Vantagem da reconstrução volumétrica (VR) da angio-TC no aneurisma:",
+   "enunciado": "Observe a reconstrução em 3D. Colo de 5 mm e cúpula de 6 mm. Por que isso complica o uso de molas?",
    "opcoes": [
-    "Mostrar colo e relação com os ramos para planejar o tratamento",
-    "Medir a densidade do sangue",
-    "Datar a hemorragia",
-    "Substituir a TC sem contraste"
+    "Colo largo; a mola pode sair",
+    "Colo fino; a mola não entra",
+    "Cúpula grande; rompe sempre",
+    "Vaso reto; falta apoio",
+    "Falta de ramos"
    ],
    "correta": 0,
-   "explicacao": "Planejamento endovascular ou cirúrgico.",
+   "explicacao": "Colo **de 4 mm ou mais** ou razão cúpula/colo **abaixo de 2** (aqui **1,2**): **largo**. Opções: **stent**, balão, **desviador de fluxo**, clipe. O **3D** mostra ramos que saem do **colo**.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/tc_hsa_aneurisma_acm_angiotc.jpg",
@@ -66,15 +69,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem) de homem de 43 anos: sangue denso nas cisternas da base. Diagnóstico mais provável:",
+   "enunciado": "Observe a TC. A dor começou há 3 horas. Se a TC fosse normal nesse prazo, o que a literatura permite concluir?",
    "opcoes": [
-    "HSA aneurismática",
-    "HSA perimesencefálica",
-    "Pseudo-HSA por edema difuso",
-    "Meningite"
+    "Hemorragia muito improvável",
+    "Hemorragia em metade",
+    "Nada; sempre puncionar",
+    "É enxaqueca",
+    "É trombose"
    ],
    "correta": 0,
-   "explicacao": "Padrão basal difuso.",
+   "explicacao": "TC moderna **até 6 h**, lida por quem tem prática, tem sensibilidade perto de **100%**. Depois, cai: **punção** ou angio-TC. O padrão **basal** da imagem é típico de **aneurisma**.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/tc_hsa_aneurisma_acoa.jpg",
@@ -85,53 +89,56 @@
    }
   },
   {
-   "enunciado": "Dilatação precoce dos cornos temporais na HSA indica:",
+   "enunciado": "Observe o nível dos cornos temporais. Eles medem 6 mm, e o paciente ficou sonolento. Qual a conduta?",
    "opcoes": [
-    "Hidrocefalia aguda",
+    "Drenagem do ventrículo",
+    "Observar 1 semana",
+    "Trombólise",
+    "Corticoide",
+    "Só analgésico"
+   ],
+   "correta": 0,
+   "explicacao": "Cornos **acima de 2 a 3 mm** com sulcos apagados: **hidrocefalia** aguda, em cerca de **20%**, por sangue nas vias do líquor. Pode melhorar **rápido** após drenar. Vigiar **ressangramento**.",
+   "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
+   "img": {
+    "src": "img/tc_hsa_aneurisma_acoa.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Basale_Subarachnoidalblutung_bei_Anterioraneurysma_43M_-_CT_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "HSA basal por aneurisma da artéria cerebral anterior em homem de 43 anos: TC axial nos níveis dos lobos temporais, dos cornos temporais e da glândula pineal (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe a TC. O sangue está na fissura entre os hemisférios e no giro reto. Que déficit tardio, por vasoespasmo, esperar?",
+   "opcoes": [
+    "Apatia e fraqueza das pernas",
+    "Perda da metade do campo visual",
+    "Surdez",
+    "Afasia de compreensão",
+    "Vertigem"
+   ],
+   "correta": 0,
+   "explicacao": "Aneurisma da **comunicante anterior**: espasmo da **cerebral anterior**: **abulia** e pernas. O espasmo vai do dia **4 ao 14**. O coágulo **grosso** (Fisher modificado) prevê.",
+   "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
+   "img": {
+    "src": "img/tc_hsa_aneurisma_acoa.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Basale_Subarachnoidalblutung_bei_Anterioraneurysma_43M_-_CT_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "HSA basal por aneurisma da artéria cerebral anterior em homem de 43 anos: TC axial nos níveis dos lobos temporais, dos cornos temporais e da glândula pineal (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe os focos na SWI. A paciente tem fibrilação atrial. Que dado da RM mais pesa contra o anticoagulante?",
+   "opcoes": [
+    "Siderose cortical",
+    "Um foco na ponte",
     "Atrofia",
-    "Vasoespasmo",
-    "Ressangramento"
+    "Seio esfenoidal opaco",
+    "Lacuna antiga"
    ],
    "correta": 0,
-   "explicacao": "Complicação precoce.",
-   "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
-   "img": {
-    "src": "img/tc_hsa_aneurisma_acoa.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Basale_Subarachnoidalblutung_bei_Anterioraneurysma_43M_-_CT_axial_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "HSA basal por aneurisma da artéria cerebral anterior em homem de 43 anos: TC axial nos níveis dos lobos temporais, dos cornos temporais e da glândula pineal (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "HSA com sangue na fissura inter-hemisférica e giro reto sugere aneurisma de:",
-   "opcoes": [
-    "Comunicante anterior",
-    "Cerebral média",
-    "Carótida cavernosa",
-    "Basilar"
-   ],
-   "correta": 0,
-   "explicacao": "Padrão clássico.",
-   "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
-   "img": {
-    "src": "img/tc_hsa_aneurisma_acoa.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Basale_Subarachnoidalblutung_bei_Anterioraneurysma_43M_-_CT_axial_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "HSA basal por aneurisma da artéria cerebral anterior em homem de 43 anos: TC axial nos níveis dos lobos temporais, dos cornos temporais e da glândula pineal (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "RM SWI (imagem) de mulher de 82 anos com focos lobares de perda de sinal. Hipótese principal:",
-   "opcoes": [
-    "Angiopatia amiloide cerebral",
-    "Vasculopatia hipertensiva",
-    "Lesão axonal difusa",
-    "Metástases calcificadas"
-   ],
-   "correta": 0,
-   "explicacao": "Idosa, focos lobares.",
+   "explicacao": "O padrão **lobar** sugere **angiopatia amiloide**. **Siderose cortical** extensa tem o **maior** risco de novo sangramento. Opção: **fechar o apêndice**. Decisão individual.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/rm_swi_angiopatia_amiloide.jpg",
@@ -142,15 +149,16 @@
    }
   },
   {
-   "enunciado": "Boston 2.0: AAC provável exige, entre outras opções:",
+   "enunciado": "Observe a SWI. Outro idoso tem um só microssangramento lobar e muitos espaços perivasculares no centro semioval. Qual a classe pelo Boston 2.0?",
    "opcoes": [
-    "Duas lesões hemorrágicas estritamente lobares",
-    "Um microssangramento profundo",
-    "Hematoma talâmico",
-    "Qualquer microssangramento"
+    "Provável",
+    "Possível",
+    "Definida",
+    "Excluída",
+    "Não se aplica"
    ],
    "correta": 0,
-   "explicacao": "Charidimou 2022.",
+   "explicacao": "**Provável**: **duas** lesões lobares **ou uma** mais **marcador** de substância branca (Charidimou, 2022). **Possível**: só uma lesão **ou** só o marcador. **Definida**: autópsia.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/rm_swi_angiopatia_amiloide.jpg",
@@ -161,15 +169,16 @@
    }
   },
   {
-   "enunciado": "Marcador de substância branca incluído no Boston 2.0:",
+   "enunciado": "Observe a RM. Quantas manchas pequenas em FLAIR, no padrão de vários pontos subcorticais, contam como marcador no Boston 2.0?",
    "opcoes": [
-    "Espaços perivasculares acentuados no centro semioval",
-    "Leucoaraiose periventricular confluente",
-    "Infarto lacunar talâmico",
-    "Atrofia hipocampal"
+    "Mais de 10",
+    "Mais de 1",
+    "Mais de 3",
+    "Mais de 50",
+    "Qualquer número"
    ],
    "correta": 0,
-   "explicacao": "Ou hiperintensidades multifocais.",
+   "explicacao": "Dois marcadores: **espaços perivasculares** acentuados no **centro semioval** (mais de **20** em um hemisfério) e padrão **multiponto** (mais de **10**). Aumentam a **sensibilidade**.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/rm_swi_angiopatia_amiloide.jpg",
@@ -180,15 +189,16 @@
    }
   },
   {
-   "enunciado": "Idade mínima considerada nos critérios de Boston 2.0:",
+   "enunciado": "Observe a SWI. O mesmo padrão em homem de 44 anos sem trauma. Por que não aplicar Boston 2.0, e que hipótese genética lembrar?",
    "opcoes": [
-    "50 anos",
-    "30 anos",
-    "70 anos",
-    "Sem limite"
+    "Exige 50 anos; genética",
+    "Exige 80 anos; Marfan",
+    "Exige 30 anos; CADASIL",
+    "Exige mulher; Fabry",
+    "Exige demência prévia; Wilson"
    ],
    "correta": 0,
-   "explicacao": "População do estudo.",
+   "explicacao": "Os critérios partem de **50 anos**. No **jovem**: forma **hereditária**, **cavernomas** (CCM), **endocardite**, radiação e exposição antiga a **dura** de cadáver.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/rm_swi_angiopatia_amiloide.jpg",
@@ -199,51 +209,55 @@
    }
   },
   {
-   "enunciado": "Microssangramentos em núcleos da base, tálamo e ponte sugerem:",
+   "enunciado": "Homem de 62 anos com 14 microssangramentos: tálamos, ponte e putâmen. O que tratar?",
    "opcoes": [
-    "Vasculopatia hipertensiva",
-    "AAC",
-    "Cavernomatose familiar",
-    "LAD"
+    "Pressão alta",
+    "Amiloide",
+    "Cavernomas",
+    "Vasculite",
+    "Embolia de gordura"
    ],
    "correta": 0,
-   "explicacao": "Profundos.",
+   "explicacao": "Os **profundos** vêm de doença das **perfurantes** por **hipertensão**. **Lobares**: amiloide. **Mistos**: em geral hipertensão. Cerebelo: **denteado** (hipertensão), **córtex** (amiloide).",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares"
   },
   {
-   "enunciado": "Por que microssangramentos aparecem maiores no T2*/SWI?",
+   "enunciado": "Microssangramento mede 2 mm na patologia e 5 mm na SWI de 3 T. Por que, e como fica em 1,5 T?",
    "opcoes": [
-    "Efeito de blooming pela suscetibilidade",
-    "Edema",
-    "Realce",
-    "Movimento"
+    "Floração; menor",
+    "Edema; maior",
+    "Realce; igual",
+    "Movimento; maior",
+    "Cálcio; ausente"
    ],
    "correta": 0,
-   "explicacao": "Hemossiderina.",
+   "explicacao": "A **hemossiderina** altera o campo **além** do seu limite (**floração**), que cresce com **campo** e **tempo de eco**. Por isso não comparar contagem entre aparelhos **diferentes**.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares"
   },
   {
-   "enunciado": "Na fase do SWI, a diferenciação entre sangue e cálcio:",
+   "enunciado": "Ponto escuro na SWI: na fase, tem sinal oposto ao das veias. No aparelho, a pineal calcificada também. O que é?",
    "opcoes": [
-    "Depende da convenção do fabricante e pode sofrer aliasing",
-    "É sempre igual em todos os aparelhos",
-    "Não é possível",
-    "Exige contraste"
+    "Cálcio",
+    "Sangue",
+    "Ferro na veia",
+    "Ar",
+    "Gordura"
    ],
    "correta": 0,
-   "explicacao": "Cuidado com a fase.",
+   "explicacao": "**Cálcio** é **diamagnético**; **sangue** e veias são **paramagnéticos**: sinais **opostos**. A cor depende do **fabricante**: usar **veia** e **pineal** como guia. **TC** tira a dúvida.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares"
   },
   {
-   "enunciado": "RM (imagem): linha hipointensa contornando superfícies em SWI. Diagnóstico:",
+   "enunciado": "Observe a linha escura nas superfícies. O que sofre primeiro com esse depósito, e por quê?",
    "opcoes": [
-    "Siderose superficial",
-    "Meningite",
-    "Carcinomatose",
-    "Trombose venosa"
+    "Oitavo nervo; glia longa",
+    "Nervo óptico; é curto",
+    "Medula; tem gordura",
+    "Hipocampo; tem ferro",
+    "Hipófise; não tem barreira"
    ],
    "correta": 0,
-   "explicacao": "Hemossiderina pial.",
+   "explicacao": "A **siderose** deposita **hemossiderina** na superfície. O **oitavo nervo** tem mielina **central** longa, banhada em líquor. Cerebelo e tronco também. Procurar a **fonte** do sangue.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/rm_siderose_superficial.jpg",
@@ -254,15 +268,16 @@
    }
   },
   {
-   "enunciado": "Siderose superficial infratentorial clássica manifesta-se por:",
+   "enunciado": "Observe a RM. Homem com surdez dos dois lados e desequilíbrio há 5 anos. A ferritina do líquor está alta. Que terceiro achado completa o quadro?",
    "opcoes": [
-    "Surdez neurossensorial e ataxia",
-    "Afasia",
-    "Hemianopsia",
-    "Cefaleia em trovoada"
+    "Sinais da via piramidal",
+    "Perda visual",
+    "Febre",
+    "Tremor de repouso",
+    "Crises de ausência"
    ],
    "correta": 0,
-   "explicacao": "Sangramento crônico.",
+   "explicacao": "Tríade da siderose **infratentorial**: **surdez** neurossensorial, **ataxia** e **mielopatia**. Causa: sangramento **lento**. A **SWI** faz o diagnóstico; o sangue ativo raramente é visto.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/rm_siderose_superficial.jpg",
@@ -273,15 +288,16 @@
    }
   },
   {
-   "enunciado": "Causa a investigar na siderose superficial infratentorial:",
+   "enunciado": "Observe a siderose. O crânio não tem lesão. A RM da coluna mostra coleção de líquor na frente da medula. O que fazer?",
    "opcoes": [
-    "Defeito dural espinhal com sangramento crônico",
-    "Cavernoma talâmico",
-    "AAC",
-    "Hipertensão"
+    "Fechar furo na dura",
+    "Dar ferro",
+    "Derivar o ventrículo",
+    "Radioterapia",
+    "Só repetir em 5 anos"
    ],
    "correta": 0,
-   "explicacao": "Busca na coluna.",
+   "explicacao": "**Defeito dural** ventral com vasos frágeis é causa **comum**. **Mielografia** por TC dinâmica acha o ponto. Outras: **ependimoma** mixopapilar, avulsão de raiz, cirurgia antiga.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/rm_siderose_superficial.jpg",
@@ -292,15 +308,16 @@
    }
   },
   {
-   "enunciado": "Siderose superficial cortical da convexidade em idoso é marcador de:",
+   "enunciado": "Observe a siderose. Idosa com formigamento que caminha da mão à boca em 10 minutos. SWI: linha só em sulcos da convexidade. O que evitar?",
    "opcoes": [
-    "Angiopatia amiloide",
-    "Hipertensão",
-    "Doença de pequenos vasos profunda",
-    "CADASIL"
+    "Antitrombótico",
+    "Analgésico",
+    "RM",
+    "Fisioterapia motora",
+    "Hidratação"
    ],
    "correta": 0,
-   "explicacao": "Boston 2.0.",
+   "explicacao": "São **crises amiloides**, confundidas com **ataque isquêmico**. **Siderose cortical**: marcador de **angiopatia** no Boston 2.0 e risco alto de **hemorragia lobar**.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/rm_siderose_superficial.jpg",
@@ -311,15 +328,16 @@
    }
   },
   {
-   "enunciado": "RM e TC (imagem): lesão frontal com anel hipointenso em T2/SWI e veias em cabeça de medusa no T1 contrastado. Diagnóstico:",
+   "enunciado": "Observe o anel escuro e as veias em raio. Qual lesão sangra, e qual só drena?",
    "opcoes": [
-    "Cavernoma associado a DVA",
-    "MAV",
-    "Metástase hemorrágica",
-    "Glioma"
+    "Cavernoma sangra; DVA drena",
+    "DVA sangra; cavernoma drena",
+    "As duas sangram igual",
+    "Nenhuma sangra",
+    "Cavernoma drena; DVA é tumor"
    ],
    "correta": 0,
-   "explicacao": "Associação frequente.",
+   "explicacao": "A **DVA** é veia **normal** em arranjo raro. O **cavernoma** **não** aparece na angiografia. **Sangramento** novo com DVA: procurar cavernoma ou **trombose** da veia coletora.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/rm_cavernoma_dva.jpg",
@@ -330,15 +348,16 @@
    }
   },
   {
-   "enunciado": "Conduta em relação à DVA associada ao cavernoma:",
+   "enunciado": "Observe a associação. O cirurgião vai retirar o cavernoma e pergunta sobre a veia. O que acontece se ela for ligada?",
    "opcoes": [
-    "Preservar a DVA (drenagem normal)",
-    "Ressecar a DVA junto",
-    "Embolizar a DVA",
-    "Ligar a veia coletora"
+    "Infarto venoso",
+    "Nada",
+    "Cura mais rápida",
+    "Aneurisma",
+    "Hidrocefalia"
    ],
    "correta": 0,
-   "explicacao": "Ressecção causa infarto venoso.",
+   "explicacao": "A **DVA** drena tecido **normal**, sem outra via. **Preservar**. Cavernoma: operar se **sangrou**, causa **crise** de difícil controle ou está em local acessível. Achado casual: observar.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/rm_cavernoma_dva.jpg",
@@ -349,15 +368,16 @@
    }
   },
   {
-   "enunciado": "Aspecto típico do cavernoma em T2:",
+   "enunciado": "Observe a lesão. Que mudança no controle indica sangramento recente?",
    "opcoes": [
-    "Pipoca com anel de hemossiderina",
-    "Flow voids serpiginosos",
-    "Cisto com nódulo",
-    "Lesão sem sinal"
+    "Edema e T1 claro",
+    "Anel escuro completo",
+    "Calcificação",
+    "Lesão menor",
+    "Falta de realce"
    ],
    "correta": 0,
-   "explicacao": "Sangue em idades diferentes.",
+   "explicacao": "O aspecto em **pipoca** com anel de **hemossiderina** é o tipo **estável**. **Edema** novo e **T1 claro** além do anel: sangue novo. **Metástase** com sangue: anel **incompleto** e edema que fica.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/rm_cavernoma_dva.jpg",
@@ -368,15 +388,16 @@
    }
   },
   {
-   "enunciado": "Cavernomas múltiplos sugerem:",
+   "enunciado": "Observe o cavernoma. O pai da paciente tem 12 lesões iguais e ela, 4. Que sequência usar para contar nos parentes?",
    "opcoes": [
-    "Forma familiar (genes CCM)",
-    "AAC",
-    "Metástases",
-    "Hipertensão"
+    "SWI",
+    "FLAIR",
+    "T1 com contraste",
+    "Difusão",
+    "T2"
    ],
    "correta": 0,
-   "explicacao": "Herança.",
+   "explicacao": "**Múltiplos** sem DVA: **familiar** (**CCM1, 2, 3**), dominante. A **SWI** mostra lesões que o T2 perde. **Radioterapia** também causa múltiplos. Lesão junto a **DVA**: em geral esporádica.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares",
    "img": {
     "src": "img/rm_cavernoma_dva.jpg",
@@ -387,27 +408,29 @@
    }
   },
   {
-   "enunciado": "Diretriz AHA/ASA 2026 de HIC: novidade organizacional:",
+   "enunciado": "Paciente com hemorragia cerebral chega às 14h. O que a ideia de Code ICH (AHA/ASA 2026) muda no atendimento?",
    "opcoes": [
-    "Protocolos de cuidado em pacote (Code ICH) com metas de tempo",
-    "Abandono da imagem inicial",
-    "Exclusivamente tratamento cirúrgico",
-    "Fim da reversão da anticoagulação"
+    "Metas de tempo em pacote",
+    "Trombólise para todos",
+    "Cirurgia para todos",
+    "Dispensa a TC",
+    "Espera de 24 h"
    ],
    "correta": 0,
-   "explicacao": "Ziai 2026.",
+   "explicacao": "O **pacote** junta **imagem** rápida, **reverter** anticoagulante, **pressão** e neurocirurgia (Ziai, 2026). A diretriz **substitui** a de 2022. O radiologista informa **volume** e sinal da mancha.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares"
   },
   {
-   "enunciado": "A diretriz AHA/ASA 2026 aborda a elegibilidade para cirurgia minimamente invasiva em:",
+   "enunciado": "Hemorragia lobar de 45 mL em mulher de 68 anos, sem herniação. Que opção a diretriz de 2026 discute para esse local?",
    "opcoes": [
-    "HIP lobar",
-    "Hematoma do tronco",
-    "HSA",
-    "Hematoma subdural"
+    "Retirada por via mínima",
+    "Radioterapia",
+    "Trombectomia mecânica já",
+    "Corticoide",
+    "Filtro de cava"
    ],
    "correta": 0,
-   "explicacao": "Ziai 2026.",
+   "explicacao": "Define **quem** pode ter benefício com a retirada **minimamente invasiva** na hemorragia **lobar** (Ziai, 2026). Medir volume: **A × B × C ÷ 2**. Excluir **malformação** antes.",
    "ref": "Osborn — Abordagem às hemorragias não traumáticas e às lesões vasculares"
   }
  ],
