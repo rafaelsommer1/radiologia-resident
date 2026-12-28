@@ -4,51 +4,55 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Ultrassom das vísceras sólidas.\n- Barr RG, Wilson SR, Rubens D, Garcia-Tsao G, Ferraioli G. Update to the Society of Radiologists in Ultrasound liver elastography consensus statement. Radiology. 2020;296(2):263-274. doi:10.1148/radiol.2020192437\n- Dietrich CF, Nolsøe CP, Barr RG, et al. Guidelines and good clinical practice recommendations for contrast-enhanced ultrasound (CEUS) in the liver — update 2020 WFUMB in cooperation with EFSUMB, AFSUMB, AIUM, and FLAUS. Ultrasound Med Biol. 2020;46(10):2579-2604. doi:10.1016/j.ultrasmedbio.2020.04.030\n",
  "questoes": [
   {
-   "enunciado": "Transdutor habitual para o abdome do adulto:",
+   "enunciado": "Paciente obeso com fígado visto só até 8 cm de profundidade pelo transdutor de 5 MHz. Que ajuste melhora o alcance, e o que se perde?",
    "opcoes": [
-    "Convexo de 2 a 5 MHz",
-    "Linear de 15 MHz",
-    "Endocavitário",
-    "Phased array de 10 MHz"
+    "Baixar a frequência; perde resolução",
+    "Subir a frequência; perde resolução",
+    "Baixar a frequência; perde penetração",
+    "Subir a frequência; perde contraste",
+    "Trocar pelo linear; perde campo raso"
    ],
    "correta": 0,
-   "explicacao": "Penetração.",
+   "explicacao": "O **convexo de 2 a 5 MHz** é o habitual. **Frequência menor** penetra mais, com **menor resolução espacial**. O linear de alta frequência serve às estruturas superficiais.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Transdutor linear de alta frequência no fígado serve para avaliar:",
+   "enunciado": "Fígado de aspecto quase normal ao convexo, com plaquetas baixas. Por que passar o transdutor linear na superfície?",
    "opcoes": [
-    "Nodularidade da superfície na cirrose",
-    "Lobo caudado profundo",
-    "Veia cava",
-    "Rins"
+    "Mostra nódulos finos da cápsula",
+    "Mede a rigidez em quilopascal",
+    "Mostra o fluxo das veias hepáticas",
+    "Mostra varizes do esôfago distal",
+    "Mede a gordura do parênquima"
    ],
    "correta": 0,
-   "explicacao": "Superfície.",
+   "explicacao": "O **linear** detalha a **superfície**, e a **nodularidade fina** indica **cirrose** não vista ao convexo. Lobo esquerdo e ascite facilitam. Rigidez exige elastografia.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Efeito da harmônica tecidual:",
+   "enunciado": "Vesícula com ecos falsos junto à parede anterior. Qual recurso do aparelho os reduz e como funciona?",
    "opcoes": [
-    "Reduz reverberação e lóbulos laterais, melhora contraste",
-    "Aumenta a penetração sempre",
-    "Mede fluxo",
-    "Mede rigidez"
+    "Harmônica; usa ecos gerados no tecido",
+    "Harmônica; usa só a frequência emitida",
+    "Composta; soma ecos do Doppler colorido",
+    "Doppler; mede ecos de estruturas paradas",
+    "Zoom; amplia ecos da parede anterior"
    ],
    "correta": 0,
-   "explicacao": "Harmônica.",
+   "explicacao": "Na **harmônica**, a imagem usa o **dobro da frequência**, gerada **nos tecidos**: menos **reverberação e lóbulos laterais** e mais contraste em estruturas líquidas.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "US (imagem) da vesícula: sombra acústica e reforço posterior. Reforço posterior ocorre atrás de:",
+   "enunciado": "Observe a US da vesícula com sombra e reforço. Por que o tecido atrás do líquido aparece mais claro?",
    "opcoes": [
-    "Estruturas com líquido",
-    "Cálculos",
-    "Gás",
-    "Osso"
+    "O líquido atenua pouco o som",
+    "O líquido reflete todo o som",
+    "O líquido acelera a frequência",
+    "O líquido produz calor local",
+    "O líquido espalha o som lateralmente"
    ],
    "correta": 0,
-   "explicacao": "Reforço.",
+   "explicacao": "O líquido **atenua menos**, e a compensação de ganho torna o eco posterior **mais forte**. O **cálculo** faz o contrário: reflete e absorve, com **sombra**. Tumores homogêneos, como linfoma, também podem dar reforço.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas",
    "img": {
     "src": "img/us_artefatos_sombra_reforco.jpg",
@@ -59,27 +63,29 @@
    }
   },
   {
-   "enunciado": "Sombra 'suja' posterior é típica de:",
+   "enunciado": "Foco ecogênico na vesícula tem sombra mal definida, com ecos no interior, e muda com o decúbito. O que considerar?",
    "opcoes": [
-    "Gás",
-    "Cálculo",
-    "Calcificação densa",
-    "Cisto"
+    "Gás na vesícula",
+    "Cálculo de colesterol",
+    "Pólipo adenomatoso",
+    "Calcificação da parede",
+    "Clipe cirúrgico antigo"
    ],
    "correta": 0,
-   "explicacao": "Gás.",
+   "explicacao": "A **sombra suja** vem da reverberação no **gás** (colecistite enfisematosa, fístula, stent). O **cálculo** dá sombra **limpa**. A TC confirma e avalia gravidade.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "US (imagem): lesão hiperecoica hepática reproduzida acima do diafragma. Artefato:",
+   "enunciado": "Observe a US com lesão hepática hiperecoica e outra igual acima do diafragma. O que gera a segunda?",
    "opcoes": [
-    "Espelho",
-    "Reverberação",
-    "Twinkling",
-    "Lóbulo lateral"
+    "Reflexão do som no diafragma",
+    "Difração do som na borda da lesão",
+    "Metástase pulmonar de mesma origem",
+    "Líquido pleural com septos finos",
+    "Refração do som na parede abdominal"
    ],
    "correta": 0,
-   "explicacao": "Espelho.",
+   "explicacao": "O **diafragma com pulmão aerado** é refletor forte: o som volta por caminho mais longo e forma a **imagem em espelho**. Mudar o ângulo ou a janela a faz sumir.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas",
    "img": {
     "src": "img/abd_hemangioma_us_espelho.jpg",
@@ -90,39 +96,42 @@
    }
   },
   {
-   "enunciado": "Artefato em cauda de cometa na parede da vesícula sugere:",
+   "enunciado": "Vesícula com parede espessa e artefatos em cauda de cometa no fundo. O que há dentro da parede?",
    "opcoes": [
-    "Adenomiomatose",
-    "Colecistite aguda",
-    "Carcinoma",
-    "Pólipo"
+    "Cristais em divertículos intramurais",
+    "Gás de bactérias anaeróbias",
+    "Tumor com microcalcificações",
+    "Cálculos presos no ducto cístico",
+    "Vasos dilatados por hipertensão portal"
    ],
    "correta": 0,
-   "explicacao": "Rokitansky-Aschoff.",
+   "explicacao": "Na **adenomiomatose**, **cristais de colesterol** nos **seios de Rokitansky-Aschoff** geram **cauda de cometa** e, ao Doppler, cintilação. O gás dá sombra suja e doença aguda.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Artefato de cintilação (twinkling) ao Doppler colorido aparece atrás de:",
+   "enunciado": "Foco de 3 mm no rim, sem sombra nítida. Como o Doppler colorido pode ajudar a confirmar cálculo?",
    "opcoes": [
-    "Cálculos e calcificações",
-    "Cistos simples",
-    "Vasos",
-    "Gordura"
+    "Mosaico de cores atrás do foco",
+    "Fluxo arterial de baixa resistência",
+    "Ausência de cor em todo o rim",
+    "Fluxo venoso contínuo no foco",
+    "Cor uniforme na frente do foco"
    ],
    "correta": 0,
-   "explicacao": "Twinkling.",
+   "explicacao": "O **artefato de cintilação** é cor **falsa e alternada** atrás de superfície **rugosa**. Ajuda em cálculos pequenos, mas tem **falso-positivo**, e a TC confirma quando muda a conduta.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "US (imagem) fígado e rim direito: fígado mais ecogênico que o córtex renal. Diagnóstico:",
+   "enunciado": "Observe a US do fígado e do rim direito. Se o córtex renal for ecogênico por doença crônica, o que ocorre com a avaliação da esteatose?",
    "opcoes": [
-    "Esteatose",
-    "Fígado normal",
-    "Hepatite aguda",
-    "Congestão"
+    "Pode passar despercebida",
+    "Parece mais acentuada",
+    "Não sofre influência alguma",
+    "Torna-se medida em porcentagem",
+    "Passa a indicar fibrose"
    ],
    "correta": 0,
-   "explicacao": "Esteatose.",
+   "explicacao": "Na **esteatose**, o fígado é **mais claro que o córtex**. Um **rim cronicamente doente** é ecogênico e **esconde** a diferença, sem criá-la. Nesse caso, compara-se com o **baço** e usa-se a atenuação posterior.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas",
    "img": {
     "src": "img/abd_esteatose_us.jpg",
@@ -133,51 +142,55 @@
    }
   },
   {
-   "enunciado": "Sinais ecográficos de esteatose moderada a acentuada:",
+   "enunciado": "Paciente com fígado claro, em que não se veem as paredes dos ramos portais nem o diafragma. Que grau de gordura isso sugere e qual o limite do método?",
    "opcoes": [
-    "Atenuação posterior e perda da definição das paredes portais e do diafragma",
-    "Fígado hipoecoico",
-    "Reforço posterior",
-    "Veias dilatadas"
+    "Moderada a acentuada; vê mal a leve",
+    "Leve; vê mal a acentuada",
+    "Leve; não distingue de ferro",
+    "Acentuada; mede a fração em porcentagem",
+    "Moderada; exclui fibrose avançada"
    ],
    "correta": 0,
-   "explicacao": "Esteatose.",
+   "explicacao": "A **atenuação posterior** com perda de **paredes portais e diafragma** indica esteatose **moderada a acentuada**. A US tem **baixa sensibilidade para a leve** (abaixo de 20 a 30%) e não avalia fibrose.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Sinal ecográfico de cirrose:",
+   "enunciado": "Fígado com bordas irregulares, lobo caudado grande e lobo direito pequeno. Por que o caudado é poupado?",
    "opcoes": [
-    "Superfície nodular e hipertrofia do caudado",
-    "Fígado homogêneo liso",
-    "Baço pequeno",
-    "Veia porta hiperpulsátil"
+    "Drena direto na cava por veias próprias",
+    "Recebe apenas sangue da artéria cística",
+    "Não contém tratos portais nem ductos",
+    "Não sofre ação do álcool nem do vírus",
+    "Recebe sangue da veia esplênica direta"
    ],
    "correta": 0,
-   "explicacao": "Cirrose.",
+   "explicacao": "O **caudado** tem **drenagem venosa própria** para a cava e irrigação dos dois lados, e **hipertrofia** na **cirrose** e em Budd-Chiari. A superfície nodular é o sinal mais específico.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Vigilância de CHC em cirróticos por US:",
+   "enunciado": "Paciente com cirrose e US sem lesão. Quando repetir e que exame de sangue pode ser associado?",
    "opcoes": [
-    "A cada 6 meses",
-    "Anual",
-    "A cada 5 anos",
-    "Mensal"
+    "Seis meses; alfafetoproteína",
+    "Doze meses; CA 19-9",
+    "Três meses; CEA",
+    "Vinte e quatro meses; alfafetoproteína",
+    "Um mês; CA 125"
    ],
    "correta": 0,
-   "explicacao": "Vigilância.",
+   "explicacao": "A vigilância do **carcinoma hepatocelular** é **semestral**, com US, com ou sem **alfafetoproteína**. O tempo se baseia na velocidade de duplicação do tumor. Lesão de **10 mm ou mais** exige TC ou RM.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Hemangioma hepático típico no US:",
+   "enunciado": "Observe a US com nódulo hiperecoico bem delimitado. Em qual paciente esse mesmo aspecto exige TC ou RM?",
    "opcoes": [
-    "Hiperecoico homogêneo, bem delimitado",
-    "Anecoico com septos",
-    "Hipoecoico com halo",
-    "Calcificado"
+    "Paciente com cirrose por hepatite C",
+    "Mulher de 30 anos, sem doença hepática",
+    "Homem de 40 anos, em exame de rotina",
+    "Mulher de 45 anos, com nódulo estável há 5 anos",
+    "Jovem de 25 anos, com enzimas normais"
    ],
    "correta": 0,
-   "explicacao": "Hemangioma.",
+   "explicacao": "O **hemangioma** típico em pessoa de **baixo risco** dispensa outro exame. Em **cirrose** ou **câncer conhecido**, o nódulo hiperecoico pode ser **carcinoma ou metástase**.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas",
    "img": {
     "src": "img/us_hemangioma.jpg",
@@ -188,15 +201,16 @@
    }
   },
   {
-   "enunciado": "Doppler (imagem) da veia porta: fluxo normal:",
+   "enunciado": "Observe o Doppler da veia porta com fluxo normal. Que mudança indicaria hipertensão portal avançada?",
    "opcoes": [
-    "Hepatopetal, contínuo, levemente ondulado",
-    "Hepatofugal",
-    "Trifásico",
-    "Alta resistência"
+    "Fluxo em direção contrária ao fígado",
+    "Leve ondulação com a respiração",
+    "Aumento do fluxo após refeição",
+    "Fluxo contínuo de cor uniforme",
+    "Discreta variação com o batimento"
    ],
    "correta": 0,
-   "explicacao": "Porta.",
+   "explicacao": "O fluxo normal é **hepatopetal**, contínuo e **levemente ondulado**. O **hepatofugal** é específico de **hipertensão portal**. Pulsatilidade exagerada sugere **insuficiência cardíaca direita**.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas",
    "img": {
     "src": "img/abd_doppler_porta.jpg",
@@ -207,99 +221,107 @@
    }
   },
   {
-   "enunciado": "Velocidade média normal aproximada da veia porta:",
+   "enunciado": "Doppler mostra veia porta de 15 mm com velocidade média de 8 cm/s. Como interpretar?",
    "opcoes": [
-    "15-20 cm/s",
-    "100 cm/s",
-    "1 cm/s",
-    "300 cm/s"
+    "Fluxo lento, a favor de hipertensão portal",
+    "Fluxo normal para uma pessoa em jejum",
+    "Fluxo rápido, a favor de estenose portal",
+    "Fluxo rápido, a favor de fístula arterial",
+    "Fluxo normal para uma veia calibrosa"
    ],
    "correta": 0,
-   "explicacao": "Velocidade.",
+   "explicacao": "O normal é cerca de **15 a 20 cm/s**. **Velocidade baixa e calibre aumentado** favorecem **hipertensão portal** e risco de trombose. O ângulo deve ser de até 60 graus.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Padrão Doppler normal das veias hepáticas:",
+   "enunciado": "Doppler das veias hepáticas mostra duas ondas em direção ao coração e uma para o fígado em cada ciclo. O que representa a onda reversa?",
    "opcoes": [
-    "Trifásico",
-    "Monofásico contínuo",
-    "Ausente",
-    "Alta resistência arterial"
+    "Contração do átrio direito",
+    "Abertura da valva mitral",
+    "Contração da veia porta",
+    "Fechamento da valva aórtica",
+    "Contração do diafragma"
    ],
    "correta": 0,
-   "explicacao": "Trifásico.",
+   "explicacao": "O padrão **trifásico** reflete o **átrio direito**: a onda **a** (contração atrial) é **retrógrada**; **S** e **D** seguem ao coração. Perda do padrão indica fígado rígido ou obstrução.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Veias hepáticas com padrão monofásico/achatado ocorrem em:",
+   "enunciado": "Veias hepáticas com fluxo achatado, sem ondas. Qual achado diferenciaria Budd-Chiari de cirrose?",
    "opcoes": [
-    "Cirrose, esteatose e Budd-Chiari",
-    "Indivíduo normal",
-    "Insuficiência tricúspide",
-    "Gestação"
+    "Trombo ou colaterais entre as veias",
+    "Superfície do fígado com nódulos",
+    "Baço aumentado e ascite volumosa",
+    "Veia porta com fluxo muito lento",
+    "Vesícula com parede espessa"
    ],
    "correta": 0,
-   "explicacao": "Achatado.",
+   "explicacao": "A onda **monofásica** ocorre em **cirrose, esteatose e Budd-Chiari**. **Trombo, veias não vistas e colaterais intra-hepáticas** apontam **Budd-Chiari**; os demais ocorrem nos dois.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Veias hepáticas muito pulsáteis sugerem:",
+   "enunciado": "Veias hepáticas calibrosas com onda sistólica invertida ao Doppler. Qual exame fecha a causa?",
    "opcoes": [
-    "Insuficiência tricúspide",
-    "Cirrose",
-    "Esteatose",
-    "Hemocromatose"
+    "Ecocardiograma",
+    "Arteriografia hepática",
+    "Elastografia hepática",
+    "Colangiorressonância",
+    "Cintilografia do baço"
    ],
    "correta": 0,
-   "explicacao": "Pulsátil.",
+   "explicacao": "A **inversão da onda S** é da **insuficiência tricúspide**: o sangue volta ao fígado na **sístole**. A **veia porta pulsátil** acompanha. O **ecocardiograma** confirma.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "No transplante hepático, artéria com IR baixo e parvus tardus sugere:",
+   "enunciado": "Transplantado hepático com icterícia: artéria intra-hepática com índice de resistência de 0,42 e subida lenta. O que está ameaçado se nada for feito?",
    "opcoes": [
-    "Estenose arterial",
-    "Rejeição",
-    "Normalidade",
-    "Trombose portal"
+    "Os ductos biliares do enxerto",
+    "As veias hepáticas do receptor",
+    "A veia porta do doador",
+    "O baço do receptor",
+    "Os linfonodos do hilo"
    ],
    "correta": 0,
-   "explicacao": "Parvus tardus.",
+   "explicacao": "**Resistência baixa e parvus tardus** indicam **estenose arterial** a montante. A **via biliar do enxerto** depende só da **artéria**, com risco de **isquemia, estenoses e bilomas**.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Ângulo de insonação máximo para medir velocidades com precisão:",
+   "enunciado": "Velocidade da artéria mesentérica superior medida com ângulo de 75 graus deu 350 cm/s. Por que não confiar?",
    "opcoes": [
-    "60°",
-    "90°",
-    "85°",
-    "0° proibido"
+    "Acima de 60°, o erro cresce muito",
+    "Abaixo de 80°, o erro cresce muito",
+    "O ângulo não altera a velocidade",
+    "O ângulo ideal é de 90 graus",
+    "O erro só existe em veias"
    ],
    "correta": 0,
-   "explicacao": "≤ 60°.",
+   "explicacao": "O cálculo usa o **cosseno do ângulo**: acima de **60 graus**, pequenos erros mudam muito o resultado. A 90 graus não há desvio Doppler. Deve-se medir com até 60 graus.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Aliasing ao Doppler ocorre quando:",
+   "enunciado": "Fluxo de artéria estenosada aparece cortado, com o pico no lado oposto da escala. Qual ajuste corrige primeiro?",
    "opcoes": [
-    "A PRF (escala) é baixa para a velocidade do fluxo",
-    "A PRF é alta",
-    "O ganho é baixo",
-    "O paciente respira"
+    "Aumentar a escala de velocidade",
+    "Diminuir a escala de velocidade",
+    "Aumentar a frequência do transdutor",
+    "Aumentar a profundidade da imagem",
+    "Aumentar o ganho do espectro"
    ],
    "correta": 0,
-   "explicacao": "Aliasing.",
+   "explicacao": "O **aliasing** ocorre quando o desvio passa de **metade da PRF**. Corrige-se com **escala maior**, linha de base mais baixa, **frequência menor** ou ângulo maior.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Doppler (imagem) com mosaico caótico de cores (flash). Ajuste:",
+   "enunciado": "Observe o Doppler com mosaico caótico de cores. Após reduzir o ganho, a artéria some. Que ajuste intermediário buscar?",
    "opcoes": [
-    "Reduzir ganho de cor/aumentar filtro e PRF",
-    "Aumentar ganho",
-    "Reduzir PRF",
-    "Aumentar caixa"
+    "Ganho logo abaixo do ponto de ruído",
+    "Ganho máximo com filtro mínimo",
+    "Ganho mínimo com escala alta",
+    "Escala mínima com caixa maior",
+    "Filtro máximo com caixa maior"
    ],
    "correta": 0,
-   "explicacao": "Ruído.",
+   "explicacao": "O ganho deve subir até surgir ruído e então **baixar um pouco**. **Escala baixa e filtro baixo** aumentam o ruído de movimento, e **alto demais** apagam fluxo lento.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas",
    "img": {
     "src": "img/us_doppler_ruido_cor.jpg",
@@ -310,27 +332,29 @@
    }
   },
   {
-   "enunciado": "Doppler de potência:",
+   "enunciado": "Suspeita de torção testicular em criança, com fluxo muito lento. Que modo ajuda e o que ele não informa?",
    "opcoes": [
-    "Mais sensível a fluxo lento, sem direção",
-    "Mede velocidade",
-    "Mostra direção",
-    "Mede rigidez"
+    "Doppler de potência; direção do fluxo",
+    "Doppler colorido; presença de fluxo",
+    "Doppler pulsado; velocidade do fluxo",
+    "Modo M; movimento da parede",
+    "Harmônica; contraste entre tecidos"
    ],
    "correta": 0,
-   "explicacao": "Power.",
+   "explicacao": "O **Doppler de potência** mede a **amplitude** do sinal: é **mais sensível** a fluxo lento e não sofre aliasing, mas **não dá direção nem velocidade**, e é sensível a movimento.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "US (imagem) do baço por via intercostal. Ecogenicidade normal:",
+   "enunciado": "Observe a US do baço. Num paciente, o fígado aparece mais ecogênico que o baço. O que isso indica?",
    "opcoes": [
-    "Igual ou maior que a do fígado",
-    "Anecoica",
-    "Muito menor que o rim",
-    "Igual à gordura"
+    "Esteatose, pois a ordem se inverteu",
+    "Normalidade, pois esta é a ordem usual",
+    "Linfoma, pois o baço ficou claro",
+    "Hemocromatose, pois o ferro é ecogênico",
+    "Infarto do baço, pois ele ficou escuro"
    ],
    "correta": 0,
-   "explicacao": "Baço.",
+   "explicacao": "O **baço** normal é **igual ou mais ecogênico** que o fígado. A **inversão** sugere **esteatose** e é útil quando o rim está doente. O infarto é focal e em cunha.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas",
    "img": {
     "src": "img/us_baco_hilo.jpg",
@@ -341,15 +365,16 @@
    }
   },
   {
-   "enunciado": "US (imagem) do epigástrio: marco para o pâncreas:",
+   "enunciado": "Observe a US do epigástrio. Tendo achado a veia esplênica, onde procurar o corpo do pâncreas?",
    "opcoes": [
-    "Veia esplênica",
-    "Veia renal direita",
-    "Ducto cístico",
-    "Veia ázigo"
+    "Logo à frente dela",
+    "Logo atrás dela",
+    "À frente do lobo esquerdo",
+    "Atrás da aorta",
+    "À direita da vesícula"
    ],
    "correta": 0,
-   "explicacao": "Pâncreas.",
+   "explicacao": "O **pâncreas** fica **anterior à veia esplênica**; atrás dela estão a artéria mesentérica superior e a aorta. Água no estômago e compressão gradual afastam o gás.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas",
    "img": {
     "src": "img/us_pancreas_normal_tronco_celiaco.jpg",
@@ -360,51 +385,55 @@
    }
   },
   {
-   "enunciado": "Aumento da ecogenicidade cortical renal sugere:",
+   "enunciado": "Rins de 8 cm, com córtex fino e mais claro que o fígado. Que decisão clínica essa imagem costuma apoiar?",
    "opcoes": [
-    "Nefropatia parenquimatosa",
-    "Rim normal",
-    "Hidronefrose",
-    "Cálculo"
+    "Biópsia renal traz pouco benefício",
+    "Biópsia renal deve ser imediata",
+    "Há obstrução que precisa de cateter",
+    "Há estenose de artéria a tratar",
+    "Há infecção que precisa de antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Rim.",
+   "explicacao": "**Rins pequenos, finos e ecogênicos** indicam **doença parenquimatosa crônica** e irreversível. Rins ecogênicos de tamanho **normal** podem ser agudos, e nesses a biópsia ajuda.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Microbolhas do CEUS são:",
+   "enunciado": "Paciente com TFG de 18 tem lesão hepática indeterminada. Por que o US com microbolhas é boa opção?",
    "opcoes": [
-    "Puramente intravasculares e não nefrotóxicas",
-    "Excretadas pelos rins com nefrotoxicidade",
-    "Extracelulares",
-    "Hepatobiliares"
+    "O gás é eliminado pelos pulmões",
+    "O gás é eliminado pelos rins",
+    "O agente se acumula no interstício",
+    "O agente usa iodo em dose baixa",
+    "O agente é captado por hepatócitos"
    ],
    "correta": 0,
-   "explicacao": "CEUS.",
+   "explicacao": "As **microbolhas** ficam **dentro dos vasos**, e o gás sai pela **respiração**: não são **nefrotóxicas**. Por isso o colangiocarcinoma, que retém contraste no interstício na TC, lava no US.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Índice mecânico usado no CEUS:",
+   "enunciado": "Durante o US com contraste, o realce desaparece rápido no centro da imagem. O que provavelmente ocorreu?",
    "opcoes": [
-    "Baixo, para não destruir as bolhas",
-    "Alto",
-    "Indiferente",
-    "Máximo"
+    "Índice mecânico alto destruiu as bolhas",
+    "Índice mecânico baixo parou as bolhas",
+    "O contraste saiu dos vasos para o tecido",
+    "O ganho baixo aumentou as bolhas",
+    "A frequência baixa dissolveu o gás"
    ],
    "correta": 0,
-   "explicacao": "MI baixo.",
+   "explicacao": "O **índice mecânico baixo** faz as bolhas **oscilarem** sem romper. Se **alto**, elas se rompem, recurso usado de propósito para ver o **reenchimento**. Varredura contínua também destrói.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "CEUS (imagem) de CHC: padrão típico de lavagem:",
+   "enunciado": "Observe o US com contraste de carcinoma hepatocelular. Que padrão de lavagem indicaria outra malignidade, como metástase?",
    "opcoes": [
+    "Precoce e marcada",
     "Tardia e leve",
-    "Precoce e acentuada",
-    "Ausente sempre",
-    "Na fase arterial"
+    "Ausente em todas as fases",
+    "Restrita ao centro da lesão",
+    "Presente só após cinco minutos"
    ],
    "correta": 0,
-   "explicacao": "CHC.",
+   "explicacao": "O **hepatocelular** lava **tarde (após 60 s) e pouco**. **Metástase e colangiocarcinoma** lavam **cedo (antes de 60 s) e de forma marcada**, com realce em anel: LR-M no LI-RADS.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas",
    "img": {
     "src": "img/us_ceus_chc.jpg",
@@ -435,15 +464,16 @@
    }
   },
   {
-   "enunciado": "CEUS (imagem) de hemangioma:",
+   "enunciado": "Observe o US com contraste de hemangioma. Por que, ao contrário de TC e RM, um preenchimento incompleto não preocupa?",
    "opcoes": [
-    "Realce periférico nodular com preenchimento centrípeto",
-    "Roda de carroça",
-    "Lavagem precoce",
-    "Sem realce"
+    "O centro pode ter trombo ou fibrose",
+    "O centro sempre tem necrose tumoral",
+    "O contraste se rompe na periferia",
+    "O contraste não chega ao fígado",
+    "A lesão tem lavagem logo depois"
    ],
    "correta": 0,
-   "explicacao": "Hemangioma.",
+   "explicacao": "O padrão é **nodular periférico e centrípeto**, com realce **mantido**, sem lavagem. **Trombose e fibrose** deixam o centro sem encher, sobretudo nos **grandes**.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas",
    "img": {
     "src": "img/us_ceus_hemangioma.jpg",
@@ -454,15 +484,16 @@
    }
   },
   {
-   "enunciado": "CEUS (imagem) de HNF:",
+   "enunciado": "Observe o US com contraste de hiperplasia nodular focal. Que informação temporal é vista melhor nele do que na TC?",
    "opcoes": [
-    "Realce arterial centrífugo (roda de carroça), sem lavagem",
-    "Lavagem precoce",
-    "Realce periférico nodular",
-    "Sem realce"
+    "Enchimento do centro para fora",
+    "Enchimento da borda para o centro",
+    "Lavagem na fase portal",
+    "Captação pelos hepatócitos",
+    "Excreção de contraste na bile"
    ],
    "correta": 0,
-   "explicacao": "HNF.",
+   "explicacao": "O exame em **tempo real** mostra a artéria **central** e o enchimento **centrífugo (roda de carroça)** em segundos. O **adenoma** enche da periferia ou de forma difusa.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas",
    "img": {
     "src": "img/abd_hnf_ceus.jpg",
@@ -473,15 +504,16 @@
    }
   },
   {
-   "enunciado": "Aplicação do CEUS em lesões renais:",
+   "enunciado": "Observe a US com contraste e fusão. Cisto renal com septos e conteúdo denso é duvidoso na TC. O que o método mostra bem?",
    "opcoes": [
-    "Caracterizar cistos complexos (Bosniak)",
-    "Medir TFG",
-    "Ver cálculos",
-    "Biópsia"
+    "Bolhas em septos e nódulos finos",
+    "Calcificação dentro dos septos",
+    "Gordura microscópica no cisto",
+    "Excreção pelo ureter",
+    "Função do rim em separado"
    ],
    "correta": 0,
-   "explicacao": "Rim.",
+   "explicacao": "O contraste **só circula em tecido com vaso**: **bolhas em septos ou nódulos** elevam a categoria de **Bosniak**. É muito sensível a realce fino e pode classificar acima da TC.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas",
    "img": {
     "src": "img/us_ceus_fusao_tc.jpg",
@@ -492,87 +524,94 @@
    }
   },
   {
-   "enunciado": "Elastografia: posição da região de interesse:",
+   "enunciado": "Elastografia hepática feita junto à cápsula deu valor alto. Por que a região deve ficar 1,5 a 2 cm abaixo dela?",
    "opcoes": [
-    "1,5-2 cm abaixo da cápsula, sem vasos",
-    "Junto à cápsula",
-    "No hilo",
-    "No lobo esquerdo sempre"
+    "A cápsula aumenta a rigidez medida",
+    "A cápsula reduz a rigidez medida",
+    "Os vasos se concentram na superfície",
+    "A gordura se concentra na superfície",
+    "O calor do pulso queima a cápsula"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "A **reverberação e a fibrose subcapsular** elevam falsamente o valor. Mede-se no **lobo direito**, por via intercostal, em **apneia** leve, longe de **vasos** e com o transdutor perpendicular.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Elastografia: critério de qualidade das medidas (kPa):",
+   "enunciado": "Dez medidas de elastografia: mediana de 10 kPa e intervalo interquartil de 5 kPa. O que fazer?",
    "opcoes": [
-    "IQR/mediana ≤ 30%",
-    "IQR/mediana ≥ 50%",
-    "Uma medida basta",
-    "Média de 2"
+    "Repetir; a variação é de 50%",
+    "Aceitar; a variação é de 50%",
+    "Aceitar; a mediana é maior que 9",
+    "Aceitar; a variação é de 5%",
+    "Repetir; a mediana é maior que 9"
    ],
    "correta": 0,
-   "explicacao": "Qualidade.",
+   "explicacao": "O critério é **IQR/mediana de até 30%** (em kPa). Aqui é **50%**, e o resultado não é confiável. Movimento, obesidade e janela ruim são causas de variação.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Fatores que aumentam a rigidez sem fibrose:",
+   "enunciado": "Paciente fez elastografia uma hora após o almoço, com transaminases de 800. O valor foi de 14 kPa. Como laudar?",
    "opcoes": [
-    "Inflamação, congestão, colestase e alimentação recente",
-    "Jejum",
-    "Esteatose leve sempre",
-    "Idade jovem"
+    "Valor pode estar superestimado; repetir",
+    "Valor confirma cirrose compensada",
+    "Valor confirma hipertensão portal",
+    "Valor pode estar subestimado; aceitar",
+    "Valor é normal para o período pós-refeição"
    ],
    "correta": 0,
-   "explicacao": "Confusão.",
+   "explicacao": "**Refeição, inflamação aguda, congestão e colestase** aumentam a rigidez **sem fibrose**. Exige-se **jejum de 4 horas** e repetir após a queda das enzimas.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "SRU 2020 'regra dos quatro' (ARFI): valor que exclui cACLD na ausência de outros sinais:",
+   "enunciado": "Paciente com esteatose, plaquetas normais e rigidez de 7 kPa por ondas de cisalhamento (ARFI). Pela regra dos quatro da SRU (2020), o que concluir?",
    "opcoes": [
-    "< 9 kPa",
-    "< 20 kPa",
-    "< 15 kPa",
-    "< 30 kPa"
+    "Doença hepática avançada excluída",
+    "Doença hepática avançada confirmada",
+    "Hipertensão portal significativa",
+    "Necessidade de biópsia imediata",
+    "Necessidade de exame adicional"
    ],
    "correta": 0,
-   "explicacao": "Barr 2020.",
+   "explicacao": "**Menos de 9 kPa**, sem outros sinais, **exclui** doença crônica avançada compensada. Até **5 kPa** é normal com alta probabilidade; de **9 a 13**, pede exame adicional (Barr, 2020).",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "SRU 2020: valor altamente sugestivo de cACLD:",
+   "enunciado": "Dois pacientes têm rigidez (ARFI) de 11 e de 15 kPa. Pela SRU (2020), como diferem?",
    "opcoes": [
-    "> 13 kPa",
-    "> 5 kPa",
-    "> 2 kPa",
-    "> 50 kPa"
+    "11 pede mais testes; 15 sugere fortemente",
+    "11 é normal; 15 pede mais testes",
+    "11 exclui; 15 é indeterminado",
+    "11 e 15 confirmam hipertensão portal",
+    "11 sugere fortemente; 15 exclui"
    ],
    "correta": 0,
-   "explicacao": "Barr 2020.",
+   "explicacao": "**9 a 13 kPa** sugere doença avançada e pede **teste adicional**; **acima de 13 kPa**, é **altamente sugestivo**. **Acima de 17**, sugere hipertensão portal significativa (Barr, 2020).",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "SRU 2020: valor sugestivo de hipertensão portal clinicamente significativa:",
+   "enunciado": "Paciente com hepatopatia e rigidez (ARFI) de 21 kPa. Que complicação esse valor torna provável, pela SRU (2020)?",
    "opcoes": [
-    "> 17 kPa",
-    "> 9 kPa",
-    "> 5 kPa",
-    "> 3 kPa"
+    "Hipertensão portal significativa",
+    "Carcinoma hepatocelular inicial",
+    "Trombose da artéria hepática",
+    "Colangite esclerosante primária",
+    "Síndrome hepatopulmonar isolada"
    ],
    "correta": 0,
-   "explicacao": "Barr 2020.",
+   "explicacao": "**Acima de 17 kPa** sugere **hipertensão portal clinicamente significativa**, com risco de **varizes e ascite**. Alguns pacientes podem precisar de testes adicionais para confirmar (Barr, 2020).",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   },
   {
-   "enunciado": "Técnica de US para quantificar gordura hepática:",
+   "enunciado": "Durante a elastografia transitória, o aparelho informa também um valor em dB/m. O que ele estima e com base em quê?",
    "opcoes": [
-    "Parâmetro de atenuação controlada (CAP)",
-    "Doppler de potência",
-    "CEUS",
-    "Harmônica"
+    "Gordura; perda de energia do som",
+    "Fibrose; velocidade da onda de corte",
+    "Ferro; brilho do parênquima",
+    "Inflamação; aumento do fluxo portal",
+    "Gordura; relação entre fígado e rim"
    ],
    "correta": 0,
-   "explicacao": "CAP.",
+   "explicacao": "O **CAP** mede a **atenuação do ultrassom**, maior com **gordura**. A **fibrose** é dada em **kPa** pela onda de cisalhamento. A referência não invasiva para gordura é a **PDFF** na RM.",
    "ref": "Gore & Levine — Ultrassom das vísceras sólidas"
   }
  ],
