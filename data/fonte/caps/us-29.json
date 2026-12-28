@@ -16,123 +16,133 @@
  ],
  "questoes": [
   {
-   "enunciado": "Princípio que orienta a exposição ao US na gestação:",
+   "enunciado": "Exame obstétrico sem dificuldade técnica. Qual atitude traduz o princípio ALARA?",
    "opcoes": [
-    "ALARA (tão baixo quanto razoavelmente exequível)",
-    "Máxima potência para melhor imagem",
-    "Exame o mais longo possível",
-    "Doppler pulsado de rotina"
+    "Menor potência e tempo que deem o diagnóstico",
+    "Potência máxima com pouco tempo sempre",
+    "Potência fixa igual em todas as gestantes",
+    "Tempo longo com potência mínima",
+    "Suspender o US no primeiro trimestre"
    ],
    "correta": 0,
-   "explicacao": "Menor potência e tempo compatíveis com o diagnóstico.",
+   "explicacao": "**ALARA**: exposição **tão baixa quanto possível**, **sem perder o diagnóstico**. Inclui escolher o **modo**, reduzir a **potência**, congelar a imagem e não repetir sem motivo.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "O índice térmico (TI) estima:",
+   "enunciado": "Na tela aparece índice térmico de 2,0. O que esse número quer dizer?",
    "opcoes": [
-    "A elevação de temperatura em relação à potência que eleva o tecido 1 °C",
-    "A pressão negativa de pico",
-    "A frequência do transdutor",
-    "A profundidade"
+    "A potência é o dobro da que aquece 1 °C",
+    "O tecido aqueceu exatos 2 °C",
+    "O exame pode durar só 2 minutos",
+    "A pressão é duas vezes a normal",
+    "O osso vai aquecer 0,5 °C"
    ],
    "correta": 0,
-   "explicacao": "TI = W/W(deg).",
+   "explicacao": "O **índice térmico** é a razão entre a **potência usada** e a que elevaria o tecido em **1 °C**. É **estimativa**, não medida. Não considera o **tempo** de exposição.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Índice térmico adequado antes de ~10 semanas (sem osso ossificado):",
+   "enunciado": "US de 8 semanas: a tela oferece TIS, TIB e TIC. Qual acompanhar?",
    "opcoes": [
-    "TIS (tecidos moles)",
-    "TIB (osso)",
-    "TIC (crânio)",
-    "MI"
-   ],
-   "correta": 0,
-   "explicacao": "TIB a partir da ossificação.",
-   "ref": "Rumack — Segurança do ultrassom na gestação"
-  },
-  {
-   "enunciado": "Índice térmico adequado no segundo e terceiro trimestres sobre o feto:",
-   "opcoes": [
-    "TIB (osso)",
-    "TIS sempre",
+    "TIS",
+    "TIB",
     "TIC",
-    "Nenhum"
+    "TIB e TIC",
+    "Nenhum deles"
    ],
    "correta": 0,
-   "explicacao": "Osso fetal no foco.",
+   "explicacao": "Antes da **ossificação** (cerca de **10 semanas**), usa-se **TIS**, de **tecidos moles**. Depois, **TIB**, com **osso no foco**. **TIC** é para crânio com osso junto ao transdutor.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "O índice mecânico (MI) relaciona-se a:",
+   "enunciado": "Doppler da artéria cerebral média às 30 semanas. Por que o índice térmico correto é o de osso?",
    "opcoes": [
-    "Pressão negativa de pico dividida pela raiz da frequência",
-    "Temperatura",
-    "Tempo de exame",
-    "Ganho"
+    "O osso do crânio fica no foco",
+    "O osso da mãe está na superfície",
+    "O sangue fetal é mais denso",
+    "O líquido absorve mais energia",
+    "O cérebro ainda não tem água"
    ],
    "correta": 0,
-   "explicacao": "Potencial de cavitação.",
+   "explicacao": "No **segundo e terceiro trimestres**, o **osso fetal** absorve energia e aquece o tecido vizinho: **TIB**. O **TIC** é para osso **perto da pele** (US transcraniano no adulto).",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Limite regulatório da FDA para MI em aplicações gerais/fetais:",
+   "enunciado": "Mantida a mesma pressão, trocar o transdutor de 2 MHz por um de 8 MHz faz o índice mecânico cair. Por quê?",
    "opcoes": [
-    "1,9",
-    "0,23",
-    "5,0",
-    "0,01"
+    "Ele é dividido pela raiz da frequência",
+    "Ele é multiplicado pela frequência",
+    "Ele depende só do tempo",
+    "Ele depende só da temperatura",
+    "Ele é medido no osso"
    ],
    "correta": 0,
-   "explicacao": "Oftalmologia 0,23.",
+   "explicacao": "**Índice mecânico = pressão negativa ÷ raiz da frequência**. De 2 para 8 MHz, cai à **metade**. Ele estima a chance de **cavitação**, maior em **baixa** frequência e com **gás**.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Limite de ISPTA,3 (FDA) em aplicações fetais:",
+   "enunciado": "Mesmo aparelho é usado em exame obstétrico e ocular. Por que o limite de índice mecânico no olho é bem menor (0,23) que o geral (1,9)?",
    "opcoes": [
-    "720 mW/cm²",
-    "50 mW/cm²",
-    "10 W/cm²",
-    "1 mW/cm²"
+    "O olho é mais sensível à energia",
+    "O olho está mais longe da pele",
+    "O olho contém gás",
+    "O olho não tem vasos",
+    "O olho só aceita baixa frequência"
    ],
    "correta": 0,
-   "explicacao": "Oftálmico 50 mW/cm².",
+   "explicacao": "O limite da **FDA** é **1,9** em geral e **0,23** no **olho**. Cristalino e vítreo **dissipam mal** o calor. Deve-se escolher o **ajuste oftálmico** antes de examinar.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Os índices passam a ser exibidos na tela quando podem atingir:",
+   "enunciado": "Aparelho passou a permitir ISPTA de até 720 mW/cm² em exame fetal, quando exibe os índices. Que responsabilidade isso transfere ao operador?",
    "opcoes": [
-    "0,4 ou mais",
-    "3,0",
-    "10",
-    "Nunca"
+    "Controlar a exposição pelos índices",
+    "Calcular a dose em mGy",
+    "Assinar termo a cada exame",
+    "Usar só o modo B",
+    "Fazer exames de até 5 minutos"
    ],
    "correta": 0,
-   "explicacao": "Output Display Standard.",
+   "explicacao": "O limite **fetal** era de 94 e subiu para **720 mW/cm²** com a **exibição** dos índices. O operador passou a decidir pelos **TI e MI**. No **olho**, o limite é de **50**.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Modo com maior índice térmico:",
+   "enunciado": "Em um modo do aparelho, os índices não aparecem na tela. Qual a explicação mais provável?",
    "opcoes": [
-    "Doppler pulsado (espectral)",
-    "Modo B",
-    "Modo M",
-    "Imagem harmônica"
+    "Eles não chegam a 0,4 nesse modo",
+    "O exame está sem emissão de som",
+    "O aparelho está com defeito",
+    "O modo não aquece tecido algum",
+    "O limite foi ultrapassado"
    ],
    "correta": 0,
-   "explicacao": "Feixe estacionário, alta PRF.",
+   "explicacao": "Pelo padrão, os índices são **exibidos** quando podem atingir **0,4 ou mais**. A ausência indica **baixa** saída, não **zero**. No Doppler, quase sempre aparecem.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Registro de frequência cardíaca no primeiro trimestre (imagem). Técnica recomendada:",
+   "enunciado": "Qual destas escolhas mais aumenta o índice térmico no mesmo feto?",
    "opcoes": [
-    "Modo M",
-    "Doppler pulsado prolongado",
-    "Doppler colorido contínuo",
-    "TC"
+    "Trocar o modo B por Doppler espectral",
+    "Trocar o Doppler colorido por modo B",
+    "Trocar o modo M por modo B",
+    "Reduzir a caixa de cor",
+    "Aumentar o ganho do receptor"
    ],
    "correta": 0,
-   "explicacao": "Menor exposição.",
+   "explicacao": "O **Doppler pulsado** tem **feixe parado**, pulsos **longos** e **alta repetição**. Ordem usual: **pulsado > colorido > modo M e B**. No primeiro trimestre, só com **indicação**.",
+   "ref": "Rumack — Segurança do ultrassom na gestação"
+  },
+  {
+   "enunciado": "Observe o registro do batimento no primeiro trimestre. Por que esse modo é preferido ao Doppler espectral nessa fase?",
+   "opcoes": [
+    "Expõe menos o embrião",
+    "Mostra a direção do sangue",
+    "Mede o débito do coração",
+    "Dispensa ver o embrião",
+    "Funciona antes de 5 semanas"
+   ],
+   "correta": 0,
+   "explicacao": "O **modo M** mede a **frequência** com **baixa energia média**. O **Doppler espectral** concentra energia em um ponto do embrião. A ISUOG mantém Doppler só com **indicação** até 13 semanas e 6 dias.",
    "ref": "Rumack — Segurança do ultrassom na gestação",
    "img": {
     "src": "img/us_modo_m_fc_1tri.jpg",
@@ -163,15 +173,16 @@
    }
   },
   {
-   "enunciado": "Frequência cardíaca medida por Doppler pulsado (imagem). Comparado ao modo M, implica:",
+   "enunciado": "Observe o traçado com medida do batimento por Doppler pulsado. Se for usado no rastreamento de 11 a 14 semanas (ducto venoso), que limite a ISUOG (2021) indica?",
    "opcoes": [
-    "Maior exposição térmica",
-    "Menor exposição",
-    "Nenhuma exposição",
-    "Radiação ionizante"
+    "Índice térmico até 1,0",
+    "Índice térmico até 3,0",
+    "Índice mecânico até 0,1",
+    "Tempo fixo de 30 minutos",
+    "Nenhum limite, por ser rastreamento"
    ],
    "correta": 0,
-   "explicacao": "Preferir modo M no 1º trimestre.",
+   "explicacao": "A ISUOG aceita com **indicação clínica**, **índice térmico até 1,0** e **menor tempo possível** (Salvesen, 2021). Para só ver o batimento, prefere-se **modo M**.",
    "ref": "Rumack — Segurança do ultrassom na gestação",
    "img": {
     "src": "img/us_fc_fetal_doppler.jpg",
@@ -202,111 +213,120 @@
    }
   },
   {
-   "enunciado": "Para melhorar uma imagem pouco brilhante, a medida mais compatível com o ALARA é:",
+   "enunciado": "Imagem fetal escura. Qual a primeira atitude que melhora o brilho sem mudar a exposição?",
    "opcoes": [
-    "Aumentar o ganho do receptor antes da potência",
-    "Aumentar a potência ao máximo",
-    "Usar Doppler pulsado",
-    "Prolongar o exame"
+    "Aumentar o ganho",
+    "Aumentar a potência",
+    "Ligar o Doppler",
+    "Aproximar o foco com mais potência",
+    "Aumentar o tempo de varredura"
    ],
    "correta": 0,
-   "explicacao": "O ganho não aumenta a exposição.",
+   "explicacao": "O **ganho** amplifica o eco **recebido**; a **potência** muda o que é **emitido**. Depois, ajustam-se **frequência, foco e janela**. Potência é o **último** recurso.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Tecido que mais absorve energia acústica e aquece:",
+   "enunciado": "Feixe de Doppler atravessa líquido amniótico, músculo e coluna do feto. Onde o calor será maior?",
    "opcoes": [
-    "Osso",
-    "Líquido amniótico",
-    "Sangue",
-    "Gordura"
+    "Na coluna",
+    "No líquido",
+    "No músculo",
+    "Igual em todos",
+    "Na pele da mãe"
    ],
    "correta": 0,
-   "explicacao": "Absorção alta.",
+   "explicacao": "A **absorção** do **osso** é muito maior; o **líquido** quase não absorve. O tecido **ao lado do osso**, como a **medula**, também aquece por condução.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Época em que o osso fetal começa a ossificar, aumentando a preocupação térmica:",
+   "enunciado": "Por que o cuidado com aquecimento muda por volta de 10 semanas de gestação?",
    "opcoes": [
-    "Cerca de 10 semanas",
-    "36 semanas",
-    "4 semanas",
-    "Após o nascimento"
+    "Começa a ossificação fetal",
+    "Começa a circulação da placenta",
+    "O líquido deixa de proteger",
+    "O embrião para de se mover",
+    "A mãe passa a ter febre"
    ],
    "correta": 0,
-   "explicacao": "Usar TIB.",
+   "explicacao": "A **ossificação** aumenta a **absorção** e troca o índice de **TIS** para **TIB**. Antes disso, a **organogênese** já torna o embrião sensível: Doppler só com motivo.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Elevação de temperatura considerada sem riscos (WFUMB):",
+   "enunciado": "Pela WFUMB, exame que eleve a temperatura fetal em 1 °C acima do normal pode ser feito sem restrição por calor?",
    "opcoes": [
-    "Até 1,5 °C acima do fisiológico",
-    "Até 6 °C",
-    "Até 10 °C",
-    "Qualquer"
+    "Sim; o limite é 1,5 °C",
+    "Não; o limite é 0,1 °C",
+    "Não; o limite é 0,5 °C",
+    "Sim; o limite é 6 °C",
+    "Não; nenhum aumento é aceito"
    ],
    "correta": 0,
-   "explicacao": "4 °C por ≥ 5 min: potencialmente perigoso.",
+   "explicacao": "**Até 1,5 °C** é considerado **sem risco**. **4 °C por 5 minutos ou mais** é **potencialmente perigoso**. O tempo importa tanto quanto a elevação.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Situação materna que reduz a margem de segurança térmica:",
+   "enunciado": "Gestante com 39 °C precisa de Doppler obstétrico. Por que ser ainda mais breve?",
    "opcoes": [
-    "Febre",
-    "Obesidade",
-    "Hipotireoidismo",
-    "Anemia"
+    "O calor do exame se soma ao da febre",
+    "A febre aumenta o índice mecânico",
+    "A febre produz gás no feto",
+    "A febre impede ver o fluxo",
+    "A febre reduz a absorção do osso"
    ],
    "correta": 0,
-   "explicacao": "Hipertermia é teratogênica.",
+   "explicacao": "A **hipertermia** é **teratogênica**, e o feto já está mais quente. A **margem** diminui. Reduz-se **tempo e potência**, sem deixar de fazer o que é **necessário**.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Cavitação inercial é pouco provável no feto porque:",
+   "enunciado": "Residente teme cavitação no feto. Por que esse risco é muito baixo na prática?",
    "opcoes": [
-    "Não há gás nos pulmões e intestinos fetais",
-    "O feto é muito pequeno",
-    "O líquido amniótico absorve tudo",
-    "O US não produz pressão"
+    "O feto não tem gás nos órgãos",
+    "O feto não tem osso",
+    "A placenta absorve toda a energia",
+    "O líquido amniótico contém bolhas",
+    "O feto fica longe demais do feixe"
    ],
    "correta": 0,
-   "explicacao": "Requer núcleos gasosos.",
+   "explicacao": "A **cavitação** precisa de **núcleos de gás**. Pulmões e alças do feto estão cheios de **líquido**. **Contraste com microbolhas** criaria esses núcleos: evitado na gestação.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Em animais, US de alta pressão produz:",
+   "enunciado": "Animais recém-nascidos expostos a US de alta pressão tiveram hemorragia no pulmão; fetos, não. O que explica a diferença?",
    "opcoes": [
-    "Hemorragia pulmonar pós-natal",
-    "Cataratas",
-    "Fraturas",
-    "Câncer"
+    "O ar nos pulmões após o nascimento",
+    "O osso mais mole antes do nascimento",
+    "A temperatura maior no útero",
+    "A falta de vasos no pulmão fetal",
+    "O maior peso dos fetos"
    ],
    "correta": 0,
-   "explicacao": "Estruturas com ar.",
+   "explicacao": "O **ar** do alvéolo favorece efeitos **mecânicos**. Antes do parto, o pulmão tem **líquido**. O dado orienta cuidado em US de **pulmão neonatal**, com baixa potência.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Agentes de contraste por microbolhas na gestação:",
+   "enunciado": "Gestante com lesão hepática indefinida na US. Um colega sugere microbolhas. Qual a posição mais prudente?",
    "opcoes": [
-    "Não aprovados; aumentam o risco de cavitação",
-    "Recomendados de rotina",
-    "Seguros e indicados no 1º trimestre",
-    "Usados para medir a TN"
+    "Evitar; uso não aprovado na gestação",
+    "Usar; é o exame de rotina",
+    "Usar em dose dobrada",
+    "Evitar; o agente é nefrotóxico",
+    "Usar só no primeiro trimestre"
    ],
    "correta": 0,
-   "explicacao": "Evitar.",
+   "explicacao": "As **microbolhas** não são **aprovadas** na gestação e aumentam a chance de **cavitação**. **RM sem contraste** é a primeira opção. Uso fora de bula só com decisão conjunta.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Ultrassom 3D de lembrança (imagem) sem indicação médica:",
+   "enunciado": "Observe a US 3D do feto. Um estúdio oferece sessões de 40 minutos só para lembrança. Que orientação dar?",
    "opcoes": [
-    "Desaconselhado pela FDA, AIUM e ISUOG",
-    "Recomendado",
-    "Obrigatório",
-    "Sem qualquer exposição"
+    "Desaconselhar; há exposição sem benefício",
+    "Recomendar; reduz a ansiedade da mãe",
+    "Aceitar se for no primeiro trimestre",
+    "Aceitar se for com Doppler",
+    "Proibir qualquer US depois disso"
    ],
    "correta": 0,
-   "explicacao": "Exposição sem benefício.",
+   "explicacao": "**FDA, AIUM e ISUOG** desaconselham US **sem indicação médica**. Imagem de lembrança pode ser dada **durante** o exame clínico. Falta de achados em estúdio dá **falsa segurança**.",
    "ref": "Rumack — Segurança do ultrassom na gestação",
    "img": {
     "src": "img/us_3d_20s.jpg",
@@ -317,87 +337,94 @@
    }
   },
   {
-   "enunciado": "Evidência epidemiológica sobre US diagnóstico na gestação:",
+   "enunciado": "Gestante pergunta se o US causa atraso de desenvolvimento no bebê. O que dizem os estudos?",
    "opcoes": [
-    "Sem efeito adverso consistente comprovado",
-    "Associação comprovada com autismo",
-    "Redução comprovada do QI",
-    "Aumento comprovado de leucemia"
+    "Não há efeito adverso comprovado",
+    "Há risco comprovado após três exames",
+    "Há risco comprovado só no Doppler",
+    "Não há estudos em seres humanos",
+    "Há risco só no terceiro trimestre"
    ],
    "correta": 0,
-   "explicacao": "Associações isoladas não confirmadas.",
+   "explicacao": "**Décadas** de estudos **não** mostram dano **consistente**. Os aparelhos atuais são **mais potentes** que os dos estudos antigos: mantém-se a **prudência**, sem deixar de indicar.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Achado isolado de um estudo escandinavo, não confirmado depois:",
+   "enunciado": "Um estudo achou mais meninos não destros entre os expostos ao US. Outros não repetiram o achado. Como usar esse dado?",
    "opcoes": [
-    "Mais não destros entre meninos expostos",
-    "Mais cardiopatias",
-    "Mais fendas",
-    "Mais surdez"
+    "Associação sem prova de causa",
+    "Prova de lesão cerebral",
+    "Motivo para proibir o exame",
+    "Erro que deve ser escondido",
+    "Prova de efeito só em meninas"
    ],
    "correta": 0,
-   "explicacao": "Reforça prudência.",
+   "explicacao": "Associação **fraca, isolada** e **não confirmada** não prova **causa**. Testar **muitos desfechos** gera achados ao acaso. Reforça usar o US com **indicação**.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Exame transvaginal no 1º trimestre, do ponto de vista de exposição:",
+   "enunciado": "Exame transvaginal às 7 semanas usa menos potência que o abdominal para a mesma imagem. Que ressalva fazer?",
    "opcoes": [
-    "Permite menor potência pela menor distância e atenuação",
-    "Exige maior potência",
-    "É contraindicado",
-    "Usa radiação"
+    "O embrião fica mais perto do transdutor",
+    "O embrião fica fora do foco",
+    "A frequência é menor",
+    "O osso da pelve aumenta o calor",
+    "O modo M não funciona por essa via"
    ],
    "correta": 0,
-   "explicacao": "Mas aproxima o transdutor.",
+   "explicacao": "A **distância curta** reduz a **atenuação** e permite **menos potência**. Mas o embrião recebe quase tudo o que é emitido: acompanhar **TIS** e ser **breve**.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Recomendação BMUS: tempo de exposição sem restrição até TI de:",
+   "enunciado": "Índice térmico de 0,5 em exame de 45 minutos. Pela BMUS, há restrição de tempo?",
    "opcoes": [
-    "0,7",
-    "3,0",
-    "5,0",
-    "10"
+    "Não; até 0,7 não há limite",
+    "Sim; o limite é de 5 minutos",
+    "Sim; o limite é de 15 minutos",
+    "Não; até 3,0 não há limite",
+    "Sim; o limite é de 30 minutos"
    ],
    "correta": 0,
-   "explicacao": "Acima, limitar progressivamente.",
+   "explicacao": "Pela **BMUS**, até **0,7** não há restrição de **tempo** por calor. Acima, o tempo **cai** conforme o índice; acima de **3,0**, não se recomenda. ALARA vale sempre.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Gestante no fim da gestação com tontura e hipotensão em decúbito dorsal:",
+   "enunciado": "Gestante de 36 semanas fica pálida e tonta deitada de costas durante a US. Qual a primeira medida?",
    "opcoes": [
-    "Compressão aortocava; decúbito lateral esquerdo",
-    "Bioefeito térmico",
-    "Cavitação",
-    "Reação ao gel"
+    "Virar para o lado esquerdo",
+    "Elevar a cabeça e dar água",
+    "Chamar o centro cirúrgico",
+    "Aplicar soro com glicose",
+    "Terminar o exame mais rápido"
    ],
    "correta": 0,
-   "explicacao": "Síndrome da hipotensão supina.",
+   "explicacao": "O **útero** comprime a **cava**, e o retorno venoso cai. O **decúbito lateral** resolve em instantes. Usar **cunha** sob o quadril direito previne.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Controle de infecção do transdutor endocavitário:",
+   "enunciado": "Entre dois exames transvaginais, a sonda foi limpa com papel e recebeu nova capa. O que faltou?",
    "opcoes": [
-    "Capa e desinfecção de alto nível entre exames",
-    "Apenas papel toalha",
-    "Nada",
-    "Autoclave a cada hora apenas"
+    "Desinfecção de alto nível",
+    "Esterilização em autoclave",
+    "Imersão em álcool por uma hora",
+    "Troca do gel por água",
+    "Nada; a capa protege"
    ],
    "correta": 0,
-   "explicacao": "Prevenção de infecção.",
+   "explicacao": "A **capa pode furar**. Sonda em contato com **mucosa** exige **limpeza e desinfecção de alto nível** a cada paciente, além da capa. Autoclave danifica o transdutor.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "RM fetal (imagem) sem contraste:",
+   "enunciado": "Observe a RM do feto. A gestante está com 9 semanas e precisa de RM da coluna por compressão medular. O que fazer?",
    "opcoes": [
-    "Sem efeitos adversos fetais demonstrados em qualquer trimestre",
-    "Contraindicada no 2º trimestre",
-    "Exige gadolínio",
-    "Usa radiação ionizante"
+    "Fazer a RM sem contraste",
+    "Esperar o segundo trimestre",
+    "Trocar por TC da coluna",
+    "Fazer com gadolínio",
+    "Negar o exame"
    ],
    "correta": 0,
-   "explicacao": "Riscos teóricos: SAR e ruído.",
+   "explicacao": "A RM **sem contraste** não tem **efeito adverso** demonstrado em **qualquer trimestre**. Urgência **materna** não espera. Riscos **teóricos**: aquecimento e ruído.",
    "ref": "Rumack — Segurança do ultrassom na gestação",
    "img": {
     "src": "img/rm_fetal_normal.jpg",
@@ -408,39 +435,42 @@
    }
   },
   {
-   "enunciado": "Gadolínio na gestação:",
+   "enunciado": "Gestante recebeu gadolínio antes de saber da gravidez. Onde o agente pode ter ficado por mais tempo que na mãe?",
    "opcoes": [
-    "Atravessa a placenta e permanece no líquido; evitar",
-    "Não atravessa a placenta",
-    "Recomendado de rotina",
-    "Sem qualquer preocupação"
+    "No líquido amniótico",
+    "Nos ossos da mãe",
+    "No leite materno",
+    "Na bile do feto",
+    "Na pele da mãe"
    ],
    "correta": 0,
-   "explicacao": "Usar só se essencial.",
+   "explicacao": "O feto **urina** o agente no **líquido** e o **engole** de novo: **recirculação**. Orienta-se a mãe: risco **baixo**, sem motivo para interromper. Uso só quando **essencial**.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Riscos teóricos da RM fetal:",
+   "enunciado": "RM fetal em 3 T. Que dois cuidados físicos são os mais citados?",
    "opcoes": [
-    "Aquecimento (SAR) e ruído acústico",
-    "Radiação ionizante",
-    "Cavitação",
-    "Hipotermia"
+    "Aquecimento e ruído",
+    "Radiação e contraste",
+    "Cavitação e pressão",
+    "Cavitação e ruído",
+    "Radiação e aquecimento"
    ],
    "correta": 0,
-   "explicacao": "Protocolos com limites de SAR.",
+   "explicacao": "A **SAR** mede energia de **radiofrequência** depositada e cresce com o **campo**. O **ruído** é atenuado pelo líquido. **Cavitação** é do US, e **radiação ionizante** não há.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Modo M (imagem) com 154 bpm: tipo de varredura:",
+   "enunciado": "Observe o traçado de modo M do feto. Como se calcula a frequência nesse registro?",
    "opcoes": [
-    "Feixe fixo em uma linha ao longo do tempo",
-    "Varredura multiplanar 3D",
-    "Doppler espectral",
-    "Elastografia"
+    "Pela distância no tempo entre dois ciclos",
+    "Pela altura das ondas em centímetros",
+    "Pela cor do traçado",
+    "Pelo ângulo do cursor com a artéria",
+    "Pela profundidade do coração"
    ],
    "correta": 0,
-   "explicacao": "Baixa energia média.",
+   "explicacao": "O **modo M** repete **uma linha** e mostra **movimento no tempo**. A distância entre **batidas** iguais dá a **frequência**. Colocar a linha em **átrio e ventrículo** ajuda em arritmias.",
    "ref": "Rumack — Segurança do ultrassom na gestação",
    "img": {
     "src": "img/us_modo_m_fc_2tri.jpg",
@@ -451,15 +481,16 @@
    }
   },
   {
-   "enunciado": "Frequência cardíaca de 125 bpm em modo M no terceiro trimestre (imagem):",
+   "enunciado": "Observe o registro de 125 bpm no terceiro trimestre. A partir de que valor mantido se fala em bradicardia fetal?",
    "opcoes": [
-    "Dentro da faixa normal (110-160 bpm)",
-    "Bradicardia grave",
-    "Taquicardia",
-    "Bloqueio AV total"
+    "Menor que 110",
+    "Menor que 125",
+    "Menor que 140",
+    "Menor que 90",
+    "Menor que 60"
    ],
    "correta": 0,
-   "explicacao": "Faixa usual 110-160.",
+   "explicacao": "O normal é de **110 a 160**. Quedas **curtas** por pressão do transdutor são comuns no segundo trimestre. **Menor que 60 mantida** sugere **bloqueio total**: pesquisar **anti-Ro**.",
    "ref": "Rumack — Segurança do ultrassom na gestação",
    "img": {
     "src": "img/us_modo_m_fc_3tri.jpg",
@@ -470,39 +501,42 @@
    }
   },
   {
-   "enunciado": "Fator que aumenta o aquecimento tecidual pelo feixe:",
+   "enunciado": "Durante Doppler da artéria uterina, o operador deixa a amostra parada enquanto conversa. Que atitude reduz o aquecimento?",
    "opcoes": [
-    "Feixe estacionário prolongado",
     "Congelar a imagem",
-    "Reduzir a potência",
-    "Aumentar o ganho"
+    "Aumentar o filtro",
+    "Trocar o mapa de cores",
+    "Aumentar o ganho",
+    "Ampliar a tela"
    ],
    "correta": 0,
-   "explicacao": "Tempo de permanência.",
+   "explicacao": "**Feixe parado por muito tempo** é o principal fator de **calor**. **Congelar** interrompe a emissão. Mover o transdutor e soltar o Doppler assim que o traçado é bom também ajuda.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Medida que reduz a exposição no Doppler colorido:",
+   "enunciado": "No Doppler colorido, a caixa cobre todo o tórax fetal. Reduzi-la traz qual ganho?",
    "opcoes": [
-    "Reduzir a caixa de cor e o tempo",
-    "Aumentar a caixa ao máximo",
-    "Aumentar a potência",
-    "Deixar ligado durante todo o exame"
+    "Menos exposição e mais quadros por segundo",
+    "Mais exposição e mais quadros por segundo",
+    "Menos exposição e menos quadros por segundo",
+    "Só muda a cor na tela",
+    "Só muda o ângulo"
    ],
    "correta": 0,
-   "explicacao": "ALARA.",
+   "explicacao": "**Caixa pequena** reduz **linhas de cor**: menos energia **total** e melhor **resolução temporal**. Atenção: caixa muito estreita pode **concentrar** energia; observar o **índice térmico**.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   },
   {
-   "enunciado": "Responsável pela exposição acústica do paciente:",
+   "enunciado": "Aparelho moderno já vem com limites de fábrica. Quem responde pela exposição do feto em cada exame?",
    "opcoes": [
     "O operador",
-    "O fabricante apenas",
+    "O fabricante",
     "A gestante",
-    "Ninguém"
+    "O serviço de manutenção",
+    "A agência reguladora"
    ],
    "correta": 0,
-   "explicacao": "Conhecer TI e MI.",
+   "explicacao": "Os limites são **teto**, não meta. O **operador** escolhe **modo, potência e tempo**, e deve ler **TI e MI**. Estudos mostram que muitos não conhecem esses índices.",
    "ref": "Rumack — Segurança do ultrassom na gestação"
   }
  ],

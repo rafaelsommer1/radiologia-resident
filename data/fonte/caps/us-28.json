@@ -21,15 +21,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Parâmetro mais preciso para datar a gestação:",
+   "enunciado": "Gestante sem lembrar a última menstruação tem exames com CCN às 9 semanas, saco às 5 semanas e biometria às 24 semanas. Qual deve definir a idade gestacional?",
    "opcoes": [
-    "CCN no primeiro trimestre",
-    "CF no terceiro trimestre",
-    "CA no segundo trimestre",
-    "DBP no terceiro trimestre"
+    "O CCN de 9 semanas",
+    "O saco de 5 semanas",
+    "A biometria de 24 semanas",
+    "A média dos três exames",
+    "O exame mais recente"
    ],
    "correta": 0,
-   "explicacao": "CCN até ~84 mm/14 semanas.",
+   "explicacao": "O **CCN** no **primeiro trimestre** tem erro de **5 a 7 dias**. O **saco** é menos preciso, e a biometria **tardia** soma variação de **crescimento**. Datado cedo, **não se muda** mais.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
@@ -53,183 +54,198 @@
    }
   },
   {
-   "enunciado": "CCN limite superior para datação pelo CCN e para a TN:",
+   "enunciado": "Feto com CCN de 88 mm. O exame era para datar e medir a translucência nucal. O que fazer?",
    "opcoes": [
-    "Cerca de 84 mm",
-    "120 mm",
-    "30 mm",
-    "45 mm"
+    "Datar pela cabeça e não medir a translucência",
+    "Datar pelo CCN e medir a translucência",
+    "Datar pelo CCN e medir a prega nucal",
+    "Repetir em uma semana para medir",
+    "Datar pelo saco gestacional"
    ],
    "correta": 0,
-   "explicacao": "TN com CCN 45-84 mm.",
+   "explicacao": "Acima de **84 mm**, o CCN **perde precisão** pela flexão e a **translucência** não tem mais referência. Usa-se **biometria (cabeça)**. **Prega nucal** se mede entre 15 e 20 semanas.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Faixa de CCN para medir a translucência nucal:",
+   "enunciado": "Três fetos têm CCN de 40, 62 e 90 mm. Em qual a translucência nucal pode ser usada no rastreamento?",
    "opcoes": [
-    "45 a 84 mm",
-    "10 a 30 mm",
-    "84 a 120 mm",
-    "Qualquer"
+    "62 mm",
+    "40 mm",
+    "90 mm",
+    "40 e 62 mm",
+    "62 e 90 mm"
    ],
    "correta": 0,
-   "explicacao": "11 a 14 semanas.",
+   "explicacao": "A janela é de **45 a 84 mm**, cerca de **11 a 14 semanas**. Antes, a medida não é padronizada; depois, o líquido some. Exige corte **sagital**, posição **neutra**.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Regra do ACOG: entre 9 e 13 6/7 semanas, redatar se a diferença com a DUM for:",
+   "enunciado": "Pela menstruação, 10 semanas e 2 dias; pelo CCN, 9 semanas e 4 dias. Pela regra do ACOG, o que fazer?",
    "opcoes": [
-    "> 7 dias",
-    "> 2 dias",
-    "> 21 dias",
-    "> 14 dias"
+    "Manter a data da menstruação",
+    "Mudar para a data do CCN",
+    "Usar a média das datas",
+    "Repetir para decidir",
+    "Usar a data do saco"
    ],
    "correta": 0,
-   "explicacao": "Antes de 9 sem: > 5 dias.",
+   "explicacao": "A diferença é de **5 dias**. Entre **9 semanas e 13 semanas e 6 dias**, só se muda se **maior que 7 dias**. Antes de 9 semanas, se **maior que 5 dias**.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Regra do ACOG: entre 16 e 21 6/7 semanas, redatar se a diferença for:",
+   "enunciado": "Primeiro exame às 18 semanas pela menstruação; a biometria mostra 16 semanas e 2 dias. Pelo ACOG, qual a conduta?",
    "opcoes": [
-    "> 10 dias",
-    "> 3 dias",
-    "> 21 dias",
-    "> 30 dias"
+    "Mudar a data pelo US",
+    "Manter a data da menstruação",
+    "Diagnosticar restrição grave",
+    "Usar a média das datas",
+    "Adiar a decisão até 30 semanas"
    ],
    "correta": 0,
-   "explicacao": "22-27 6/7: > 14 dias; ≥ 28: > 21 dias.",
+   "explicacao": "A diferença é de **12 dias**. Entre **16 e 21 semanas e 6 dias**, muda-se se **maior que 10 dias**. De **22 a 27**, 14 dias; a partir de **28**, 21 dias.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Gestação datada pelo CCN com 8 semanas; no terceiro trimestre a biometria está 3 semanas menor. Conduta:",
+   "enunciado": "Datação com CCN às 8 semanas. Às 32 semanas, a biometria equivale a 29. Um colega sugere corrigir a data. Qual o risco dessa correção?",
    "opcoes": [
-    "Manter a datação e investigar restrição de crescimento",
-    "Redatar pela biometria atual",
-    "Ignorar",
-    "Redatar pela média"
+    "Esconder restrição de crescimento",
+    "Antecipar o parto sem motivo",
+    "Diagnosticar macrossomia",
+    "Aumentar a dose de radiação",
+    "Confundir o sexo do feto"
    ],
    "correta": 0,
-   "explicacao": "A IG não se altera após datação precoce confiável.",
+   "explicacao": "A data do **primeiro trimestre** é mantida. Biometria **menor** indica **feto pequeno**: avaliar **peso, Doppler e líquido**. Redatar **apaga** o diagnóstico.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Plano para medir DBP e CC:",
+   "enunciado": "Na medida da cabeça, a tela mostra tálamos, cavum do septo pelúcido e também os hemisférios cerebelares. O que corrigir?",
    "opcoes": [
-    "Transtalâmico, com cavum do septo pelúcido e tálamos, sem cerebelo",
-    "Transcerebelar",
-    "Sagital mediano",
-    "Coronal pelas órbitas"
+    "Subir o corte até o cerebelo sair",
+    "Descer o corte até ver a órbita",
+    "Inclinar até ver a fossa posterior",
+    "Girar para o plano coronal",
+    "Nada; o plano está correto"
    ],
    "correta": 0,
-   "explicacao": "Plano padrão.",
+   "explicacao": "O plano da **biometria** é o **transtalâmico**: **tálamos e cavum**, foice no meio, **sem cerebelo**. Com cerebelo, o corte está **inclinado** para trás e a medida erra.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Plano para medir a circunferência abdominal:",
+   "enunciado": "Corte do abdome fetal mostra estômago, veia umbilical longa até a parede e os dois rins. Por que não medir nele?",
    "opcoes": [
-    "Axial com estômago e veia umbilical intra-hepática, sem os rins",
-    "Com os rins e a bexiga",
-    "Coronal",
-    "Com o coração"
+    "Está baixo e inclinado",
+    "Está alto, no tórax",
+    "Está no plano coronal",
+    "O estômago não deveria aparecer",
+    "A veia não deveria aparecer"
    ],
    "correta": 0,
-   "explicacao": "CA é a mais sensível ao crescimento.",
+   "explicacao": "O plano certo tem **estômago** e a **porção curta da veia umbilical** no fígado, com costelas **simétricas** e **sem rins**. Corte **oblíquo** aumenta a medida.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Parâmetro biométrico mais sensível às alterações de crescimento fetal:",
+   "enunciado": "Feto de 31 semanas: cabeça e fêmur no percentil 40, circunferência abdominal no percentil 5. Por que o abdome foi o primeiro a cair?",
    "opcoes": [
-    "Circunferência abdominal",
-    "Comprimento do fêmur",
-    "DBP",
-    "Cerebelo"
+    "O fígado gasta suas reservas",
+    "O estômago deixa de encher",
+    "Os rins param de crescer",
+    "A coluna cresce mais devagar",
+    "A gordura da parede calcifica"
    ],
    "correta": 0,
-   "explicacao": "Reflete o fígado e as reservas.",
+   "explicacao": "Na **insuficiência placentária**, o sangue vai para o **cérebro**, e o **fígado** perde **glicogênio**. A **circunferência abdominal** é a medida mais **sensível** e pesa mais no peso estimado.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Medida do fêmur correta:",
+   "enunciado": "Fêmur medido com feixe paralelo ao osso, com a ponta brilhante da epífise incluída. Quais os erros?",
    "opcoes": [
-    "Diáfise ossificada, feixe perpendicular, sem epífise",
-    "Incluir a epífise distal",
-    "Feixe paralelo ao osso",
-    "Medir a tíbia"
+    "Ângulo errado e medida a mais",
+    "Ângulo certo e medida a menos",
+    "Só o ângulo está errado",
+    "Só a epífise está errada",
+    "Nenhum erro"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "Mede-se a **diáfise ossificada**, com feixe **perpendicular** e as **duas pontas** nítidas. A **epífise** e a linha brilhante no fim **não entram**. Ângulo ruim encurta ou borra.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Em dolicocefalia, para estimar a IG pela cabeça, prefere-se:",
+   "enunciado": "Feto pélvico com cabeça alongada: o diâmetro biparietal equivale a 26 semanas e a circunferência cefálica, a 28. Qual usar?",
    "opcoes": [
-    "Circunferência cefálica",
-    "DBP",
-    "Cerebelo",
-    "Órbitas"
+    "A circunferência cefálica",
+    "O diâmetro biparietal",
+    "A média das duas",
+    "A distância entre as órbitas",
+    "O cerebelo dividido por dois"
    ],
    "correta": 0,
-   "explicacao": "O DBP é afetado pela forma.",
+   "explicacao": "Na **dolicocefalia**, o **biparietal** fica pequeno sem haver microcefalia. A **circunferência** depende menos da **forma**. O **índice cefálico** abaixo de cerca de 74% confirma.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Erro típico do peso fetal estimado (Hadlock):",
+   "enunciado": "Peso fetal estimado em 4.000 g por Hadlock. Qual faixa expressa o erro usual do método?",
    "opcoes": [
-    "Cerca de 10-15%",
-    "1%",
-    "50%",
-    "Zero"
+    "3.400 a 4.600 g",
+    "3.950 a 4.050 g",
+    "2.000 a 6.000 g",
+    "3.800 a 4.200 g",
+    "4.000 a 5.200 g"
    ],
    "correta": 0,
-   "explicacao": "Estimativa.",
+   "explicacao": "O erro é de cerca de **10 a 15%**: até **600 g** para cada lado. É maior nos **extremos** de peso. Por isso, o peso isolado não define a via de parto.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Tipo de exame que responde a uma pergunta específica (ex.: apresentação):",
+   "enunciado": "No plantão, o obstetra só quer saber a posição do feto. A US mostra feto pélvico. Que texto no laudo é importante?",
    "opcoes": [
-    "Limitado",
-    "Padrão",
-    "Detalhado",
-    "Ecocardiograma"
+    "Exame limitado, não avaliou a anatomia",
+    "Exame completo, anatomia normal",
+    "Exame detalhado, sem anomalias",
+    "Exame morfológico a repetir em um dia",
+    "Exame inválido por falta de biometria"
    ],
    "correta": 0,
-   "explicacao": "Não substitui o completo.",
+   "explicacao": "O exame **limitado** responde a **uma pergunta** (posição, batimento, placenta). Não substitui o **padrão**. Se nunca houve exame completo, ele deve ser **recomendado**.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Indicação de exame morfológico detalhado (especializado):",
+   "enunciado": "Quatro gestantes no segundo trimestre. Qual tem indicação mais clara de exame anatômico detalhado?",
    "opcoes": [
-    "Diabetes pré-gestacional",
-    "Gestante de baixo risco sem fatores",
-    "Pedido de foto 3D",
-    "Confirmação de apresentação"
+    "Diabetes tipo 1 com glicada alta",
+    "25 anos, sem doenças",
+    "Anemia leve por falta de ferro",
+    "Cesárea anterior sem complicação",
+    "Infecção urinária tratada"
    ],
    "correta": 0,
-   "explicacao": "Risco aumentado de anomalia.",
+   "explicacao": "O **diabetes pré-gestacional** aumenta **cardiopatia, defeito do tubo neural e regressão caudal**. Outras indicações: **anomalia prévia, translucência alta, remédio teratogênico, fertilização**.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Época ideal do exame anatômico de rotina:",
+   "enunciado": "Exame anatômico marcado para 15 semanas a pedido da gestante. Por que remarcar para perto de 20?",
    "opcoes": [
-    "18-22 semanas",
-    "8 semanas",
-    "30-32 semanas",
-    "40 semanas"
+    "Coração e cérebro são melhor vistos",
+    "O líquido some após 15 semanas",
+    "O feto só tem estômago após 20",
+    "A placenta ainda não existe",
+    "O US é proibido antes de 18 semanas"
    ],
    "correta": 0,
-   "explicacao": "Segundo trimestre.",
+   "explicacao": "Entre **18 e 22 semanas**, há bom **tamanho, líquido** e pouco osso. Permite exame **cardíaco** e do **sistema nervoso**, e tempo para exames complementares.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Plano transcerebelar (imagem). Valores normais da cisterna magna:",
+   "enunciado": "Observe a US do crânio fetal no plano do cerebelo. Se a cisterna magna medisse 13 mm com vermis normal, o que concluir?",
    "opcoes": [
-    "2 a 10 mm",
-    "> 15 mm",
-    "< 1 mm",
-    "20 mm"
+    "Megacisterna magna",
+    "Malformação de Dandy-Walker",
+    "Malformação de Chiari II",
+    "Hipoplasia do cerebelo",
+    "Medida normal"
    ],
    "correta": 0,
-   "explicacao": "Medida no plano transcerebelar.",
+   "explicacao": "O normal é de **2 a 10 mm**. **Aumentada com vermis íntegro** é **megacisterna**. **Vermis ausente ou girado** indica Dandy-Walker. **Apagada** com cerebelo em banana é **Chiari II**.",
    "ref": "Rumack — Visão geral da imagem obstétrica",
    "img": {
     "src": "img/us_fetal_cerebelo_cisterna.jpg",
@@ -240,27 +256,29 @@
    }
   },
   {
-   "enunciado": "Átrio do ventrículo lateral normal no segundo trimestre:",
+   "enunciado": "Átrio do ventrículo mede 11 mm às 22 semanas, sem outros achados. Qual o próximo passo?",
    "opcoes": [
-    "< 10 mm",
-    "< 20 mm",
-    "< 2 mm",
-    "> 15 mm"
+    "Exame detalhado e pesquisa de causas",
+    "Alta, pois é normal até 15 mm",
+    "Derivação intrauterina",
+    "Interrupção da gestação",
+    "Repetir só após o parto"
    ],
    "correta": 0,
-   "explicacao": "≥ 10 mm = ventriculomegalia.",
+   "explicacao": "**10 mm ou mais** é **ventriculomegalia**: **10 a 12** leve, **13 a 15** moderada, acima de 15 grave. Investiga-se **corpo caloso, infecção, genética** e considera-se **RM**.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Prega nucal normal entre 15 e 20 semanas:",
+   "enunciado": "Prega nucal de 7 mm às 18 semanas, no plano do cerebelo. Que risco isso traz e o que oferecer?",
    "opcoes": [
-    "< 6 mm",
-    "< 15 mm",
-    "< 1 mm",
-    "> 10 mm"
+    "Síndrome de Down; teste genético",
+    "Defeito do tubo neural; ácido fólico",
+    "Restrição de crescimento; aspirina",
+    "Prematuridade; progesterona",
+    "Anemia fetal; transfusão"
    ],
    "correta": 0,
-   "explicacao": "Plano transcerebelar.",
+   "explicacao": "**6 mm ou mais** entre **15 e 20 semanas** é um dos marcadores de segundo trimestre mais **fortes** para **trissomia 21**. Corte **inclinado** para baixo falseia a medida.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
@@ -284,27 +302,29 @@
    }
   },
   {
-   "enunciado": "Avaliação do número de vasos do cordão:",
+   "enunciado": "Alça livre do cordão é difícil de ver. Onde o Doppler mostra melhor se há duas artérias umbilicais?",
    "opcoes": [
-    "Doppler colorido das artérias ao redor da bexiga",
-    "Medida do fêmur",
-    "DBP",
-    "Perfil fetal"
+    "Aos lados da bexiga fetal",
+    "Na entrada do fígado",
+    "Na base do coração",
+    "No pescoço do feto",
+    "Na superfície do rim"
    ],
    "correta": 0,
-   "explicacao": "Artéria umbilical única.",
+   "explicacao": "As **artérias umbilicais** passam ao lado da **bexiga** antes de entrar no cordão. **Artéria única** isolada tem bom prognóstico, mas pede exame de **rins e coração** e controle do crescimento.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Líquido amniótico normal pelo maior bolsão vertical:",
+   "enunciado": "Maior bolsão de líquido mede 1,5 cm às 24 semanas. Que perguntas orientar primeiro?",
    "opcoes": [
-    "2-8 cm",
-    "0,5-1 cm",
-    "10-15 cm",
-    "> 12 cm"
+    "Perda de líquido e rins fetais",
+    "Diabetes e estômago fetal",
+    "Febre e tireoide materna",
+    "Tipo de sangue e baço fetal",
+    "Uso de ferro e fígado fetal"
    ],
    "correta": 0,
-   "explicacao": "ILA ~5-24 cm.",
+   "explicacao": "O normal é de **2 a 8 cm**. **Oligoâmnio**: **ruptura de membranas**, **agenesia ou obstrução renal**, **placenta insuficiente**. **Polidrâmnio**: **diabetes**, obstrução digestiva, falta de deglutição.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
@@ -328,39 +348,42 @@
    }
   },
   {
-   "enunciado": "Parâmetro Doppler para anemia fetal:",
+   "enunciado": "Gestante sensibilizada ao fator Rh. O pico na artéria cerebral média do feto está em 1,7 múltiplos da mediana. O que isso sugere?",
    "opcoes": [
-    "VPS da artéria cerebral média",
-    "IP da artéria uterina",
-    "Onda a do ducto venoso",
-    "IR da umbilical"
+    "Anemia moderada a grave",
+    "Feto normal",
+    "Falta de oxigênio crônica",
+    "Infecção congênita",
+    "Coração com arritmia"
    ],
    "correta": 0,
-   "explicacao": "> 1,5 MoM.",
+   "explicacao": "**Acima de 1,5** indica **anemia** importante, por sangue **menos viscoso** e fluxo maior. Leva a **cordocentese e transfusão**. O **ângulo** deve ser próximo de **zero**.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Doppler das artérias uterinas é usado no rastreamento de:",
+   "enunciado": "Às 12 semanas, gestante com hipertensão prévia tem índice de pulsatilidade alto nas artérias uterinas. Que intervenção reduz a complicação prevista?",
    "opcoes": [
-    "Pré-eclâmpsia e restrição de crescimento precoces",
-    "Anemia fetal",
-    "Cardiopatia",
-    "Translucência"
+    "Aspirina em dose baixa",
+    "Repouso no leito",
+    "Corticoide semanal",
+    "Antibiótico",
+    "Progesterona vaginal"
    ],
    "correta": 0,
-   "explicacao": "Rastreamento combinado.",
+   "explicacao": "O Doppler das **uterinas**, com história, pressão e marcadores, prevê **pré-eclâmpsia precoce**. **Aspirina à noite** iniciada **antes de 16 semanas** reduz a forma pré-termo.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "US 3D com renderização de superfície (imagem). Papel:",
+   "enunciado": "Observe a US 3D do feto. Para qual destas dúvidas ela acrescenta mais ao exame em 2D?",
    "opcoes": [
-    "Complementar ao US 2D (face, coluna, membros)",
-    "Substitui o 2D",
-    "Exame de lembrança recomendado",
-    "Usado para medir TN"
+    "Extensão de fenda no lábio",
+    "Idade gestacional",
+    "Volume de líquido",
+    "Batimento cardíaco",
+    "Posição da placenta"
    ],
    "correta": 0,
-   "explicacao": "Complementar.",
+   "explicacao": "O **3D** ajuda na **face, coluna e membros**, e na conversa com a família. **Não substitui** o 2D. Precisa de **líquido** à frente e pouca movimentação.",
    "ref": "Rumack — Visão geral da imagem obstétrica",
    "img": {
     "src": "img/us_3d_20s.jpg",
@@ -371,15 +394,16 @@
    }
   },
   {
-   "enunciado": "Ressonância fetal sagital (imagem). Sequência base:",
+   "enunciado": "Observe a RM do feto. Por que as sequências usadas são tão rápidas, obtidas corte a corte?",
    "opcoes": [
-    "T2 ultrarrápida (single-shot)",
-    "T1 com gadolínio",
-    "Difusão isolada",
-    "TC"
+    "O feto se mexe",
+    "O feto aquece com sequências lentas",
+    "O líquido some em sequências lentas",
+    "A mãe não pode prender a respiração",
+    "O gadolínio é eliminado em segundos"
    ],
    "correta": 0,
-   "explicacao": "Sem gadolínio de rotina.",
+   "explicacao": "O **T2 ultrarrápido** faz cada corte em **menos de um segundo**, congelando o **movimento**. Mostra bem **cérebro, pulmão e líquido**. **T1** ajuda em sangue, gordura, fígado e mecônio.",
    "ref": "Rumack — Visão geral da imagem obstétrica",
    "img": {
     "src": "img/rm_fetal_normal.jpg",
@@ -390,123 +414,133 @@
    }
   },
   {
-   "enunciado": "Contraste paramagnético (gadolínio) na RM fetal:",
+   "enunciado": "Residente quer usar gadolínio em RM fetal para ver melhor a placenta. Qual o principal argumento contra?",
    "opcoes": [
-    "Não é usado de rotina",
-    "Obrigatório",
-    "Usado sempre no 1º trimestre",
-    "Usado para medir o cérebro"
+    "O agente circula no líquido amniótico",
+    "O agente não chega à placenta",
+    "O agente escurece o cérebro fetal",
+    "O agente é eliminado pelo feto em minutos",
+    "O agente provoca contração do útero"
    ],
    "correta": 0,
-   "explicacao": "Atravessa a placenta.",
+   "explicacao": "O **gadolínio atravessa a placenta**, é **excretado** na urina fetal, **deglutido** e fica no **líquido**. Exposição prolongada ainda sem segurança provada. Só se **essencial** para a mãe.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Indicação clássica de RM fetal:",
+   "enunciado": "US às 23 semanas: ventrículos em gota e cavum do septo não visto. O que a RM fetal pode acrescentar?",
    "opcoes": [
-    "Complementar ventriculomegalia/agenesia do corpo caloso no US",
-    "Datação no 1º trimestre",
-    "Medir o colo",
-    "Doppler da umbilical"
+    "Ver o corpo caloso e o córtex",
+    "Medir melhor a idade gestacional",
+    "Mostrar o cariótipo do feto",
+    "Avaliar a função do coração",
+    "Medir o fluxo da artéria umbilical"
    ],
    "correta": 0,
-   "explicacao": "SNC é a principal.",
+   "explicacao": "**Agenesia do corpo caloso** é indicação clássica. A RM acha **malformação cortical, hemorragia e heterotopia** que mudam o **prognóstico**. O **sistema nervoso** é a principal indicação.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Vantagem da RM fetal sobre o US:",
+   "enunciado": "Gestante com obesidade e falta de líquido por agenesia renal suspeita. Por que a RM pode ser melhor que o US?",
    "opcoes": [
-    "Não limitada por obesidade, osso ou oligoâmnio",
-    "Tempo real",
-    "Mais barata",
-    "Sem artefato de movimento"
+    "Não depende de janela acústica",
+    "Mostra o movimento em tempo real",
+    "Pode ser feita no leito",
+    "Tem maior resolução no primeiro trimestre",
+    "Mede velocidade do sangue com ângulo"
    ],
    "correta": 0,
-   "explicacao": "Grande campo de visão.",
+   "explicacao": "A RM não sofre com **obesidade, osso ou pouco líquido** e tem **campo amplo**. A **difusão** ajuda a achar os **rins**. O US segue como **primeiro** exame.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Época habitual para a RM fetal:",
+   "enunciado": "Pedido de RM fetal às 14 semanas por suspeita de alteração cerebral. O que orientar?",
    "opcoes": [
-    "A partir de 18-20 semanas",
-    "8 semanas",
-    "12 semanas",
-    "Somente após 38 semanas"
+    "Esperar até depois de 18 a 20 semanas",
+    "Fazer logo, com contraste",
+    "Fazer logo, por ser a melhor época",
+    "Trocar por TC de baixa dose",
+    "Esperar até o parto"
    ],
    "correta": 0,
-   "explicacao": "Tamanho fetal adequado.",
+   "explicacao": "Antes de **18 semanas**, o feto é **pequeno** e se move muito. Para **córtex e sulcos**, a RM entre **28 e 32 semanas** rende mais. Não há dano provado: o limite é **técnico**.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Na hérnia diafragmática, a RM fetal avalia:",
+   "enunciado": "Feto com hérnia diafragmática esquerda. Que dados da RM mais ajudam a prever a sobrevida?",
    "opcoes": [
-    "Volume pulmonar e posição do fígado",
-    "Colo uterino",
-    "Doppler da ACM",
-    "Translucência"
+    "Volume dos pulmões e fígado no tórax",
+    "Volume do estômago e do baço",
+    "Tamanho da cabeça e do fêmur",
+    "Espessura da placenta e do cordão",
+    "Volume de líquido e da bexiga"
    ],
    "correta": 0,
-   "explicacao": "Prognóstico.",
+   "explicacao": "**Volume pulmonar total** baixo e **fígado herniado** indicam pior **hipoplasia**. Orientam **oclusão traqueal fetal** e parto em centro com suporte. No US, usa-se a relação **pulmão-cabeça**.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Limiar aproximado de efeitos determinísticos fetais da radiação:",
+   "enunciado": "Gestante fez TC de abdome antes de saber da gravidez: dose fetal de 20 mGy. O que dizer?",
    "opcoes": [
-    "50-100 mGy",
-    "1 mGy",
-    "0,01 mGy",
-    "10 Gy apenas"
+    "Está abaixo do limiar de malformação",
+    "Está acima do limiar; interromper",
+    "Causa retardo mental na maioria",
+    "Causa aborto na maioria",
+    "Não há nenhum efeito possível"
    ],
    "correta": 0,
-   "explicacao": "TC diagnóstica usual fica abaixo.",
+   "explicacao": "Os **efeitos determinísticos** surgem acima de **50 a 100 mGy**. Resta pequeno aumento **teórico** de câncer na infância. **Não** é motivo para **interromper** a gestação.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Exame com radiação clinicamente necessário na gestante:",
+   "enunciado": "Gestante de 30 semanas com falta de ar, oxigênio baixo e suspeita forte de embolia; pernas normais ao Doppler. O que fazer?",
    "opcoes": [
-    "Não deve ser negado",
-    "É contraindicado",
-    "Exige interrupção",
-    "Só após o parto"
+    "Angio-TC ou cintilografia sem demora",
+    "Adiar a imagem para depois do parto",
+    "Só dímero-D e observação",
+    "RM com gadolínio de rotina",
+    "US do feto e alta"
    ],
    "correta": 0,
-   "explicacao": "Benefício supera o risco.",
+   "explicacao": "Exame **necessário não se nega**: a embolia **mata**. A dose fetal da **angio-TC de tórax** é **muito baixa** (menor que 1 mGy). Protocolo adaptado e registro da decisão.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Laudo obstétrico deve conter:",
+   "enunciado": "Exame de 20 semanas: a coluna não foi bem vista pela posição do feto. Como laudar?",
    "opcoes": [
-    "Estruturas não visualizadas e recomendações",
-    "Apenas o peso fetal",
-    "Somente o sexo",
-    "Somente a placenta"
+    "Citar o que faltou e sugerir retorno",
+    "Laudar tudo como normal",
+    "Não citar, para não preocupar",
+    "Laudar suspeita de defeito da coluna",
+    "Cancelar o exame inteiro"
    ],
    "correta": 0,
-   "explicacao": "Documentação.",
+   "explicacao": "O laudo deve trazer as **estruturas não vistas**, o **motivo** e a **recomendação**. \"Normal\" sem ver é falha **médico-legal**. Nem tudo que não se vê é anomalia.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Achado que exige comunicação imediata ao médico:",
+   "enunciado": "Exame de rotina às 33 semanas mostra vasos fetais sobre o orifício interno do colo. Qual a conduta do radiologista?",
    "opcoes": [
-    "Vasa prévia",
-    "Cisto de plexo coroide isolado",
-    "Feto cefálico",
-    "Placenta anterior"
+    "Avisar o obstetra no mesmo momento",
+    "Laudar em rotina para a próxima consulta",
+    "Repetir em quatro semanas",
+    "Orientar parto normal em centro maior",
+    "Fazer toque para confirmar"
    ],
    "correta": 0,
-   "explicacao": "Urgência.",
+   "explicacao": "Na **vasa prévia**, a **ruptura das membranas** pode matar o feto por **hemorragia** em minutos. Exige **contato direto**, internação e **cesárea** programada.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   },
   {
-   "enunciado": "Perfil fetal (imagem) com 22 semanas. Estruturas avaliadas:",
+   "enunciado": "Observe o perfil da face fetal às 22 semanas. Se o queixo estivesse muito recuado, que risco ao nascer a equipe deve prever?",
    "opcoes": [
-    "Fronte, nariz, lábios e mento",
-    "Coração",
-    "Rins",
-    "Coluna"
+    "Obstrução da via aérea",
+    "Crise de baixo açúcar",
+    "Sangramento digestivo",
+    "Insuficiência renal",
+    "Arritmia grave"
    ],
    "correta": 0,
-   "explicacao": "Descrição do autor.",
+   "explicacao": "O **perfil** mostra **fronte, nariz, lábios e mento**. **Micrognatia** com língua caída e fenda palatina é a sequência de **Pierre Robin**. Há **polidrâmnio** por dificuldade de engolir.",
    "ref": "Rumack — Visão geral da imagem obstétrica",
    "img": {
     "src": "img/us_perfil_fetal_22s.jpg",
@@ -517,15 +551,16 @@
    }
   },
   {
-   "enunciado": "Medida no plano axial (imagem) de 13,9 mm com cerca de 10 semanas:",
+   "enunciado": "Observe a medida da cabeça de feto de cerca de 10 semanas. Para datar nessa idade, qual medida seria preferida?",
    "opcoes": [
-    "DBP",
-    "CCN",
-    "CA",
-    "CF"
+    "Comprimento cabeça-nádegas",
+    "Diâmetro biparietal",
+    "Comprimento do fêmur",
+    "Circunferência abdominal",
+    "Diâmetro do cerebelo"
    ],
    "correta": 0,
-   "explicacao": "Diâmetro biparietal.",
+   "explicacao": "Até **84 mm**, o **CCN** é o melhor para **datar**. O **biparietal** passa a ser usado depois. Nesta fase, a cabeça serve para checar **crânio e plexos** (borboleta).",
    "ref": "Rumack — Visão geral da imagem obstétrica",
    "img": {
     "src": "img/us_dbp_10sem.jpg",
@@ -536,15 +571,16 @@
    }
   },
   {
-   "enunciado": "Datação no terceiro trimestre pela biometria tem precisão de cerca de:",
+   "enunciado": "Gestante sem pré-natal chega com biometria de 34 semanas. O obstetra pergunta o intervalo real de idade. Qual a resposta?",
    "opcoes": [
-    "± 3 semanas",
-    "± 1 dia",
-    "± 3 dias",
-    "Exata"
+    "31 a 37 semanas",
+    "33 a 35 semanas",
+    "34 semanas exatas",
+    "28 a 40 semanas",
+    "34 a 37 semanas"
    ],
    "correta": 0,
-   "explicacao": "Variabilidade aumenta.",
+   "explicacao": "No **terceiro trimestre**, o erro é de cerca de **3 semanas** para cada lado. Um segundo exame em **3 a 4 semanas** avalia o **crescimento** e reduz dúvida entre data errada e restrição.",
    "ref": "Rumack — Visão geral da imagem obstétrica"
   }
  ],
