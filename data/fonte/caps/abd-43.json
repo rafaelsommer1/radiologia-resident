@@ -21,15 +21,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "TC (imagem): espessamentos parietais de alças com infiltração reticular da gordura mesentérica em adolescente com edema e hipoalbuminemia. Diagnóstico mais provável:",
+   "enunciado": "Observe a TC de adolescente com edema e albumina baixa: há espessamento das alças e infiltração reticular do mesentério. Qual orientação dietética segue o mecanismo da doença?",
    "opcoes": [
-    "Linfangiectasia intestinal primária",
-    "Doença celíaca",
-    "Doença de Crohn",
-    "Divertículos jejunais"
+    "Triglicerídeos de cadeia média",
+    "Triglicerídeos de cadeia longa",
+    "Exclusão de glúten por toda a vida",
+    "Exclusão de lactose por três meses",
+    "Suplementação de lipase com refeições"
    ],
    "correta": 0,
-   "explicacao": "Enteropatia perdedora de proteínas.",
+   "explicacao": "Na **linfangiectasia intestinal**, a gordura de **cadeia longa** aumenta o fluxo e a perda de linfa. Os **triglicerídeos de cadeia média** são absorvidos direto pela veia porta. Lipase trata insuficiência pancreática.",
    "ref": "Gore & Levine — Má absorção",
    "img": {
     "src": "img/tc_linfangiectasia_intestinal.jpg",
@@ -40,15 +41,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): vários divertículos grandes do delgado. Complicação metabólica associada:",
+   "enunciado": "Observe a TC com vários divertículos grandes do delgado. O paciente tem anemia macrocítica e folato alto. Qual mecanismo une esses dados?",
    "opcoes": [
-    "Supercrescimento bacteriano com deficiência de B12",
-    "Hipercalcemia",
-    "Hipoglicemia",
-    "Hiperpotassemia"
+    "Bactérias consomem B12 e produzem folato",
+    "Bactérias consomem folato e produzem B12",
+    "Falta fator intrínseco por gastrite atrófica",
+    "Falta íleo terminal para absorver a B12",
+    "Perda crônica de sangue pelos divertículos"
    ],
    "correta": 0,
-   "explicacao": "Estase.",
+   "explicacao": "A **estase** nos divertículos causa **supercrescimento bacteriano**: as bactérias **consomem B12**, **produzem folato** e desconjugam sais biliares, com esteatorreia. Trata-se com antibiótico.",
    "ref": "Gore & Levine — Má absorção",
    "img": {
     "src": "img/tc_diverticulos_jejuno.jpg",
@@ -59,15 +61,16 @@
    }
   },
   {
-   "enunciado": "Os divertículos jejunais localizam-se tipicamente na borda:",
+   "enunciado": "Observe a TC com divertículos do delgado. Um cirurgião vê uma bolsa única na borda oposta ao mesentério do íleo. Em que essa bolsa difere das outras?",
    "opcoes": [
-    "Mesentérica",
-    "Antimesentérica",
-    "Antimesentérica do íleo terminal",
-    "Qualquer, sem predileção"
+    "Tem todas as camadas da parede",
+    "Tem apenas mucosa e submucosa",
+    "Surge com o avançar da idade",
+    "Causa supercrescimento bacteriano",
+    "Fica no ponto de entrada dos vasos"
    ],
    "correta": 0,
-   "explicacao": "Entrada dos vasos retos.",
+   "explicacao": "A bolsa **antimesentérica** ileal é o **Meckel**, divertículo **verdadeiro** e congênito. Os jejunais são **falsos** (mucosa e submucosa), adquiridos, na **borda mesentérica**.",
    "ref": "Gore & Levine — Má absorção",
    "img": {
     "src": "img/tc_diverticulos_jejuno.jpg",
@@ -78,15 +81,16 @@
    }
   },
   {
-   "enunciado": "Esofagograma (imagem): rigidez do esôfago distal com passagem passiva do contraste. No delgado, a mesma doença mostra:",
+   "enunciado": "Observe o esofagograma com esôfago distal rígido e passagem passiva do contraste. No delgado da mesma doença, por que as pregas ficam próximas apesar da alça dilatada?",
    "opcoes": [
-    "Dilatação com pregas finas e aproximadas (hidebound)",
-    "Inversão do padrão jejunoileal",
-    "Nódulos de 2–4 mm uniformes",
-    "Pregas nodulares com linfonodos hipodensos"
+    "A fibrose encurta a alça no eixo longo",
+    "A mucosa perde as vilosidades jejunais",
+    "O edema engrossa a base das pregas",
+    "O líquido em excesso comprime a parede",
+    "Os linfáticos dilatados levantam as pregas"
    ],
    "correta": 0,
-   "explicacao": "Esclerodermia.",
+   "explicacao": "Na **esclerodermia**, a camada circular atrofia mais e a alça dilata, com **encurtamento longitudinal** que aproxima **pregas finas**: o padrão ***hidebound***. Na celíaca, a alça dilata com **menos** pregas.",
    "ref": "Gore & Levine — Má absorção",
    "img": {
     "src": "img/rf_esclerodermia_esofago.jpg",
@@ -97,15 +101,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): espessamento parietal longo do delgado. Em paciente celíaco aderente à dieta que piora, deve-se suspeitar de:",
+   "enunciado": "Observe a TC com espessamento longo do delgado. Em celíaco que segue a dieta e volta a perder peso, por que essa imagem exige biópsia?",
    "opcoes": [
-    "Linfoma T associado à enteropatia",
-    "Divertículo de Meckel",
-    "Lipoma",
-    "Hérnia interna"
+    "Pode ser linfoma T do intestino",
+    "Pode ser celíaca em remissão",
+    "Pode ser linfonodo cavitado",
+    "Pode ser hipoesplenismo",
+    "Pode ser reação à aveia"
    ],
    "correta": 0,
-   "explicacao": "EATL.",
+   "explicacao": "Piora clínica com **adesão à dieta** levanta **doença refratária** e **linfoma T associado à enteropatia**. Adenocarcinoma e jejunoileíte ulcerativa também entram. A biópsia por enteroscopia define.",
    "ref": "Gore & Levine — Má absorção",
    "img": {
     "src": "img/abd_linfoma_delgado.jpg",
@@ -116,15 +121,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): calcificações pancreáticas. Mecanismo da má absorção nessa doença:",
+   "enunciado": "Observe a TC com calcificações pancreáticas. O paciente tem fezes gordurosas. Por que o teste da D-xilose tende a ser normal?",
    "opcoes": [
-    "Má digestão intraluminal por falta de lipase",
-    "Atrofia vilositária",
-    "Obstrução linfática",
-    "Supercrescimento bacteriano obrigatório"
+    "A mucosa está íntegra; falta enzima",
+    "A mucosa está atrofiada; sobra enzima",
+    "O íleo está ausente; faltam sais biliares",
+    "O fígado está doente; falta bile",
+    "O estômago esvazia rápido; falta ácido"
    ],
    "correta": 0,
-   "explicacao": "Insuficiência exócrina.",
+   "explicacao": "Na **pancreatite crônica** há **má digestão** por falta de **lipase**, com **mucosa normal**. A D-xilose, absorvida sem enzimas, é normal. Na celíaca, com mucosa doente, ela é baixa.",
    "ref": "Gore & Levine — Má absorção",
    "img": {
     "src": "img/abd_pc_calcif.jpg",
@@ -135,15 +141,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): diverticulite do delgado com abscesso. Origem desses divertículos:",
+   "enunciado": "Observe a TC com diverticulite do delgado. Por que esses divertículos são chamados de pseudodivertículos?",
    "opcoes": [
-    "Pulsão (falsos divertículos)",
-    "Congênitos verdadeiros",
-    "Tração por linfonodos",
-    "Duplicação"
+    "Não têm a camada muscular própria",
+    "Não têm comunicação com a luz",
+    "Não têm mucosa no revestimento",
+    "Não têm gordura em seu entorno",
+    "Não têm vasos junto ao colo"
    ],
    "correta": 0,
-   "explicacao": "Jejunais adquiridos.",
+   "explicacao": "São **falsos divertículos**, por **pulsão**: herniam **mucosa e submucosa** pelos pontos fracos dos vasos, **sem a muscular própria**. A parede fina favorece perfuração na diverticulite.",
    "ref": "Gore & Levine — Má absorção",
    "img": {
     "src": "img/tc_abscesso_diverticulite_delgado.jpg",
@@ -154,399 +161,432 @@
    }
   },
   {
-   "enunciado": "Achado mais específico da doença celíaca na enterografia:",
+   "enunciado": "Enterografia de mulher com anemia ferropriva. Qual achado Penizzotto et al. (2024) apontam entre os mais comuns e específicos de doença celíaca?",
    "opcoes": [
     "Inversão do padrão jejunoileal",
-    "Espessamento do íleo terminal com fístulas",
-    "Pneumatose",
-    "Estenose duodenal"
+    "Espessamento do íleo terminal",
+    "Estenoses curtas do jejuno",
+    "Sinal do pente no mesentério",
+    "Líquido livre no fundo de saco"
    ],
    "correta": 0,
-   "explicacao": "Penizzotto 2024.",
+   "explicacao": "A **inversão jejunoileal** e a **linfonodomegalia mesentérica** são os mais comuns e específicos. Íleo terminal espesso, estenose e sinal do pente apontam Crohn.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Inversão do padrão jejunoileal significa:",
+   "enunciado": "Como se conta objetivamente a inversão jejunoileal na enterografia de paciente celíaco?",
    "opcoes": [
-    "Poucas pregas no jejuno e muitas no íleo",
-    "Muitas pregas no jejuno e poucas no íleo",
-    "Jejuno estreito e íleo dilatado",
-    "Ausência de pregas no íleo"
+    "Menos pregas no jejuno que no íleo",
+    "Menos pregas no íleo que no jejuno",
+    "Pregas mais grossas no jejuno",
+    "Pregas mais grossas no íleo",
+    "Pregas ausentes nos dois segmentos"
    ],
    "correta": 0,
-   "explicacao": "Jejunização do íleo.",
+   "explicacao": "O **jejuno** perde pregas por atrofia, e o **íleo** ganha pregas (**jejunização**). O normal é o contrário. Espessura não define a inversão, que é de **número** por segmento.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Intussuscepções transitórias sem cabeça de invaginação em adulto sugerem:",
+   "enunciado": "TC de adulto com diarreia mostra duas intussuscepções jejunais curtas, sem massa ou obstrução, que mudam de lugar entre as fases. Que investigação pedir?",
    "opcoes": [
-    "Doença celíaca",
-    "Lipoma",
-    "Melanoma metastático",
-    "Divertículo de Meckel"
+    "Sorologia para celíaca",
+    "Laparoscopia de urgência",
+    "Enema com ar para redução",
+    "Marcadores tumorais séricos",
+    "Angiografia mesentérica"
    ],
    "correta": 0,
-   "explicacao": "Não obstrutivas.",
+   "explicacao": "**Intussuscepções transitórias sem guia** são comuns na **celíaca**, por dismotilidade e alças flácidas. Isoladas em assintomático, podem ser normais. Diarreia e anemia justificam a **antitransglutaminase**.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Achado esplênico associado à doença celíaca:",
+   "enunciado": "Paciente celíaco tem baço de 5 cm e corpúsculos de Howell-Jolly no sangue. Qual cuidado preventivo a imagem ajuda a lembrar?",
    "opcoes": [
-    "Baço pequeno (hipoesplenismo)",
-    "Esplenomegalia maciça",
-    "Calcificações esplênicas",
-    "Infarto esplênico"
+    "Vacinar contra germes capsulados",
+    "Suspender a atividade física",
+    "Dosar enzimas hepáticas mensais",
+    "Iniciar anticoagulação plena",
+    "Fazer flebotomia periódica"
    ],
    "correta": 0,
-   "explicacao": "Também linfonodo cavitado.",
+   "explicacao": "O **baço pequeno** com Howell-Jolly indica **hipoesplenismo**, associado à **celíaca**, com risco de infecção por **germes capsulados**. Também se associa a linfonodo cavitado e pior prognóstico.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Síndrome do linfonodo mesentérico cavitado associa-se a:",
+   "enunciado": "TC de celíaco com perda de peso mostra linfonodos mesentéricos com centro líquido e nível de gordura e líquido, e baço atrófico. Por que o achado preocupa?",
    "opcoes": [
-    "Doença celíaca com hipoesplenismo",
-    "Whipple",
-    "Tuberculose",
-    "Crohn"
+    "Indica celíaca refratária, com prognóstico ruim",
+    "Indica celíaca inicial, com prognóstico bom",
+    "Indica tuberculose, com cura por antibiótico",
+    "Indica cisto congênito, sem significado clínico",
+    "Indica linfangioma, com cura por escleroterapia"
    ],
    "correta": 0,
-   "explicacao": "Prognóstico reservado.",
+   "explicacao": "A **síndrome do linfonodo mesentérico cavitado** liga-se à celíaca **refratária** com **hipoesplenismo** e tem **prognóstico reservado**. Tuberculose, Whipple e linfoma necrótico são diferenciais a excluir.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Haplótipos HLA relacionados à doença celíaca:",
+   "enunciado": "Parente de celíaco faz teste genético, que não mostra HLA-DQ2 nem DQ8. O que se pode concluir?",
    "opcoes": [
-    "DQ2/DQ8",
-    "B27",
-    "DR3 isolado",
-    "A3"
+    "A doença fica muito improvável",
+    "A doença está confirmada",
+    "A doença surgirá mais tarde",
+    "O teste não tem utilidade",
+    "A biópsia passa a ser obrigatória"
    ],
    "correta": 0,
-   "explicacao": "Genética.",
+   "explicacao": "Quase todos os celíacos têm **DQ2 ou DQ8**, logo a **ausência praticamente exclui**. A presença não confirma, pois é comum na população sem a doença: alto valor preditivo **negativo**.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Teste sorológico inicial da doença celíaca:",
+   "enunciado": "Paciente com inversão jejunoileal na TC tem antitransglutaminase IgA normal. Qual dosagem é necessária antes de afastar celíaca?",
    "opcoes": [
-    "Antitransglutaminase tecidual IgA",
-    "Anti-Saccharomyces",
-    "p-ANCA",
-    "Calprotectina"
+    "IgA total",
+    "IgE total",
+    "Gastrina sérica",
+    "Vitamina B12",
+    "Elastase fecal"
    ],
    "correta": 0,
-   "explicacao": "Biópsia confirma.",
+   "explicacao": "A **deficiência de IgA** é mais comum em celíacos e torna o teste **IgA falso-negativo**. Com IgA baixa, usa-se teste **IgG** (peptídeo desamidado). Dieta sem glúten prévia também negativa.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Tratamento da doença celíaca:",
+   "enunciado": "Celíaco assintomático após seis meses pergunta se pode voltar ao pão. O que a diretriz de 2023 (McDermid) orienta?",
    "opcoes": [
-    "Dieta sem glúten por toda a vida",
-    "Corticoide",
-    "Antibiótico",
-    "Ressecção"
+    "Manter a dieta por toda a vida",
+    "Voltar ao glúten em pequena dose",
+    "Suspender a dieta após um ano",
+    "Trocar a dieta por probióticos",
+    "Trocar a dieta por low-FODMAP"
    ],
    "correta": 0,
-   "explicacao": "Aveia sem glúten pode ser permitida (2023).",
+   "explicacao": "A **dieta sem glúten é permanente**, e pode incluir **aveia sem glúten** em adultos. A diretriz não recomenda low-FODMAP, pré ou probióticos. A adesão reduz o risco de linfoma e outras complicações.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Linfonodos mesentéricos de baixa atenuação com pregas duodenais nodulares em homem com artralgia:",
+   "enunciado": "Homem com artralgia migratória e demência recente tem linfonodos mesentéricos hipodensos e pregas duodenais nodulares. Por que o diagnóstico é urgente?",
    "opcoes": [
-    "Doença de Whipple",
-    "Doença celíaca",
-    "Linfangiectasia",
-    "Esclerodermia"
+    "Há antibiótico eficaz e lesão neural irreversível",
+    "Há corticoide eficaz e risco de transplante",
+    "Há cirurgia eficaz e risco de metástase",
+    "Há dieta eficaz e risco de linfoma",
+    "Há antiviral eficaz e risco de contágio"
    ],
    "correta": 0,
-   "explicacao": "Tropheryma whipplei.",
+   "explicacao": "A **doença de Whipple** responde a **antibiótico**, mas o acometimento do **sistema nervoso** pode deixar sequelas. Linfonodos hipodensos com pregas nodulares são a pista na TC.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Agente da doença de Whipple:",
+   "enunciado": "Biópsia duodenal mostra lâmina própria repleta de macrófagos PAS-positivos, Ziehl-Neelsen negativo. Como confirmar o agente?",
    "opcoes": [
-    "Tropheryma whipplei",
-    "Giardia lamblia",
-    "Mycobacterium tuberculosis",
-    "Yersinia"
+    "PCR para Tropheryma whipplei",
+    "PCR para Yersinia enterocolitica",
+    "Cultura para Giardia lamblia",
+    "Sorologia para Strongyloides",
+    "Cultura para Mycobacterium avium"
    ],
    "correta": 0,
-   "explicacao": "Macrófagos PAS+.",
+   "explicacao": "O **Ziehl-Neelsen negativo** afasta micobactéria, e a **PCR para *Tropheryma whipplei*** (tecido e liquor) confirma **Whipple**. O liquor é examinado mesmo sem sintomas neurológicos.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Diferencial histológico de macrófagos PAS-positivos no delgado de imunossuprimido:",
+   "enunciado": "Paciente com AIDS tem biópsia do jejuno com macrófagos PAS-positivos. Que coloração adicional muda o diagnóstico de Whipple para outra infecção?",
    "opcoes": [
-    "Mycobacterium avium-intracellulare",
-    "Giardia",
-    "Criptosporídio",
-    "CMV"
+    "Ziehl-Neelsen",
+    "Vermelho congo",
+    "Azul da Prússia",
+    "Mucicarmina",
+    "Tricrômico de Masson"
    ],
    "correta": 0,
-   "explicacao": "Ziehl-Neelsen positivo.",
+   "explicacao": "***M. avium-intracellulare*** também tem macrófagos PAS-positivos, mas é **Ziehl-Neelsen positivo**. Vermelho congo é para amiloide, azul da Prússia para ferro e mucicarmina para criptococo.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Linfangiectasia intestinal causa:",
+   "enunciado": "Edema generalizado, albumina de 1,8, linfopenia e proteinúria ausente. A TC mostra pregas do delgado espessas e ascite. Qual exame confirma a perda pelo intestino?",
    "opcoes": [
-    "Enteropatia perdedora de proteínas com linfopenia",
-    "Hipercalcemia",
-    "Policitemia",
-    "Hipertireoidismo"
+    "Alfa-1-antitripsina fecal",
+    "Elastase pancreática fecal",
+    "Sangue oculto nas fezes",
+    "Calprotectina nas fezes",
+    "Gordura fecal qualitativa"
    ],
    "correta": 0,
-   "explicacao": "Ascite quilosa.",
+   "explicacao": "Na **linfangiectasia**, há **enteropatia perdedora de proteínas**, confirmada por **alfa-1-antitripsina fecal**. A **linfopenia** aponta perda de linfa. Elastase avalia pâncreas, e calprotectina, inflamação.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Causa secundária de linfangiectasia intestinal:",
+   "enunciado": "Paciente com linfangiectasia intestinal adulta tem turgência jugular e calcificação em torno do coração. Que doença explica e pode ser tratada?",
    "opcoes": [
     "Pericardite constritiva",
-    "Doença celíaca",
-    "Úlcera péptica",
-    "Colelitíase"
+    "Estenose aórtica grave",
+    "Comunicação interatrial",
+    "Miocardiopatia hipertrófica",
+    "Dissecção crônica da aorta"
    ],
    "correta": 0,
-   "explicacao": "Aumento da pressão venosa.",
+   "explicacao": "A **pericardite constritiva** eleva a pressão venosa e impede a drenagem do ducto torácico, com **linfangiectasia secundária**. A cirurgia pode reverter a perda proteica. A cirurgia de Fontan é outra causa.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Hiperplasia nodular linfoide difusa (nódulos uniformes de 2–4 mm) associa-se a:",
+   "enunciado": "Trânsito mostra nódulos uniformes de 2 a 4 mm em todo o delgado de adulto com diarreia e sinusites. Qual infecção intestinal é frequente nesse contexto?",
    "opcoes": [
-    "Imunodeficiência comum variável e giardíase",
-    "Doença de Crohn",
-    "Esclerodermia",
-    "Amiloidose"
+    "Giardíase",
+    "Ascaridíase",
+    "Shigelose",
+    "Amebíase",
+    "Anisaquíase"
    ],
    "correta": 0,
-   "explicacao": "Deficiência de IgA.",
+   "explicacao": "A **hiperplasia nodular linfoide** difusa liga-se à **imunodeficiência comum variável** ou à deficiência de IgA, em que a **giardíase** é frequente. O achado também aumenta a atenção para linfoma.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Padrão hidebound é típico de:",
+   "enunciado": "Trânsito mostra duodeno e jejuno dilatados, com pregas finas e muito próximas. Que pergunta clínica ajuda a confirmar a hipótese?",
    "opcoes": [
-    "Esclerodermia",
-    "Doença celíaca",
-    "Whipple",
-    "Linfangiectasia"
+    "Os dedos ficam brancos no frio?",
+    "A pele tem bolhas que coçam?",
+    "Há dor articular que migra?",
+    "Houve viagem recente ao trópico?",
+    "Usa anti-inflamatório todo dia?"
    ],
    "correta": 0,
-   "explicacao": "Pregas empacotadas.",
+   "explicacao": "O padrão ***hidebound*** é da **esclerodermia**, e o **fenômeno de Raynaud** é frequente. Bolhas pruriginosas (dermatite herpetiforme) indicam celíaca, artralgia migratória, Whipple, e viagem, sprue tropical.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Pseudossaculações no delgado na esclerodermia ocorrem na borda:",
+   "enunciado": "Bolsas de colo largo, quadradas, aparecem na borda antimesentérica do delgado e no cólon transverso de paciente com Raynaud. Qual o mecanismo?",
    "opcoes": [
-    "Antimesentérica",
-    "Mesentérica",
-    "Ambas",
-    "Nenhuma"
+    "Atrofia desigual da musculatura lisa",
+    "Retração da borda mesentérica por úlcera",
+    "Herniação da mucosa junto aos vasos",
+    "Tração por aderência pós-operatória",
+    "Persistência do ducto vitelino"
    ],
    "correta": 0,
-   "explicacao": "Atrofia assimétrica.",
+   "explicacao": "Na **esclerodermia**, **atrofia muscular em placas** gera **pseudossaculações de colo largo** na borda antimesentérica. No **Crohn**, elas vêm da retração mesentérica, e divertículos comuns têm colo estreito.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Esclerodermia: segmento do esôfago mais acometido:",
+   "enunciado": "Manometria em paciente com esclerodermia mostra ausência de contração e esfíncter hipotônico. Por que o terço proximal do esôfago é poupado?",
    "opcoes": [
-    "Dois terços distais (músculo liso)",
-    "Terço proximal",
-    "Apenas o EES",
-    "Nenhum"
+    "Tem músculo estriado",
+    "Tem músculo liso espesso",
+    "Tem mais glândulas mucosas",
+    "Tem dupla inervação vagal",
+    "Tem irrigação mais rica"
    ],
    "correta": 0,
-   "explicacao": "Esfíncter inferior patente.",
+   "explicacao": "A esclerodermia atinge o **músculo liso** dos **dois terços distais**. O terço proximal é **estriado**. O esfíncter **aberto** causa refluxo e estenose, ao contrário da acalasia, em que ele não relaxa.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Espessamento liso e regular das pregas sugere:",
+   "enunciado": "Pregas do delgado difusamente espessas, lisas e regulares em paciente cirrótico com albumina de 2,0. Qual a explicação mais simples?",
    "opcoes": [
-    "Edema/hipoalbuminemia, hemorragia ou linfangiectasia",
-    "Whipple",
-    "Mastocitose",
-    "Linfoma nodular"
+    "Edema por hipoalbuminemia",
+    "Infiltração por linfoma difuso",
+    "Depósito de amiloide na parede",
+    "Infecção por Whipple crônica",
+    "Infiltração por mastócitos"
    ],
    "correta": 0,
-   "explicacao": "Padrão difuso regular.",
+   "explicacao": "Espessamento **liso e regular** indica **líquido ou sangue** na submucosa: **hipoalbuminemia**, congestão portal, hemorragia, linfangiectasia. Linfoma, amiloide, Whipple e mastocitose dão pregas **irregulares**.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Espessamento nodular e irregular das pregas sugere:",
+   "enunciado": "Pregas do delgado espessas, irregulares e nodulares de modo difuso. Qual grupo contém apenas causas compatíveis?",
    "opcoes": [
-    "Whipple, linfoma, amiloidose ou mastocitose",
-    "Hipoalbuminemia",
-    "Hemorragia",
-    "Isquemia"
+    "Whipple, linfoma, amiloidose, mastocitose",
+    "Cirrose, nefrose, celíaca, esclerodermia",
+    "Hemorragia, isquemia, edema, vasculite",
+    "Celíaca, sprue, giardíase, linfangiectasia",
+    "Fibrose cística, bridas, íleo, volvo"
    ],
    "correta": 0,
-   "explicacao": "Infiltrativo.",
+   "explicacao": "O padrão **nodular e irregular** reflete **infiltração** por células ou depósito. Edema, sangue e isquemia são **regulares**, e celíaca e esclerodermia alteram o número e a distância das pregas.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Mastocitose sistêmica: achado associado:",
+   "enunciado": "Paciente com diarreia, rubor e manchas acastanhadas que incham ao atrito tem pregas do delgado nodulares. Que achado ósseo reforça o diagnóstico?",
    "opcoes": [
-    "Lesões ósseas escleróticas",
-    "Calcificação pancreática",
-    "Baço pequeno",
-    "Pneumatose"
+    "Lesões escleróticas difusas",
+    "Lesões líticas em saca-bocado",
+    "Reabsorção das falanges",
+    "Fraturas por insuficiência",
+    "Erosões das articulações"
    ],
    "correta": 0,
-   "explicacao": "Hepatoesplenomegalia.",
+   "explicacao": "A **mastocitose sistêmica** associa pele (sinal de Darier), pregas nodulares, hepatoesplenomegalia e **esclerose óssea** (ou osteopenia). Saca-bocado é do mieloma, e reabsorção falangeana, do hiperparatireoidismo.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Ressecção ileal extensa (> 100 cm) leva a:",
+   "enunciado": "Paciente perdeu 140 cm de íleo por Crohn e tem esteatorreia. Se a ressecção fosse de 60 cm, que diarreia seria esperada?",
    "opcoes": [
-    "Esteatorreia por perda de sais biliares",
-    "Diarreia colerética isolada",
-    "Hipercalcemia",
-    "Sem repercussão"
+    "Aquosa, por sais biliares no cólon",
+    "Gordurosa, por falta de sais biliares",
+    "Gordurosa, por falta de lipase",
+    "Aquosa, por excesso de gastrina",
+    "Sanguinolenta, por colite isquêmica"
    ],
    "correta": 0,
-   "explicacao": "< 100 cm: colerética.",
+   "explicacao": "Com **mais de 100 cm** ressecados, o fígado não compensa a perda de sais biliares, e surge **esteatorreia**. Com **menos de 100 cm**, os sais chegam ao cólon e causam **diarreia colerética**, que responde a colestiramina.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Zollinger-Ellison causa má absorção porque:",
+   "enunciado": "Diarreia e esteatorreia em paciente com gastrinoma melhoram com inibidor de bomba. Qual o mecanismo?",
    "opcoes": [
-    "O ácido inativa a lipase",
-    "Atrofia vilositária",
-    "Obstrução linfática",
-    "Supercrescimento"
+    "O ácido inativava a lipase no duodeno",
+    "O ácido destruía o fator intrínseco",
+    "O ácido bloqueava a secreção de bile",
+    "O ácido acelerava a flora do íleo",
+    "O ácido impedia a síntese de glúten"
    ],
    "correta": 0,
-   "explicacao": "Úlceras pós-bulbares.",
+   "explicacao": "No **Zollinger-Ellison**, o pH baixo **inativa a lipase**, precipita sais biliares e lesa a mucosa. O volume de secreção também causa diarreia, que **cede com jejum ou aspiração** gástrica.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Fibrose cística: achado pancreático típico:",
+   "enunciado": "TC de jovem com bronquiectasias mostra loja pancreática ocupada por tecido de -90 UH, com contorno do órgão mantido. Qual teste confirma a causa?",
    "opcoes": [
-    "Substituição gordurosa total",
-    "Pâncreas aumentado hipodenso",
-    "Ducto dilatado em contas",
-    "Massa hipovascular"
+    "Cloro no suor",
+    "Amilase sérica",
+    "CA 19-9 sérico",
+    "Glucagon sérico",
+    "IgG4 sérica"
    ],
    "correta": 0,
-   "explicacao": "Insuficiência exócrina.",
+   "explicacao": "A **substituição gordurosa total** do pâncreas com bronquiectasias indica **fibrose cística**, confirmada pelo **cloro no suor** e teste genético. **Shwachman-Diamond** também dá pâncreas gorduroso, com neutropenia.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "AGA 2023: teste inicial para insuficiência pancreática exócrina:",
+   "enunciado": "Paciente com pancreatite crônica e perda de peso faz elastase fecal de 60 µg/g. Pela AGA (2023), como interpretar?",
    "opcoes": [
-    "Elastase fecal",
-    "TC de abdome",
-    "RM com secretina obrigatória",
-    "Gordura fecal de 72 h"
+    "Boa evidência de insuficiência exócrina",
+    "Resultado indeterminado; repetir teste",
+    "Resultado normal; afasta insuficiência",
+    "Boa evidência de doença celíaca ativa",
+    "Boa evidência de perda proteica fecal"
    ],
    "correta": 0,
-   "explicacao": "< 100 µg/g.",
+   "explicacao": "**Elastase fecal** é o teste inicial: **menos de 100 µg/g** é boa evidência, **100 a 200** é indeterminado. Fezes líquidas diluem e podem dar valor falsamente baixo.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "AGA 2023 sobre a imagem seccional na insuficiência exócrina:",
+   "enunciado": "TC de pâncreas é normal em paciente operado com suspeita de insuficiência exócrina. O que a AGA (2023) permite concluir?",
    "opcoes": [
-    "Não identifica a insuficiência, mas mostra a doença de base",
-    "É o padrão-ouro",
-    "Substitui a elastase",
-    "Não tem papel"
+    "A TC normal não exclui a insuficiência",
+    "A TC normal exclui a insuficiência",
+    "A TC deve ser repetida com secretina",
+    "A RM confirmaria a insuficiência",
+    "A ecoendoscopia substitui a elastase"
    ],
    "correta": 0,
-   "explicacao": "TC, RM, ecoendoscopia.",
+   "explicacao": "TC, RM e ecoendoscopia **não identificam** a insuficiência exócrina, embora mostrem **a doença de base** (pancreatite, tumor). O diagnóstico é **funcional**, com elastase fecal e clínica.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Síndrome da alça cega causa:",
+   "enunciado": "Anos após anastomose látero-lateral, paciente tem diarreia, distensão e anemia por falta de B12. A TC mostra bolsa intestinal dilatada junto aos grampos. O que confirma o mecanismo?",
    "opcoes": [
-    "Supercrescimento bacteriano e deficiência de B12",
-    "Hipercalcemia",
-    "Obstrução biliar",
-    "Pancreatite"
+    "Teste respiratório com lactulose ou glicose",
+    "Teste do suor com pilocarpina",
+    "Teste de estímulo com secretina",
+    "Teste respiratório com ureia marcada",
+    "Teste genético para HLA-DQ2"
    ],
    "correta": 0,
-   "explicacao": "Estase.",
+   "explicacao": "A **síndrome da alça cega** é **estase com supercrescimento bacteriano**. O **teste respiratório de hidrogênio** ou a resposta a antibiótico apoia. O teste com ureia detecta *H. pylori*.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Giardíase acomete principalmente:",
+   "enunciado": "Turista volta com diarreia gordurosa há três semanas. Trânsito com pregas duodenojejunais grossas e excesso de líquido, íleo normal. Qual exame é o mais direto?",
    "opcoes": [
-    "Duodeno e jejuno",
-    "Íleo terminal",
-    "Cólon",
-    "Esôfago"
+    "Antígeno de Giardia nas fezes",
+    "Cultura para Salmonella nas fezes",
+    "Toxina de C. difficile nas fezes",
+    "Sorologia para Entamoeba",
+    "Hemocultura para Brucella"
    ],
    "correta": 0,
-   "explicacao": "Hipersecreção.",
+   "explicacao": "A **giardíase** poupa o íleo e predomina no **duodeno e jejuno**. O **antígeno fecal** ou a PCR tem boa sensibilidade, maior que a do exame parasitológico único.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Enterite actínica: aspecto típico:",
+   "enunciado": "Mulher irradiada por câncer do endométrio tem diarreia e esteatorreia. A TC mostra alças ileais pélvicas espessas e fixas. Por que há má absorção de sais biliares?",
    "opcoes": [
-    "Espessamento fixo e estenoses de alças pélvicas",
-    "Pregas nodulares no duodeno",
-    "Inversão jejunoileal",
-    "Hidebound"
+    "O íleo distal está no campo irradiado",
+    "O jejuno proximal está no campo irradiado",
+    "O fígado recebeu dose alta de radiação",
+    "O pâncreas recebeu dose alta de radiação",
+    "O duodeno recebeu dose alta de radiação"
    ],
    "correta": 0,
-   "explicacao": "Pelve.",
+   "explicacao": "O **íleo pélvico** é o segmento mais irradiado e o local de absorção de **sais biliares e B12**. Estenose e estase somam **supercrescimento bacteriano**. Alças fixas com estenose são típicas da forma crônica.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Dilatação do delgado sem obstrução com pregas reduzidas no jejuno:",
+   "enunciado": "Delgado dilatado sem ponto de obstrução, pregas do jejuno afastadas e poucas. Por que a esclerodermia é menos provável?",
    "opcoes": [
-    "Doença celíaca",
-    "Esclerodermia",
-    "Íleo paralítico",
-    "Whipple"
+    "Nela as pregas são próximas",
+    "Nela as alças não dilatam",
+    "Nela as pregas são nodulares",
+    "Nela o duodeno é poupado",
+    "Nela as pregas são grossas"
    ],
    "correta": 0,
-   "explicacao": "Pregas separadas.",
+   "explicacao": "Na **celíaca**, as pregas do jejuno são **poucas e afastadas**. Na **esclerodermia**, a alça dilata com pregas **finas e aproximadas**, e o duodeno costuma ser o mais dilatado.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Prevalência aproximada da doença celíaca:",
+   "enunciado": "Em 1.000 TCs de adultos, quantos celíacos seriam esperados pela prevalência geral, e o que isso implica?",
    "opcoes": [
-    "1%",
-    "0,01%",
-    "10%",
-    "25%"
+    "10 a 20; vale olhar o padrão das pregas",
+    "1 a 2; não vale olhar o padrão das pregas",
+    "100 a 200; todos já têm diagnóstico",
+    "50 a 80; a maioria tem linfoma",
+    "Menos de 1; doença rara no adulto"
    ],
    "correta": 0,
-   "explicacao": "1–2% (2024).",
+   "explicacao": "A prevalência é de cerca de **1 a 2%** (Penizzotto, 2024), e muitos não têm diagnóstico. **Inversão das pregas**, linfonodos e intussuscepções transitórias na TC de rotina podem ser a primeira pista.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Sprue tropical diferencia-se da celíaca por:",
+   "enunciado": "Após dois anos no Caribe, paciente tem má absorção e atrofia parcial das vilosidades, sem resposta à dieta sem glúten. Qual tratamento é diagnóstico e terapêutico?",
    "opcoes": [
-    "Responder a antibiótico e folato",
-    "Não ter atrofia",
-    "Afetar só o cólon",
-    "Ser hereditário"
+    "Tetraciclina com ácido fólico",
+    "Corticoide com azatioprina",
+    "Lipase com inibidor de bomba",
+    "Albendazol em dose única",
+    "Imunoglobulina endovenosa"
    ],
    "correta": 0,
-   "explicacao": "Áreas tropicais.",
+   "explicacao": "O **sprue tropical** responde a **antibiótico (tetraciclina) e folato**, sem relação com glúten. Acomete também o **íleo**, com falta de B12. A celíaca predomina no jejuno proximal.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Classificação histológica da doença celíaca:",
+   "enunciado": "Laudo de biópsia duodenal: linfócitos intraepiteliais, criptas hiperplásicas e atrofia total das vilosidades. Em que classificação e grau se enquadra?",
    "opcoes": [
-    "Marsh",
-    "Montreal",
-    "Bosniak",
-    "Hinchey"
+    "Marsh 3",
+    "Marsh 1",
+    "Spigelman IV",
+    "Forrest III",
+    "Marsh 0"
    ],
    "correta": 0,
-   "explicacao": "Atrofia vilositária.",
+   "explicacao": "A **classificação de Marsh** vai de infiltração (1), hiperplasia de criptas (2) a **atrofia vilositária (3)**, com 3c para a total. Spigelman é para adenomas duodenais, e Forrest, para sangramento.",
    "ref": "Gore & Levine — Má absorção"
   },
   {
-   "enunciado": "Amiloidose do delgado:",
+   "enunciado": "Paciente com mieloma tem diarreia, macroglossia e pregas do delgado espessas, com trânsito lento. Qual achado de biópsia confirma?",
    "opcoes": [
-    "Espessamento difuso das pregas e hipomotilidade",
-    "Inversão jejunoileal",
-    "Linfonodo cavitado",
-    "Pneumatose"
+    "Vermelho congo com birrefringência",
+    "Macrófagos com PAS positivo",
+    "Granulomas não caseosos",
+    "Eosinófilos em grande número",
+    "Células em anel de sinete"
    ],
    "correta": 0,
-   "explicacao": "Sangramento.",
+   "explicacao": "A **amiloidose** deposita proteína na parede, nos vasos e nos nervos, com **pregas espessas, hipomotilidade** e **sangramento**. O **vermelho congo** com birrefringência verde confirma.",
    "ref": "Gore & Levine — Má absorção"
   }
  ],
