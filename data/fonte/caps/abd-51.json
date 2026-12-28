@@ -4,111 +4,120 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Estudos baritados do cólon.\n- Halligan S, Wooldrage K, Dadswell E, et al. Computed tomographic colonography versus barium enema for diagnosis of colorectal cancer or large polyps in symptomatic patients (SIGGAR): a multicentre randomised trial. Lancet. 2013;381(9873):1185-1193. doi:10.1016/S0140-6736(12)62124-2\n- Levine MS, Yee J. History, evolution, and current status of radiologic imaging tests for colorectal cancer screening. Radiology. 2014;273(2 Suppl):S160-S180. doi:10.1148/radiol.14140531\n- Levine MS, Rubesin SE, Laufer I, Herlinger H. Diagnosis of colorectal neoplasms at double-contrast barium enema examination. Radiology. 2000;216(1):11-18. doi:10.1148/radiology.216.1.r00jl3311\n- Chong A, Shah JN, Levine MS, et al. Diagnostic yield of barium enema examination after incomplete colonoscopy. Radiology. 2002;223(3):620-624. doi:10.1148/radiol.2233010757\n- Miller WT, Levine MS, Rubesin SE, Laufer I. Bowler-hat sign: a simple principle for differentiating polyps from diverticula. Radiology. 1989;173(3):615-617. doi:10.1148/radiology.173.3.2813762\n- Sossenheimer PH, Glick LR, Dachman AH, et al. Abnormal pouchogram predicts pouch failure even in asymptomatic patients. Dis Colon Rectum. 2019;62(4):463-469. doi:10.1097/DCR.0000000000001285\n- Kim YY, Seo N, Lee KY, et al. Contrast-enhanced abdominal computed tomography to evaluate anastomotic integrity before ileostomy closure in postoperative colorectal cancer patients. Abdom Radiol. 2021;46(9):4130-4137. doi:10.1007/s00261-021-03118-4\n- Horesh N, Hoffman A, Zager Y, et al. Value of routine colonic evaluation prior to ileostomy closure. Isr Med Assoc J. 2019;21(11):728-731.\n",
  "questoes": [
   {
-   "enunciado": "Contraindicação ao enema baritado:",
+   "enunciado": "Paciente com retocolite tem febre, taquicardia e cólon transverso de 7 cm. A equipe pede enema para avaliar a extensão. Qual a resposta?",
    "opcoes": [
-    "Megacólon tóxico",
-    "Constipação crônica",
-    "Anemia ferropriva",
-    "Dor abdominal leve"
+    "Não fazer; há risco de perfuração",
+    "Fazer com bário e baixa pressão",
+    "Fazer com ar e duplo contraste",
+    "Fazer após preparo intestinal completo",
+    "Fazer apenas em decúbito ventral"
    ],
    "correta": 0,
-   "explicacao": "Risco de perfuração.",
+   "explicacao": "O **megacólon tóxico** contraindica enema e colonoscopia completa, pelo risco de **perfuração**. Radiografia seriada ou TC acompanha. A parede está friável e a distensão agrava.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Após biópsia profunda por colonoscopia, o enema baritado deve ser:",
+   "enunciado": "Paciente fez biópsia profunda com alça de polipectomia pela manhã e tem enema com bário marcado para a tarde. O que orientar?",
    "opcoes": [
-    "Adiado ou substituído por hidrossolúvel/TC",
-    "Feito imediatamente",
-    "Feito com balão insuflado",
-    "Feito com bário denso"
+    "Adiar ou trocar por hidrossolúvel ou TC",
+    "Manter, com dose menor de bário",
+    "Manter, com insuflação de ar apenas",
+    "Manter, com sedação e antibiótico",
+    "Trocar por trânsito com bário oral"
    ],
    "correta": 0,
-   "explicacao": "Risco de perfuração.",
+   "explicacao": "A parede enfraquecida pode **perfurar**, e o **bário** no peritônio causa peritonite grave. Adia-se o exame ou se usa **hidrossolúvel ou TC**. Biópsia superficial de mucosa tem risco menor.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Enema hidrossolúvel para suspeita de vazamento anastomótico:",
+   "enunciado": "Sexto dia após anastomose colorretal com suspeita de vazamento. Como preparar o paciente para o enema hidrossolúvel?",
    "opcoes": [
-    "Sem preparo intestinal",
-    "Com preparo completo e duplo contraste",
-    "Com bário de alta densidade",
-    "Com balão insuflado na anastomose"
+    "Sem preparo intestinal e com baixa pressão",
+    "Com laxante e lavagem na véspera do exame",
+    "Com bário diluído logo após o iodado",
+    "Com balão insuflado sobre a sutura",
+    "Com jejum de 48 horas e insuflação de ar"
    ],
    "correta": 0,
-   "explicacao": "Hidrossolúvel.",
+   "explicacao": "Não se faz **preparo**, e o contraste **hidrossolúvel** entra por gravidade, com sonda fina e balão evitado junto à sutura. Bário é contraindicado enquanto houver suspeita de vazamento.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Incidência que mostra paredes pendente e não pendente no enema:",
+   "enunciado": "No enema de duplo contraste, uma lesão some na poça de bário. Que incidência mostra a mesma parede coberta de ar?",
    "opcoes": [
-    "Decúbitos laterais com raios horizontais",
-    "AP em pé apenas",
-    "Perfil do reto apenas",
-    "Oblíqua do ceco"
+    "Decúbito lateral com raios horizontais",
+    "Decúbito dorsal com raios verticais",
+    "Decúbito ventral com raios verticais",
+    "Perfil do reto com raios verticais",
+    "Oblíqua com compressão localizada"
    ],
    "correta": 0,
-   "explicacao": "Raios horizontais.",
+   "explicacao": "Nos **decúbitos laterais com raios horizontais**, o ar sobe e o bário desce, e as paredes **alternam** entre pendente e não pendente. As duas posições se completam.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Incidência que avalia o espaço pré-sacral:",
+   "enunciado": "Mulher irradiada por câncer do colo do útero faz enema. Em qual incidência se mede a distância entre a parede posterior do reto e o sacro?",
    "opcoes": [
     "Perfil do reto",
-    "AP",
-    "Oblíqua do transverso",
-    "Decúbito ventral"
+    "Frente em pé",
+    "Oblíqua do sigmoide",
+    "Decúbito lateral direito",
+    "Axial de Hampton"
    ],
    "correta": 0,
-   "explicacao": "Perfil.",
+   "explicacao": "O **perfil do reto** mostra o **espaço pré-sacral** (retrorretal), normalmente com cerca de 1 cm ou menos no nível de S3 a S5. Radiação, retocolite e tumor o alargam.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Espaço pré-sacral alargado sugere:",
+   "enunciado": "O perfil do reto mostra espaço pré-sacral de 3 cm. Qual causa benigna, sem massa, deve entrar na lista em paciente com retocolite de longa data?",
    "opcoes": [
-    "Tumor, inflamação, hematoma ou colite",
-    "Normal sempre",
-    "Diverticulose",
-    "Pólipo séssil"
+    "Aumento da gordura perirretal",
+    "Diverticulose do sigmoide",
+    "Lipomatose da válvula ileocecal",
+    "Prolapso da mucosa retal",
+    "Endometriose do septo retovaginal"
    ],
    "correta": 0,
-   "explicacao": "Alargado.",
+   "explicacao": "Na **retocolite crônica**, a **gordura perirretal** aumenta e alarga o espaço. **Tumor, abscesso, hematoma**, radiação e lipomatose pélvica também o fazem. TC ou RM separa.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Glucagon no enema de duplo contraste serve para:",
+   "enunciado": "Durante enema de duplo contraste, um segmento do sigmoide está estreito, e o paciente sente cólica. Que recurso ajuda a separar espasmo de estenose?",
    "opcoes": [
-    "Reduzir espasmo e desconforto",
-    "Aumentar o peristaltismo",
-    "Opacificar",
-    "Preparar o cólon"
+    "Glucagon por via venosa",
+    "Neostigmina por via venosa",
+    "Metoclopramida por via oral",
+    "Bário mais denso pelo reto",
+    "Insuflação rápida de ar"
    ],
    "correta": 0,
-   "explicacao": "Hipotonia.",
+   "explicacao": "O **glucagon** reduz o **espasmo** e o desconforto; o que persiste é estenose real. Evita-se em **feocromocitoma e insulinoma**. A insuflação rápida aumenta o espasmo.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "O não enchimento do apêndice no enema:",
+   "enunciado": "Enema completo com refluxo para o íleo não encheu o apêndice. Paciente sem dor. O que concluir?",
    "opcoes": [
-    "É inespecífico",
-    "Confirma apendicite",
-    "Exclui apendicite",
-    "Indica perfuração"
+    "Achado inespecífico, sem valor isolado",
+    "Apendicite aguda, com indicação cirúrgica",
+    "Mucocele, com indicação de TC urgente",
+    "Carcinoma do ceco, com biópsia imediata",
+    "Agenesia do apêndice, sem seguimento"
    ],
    "correta": 0,
-   "explicacao": "Inespecífico.",
+   "explicacao": "O **não enchimento** ocorre em boa parte das pessoas normais e é **inespecífico**. O enchimento completo fala contra apendicite. Impressão no ceco junto ao apêndice é que merece investigação.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Enema com duplo contraste (imagem): carcinoma retossigmoide. Estenose anular curta com ombros:",
+   "enunciado": "Observe o enema com duplo contraste de carcinoma do retossigmoide. Quais características definem o aspecto em maçã mordida?",
    "opcoes": [
-    "Maçã mordida",
-    "Tapete",
-    "Cano de chumbo",
-    "Bico de pássaro"
+    "Curto, com ombros e mucosa destruída",
+    "Longo, com pregas e mucosa preservada",
+    "Curto, com bordas lisas e afiladas",
+    "Longo, com úlceras e fístulas laterais",
+    "Curto, com variação durante o exame"
    ],
    "correta": 0,
-   "explicacao": "Carcinoma.",
+   "explicacao": "A **maçã mordida** é **estenose anular curta, com ombros e mucosa destruída**. Segmento longo com mucosa preservada sugere **diverticulite**, e estreitamento variável, espasmo.",
    "ref": "Gore & Levine — Estudos baritados do cólon",
    "img": {
     "src": "img/abd_ccr_enema.jpg",
@@ -119,75 +128,81 @@
    }
   },
   {
-   "enunciado": "Tumor viloso no enema:",
+   "enunciado": "Lesão plana de 5 cm no reto tem bário retido em rede fina e quase não faz relevo. Paciente tem diarreia mucosa e potássio baixo. Qual a lesão?",
    "opcoes": [
-    "Lesão plana em tapete com superfície reticular/nodular",
-    "Estenose lisa longa",
+    "Tumor viloso em tapete",
+    "Carcinoma anular ulcerado",
+    "Lipoma submucoso séssil",
+    "Endometriose infiltrativa",
+    "Colite cística profunda"
+   ],
+   "correta": 0,
+   "explicacao": "O **tumor viloso em tapete** é **plano**, com superfície **reticular ou nodular**. Pode secretar muco e eletrólitos (**hipocalemia**). O risco de carcinoma é alto, e a lesão pode ser sutil no enema.",
+   "ref": "Gore & Levine — Estudos baritados do cólon"
+  },
+  {
+   "enunciado": "Carcinoma ocupa metade da circunferência do cólon, com bordas elevadas nos dois lados e centro deprimido. Como é chamado e para onde evolui?",
+   "opcoes": [
+    "Lesão em sela; anular",
+    "Lesão em tapete; pediculada",
+    "Lesão em sela; submucosa",
+    "Lesão em alvo; anular",
+    "Lesão em anel; plana"
+   ],
+   "correta": 0,
+   "explicacao": "O carcinoma **semianular** tem forma de **sela** e, ao completar a volta, vira **anular**. Na sela, a detecção depende de projeções em perfil. Alvo é lesão submucosa ulcerada.",
+   "ref": "Gore & Levine — Estudos baritados do cólon"
+  },
+  {
+   "enunciado": "Enema normal em paciente com anemia. Em quais áreas o exame mais deixa passar neoplasias (Levine, 2000)?",
+   "opcoes": [
+    "Válvula ileocecal, reto distal e sigmoide diverticular",
+    "Flexura esplênica, transverso e descendente médio",
+    "Ascendente médio, transverso e canal anal",
+    "Flexura hepática, ascendente e transverso",
+    "Descendente alto, transverso e apêndice"
+   ],
+   "correta": 0,
+   "explicacao": "**Válvula ileocecal** (forma variável), **reto distal** (coberto pela sonda) e **diverticulose grave** (sobreposição) são os pontos difíceis. O toque retal e a retoscopia completam o exame do reto.",
+   "ref": "Gore & Levine — Estudos baritados do cólon"
+  },
+  {
+   "enunciado": "No enema, uma imagem em chapéu-coco tem a copa voltada para fora do cólon. Pelo princípio de Miller (1989), o que é?",
+   "opcoes": [
     "Divertículo",
-    "Úlcera aftoide"
+    "Pólipo séssil",
+    "Pólipo pediculado",
+    "Bolha de ar",
+    "Resíduo fecal"
    ],
    "correta": 0,
-   "explicacao": "Viloso.",
+   "explicacao": "Copa **para fora** da alça indica **divertículo**, e **para o centro**, **pólipo**. O chapéu mexicano (dois anéis concêntricos) é pólipo pediculado de frente. Bolhas e fezes se movem.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Carcinoma semianular é descrito como:",
+   "enunciado": "Colonoscopia parou no transverso, e cogita-se enema para ver o restante. O estudo de Chong et al. (2002) mostrou qual rendimento para neoplasias maiores que 1 cm, e qual exame substituiu essa indicação?",
    "opcoes": [
-    "Lesão em sela",
-    "Lesão em tapete",
-    "Chapéu mexicano",
-    "Cone cecal"
+    "3,2%; colonografia por TC",
+    "32%; colonografia por TC",
+    "3,2%; cintilografia do cólon",
+    "32%; trânsito intestinal",
+    "15%; ultrassom endoanal"
    ],
    "correta": 0,
-   "explicacao": "Sela.",
+   "explicacao": "O rendimento foi de **3,2%**. Hoje, a **colonografia por TC**, muitas vezes no mesmo dia, completa a colonoscopia **incompleta**, com melhor sensibilidade e avaliação fora do cólon.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Locais onde neoplasias são mais difíceis no enema:",
+   "enunciado": "Observe o enema com inúmeras falhas de enchimento ao longo do cólon. Em paciente de 19 anos, qual conduta segue o diagnóstico mais provável?",
    "opcoes": [
-    "Válvula ileocecal, reto distal e diverticulose grave",
-    "Transverso médio",
-    "Ceco bem distendido",
-    "Descendente sem divertículos"
+    "Colectomia profilática programada",
+    "Retirada dos pólipos maiores que 1 cm",
+    "Repetição do enema a cada dois anos",
+    "Tratamento com corticoide e mesalazina",
+    "Preparo melhor e repetição do exame"
    ],
    "correta": 0,
-   "explicacao": "Levine 2000.",
-   "ref": "Gore & Levine — Estudos baritados do cólon"
-  },
-  {
-   "enunciado": "Princípio do chapéu-coco (Miller 1989):",
-   "opcoes": [
-    "Copa para o centro da alça = pólipo; para fora = divertículo",
-    "Sempre divertículo",
-    "Sempre pólipo",
-    "Depende do tamanho"
-   ],
-   "correta": 0,
-   "explicacao": "Miller.",
-   "ref": "Gore & Levine — Estudos baritados do cólon"
-  },
-  {
-   "enunciado": "Chong 2002: rendimento do enema após colonoscopia incompleta para neoplasias > 1 cm:",
-   "opcoes": [
-    "3,2%",
-    "30%",
-    "0%",
-    "15%"
-   ],
-   "correta": 0,
-   "explicacao": "Chong 2002.",
-   "ref": "Gore & Levine — Estudos baritados do cólon"
-  },
-  {
-   "enunciado": "Enema opaco (imagem): múltiplos pólipos ao longo do cólon. Diagnóstico:",
-   "opcoes": [
-    "Polipose colônica",
-    "Retocolite em cano de chumbo",
-    "Diverticulose",
-    "Volvo"
-   ],
-   "correta": 0,
-   "explicacao": "Polipose.",
+   "explicacao": "A **polipose adenomatosa familiar** leva a **carcinoma** em quase todos sem cirurgia, daí a **colectomia profilática**. Pseudopólipos inflamatórios e fezes são diferenciais do aspecto.",
    "ref": "Gore & Levine — Estudos baritados do cólon",
    "img": {
     "src": "img/abd_polipose_enema.jpg",
@@ -198,27 +213,29 @@
    }
   },
   {
-   "enunciado": "Alteração mais precoce da retocolite ulcerativa no duplo contraste:",
+   "enunciado": "Retocolite de início recente. Qual a alteração mais precoce no enema de duplo contraste e por onde começa?",
    "opcoes": [
-    "Granularidade mucosa fina",
-    "Cano de chumbo",
-    "Pseudopólipos filiformes",
-    "Estenose"
+    "Granularidade fina, a partir do reto",
+    "Granularidade fina, a partir do ceco",
+    "Úlceras aftoides, a partir do íleo",
+    "Úlceras em trilho, a partir do reto",
+    "Perda das haustrações, a partir do ceco"
    ],
    "correta": 0,
-   "explicacao": "Granular.",
+   "explicacao": "O **edema e a hiperemia** da mucosa dão **granularidade fina**, com começo no **reto** e avanço **contínuo**. Aftas em mucosa normal são do **Crohn**. Perda de haustrações é tardia.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Radiografia (imagem): cólon descendente sem haustros, tubular. Na retocolite crônica, isso é chamado:",
+   "enunciado": "Observe a radiografia com cólon descendente tubular, sem haustrações. Por que o cólon fica assim na retocolite crônica, e que risco acompanha a duração da doença?",
    "opcoes": [
-    "Cano (tubo) de chumbo",
-    "Maçã mordida",
-    "Thumbprinting",
-    "Cone cecal"
+    "Espessamento muscular; carcinoma",
+    "Fibrose transmural; fístula",
+    "Atrofia do plexo; volvo",
+    "Infiltração gordurosa; isquemia",
+    "Retração mesentérica; hérnia"
    ],
    "correta": 0,
-   "explicacao": "Cano de chumbo.",
+   "explicacao": "O **tubo de chumbo** resulta de **espessamento da muscular da mucosa** e perda de haustrações, com encurtamento. O risco de **carcinoma** cresce com a **duração e a extensão**. Fístula é típica do Crohn.",
    "ref": "Gore & Levine — Estudos baritados do cólon",
    "img": {
     "src": "img/abd_rcu_tubo_chumbo.jpg",
@@ -229,111 +246,120 @@
    }
   },
   {
-   "enunciado": "Ileíte de refluxo (backwash):",
+   "enunciado": "Enema de pancolite mostra válvula ileocecal aberta e 10 cm de íleo dilatado e granular. O que esse achado implica para o diagnóstico?",
    "opcoes": [
-    "Válvula escancarada e íleo terminal dilatado e granular na pancolite",
-    "Íleo estreitado com fístulas",
-    "Crohn ileal",
-    "Tuberculose"
+    "É compatível com retocolite",
+    "É exclusivo da doença de Crohn",
+    "É exclusivo da tuberculose",
+    "Afasta doença inflamatória",
+    "Indica obstrução do cólon"
    ],
    "correta": 0,
-   "explicacao": "Backwash.",
+   "explicacao": "A **ileíte de refluxo** acompanha a **pancolite** da retocolite: íleo **dilatado, granular**, sem estenose, com válvula **patulosa**. No Crohn, o íleo é estreito e ulcerado.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Reto poupado, aftas e acometimento salteado:",
+   "enunciado": "Enema mostra reto normal, aftas no descendente e trecho sadio entre dois segmentos ulcerados. Qual diagnóstico e que área deve ser examinada em seguida?",
    "opcoes": [
-    "Crohn",
-    "Retocolite",
-    "Isquemia",
-    "Diverticulite"
+    "Crohn; íleo terminal e região anal",
+    "Crohn; esôfago e estômago",
+    "Retocolite; íleo terminal e ceco",
+    "Isquemia; aorta e ilíacas",
+    "Retocolite; vias biliares"
    ],
    "correta": 0,
-   "explicacao": "Crohn.",
+   "explicacao": "**Reto poupado, aftas e lesões salteadas** indicam **Crohn**. O **íleo terminal** é o mais acometido, e a doença **perianal** é frequente. A retocolite é contínua desde o reto.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Úlceras em botão de colarinho:",
+   "enunciado": "Úlceras do cólon têm base estreita e fundo largo, em botão de colarinho. O que esse formato indica sobre a profundidade?",
    "opcoes": [
-    "Úlceras que solapam a submucosa em colites graves",
-    "Pólipos",
-    "Divertículos",
-    "Linhas inominadas"
+    "A úlcera solapa a submucosa",
+    "A úlcera fica só no epitélio",
+    "A úlcera atravessa a serosa",
+    "A úlcera já cicatrizou",
+    "A úlcera é artefato de fezes"
    ],
    "correta": 0,
-   "explicacao": "Colite grave.",
+   "explicacao": "A úlcera rompe a mucosa e se **alarga na submucosa**, contida pela muscular. Indica **colite grave**, e não uma causa: retocolite, Crohn, amebíase e outras infecções.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Thumbprinting:",
+   "enunciado": "Enema de idoso com dor e sangramento mostra impressões arredondadas lisas na parede do cólon esquerdo. O que elas são e que evolução é a mais comum?",
    "opcoes": [
-    "Edema ou hemorragia submucosa (colite isquêmica)",
-    "Pólipos",
-    "Divertículos",
-    "Câncer"
+    "Edema e sangue; reversão em semanas",
+    "Pólipos; crescimento em anos",
+    "Divertículos; infecção em dias",
+    "Tumor; obstrução em meses",
+    "Gás na parede; necrose em horas"
    ],
    "correta": 0,
-   "explicacao": "Isquemia.",
+   "explicacao": "As **impressões digitais** são **edema e hemorragia submucosa**, típicas da **colite isquêmica**, em geral **reversível**. Infecção grave também as produz. Estenose surge em minoria.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Áreas típicas da colite isquêmica:",
+   "enunciado": "Colite isquêmica após hipotensão. Quais segmentos são os mais vulneráveis, e por quê?",
    "opcoes": [
-    "Flexura esplênica e sigmoide",
-    "Reto e ceco",
-    "Apêndice",
-    "Válvula ileocecal"
+    "Flexura esplênica e sigmoide; transição vascular",
+    "Ceco e reto distal; vasos mais calibrosos",
+    "Transverso médio e reto; dupla irrigação",
+    "Flexura hepática e ceco; excesso de peristalse",
+    "Reto distal e ânus; irrigação sistêmica"
    ],
    "correta": 0,
-   "explicacao": "Zonas de transição vascular.",
+   "explicacao": "A **flexura esplênica** (Griffiths) e o **retossigmoide** (Sudeck) ficam entre territórios arteriais. O **reto** é poupado pela irrigação dupla. O ceco sofre em baixo fluxo ou doença da mesentérica superior.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Cone cecal:",
+   "enunciado": "Enema mostra ceco estreito em cone. O paciente tem hepatomegalia dolorosa e febre após viagem. Qual das causas de cone cecal une os dados, e qual segmento costuma poupar?",
    "opcoes": [
-    "Tuberculose, amebíase, Crohn",
-    "Retocolite",
-    "Diverticulose",
-    "Hirschsprung"
+    "Amebíase; íleo terminal",
+    "Amebíase; ceco",
+    "Tuberculose; íleo terminal",
+    "Crohn; ceco",
+    "Carcinoma; ascendente"
    ],
    "correta": 0,
-   "explicacao": "Ceco.",
+   "explicacao": "O **cone cecal** ocorre em **tuberculose, amebíase e Crohn**. A **amebíase** se associa a **abscesso hepático** e tende a **poupar o íleo terminal**, acometido nas outras duas.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Diverticulite × carcinoma no enema:",
+   "enunciado": "Sigmoide com estreitamento de 9 cm, transição gradual e pregas espessas mas contínuas. Qual hipótese é mais provável e o que ainda se recomenda?",
    "opcoes": [
-    "Diverticulite: estreitamento longo com mucosa preservada; carcinoma: curto, ombros e mucosa destruída",
-    "Iguais",
-    "Diverticulite sempre com ombros",
-    "Carcinoma com mucosa preservada"
+    "Diverticulite; endoscopia após resolução",
+    "Carcinoma; endoscopia após quimioterapia",
+    "Diverticulite; nenhum exame posterior",
+    "Carcinoma; cirurgia sem histologia",
+    "Isquemia; arteriografia imediata"
    ],
    "correta": 0,
-   "explicacao": "Mucosa.",
+   "explicacao": "**Segmento longo, afilado, com mucosa preservada** favorece **diverticulite**. **Curto, com ombros e mucosa destruída**, carcinoma. Há sobreposição, por isso se examina o cólon após o quadro agudo.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Exame de escolha na suspeita de diverticulite aguda:",
+   "enunciado": "Dor na fossa ilíaca esquerda, febre e leucocitose. Por que a TC substituiu o enema na suspeita de diverticulite?",
    "opcoes": [
-    "TC",
-    "Enema baritado",
-    "Colonoscopia imediata",
-    "Trânsito"
+    "Mostra gordura, abscesso e perfuração",
+    "Mostra a mucosa com mais detalhe",
+    "Mostra a motilidade do sigmoide",
+    "Mostra úlceras aftoides iniciais",
+    "Mostra a pressão dentro da luz"
    ],
    "correta": 0,
-   "explicacao": "TC.",
+   "explicacao": "A doença é **pericólica**: a **TC** vê **gordura inflamada, abscesso, gás livre e fístula** e propõe diagnósticos alternativos. O enema só vê a luz e tem risco de agravar a perfuração.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Sinal de fístula colovesical na TC:",
+   "enunciado": "Homem com diverticulite de repetição tem pneumatúria e infecção urinária. Qual achado da TC, sem sondagem prévia, confirma a hipótese?",
    "opcoes": [
-    "Gás na bexiga",
-    "Bexiga distendida",
-    "Cálculo vesical",
-    "Ureter dilatado"
+    "Gás dentro da bexiga",
+    "Cálculo dentro da bexiga",
+    "Parede da bexiga com 2 mm",
+    "Divertículo de bexiga",
+    "Hidronefrose bilateral"
    ],
    "correta": 0,
-   "explicacao": "Gás.",
+   "explicacao": "**Gás na bexiga sem instrumentação** com espessamento da parede vizinha ao sigmoide indica **fístula colovesical**. A **diverticulite** é a causa mais comum. Na mulher, o útero costuma proteger.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
@@ -357,27 +383,29 @@
    }
   },
   {
-   "enunciado": "Volvo do ceco: posição típica do ceco dilatado:",
+   "enunciado": "Radiografia mostra alça muito dilatada em forma de vírgula no quadrante superior esquerdo, com um só nível, e cólon distal vazio. Qual o diagnóstico?",
    "opcoes": [
-    "Quadrante superior esquerdo",
-    "Pelve",
-    "Fossa ilíaca direita normal",
-    "Retroperitônio"
+    "Volvo do ceco",
+    "Volvo do sigmoide",
+    "Íleo adinâmico",
+    "Megacólon tóxico",
+    "Volvo gástrico"
    ],
    "correta": 0,
-   "explicacao": "Ceco.",
+   "explicacao": "O **ceco** torcido migra para o **quadrante superior esquerdo**, com haustrações preservadas e um nível. O **sigmoide** sai da pelve, em **grão de café**, aponta para o quadrante superior direito e não tem haustrações.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Enema com contraste (imagem): deiscência da anastomose após sigmoidectomia. Cuidado técnico:",
+   "enunciado": "Observe o enema com deiscência da anastomose após sigmoidectomia. Qual cuidado evita agravar ou criar a lesão durante o exame?",
    "opcoes": [
-    "Não insuflar o balão na anastomose; enchimento lento",
-    "Bário denso com balão insuflado",
-    "Preparo completo",
-    "Insuflar ar sob pressão"
+    "Não insuflar o balão junto à sutura",
+    "Insuflar o balão na altura da sutura",
+    "Usar bário para vedar o vazamento",
+    "Encher rápido para abrir a sutura",
+    "Fazer preparo com laxante potente"
    ],
    "correta": 0,
-   "explicacao": "Anastomose.",
+   "explicacao": "O **balão não deve ficar na anastomose**, e o enchimento é **lento**, com contraste **hidrossolúvel** e sonda fina. Balão insuflado pode romper a sutura ou tapar o vazamento e dar falso-negativo.",
    "ref": "Gore & Levine — Estudos baritados do cólon",
    "img": {
     "src": "img/rf_deiscencia_sigmoidectomia.jpg",
@@ -408,123 +436,133 @@
    }
   },
   {
-   "enunciado": "Radiografia de 24 h no Hirschsprung mostra:",
+   "enunciado": "Neonato com suspeita de Hirschsprung fez enema com zona de transição duvidosa. Que achado na radiografia de 24 horas apoia o diagnóstico?",
    "opcoes": [
-    "Retenção do contraste",
-    "Esvaziamento completo",
-    "Pneumoperitônio",
-    "Pneumatose"
+    "Contraste ainda retido no cólon",
+    "Contraste já eliminado por completo",
+    "Contraste apenas na bexiga",
+    "Contraste apenas no estômago",
+    "Contraste no espaço peritoneal"
    ],
    "correta": 0,
-   "explicacao": "Retenção.",
+   "explicacao": "A **retenção em 24 horas** apoia **Hirschsprung**, sobretudo com **relação retossigmoide abaixo de 1**. No neonato, a zona de transição pode faltar. A **biópsia retal** confirma.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Microcólon no recém-nascido:",
+   "enunciado": "Enema em recém-nascido com distensão mostra cólon inteiro fino, com menos de 1 cm. O que esse cólon indica sobre a obstrução?",
    "opcoes": [
-    "Atresia ileal ou íleo meconial",
-    "Hirschsprung de segmento curto",
-    "Retocolite",
-    "Volvo do sigmoide"
+    "É distal no delgado, desde o período fetal",
+    "É proximal no duodeno, desde o período fetal",
+    "É no reto, surgida depois do nascimento",
+    "É funcional, por imaturidade do sigmoide",
+    "É do estômago, por hipertrofia do piloro"
    ],
    "correta": 0,
-   "explicacao": "Microcólon.",
+   "explicacao": "O **microcólon** é cólon **sem uso**: pouco conteúdo chegou até ele, por **atresia ileal ou íleo meconial**. Na atresia duodenal, o suco entérico ainda enche o cólon, que tem calibre normal.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Enema hiperosmolar no íleo meconial não complicado:",
+   "enunciado": "Recém-nascido com íleo meconial, estável, sem calcificações ou gás livre. Por que o enema hiperosmolar pode resolver?",
    "opcoes": [
-    "Pode ser terapêutico",
-    "É contraindicado sempre",
-    "Só diagnóstico",
-    "Causa obstrução"
+    "Puxa água para a luz e solta o mecônio",
+    "Retira água da luz e fixa o mecônio",
+    "Contrai o íleo e empurra o mecônio",
+    "Dissolve a fibrina de aderências",
+    "Dilata a atresia por pressão do balão"
    ],
    "correta": 0,
-   "explicacao": "Terapêutico.",
+   "explicacao": "O contraste **hiperosmolar** traz **água para a luz** e libera o **mecônio espesso**. Exige **hidratação**, equipe cirúrgica e ausência de perfuração ou volvo. **Fibrose cística** deve ser pesquisada.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "SIGGAR (2013): colonografia por TC × enema em sintomáticos:",
+   "enunciado": "No ensaio SIGGAR (Halligan, 2013), pacientes sintomáticos fizeram colonografia por TC ou enema. Qual foi a diferença na detecção de câncer ou pólipos de 10 mm ou mais?",
    "opcoes": [
-    "Detecção maior de câncer/pólipos ≥ 10 mm com colonografia",
-    "Enema superior",
-    "Sem diferença",
-    "Colonografia com mais perfurações"
+    "7,3% na colonografia e 5,6% no enema",
+    "5,6% na colonografia e 7,3% no enema",
+    "7,3% nos dois, sem diferença entre eles",
+    "3,2% na colonografia e 7,3% no enema",
+    "15% na colonografia e 5,6% no enema"
    ],
    "correta": 0,
-   "explicacao": "Halligan 2013.",
+   "explicacao": "A **colonografia** detectou mais (**7,3% contra 5,6%**, risco relativo de 1,31), e os autores a recomendam como exame radiológico preferido em sintomáticos.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "SIGGAR: cânceres não detectados:",
+   "enunciado": "No SIGGAR, a colonografia não viu 3 de 45 cânceres, e o enema, 12 de 85. Quais são, aproximadamente, as taxas de câncer perdido?",
    "opcoes": [
-    "3 de 45 na colonografia e 12 de 85 no enema",
-    "Nenhum",
-    "Mais na colonografia",
-    "Iguais"
+    "7% e 14%",
+    "3% e 12%",
+    "14% e 7%",
+    "45% e 85%",
+    "1% e 2%"
    ],
    "correta": 0,
-   "explicacao": "Halligan 2013.",
+   "explicacao": "3/45 é cerca de **7%** e 12/85, cerca de **14%**: o enema perdeu o **dobro**. A diferença, somada à maior detecção de pólipos grandes, tirou o enema dessa indicação.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Sossenheimer 2019: extravasamento no pouchograma antes do fechamento:",
+   "enunciado": "Pouchograma mostra extravasamento assintomático, que normaliza dois meses depois, e a ileostomia é fechada. Segundo Sossenheimer et al. (2019), como fica o risco de falha da bolsa?",
    "opcoes": [
-    "Associou-se a falha da bolsa mesmo após normalização",
-    "Sem relevância",
-    "Sempre sintomático",
-    "Nunca ocorre"
+    "Continua maior, mesmo após normalizar",
+    "Volta ao basal assim que normaliza",
+    "É menor, pela vigilância mais próxima",
+    "Só aumenta se havia sintomas",
+    "Só aumenta se havia abscesso"
    ],
    "correta": 0,
-   "explicacao": "Sossenheimer 2019.",
+   "explicacao": "O **extravasamento** se associou a maior **falha da bolsa** (OR 5,25) **mesmo após normalização**. Ocorreu em 10,3%, metade sem sintomas. O achado justifica seguimento próximo.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Kim 2021: valor preditivo negativo da TC com contraste para vazamento anastomótico clinicamente significativo:",
+   "enunciado": "Sétimo dia após cirurgia colorretal, com febre baixa. A TC com contraste não mostra sinais de vazamento. Que confiança o estudo de Kim et al. (2021) dá a esse resultado?",
    "opcoes": [
-    "96%",
-    "50%",
-    "32%",
-    "70%"
+    "Valor preditivo negativo de 96%",
+    "Valor preditivo negativo de 69%",
+    "Valor preditivo positivo de 96%",
+    "Especificidade de 100%",
+    "Sensibilidade de 50%"
    ],
    "correta": 0,
-   "explicacao": "Kim 2021.",
+   "explicacao": "O **valor preditivo negativo** foi de **96%** para vazamento clinicamente significativo, em 325 pacientes. TC negativa tranquiliza, mas piora clínica pede reavaliação ou **enema hidrossolúvel**.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Kim 2021: achados da TC associados ao vazamento:",
+   "enunciado": "TC pós-operatória colorretal: quais achados Kim et al. (2021) associaram a vazamento e deveriam levar ao enema hidrossolúvel?",
    "opcoes": [
-    "Falha da parede anastomótica, gás perianastomótico e colite isquêmica",
-    "Linfonodos",
-    "Ascite isolada",
-    "Esteatose"
+    "Falha na sutura, gás ao lado e isquemia",
+    "Gás livre anterior, atelectasia e derrame",
+    "Líquido na pelve, dreno e grampos",
+    "Íleo adinâmico, edema de parede e ascite",
+    "Densificação da gordura, linfonodos e sonda"
    ],
    "correta": 0,
-   "explicacao": "Kim 2021.",
+   "explicacao": "**Falha da parede da anastomose, gás perianastomótico e colite isquêmica** foram os associados. Pequeno gás livre, líquido e densificação são comuns no pós-operatório.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Válvula ileocecal grande (> 4 cm) com contorno liso:",
+   "enunciado": "Válvula ileocecal com 4,5 cm, contorno liso e forma que muda com a compressão. O que indicaria tumor em vez de lipomatose?",
    "opcoes": [
-    "Lipomatose da válvula",
-    "Carcinoma",
-    "Crohn",
-    "Tuberculose"
+    "Lobulação e assimetria dos lábios",
+    "Simetria e contorno liso dos lábios",
+    "Mudança de forma na compressão",
+    "Densidade de gordura na TC",
+    "Pregas estreladas na face do ceco"
    ],
    "correta": 0,
-   "explicacao": "Lipomatose.",
+   "explicacao": "A **lipomatose** é **lisa, simétrica e mole**. **Rigidez, lobulação, ulceração ou assimetria** sugerem **carcinoma ou adenoma viloso**. A TC com gordura encerra a dúvida.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   },
   {
-   "enunciado": "Lesão submucosa lisa do ceco que muda de forma com a compressão:",
+   "enunciado": "Massa lisa de 3 cm no ceco fica alongada quando se comprime a alça. Como se chama o sinal e qual exame confirma sem biópsia?",
    "opcoes": [
-    "Lipoma",
-    "Carcinoma em placa",
-    "Tumor viloso",
-    "Implante seroso"
+    "Sinal da compressão; TC com gordura",
+    "Sinal da compressão; PET com captação",
+    "Sinal do alvo; TC com necrose central",
+    "Sinal do menisco; RM com restrição",
+    "Sinal da maçã; colonoscopia com cor"
    ],
    "correta": 0,
-   "explicacao": "Sinal da compressão (squeeze sign).",
+   "explicacao": "O ***squeeze sign*** mostra a consistência mole do **lipoma**, mais comum no **cólon direito**. A TC com densidade de gordura **confirma**. Lesões com mais de 2 a 3 cm podem sangrar ou invaginar.",
    "ref": "Gore & Levine — Estudos baritados do cólon"
   }
  ],

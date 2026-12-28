@@ -4,27 +4,29 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Imagem funcional do assoalho pélvico e da evacuação.\n- El Sayed RF, Alt CD, Maccioni F, et al. Magnetic resonance imaging of pelvic floor dysfunction — joint recommendations of the ESUR and ESGAR Pelvic Floor Working Group. Eur Radiol. 2017;27(5):2067-2085. doi:10.1007/s00330-016-4471-7\n- Gurland BH, Khatri G, Ram R, et al. Consensus definitions and interpretation templates for magnetic resonance imaging of defecatory pelvic floor disorders. Dis Colon Rectum. 2021;64(10):1184-1197. doi:10.1097/DCR.0000000000002155\n- Dohmen J, Pieper CC, Kalff JC, Vilz T. Imaging of the pelvic floor (MR defecography): the surgeon's perspective. Radiologie (Heidelb). 2023;63(11):827-834. doi:10.1007/s00117-023-01213-9\n- Singh JP, Assaie-Ardakany S, Aleissa MA, et al. Optimizing diagnosis in obstructed defecation syndrome: a review of imaging modalities. World J Radiol. 2025;17(7):107459. doi:10.4329/wjr.v17.i7.107459\n- Pugliesi RA, Triscari Barberi M, Roccella G, et al. MR defecography improves diagnosis of postoperative pelvic floor dysfunction after gynecological surgery. Diagnostics (Basel). 2025;15(13):1625. doi:10.3390/diagnostics15131625\n- Sanampudi S, Yadu N, Kodali VGR, Khatri G. MR imaging defecography: technique, interpretation, and clinical applications. Magn Reson Imaging Clin N Am. 2026;34(4):687-701. doi:10.1016/j.mric.2026.06.012\n",
  "questoes": [
   {
-   "enunciado": "Compartimento médio do assoalho pélvico contém:",
+   "enunciado": "Na RM de paciente com prolapso, a cúpula vaginal desce abaixo da linha pubococcígea. De qual compartimento é o defeito?",
    "opcoes": [
-    "Útero/cúpula e vagina",
-    "Bexiga e uretra",
-    "Reto e canal anal",
-    "Sigmoide"
+    "Médio",
+    "Anterior",
+    "Posterior",
+    "Superficial",
+    "Lateral"
    ],
    "correta": 0,
-   "explicacao": "Três compartimentos.",
+   "explicacao": "O compartimento **médio** contém **útero ou cúpula e vagina**. O **anterior** tem bexiga e uretra, e o **posterior**, reto e canal anal. Defeitos múltiplos são comuns, daí o valor da RM.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Músculo que forma alça em U em volta da junção anorretal e cria o ângulo anorretal:",
+   "enunciado": "Na defecografia, uma impressão persiste na face posterior da junção anorretal durante a evacuação. Que músculo a produz e qual a função normal nesse momento?",
    "opcoes": [
-    "Puborretal",
-    "Iliococcígeo",
-    "Obturador interno",
-    "Esfíncter interno"
+    "Puborretal; relaxar",
+    "Puborretal; contrair",
+    "Esfíncter interno; contrair",
+    "Obturador interno; relaxar",
+    "Piriforme; contrair"
    ],
    "correta": 0,
-   "explicacao": "Puborretal.",
+   "explicacao": "O **puborretal** forma alça em **U** que angula a junção. Na evacuação deve **relaxar** e abrir o ângulo. Impressão persistente sugere **dissinergia**.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
@@ -48,195 +50,211 @@
    }
   },
   {
-   "enunciado": "Esfíncter anal interno é:",
+   "enunciado": "Paciente perde gases e fezes em repouso, sem perceber, mas contrai bem ao comando. Qual esfíncter está comprometido?",
    "opcoes": [
-    "Músculo liso involuntário",
-    "Estriado voluntário",
-    "Parte do levantador",
-    "Ligamento"
+    "Interno, de músculo liso",
+    "Externo, de músculo estriado",
+    "Puborretal, de músculo estriado",
+    "Interno, de músculo estriado",
+    "Externo, de músculo liso"
    ],
    "correta": 0,
-   "explicacao": "Interno.",
+   "explicacao": "O **esfíncter interno**, **liso e involuntário**, mantém a maior parte da pressão de **repouso**, e sua lesão causa perda **passiva**. O **externo**, voluntário, falha na incontinência de **urgência**.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Vantagem da defecografia fluoroscópica:",
+   "enunciado": "RM em decúbito foi normal em mulher com evacuação obstruída típica. Por que a defecografia fluoroscópica pode ainda mostrar o defeito?",
    "opcoes": [
-    "Posição sentada fisiológica com evacuação real",
-    "Sem radiação",
-    "Mostra os esfíncteres em detalhe",
-    "Mostra telas cirúrgicas"
+    "O exame é sentado, com evacuação real",
+    "O exame mostra melhor os músculos",
+    "O exame não usa contraste no reto",
+    "O exame mostra a bexiga sem contraste",
+    "O exame tem maior resolução de tecido"
    ],
    "correta": 0,
-   "explicacao": "Fluoroscópica.",
+   "explicacao": "A **posição sentada** soma a **gravidade** e reproduz a evacuação, o que revela prolapsos e intussuscepções menores em decúbito. O preço é a radiação e a visão restrita de tecidos moles.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Vantagem da defecografia por RM:",
+   "enunciado": "Mulher de 30 anos tem prolapso com queixas urinárias e intestinais. Por que a RM é boa escolha para planejar a cirurgia?",
    "opcoes": [
-    "Sem radiação e avaliação dos três compartimentos",
-    "Posição sentada sempre",
-    "Mais barata",
-    "Mais disponível"
+    "Vê os três compartimentos, sem radiação",
+    "Vê só o reto, com alta resolução",
+    "É feita sentada em qualquer aparelho",
+    "Dispensa a fase de evacuação",
+    "Mede a pressão do esfíncter anal"
    ],
    "correta": 0,
-   "explicacao": "RM.",
+   "explicacao": "A **defecografia por RM** avalia **os três compartimentos** e os músculos em um exame, **sem radiação**. Em aparelho fechado é feita em **decúbito**. Pressão é medida por manometria.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Fase indispensável da defecografia por RM:",
+   "enunciado": "Protocolo de RM do assoalho incluiu repouso, contração e esforço, sem evacuação. O laudo foi normal. Qual a principal crítica?",
    "opcoes": [
-    "Evacuação",
-    "Só repouso",
-    "Só contração",
-    "Contraste venoso"
+    "Muitos defeitos só surgem na evacuação",
+    "Muitos defeitos só surgem na contração",
+    "Muitos defeitos só surgem no repouso",
+    "Faltou contraste venoso com gadolínio",
+    "Faltou medida do volume da bexiga"
    ],
    "correta": 0,
-   "explicacao": "Muitos defeitos só aparecem na evacuação.",
+   "explicacao": "A **evacuação** gera o maior esforço e revela **enterocele, intussuscepção** e o real tamanho dos prolapsos. Sem ela, o exame é **incompleto**. A fase é repetida até esvaziar.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Agente retal habitual na defecografia por RM:",
+   "enunciado": "Para a defecografia por RM, o que se introduz no reto e por que aparece bem no T2?",
    "opcoes": [
-    "Gel de ultrassom",
-    "Bário espesso",
-    "Ar",
-    "Gadolínio diluído sempre"
+    "Gel de ultrassom, rico em água",
+    "Gel de ultrassom, rico em gordura",
+    "Bário espesso, rico em água",
+    "Ar ambiente, pobre em sinal",
+    "Gadolínio puro, rico em sinal"
    ],
    "correta": 0,
-   "explicacao": "Gel.",
+   "explicacao": "O **gel de ultrassom** é viscoso, simula fezes e, por conter **água**, tem **sinal alto em T2**. O bário pastoso é da técnica **fluoroscópica**. Gadolínio puro teria perda de sinal.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Exame de escolha para lesão esfincteriana na incontinência fecal:",
+   "enunciado": "Mulher com incontinência fecal após parto com laceração de quarto grau. Que exame mostra melhor a integridade dos dois esfíncteres?",
    "opcoes": [
     "Ultrassom endoanal",
     "Defecografia fluoroscópica",
-    "TC",
-    "Enema baritado"
+    "TC da pelve com contraste",
+    "Enema com hidrossolúvel",
+    "Trânsito colônico com marcadores"
    ],
    "correta": 0,
-   "explicacao": "Endoanal.",
+   "explicacao": "O **ultrassom endoanal** mostra o **interno hipoecoico** e o **externo ecogênico** e localiza a falha. A **RM endoanal** ou externa avalia bem a **atrofia** do externo. Defecografia mostra função.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Linha de referência recomendada pela ESUR/ESGAR para prolapso:",
+   "enunciado": "Dois laudos usam linhas diferentes para medir prolapso. Qual referência a ESUR/ESGAR (El Sayed, 2017) recomenda?",
    "opcoes": [
-    "Linha pubococcígea (PCL)",
-    "Linha H",
-    "Linha M",
-    "Linha iliopectínea"
+    "Linha pubococcígea",
+    "Linha do hiato (H)",
+    "Linha média púbica",
+    "Linha perineal",
+    "Linha interespinhosa"
    ],
    "correta": 0,
-   "explicacao": "El Sayed 2017.",
+   "explicacao": "A **linha pubococcígea (PCL)** é a recomendada, por ser reprodutível. Órgãos abaixo dela durante o esforço indicam **prolapso**. H e M medem o hiato, não o órgão.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "PCL vai de:",
+   "enunciado": "Para traçar a linha pubococcígea no sagital médio, quais pontos usar?",
    "opcoes": [
-    "Borda inferior da sínfise até a última articulação coccígea",
-    "Promontório até o cóccix",
-    "Sínfise superior até S1",
-    "Ísquio até ísquio"
+    "Borda inferior da sínfise e última articulação coccígea",
+    "Borda superior da sínfise e o promontório sacral",
+    "Borda inferior da sínfise e junção anorretal",
+    "Borda superior da sínfise e ponta do cóccix",
+    "Uretra média e última articulação coccígea"
    ],
    "correta": 0,
-   "explicacao": "PCL.",
+   "explicacao": "A **PCL** vai da **borda inferior da sínfise púbica** à **última articulação coccígea**. A linha da sínfise à junção anorretal é a **H**, e a perpendicular da PCL até ela, a **M**.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Regra do três: prolapso moderado:",
+   "enunciado": "Na evacuação, a base da bexiga está 4 cm abaixo da linha pubococcígea. Pela regra do três, qual o grau?",
    "opcoes": [
-    "3 a 6 cm abaixo da PCL",
-    "Até 1 cm",
-    "Acima de 10 cm",
-    "Acima da PCL"
+    "Moderado",
+    "Leve",
+    "Grave",
+    "Normal",
+    "Completo"
    ],
    "correta": 0,
-   "explicacao": "Regra do três.",
+   "explicacao": "**Regra do três**: até **3 cm** leve, **3 a 6 cm** moderado, **mais de 6 cm** grave. A descida da base da bexiga é **cistocele**, neste caso moderada.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Prolapso grave pela regra do três:",
+   "enunciado": "A cúpula vaginal está 7 cm abaixo da linha pubococcígea na evacuação e a bexiga, 2 cm. Como graduar cada compartimento?",
    "opcoes": [
-    "Acima de 6 cm abaixo da PCL",
-    "1 a 2 cm",
-    "3 a 4 cm",
-    "Acima da PCL"
+    "Médio grave; anterior leve",
+    "Médio leve; anterior grave",
+    "Médio moderado; anterior leve",
+    "Médio grave; anterior moderado",
+    "Médio e anterior moderados"
    ],
    "correta": 0,
-   "explicacao": "Grave.",
+   "explicacao": "**Acima de 6 cm** é **grave** e **até 3 cm** é **leve**. Graduar **cada compartimento** ajuda a planejar a correção de todos no mesmo ato e evita recidiva.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Linha H mede:",
+   "enunciado": "O que mede a linha H na RM do assoalho pélvico, e que valor sugere alargamento?",
    "opcoes": [
-    "Hiato do levantador",
-    "Descida do hiato",
-    "Ângulo anorretal",
-    "Retocele"
+    "Hiato do levantador; mais de 6 cm",
+    "Hiato do levantador; mais de 2 cm",
+    "Descida do hiato; mais de 6 cm",
+    "Descida do hiato; mais de 2 cm",
+    "Ângulo anorretal; mais de 6 graus"
    ],
    "correta": 0,
-   "explicacao": "Linha H.",
+   "explicacao": "A **linha H** vai da sínfise à junção anorretal e mede o **hiato** (normal até cerca de **5 a 6 cm**). A **M** mede a **descida** (normal até cerca de 2 cm). H e M grandes indicam relaxamento.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Linha M mede:",
+   "enunciado": "A linha H mede 5 cm, e a linha M, 5 cm. O que esses valores mostram?",
    "opcoes": [
-    "Descida do hiato do levantador",
-    "Largura do hiato",
-    "Profundidade da retocele",
-    "Comprimento do canal anal"
+    "Hiato normal, com descida aumentada",
+    "Hiato alargado, com descida normal",
+    "Hiato alargado, com descida aumentada",
+    "Hiato e descida dentro do normal",
+    "Hiato estreito, com descida normal"
    ],
    "correta": 0,
-   "explicacao": "Linha M.",
+   "explicacao": "A **M** mede a **descida do hiato** em relação à PCL, normal até cerca de **2 cm**. Com **H** normal e **M** de 5 cm, o assoalho **desceu** sem alargar.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Ângulo anorretal na contração:",
+   "enunciado": "No comando de contrair, como deve se comportar o ângulo anorretal de pessoa normal e para onde vai a junção?",
    "opcoes": [
-    "Fecha",
-    "Abre",
-    "Não muda",
-    "Some"
+    "Fecha, e a junção sobe",
+    "Abre, e a junção sobe",
+    "Fecha, e a junção desce",
+    "Abre, e a junção desce",
+    "Não muda, e a junção fica fixa"
    ],
    "correta": 0,
-   "explicacao": "Contração.",
+   "explicacao": "Na **contração**, o **puborretal** puxa a junção para a frente e para cima: o ângulo **fecha** e a junção **sobe**. Falta de movimento sugere fraqueza muscular ou lesão neural.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Ângulo anorretal na evacuação normal:",
+   "enunciado": "Ângulo anorretal mede 95 graus em repouso e 125 graus na evacuação, com reto vazio em 20 segundos. Como interpretar?",
    "opcoes": [
-    "Abre",
-    "Fecha",
-    "Não muda",
-    "Inverte"
+    "Abertura normal, com esvaziamento normal",
+    "Abertura excessiva, com incontinência",
+    "Falta de abertura, com dissinergia",
+    "Abertura normal, com retenção",
+    "Fechamento paradoxal, com prolapso"
    ],
    "correta": 0,
-   "explicacao": "Evacuação.",
+   "explicacao": "Na **evacuação**, o puborretal relaxa e o ângulo **abre** cerca de 15 a 20 graus ou mais, com esvaziamento em até cerca de **30 segundos**. O exame descrito é normal.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Dissinergia (anismo):",
+   "enunciado": "Mulher faz força por dois minutos; o ângulo anorretal fecha e só um terço do gel sai. Não há prolapso. Qual o diagnóstico?",
    "opcoes": [
-    "Puborretal não relaxa; ângulo não abre; evacuação prolongada e incompleta",
-    "Retocele grande",
-    "Enterocele",
-    "Prolapso uterino"
+    "Dissinergia do assoalho",
+    "Síndrome do períneo descendente",
+    "Retocele com retenção",
+    "Intussuscepção intra-anal",
+    "Enterocele compressiva"
    ],
    "correta": 0,
-   "explicacao": "Anismo.",
+   "explicacao": "Na **dissinergia (anismo)**, o **puborretal não relaxa** ou contrai, o ângulo **não abre**, e a evacuação é **prolongada e incompleta**. Manometria e teste de expulsão do balão confirmam.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Tratamento de escolha da dissinergia:",
+   "enunciado": "Confirmada a dissinergia, que tratamento inicial tem melhor base e por que a cirurgia não é a primeira opção?",
    "opcoes": [
-    "Biofeedback",
-    "Cirurgia de retocele",
-    "Colectomia",
-    "Pessário"
+    "Biofeedback; o distúrbio é funcional",
+    "Biofeedback; o distúrbio é estrutural",
+    "Tela retal; o distúrbio é estrutural",
+    "Miotomia; o distúrbio é muscular fixo",
+    "Colostomia; o distúrbio é irreversível"
    ],
    "correta": 0,
-   "explicacao": "Biofeedback.",
+   "explicacao": "O **biofeedback** reeduca a coordenação do **puborretal**. Não há defeito anatômico a corrigir. Retocele associada pode ser consequência do esforço, e operá-la antes leva a falha.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
@@ -260,87 +278,94 @@
    }
   },
   {
-   "enunciado": "Retocele grande:",
+   "enunciado": "Retocele com 4,5 cm de profundidade foi medida na evacuação. Como graduar e o que medir além do tamanho?",
    "opcoes": [
-    "Acima de 4 cm",
-    "Até 1 cm",
-    "1 a 2 cm",
-    "Qualquer tamanho"
+    "Grande; retenção após evacuar",
+    "Pequena; retenção após evacuar",
+    "Média; espessura do esfíncter",
+    "Grande; volume da bexiga",
+    "Média; distância ao cóccix"
    ],
    "correta": 0,
-   "explicacao": "Graduação.",
+   "explicacao": "**Até 2 cm** pequena, **2 a 4 cm** média, **acima de 4 cm** **grande**. A **retenção de contraste** e a necessidade de **manobra digital** indicam relevância clínica.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Achado que aumenta a relevância de uma retocele:",
+   "enunciado": "Duas mulheres têm retocele de 3 cm. Em qual o achado tem maior chance de explicar os sintomas?",
    "opcoes": [
-    "Retenção de contraste após a evacuação",
-    "Profundidade de 1 cm",
-    "Ausência de sintomas",
-    "Ângulo anorretal normal"
+    "Na que retém gel após evacuar",
+    "Na que esvazia tudo em 15 segundos",
+    "Na que tem mais partos anteriores",
+    "Na que tem ângulo que abre bem",
+    "Na que não faz manobra digital"
    ],
    "correta": 0,
-   "explicacao": "Retenção.",
+   "explicacao": "A **retenção** na bolsa, que obriga **pressão digital** na vagina, liga a retocele à **evacuação obstruída**. Retoceles que esvaziam são comuns em assintomáticas.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Dohmen 2023: cuidado com a retocele na RM:",
+   "enunciado": "RM de mulher sem queixa evacuatória mostra retocele de 1,5 cm. Qual redação segue o alerta de Dohmen et al. (2023)?",
    "opcoes": [
-    "Evitar superdiagnóstico; retoceles pequenas são comuns",
-    "Sempre operar",
-    "Ignorar sempre",
-    "Só em homens"
+    "Retocele pequena, de significado incerto",
+    "Retocele relevante, com indicação cirúrgica",
+    "Prolapso grave do compartimento posterior",
+    "Falha completa do septo retovaginal",
+    "Evacuação obstruída por retocele"
    ],
    "correta": 0,
-   "explicacao": "Dohmen 2023.",
+   "explicacao": "**Retoceles pequenas** são comuns em **assintomáticas**. O laudo deve descrever tamanho e retenção e **correlacionar com a clínica**, para evitar **superdiagnóstico** e cirurgia sem benefício.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Enterocele:",
+   "enunciado": "Na evacuação, alças de delgado descem entre a vagina e o reto e comprimem este. Qual o nome do defeito e o sintoma típico?",
    "opcoes": [
-    "Herniação do delgado para o fundo de saco entre vagina e reto",
-    "Herniação da bexiga",
-    "Prolapso retal",
-    "Retocele"
+    "Enterocele; peso pélvico e obstrução",
+    "Enterocele; perda urinária ao esforço",
+    "Cistocele; peso pélvico e obstrução",
+    "Sigmoidocele; perda de gases",
+    "Retocele; sangramento vivo"
    ],
    "correta": 0,
-   "explicacao": "Enterocele.",
+   "explicacao": "A **enterocele** é herniação do **delgado** para o **fundo de saco**, entre vagina e reto. Causa **peso** e pode bloquear a evacuação. Com sigmoide é **sigmoidocele**, e só gordura, **peritoneocele**.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Momento em que a enterocele costuma aparecer:",
+   "enunciado": "O examinador encerrou a defecografia com metade do contraste ainda no reto. Que prolapso pode ter sido perdido e por quê?",
    "opcoes": [
-    "Fim da evacuação",
-    "Repouso",
-    "Contração",
-    "Antes do contraste"
+    "Enterocele, pois o reto cheio a esconde",
+    "Cistocele, pois a bexiga vazia a esconde",
+    "Retocele, pois o reto cheio a esconde",
+    "Uterocele, pois a contração a esconde",
+    "Retocele, pois surge só no repouso"
    ],
    "correta": 0,
-   "explicacao": "Fim da evacuação.",
+   "explicacao": "A **enterocele** costuma aparecer no **fim da evacuação**, quando o reto vazio dá espaço. Por isso, pede-se esvaziar por completo e repetir esforço máximo ao final.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Fator de risco clássico para enterocele:",
+   "enunciado": "Mulher tem enterocele volumosa. Que cirurgia prévia é o fator de risco clássico, e por qual mecanismo?",
    "opcoes": [
-    "Histerectomia prévia",
-    "Apendicectomia",
-    "Colecistectomia",
-    "Nefrectomia"
+    "Histerectomia; perda do suporte apical",
+    "Histerectomia; fibrose do fundo de saco",
+    "Cesariana; lesão do músculo puborretal",
+    "Colecistectomia; aumento da peristalse",
+    "Apendicectomia; aderência ao reto"
    ],
    "correta": 0,
-   "explicacao": "Histerectomia.",
+   "explicacao": "A **histerectomia** retira o apoio do **ápice vaginal** e abre o **fundo de saco**. Multiparidade, idade e esforço crônico somam. Correção da cúpula sem tratar a enterocele leva a recidiva.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "TC (imagem): hérnia perineal com delgado. O conteúdo herniado é chamado:",
+   "enunciado": "Observe a TC com hérnia perineal contendo delgado. Que cirurgia pélvica costuma preceder esse tipo de hérnia adquirida?",
    "opcoes": [
-    "Enterocele",
-    "Cistocele",
-    "Retocele",
-    "Peritoneocele"
+    "Amputação abdominoperineal do reto",
+    "Ressecção anterior alta do reto",
+    "Apendicectomia laparoscópica",
+    "Prostatectomia transuretral",
+    "Hemorroidectomia por grampeador"
    ],
    "correta": 0,
-   "explicacao": "Delgado.",
+   "explicacao": "O delgado herniado pelo assoalho é uma **enterocele** na forma de **hérnia perineal**, mais comum após **amputação abdominoperineal** ou exenteração, que retiram o suporte muscular.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação",
    "img": {
     "src": "img/tc_hernia_perineal_enterocele.jpg",
@@ -351,63 +376,68 @@
    }
   },
   {
-   "enunciado": "Peritoneocele contém:",
+   "enunciado": "Na RM em evacuação, o fundo de saco desce entre vagina e reto, com sinal de gordura e sem alças. Como nomear?",
    "opcoes": [
-    "Só gordura e peritônio",
-    "Delgado",
-    "Sigmoide",
-    "Bexiga"
+    "Peritoneocele",
+    "Enterocele",
+    "Sigmoidocele",
+    "Retocele",
+    "Cistocele"
    ],
    "correta": 0,
-   "explicacao": "Peritoneocele.",
+   "explicacao": "A **peritoneocele** contém só **gordura e peritônio**. Pode evoluir para **enterocele** quando o delgado entra. A RM diferencia o conteúdo sem precisar opacificar as alças, vantagem sobre a fluoroscopia.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Intussuscepção retal que chega ao canal anal:",
+   "enunciado": "Na evacuação, a prega da parede retal invagina e sua ponta entra no canal anal, sem sair. Como classificar?",
    "opcoes": [
-    "Intra-anal",
-    "Intrarretal",
-    "Externa",
-    "Prolapso completo"
+    "Intussuscepção intra-anal",
+    "Intussuscepção intrarretal",
+    "Prolapso retal externo",
+    "Retocele anterior grande",
+    "Mucosa redundante normal"
    ],
    "correta": 0,
-   "explicacao": "Classificação.",
+   "explicacao": "**Intrarretal** fica dentro do reto, **intra-anal** chega ao **canal anal**, e a que passa da margem é **prolapso externo**. Graus baixos são comuns em assintomáticos.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Intussuscepção retal associa-se a:",
+   "enunciado": "Homem de 28 anos que se esforça para evacuar tem úlcera na parede anterior do reto, com biópsia sem tumor. Que alteração funcional procurar?",
    "opcoes": [
-    "Úlcera solitária do reto",
-    "Retocolite",
-    "Câncer de reto sempre",
-    "Hemorroidas apenas"
+    "Intussuscepção retal",
+    "Enterocele isolada",
+    "Hiato normal com M curta",
+    "Lesão do esfíncter externo",
+    "Fístula interesfincteriana"
    ],
    "correta": 0,
-   "explicacao": "Úlcera solitária.",
+   "explicacao": "A **síndrome da úlcera solitária** liga-se a **intussuscepção ou prolapso** e **dissinergia**, que traumatizam a mucosa. Pode ser polipoide e imitar carcinoma, daí a biópsia.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Cistocele:",
+   "enunciado": "Mulher com sensação de bola na vagina e jato urinário fraco. Na RM em esforço, qual achado define cistocele?",
    "opcoes": [
-    "Descida da base da bexiga abaixo da PCL",
-    "Herniação do reto",
-    "Prolapso uterino",
-    "Enterocele"
+    "Base da bexiga abaixo da linha pubococcígea",
+    "Base da bexiga acima da linha pubococcígea",
+    "Uretra com mais de 3 cm de extensão total",
+    "Bexiga com volume acima de 300 mL cheia",
+    "Reto abaixo da linha pubococcígea no esforço"
    ],
    "correta": 0,
-   "explicacao": "Cistocele.",
+   "explicacao": "A **cistocele** é a **base da bexiga abaixo da PCL** no esforço. Quando grande, **angula a uretra** e obstrui, e corrigi-la pode revelar incontinência de esforço oculta.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "TC (imagem): anel vaginal em idosa com insuficiência do assoalho. Trata-se de:",
+   "enunciado": "Observe a TC de idosa com anel denso na vagina. Que complicação do uso prolongado e sem cuidados desse dispositivo deve ser lembrada?",
    "opcoes": [
-    "Pessário vaginal",
-    "Corpo estranho retal",
-    "DIU",
-    "Clipe cirúrgico"
+    "Erosão com fístula vaginal",
+    "Trombose da veia ilíaca",
+    "Torção do ovário residual",
+    "Cálculo no ureter distal",
+    "Fratura do ramo púbico"
    ],
    "correta": 0,
-   "explicacao": "Pessário.",
+   "explicacao": "É um **pessário vaginal**, que sustenta o prolapso sem cirurgia. **Esquecido**, pode **erodir** e formar **fístula** com bexiga ou reto. Reconhecê-lo evita confundir com corpo estranho.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação",
    "img": {
     "src": "img/tc_pessario_insuficiencia_assoalho.jpg",
@@ -418,99 +448,107 @@
    }
   },
   {
-   "enunciado": "Síndrome do períneo descendente:",
+   "enunciado": "Mulher com esforço crônico tem junção anorretal que desce 5 cm no esforço. Hoje tem perda de fezes. O que explica a progressão da síndrome do períneo descendente?",
    "opcoes": [
-    "Descida excessiva do assoalho com evacuação obstruída e depois incontinência",
-    "Retocele isolada",
-    "Hirschsprung",
-    "Fissura anal"
+    "Estiramento do nervo pudendo",
+    "Compressão da medula sacral",
+    "Hipertrofia do puborretal",
+    "Fibrose do esfíncter interno",
+    "Isquemia da parede do reto"
    ],
    "correta": 0,
-   "explicacao": "Períneo descendente.",
+   "explicacao": "A **descida excessiva** causa evacuação obstruída e, com os anos, **estira o nervo pudendo**, com denervação e **incontinência**. O exame mostra descida além de cerca de 3 cm em relação ao repouso.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "ESUR/ESGAR 2017: seções principais do laudo:",
+   "enunciado": "Que estrutura de laudo a ESUR/ESGAR (El Sayed, 2017) recomenda para a RM do assoalho pélvico?",
    "opcoes": [
     "Medidas e graduação",
-    "Só conclusão",
-    "Só imagens",
-    "Histologia"
+    "Técnica e dose de radiação",
+    "História e exame físico",
+    "Estadiamento e prognóstico",
+    "Tratamento e retorno"
    ],
    "correta": 0,
-   "explicacao": "El Sayed 2017.",
+   "explicacao": "O modelo tem duas seções principais, **medidas** (em relação à **PCL**) e **graduação** dos prolapsos por compartimento, o que permite comparar exames e serviços.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Consenso de 2021 (Gurland) padronizou:",
+   "enunciado": "Cirurgião e radiologista usam termos diferentes para o mesmo prolapso. Que contribuição trouxe o consenso norte-americano de 2021 (Gurland)?",
    "opcoes": [
-    "Definições e modelos de laudo da RM nas disfunções evacuatórias",
-    "Tratamento cirúrgico",
-    "Biofeedback",
-    "Manometria"
+    "Definições e modelos de laudo comuns",
+    "Indicações de cirurgia por idade",
+    "Novos limites para a regra do três",
+    "Protocolo obrigatório com aparelho aberto",
+    "Escore de sintomas para triagem"
    ],
    "correta": 0,
-   "explicacao": "Gurland 2021.",
+   "explicacao": "O consenso, com cirurgia colorretal, radiologia e uroginecologia, **padronizou definições e modelos de laudo** da RM nas **disfunções evacuatórias**.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Pugliesi 2025: vantagem da RM após cirurgia ginecológica:",
+   "enunciado": "Mulher com dor e recidiva de prolapso dois anos após colocar tela. O que a RM pode mostrar que o exame clínico não vê (Pugliesi, 2025)?",
    "opcoes": [
-    "Detecta retração de tela, prolapso e fístulas",
-    "Substitui o exame clínico",
-    "Mede pressão anal",
-    "Não tem vantagem"
+    "Retração da tela e fístulas",
+    "Pressão de repouso do esfíncter",
+    "Tempo de trânsito do cólon",
+    "Fluxo da artéria uterina",
+    "Volume do jato urinário"
    ],
    "correta": 0,
-   "explicacao": "Pugliesi 2025.",
+   "explicacao": "A RM detecta **retração da tela, novo prolapso, fístulas** e coleções após **cirurgia ginecológica**. A tela aparece como linha de sinal baixo. Pressão e trânsito vêm de outros testes.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Singh 2025: papel do ultrassom do assoalho pélvico:",
+   "enunciado": "Serviço sem RM quer triar mulheres com evacuação obstruída. Segundo Singh et al. (2025), o que o ultrassom transperineal normal permite?",
    "opcoes": [
-    "Triagem promissora; exame normal pode evitar exames complexos",
-    "Padrão-ouro",
-    "Substitui a RM sempre",
-    "Sem utilidade"
+    "Evitar exames mais complexos",
+    "Indicar cirurgia de imediato",
+    "Excluir lesão do esfíncter interno",
+    "Dispensar o exame clínico",
+    "Confirmar dissinergia sem manometria"
    ],
    "correta": 0,
-   "explicacao": "Singh 2025.",
+   "explicacao": "O **ultrassom do assoalho** é triagem **promissora**, barata e sem radiação, e um exame **normal** pode **evitar** defecografia ou RM. Alterado, encaminha para estudo completo.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Exame de imagem do assoalho pélvico mais realizado no mundo (Singh 2025):",
+   "enunciado": "Apesar dos avanços, qual exame de imagem do assoalho pélvico ainda é o mais feito no mundo (Singh, 2025), e por quê?",
    "opcoes": [
-    "Defecografia fluoroscópica",
-    "RM",
-    "Ultrassom endoanal",
-    "TC"
+    "Defecografia fluoroscópica; é acessível",
+    "Defecografia por RM; é mais barata",
+    "Ultrassom endoanal; é mais completo",
+    "TC dinâmica; é mais rápida",
+    "Cintilografia; tem menor radiação"
    ],
    "correta": 0,
-   "explicacao": "Singh 2025.",
+   "explicacao": "A **defecografia fluoroscópica** segue como a **mais realizada**, por disponibilidade e custo, além da posição fisiológica. A RM cresce pela visão de todos os compartimentos.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Limitação da RM em aparelho fechado:",
+   "enunciado": "Mulher tem prolapso evidente em pé, mas a RM em aparelho fechado mostra descida pequena. Qual limitação explica?",
    "opcoes": [
-    "Decúbito dorsal, não fisiológico",
-    "Radiação",
-    "Não mostra o reto",
-    "Não mostra a bexiga"
+    "Exame em decúbito, sem gravidade",
+    "Exame sem contraste venoso",
+    "Exame com bexiga vazia demais",
+    "Exame com campo magnético alto",
+    "Exame com gel em excesso"
    ],
    "correta": 0,
-   "explicacao": "Posição.",
+   "explicacao": "O **decúbito dorsal** não é fisiológico e pode **subestimar** prolapsos, sobretudo se o esforço for fraco. Orientar bem o esforço e incluir a **evacuação** reduz o problema.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   },
   {
-   "enunciado": "Septo retovaginal: sua falha permite:",
+   "enunciado": "Na RM, há abaulamento da parede anterior do reto em direção à vagina. Qual estrutura de sustentação falhou?",
    "opcoes": [
-    "Retocele",
-    "Cistocele",
-    "Enterocele",
-    "Hemorroidas"
+    "Septo retovaginal",
+    "Ligamento puborretal",
+    "Fáscia pubocervical",
+    "Ligamento uterossacro",
+    "Corpo perineal superficial"
    ],
    "correta": 0,
-   "explicacao": "Septo.",
+   "explicacao": "O **septo retovaginal** separa reto e vagina, e sua falha permite a **retocele**. Falha da **fáscia pubocervical** causa **cistocele**, e dos **uterossacros**, prolapso apical.",
    "ref": "Gore & Levine — Assoalho pélvico e evacuação"
   }
  ],
