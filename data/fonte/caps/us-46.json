@@ -26,51 +26,55 @@
  ],
  "questoes": [
   {
-   "enunciado": "Fórmula do índice de resistividade:",
+   "enunciado": "Artéria cerebral anterior de recém-nascido: pico de 60 cm/s e diástole final de 18 cm/s. Qual o índice de resistência?",
    "opcoes": [
-    "(VSP − VDF) / VSP",
-    "VSP / VDF",
-    "(VSP − VDF) / velocidade média",
-    "VDF / VSP"
+    "0,70",
+    "0,30",
+    "0,42",
+    "3,33",
+    "0,78"
    ],
    "correta": 0,
-   "explicacao": "Independe do ângulo.",
+   "explicacao": "(60 − 18) ÷ 60 = **0,70**: normal no **termo**. O erro comum é dividir a **diástole pelo pico** (0,30). O índice **independe do ângulo**, pois é razão.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Vantagem do IR sobre as velocidades absolutas:",
+   "enunciado": "Dois operadores medem a mesma artéria com ângulos de 20 e 50 graus, sem corrigir. O que será igual?",
    "opcoes": [
-    "Independe do ângulo de insonação",
-    "Mede pressão diretamente",
-    "Não depende da diástole",
-    "Dispensa Doppler pulsado"
+    "Índice de resistência",
+    "Pico de velocidade",
+    "Velocidade diastólica",
+    "Velocidade média",
+    "Fluxo em mL/min"
    ],
    "correta": 0,
-   "explicacao": "Razão entre velocidades.",
+   "explicacao": "O **cosseno** multiplica pico e diástole por igual e **se anula** na razão. As **velocidades** absolutas mudam. Por isso, o índice é preferido na **fontanela**, onde o ângulo é limitado.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Artéria mais usada para medir o IR pela fontanela anterior:",
+   "enunciado": "Corte sagital mediano pela fontanela anterior. Por que a artéria pericalosa é escolhida?",
    "opcoes": [
-    "Cerebral anterior/pericalosa no sagital mediano",
-    "Basilar",
-    "Vertebral",
-    "Oftálmica"
+    "Segue quase alinhada ao feixe",
+    "É a maior artéria do cérebro",
+    "Fica perto do osso temporal",
+    "Não muda com a pressão",
+    "Só ela tem fluxo na diástole"
    ],
    "correta": 0,
-   "explicacao": "Anterior ao joelho do corpo caloso.",
+   "explicacao": "A **cerebral anterior**, à frente do **joelho do corpo caloso**, corre **em direção** ao transdutor. Medir sempre no **mesmo ponto** permite comparar exames.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Janela para estudar o polígono de Willis com ângulo favorável:",
+   "enunciado": "Quer-se medir a velocidade absoluta da cerebral média de recém-nascido. Que janela dá o melhor ângulo?",
    "opcoes": [
-    "Fontanela temporal (escama temporal)",
-    "Fontanela anterior apenas",
-    "Fontanela posterior",
-    "Forame magno"
+    "Temporal",
+    "Fontanela anterior",
+    "Mastoide",
+    "Orbitária",
+    "Occipital"
    ],
    "correta": 0,
-   "explicacao": "Cerebrais médias.",
+   "explicacao": "Pela **escama temporal**, a **cerebral média** vem **de frente** para o feixe, com ângulo perto de **zero**. Pela **fontanela anterior**, ela é quase **perpendicular**.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
@@ -94,99 +98,107 @@
    }
   },
   {
-   "enunciado": "Princípio de segurança no Doppler transfontanelar do prematuro:",
+   "enunciado": "Doppler em prematuro de 26 semanas. Como reduzir a energia sem perder o exame?",
    "opcoes": [
-    "ALARA, índices térmico e mecânico baixos",
-    "Maximizar potência",
-    "Doppler pulsado prolongado no mesmo ponto",
-    "Sem restrições"
+    "Baixar a potência e encurtar o tempo",
+    "Aumentar a potência e o ganho",
+    "Usar Doppler pulsado contínuo por 10 minutos",
+    "Usar amostra parada durante o ajuste",
+    "Desligar o ganho"
    ],
    "correta": 0,
-   "explicacao": "Osso e tecido aquecem.",
+   "explicacao": "O **Doppler pulsado** é o modo de **maior energia**. Pelo princípio **ALARA**, aumenta-se primeiro o **ganho**, com **índice térmico** baixo, atento ao **osso**. O feixe só fica ligado durante a medida.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Comportamento do IR com a maturação:",
+   "enunciado": "Índice de 0,82 em prematuro de 27 semanas e de 0,68 no mesmo bebê a termo. Como interpretar?",
    "opcoes": [
-    "Mais alto no prematuro e cai com a idade",
-    "Mais baixo no prematuro",
-    "Constante",
-    "Sobe com a idade"
+    "Queda normal com a idade",
+    "Piora da pressão no crânio",
+    "Asfixia tardia",
+    "Canal arterial aberto",
+    "Erro do aparelho"
    ],
    "correta": 0,
-   "explicacao": "Velocidades aumentam.",
+   "explicacao": "Com a maturação, a **resistência cai** e a velocidade **diastólica sobe**. Valores são comparados com a **idade**. **0,82** no **termo**, ao contrário, seria alto.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "IR típico do recém-nascido a termo:",
+   "enunciado": "Termo com 2 dias de vida, estável, e índice de 0,72. O que concluir?",
    "opcoes": [
-    "Cerca de 0,65-0,80",
-    "Cerca de 0,30",
-    "Cerca de 0,95-1,0",
-    "Sempre 0,50"
+    "Normal",
+    "Baixo; asfixia",
+    "Alto; hidrocefalia",
+    "Baixo; malformação",
+    "Alto; morte encefálica"
    ],
    "correta": 0,
-   "explicacao": "Prematuro: 0,75-0,85.",
+   "explicacao": "No **termo**, a faixa é de **0,65 a 0,80**; no **prematuro**, **0,75 a 0,85**. O valor isolado não exclui lesão. A interpretação considera **gás carbônico, pressão e canal arterial**.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Canal arterial patente com grande shunt esquerda-direita altera o Doppler cerebral:",
+   "enunciado": "Prematuro com sopro e pulsos amplos: diástole ausente na cerebral anterior. A cabeça é normal. O que explica?",
    "opcoes": [
-    "Reduz ou inverte a diástole (IR alto)",
-    "Aumenta a diástole",
-    "Não altera",
-    "Abole a sístole"
+    "Roubo pelo canal",
+    "Edema do cérebro",
+    "Trombose do seio",
+    "Hemorragia do cerebelo",
+    "Vasodilatação"
    ],
    "correta": 0,
-   "explicacao": "Roubo diastólico.",
+   "explicacao": "No **canal arterial patente** grande, o sangue da aorta vai para o **pulmão** na **diástole**: **roubo**. O índice **sobe**. Volta ao normal após **fechar** o canal.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Hipercapnia causa no Doppler cerebral:",
+   "enunciado": "Gás carbônico de 70 mmHg durante o exame. O índice mede 0,55. O que fazer?",
    "opcoes": [
-    "Vasodilatação e IR baixo",
-    "IR alto",
-    "Fluxo reverso",
-    "Nenhuma mudança"
+    "Repetir após corrigir a ventilação",
+    "Diagnosticar asfixia grave",
+    "Diagnosticar hidrocefalia",
+    "Suspender a ventilação",
+    "Indicar RM urgente"
    ],
    "correta": 0,
-   "explicacao": "Hipocapnia faz o inverso.",
+   "explicacao": "A **hipercapnia dilata** os vasos e **baixa** o índice. A **hipocapnia** contrai e **eleva**. Registrar **gases e pressão** no laudo evita conclusão errada.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Situações que aumentam o IR:",
+   "enunciado": "Qual combinação elevaria o índice pela soma de efeitos?",
    "opcoes": [
-    "Hipertensão intracraniana, hipocapnia, compressão da fontanela",
-    "Hiperemia, MAV, hipercapnia",
-    "Anemia e convulsão",
-    "Galeno"
+    "Edema cerebral e gás carbônico baixo",
+    "Asfixia de 48 horas e anemia",
+    "Malformação arteriovenosa e convulsão",
+    "Gás carbônico alto e febre",
+    "Anemia e hipercapnia"
    ],
    "correta": 0,
-   "explicacao": "Diástole reduzida.",
+   "explicacao": "**Pressão intracraniana alta, hipocapnia, canal arterial** e **compressão** da fontanela reduzem a **diástole**. **Anemia, convulsão, hipercapnia e fístula** a aumentam. Efeitos opostos podem se **anular**.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Situações que diminuem o IR:",
+   "enunciado": "Índice de 0,45 em um só hemisfério, com artéria larga. Que causa explica a assimetria?",
    "opcoes": [
-    "Hiperemia pós-asfixia, MAV, hipercapnia",
-    "Hidrocefalia",
+    "Fístula vascular",
+    "Hipercapnia",
+    "Anemia",
     "Canal arterial",
-    "Morte encefálica"
+    "Hipotermia"
    ],
    "correta": 0,
-   "explicacao": "Diástole aumentada.",
+   "explicacao": "Causas **sistêmicas** alteram os **dois lados**. A **malformação** e a **reperfusão** após infarto dão fluxo **alto e assimétrico**. O **Doppler colorido** localiza os vasos.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "US coronal com Doppler (imagem). IR baixo (< 0,55-0,60) após 24-72 h de asfixia indica:",
+   "enunciado": "Observe a US coronal com Doppler. Um índice de 0,50 foi medido 40 horas após asfixia, em bebê resfriado a 33,5 graus. Que ressalva fazer?",
    "opcoes": [
-    "Perda da autorregulação e pior prognóstico",
-    "Normalidade",
-    "Hidrocefalia",
-    "Canal arterial"
+    "O resfriamento reduz o valor desse achado",
+    "O índice é inválido em asfixia",
+    "O índice só vale no sexto mês",
+    "O resfriamento aumenta a acurácia",
+    "Nenhuma"
    ],
    "correta": 0,
-   "explicacao": "Hiperemia.",
+   "explicacao": "Índice **menor que 0,55 a 0,60** após **24 a 72 h** indica **perda da autorregulação**. Sob **hipotermia**, prevê pior. **RM** e eletroencefalograma completam.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente",
    "img": {
     "src": "img/us_transfontanelar_doppler.jpg",
@@ -197,207 +209,224 @@
    }
   },
   {
-   "enunciado": "IR nas primeiras horas após asfixia grave:",
+   "enunciado": "Asfixia grave há três horas, com índice de 0,72. A família pode ser tranquilizada?",
    "opcoes": [
-    "Pode ser normal",
-    "Sempre muito baixo",
-    "Sempre 1,0",
-    "Sempre reverso"
+    "Não; a queda surge depois de 24 horas",
+    "Sim; o valor exclui lesão",
+    "Não; o valor já é muito baixo",
+    "Sim; a lesão aparece na hora",
+    "Não; o valor indica morte encefálica"
    ],
    "correta": 0,
-   "explicacao": "Alteração após 24-72 h.",
+   "explicacao": "Nas **primeiras horas**, o índice pode ser **normal**. A **hiperemia** aparece após **24 a 72 h**. Repetir o exame dá mais informação que uma medida.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Efeito da hipotermia terapêutica na interpretação do Doppler:",
+   "enunciado": "O resfriamento terapêutico reduz o metabolismo do cérebro. Que cuidado vale ao comparar com tabelas?",
    "opcoes": [
-    "Altera os valores de IR; interpretar com cautela",
-    "Não interfere",
-    "Normaliza sempre",
-    "Impede o exame"
+    "As tabelas supõem 37 graus",
+    "As tabelas valem sem ajuste",
+    "As tabelas são só para adultos",
+    "O índice passa a depender do ângulo",
+    "O Doppler não funciona no frio"
    ],
    "correta": 0,
-   "explicacao": "Reduz metabolismo e fluxo.",
+   "explicacao": "A **hipotermia** muda **fluxo, gás carbônico e pressão**. O corte clássico **perde** poder. Registrar **temperatura** e repetir **após aquecer** ajuda.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Exame de referência para a extensão da lesão hipóxico-isquêmica:",
+   "enunciado": "Neonato com asfixia: Doppler alterado e US em modo B normal. Qual exame define a extensão para o prognóstico?",
    "opcoes": [
     "RM com difusão",
-    "Doppler",
-    "TC",
-    "EEG isolado"
+    "TC sem contraste",
+    "Radiografia",
+    "US em um ano",
+    "Angiografia"
    ],
    "correta": 0,
-   "explicacao": "Doppler é complementar.",
+   "explicacao": "A **RM** mostra **tálamos, córtex e substância branca**; a **difusão** é melhor entre **3 e 5 dias**. O **Doppler** é funcional e feito à **beira do leito**. A **espectroscopia** soma prognóstico.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Na hidrocefalia, o IR basal isolado:",
+   "enunciado": "Lactente com ventrículos grandes e índice de 0,75 em repouso. A cirurgia pode ser descartada por esse número?",
    "opcoes": [
-    "Correlaciona-se mal com a pressão intracraniana",
-    "É diagnóstico",
-    "Está sempre baixo",
-    "Substitui a punção"
+    "Não; o repouso engana",
+    "Sim; é valor normal",
+    "Sim; exclui pressão alta",
+    "Não; o valor já é crítico",
+    "Sim; se a cabeça for grande"
    ],
    "correta": 0,
-   "explicacao": "Taylor 1996.",
+   "explicacao": "Em Taylor (1996), o índice **basal** não se **correlacionou** com a pressão intracraniana. A **complacência** esgotada só aparece na **compressão**. Soma-se à clínica e ao tamanho.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Manobra que melhora a estimativa da pressão intracraniana no lactente hidrocefálico:",
+   "enunciado": "Dois lactentes com hidrocefalia: ao comprimir a fontanela, o índice vai de 0,70 para 0,74 em A e de 0,70 para 1,1 em B. Quem tem complacência esgotada?",
    "opcoes": [
-    "Compressão suave da fontanela durante o Doppler",
-    "Valsalva",
-    "Hiperventilação",
-    "Rotação da cabeça"
+    "B",
+    "A",
+    "Os dois",
+    "Nenhum",
+    "Não dá para saber sem punção"
    ],
    "correta": 0,
-   "explicacao": "Variação do IR.",
+   "explicacao": "Com reserva, a compressão **pouco muda** o índice. Sem reserva, a pressão **sobe** e a **diástole cai**. A pressão é **suave e breve** (3 a 5 segundos).",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Variação média do IR à compressão nos que precisaram de derivação (Taylor 1996):",
+   "enunciado": "Índice de 0,60 em repouso e de 1,04 na compressão. Qual a variação e, segundo Taylor (1996), a que grupo se parece?",
    "opcoes": [
-    "Cerca de 74%",
-    "Cerca de 5%",
-    "Cerca de 19%",
-    "Nenhuma"
+    "73%; dos que precisaram de cirurgia",
+    "44%; dos que não precisaram",
+    "19%; dos que não precisaram",
+    "73%; dos que não precisaram",
+    "42%; dos que precisaram de cirurgia"
    ],
    "correta": 0,
-   "explicacao": "Sem cirurgia: 19%.",
+   "explicacao": "(1,04 − 0,60) ÷ 0,60 = **73%**. A média foi **74%** nos **operados** e **19%** nos demais. O estudo tinha **14** lactentes: apoia, mas não decide sozinho.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Uso do Doppler colorido transcraniano em crianças com derivação ventriculoperitoneal:",
+   "enunciado": "Criança com derivação há anos: a velocidade diastólica caiu em relação ao exame anterior, com dor de cabeça. O que sugere?",
    "opcoes": [
-    "Detectar disfunção pela mudança do IR e da VDF",
-    "Medir o tamanho do cateter",
-    "Ver infecção",
-    "Nenhum"
+    "Mau funcionamento da válvula",
+    "Drenagem excessiva certa",
+    "Melhora da pressão",
+    "Malformação vascular",
+    "Anemia"
    ],
    "correta": 0,
-   "explicacao": "de Oliveira 2003.",
+   "explicacao": "A **queda da diástole** e a **subida** do índice em relação ao **basal** da própria criança sugerem **disfunção** (de Oliveira, 2003). Confirma-se com **TC ou RM** e radiografias do trajeto.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Seio venoso melhor avaliado com transdutor linear pela fontanela anterior:",
+   "enunciado": "Suspeita de trombose no recém-nascido. Que vaso a sonda linear na fontanela mostra bem, e qual fica escondido?",
    "opcoes": [
-    "Sagital superior",
-    "Transverso",
-    "Cavernoso",
-    "Petroso"
+    "Sagital superior; seio transverso",
+    "Transverso; sagital superior",
+    "Seio reto; pericalosa",
+    "Sigmoide; sagital superior",
+    "Cavernoso; cerebral anterior"
    ],
    "correta": 0,
-   "explicacao": "Trombose neonatal.",
+   "explicacao": "O **seio sagital superior** fica logo abaixo da **fontanela**. **Transverso e sigmoide** exigem janela **mastoide**. US normal **não exclui**: a **venografia por RM** define.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Infarto hemorrágico talâmico no recém-nascido a termo sugere trombose de:",
+   "enunciado": "Recém-nascido a termo com sangue nos dois tálamos. Se o Doppler não mostrar fluxo no seio reto, o que isso indica?",
    "opcoes": [
-    "Sistema venoso profundo/seio reto",
-    "Seio sagital superior anterior",
-    "Artéria basilar",
-    "Artéria cerebral anterior"
+    "Trombose das veias profundas",
+    "Asfixia aguda",
+    "Aneurisma da veia de Galeno",
+    "Hemorragia da matriz",
+    "Infarto da cerebral média"
    ],
    "correta": 0,
-   "explicacao": "Confirmar com venografia por RM.",
+   "explicacao": "As **veias internas e o seio reto** drenam os **tálamos**: o bloqueio causa **infarto hemorrágico**. Na **asfixia**, há fluxo venoso, e a lesão raramente **sangra**.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Compressão occipital do seio sagital superior em supino (Tan 2013):",
+   "enunciado": "Em Tan (2013), um coxim que alivia o occipital elevou a velocidade no seio sagital de 0,09 para 0,15 m/s. Qual a implicação prática?",
    "opcoes": [
-    "Reduz o fluxo venoso; coxim aumenta as velocidades",
-    "Aumenta o fluxo",
-    "Não existe",
-    "Causa hidrocefalia"
+    "A posição da cabeça afeta a drenagem",
+    "O coxim trata trombo formado",
+    "O bebê deve dormir de bruços",
+    "A velocidade depende só do coração",
+    "O exame deve ser feito sentado"
    ],
    "correta": 0,
-   "explicacao": "Estase e trombose.",
+   "explicacao": "O osso **occipital** pode **comprimir** o seio em decúbito dorsal e favorecer **estase**. A amostra foi de **10** neonatos. Falta de fluxo deve ser **rechecada** com a cabeça reposicionada.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Exame confirmatório na suspeita de trombose venosa neonatal:",
+   "enunciado": "Doppler mostra seio sagital sem fluxo em neonato com convulsão. Antes da heparina, o que confirma?",
    "opcoes": [
     "Venografia por RM",
-    "Radiografia",
-    "Doppler das carótidas",
-    "EEG"
+    "Radiografia do crânio",
+    "Cintilografia",
+    "US do abdome",
+    "Punção lombar"
    ],
    "correta": 0,
-   "explicacao": "Doppler sugere.",
+   "explicacao": "A **venografia** mostra a **extensão** e a **RM**, infarto e sangramento. Fluxo **lento**, ajuste errado e **compressão** geram falso-positivo. Filtro de parede baixo é obrigatório.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Estrutura cística na linha média posterior ao terceiro ventrículo com fluxo turbilhonado:",
+   "enunciado": "Estrutura na linha média com cor turbulenta, atrás do terceiro ventrículo. Que vaso embrionário persistente é esse?",
    "opcoes": [
-    "Malformação da veia de Galeno",
-    "Cisto aracnoide",
-    "Cavum vergae",
-    "Cisto da pineal"
+    "Veia prosencefálica mediana",
+    "Artéria trigeminal",
+    "Seio reto duplicado",
+    "Artéria coroidea",
+    "Veia cardinal"
    ],
    "correta": 0,
-   "explicacao": "Alto débito.",
+   "explicacao": "A **malformação da veia de Galeno** é, na verdade, dilatação da veia **prosencefálica de Markowski**, alimentada por artérias **coroideas**. O **seio reto** muitas vezes falta e há seio **falcino**.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Doppler das artérias nutridoras da malformação da veia de Galeno:",
+   "enunciado": "Artéria coroidea larga com pico de 180 cm/s e diástole de 110. Qual o índice e o que ele revela?",
    "opcoes": [
-    "Alta velocidade e IR baixo",
-    "Velocidade baixa e IR alto",
-    "Fluxo ausente",
-    "Fluxo reverso"
+    "0,39; passagem direta para a veia",
+    "0,61; vaso normal",
+    "0,39; pressão alta no crânio",
+    "1,64; espasmo",
+    "0,61; fístula fechada"
    ],
    "correta": 0,
-   "explicacao": "Shunt de baixa resistência.",
+   "explicacao": "(180 − 110) ÷ 180 = **0,39**. **Alta velocidade e índice baixo** indicam **curto-circuito** sem capilares. As outras artérias podem sofrer **roubo**, com índice **alto**.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Apresentação neonatal típica da malformação da veia de Galeno:",
+   "enunciado": "Recém-nascido com fígado grande e coração dilatado; o ecocardiograma mostra veia cava superior larga e coração normal. Que exame rápido pode achar a causa?",
    "opcoes": [
-    "Insuficiência cardíaca de alto débito",
-    "Convulsão febril",
-    "Icterícia",
-    "Hipoglicemia"
+    "US do crânio com Doppler",
+    "US do quadril",
+    "Radiografia da coluna",
+    "US da tireoide",
+    "Cintilografia pulmonar"
    ],
    "correta": 0,
-   "explicacao": "Depois hidrocefalia e macrocrania.",
+   "explicacao": "A **cava superior dilatada** indica **retorno aumentado** do cérebro: **malformação da veia de Galeno**. Em lactentes, manifesta-se por **cabeça grande** e hidrocefalia; depois, dor e atraso.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Uso do Doppler após embolização da veia de Galeno:",
+   "enunciado": "Após embolização parcial da veia de Galeno, a artéria nutridora passa de índice 0,38 para 0,60. O que mostra?",
    "opcoes": [
-    "Avaliar redução do shunt e normalização do IR",
-    "Medir o crânio",
-    "Avaliar o fígado",
-    "Nenhum"
+    "Menor desvio de sangue",
+    "Maior desvio de sangue",
+    "Pressão intracraniana crítica",
+    "Trombose arterial",
+    "Falha do tratamento"
    ],
    "correta": 0,
-   "explicacao": "Seguimento.",
+   "explicacao": "A **resistência sobe** quando a fístula se **reduz**, e as artérias normais recuperam a **diástole**. O tratamento é feito em **etapas**. O Doppler evita repetir contraste.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Padrão Doppler cerebral compatível com parada circulatória encefálica:",
+   "enunciado": "Recém-nascido em coma: fluxo para frente na sístole e para trás na diástole, com volume líquido zero. O que o Doppler indica e o que não substitui?",
    "opcoes": [
-    "Fluxo reverberante ou picos sistólicos isolados",
-    "Fluxo diastólico alto",
-    "IR 0,6",
-    "Fluxo contínuo"
+    "Parada circulatória; o exame clínico",
+    "Hiperemia; a RM",
+    "Roubo pelo canal; o ecocardiograma",
+    "Fluxo normal; o eletroencefalograma",
+    "Trombose venosa; a venografia"
    ],
    "correta": 0,
-   "explicacao": "Diagnóstico de morte encefálica é clínico.",
+   "explicacao": "O fluxo **reverberante** mostra que não há **perfusão** efetiva. A **morte encefálica** segue **protocolo clínico**. **Canal arterial** grande também dá diástole reversa, mas há fluxo líquido e clínica diferente.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Infarto arterial perinatal nos dias seguintes ao Doppler pode mostrar:",
+   "enunciado": "Neonato com convulsão focal: a cerebral média esquerda tem velocidade maior que a direita no quarto dia. A RM mostra infarto à esquerda. Por que o fluxo é maior ali?",
    "opcoes": [
-    "Hiperemia (fluxo aumentado) na área infartada",
-    "Fluxo sempre ausente",
-    "IR 1,0",
-    "Nada"
+    "Reperfusão com vasos dilatados",
+    "O infarto é do lado direito",
+    "A artéria está estreita em todo caso",
+    "O coração bombeia para a esquerda",
+    "O exame foi trocado"
    ],
    "correta": 0,
-   "explicacao": "Assimetria das cerebrais médias.",
+   "explicacao": "Após **recanalização**, há **hiperemia** na área lesada, com índice **baixo**. Na fase **inicial**, o fluxo pode estar **reduzido**. A **assimetria** é a pista em qualquer sentido.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
@@ -421,51 +450,55 @@
    }
   },
   {
-   "enunciado": "ECMO venoarterial altera o Doppler cerebral:",
+   "enunciado": "Bebê em ECMO venoarterial: a onda na cerebral anterior é quase plana. O que explica?",
    "opcoes": [
-    "Reduz a pulsatilidade do fluxo",
-    "Aumenta a pulsatilidade",
-    "Abole o fluxo",
-    "Não altera"
+    "A bomba dá fluxo contínuo",
+    "Morte encefálica",
+    "Trombose da artéria",
+    "Hidrocefalia",
+    "Hipocapnia"
    ],
    "correta": 0,
-   "explicacao": "Monitorar hemorragias.",
+   "explicacao": "A **ECMO** reduz a **pulsatilidade**; o índice perde significado. A US diária procura **hemorragia**, risco maior com **heparina**, e **assimetria** após ligadura da carótida.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Ângulo de insonação ideal para medir velocidades absolutas:",
+   "enunciado": "Velocidade real de 100 cm/s. Que valor é medido com ângulo de 60 graus sem correção?",
    "opcoes": [
-    "Próximo de 0°",
-    "90°",
-    "Qualquer",
-    "60° sempre em vasos cerebrais"
+    "50 cm/s",
+    "100 cm/s",
+    "87 cm/s",
+    "200 cm/s",
+    "0 cm/s"
    ],
    "correta": 0,
-   "explicacao": "Cos 90° = 0.",
+   "explicacao": "O **cosseno de 60** é **0,5**: mede-se **metade**. Em **0 grau**, o valor é real; em **90**, **zero**. Acima de **60**, pequeno erro de ângulo causa grande erro de velocidade.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Índice que usa a velocidade média no denominador:",
+   "enunciado": "Pico de 80, diástole final de 20 e velocidade média de 40 cm/s. Quais os índices de resistência e de pulsatilidade?",
    "opcoes": [
-    "Índice de pulsatilidade",
-    "Índice de resistividade",
-    "Relação S/D",
-    "Velocidade diastólica"
+    "0,75 e 1,5",
+    "1,5 e 0,75",
+    "0,25 e 0,5",
+    "0,75 e 0,5",
+    "0,60 e 2,0"
    ],
    "correta": 0,
-   "explicacao": "IP = (VSP − VDF)/Vmédia.",
+   "explicacao": "Resistência = (80 − 20) ÷ **80** = **0,75**. Pulsatilidade = (80 − 20) ÷ **40** = **1,5**. A **pulsatilidade** continua útil com diástole **zero ou reversa**, quando a resistência fica em 1 ou mais.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "US coronal (imagem) pela fontanela anterior. Vasos estudados nesse plano com angulação:",
+   "enunciado": "Observe o plano coronal pela fontanela anterior. Por que o segmento horizontal da cerebral média aparece quase sem cor nesse plano?",
    "opcoes": [
-    "Artérias cerebrais médias e carótidas",
-    "Vertebrais",
-    "Basilar distal só",
-    "Seio transverso"
+    "Ele é perpendicular ao feixe",
+    "Ele não tem fluxo",
+    "Ele fica fora do crânio",
+    "Ele é uma veia",
+    "O osso o esconde"
    ],
    "correta": 0,
-   "explicacao": "Coronal angulado.",
+   "explicacao": "O segmento **M1** corre na **horizontal**: ângulo perto de **90 graus** e sinal fraco. As **carótidas** terminais sobem para a sonda e enchem bem. **Angular** a sonda ou usar a janela **temporal** resolve.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente",
    "img": {
     "src": "img/us_transfontanelar_coronal.jpg",
@@ -476,63 +509,68 @@
    }
   },
   {
-   "enunciado": "Diástole reversa nas artérias cerebrais de recém-nascido com cardiopatia:",
+   "enunciado": "Diástole reversa na cerebral anterior de neonato acordado e ativo, com pressão de pulso ampla. Que hipótese perde força?",
    "opcoes": [
-    "Roubo diastólico (ex.: canal arterial grande, insuficiência aórtica)",
-    "Hiperemia",
-    "Normal",
-    "Hipercapnia"
+    "Morte encefálica",
+    "Canal arterial grande",
+    "Insuficiência aórtica",
+    "Janela aortopulmonar",
+    "Fístula arteriovenosa fora do crânio"
    ],
    "correta": 0,
-   "explicacao": "IR > 1.",
+   "explicacao": "**Roubo diastólico** ocorre em **canal arterial, janela aortopulmonar, insuficiência aórtica** e truncus. O exame **clínico** define. O índice fica **acima de 1**.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Congestão venosa da matriz germinativa está implicada em:",
+   "enunciado": "Grande hemorragia na matriz germinativa. Que veia comprimida causa a lesão em leque da substância branca?",
    "opcoes": [
-    "Infarto hemorrágico periventricular do prematuro",
-    "LPV cística",
-    "Hidranencefalia",
-    "Holoprosencefalia"
+    "Terminal",
+    "Jugular",
+    "Cerebral média superficial",
+    "De Labbé",
+    "De Trolard"
    ],
    "correta": 0,
-   "explicacao": "Veias medulares.",
+   "explicacao": "As veias **medulares** drenam para a **veia terminal**, que passa pela **matriz**. O bloqueio gera **infarto venoso**. O **Doppler** pode mostrar a veia **desviada** ou sem fluxo.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Hipocapnia por hiperventilação na UTI neonatal:",
+   "enunciado": "Prematuro em ventilador com gás carbônico de 22 mmHg por horas. Que lesão isso favorece?",
    "opcoes": [
-    "Vasoconstrição cerebral e redução do fluxo",
-    "Vasodilatação",
-    "Sem efeito",
-    "Aumento da diástole"
+    "Leucomalácia periventricular",
+    "Malformação de Galeno",
+    "Dandy-Walker",
+    "Craniossinostose",
+    "Cisto do plexo"
    ],
    "correta": 0,
-   "explicacao": "Risco de LPV.",
+   "explicacao": "A **hipocapnia contrai** as artérias e **reduz** o fluxo na substância branca periventricular. O índice **sobe**. A **hipercapnia** e as oscilações aumentam o risco de **hemorragia**.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Doppler transfontanelar é feito:",
+   "enunciado": "Neonato instável, em ventilação de alta frequência, com queda do hematócrito. Qual vantagem do Doppler transfontanelar?",
    "opcoes": [
-    "À beira do leito, na mesma sessão do modo B",
-    "Só sob anestesia",
-    "Só com contraste",
-    "Só após 1 ano"
+    "É feito no leito, com o modo B",
+    "Mostra lesões corticais finas",
+    "Exclui lesão hipóxica",
+    "Dispensa qualquer outro exame",
+    "Não depende do operador"
    ],
    "correta": 0,
-   "explicacao": "Portátil.",
+   "explicacao": "A **US com Doppler** evita **transporte** e pode ser **repetida**. Procura **hemorragia** e altera a conduta na hora. A **RM** fica para quando houver estabilidade.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   },
   {
-   "enunciado": "Convulsões e anemia tendem a:",
+   "enunciado": "Índice de 0,56 em recém-nascido com hemoglobina de 7 g/dL, sem asfixia. O que explica?",
    "opcoes": [
-    "Diminuir o IR (aumento do fluxo)",
-    "Aumentar o IR",
-    "Abolir o fluxo",
-    "Não alterar"
+    "O fluxo sobe para compensar",
+    "O cérebro está inchado",
+    "O canal arterial está aberto",
+    "O ângulo está errado",
+    "O gás carbônico está baixo"
    ],
    "correta": 0,
-   "explicacao": "Maior demanda/fluxo.",
+   "explicacao": "A **anemia** reduz a **viscosidade** e o oxigênio: as artérias **dilatam** e a diástole **sobe**. A **convulsão** faz o mesmo por **demanda**. Reavaliar após a **transfusão**.",
    "ref": "Rumack — Doppler do encéfalo do neonato e do lactente"
   }
  ],
