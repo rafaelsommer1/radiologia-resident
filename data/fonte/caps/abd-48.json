@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Delgado pós-operatório.\n- Al Nawas M, Oor JE, Goense L, et al. The diagnostic accuracy of abdominal computed tomography in diagnosing internal herniation following Roux-en-Y gastric bypass surgery: a systematic review and meta-analysis. Ann Surg. 2022;275(5):856-863. doi:10.1097/SLA.0000000000005247\n- Pironi L, Cuerda C, Jeppesen PB, et al. ESPEN guideline on chronic intestinal failure in adults — Update 2023. Clin Nutr. 2023;42(10):1940-2021. doi:10.1016/j.clnu.2023.07.019\n",
  "questoes": [
   {
-   "enunciado": "TC (imagem): alças dilatadas no andar superior, mudança abrupta de calibre e alças distais vazias em paciente operado. Diagnóstico:",
+   "enunciado": "Observe a TC de paciente operado, com alças dilatadas no andar superior e alças distais vazias. Que informação da TC decide entre conservador e cirurgia?",
    "opcoes": [
-    "Obstrução do delgado por bridas",
-    "Íleo adinâmico",
-    "Hérnia de Richter",
-    "Intussuscepção"
+    "Sinais de isquemia ou alça fechada",
+    "Número de cirurgias anteriores",
+    "Diâmetro exato da alça dilatada",
+    "Quantidade de gás no estômago",
+    "Presença de grampos metálicos"
    ],
    "correta": 0,
-   "explicacao": "Hungerdarm.",
+   "explicacao": "Na **obstrução por bridas** simples, tenta-se tratamento **conservador**. **Realce reduzido, edema mesentérico, alça fechada** ou gás na parede exigem **cirurgia**. O diâmetro isolado não decide.",
    "ref": "Gore & Levine — Delgado pós-operatório",
    "img": {
     "src": "img/tc_bridas_delgado_faminto.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Causa mais comum de obstrução do delgado no adulto:",
+   "enunciado": "Observe a TC de obstrução do delgado. Em adulto sem cirurgia prévia, qual causa sobe na lista em relação às bridas?",
    "opcoes": [
-    "Aderências (bridas)",
-    "Tumores",
-    "Hérnias internas",
-    "Íleo biliar"
+    "Hérnia encarcerada",
+    "Íleo pós-operatório",
+    "Bezoar gástrico",
+    "Diverticulose do cólon",
+    "Enterite por radiação"
    ],
    "correta": 0,
-   "explicacao": "Bridas.",
+   "explicacao": "As **aderências** são a causa mais comum no adulto, quase sempre com **cirurgia prévia**. Sem ela, crescem **hérnia**, tumor, Crohn e intussuscepção. Examinar virilhas e parede abdominal é obrigatório.",
    "ref": "Gore & Levine — Delgado pós-operatório",
    "img": {
     "src": "img/tc_bridas_delgado_faminto.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Na obstrução por bridas, a TC mostra tipicamente:",
+   "enunciado": "Observe a TC de obstrução por bridas. Se no ponto de transição houvesse tecido realçante assimétrico, o que mudaria?",
    "opcoes": [
-    "Ponto de transição sem massa",
-    "Massa no ponto de transição",
-    "Dilatação difusa sem transição",
-    "Pneumobilia"
+    "Pensar em tumor e não em brida",
+    "Pensar em íleo e não em brida",
+    "Confirmar brida com mais certeza",
+    "Dispensar a revisão das hérnias",
+    "Indicar apenas hidrossolúvel oral"
    ],
    "correta": 0,
-   "explicacao": "Diagnóstico de exclusão.",
+   "explicacao": "A brida é diagnóstico de **exclusão**: transição abrupta **sem massa**. **Tecido realçante** no ponto sugere **tumor** ou implante. O sinal do bico e a gordura aprisionada apoiam brida.",
    "ref": "Gore & Levine — Delgado pós-operatório",
    "img": {
     "src": "img/tc_bridas_delgado_faminto.jpg",
@@ -61,15 +64,16 @@
    }
   },
   {
-   "enunciado": "Sinal das fezes no delgado:",
+   "enunciado": "Observe a TC de obstrução do delgado. Em outro paciente, uma alça dilatada tem conteúdo com bolhas, como fezes. Como esse achado ajuda a leitura?",
    "opcoes": [
-    "Conteúdo fecaloide em alça dilatada proximal à transição",
-    "Fezes no cólon",
-    "Gás portal",
-    "Pneumatose"
+    "Aponta para perto da transição",
+    "Aponta para longe da transição",
+    "Indica fístula com o cólon",
+    "Indica perfuração bloqueada",
+    "Indica obstrução do cólon"
    ],
    "correta": 0,
-   "explicacao": "Estase.",
+   "explicacao": "O **sinal das fezes no delgado** resulta de **estase** e costuma estar **logo antes do ponto de transição**, o que ajuda a achá-lo. Aparece sobretudo em obstruções subagudas.",
    "ref": "Gore & Levine — Delgado pós-operatório",
    "img": {
     "src": "img/tc_bridas_delgado_faminto.jpg",
@@ -80,39 +84,42 @@
    }
   },
   {
-   "enunciado": "Íleo pós-operatório:",
+   "enunciado": "Terceiro dia após colectomia: distensão, delgado e cólon dilatados até o reto, sem mudança de calibre. Qual a causa e o que corrigir primeiro?",
    "opcoes": [
-    "Dilatação difusa de delgado e cólon sem ponto de transição",
-    "Ponto de transição",
-    "Alças distais colabadas",
-    "Redemoinho"
+    "Íleo; potássio e opioides",
+    "Íleo; reoperação imediata",
+    "Brida; sonda e cirurgia",
+    "Alça fechada; laparotomia",
+    "Estenose; dilatação endoscópica"
    ],
    "correta": 0,
-   "explicacao": "Funcional.",
+   "explicacao": "**Dilatação difusa sem ponto de transição** é **íleo pós-operatório**, mantido por **hipocalemia**, opioides e inflamação. Coleção ou vazamento podem perpetuá-lo e devem ser buscados se durar.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Contraste hidrossolúvel oral na obstrução aderencial: chegada ao cólon em até cerca de 24 horas indica",
+   "enunciado": "Paciente com obstrução por bridas, sem isquemia, recebeu hidrossolúvel há 24 horas, e o contraste segue todo no delgado. O que isso prediz?",
    "opcoes": [
-    "Provável resolução sem cirurgia",
-    "Cirurgia imediata",
-    "Perfuração",
-    "Isquemia"
+    "Maior chance de precisar de cirurgia",
+    "Maior chance de resolver em um dia",
+    "Presença certa de carcinomatose",
+    "Presença certa de perfuração",
+    "Ausência de obstrução mecânica"
    ],
    "correta": 0,
-   "explicacao": "Diagnóstico e terapêutico.",
+   "explicacao": "Contraste que **não chega ao cólon em 24 horas** prediz **falha do conservador**. A chegada prediz resolução. A decisão ainda depende da clínica e dos sinais de isquemia.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Radiografias (imagem): gás livre com sinal de Rigler em paciente com hérnia incisional encarcerada. Diagnóstico:",
+   "enunciado": "Observe as radiografias com gás livre em paciente com hérnia incisional encarcerada. Que sequência explica o achado?",
    "opcoes": [
-    "Perfuração do delgado",
-    "Íleo",
-    "Hérnia interna",
-    "Volvo"
+    "Encarceramento, isquemia e perfuração",
+    "Perfuração, hérnia e encarceramento",
+    "Íleo, distensão e ruptura gástrica",
+    "Hérnia, fístula e gás na bexiga",
+    "Aderência, volvo e gás na porta"
    ],
    "correta": 0,
-   "explicacao": "Pneumoperitônio.",
+   "explicacao": "A alça presa sofre **isquemia, necrose e perfura**, com **pneumoperitônio** (sinal de Rigler). É emergência cirúrgica. O decúbito lateral esquerdo confirma gás entre fígado e parede.",
    "ref": "Gore & Levine — Delgado pós-operatório",
    "img": {
     "src": "img/rx_perfuracao_hernia_incisional.jpg",
@@ -143,15 +150,16 @@
    }
   },
   {
-   "enunciado": "Sinal de Rigler:",
+   "enunciado": "Observe as radiografias da perfuração. Que situação pode simular o sinal de Rigler sem gás livre?",
    "opcoes": [
-    "Visualização das duas faces da parede intestinal por gás livre",
-    "Pneumobilia",
-    "Gás portal",
-    "Nível hidroaéreo"
+    "Alças dilatadas encostadas entre si",
+    "Gordura junto à parede lateral",
+    "Gás dentro da parede da alça",
+    "Bolha gástrica muito distendida",
+    "Fezes no cólon ascendente"
    ],
    "correta": 0,
-   "explicacao": "Duplo contorno.",
+   "explicacao": "O **sinal de Rigler** mostra **as duas faces da parede**. Duas **alças encostadas** podem imitar (pseudo-Rigler), pois se vê a parede dupla entre dois gases internos. O decúbito lateral ou a TC resolve.",
    "ref": "Gore & Levine — Delgado pós-operatório",
    "img": {
     "src": "img/rx_perfuracao_hernia_incisional.jpg",
@@ -162,15 +170,16 @@
    }
   },
   {
-   "enunciado": "Hérnia incisional com maior risco de encarceramento:",
+   "enunciado": "Observe o caso de hérnia incisional complicada. Entre duas hérnias da parede, qual tem maior risco de encarcerar?",
    "opcoes": [
-    "Colo estreito",
-    "Colo largo",
-    "Sem conteúdo",
-    "Só gordura"
+    "Colo de 2 cm e saco volumoso",
+    "Colo de 12 cm e saco volumoso",
+    "Colo de 12 cm e saco pequeno",
+    "Colo de 10 cm só com omento",
+    "Colo de 15 cm com cólon móvel"
    ],
    "correta": 0,
-   "explicacao": "Colo.",
+   "explicacao": "O **colo estreito** com saco grande prende o conteúdo. O laudo deve medir o **colo**, o conteúdo e sinais de sofrimento. Hérnias de colo largo reduzem com facilidade.",
    "ref": "Gore & Levine — Delgado pós-operatório",
    "img": {
     "src": "img/rx_perfuracao_hernia_incisional.jpg",
@@ -181,27 +190,29 @@
    }
   },
   {
-   "enunciado": "Hérnia de Richter:",
+   "enunciado": "Paciente tem dor na virilha, alça com realce reduzido na hérnia, mas elimina gases e não há obstrução completa. Por que isso é possível?",
    "opcoes": [
-    "Só parte da parede da alça herniada",
-    "Hérnia de todo o mesentério",
-    "Hérnia diafragmática",
-    "Hérnia interna"
+    "Só parte da parede está presa",
+    "Só o omento está preso",
+    "Só o mesentério está preso",
+    "A alça presa é o apêndice",
+    "A alça presa é o divertículo de Meckel"
    ],
    "correta": 0,
-   "explicacao": "Parcial.",
+   "explicacao": "Na **hérnia de Richter**, apenas a **borda antimesentérica** fica presa, e a luz segue pérvia: pode haver **necrose sem obstrução**. Apêndice em hérnia inguinal é Amyand, e Meckel, Littré.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "TC (imagem): isquemia do delgado por hérnia interna. Sinal mais sensível na metanálise de Al Nawas:",
+   "enunciado": "Observe a TC com alças de delgado pouco realçadas por hérnia interna. Na metanálise de Al Nawas (2022), qual sinal foi o mais sensível para hérnia interna após bypass?",
    "opcoes": [
-    "Congestão venosa",
-    "Calcificação",
-    "Pneumobilia",
-    "Ascite isolada"
+    "Congestão venosa mesentérica",
+    "Edema do mesentério",
+    "Dilatação do estômago excluído",
+    "Ascite em pequena quantidade",
+    "Linfonodos mesentéricos"
    ],
    "correta": 0,
-   "explicacao": "~79%.",
+   "explicacao": "A **congestão venosa** (cerca de **79%**) e o **redemoinho** (cerca de 78%) foram os mais sensíveis, seguidos do **edema** (cerca de 67%). Realce reduzido já indica isquemia.",
    "ref": "Gore & Levine — Delgado pós-operatório",
    "img": {
     "src": "img/abd_hernia_interna_isquemia.jpg",
@@ -212,15 +223,16 @@
    }
   },
   {
-   "enunciado": "Sensibilidade agrupada da TC para hérnia interna após bypass (Al Nawas):",
+   "enunciado": "Observe a TC de hérnia interna. Mulher após bypass tem dor intensa e TC normal. Com base em Al Nawas (2022), por que não se pode dar alta com segurança?",
    "opcoes": [
-    "Cerca de 82%",
-    "Cerca de 30%",
-    "100%",
-    "Cerca de 50%"
+    "A TC perde cerca de 18% das hérnias",
+    "A TC perde cerca de 50% das hérnias",
+    "A TC perde cerca de 33% das hérnias",
+    "A TC não avalia o mesentério operado",
+    "A TC só serve no primeiro mês"
    ],
    "correta": 0,
-   "explicacao": "Meta-análise.",
+   "explicacao": "A sensibilidade agrupada foi de cerca de **82%** e a especificidade, de **85%**. **TC negativa não exclui** hérnia interna, que pode ser intermitente. Dor persistente justifica **laparoscopia**.",
    "ref": "Gore & Levine — Delgado pós-operatório",
    "img": {
     "src": "img/abd_hernia_interna_isquemia.jpg",
@@ -291,15 +303,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): aerobilia após anastomose biliodigestiva. Significado:",
+   "enunciado": "Observe a TC com gás nas vias biliares após anastomose biliodigestiva. O que significaria o desaparecimento desse gás com ductos agora dilatados?",
    "opcoes": [
-    "Esperada após hepaticojejunostomia",
-    "Sempre colangite",
-    "Gás portal",
-    "Perfuração"
+    "Estenose da anastomose",
+    "Cicatrização completa",
+    "Boa drenagem da bile",
+    "Resolução de infecção",
+    "Fístula com o cólon"
    ],
    "correta": 0,
-   "explicacao": "Normal.",
+   "explicacao": "**Aerobilia** é **esperada** e indica anastomose pérvia. Se some e os **ductos dilatam**, pensa-se em **estenose**. Aerobilia sem cirurgia nem papilotomia sugere fístula, como no íleo biliar.",
    "ref": "Gore & Levine — Delgado pós-operatório",
    "img": {
     "src": "img/abd_aerobilia_anastomose.jpg",
@@ -310,15 +323,16 @@
    }
   },
   {
-   "enunciado": "Estenose da hepaticojejunostomia causa:",
+   "enunciado": "Observe a TC com aerobilia. Cinco anos após hepaticojejunostomia, paciente tem febre recorrente e cálculos intra-hepáticos. Qual a causa de base?",
    "opcoes": [
-    "Dilatação biliar, cálculos intra-hepáticos e colangite",
-    "Pneumoperitônio",
-    "Pancreatite crônica",
-    "Pouchite"
+    "Estenose da anastomose",
+    "Refluxo de alimento isolado",
+    "Trombose da veia porta",
+    "Tumor da vesícula biliar",
+    "Hemólise pós-operatória"
    ],
    "correta": 0,
-   "explicacao": "Complicação.",
+   "explicacao": "A **estenose** da hepaticojejunostomia causa **estase, cálculos intra-hepáticos e colangite**. A colangio-RM mostra o ponto, e a dilatação é percutânea ou por enteroscopia.",
    "ref": "Gore & Levine — Delgado pós-operatório",
    "img": {
     "src": "img/abd_aerobilia_anastomose.jpg",
@@ -329,267 +343,289 @@
    }
   },
   {
-   "enunciado": "Complicação mais frequente após duodenopancreatectomia:",
+   "enunciado": "Sexto dia após duodenopancreatectomia: coleção junto à anastomose pancreática e dreno com amilase alta. Qual complicação é essa, também a mais frequente?",
    "opcoes": [
     "Fístula pancreática",
-    "Pouchite",
-    "Hérnia de Petersen",
-    "Volvo"
+    "Fístula biliar",
+    "Quilotórax",
+    "Trombose da porta",
+    "Estenose biliar"
    ],
    "correta": 0,
-   "explicacao": "Whipple.",
+   "explicacao": "A **fístula pancreática** é a complicação **mais característica** e relevante, definida por **amilase elevada no dreno** com repercussão clínica. Pâncreas mole e ducto fino aumentam o risco. Pode levar a pseudoaneurisma.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Sangramento tardio após Whipple pode vir de:",
+   "enunciado": "Dezoito dias após Whipple com fístula pancreática, há sangramento pelo dreno. A TC arterial mostra bolsa realçante junto ao hilo. Que vaso é o provável?",
    "opcoes": [
-    "Pseudoaneurisma da artéria gastroduodenal (coto)",
-    "Varizes esofágicas",
-    "Artéria renal",
-    "Artéria ilíaca"
+    "Coto da gastroduodenal",
+    "Ramo da gástrica esquerda",
+    "Artéria renal direita",
+    "Artéria frênica inferior",
+    "Artéria mesentérica inferior"
    ],
    "correta": 0,
-   "explicacao": "Coto da GDA.",
+   "explicacao": "O suco pancreático corrói o **coto da artéria gastroduodenal** e forma **pseudoaneurisma**. Um sangramento pequeno pode ser **sentinela** antes de hemorragia grave. O tratamento é endovascular.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Fundo cego de anastomose látero-lateral dilatado com estase:",
+   "enunciado": "Bolsa intestinal dilatada com resíduo é vista junto à linha de grampos de anastomose látero-lateral, com alças restantes normais. O que evita confundi-la com obstrução?",
    "opcoes": [
-    "Síndrome da alça cega",
-    "Pouchite",
-    "Hérnia",
-    "Intussuscepção"
+    "Alças a montante sem dilatação",
+    "Conteúdo fecaloide dentro da bolsa",
+    "Linha de grampos visível na TC",
+    "Diâmetro da bolsa acima de 5 cm",
+    "Gás e líquido formando nível"
    ],
    "correta": 0,
-   "explicacao": "Supercrescimento.",
+   "explicacao": "Na **alça cega**, só o **fundo da anastomose** dilata, e as **alças a montante são normais**. Se houver diarreia e falta de B12, é a síndrome, por supercrescimento. Obstrução dilataria tudo antes do ponto.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Estricturoplastia no Crohn deixa aspecto:",
+   "enunciado": "Paciente com Crohn operado sem ressecção tem dilatação sacular do íleo com paredes finas em um segmento. Que cirurgia explica o aspecto?",
    "opcoes": [
-    "Sacular no segmento tratado",
-    "Estenose longa",
-    "Divertículos verdadeiros",
-    "Fístula"
+    "Estricturoplastia",
+    "Ileostomia em alça",
+    "Apendicectomia",
+    "Enterectomia segmentar",
+    "Colectomia direita"
    ],
    "correta": 0,
-   "explicacao": "Não confundir.",
+   "explicacao": "A **estricturoplastia** alarga a estenose **sem ressecar** e deixa aspecto **sacular**, que não deve ser lido como divertículo ou doença ativa. Evita intestino curto no Crohn com várias estenoses.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Recorrência do Crohn após ileocolectomia ocorre tipicamente:",
+   "enunciado": "Um ano após ileocolectomia por Crohn, em que ponto a recorrência é mais esperada, e o que não deve ser confundido com ela?",
    "opcoes": [
-    "No neoíleo terminal, logo acima da anastomose",
-    "No cólon distal",
-    "No esôfago",
-    "No estômago"
+    "Neoíleo pré-anastomose; pregas suturadas",
+    "Cólon pós-anastomose; pregas suturadas",
+    "Jejuno proximal; alça mal distendida",
+    "Reto distal; hemorroidas internas",
+    "Duodeno; glândulas de Brunner"
    ],
    "correta": 0,
-   "explicacao": "Lado proximal.",
+   "explicacao": "A recorrência surge no **neoíleo terminal**, logo **acima da anastomose**. O **espessamento da própria sutura** é fixo e curto. Distensão adequada e comparação com exame pós-operatório evitam erro.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Fístula enterocutânea que não fecha espontaneamente:",
+   "enunciado": "Fístula enterocutânea persiste após oito semanas de nutrição parenteral. Qual achado de imagem explica a falta de fechamento?",
    "opcoes": [
-    "Obstrução distal, trajeto curto ou doença ativa",
-    "Trajeto longo sem obstrução",
-    "Débito baixo",
-    "Ausência de abscesso"
+    "Obstrução distal à fístula",
+    "Trajeto longo e estreito",
+    "Ausência de coleção",
+    "Alça distal pérvia",
+    "Débito em queda gradual"
    ],
    "correta": 0,
-   "explicacao": "Fatores.",
+   "explicacao": "**Obstrução distal**, trajeto **curto** ou epitelizado, abscesso, corpo estranho, radiação e **doença ativa** (Crohn, tumor) impedem o fechamento. Trajeto longo, baixo débito e alça distal pérvia favorecem.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Exame para mapear fístula enterocutânea:",
+   "enunciado": "Antes de operar fístula enterocutânea, o cirurgião quer saber de qual alça ela parte. Que exame responde melhor?",
    "opcoes": [
-    "Fistulografia ou TC com contraste pelo orifício",
-    "US",
-    "Radiografia de tórax",
-    "Cintilografia óssea"
+    "Fistulografia pelo orifício cutâneo",
+    "Radiografia simples do abdome",
+    "Cintilografia com hemácias marcadas",
+    "Trânsito com bário por via oral",
+    "Ultrassom do trajeto subcutâneo"
    ],
    "correta": 0,
-   "explicacao": "Trajeto.",
+   "explicacao": "**Injetar contraste pelo orifício** (fistulografia ou **TC com contraste pelo trajeto**) enche o trajeto sob pressão e mostra a alça de origem, obstrução distal e coleções. O contraste oral pode não chegar.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Síndrome do intestino curto: estruturas que influenciam a gravidade",
+   "enunciado": "Dois pacientes têm 80 cm de delgado. Qual deles tem melhor chance de deixar a nutrição parenteral?",
    "opcoes": [
-    "Comprimento remanescente, válvula ileocecal e cólon em continuidade",
-    "Só a idade",
-    "Só o estômago",
-    "Só o baço"
+    "Com válvula ileocecal e cólon",
+    "Com jejunostomia terminal",
+    "Com cólon ressecado e ileostomia",
+    "Com jejuno ligado ao reto",
+    "Com alça fechada e fístula alta"
    ],
    "correta": 0,
-   "explicacao": "Determinantes.",
+   "explicacao": "**Comprimento, válvula ileocecal e cólon em continuidade** determinam a gravidade. O **cólon** absorve água e energia de ácidos graxos. O laudo deve informar comprimento estimado e anatomia.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Achado urinário associado ao intestino curto com cólon preservado:",
+   "enunciado": "Paciente com 90 cm de delgado e cólon preservado tem cólica renal. Por que ele forma cálculos de oxalato?",
    "opcoes": [
-    "Cálculos de oxalato",
-    "Cálculos de cistina",
-    "Cálculos de ácido úrico só",
-    "Nenhum"
+    "A gordura prende o cálcio e libera oxalato",
+    "A bile prende o oxalato e libera cálcio",
+    "O cólon perde oxalato pelas fezes líquidas",
+    "A falta de B12 aumenta o ácido úrico",
+    "A nutrição parenteral contém oxalato"
    ],
    "correta": 0,
-   "explicacao": "Hiperoxalúria entérica.",
+   "explicacao": "A gordura não absorvida se liga ao **cálcio**, sobra **oxalato livre**, absorvido no **cólon**: a **hiperoxalúria entérica**. Sem cólon, esse cálculo não é esperado.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Alças remanescentes no intestino curto podem mostrar:",
+   "enunciado": "Dois anos após ressecção extensa, o jejuno remanescente está mais largo, com pregas grossas, sem ponto de transição. Como interpretar?",
    "opcoes": [
-    "Dilatação e pregas espessadas por adaptação",
-    "Atrofia completa",
-    "Calcificação",
-    "Gás portal"
+    "Adaptação intestinal",
+    "Obstrução por brida",
+    "Linfoma do coto",
+    "Doença celíaca",
+    "Isquemia crônica"
    ],
    "correta": 0,
-   "explicacao": "Adaptação.",
+   "explicacao": "A **adaptação** aumenta diâmetro, comprimento e **altura das pregas**. **Sem ponto de transição**, não é obstrução. A dilatação excessiva, porém, favorece supercrescimento bacteriano.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "ESPEN 2023 sobre falência intestinal crônica enfatiza:",
+   "enunciado": "Hospital pequeno recebe paciente com falência intestinal crônica e nutrição parenteral. Que recomendação da ESPEN (2023) é central?",
    "opcoes": [
-    "Manejo multiprofissional em centros especializados",
-    "Cirurgia em todos",
-    "Sem nutrição parenteral",
-    "Só tratamento ambulatorial simples"
+    "Encaminhar a centro multiprofissional",
+    "Tratar só com a equipe de cirurgia",
+    "Suspender a nutrição após 30 dias",
+    "Transplantar em todos os casos",
+    "Evitar qualquer exame de imagem"
    ],
    "correta": 0,
-   "explicacao": "Pironi 2023.",
+   "explicacao": "A ESPEN (Pironi) enfatiza **equipe multiprofissional** e centros de referência, inclusive para nutrição domiciliar e fístulas. A imagem mapeia intestino remanescente, vias biliares e **acessos venosos**.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Hérnia em portal de laparoscopia:",
+   "enunciado": "Quarto dia após colecistectomia laparoscópica, há vômitos e pequena massa dolorosa no umbigo. A TC mostra parte da parede de uma alça no trajeto do trocarte. Qual o diagnóstico?",
    "opcoes": [
-    "Pequena, no trajeto do trocarte, às vezes tipo Richter",
-    "Sempre gigante",
-    "Sempre interna",
-    "Hiatal"
+    "Hérnia de portal, tipo Richter",
+    "Hérnia de Spiegel, com omento",
+    "Hematoma do músculo reto",
+    "Seroma da ferida operatória",
+    "Hérnia incisional, com cólon"
    ],
    "correta": 0,
-   "explicacao": "Portal.",
+   "explicacao": "A **hérnia de portal** surge sobretudo em trocartes de **10 mm ou mais** e pode ser do tipo **Richter**, com necrose sem obstrução completa. É pequena e passa despercebida ao exame clínico.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Obstrução precoce pós-operatória pode decorrer de:",
+   "enunciado": "Dez dias após enterectomia, paciente tem obstrução. Por que a brida tardia não é a única hipótese e o que a TC deve buscar?",
    "opcoes": [
-    "Edema da anastomose, hematoma, abscesso, hérnia interna",
-    "Só bridas antigas",
-    "Íleo biliar",
-    "Tumor primário"
+    "Edema, hematoma, abscesso e hérnia",
+    "Tumor, tuberculose, Crohn e linfoma",
+    "Bezoar, cálculo, verme e corpo estranho",
+    "Fibrose, radiação, isquemia e estenose",
+    "Divertículo, duplicação, cisto e lipoma"
    ],
    "correta": 0,
-   "explicacao": "Causas.",
+   "explicacao": "Na obstrução **precoce**, contam **edema da anastomose, hematoma, abscesso, hérnia interna ou de portal** e aderências inflamatórias. Coleção tratável por drenagem muda a conduta e evita reoperação.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Sinal de sofrimento de alça na TC pós-operatória:",
+   "enunciado": "TC de obstrução pós-operatória. Qual conjunto indica sofrimento da alça e deve ser comunicado de imediato?",
    "opcoes": [
-    "Realce parietal reduzido e edema mesentérico",
-    "Gás no cólon",
-    "Contraste no ceco",
-    "Pneumobilia"
+    "Realce reduzido e mesentério edemaciado",
+    "Realce normal e mesentério de gordura limpa",
+    "Dilatação de 3 cm e líquido na luz",
+    "Fezes no delgado e transição na pelve",
+    "Gás no reto e alças distais vazias"
    ],
    "correta": 0,
-   "explicacao": "Isquemia.",
+   "explicacao": "**Realce parietal reduzido** é o sinal mais específico de **isquemia**; **edema mesentérico**, líquido livre e congestão venosa são sensíveis. Os demais descrevem obstrução simples.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Deiscência de anastomose do delgado costuma surgir:",
+   "enunciado": "Paciente evolui bem até o sexto dia após enterectomia, quando surgem febre e taquicardia. Por que a deiscência é a principal hipótese nesse momento?",
    "opcoes": [
-    "Entre o 5º e o 10º dia",
-    "Na primeira hora",
-    "Após 5 anos",
-    "Nunca"
+    "Costuma surgir do 5º ao 10º dia",
+    "Costuma surgir nas primeiras 24 horas",
+    "Costuma surgir após o 30º dia",
+    "Costuma surgir só depois da alta",
+    "Costuma surgir após três meses"
    ],
    "correta": 0,
-   "explicacao": "Precoce.",
+   "explicacao": "A **deiscência** aparece tipicamente entre o **5º e o 10º dia**, quando a resistência da sutura é mínima. Antes disso, pensa-se em falha técnica; depois, em abscesso e estenose.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Achado da deiscência na TC:",
+   "enunciado": "TC no 7º dia após anastomose do delgado. Qual achado distingue vazamento de alteração esperada?",
    "opcoes": [
-    "Líquido e gás extraluminais com coleção junto à anastomose",
-    "Pneumobilia",
-    "Fezes no delgado",
-    "Esteatose"
+    "Coleção com gás junto à sutura",
+    "Pequena quantidade de gás anterior",
+    "Densificação leve da gordura",
+    "Líquido livre simples na pelve",
+    "Edema discreto da anastomose"
    ],
    "correta": 0,
-   "explicacao": "Vazamento.",
+   "explicacao": "**Coleção com gás junto à anastomose** ou **contraste oral extraluminal** indica **deiscência**. Pequeno gás livre, leve densificação e edema são esperados nessa fase e devem diminuir.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Alças agrupadas no QSE com redemoinho após bypass:",
+   "enunciado": "Mulher com bypass prévio tem dor em cólica. A TC mostra alças agrupadas no quadrante superior esquerdo e vasos em espiral. Qual a conduta?",
    "opcoes": [
-    "Hérnia interna",
-    "Íleo",
-    "Pouchite",
-    "Fístula"
+    "Exploração cirúrgica precoce",
+    "Alta com analgésico e dieta",
+    "Contraste hidrossolúvel e espera",
+    "Endoscopia com dilatação",
+    "Repetir a TC em uma semana"
    ],
    "correta": 0,
-   "explicacao": "Sinais.",
+   "explicacao": "**Alças agrupadas** com **redemoinho mesentérico** após **bypass** indicam **hérnia interna**, com risco de volvo e necrose extensa. A **laparoscopia precoce** é a regra, mesmo com sinais discretos.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Edema mesentérico na metanálise de Al Nawas teve sensibilidade de cerca de:",
+   "enunciado": "Em TC de paciente com bypass e dor, não há edema mesentérico. Pelos dados de Al Nawas (2022), quanto essa ausência afasta hérnia interna?",
    "opcoes": [
-    "67%",
-    "10%",
-    "99%",
-    "40%"
+    "Pouco; a sensibilidade é de 67%",
+    "Muito; a sensibilidade é de 97%",
+    "Muito; a especificidade é de 67%",
+    "Nada; o sinal nunca foi estudado",
+    "Totalmente; o sinal é obrigatório"
    ],
    "correta": 0,
-   "explicacao": "Al Nawas 2022.",
+   "explicacao": "O **edema mesentérico** teve sensibilidade de cerca de **67%**, logo um terço das hérnias não o mostra. Congestão venosa (79%) e redemoinho (78%) devem ser buscados em conjunto.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Complicações da nutrição parenteral vistas na imagem:",
+   "enunciado": "Paciente em nutrição parenteral há três anos faz TC. Que conjunto de achados se relaciona ao tratamento?",
    "opcoes": [
-    "Esteatose, colestase e trombose de cateteres",
-    "Pneumotórax só",
-    "Calcificação vesicular",
-    "Cálculos de cistina"
+    "Esteatose, colestase e trombose venosa",
+    "Cirrose biliar, varizes e hepatoma",
+    "Pancreatite, pseudocisto e ascite",
+    "Nefrocalcinose, cistos e hidronefrose",
+    "Osteólise, fraturas e massa muscular"
    ],
    "correta": 0,
-   "explicacao": "NP.",
+   "explicacao": "A **nutrição parenteral** prolongada causa **esteatose, colestase**, barro biliar e **trombose de veias centrais** pelo cateter. A perda de acessos venosos é um dos critérios para considerar transplante.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Colelitíase no intestino curto relaciona-se a:",
+   "enunciado": "Por que pacientes com intestino curto têm muito mais cálculos na vesícula?",
    "opcoes": [
-    "Perda de sais biliares e estase vesicular",
-    "Hemólise",
-    "Infecção",
-    "Tumor"
+    "Perdem sais biliares e a vesícula esvazia pouco",
+    "Perdem cálcio e a vesícula contrai em excesso",
+    "Ganham sais biliares e a vesícula dilata pouco",
+    "Perdem ferro e a bile fica mais fluida que o normal",
+    "Ganham peso e a vesícula recebe mais colesterol"
    ],
    "correta": 0,
-   "explicacao": "Mecanismo.",
+   "explicacao": "A **perda de sais biliares** pelo íleo ausente torna a bile litogênica, e a falta de alimentação oral reduz a **contração da vesícula**. Alguns centros fazem colecistectomia profilática.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Intussuscepção com gordura e vasos dentro da alça na TC:",
+   "enunciado": "Após bypass em Y de Roux, TC mostra alvo com gordura e vasos junto à jejunojejunostomia. Qual o diagnóstico e por que não é buscada lesão guia tumoral como no adulto comum?",
    "opcoes": [
-    "Aspecto em alvo/salsicha",
-    "Pneumatose",
-    "Hérnia",
-    "Fístula"
+    "Intussuscepção; a causa é dismotilidade",
+    "Intussuscepção; a causa é um linfonodo",
+    "Hérnia interna; a causa é o mesentério",
+    "Volvo; a causa é uma aderência",
+    "Bezoar; a causa é a dieta rica em fibras"
    ],
    "correta": 0,
-   "explicacao": "Sinal.",
+   "explicacao": "O **alvo com gordura e vasos** é **intussuscepção**. Após **bypass**, costuma ser **retrógrada**, na jejunojejunostomia, por **dismotilidade**, sem tumor. Pode ser transitória, e sintomas ou obstrução pedem cirurgia.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   },
   {
-   "enunciado": "Duodenopancreatectomia tem as anastomoses:",
+   "enunciado": "TC após Whipple. Quais três anastomoses o radiologista deve localizar para avaliar complicações?",
    "opcoes": [
-    "Pancreaticojejunostomia, hepaticojejunostomia e gastro/duodenojejunostomia",
-    "Só ileocólica",
-    "Coloanal",
-    "Esofagogástrica"
+    "Pancreática, biliar e gástrica com jejuno",
+    "Pancreática, biliar e colônica com íleo",
+    "Esplênica, biliar e gástrica com jejuno",
+    "Pancreática, renal e gástrica com íleo",
+    "Biliar, cística e gástrica com duodeno"
    ],
    "correta": 0,
-   "explicacao": "Whipple.",
+   "explicacao": "A cirurgia tem **pancreaticojejunostomia, hepaticojejunostomia e gastro ou duodenojejunostomia**. Coleção junto à primeira sugere fístula pancreática, à segunda, bilioma, e à terceira, vazamento entérico.",
    "ref": "Gore & Levine — Delgado pós-operatório"
   }
  ],
