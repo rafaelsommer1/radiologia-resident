@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Estômago e duodeno pós-operatórios.\n- Levine MS, Carucci LR. Imaging of bariatric surgery: normal anatomy and postoperative complications. Radiology. 2014;270(2):327-341. doi:10.1148/radiol.13122520\n- Eisenberg D, Shikora SA, Aarts E, et al. 2022 American Society of Metabolic and Bariatric Surgery (ASMBS) and International Federation for the Surgery of Obesity and Metabolic Disorders (IFSO) Indications for Metabolic and Bariatric Surgery. Obes Surg. 2023;33(1):3-14. doi:10.1007/s11695-022-06332-1 (publicado também em Surg Obes Relat Dis 2022)\n",
  "questoes": [
   {
-   "enunciado": "Esquema (imagem): gastrectomia distal com anastomose do coto gástrico ao jejuno. Essa reconstrução é:",
+   "enunciado": "Observe o esquema de gastrectomia distal com o coto unido ao jejuno. Que estrutura desse arranjo fica fora do trajeto do alimento e pode não encher no estudo contrastado?",
    "opcoes": [
-    "Billroth II",
-    "Billroth I",
-    "Y de Roux total",
-    "Sleeve"
+    "Alça aferente",
+    "Alça eferente",
+    "Coto gástrico",
+    "Jejuno médio",
+    "Junção esofagogástrica"
    ],
    "correta": 0,
-   "explicacao": "Billroth II = gastrojejunostomia com alça aferente.",
+   "explicacao": "É uma **Billroth II**: o alimento segue pela alça **eferente**, e o duodeno com jejuno proximal formam a **aferente**, que pode encher pouco. Não encher não basta para diagnosticar obstrução, mas dilatação na TC sugere.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/dg_billroth2.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Billroth I corresponde a:",
+   "enunciado": "Observe o esquema de uma reconstrução gastrojejunal. Outro paciente tem o coto gástrico unido diretamente ao duodeno. Qual reconstrução ele fez e que complicação da outra não pode ocorrer?",
    "opcoes": [
-    "Anastomose do coto gástrico ao duodeno",
-    "Anastomose ao jejuno com coto duodenal fechado",
-    "Esofagojejunostomia",
-    "Gastrectomia vertical"
+    "Billroth I; síndrome da alça aferente",
+    "Billroth I; estenose da anastomose",
+    "Y de Roux; síndrome da alça aferente",
+    "Billroth I; esvaziamento gástrico lento",
+    "Y de Roux; estenose da anastomose"
    ],
    "correta": 0,
-   "explicacao": "Gastroduodenostomia.",
+   "explicacao": "A **Billroth I** é gastroduodenostomia e não cria alça aferente nem coto duodenal fechado. Estenose e esvaziamento lento podem ocorrer nas duas.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/dg_billroth2.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Na Billroth II, a alça aferente contém:",
+   "enunciado": "Observe o esquema da reconstrução. Paciente assim operado tem dor pós-prandial aliviada por vômito em jato de bile sem alimento. Qual segmento está obstruído?",
    "opcoes": [
-    "Bile e suco pancreático (duodeno e jejuno proximal)",
-    "Alimento",
-    "Só suco gástrico",
-    "Fezes"
+    "Alça aferente",
+    "Alça eferente",
+    "Coto gástrico",
+    "Íleo terminal",
+    "Esôfago distal"
    ],
    "correta": 0,
-   "explicacao": "Alça aferente.",
+   "explicacao": "A **alça aferente** contém **bile e suco pancreático**; obstruída, distende após a refeição e esvazia de súbito como vômito **bilioso sem alimento**. Na obstrução eferente, o vômito mistura bile e alimento.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/dg_billroth2.jpg",
@@ -61,15 +64,16 @@
    }
   },
   {
-   "enunciado": "Ponto clássico de deiscência após Billroth II:",
+   "enunciado": "Observe o esquema da reconstrução. No 5º dia, paciente tem febre e coleção sub-hepática à direita com gás. Qual sutura é a principal suspeita?",
    "opcoes": [
     "Coto duodenal",
-    "Esôfago",
-    "Cólon",
-    "Bexiga"
+    "Anastomose jejunojejunal",
+    "Pequena curvatura gástrica",
+    "Junção esofagogástrica",
+    "Pedículo esplênico"
    ],
    "correta": 0,
-   "explicacao": "Coto duodenal.",
+   "explicacao": "O **coto duodenal** é o ponto clássico de deiscência na **Billroth II**. O estudo oral pode não mostrar o vazamento, porque o contraste não entra bem na aferente, e a TC com coleção sub-hepática passa a ser decisiva.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/dg_billroth2.jpg",
@@ -120,15 +124,16 @@
    }
   },
   {
-   "enunciado": "Estudo contrastado (imagem): gastroenterostomia em carcinoma estenosante. Indicação dessa cirurgia:",
+   "enunciado": "Observe o estudo contrastado com gastroenterostomia em carcinoma estenosante. Qual a finalidade da cirurgia, já que o tumor permanece?",
    "opcoes": [
-    "Paliativa na obstrução da saída gástrica",
-    "Curativa do carcinoma",
-    "Antirrefluxo",
-    "Bariátrica"
+    "Permitir alimentação ao desviar do tumor",
+    "Reduzir a acidez por secção dos vagos",
+    "Curar o tumor por exclusão do suprimento",
+    "Prevenir refluxo pela válvula gástrica",
+    "Drenar a bile direto para o estômago"
    ],
    "correta": 0,
-   "explicacao": "Derivação.",
+   "explicacao": "A **gastroenterostomia paliativa** contorna a **obstrução da saída gástrica** e devolve a alimentação oral. A opção menos invasiva é o stent duodenal. Não tem intenção curativa.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/rf_gastroenterostomia_carcinoma.jpg",
@@ -139,15 +144,16 @@
    }
   },
   {
-   "enunciado": "Úlcera marginal após gastrojejunostomia localiza-se tipicamente:",
+   "enunciado": "Observe o estudo da gastrojejunostomia. Anos depois, um paciente com essa anastomose tem dor e sangramento. Onde a úlcera marginal é mais provável e por quê?",
    "opcoes": [
-    "No lado jejunal da anastomose",
-    "No fundo gástrico",
-    "No esôfago",
-    "No coto duodenal"
+    "Lado jejunal, sem defesa contra o ácido",
+    "Lado gástrico, com excesso de muco",
+    "Coto duodenal, com excesso de bile",
+    "Pequena curvatura, por falta de vagos",
+    "Jejuno distal, por supercrescimento"
    ],
    "correta": 0,
-   "explicacao": "Mucosa jejunal exposta ao ácido.",
+   "explicacao": "A **úlcera marginal** surge no **lado jejunal**, logo após a anastomose, porque o jejuno não tamponou o ácido como o duodeno. Pode sangrar, perfurar ou formar fístula gastrocólica.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/rf_gastroenterostomia_carcinoma.jpg",
@@ -158,15 +164,16 @@
    }
   },
   {
-   "enunciado": "Falha de enchimento com pregas jejunais dentro do coto gástrico:",
+   "enunciado": "Observe o estudo da gastrojejunostomia. Em outro operado, há falha de enchimento com pregas finas e paralelas dentro do coto gástrico, com dor e hematêmese. Qual o diagnóstico?",
    "opcoes": [
     "Intussuscepção jejunogástrica",
-    "Bezoar",
-    "Recidiva tumoral",
-    "Úlcera"
+    "Carcinoma do coto gástrico",
+    "Bezoar no coto gástrico",
+    "Gastrite por refluxo biliar",
+    "Pólipo hiperplásico do coto"
    ],
    "correta": 0,
-   "explicacao": "Retrógrada.",
+   "explicacao": "**Pregas jejunais** dentro do estômago indicam **intussuscepção jejunogástrica retrógrada**, em geral da alça eferente. A forma aguda é cirúrgica por risco de necrose. Bezoar é mosqueado e carcinoma não tem padrão de pregas.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/rf_gastroenterostomia_carcinoma.jpg",
@@ -177,39 +184,42 @@
    }
   },
   {
-   "enunciado": "Fatores de risco para úlcera marginal:",
+   "enunciado": "Paciente com gastrojejunostomia tem úlcera marginal recorrente. Qual conjunto de fatores deve ser corrigido?",
    "opcoes": [
-    "Tabagismo, AINE e H. pylori",
-    "Vegetarianismo",
-    "Uso de IBP",
-    "Hipotireoidismo"
+    "Tabagismo, anti-inflamatório e H. pylori",
+    "Obesidade, café e dieta rica em fibras",
+    "Diabetes, sedentarismo e uso de estatina",
+    "Álcool, dieta gordurosa e cálculo biliar",
+    "Uso de inibidor de bomba e de vitamina B12"
    ],
    "correta": 0,
-   "explicacao": "Clássicos.",
+   "explicacao": "**Tabagismo, AINE e H. pylori** são os fatores clássicos de **úlcera marginal**. Inibidor de bomba faz parte do tratamento. Casos refratários levantam gastrinoma, antro retido ou fístula gastrogástrica.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios"
   },
   {
-   "enunciado": "Achado precoce esperado no pós-operatório que deve diminuir com o tempo:",
+   "enunciado": "TC no 3º dia após gastrectomia mostra pequeno pneumoperitônio e líquido livre em paciente afebril. O que indicaria complicação no controle seguinte?",
    "opcoes": [
-    "Gás e líquido livres",
-    "Contraste extraluminal",
-    "Alça aferente dilatada",
-    "Redemoinho"
+    "Aumento do gás e do líquido",
+    "Redução gradual do gás",
+    "Permanência de grampos metálicos",
+    "Leve edema na anastomose",
+    "Densificação discreta da gordura"
    ],
    "correta": 0,
-   "explicacao": "Normal inicialmente.",
+   "explicacao": "**Gás e líquido livres** são esperados no início e devem **diminuir** com os dias. **Aumento**, coleção com realce periférico ou extravasamento de contraste indica deiscência. Leve edema é comum.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios"
   },
   {
-   "enunciado": "Carcinoma do coto gástrico surge tipicamente:",
+   "enunciado": "Homem operado com Billroth II por úlcera há 25 anos tem anemia e espessamento irregular junto à anastomose. Qual a hipótese e o mecanismo?",
    "opcoes": [
-    "Anos após Billroth II",
-    "Na primeira semana",
-    "Só após sleeve",
-    "Só após banda"
+    "Carcinoma do coto; refluxo biliar crônico",
+    "Linfoma do coto; imunossupressão cirúrgica",
+    "GIST do coto; mutação por grampos metálicos",
+    "Úlcera marginal; excesso de bile no coto",
+    "Bezoar do coto; perda da trituração antral"
    ],
    "correta": 0,
-   "explicacao": "Gastrite por refluxo biliar.",
+   "explicacao": "O **carcinoma do coto** aparece **muitos anos** após Billroth II, por gastrite crônica do **refluxo biliar**, com atrofia e metaplasia. Espessamento novo e irregular pede endoscopia com biópsia.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios"
   },
   {
@@ -333,15 +343,16 @@
    }
   },
   {
-   "enunciado": "Esquema (imagem): gastrectomia vertical (sleeve). A porção ressecada é:",
+   "enunciado": "Observe o esquema da gastrectomia vertical. Que consequência funcional decorre da retirada do fundo junto com a grande curvatura?",
    "opcoes": [
-    "Grande curvatura do fundo e corpo",
-    "Pequena curvatura",
-    "Antro e piloro",
-    "Duodeno"
+    "Menos grelina e menor reservatório",
+    "Mais grelina e maior reservatório",
+    "Desvio de bile para o jejuno médio",
+    "Má absorção de gordura no íleo",
+    "Exclusão do duodeno do trânsito"
    ],
    "correta": 0,
-   "explicacao": "Tubo ao longo da pequena curvatura.",
+   "explicacao": "A **sleeve** retira a **grande curvatura do fundo e corpo**, sobra um tubo na pequena curvatura, e a ressecção do fundo reduz a **grelina**. Não há desvio intestinal, ao contrário do bypass.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/dg_sleeve.jpg",
@@ -352,15 +363,16 @@
    }
   },
   {
-   "enunciado": "Local mais comum de vazamento após sleeve:",
+   "enunciado": "Observe o esquema da gastrectomia vertical. No 4º dia, paciente tem taquicardia e coleção subfrênica esquerda. Onde está o vazamento mais provável?",
    "opcoes": [
-    "Linha de grampos proximal junto ao ângulo de His",
-    "Antro",
-    "Piloro",
-    "Duodeno"
+    "Grampos proximais, junto ao ângulo de His",
+    "Grampos distais, junto ao canal pilórico",
+    "Grampos médios, junto à incisura angular",
+    "Anastomose com o jejuno, junto ao cólon",
+    "Coto duodenal, junto ao hilo hepático"
    ],
    "correta": 0,
-   "explicacao": "Proximal.",
+   "explicacao": "O vazamento após **sleeve** ocorre sobretudo na linha de grampos **proximal, junto ao ângulo de His**, onde a parede é mais fina e a pressão é alta. Não há anastomose jejunal nem coto duodenal nessa cirurgia.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/dg_sleeve.jpg",
@@ -371,15 +383,16 @@
    }
   },
   {
-   "enunciado": "Estenose após sleeve ocorre tipicamente na:",
+   "enunciado": "Observe o esquema da gastrectomia vertical. Um mês após a cirurgia, paciente tem vômitos, e o contraste para em um ponto do terço médio do tubo. Qual local e quadro?",
    "opcoes": [
-    "Incisura angular",
-    "Cárdia",
-    "Piloro",
-    "Bulbo"
+    "Incisura angular; estenose do tubo",
+    "Canal pilórico; hipertrofia muscular",
+    "Ângulo de His; hérnia do fundo",
+    "Junção esofagogástrica; acalasia",
+    "Antro distal; úlcera marginal"
    ],
    "correta": 0,
-   "explicacao": "Porção média.",
+   "explicacao": "A **estenose** após sleeve ocorre tipicamente na **incisura angular**, por calibre justo, torção ou edema, com dilatação a montante. Trata-se com dilatação endoscópica ou conversão para bypass.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/dg_sleeve.jpg",
@@ -390,15 +403,16 @@
    }
   },
   {
-   "enunciado": "Complicação funcional frequente após sleeve:",
+   "enunciado": "Observe o esquema da gastrectomia vertical. Por que pacientes com esofagite grave costumam ser orientados a outra técnica bariátrica?",
    "opcoes": [
-    "Refluxo gastroesofágico",
-    "Síndrome da alça aferente",
-    "Úlcera marginal",
-    "Fístula gastrogástrica"
+    "O tubo de alta pressão agrava o refluxo",
+    "O tubo retém bile e causa metaplasia",
+    "O desvio jejunal concentra o ácido",
+    "A secção dos vagos aumenta a acidez",
+    "A banda metálica comprime o esôfago"
    ],
    "correta": 0,
-   "explicacao": "Pressão alta no tubo.",
+   "explicacao": "O **refluxo** é complicação funcional frequente da sleeve: tubo de **alta pressão**, ângulo de His desfeito e hérnia que se forma. O **bypass** costuma ser preferido em quem tem refluxo grave.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/dg_sleeve.jpg",
@@ -409,15 +423,16 @@
    }
   },
   {
-   "enunciado": "TC em volume rendering (imagem): banda gástrica. Ela é posicionada:",
+   "enunciado": "Observe a TC com reconstrução em volume de banda gástrica. Qual característica anatômica descreve a posição correta?",
    "opcoes": [
-    "Em torno do estômago proximal, abaixo da junção esofagogástrica",
-    "No piloro",
-    "No duodeno",
-    "No esôfago médio"
+    "Bolsa pequena acima da banda",
+    "Bolsa ampla acima da banda",
+    "Banda em torno do esôfago distal",
+    "Banda em torno do antro distal",
+    "Banda apoiada no duodeno proximal"
    ],
    "correta": 0,
-   "explicacao": "Bolsa pequena acima.",
+   "explicacao": "A banda envolve o **estômago proximal, logo abaixo da junção**, e deixa uma **bolsa pequena** acima. Bolsa ampla sugere deslizamento ou dilatação por banda apertada.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/tc_banda_gastrica_vr.jpg",
@@ -428,15 +443,16 @@
    }
   },
   {
-   "enunciado": "Ângulo phi normal da banda gástrica na radiografia frontal:",
+   "enunciado": "Observe a imagem da banda gástrica. Em radiografia frontal, o ângulo entre a banda e a coluna mede 75 graus. Como interpretar?",
    "opcoes": [
-    "Cerca de 4 a 58 graus",
-    "90 graus",
-    "0 grau sempre",
-    "120 graus"
+    "Acima do normal; sugere deslizamento",
+    "Dentro do normal; banda bem posicionada",
+    "Abaixo do normal; sugere erosão",
+    "Acima do normal; sugere banda desinflada",
+    "Sem valor; a radiografia não avalia a banda"
    ],
    "correta": 0,
-   "explicacao": "Fora disso: deslizamento.",
+   "explicacao": "O **ângulo phi** normal vai de cerca de **4 a 58 graus**. Acima disso, sugere **deslizamento**, e a bolsa dilatada no estudo contrastado confirma. Erosão se mostra por contraste em torno da banda.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/tc_banda_gastrica_vr.jpg",
@@ -447,15 +463,16 @@
    }
   },
   {
-   "enunciado": "Sinal do O na radiografia frontal com banda gástrica:",
+   "enunciado": "Observe a imagem da banda gástrica. Em outra paciente, com dor e vômitos, a banda aparece na radiografia frontal como um anel aberto. O que isso indica?",
    "opcoes": [
-    "Deslizamento da banda",
-    "Posição normal",
-    "Erosão",
-    "Port desconectado"
+    "Banda rodada por deslizamento",
+    "Banda normal vista de perfil",
+    "Banda rompida por desconexão",
+    "Banda erodida para dentro da luz",
+    "Banda inflada além do necessário"
    ],
    "correta": 0,
-   "explicacao": "Banda vista de frente.",
+   "explicacao": "Normalmente a banda aparece quase de perfil, como **retângulo oblíquo**. Vista como **O**, está rodada, o que indica **deslizamento**. A desconexão se vê no tubo, e a erosão, no estudo contrastado.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/tc_banda_gastrica_vr.jpg",
@@ -466,15 +483,16 @@
    }
   },
   {
-   "enunciado": "Contraste contornando a banda dentro do lúmen gástrico:",
+   "enunciado": "Observe a imagem da banda gástrica. Paciente com banda voltou a ganhar peso e tem infecção no port. O estudo mostra contraste contornando a banda dentro da luz. O que ocorreu?",
    "opcoes": [
-    "Erosão intraluminal",
-    "Deslizamento",
-    "Normal",
-    "Estenose"
+    "Erosão da banda para a luz",
+    "Deslizamento anterior da banda",
+    "Dilatação simples da bolsa",
+    "Estenose do estoma da banda",
+    "Desconexão do tubo do port"
    ],
    "correta": 0,
-   "explicacao": "Erosão.",
+   "explicacao": "Contraste **em torno da banda dentro do lúmen** define **erosão**. Perda do efeito restritivo e infecção tardia do port são pistas clínicas. O tratamento é a retirada.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/tc_banda_gastrica_vr.jpg",
@@ -485,15 +503,16 @@
    }
   },
   {
-   "enunciado": "Radiografia (imagem): banda gástrica com câmara paraesternal. Essa câmara serve para:",
+   "enunciado": "Observe a radiografia com banda gástrica e câmara subcutânea paraesternal. O que acontece quando se injeta solução salina nessa câmara?",
    "opcoes": [
-    "Ajustar o calibre da banda",
-    "Drenar a bile",
-    "Alimentação enteral",
-    "Medir pressão"
+    "A banda infla e o estoma estreita",
+    "A banda esvazia e o estoma alarga",
+    "O estômago enche e a bolsa distende",
+    "O balão intragástrico aumenta de volume",
+    "O contraste chega ao jejuno proximal"
    ],
    "correta": 0,
-   "explicacao": "Port de ajuste.",
+   "explicacao": "A **câmara (port)** comunica com o balão interno da banda e permite **ajustar o calibre** do estoma: mais líquido, mais restrição. Não tem comunicação com a luz do estômago.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/rx_banda_gastrica_port.jpg",
@@ -504,15 +523,16 @@
    }
   },
   {
-   "enunciado": "Complicação do sistema da banda vista na radiografia:",
+   "enunciado": "Observe a radiografia com banda gástrica e câmara. Paciente perdeu a sensação de restrição, e o ajuste não funciona. O que procurar na radiografia simples?",
    "opcoes": [
-    "Desconexão ou ruptura do tubo do port",
-    "Úlcera marginal",
-    "Hérnia de Petersen",
-    "Dumping"
+    "Descontinuidade do tubo de conexão",
+    "Contraste retido na bolsa gástrica",
+    "Espessamento da parede do estômago",
+    "Líquido livre em torno do baço",
+    "Aumento da densidade do fígado"
    ],
    "correta": 0,
-   "explicacao": "Port e tubo.",
+   "explicacao": "**Desconexão ou ruptura do tubo** causa vazamento do líquido e perda da restrição, e aparece como **falha no trajeto** radiopaco. A radiografia também mostra inversão ou rotação da câmara.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/rx_banda_gastrica_port.jpg",
@@ -523,15 +543,16 @@
    }
   },
   {
-   "enunciado": "Deslizamento da banda gástrica é urgência porque:",
+   "enunciado": "Observe a TC com banda gástrica. Se o estômago distal subir pela banda e a paciente tiver dor contínua, por que se deve desinflar e operar com urgência?",
    "opcoes": [
-    "Pode levar à isquemia da bolsa herniada",
-    "Causa só náusea",
-    "É sempre assintomático",
-    "Causa colelitíase"
+    "Há risco de isquemia da bolsa herniada",
+    "Há risco de carcinoma da bolsa herniada",
+    "Há risco de embolia pelo líquido da banda",
+    "Há risco de dumping por esvaziamento rápido",
+    "Há risco de obstrução da via biliar"
    ],
    "correta": 0,
-   "explicacao": "Isquemia.",
+   "explicacao": "No **deslizamento**, o estômago hernia pela banda, distende e pode sofrer **isquemia, necrose e perfuração**. Dor contínua é sinal de alarme. Esvaziar a banda é a primeira medida.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios",
    "img": {
     "src": "img/tc_banda_gastrica_vr.jpg",
@@ -542,135 +563,146 @@
    }
   },
   {
-   "enunciado": "Fundoplicatura de Nissen produz no estudo contrastado:",
+   "enunciado": "Paciente bariátrico tem também cirurgia antirrefluxo antiga. O estudo mostra falha lisa no fundo, atravessada pelo esôfago distal afilado, abaixo do diafragma. O que fazer com o achado?",
    "opcoes": [
-    "Pseudomassa lisa no fundo com esôfago distal afilado",
-    "Úlcera",
-    "Pregas gigantes",
-    "Alça aferente"
+    "Reconhecer como Nissen normal",
+    "Biopsiar como tumor do fundo",
+    "Dilatar como estenose péptica",
+    "Operar como hérnia recidivada",
+    "Tratar como variz do fundo"
    ],
    "correta": 0,
-   "explicacao": "Normal.",
+   "explicacao": "A **pseudomassa** lisa com esôfago distal afilado é a **Nissen íntegra**. A história cirúrgica evita biópsia desnecessária. Na dúvida, a TC mostra o envoltório e afasta massa ou varizes.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios"
   },
   {
-   "enunciado": "Fundoplicatura deslizada:",
+   "enunciado": "Estudo contrastado após Nissen mostra bolsa gástrica acima e outra abaixo de um estreitamento, em ampulheta. A junção esofagogástrica está acima do envoltório. Como descrever?",
    "opcoes": [
-    "Aspecto em ampulheta com estômago acima e abaixo do envoltório",
-    "Envoltório intacto normal",
-    "Hérnia de Petersen",
-    "Úlcera marginal"
+    "Válvula deslizada sobre o estômago",
+    "Válvula íntegra em posição habitual",
+    "Válvula desfeita, sem envoltório",
+    "Válvula muito apertada no esôfago",
+    "Válvula migrada inteira ao tórax"
    ],
    "correta": 0,
-   "explicacao": "Slipped Nissen.",
+   "explicacao": "No **slipped Nissen**, o envoltório passa a comprimir o **corpo gástrico**, com estômago **acima e abaixo**. Válvula apertada estreita o esôfago, sem bolsa gástrica acima, e a desfeita perde a pseudomassa.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios"
   },
   {
-   "enunciado": "Vagotomia associa-se a:",
+   "enunciado": "Paciente com vagotomia troncular tem plenitude e massa gástrica mosqueada. Qual sequência explica os achados?",
    "opcoes": [
-    "Esvaziamento gástrico lento e bezoar",
-    "Diarreia sanguinolenta",
-    "Pancreatite",
-    "Colecistite"
+    "Atonia, retenção e formação de bezoar",
+    "Hiperacidez, úlcera e formação de tumor",
+    "Trânsito rápido, diarreia e intussuscepção",
+    "Refluxo biliar, metaplasia e pólipo",
+    "Estase venosa, varizes e sangramento"
    ],
    "correta": 0,
-   "explicacao": "Atonia.",
+   "explicacao": "A **vagotomia** abole a trituração antral e o relaxamento do piloro, com **esvaziamento lento**, retenção e **bezoar**. Por isso se associa a piloroplastia ou outra drenagem.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios"
   },
   {
-   "enunciado": "Síndrome de dumping:",
+   "enunciado": "Vinte minutos após comer doces, paciente gastrectomizado tem taquicardia, sudorese e diarreia. O que o estudo de esvaziamento deve mostrar?",
    "opcoes": [
-    "Esvaziamento rápido para o jejuno após gastrectomia",
-    "Obstrução da alça aferente",
-    "Úlcera marginal",
-    "Hérnia interna"
+    "Passagem muito rápida ao jejuno",
+    "Retenção gástrica além de quatro horas",
+    "Refluxo para a alça aferente dilatada",
+    "Passagem normal com estenose ileal",
+    "Retorno do contraste para o esôfago"
    ],
    "correta": 0,
-   "explicacao": "Clínica.",
+   "explicacao": "O **dumping** resulta do **esvaziamento rápido** de conteúdo hiperosmolar no jejuno, com deslocamento de líquido e liberação de hormônios. Na forma tardia há hipoglicemia reativa.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios"
   },
   {
-   "enunciado": "Deficiência nutricional típica após gastrectomia total:",
+   "enunciado": "Quatro anos após gastrectomia total sem suplementação, paciente tem parestesias e anemia macrocítica. Qual deficiência e mecanismo?",
    "opcoes": [
-    "Vitamina B12",
-    "Vitamina K isolada",
-    "Sódio",
-    "Potássio"
+    "Vitamina B12, por falta de fator intrínseco",
+    "Vitamina B12, por ressecção do íleo terminal",
+    "Ferro, por falta de sais biliares no duodeno",
+    "Ácido fólico, por falta de fator intrínseco",
+    "Vitamina K, por excesso de ácido gástrico"
    ],
    "correta": 0,
-   "explicacao": "Fator intrínseco.",
+   "explicacao": "As **células parietais** produzem **fator intrínseco**, necessário para absorver a **B12** no íleo. Os estoques duram anos, daí a demora. A RM de coluna pode mostrar degeneração combinada subaguda.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios"
   },
   {
-   "enunciado": "Exame inicial para vazamento no pós-operatório imediato:",
+   "enunciado": "No 1º dia após bypass, há taquicardia e suspeita de vazamento. Se o estudo fluoroscópico for o exame escolhido, com qual contraste começar e por quê?",
    "opcoes": [
-    "Estudo contrastado com hidrossolúvel",
-    "Enema baritado",
-    "US",
-    "RM"
+    "Hidrossolúvel, reabsorvido se vazar",
+    "Bário denso, mais visível se vazar",
+    "Bário diluído, estéril no peritônio",
+    "Ar ambiente, sem risco de alergia",
+    "Metilcelulose, inerte no peritônio"
    ],
    "correta": 0,
-   "explicacao": "Hidrossolúvel primeiro.",
+   "explicacao": "O **hidrossolúvel** é reabsorvido e não causa peritonite como o **bário**. O exame negativo não exclui vazamento, e a TC com contraste oral acrescenta coleções e avalia a parte excluída.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios"
   },
   {
-   "enunciado": "Pelas indicações ASMBS/IFSO 2022, a cirurgia bariátrica é recomendada com IMC:",
+   "enunciado": "Paciente com IMC de 37 kg/m² e nenhuma comorbidade pergunta se tem indicação de cirurgia bariátrica. O que dizem ASMBS/IFSO (2022)?",
    "opcoes": [
-    ">35 kg/m², com ou sem comorbidades",
-    "Só >40 kg/m²",
-    "Só >50 kg/m²",
-    "Qualquer IMC"
+    "Recomendada, pois o IMC passa de 35",
+    "Contraindicada, por faltar comorbidade",
+    "Recomendada só com IMC acima de 40",
+    "Recomendada só com IMC acima de 50",
+    "Reservada a quem tem diabetes tipo 2"
    ],
    "correta": 0,
-   "explicacao": "Eisenberg 2022.",
+   "explicacao": "As indicações de 2022 recomendam cirurgia com **IMC acima de 35 kg/m², com ou sem comorbidades**, e substituíram os critérios do NIH de 1991, que exigiam comorbidade entre 35 e 40.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios"
   },
   {
-   "enunciado": "Com doença metabólica e IMC 30-34,9 kg/m², a cirurgia (ASMBS/IFSO 2022):",
+   "enunciado": "Paciente com diabetes tipo 2 de difícil controle tem IMC de 32 kg/m². Segundo ASMBS/IFSO (2022), como fica a cirurgia metabólica?",
    "opcoes": [
     "Deve ser considerada",
-    "É contraindicada",
-    "É obrigatória",
-    "Só em crianças"
+    "É contraindicada formal",
+    "É obrigatória de imediato",
+    "Exige IMC acima de 35",
+    "Exige IMC acima de 40"
    ],
    "correta": 0,
-   "explicacao": "Eisenberg 2022.",
+   "explicacao": "Com **doença metabólica** e IMC de **30 a 34,9 kg/m²**, a cirurgia **deve ser considerada**. Os limiares são menores em asiáticos. Acima de 35, ela é recomendada mesmo sem comorbidade.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios"
   },
   {
-   "enunciado": "Recidiva de carcinoma gástrico após gastrectomia pode aparecer como:",
+   "enunciado": "Dois anos após gastrectomia por carcinoma, a TC mostra espessamento assimétrico na anastomose, linfonodos novos e nódulos no omento. Como interpretar?",
    "opcoes": [
-    "Espessamento na anastomose, linfonodos e carcinomatose",
-    "Redemoinho",
-    "Gás portal",
-    "Calcificação vesicular"
+    "Recidiva local e peritoneal",
+    "Edema pós-operatório tardio",
+    "Úlcera marginal não complicada",
+    "Hérnia interna sem isquemia",
+    "Gastrite por refluxo biliar"
    ],
    "correta": 0,
-   "explicacao": "Recidiva.",
+   "explicacao": "**Espessamento na anastomose, linfonodos novos e nódulos peritoneais** compõem **recidiva**. Edema pós-operatório some em semanas. Alças colabadas simulam espessamento, e distender com água ajuda.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios"
   },
   {
-   "enunciado": "Hérnia interna após bypass costuma ocorrer:",
+   "enunciado": "Dezoito meses após bypass, paciente que perdeu 50 kg tem dor em cólica e mesentério em redemoinho na TC. Por que essa complicação costuma ser tardia?",
    "opcoes": [
-    "Tardiamente, após grande perda de peso",
-    "Só no primeiro dia",
-    "Nunca",
-    "Só após sleeve"
+    "A perda de gordura alarga os defeitos mesentéricos",
+    "A bolsa gástrica cresce e empurra o mesentério",
+    "As aderências densas prendem o intestino delgado",
+    "Os grampos corroem o mesentério ao longo do tempo",
+    "O jejuno se alonga pela dieta rica em fibras"
    ],
    "correta": 0,
-   "explicacao": "Perda de gordura mesentérica.",
+   "explicacao": "A **hérnia interna** surge após grande **perda de peso**, quando a gordura mesentérica some e os defeitos se alargam. A via laparoscópica gera poucas aderências. O **redemoinho** é o sinal de TC mais útil.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios"
   },
   {
-   "enunciado": "Bezoar no coto gástrico associa-se a:",
+   "enunciado": "Endoscopia encontra massa de fibras no coto gástrico de paciente operado há dez anos. Que alteração anatômica deve ser excluída antes de atribuir o achado só à dieta?",
    "opcoes": [
-    "Esvaziamento lento (vagotomia, estenose)",
-    "Dumping",
-    "Pancreatite",
-    "Hérnia"
+    "Estenose da anastomose",
+    "Divertículo do fundo",
+    "Hérnia paraesofágica",
+    "Pâncreas ectópico",
+    "Fístula aortoentérica"
    ],
    "correta": 0,
-   "explicacao": "Estase.",
+   "explicacao": "O **bezoar** no coto depende de **esvaziamento lento**, por vagotomia ou **estenose da anastomose**. Sem corrigir a causa, recidiva. A estenose pode ser péptica ou tumoral, e a biópsia é necessária.",
    "ref": "Gore & Levine — Estômago e duodeno pós-operatórios"
   }
  ],

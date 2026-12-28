@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Alterações diversas do estômago e do duodeno.\n- Lackey AH, Sesti J. Paraesophageal Hernias with Perforation. Thorac Surg Clin. 2024;34(4):371-376. doi:10.1016/j.thorsurg.2024.06.003\n- Sapkota D, Adhikari BB, Shrestha A, Katwal S. Evaluating aortomesenteric parameters in a tertiary center of Nepal for superior mesenteric artery syndrome diagnosis and risk factors: cross-sectional study. Ann Med Surg (Lond). 2024;86(5):2612-2618. doi:10.1097/MS9.0000000000001962\n- Waheed KB, Shah WJ, Jamal A, et al. Superior mesenteric artery syndrome: An often overlooked cause of abdominal pain! Saudi Med J. 2021;42(10):1145-1148. doi:10.15537/smj.2021.42.10.20210509\n",
  "questoes": [
   {
-   "enunciado": "TC (imagem): estrutura posterior ao fundo gástrico preenchida por contraste oral. Diagnóstico:",
+   "enunciado": "Observe a TC com formação posterior ao fundo gástrico preenchida pelo contraste oral. Qual dado da imagem prova que não se trata de cisto ou massa adrenal?",
    "opcoes": [
-    "Divertículo gástrico",
-    "Adenoma adrenal",
-    "Baço acessório",
-    "Pseudocisto pancreático"
+    "Contraste oral no seu interior",
+    "Situação posterior ao fundo",
+    "Contorno liso e bem definido",
+    "Tamanho menor que o do rim",
+    "Proximidade com o pilar esquerdo"
    ],
    "correta": 0,
-   "explicacao": "Localização típica, comunica com o fundo.",
+   "explicacao": "O **contraste oral** só entra se houver comunicação com a luz, o que define **divertículo gástrico**. Posição, contorno liso e tamanho são iguais nos nódulos adrenais e cistos, por isso não separam as hipóteses.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/tc_diverticulo_gastrico.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Localização mais comum do divertículo gástrico verdadeiro:",
+   "enunciado": "Observe a TC com divertículo gástrico. Por que o tipo verdadeiro aparece junto à cárdia, na parede posterior, e não no antro?",
    "opcoes": [
-    "Parede posterior do fundo, perto da junção esofagogástrica",
-    "Grande curvatura do corpo",
-    "Antro pré-pilórico",
-    "Pequena curvatura do antro"
+    "A camada longitudinal é mais fraca ali",
+    "A pressão da peristalse é maior ali",
+    "As úlceras pépticas predominam ali",
+    "As aderências do pâncreas tracionam ali",
+    "A mucosa ectópica se concentra ali"
    ],
    "correta": 0,
-   "explicacao": "Justacárdico.",
+   "explicacao": "O **divertículo verdadeiro** contém todas as camadas e fica na **parede posterior do fundo, justacárdico**, onde o apoio muscular e peritoneal é menor. Os do antro são adquiridos, ligados a úlcera, tração ou pressão.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/tc_diverticulo_gastrico.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Principal armadilha do divertículo gástrico na TC:",
+   "enunciado": "Observe a TC com formação posterior ao fundo gástrico. Se ela contivesse apenas líquido, qual seria o erro de interpretação mais provável?",
    "opcoes": [
-    "Simular nódulo adrenal esquerdo",
-    "Simular hérnia de hiato",
-    "Simular cálculo biliar",
-    "Simular aneurisma aórtico"
+    "Nódulo da adrenal esquerda",
+    "Baço acessório no hilo esplênico",
+    "Aneurisma da artéria renal",
+    "Linfonodo do hilo hepático",
+    "Hérnia de Bochdalek direita"
    ],
    "correta": 0,
-   "explicacao": "Pseudomassa adrenal.",
+   "explicacao": "Sem gás ou contraste, o **divertículo gástrico** imita **nódulo adrenal esquerdo**. Identificar a adrenal em separado e repetir com contraste oral ou gás efervescente resolve. Baço acessório realçaria como o baço.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/tc_diverticulo_gastrico.jpg",
@@ -61,15 +64,16 @@
    }
   },
   {
-   "enunciado": "Achado que confirma divertículo gástrico e não lesão adrenal:",
+   "enunciado": "Observe a TC com lesão junto ao fundo gástrico. Em outro paciente, lesão de mesma posição não tem contraste no interior. Qual achado bastaria para confirmar divertículo?",
    "opcoes": [
-    "Gás, nível líquido ou contraste oral no interior",
-    "Realce homogêneo",
-    "Gordura macroscópica",
-    "Calcificação"
+    "Nível de gás e líquido",
+    "Densidade de 25 UH",
+    "Realce fino da parede",
+    "Contorno arredondado",
+    "Estabilidade por um ano"
    ],
    "correta": 0,
-   "explicacao": "Comunica com a luz.",
+   "explicacao": "**Gás, nível líquido ou contraste oral** no interior mostram a comunicação com a luz. Densidade de líquido, parede fina que realça e estabilidade também ocorrem em cisto adrenal ou adenoma.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/tc_diverticulo_gastrico.jpg",
@@ -80,27 +84,29 @@
    }
   },
   {
-   "enunciado": "Divertículos gástricos falsos (adquiridos) localizam-se mais no:",
+   "enunciado": "Bolsa pré-pilórica pequena é vista em paciente com história de úlcera e aderências ao pâncreas. Como classificar?",
    "opcoes": [
-    "Antro/região pré-pilórica",
-    "Fundo posterior",
-    "Cárdia",
-    "Grande curvatura do fundo"
+    "Divertículo falso, adquirido",
+    "Divertículo verdadeiro, congênito",
+    "Divertículo intraluminal, congênito",
+    "Cisto de duplicação, comunicante",
+    "Úlcera ativa, com colar de edema"
    ],
    "correta": 0,
-   "explicacao": "Tração/pulsão.",
+   "explicacao": "Os divertículos **falsos** são adquiridos por **tração ou pulsão** e ficam no **antro ou pré-piloro**. O verdadeiro é justacárdico e posterior. O intraluminal é do duodeno. A úlcera ativa tem edema e pregas convergentes.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "TC (imagem): estrutura com restos alimentares entre a segunda porção do duodeno e a cabeça do pâncreas. Diagnóstico:",
+   "enunciado": "Observe a TC com bolsa contendo restos e gás entre a segunda porção do duodeno e a cabeça do pâncreas. Que lesão pancreática a imita quando faltam gás e restos?",
    "opcoes": [
-    "Divertículo duodenal justapapilar",
-    "Neoplasia cística do pâncreas",
-    "Pseudocisto",
-    "Abscesso"
+    "Neoplasia cística da cabeça",
+    "Lipoma da cabeça do pâncreas",
+    "Pseudoaneurisma da gastroduodenal",
+    "Pâncreas anular completo",
+    "Pancreatite do sulco crônica"
    ],
    "correta": 0,
-   "explicacao": "Periampular.",
+   "explicacao": "O **divertículo justapapilar** cheio de líquido imita **neoplasia cística ou coleção** da cabeça do pâncreas. Lipoma tem gordura, pseudoaneurisma realça como artéria e pâncreas anular é tecido sólido ao redor do duodeno.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/tc_diverticulo_justapapilar.jpg",
@@ -111,15 +117,16 @@
    }
   },
   {
-   "enunciado": "Síndrome de Lemmel:",
+   "enunciado": "Observe a TC com grande divertículo junto à papila. O paciente tem icterícia e colédoco dilatado, sem cálculo nem massa. Qual síndrome explica?",
    "opcoes": [
-    "Obstrução biliar causada por divertículo periampular sem cálculo",
-    "Volvo gástrico",
-    "Compressão duodenal pela AMS",
-    "Fístula aortoentérica"
+    "Lemmel",
+    "Mirizzi",
+    "Bouveret",
+    "Caroli",
+    "Budd-Chiari"
    ],
    "correta": 0,
-   "explicacao": "Divertículo justapapilar.",
+   "explicacao": "A **síndrome de Lemmel** é a obstrução biliar causada pelo **divertículo periampular**, sem cálculo. Mirizzi é cálculo no cístico comprimindo o hepático comum, e Bouveret é cálculo obstruindo o duodeno.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/tc_diverticulo_justapapilar.jpg",
@@ -130,15 +137,16 @@
    }
   },
   {
-   "enunciado": "Complicações associadas ao divertículo justapapilar:",
+   "enunciado": "Observe a TC com divertículo junto à papila. O que melhor explica a associação dessa anatomia com cálculos do colédoco?",
    "opcoes": [
-    "Coledocolitíase, colangite e pancreatite",
-    "Varizes gástricas",
-    "Volvo",
-    "Bezoar gástrico"
+    "Estase biliar e colonização por bactérias",
+    "Hemólise crônica e bile rica em pigmento",
+    "Isquemia da papila e fibrose do esfíncter",
+    "Refluxo gástrico e bile de pH muito baixo",
+    "Hipersecreção de gastrina e bile diluída"
    ],
    "correta": 0,
-   "explicacao": "Relação com a papila.",
+   "explicacao": "O divertículo prejudica a drenagem e favorece **estase e supercrescimento bacteriano**, com **coledocolitíase, colangite e pancreatite**. Também dificulta a canulação na CPRE.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/tc_diverticulo_justapapilar.jpg",
@@ -149,39 +157,42 @@
    }
   },
   {
-   "enunciado": "Perfuração de divertículo duodenal geralmente produz gás:",
+   "enunciado": "Paciente com dor lombar e febre tem espessamento da segunda porção do duodeno. Onde o gás apareceria se um divertículo duodenal tivesse perfurado?",
    "opcoes": [
-    "Retroperitoneal ao redor do duodeno e rim direito",
-    "Sob as cúpulas diafragmáticas",
-    "No mediastino apenas",
-    "Na veia porta"
+    "Ao redor do rim direito",
+    "Entre o fígado e o diafragma",
+    "Na bolsa omental à esquerda",
+    "No mesocólon do sigmoide",
+    "Na parede do ceco e do íleo"
    ],
    "correta": 0,
-   "explicacao": "Retroperitônio.",
+   "explicacao": "A maioria dos divertículos nasce na parede medial do duodeno **retroperitoneal**; a perfuração gera gás em torno do **duodeno e do rim direito**. Gás sob o diafragma sugere perfuração do bulbo ou do estômago.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Sinal do halo/biruta no bário:",
+   "enunciado": "Duodenograma mostra bolsa alongada cheia de bário dentro da luz da segunda porção, contornada por linha radiotransparente fina. Qual a origem da lesão?",
    "opcoes": [
-    "Divertículo duodenal intraluminal",
-    "Úlcera duodenal",
-    "Pâncreas anular",
-    "Hematoma duodenal"
+    "Membrana congênita incompleta",
+    "Úlcera péptica cicatrizada",
+    "Tumor viloso ulcerado",
+    "Hérnia mucosa pela muscular",
+    "Hematoma em organização"
    ],
    "correta": 0,
-   "explicacao": "Membrana congênita.",
+   "explicacao": "O **halo** ou sinal da **biruta** indica **divertículo intraluminal**: uma **membrana duodenal incompleta** alongada pela peristalse, com a parede visível como linha. O divertículo comum é uma hérnia da mucosa para fora da luz.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Estudo contrastado e US (imagem) de menina de 11 anos com massa gástrica móvel e sombra acústica intensa. Diagnóstico:",
+   "enunciado": "Observe o estudo contrastado e o ultrassom de menina de 11 anos com massa gástrica móvel e sombra intensa. Que dado da história deve ser procurado?",
    "opcoes": [
-    "Tricobezoar",
-    "Leiomioma",
-    "Linfoma",
-    "Duplicação gástrica"
+    "Hábito de ingerir cabelo",
+    "Uso de anti-inflamatório",
+    "Perda rápida de peso",
+    "Contato com tuberculose",
+    "Cirurgia gástrica prévia"
    ],
    "correta": 0,
-   "explicacao": "Tricofagia.",
+   "explicacao": "O quadro é de **tricobezoar**, ligado à **tricofagia** e à tricotilomania, em geral em meninas. Cirurgia gástrica prévia é o fator do fitobezoar no adulto. O tratamento inclui remoção e apoio psiquiátrico.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/rf_us_tricobezoar.jpg",
@@ -192,15 +203,16 @@
    }
   },
   {
-   "enunciado": "No US, o tricobezoar mostra:",
+   "enunciado": "Observe o ultrassom de massa gástrica em menina. Por que só a superfície anterior da lesão é vista, sem detalhes profundos?",
    "opcoes": [
-    "Faixa ecogênica arqueada com sombra acústica posterior intensa",
-    "Massa hipoecoica vascularizada",
-    "Cisto anecoico",
-    "Parede em camadas preservadas"
+    "Cabelo e gás refletem quase todo o feixe",
+    "O líquido interno acelera a onda sonora",
+    "A gordura interna absorve todo o feixe",
+    "A parede gástrica está calcificada",
+    "A frequência usada foi baixa demais"
    ],
    "correta": 0,
-   "explicacao": "Superfície refletora.",
+   "explicacao": "O **tricobezoar** forma **arco ecogênico com sombra acústica intensa**, porque a mistura de cabelo e gás reflete o som. A TC mostra a extensão completa, inclusive para o delgado.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/rf_us_tricobezoar.jpg",
@@ -211,15 +223,16 @@
    }
   },
   {
-   "enunciado": "Síndrome de Rapunzel:",
+   "enunciado": "Observe o estudo do estômago com bezoar. Antes da cirurgia, por que é preciso avaliar o delgado em pacientes com essa lesão?",
    "opcoes": [
-    "Tricobezoar que se estende ao duodeno e delgado",
-    "Volvo gástrico em criança",
-    "Bezoar por fármacos",
-    "Corpo estranho metálico"
+    "Pode haver extensão contínua até o jejuno",
+    "Pode haver divertículo de Meckel associado",
+    "Pode haver estenose congênita do jejuno",
+    "Pode haver linfoma ileal sincrônico",
+    "Pode haver má rotação intestinal fixa"
    ],
    "correta": 0,
-   "explicacao": "Extensão.",
+   "explicacao": "A **síndrome de Rapunzel** é o tricobezoar com **cauda** que passa pelo piloro e segue no **delgado**, com risco de obstrução e perfuração. Fragmentos deixados para trás causam nova obstrução.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/rf_us_tricobezoar.jpg",
@@ -230,75 +243,81 @@
    }
   },
   {
-   "enunciado": "Fator de risco clássico para fitobezoar em adultos:",
+   "enunciado": "Homem operado de úlcera há 20 anos tem massa gástrica de fibras vegetais. Qual mecanismo pós-operatório predispõe?",
    "opcoes": [
-    "Gastrectomia parcial/vagotomia",
-    "Úlcera duodenal ativa",
-    "Hérnia de hiato pequena",
-    "Pólipo hiperplásico"
+    "Menor trituração e esvaziamento lento",
+    "Maior acidez e trituração mais rápida",
+    "Refluxo de bile com dissolução da fibra",
+    "Trânsito acelerado do estômago ao cólon",
+    "Excesso de fator intrínseco no antro"
    ],
    "correta": 0,
-   "explicacao": "Esvaziamento alterado.",
+   "explicacao": "**Gastrectomia parcial e vagotomia** reduzem a trituração antral, a acidez e o esvaziamento, o que favorece **fitobezoar**. Diabetes com gastroparesia age de forma parecida.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Aspecto do bezoar na TC:",
+   "enunciado": "TC de idoso com obstrução do delgado mostra, no ponto de transição, massa ovalada na luz com bolhas de gás e sem realce. Qual o diagnóstico mais provável?",
    "opcoes": [
-    "Massa intraluminal mosqueada com gás aprisionado, sem realce",
-    "Espessamento parietal com realce",
-    "Massa submucosa calcificada",
-    "Lesão com gordura e realce"
+    "Bezoar",
+    "Adenocarcinoma",
+    "GIST com cavidade",
+    "Intussuscepção",
+    "Cálculo biliar ectópico"
    ],
    "correta": 0,
-   "explicacao": "Intraluminal.",
+   "explicacao": "O **bezoar** é intraluminal, **mosqueado por gás** e **sem realce**. Tumores realçam e têm ligação com a parede, a intussuscepção contém gordura e vasos mesentéricos, e o íleo biliar tem cálculo com gás na via biliar.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Ao encontrar bezoar obstruindo o íleo, o radiologista deve:",
+   "enunciado": "TC mostra bezoar obstruindo o íleo de paciente gastrectomizado. Que outra informação o cirurgião precisa receber no laudo?",
    "opcoes": [
-    "Procurar outro bezoar no estômago",
-    "Sugerir biópsia",
-    "Ignorar o estômago",
-    "Sugerir PET"
+    "Se há outro bezoar, sobretudo no estômago",
+    "Se há cálculos, sobretudo na vesícula",
+    "Se há varizes, sobretudo no fundo gástrico",
+    "Se há divertículos, sobretudo no sigmoide",
+    "Se há hérnia, sobretudo no hiato esofágico"
    ],
    "correta": 0,
-   "explicacao": "Múltiplos.",
+   "explicacao": "Bezoares podem ser **múltiplos**, e o do delgado muitas vezes se soltou do **estômago**. Deixar um deles para trás causa nova obstrução. Rever também o restante do delgado.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Corpo estranho de maior risco que exige retirada urgente:",
+   "enunciado": "Quatro crianças ingeriram objetos que agora estão no esôfago. Qual objeto exige retirada em caráter de emergência, em poucas horas?",
    "opcoes": [
     "Bateria em disco",
-    "Moeda pequena no estômago",
-    "Botão plástico",
-    "Semente pequena"
+    "Moeda lisa",
+    "Botão de plástico",
+    "Bolinha de gude",
+    "Peça de borracha"
    ],
    "correta": 0,
-   "explicacao": "Necrose por corrente.",
+   "explicacao": "A **bateria em disco** gera corrente que produz base forte e **necrose em cerca de duas horas**. Na radiografia, o duplo contorno (halo) e o degrau de perfil a distinguem da **moeda**, de densidade uniforme.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Ingestão de ímãs múltiplos preocupa porque:",
+   "enunciado": "Criança engoliu dois ímãs em momentos diferentes, e a radiografia os mostra juntos no abdome. Por que a conduta é mais agressiva que para um só?",
    "opcoes": [
-    "Atraem-se através das paredes, causando fístula e perfuração",
-    "São radiotransparentes",
-    "Sempre impactam no piloro",
-    "Causam pancreatite"
+    "Podem prender alças distintas e perfurar",
+    "Podem liberar ácido e queimar a mucosa",
+    "Podem aquecer durante a radiografia",
+    "Podem dissolver e causar intoxicação",
+    "Podem impedir a peristalse por ação elétrica"
    ],
    "correta": 0,
-   "explicacao": "Atração.",
+   "explicacao": "**Ímãs múltiplos** atraem-se através das paredes de alças diferentes, com **necrose por pressão, fístula e perfuração**. Um só costuma passar. Ímãs unidos que não avançam nas radiografias seriadas pedem remoção.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Estudo contrastado (imagem): estômago totalmente intratorácico e invertido. Diagnóstico:",
+   "enunciado": "Observe o estudo contrastado com estômago totalmente no tórax e invertido. Qual defeito anatômico permitiu essa posição?",
    "opcoes": [
-    "Estômago upside-down (hérnia paraesofágica com volvo organoaxial)",
-    "Hérnia de hiato por deslizamento",
-    "Acalasia",
-    "Eventração diafragmática"
+    "Alargamento do hiato com hérnia paraesofágica",
+    "Agenesia da porção central do diafragma",
+    "Rotura traumática da cúpula à direita",
+    "Forame posterior esquerdo do recém-nascido",
+    "Frouxidão isolada do ligamento falciforme"
    ],
    "correta": 0,
-   "explicacao": "Grande hérnia paraesofágica.",
+   "explicacao": "O **estômago upside-down** resulta de grande **hérnia paraesofágica** pelo hiato, com **volvo organoaxial**. O risco é obstrução e isquemia. A hérnia posterior do recém-nascido é a de Bochdalek.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/rx_estomago_upside_down.jpg",
@@ -309,15 +328,16 @@
    }
   },
   {
-   "enunciado": "No volvo organoaxial:",
+   "enunciado": "Observe o estudo do estômago intratorácico. Qual relação entre as curvaturas define que a rotação foi pelo eixo longo do órgão?",
    "opcoes": [
-    "A grande curvatura fica acima da pequena",
-    "O antro fica acima da junção esofagogástrica",
-    "A rotação é em torno do eixo transverso",
-    "É mais comum em crianças"
+    "Grande curvatura acima da pequena",
+    "Pequena curvatura à direita da grande",
+    "Antro acima da junção esofagogástrica",
+    "Fundo abaixo do hemidiafragma esquerdo",
+    "Piloro à esquerda do bulbo duodenal"
    ],
    "correta": 0,
-   "explicacao": "Eixo longo.",
+   "explicacao": "No volvo **organoaxial**, a rotação é no **eixo longo** (da cárdia ao piloro), e a **grande curvatura sobe**. Antro acima da junção esofagogástrica define o tipo **mesenteroaxial**.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/rx_estomago_upside_down.jpg",
@@ -328,63 +348,68 @@
    }
   },
   {
-   "enunciado": "Volvo mesenteroaxial:",
+   "enunciado": "Criança com vômitos agudos tem, no contraste, antro acima da junção esofagogástrica e estômago dobrado sobre si, sem hérnia. Qual tipo de volvo?",
    "opcoes": [
-    "Rotação no eixo transverso, com antro acima da junção esofagogástrica",
-    "Rotação no eixo cárdia-piloro",
-    "Sempre associado a hérnia paraesofágica em idosos",
-    "Tipo mais comum"
+    "Mesenteroaxial",
+    "Organoaxial",
+    "Ileocecal",
+    "Cecal em báscula",
+    "Do intestino médio"
    ],
    "correta": 0,
-   "explicacao": "Eixo transverso.",
+   "explicacao": "No **mesenteroaxial**, a rotação ocorre no **eixo transverso**, e o **antro fica acima da junção esofagogástrica**. É menos comum que o organoaxial no adulto e não depende de hérnia paraesofágica.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Tríade de Borchardt:",
+   "enunciado": "Idosa com dor epigástrica intensa tenta vomitar sem sucesso, e a sonda nasogástrica não progride. Qual o nome da tríade e o exame seguinte?",
    "opcoes": [
-    "Dor epigástrica, ânsia improdutiva e impossibilidade de passar sonda",
-    "Febre, icterícia e dor",
-    "Hematêmese, melena e choque",
-    "Disfagia, perda de peso e anemia"
+    "Borchardt; TC de tórax e abdome",
+    "Charcot; ultrassom de vias biliares",
+    "Beck; ecocardiograma transtorácico",
+    "Whipple; TC de pâncreas trifásica",
+    "Rigler; radiografia em decúbito lateral"
    ],
    "correta": 0,
-   "explicacao": "Volvo agudo.",
+   "explicacao": "A **tríade de Borchardt** indica **volvo gástrico agudo**. A **TC** mostra o tipo, a hérnia e sinais de isquemia. Charcot é da colangite, Beck do tamponamento, e a tríade de Rigler, do íleo biliar.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Achado tomográfico no volvo gástrico que indica cirurgia urgente:",
+   "enunciado": "TC de volvo gástrico em hérnia paraesofágica. Qual conjunto, segundo Lackey e Sesti (2024), exige cirurgia urgente?",
    "opcoes": [
     "Gás extraluminal e líquido mediastinal",
-    "Estômago distendido sem outros achados",
-    "Hérnia de hiato pequena",
-    "Pregas gástricas normais"
+    "Nível líquido no estômago intratorácico",
+    "Compressão leve do lobo inferior esquerdo",
+    "Gordura do omento dentro do saco herniário",
+    "Grande curvatura acima da pequena"
    ],
    "correta": 0,
-   "explicacao": "Lackey 2024.",
+   "explicacao": "**Gás extraluminal, líquido mediastinal e espessamento da parede** sugerem isquemia ou perfuração. Nível líquido, atelectasia leve, omento no saco e inversão das curvaturas podem existir em hérnia crônica sem complicação.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Pista na radiografia de tórax de grande hérnia paraesofágica:",
+   "enunciado": "Radiografia de tórax em idosa assintomática mostra opacidade arredondada atrás do coração com nível de gás e líquido. Qual a causa mais provável?",
    "opcoes": [
-    "Nível hidroaéreo retrocardíaco",
-    "Pneumotórax",
-    "Derrame pleural bilateral",
-    "Alargamento hilar"
+    "Hérnia hiatal volumosa",
+    "Abscesso do lobo médio",
+    "Cisto broncogênico íntegro",
+    "Aneurisma da aorta torácica",
+    "Cisto do pericárdio direito"
    ],
    "correta": 0,
-   "explicacao": "Estômago no tórax.",
+   "explicacao": "O **nível hidroaéreo retrocardíaco** é a pista da **hérnia paraesofágica** grande, com o estômago no mediastino. Abscesso daria febre e outra posição, e cisto íntegro e aneurisma não contêm gás.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Estudo contrastado (imagem) após gastroenteroanastomose por obstrução maligna da saída gástrica: para onde o contraste deve seguir?",
+   "enunciado": "Observe o estudo contrastado após gastroenteroanastomose por tumor da saída gástrica. O que indicaria mau funcionamento da derivação?",
    "opcoes": [
-    "Para a alça jejunal anastomosada",
-    "Pelo piloro para o duodeno",
-    "Para o esôfago",
-    "Para o cólon transverso"
+    "Retenção gástrica sem passagem ao jejuno",
+    "Contraste na alça jejunal após minutos",
+    "Ausência de contraste no bulbo duodenal",
+    "Pregas jejunais visíveis junto ao estômago",
+    "Pequena quantidade de contraste no antro"
    ],
    "correta": 0,
-   "explicacao": "Derivação.",
+   "explicacao": "O contraste deve seguir pela **alça jejunal anastomosada**. Retenção sem passagem sugere edema, estenose ou atonia. A falta de contraste no duodeno é esperada, pois o tumor obstrui essa via.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/rf_obstrucao_saida_gastrica_gastroenterostomia.jpg",
@@ -395,15 +420,16 @@
    }
   },
   {
-   "enunciado": "Principal causa atual de obstrução da saída gástrica em adultos:",
+   "enunciado": "Observe o exame de paciente com obstrução da saída gástrica. O que mudou na epidemiologia das causas em adultos nas últimas décadas?",
    "opcoes": [
-    "Neoplasias",
-    "Úlcera péptica",
-    "Bezoar",
-    "Estenose hipertrófica do adulto"
+    "Neoplasia superou a úlcera péptica",
+    "Úlcera péptica superou a neoplasia",
+    "Crohn superou a neoplasia e a úlcera",
+    "Bezoar superou a neoplasia e a úlcera",
+    "Volvo superou a úlcera péptica"
    ],
    "correta": 0,
-   "explicacao": "Mudança epidemiológica.",
+   "explicacao": "Com o tratamento de H. pylori e os inibidores de bomba, a **neoplasia** (gástrica distal e pancreática) passou a ser a **principal causa** no adulto. A úlcera segue como a principal causa benigna.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/rf_obstrucao_saida_gastrica_gastroenterostomia.jpg",
@@ -414,15 +440,16 @@
    }
   },
   {
-   "enunciado": "Estreitamento pilórico irregular, assimétrico e com ombros sugere:",
+   "enunciado": "Observe o caso de obstrução da saída gástrica. Qual morfologia do canal pilórico pesa a favor de carcinoma em vez de cicatriz de úlcera?",
    "opcoes": [
-    "Neoplasia",
-    "Cicatriz de úlcera",
-    "Estenose hipertrófica do adulto",
-    "Espasmo"
+    "Irregular, assimétrica e com ombros",
+    "Lisa, simétrica e de transição suave",
+    "Curta, concêntrica e com pregas finas",
+    "Variável, que abre com a peristalse",
+    "Alongada, com dupla linha de bário"
    ],
    "correta": 0,
-   "explicacao": "Maligno.",
+   "explicacao": "**Irregularidade, assimetria e ombros** (bordas abruptas) indicam **neoplasia**. Estreitamento liso e simétrico sugere cicatriz péptica, e canal alongado com dupla linha lembra hipertrofia pilórica. A biópsia confirma.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/rf_obstrucao_saida_gastrica_gastroenterostomia.jpg",
@@ -433,15 +460,16 @@
    }
   },
   {
-   "enunciado": "Opções paliativas para obstrução maligna da saída gástrica:",
+   "enunciado": "Observe o caso de obstrução maligna da saída gástrica. Em paciente com expectativa de vida curta e sem condição de cirurgia, qual paliação é preferida?",
    "opcoes": [
-    "Stent duodenal ou gastroenteroanastomose",
-    "Somente sonda nasogástrica",
-    "Fundoplicatura",
-    "Piloroplastia isolada"
+    "Stent duodenal por endoscopia",
+    "Gastrectomia total com linfadenectomia",
+    "Dilatação com balão repetida",
+    "Piloroplastia por via aberta",
+    "Vagotomia com antrectomia"
    ],
    "correta": 0,
-   "explicacao": "Paliação.",
+   "explicacao": "O **stent** alivia mais rápido e com internação curta, e é a escolha quando a sobrevida esperada é curta. A **gastroenteroanastomose** dura mais e se reserva a quem tem melhor prognóstico.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/rf_obstrucao_saida_gastrica_gastroenterostomia.jpg",
@@ -452,15 +480,16 @@
    }
   },
   {
-   "enunciado": "TC sagital (imagem) de jovem magro com vômitos: ângulo muito fechado entre aorta e AMS. Diagnóstico:",
+   "enunciado": "Observe a TC sagital de jovem magro com vômitos e ângulo muito fechado entre a aorta e a artéria mesentérica superior. O que ainda é preciso ver para sustentar a síndrome?",
    "opcoes": [
-    "Síndrome da artéria mesentérica superior",
-    "Pâncreas anular",
-    "Má rotação com volvo",
-    "Hematoma duodenal"
+    "Duodeno proximal dilatado",
+    "Veia renal direita dilatada",
+    "Pâncreas com ducto dilatado",
+    "Jejuno distal dilatado",
+    "Aorta com calcificações"
    ],
    "correta": 0,
-   "explicacao": "Wilkie.",
+   "explicacao": "A **síndrome da AMS (Wilkie)** exige **dilatação do duodeno proximal** ao cruzamento, além de ângulo e distância reduzidos. Ângulo fechado isolado é comum em magros. A veia comprimida nesse espaço é a renal **esquerda**.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/tc_wilkie.jpg",
@@ -471,15 +500,16 @@
    }
   },
   {
-   "enunciado": "Porção do duodeno comprimida na síndrome da AMS:",
+   "enunciado": "Observe a TC do paciente com compressão entre a aorta e a artéria mesentérica superior. Qual segmento intestinal cruza esse espaço?",
    "opcoes": [
-    "Terceira",
-    "Primeira",
-    "Segunda",
-    "Bulbo"
+    "Terceira porção do duodeno",
+    "Primeira porção do duodeno",
+    "Segunda porção do duodeno",
+    "Primeira alça do jejuno",
+    "Quarta porção do duodeno"
    ],
    "correta": 0,
-   "explicacao": "Entre aorta e AMS.",
+   "explicacao": "A **terceira porção** cruza a linha média entre a **aorta** e a **AMS**. A segunda é lateral, junto à cabeça do pâncreas, e a quarta sobe à esquerda da aorta.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/tc_wilkie.jpg",
@@ -490,15 +520,16 @@
    }
   },
   {
-   "enunciado": "Posição que alivia a obstrução na síndrome da AMS:",
+   "enunciado": "Observe a TC do paciente com síndrome da artéria mesentérica superior. Por que a posição genupeitoral alivia os vômitos?",
    "opcoes": [
-    "Decúbito ventral ou genupeitoral",
-    "Decúbito dorsal",
-    "Trendelenburg",
-    "Sentado"
+    "Afasta a raiz do mesentério da aorta",
+    "Aproxima a raiz do mesentério da aorta",
+    "Aumenta o tônus do piloro e do antro",
+    "Reduz o fluxo da artéria mesentérica",
+    "Esvazia a veia renal esquerda"
    ],
    "correta": 0,
-   "explicacao": "Desloca a raiz do mesentério.",
+   "explicacao": "**Decúbito ventral ou genupeitoral** deixa o mesentério cair para a frente, **abre o ângulo** e descomprime o duodeno. O decúbito dorsal piora a compressão.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/tc_wilkie.jpg",
@@ -509,15 +540,16 @@
    }
   },
   {
-   "enunciado": "Critério tomográfico mais robusto para síndrome da AMS:",
+   "enunciado": "Observe a TC de jovem com dor e vômitos. Qual conjunto sustenta melhor a síndrome da artéria mesentérica superior, conforme Waheed et al. (2021)?",
    "opcoes": [
-    "Ângulo e distância reduzidos com dilatação duodenal proximal",
-    "Ângulo reduzido isolado",
-    "Distância reduzida isolada",
-    "IMC baixo"
+    "Ângulo e distância reduzidos com duodeno dilatado",
+    "Ângulo reduzido isolado, em paciente magro",
+    "Distância reduzida isolada, com duodeno normal",
+    "Duodeno dilatado, com ângulo e distância normais",
+    "Estômago cheio, com ângulo e distância normais"
    ],
    "correta": 0,
-   "explicacao": "Waheed 2021.",
+   "explicacao": "O padrão sugestivo exige **ângulo e distância reduzidos com dilatação duodenal proximal**, visto em cerca de 5% dos casos da série. Medida isolada não fecha o diagnóstico, pois varia com o IMC.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno",
    "img": {
     "src": "img/tc_wilkie.jpg",
@@ -528,99 +560,107 @@
    }
   },
   {
-   "enunciado": "Valores médios normais aproximados do ângulo e da distância aortomesentéricos na TC (Sapkota 2024):",
+   "enunciado": "TC de adulto com IMC normal mede ângulo aortomesentérico de 52° e distância de 16 mm. Frente à série de Sapkota et al. (2024), como interpretar?",
    "opcoes": [
-    "54° e 16 mm",
-    "15° e 5 mm",
-    "90° e 30 mm",
-    "25° e 8 mm"
+    "Valores próximos da média normal",
+    "Ambos reduzidos, típicos de Wilkie",
+    "Ângulo reduzido com distância normal",
+    "Ângulo normal com distância reduzida",
+    "Ambos muito acima da média normal"
    ],
    "correta": 0,
-   "explicacao": "Correlacionam com IMC.",
+   "explicacao": "Nos 189 adultos da série, a média foi de **54° ± 8,5°** e **16,3 ± 3,4 mm**, com correlação positiva com o IMC. Os valores do paciente são normais e não apoiam compressão.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Fator predisponente clássico da síndrome da AMS:",
+   "enunciado": "Adolescente passa a vomitar três semanas após correção cirúrgica de escoliose. Qual o mecanismo da obstrução duodenal?",
    "opcoes": [
-    "Perda rápida de peso ou correção cirúrgica de escoliose",
-    "Obesidade",
-    "Gestação",
-    "Cirrose"
+    "Alongamento do tronco fecha o ângulo da AMS",
+    "Hematoma da parede ocupa a luz do duodeno",
+    "Aderência peritoneal prende o jejuno proximal",
+    "Parafuso perfura a segunda porção do duodeno",
+    "Íleo adinâmico dilata apenas o cólon direito"
    ],
    "correta": 0,
-   "explicacao": "Perda do coxim gorduroso.",
+   "explicacao": "A **correção de escoliose** alonga a coluna e reduz o **ângulo aortomesentérico**, e a perda de peso pós-operatória diminui a gordura ao redor. O resultado é a **síndrome da AMS**.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Gás linear na parede gástrica em paciente pouco sintomático após vômitos:",
+   "enunciado": "Paciente vomitou por horas, está bem, e a TC mostra faixas finas de gás na parede gástrica, sem espessamento. Por que não operar?",
    "opcoes": [
-    "Enfisema gástrico",
-    "Gastrite enfisematosa",
-    "Isquemia gástrica",
-    "Perfuração"
+    "É enfisema por lesão mecânica da mucosa",
+    "É gastrite por germe produtor de gás",
+    "É gás portal por isquemia mesentérica",
+    "É perfuração tamponada pelo omento",
+    "É pneumatose por necrose da parede"
    ],
    "correta": 0,
-   "explicacao": "Benigno.",
+   "explicacao": "O **enfisema gástrico** decorre de ruptura mecânica da mucosa por pressão, com gás **linear**, parede fina e bom estado geral, e regride com suporte. A forma infecciosa tem parede espessa, gás bolhoso e sepse.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Gás bolhoso em parede gástrica espessada, paciente séptico após ingestão cáustica:",
+   "enunciado": "Paciente em sepse três dias após ingerir cáustico tem parede gástrica espessada com gás bolhoso. Qual o diagnóstico e o que torna o prognóstico reservado?",
    "opcoes": [
-    "Gastrite enfisematosa",
-    "Enfisema gástrico",
-    "Bezoar",
-    "Varizes"
+    "Gastrite enfisematosa; infecção com necrose",
+    "Enfisema gástrico; ruptura simples da mucosa",
+    "Pneumatose cística; cistos de gás crônicos",
+    "Divertículo roto; gás no retroperitônio",
+    "Bezoar infectado; gás preso entre as fibras"
    ],
    "correta": 0,
-   "explicacao": "Infecção.",
+   "explicacao": "**Gastrite enfisematosa** é infecção da parede por germes produtores de gás, favorecida por cáusticos, com mortalidade alta. Gás portal pode coexistir. No enfisema simples, não há sepse nem espessamento.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Varizes gástricas isoladas no fundo sem varizes esofágicas sugerem:",
+   "enunciado": "Paciente com pancreatite crônica tem varizes volumosas no fundo gástrico, fígado normal e esôfago sem varizes. Qual vaso deve ser examinado?",
    "opcoes": [
-    "Trombose da veia esplênica",
-    "Cirrose compensada",
-    "Síndrome de Budd-Chiari",
-    "Insuficiência cardíaca"
+    "Veia esplênica",
+    "Veia renal esquerda",
+    "Veia hepática direita",
+    "Veia cava inferior",
+    "Veia gonadal esquerda"
    ],
    "correta": 0,
-   "explicacao": "Hipertensão portal sinistra.",
+   "explicacao": "**Varizes isoladas do fundo** indicam **hipertensão portal segmentar (sinistra)** por **trombose da veia esplênica**, comum em pancreatite e câncer de pâncreas. O sangue desvia pelas gástricas curtas. A esplenectomia resolve.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Shunt que permite tratamento das varizes gástricas por BRTO:",
+   "enunciado": "Varizes do fundo gástrico sangraram, e a TC mostra colateral calibrosa até a veia renal esquerda. Por que essa via interessa ao intervencionista?",
    "opcoes": [
-    "Gastrorrenal",
-    "Esplenorrenal distal cirúrgico",
-    "Portocava",
-    "Umbilical"
+    "Dá acesso para a obliteração retrógrada",
+    "Dá acesso para a embolização da esplênica",
+    "Impede qualquer tratamento endovascular",
+    "Indica trombose da veia renal esquerda",
+    "Indica fístula com a artéria renal"
    ],
    "correta": 0,
-   "explicacao": "Via de acesso.",
+   "explicacao": "O **shunt gastrorrenal** permite chegar às varizes pela veia renal esquerda, ocluir com balão e esclerosar (**BRTO**). A TC deve descrever calibre e trajeto. O tratamento pode aumentar a pressão portal.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Fístula aortoentérica secundária ocorre mais:",
+   "enunciado": "Paciente com enxerto aórtico há oito anos tem hematêmese. Qual segmento intestinal deve ser examinado na TC e por quê?",
    "opcoes": [
-    "Na terceira/quarta porção do duodeno após enxerto aórtico",
-    "No bulbo duodenal",
-    "No cólon sigmoide",
-    "No esôfago cervical"
+    "Terceira porção, pois cruza sobre a aorta",
+    "Segunda porção, pois envolve o pâncreas",
+    "Bulbo, pois recobre a gastroduodenal",
+    "Íleo terminal, pois cruza a ilíaca direita",
+    "Cólon transverso, pois recobre a aorta"
    ],
    "correta": 0,
-   "explicacao": "Prótese.",
+   "explicacao": "A **fístula aortoentérica secundária** afeta sobretudo a **3ª e 4ª porções do duodeno**, encostadas no enxerto. Gás ao redor da prótese, perda do plano gorduroso e parede espessa são pistas. O extravasamento é raro de ver.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   },
   {
-   "enunciado": "Hematoma duodenal intramural em criança sem trauma relatado deve levantar suspeita de:",
+   "enunciado": "Criança de 2 anos tem vômitos biliosos e massa intramural do duodeno, hiperdensa, sem história de trauma. O que a equipe precisa considerar?",
    "opcoes": [
     "Maus-tratos",
-    "Pâncreas anular",
-    "Doença celíaca",
-    "Úlcera"
+    "Duplicação duodenal",
+    "Hemangioma visceral",
+    "Linfoma de Burkitt",
+    "Má rotação intestinal"
    ],
    "correta": 0,
-   "explicacao": "Trauma fechado.",
+   "explicacao": "**Hematoma duodenal** resulta de **trauma fechado** contra a coluna. Sem trauma relatado, impõe investigar **maus-tratos** e lesões associadas. Coagulopatia também deve ser excluída. Duplicação é cística e hipodensa.",
    "ref": "Gore & Levine — Alterações diversas do estômago e do duodeno"
   }
  ],

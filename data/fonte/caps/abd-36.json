@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Intestino delgado: técnicas de exame.\n- Pennazio M, Rondonotti E, Despott EJ, et al. Small-bowel capsule endoscopy and device-assisted enteroscopy for diagnosis and treatment of small-bowel disorders: ESGE Guideline — Update 2022. Endoscopy. 2023;55(1):58-95. doi:10.1055/a-1973-3796\n- Sidhu R, Shiha MG, Carretero C, et al. Performance measures for small-bowel endoscopy: an ESGE Quality Improvement Initiative — Update 2025. Endoscopy. 2025;57(4):366-389. doi:10.1055/a-2522-1995\n- Kucharzik T, Taylor S, Allocca M, et al. ECCO-ESGAR-ESP-IBUS Guideline on Diagnostics and Monitoring of Patients with Inflammatory Bowel Disease: Part 1. J Crohns Colitis. 2025;19(7). doi:10.1093/ecco-jcc/jjaf106\n- Chavannes M, Dolinger MT, Cohen-Mekelburg S, Abraham B. AGA Clinical Practice Update on the Role of Intestinal Ultrasound in Inflammatory Bowel Disease: Commentary. Clin Gastroenterol Hepatol. 2024;22(9):1790-1795.e1. doi:10.1016/j.cgh.2024.04.039\n- Pal P, Kata P, Mateen MA, et al. Intestinal ultrasound for monitoring postoperative Crohn's disease: a systematic review and clinical implications. World J Gastrointest Surg. 2025;17(12):111481. doi:10.4240/wjgs.v17.i12.111481\n- Maaser C, Sturm A, Vavricka SR, et al. ECCO-ESGAR guideline for diagnostic assessment in IBD part 1. J Crohns Colitis. 2019;13(2):144-164. doi:10.1093/ecco-jcc/jjy113\n- Bruining DH, Zimmermann EM, Loftus EV, et al. Consensus recommendations for evaluation, interpretation, and utilization of CT and MR enterography in patients with small bowel Crohn's disease. Radiology. 2018;286(3):776-799. doi:10.1148/radiol.2018171737\n- Lee SS, Kim AY, Yang SK, et al. Crohn disease of the small bowel: comparison of CT enterography, MR enterography, and small-bowel follow-through as diagnostic techniques. Radiology. 2009;251(3):751-761. doi:10.1148/radiol.2513081184\n- Solem CA, Loftus EV, Fletcher JG, et al. Small-bowel imaging in Crohn's disease: a prospective, blinded, 4-way comparison trial. Gastrointest Endosc. 2008;68(2):255-266. doi:10.1016/j.gie.2008.02.017\n- Hara AK, Leighton JA, Heigh RI, et al. Crohn disease of the small bowel: preliminary comparison among CT enterography, capsule endoscopy, small-bowel follow-through, and ileoscopy. Radiology. 2006;238(1):128-134. doi:10.1148/radiol.2381050296\n- Jaffe TA, Gaca AM, Delaney S, et al. Radiation doses from small-bowel follow-through and abdominopelvic MDCT in Crohn's disease. AJR Am J Roentgenol. 2007;189(5):1015-1022. doi:10.2214/AJR.07.2427\n- Barlow JM, Goss BC, Hansel SL, et al. CT enterography: technical and interpretive pitfalls. Abdom Imaging. 2015;40(5):1081-1096. doi:10.1007/s00261-015-0364-5\n",
  "questoes": [
   {
-   "enunciado": "Na radiografia abaixo, o achado que indica que as alças dilatadas são de delgado é:",
+   "enunciado": "Observe a radiografia com alças dilatadas. Qual característica das linhas transversais permite dizer que as alças são de delgado?",
    "opcoes": [
-    "Pregas (válvulas coniventes) que cruzam toda a largura da alça",
-    "Haustrações que não cruzam toda a luz",
-    "Distribuição periférica das alças",
-    "Conteúdo fecal"
+    "Cruzam a alça de um lado ao outro",
+    "Cruzam apenas parte da largura",
+    "São espessas e bem afastadas",
+    "Desaparecem com a distensão leve",
+    "Ocupam só a periferia do abdome"
    ],
    "correta": 0,
-   "explicacao": "Válvulas coniventes cruzam toda a alça; haustrações do cólon não.",
+   "explicacao": "As **válvulas coniventes** cruzam **toda a largura** e são finas e próximas. As **haustrações** do cólon são espessas, afastadas e incompletas. O delgado tende ao centro do abdome.",
    "ref": "Gore & Levine — Delgado: técnicas de exame",
    "img": {
     "src": "img/abd_obstr_delgado_rx.jpg",
@@ -23,39 +24,42 @@
    }
   },
   {
-   "enunciado": "Exame de escolha para confirmar e caracterizar obstrução do delgado:",
+   "enunciado": "Radiografia sugere obstrução do delgado em paciente com dor contínua. O que a TC com contraste venoso acrescenta e muda na conduta imediata?",
    "opcoes": [
-    "TC com contraste venoso",
-    "Trânsito baritado",
-    "Cápsula endoscópica",
-    "Cintilografia com hemácias marcadas"
+    "Causa, nível e sinais de isquemia",
+    "Motilidade, trânsito e tempo cecal",
+    "Biópsia, histologia e tratamento",
+    "Pressão intraluminal e do esfíncter",
+    "Flora, supercrescimento e absorção"
    ],
    "correta": 0,
-   "explicacao": "A TC confirma, localiza e mostra a causa e as complicações.",
+   "explicacao": "A **TC com contraste venoso** confirma, localiza a transição, mostra a **causa** e **sinais de isquemia** ou alça fechada, que indicam cirurgia. O contraste oral positivo é dispensável e atrapalha ver o realce.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Na obstrução aderencial, o trânsito com contraste hidrossolúvel que chega ao cólon em até 24 horas sugere:",
+   "enunciado": "Paciente com obstrução por aderências, sem isquemia, recebeu contraste hidrossolúvel. A radiografia de 24 horas mostra contraste no cólon. O que esse dado prevê?",
    "opcoes": [
-    "Provável resolução com tratamento conservador",
-    "Necessidade de cirurgia imediata",
-    "Isquemia",
-    "Perfuração"
+    "Boa chance de resolver sem cirurgia",
+    "Alta chance de precisar de cirurgia",
+    "Alça fechada com risco de necrose",
+    "Perfuração oculta do íleo terminal",
+    "Obstrução do cólon associada"
    ],
    "correta": 0,
-   "explicacao": "Valor prognóstico do contraste hidrossolúvel.",
+   "explicacao": "Contraste no **cólon em até 24 horas** prediz **resolução com tratamento conservador**. A ausência nesse prazo aumenta a chance de cirurgia. O teste só cabe quando não há isquemia ou estrangulamento.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "No trânsito abaixo, o achado mostrado é:",
+   "enunciado": "Observe o trânsito com segmento estreitado e dilatação a montante. O que a dilatação proximal informa sobre a estenose?",
    "opcoes": [
-    "Estenose de segmento do delgado com dilatação a montante (Crohn)",
-    "Divertículo de Meckel",
-    "Intussuscepção",
-    "Íleo biliar"
+    "Que tem repercussão obstrutiva",
+    "Que é apenas espasmo passageiro",
+    "Que é de origem neoplásica",
+    "Que o segmento está perfurado",
+    "Que o exame foi mal preparado"
    ],
    "correta": 0,
-   "explicacao": "Estenose com dilatação proximal na doença de Crohn.",
+   "explicacao": "**Dilatação a montante** indica estenose **com repercussão**, como na doença de **Crohn** fibroestenosante. Espasmo muda durante o exame e não dilata. Inflamação e fibrose coexistem, e a enterografia avalia a atividade.",
    "ref": "Gore & Levine — Delgado: técnicas de exame",
    "img": {
     "src": "img/abd_crohn_transito.jpg",
@@ -66,135 +70,146 @@
    }
   },
   {
-   "enunciado": "O sinal do barbante (string sign) no íleo terminal no trânsito é típico de:",
+   "enunciado": "O trânsito mostra íleo terminal como fio fino de bário, com alças vizinhas afastadas. No controle após tratamento, o calibre melhorou. O que explica a reversão?",
    "opcoes": [
-    "Doença de Crohn",
-    "Tuberculose miliar",
-    "Linfoma de Burkitt",
-    "Doença celíaca"
+    "Havia espasmo e edema, não só fibrose",
+    "Havia fibrose, que regride com fármacos",
+    "Havia tumor, que regride com corticoide",
+    "Havia aderência, que se desfaz sozinha",
+    "Havia bezoar, que se dissolve sozinho"
    ],
    "correta": 0,
-   "explicacao": "Estreitamento por espasmo/edema ou fibrose no Crohn.",
+   "explicacao": "O **sinal do barbante** no **Crohn** pode vir de **espasmo e edema** (reversível) ou fibrose (fixa). O afastamento de alças reflete espessamento parietal e proliferação da gordura mesentérica.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Principal limitação do trânsito intestinal em relação à TCE/ERM:",
+   "enunciado": "Paciente com Crohn e febre faz trânsito intestinal que mostra ileíte sem outra alteração. Por que pedir enterografia ou TC?",
    "opcoes": [
-    "Não avalia complicações extraentéricas (abscessos, mesentério)",
-    "Não mostra a mucosa",
-    "Exige sonda nasojejunal",
-    "Não usa radiação"
+    "O trânsito perde abscesso e fístula",
+    "O trânsito não mostra o íleo terminal",
+    "O trânsito não detecta estenoses",
+    "O trânsito usa mais radiação que a TC",
+    "O trânsito exige sonda além do Treitz"
    ],
    "correta": 0,
-   "explicacao": "Lee 2009: sensibilidade de 32–37% para complicações extraentéricas no trânsito, contra 100% na TCE/ERM.",
+   "explicacao": "O trânsito avalia a luz e a mucosa, mas teve sensibilidade de só **32 a 37%** para **complicações extraentéricas**, contra **100%** da TC e da RM (Lee, 2009). Para ileíte ativa, os três foram semelhantes.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Na enteróclise convencional, a sonda é posicionada:",
+   "enunciado": "Durante enteróclise, o contraste reflui para o estômago e o paciente vomita. Qual erro de posição da sonda é o mais provável?",
    "opcoes": [
-    "Além do ângulo de Treitz",
-    "No estômago",
-    "No bulbo duodenal",
-    "No íleo terminal"
+    "Ponta antes do ângulo de Treitz",
+    "Ponta além do ângulo de Treitz",
+    "Ponta no íleo terminal",
+    "Ponta no jejuno médio",
+    "Ponta além da válvula ileocecal"
    ],
    "correta": 0,
-   "explicacao": "Sonda nasojejunal distal ao Treitz.",
+   "explicacao": "A ponta deve ficar **além do ângulo de Treitz**, com balão se necessário. Antes dele, a infusão rápida reflui para o estômago, com vômito e risco de **aspiração**, e distende mal o delgado.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Vantagem principal da enteróclise sobre o trânsito:",
+   "enunciado": "Paciente tem dor pós-prandial, trânsito e enterografia oral normais. Por que a enteróclise ainda pode revelar uma aderência?",
    "opcoes": [
-    "Distensão uniforme das alças",
-    "Ausência de radiação",
-    "Não exige fluoroscopia",
-    "Mais confortável"
+    "A infusão distende as alças de forma ativa",
+    "O exame dispensa contraste na luz",
+    "O exame mostra a biópsia da mucosa",
+    "A sonda ultrapassa todas as estenoses",
+    "O jejum prolongado realça a mucosa"
    ],
    "correta": 0,
-   "explicacao": "A infusão controlada distende de modo uniforme.",
+   "explicacao": "A **infusão controlada** gera **distensão uniforme** e sob pressão, que revela estenoses e aderências **de baixo grau** que passam despercebidas com ingestão oral. O preço é o desconforto da sonda.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Na enteróclise de duplo contraste, o segundo meio infundido após o bário é:",
+   "enunciado": "Na enteróclise de duplo contraste, bário é seguido de metilcelulose. Qual a função do segundo agente?",
    "opcoes": [
-    "Metilcelulose",
-    "Ar ambiente",
-    "Gadolínio",
-    "Iodo iônico"
+    "Distender e tornar a luz translúcida",
+    "Neutralizar o ácido antes do bário",
+    "Aumentar a densidade do bário",
+    "Paralisar o peristaltismo do delgado",
+    "Acelerar o esvaziamento gástrico"
    ],
    "correta": 0,
-   "explicacao": "Bário seguido de metilcelulose.",
+   "explicacao": "A **metilcelulose** empurra o bário, que fica aderido à mucosa, e **distende** a alça com transparência, o que permite ver pregas através de alças sobrepostas. Paralisar cabe a glucagon ou escopolamina.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Indicação clássica da enteróclise (convencional ou por TC/RM):",
+   "enunciado": "Paciente tem crises curtas de obstrução a cada poucos meses, com TC normal entre elas. Qual exame do delgado tem indicação clássica nesse caso?",
    "opcoes": [
-    "Obstrução intermitente de baixo grau",
-    "Perfuração livre",
-    "Hemorragia maciça instável",
-    "Apendicite"
+    "Enteróclise por TC ou RM",
+    "Radiografia simples seriada",
+    "Cintilografia com hemácias",
+    "Cápsula endoscópica direta",
+    "Angiografia mesentérica"
    ],
    "correta": 0,
-   "explicacao": "A distensão ativa revela estenoses discretas e aderências.",
+   "explicacao": "A **obstrução intermitente de baixo grau** é a indicação clássica da **enteróclise**, pela distensão ativa. A cápsula direta arrisca **retenção**. As demais não avaliam a luz do delgado.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Contraste oral usado na enterografia por TC:",
+   "enunciado": "Protocolo de enterografia por TC usa cerca de 1,5 L de manitol diluído. Qual propriedade desse agente favorece o exame?",
    "opcoes": [
-    "Neutro (água, PEG, manitol ou bário de baixa densidade)",
-    "Positivo iodado concentrado",
-    "Bário de alta densidade",
-    "Gadolínio oral"
+    "Densidade próxima à da água",
+    "Densidade alta como a do iodo",
+    "Densidade negativa como a do gás",
+    "Absorção rápida pela mucosa",
+    "Captação pela parede inflamada"
    ],
    "correta": 0,
-   "explicacao": "O neutro deixa ver o realce mucoso.",
+   "explicacao": "Os agentes **neutros** (água com aditivo, PEG, manitol, bário de baixa densidade) têm densidade próxima à da **água**, distendem e deixam ver o **realce da mucosa**. A baixa absorção mantém a distensão.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Por que evitar contraste oral positivo na enterografia por TC para Crohn?",
+   "enunciado": "TC de paciente com Crohn foi feita com contraste oral denso. O laudo não descreve hiper-realce da mucosa. Por que não se pode afirmar que não há inflamação?",
    "opcoes": [
-    "Esconde o hiper-realce mucoso",
-    "Causa reação alérgica",
-    "Impede a fase arterial",
-    "Aumenta a dose"
+    "O contraste denso esconde o realce",
+    "O contraste denso reduz a inflamação",
+    "O contraste denso fixa o iodo venoso",
+    "O contraste denso atrasa a fase arterial",
+    "O contraste denso colaba todo o íleo"
    ],
    "correta": 0,
-   "explicacao": "Contraste positivo mascara o realce da parede.",
+   "explicacao": "O **contraste positivo** tem brilho semelhante ao da mucosa realçada e **mascara o hiper-realce**. Espessamento, sinal do pente e coleções ainda podem ser vistos. Em Crohn, prefere-se contraste neutro.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Fase de aquisição típica da enterografia por TC:",
+   "enunciado": "Na enterografia por TC, por que se adquire cerca de 45 a 50 segundos após o contraste venoso?",
    "opcoes": [
-    "Entérica, cerca de 45–50 s",
-    "Sem contraste apenas",
-    "Tardia de 10 min",
-    "Arterial precoce de 15 s"
+    "É o pico de realce da parede do delgado",
+    "É o pico de realce do fígado normal",
+    "É o pico de realce da aorta e ramos",
+    "É o início da excreção pelos rins",
+    "É o momento da distensão máxima"
    ],
    "correta": 0,
-   "explicacao": "Fase entérica, com pico de realce mural.",
+   "explicacao": "A **fase entérica** (45 a 50 s) coincide com o **pico de realce mural**, entre a arterial tardia e a portal (cerca de 70 s). Isso aumenta o contraste entre parede inflamada e normal.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "O sinal do pente na TCE corresponde a:",
+   "enunciado": "TC de Crohn mostra linhas paralelas densas no mesentério, perpendiculares à alça ileal espessada. O que são e o que indicam?",
    "opcoes": [
-    "Vasa recta ingurgitados no mesentério",
-    "Pólipos múltiplos",
-    "Fístulas entéricas",
-    "Gordura proliferada"
+    "Vasa recta dilatados; doença ativa",
+    "Vasa recta trombosados; necrose",
+    "Linfonodos em fila; tuberculose",
+    "Trajetos fistulosos; perfuração",
+    "Bandas de fibrose; doença inativa"
    ],
    "correta": 0,
-   "explicacao": "Hiperemia mesentérica no Crohn ativo.",
+   "explicacao": "O **sinal do pente** são **vasa recta ingurgitados**, por hiperemia, e indica **atividade**. Fístulas são trajetos realçados que saem da alça para outro órgão. Bandas de fibrose não têm esse arranjo regular.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Na imagem abaixo (TC e RM), o achado no íleo terminal é:",
+   "enunciado": "Observe a TC e a RM do íleo terminal. Além do espessamento, qual achado aponta inflamação ativa e não sequela?",
    "opcoes": [
-    "Espessamento parietal e realce do íleo terminal (Crohn)",
-    "Divertículo de Meckel",
-    "Intussuscepção",
-    "Linfoma difuso"
+    "Realce aumentado da parede",
+    "Gordura na submucosa",
+    "Perda das haustrações",
+    "Calcificação da parede",
+    "Atrofia das pregas ileais"
    ],
    "correta": 0,
-   "explicacao": "Ileíte terminal no Crohn.",
+   "explicacao": "**Hiper-realce mural**, edema em T2, restrição à difusão e sinal do pente indicam **atividade** na ileíte de **Crohn**. **Gordura submucosa** sugere doença crônica.",
    "ref": "Gore & Levine — Delgado: técnicas de exame",
    "img": {
     "src": "img/abd_crohn_ileite.jpg",
@@ -205,51 +220,55 @@
    }
   },
   {
-   "enunciado": "Armadilha técnica da enterografia por TC:",
+   "enunciado": "Enterografia por TC mostra segmento jejunal com parede de 5 mm e luz colabada, sem alteração da gordura vizinha. Como evitar um falso-positivo?",
    "opcoes": [
-    "Alça colapsada simulando espessamento",
-    "Contraste neutro realça demais",
-    "Fase entérica muito tardia",
-    "Excesso de distensão"
+    "Comparar com alças distendidas e outras fases",
+    "Medir a parede somente no segmento colabado",
+    "Comparar com a espessura da parede gástrica",
+    "Repetir o exame com contraste oral denso",
+    "Considerar anormal acima de 3 mm sempre"
    ],
    "correta": 0,
-   "explicacao": "Barlow 2015: alças colapsadas e peristaltismo.",
+   "explicacao": "**Alças colapsadas e peristaltismo** simulam espessamento (Barlow, 2015). Medir em alça distendida, rever outra fase ou o cine-RM e buscar sinais associados evita o erro. O jejuno normal também realça mais que o íleo.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Indicação da TC multifásica do delgado:",
+   "enunciado": "Paciente com sangramento obscuro e endoscopias normais fará TC do delgado. Por que são necessárias várias fases?",
    "opcoes": [
-    "Sangramento do delgado",
-    "Doença celíaca",
-    "Constipação crônica",
-    "Esofagite"
+    "Para ver o contraste na luz mudar no tempo",
+    "Para medir a densidade da medula óssea",
+    "Para calcular o volume do fígado e do baço",
+    "Para reduzir a dose total de radiação",
+    "Para dispensar o contraste venoso"
    ],
    "correta": 0,
-   "explicacao": "Fases sem contraste, arterial, entérica e tardia.",
+   "explicacao": "A **TC multifásica** (sem contraste, arterial, entérica e tardia) mostra foco que **aparece e se modifica** entre as fases, e caracteriza angiectasia, malformação e tumor. A fase sem contraste separa material denso pré-existente.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Principal vantagem da enterografia por RM sobre a por TC:",
+   "enunciado": "Mulher de 19 anos com Crohn precisará de controles por décadas. Qual a principal vantagem da enterografia por RM sobre a TC nesse caso?",
    "opcoes": [
-    "Ausência de radiação",
-    "Menor tempo de exame",
-    "Maior disponibilidade",
-    "Menor custo"
+    "Dispensa radiação ionizante",
+    "Dura menos tempo no aparelho",
+    "Tem maior resolução espacial",
+    "Dispensa preparo da luz intestinal",
+    "Tem menos artefato de movimento"
    ],
    "correta": 0,
-   "explicacao": "Preferida em jovens e exames repetidos.",
+   "explicacao": "A **RM não usa radiação**, o que pesa em jovens com exames repetidos, e acrescenta T2, difusão e cine. A TC é mais rápida, com maior resolução espacial e menos movimento, e é preferida na urgência.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Na imagem abaixo (enteróclise por RM), observa-se:",
+   "enunciado": "Observe a enteróclise por RM com segmentos espessados e realçados entre alças normais. Como esse padrão distingue Crohn de retocolite?",
    "opcoes": [
-    "Segmentos de delgado espessados e com realce entre alças normais (Crohn)",
-    "Pneumatose",
-    "Obstrução por bridas",
-    "Hérnia interna"
+    "O acometimento é salteado",
+    "O acometimento é contínuo",
+    "O acometimento é só do reto",
+    "O acometimento é só da mucosa",
+    "O acometimento poupa o íleo"
    ],
    "correta": 0,
-   "explicacao": "Acometimento descontínuo no Crohn.",
+   "explicacao": "O **acometimento descontínuo** do delgado é típico de **Crohn**, que é transmural. A **retocolite** começa no reto, é contínua e fica na mucosa do cólon, com possível ileíte de refluxo.",
    "ref": "Gore & Levine — Delgado: técnicas de exame",
    "img": {
     "src": "img/abd_crohn_ere.jpg",
@@ -260,15 +279,16 @@
    }
   },
   {
-   "enunciado": "Sequência da ERM útil para motilidade:",
+   "enunciado": "Segmento ileal curto parece estreito na RM. Qual sequência ajuda a decidir entre contração e estenose fixa?",
    "opcoes": [
-    "Cine-RM",
-    "DWI",
-    "T1 pré-contraste",
-    "Spin-eco convencional"
+    "Cine da mesma alça",
+    "Difusão com b alto",
+    "T1 com saturação de gordura",
+    "T2 com cortes espessos",
+    "T1 em fase e fora de fase"
    ],
    "correta": 0,
-   "explicacao": "Cine mostra peristaltismo e segmentos rígidos.",
+   "explicacao": "O **cine-RM** mostra a alça ao longo do tempo: contração **abre e fecha**, e estenose permanece fixa, com motilidade reduzida. Difusão e T1 pós-contraste avaliam inflamação.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
@@ -292,219 +312,237 @@
    }
   },
   {
-   "enunciado": "Segundo Lee et al. (2009), para complicações extraentéricas do Crohn, a sensibilidade do trânsito comparada à TCE/ERM foi:",
+   "enunciado": "No estudo de Lee et al. (2009), trânsito, TC e RM tiveram acurácia semelhante para ileíte ativa. Em que ponto o trânsito foi claramente inferior?",
    "opcoes": [
-    "Muito menor (32–37% vs 100%)",
-    "Igual",
-    "Maior",
-    "Não avaliada"
+    "Complicações fora da alça, 32 a 37%",
+    "Complicações fora da alça, 83 a 100%",
+    "Úlceras aftoides iniciais, 32 a 37%",
+    "Estenose do íleo terminal, 53%",
+    "Ileíte terminal ativa, 65%"
    ],
    "correta": 0,
-   "explicacao": "TCE e ERM 100%; trânsito 32–37%.",
+   "explicacao": "Para **fístulas e abscessos**, a sensibilidade do trânsito foi de **32 a 37%**, contra **100%** na TC e na RM. Na ileíte ativa, as áreas sob a curva foram de 0,88 a 0,95. Os 53% e 65% vêm de Solem (2008).",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "No estudo de Solem et al. (2008), o método mais sensível (mas menos específico) foi:",
+   "enunciado": "No estudo de Solem et al. (2008) sobre Crohn do delgado, a cápsula e a TC tiveram a mesma sensibilidade, de 83%. Qual foi a limitação da cápsula?",
+   "opcoes": [
+    "Especificidade menor, de 53%",
+    "Especificidade menor, de 83%",
+    "Retenção em 53% dos pacientes",
+    "Leitura inviável em 65% dos casos",
+    "Falha em ver o íleo em 74%"
+   ],
+   "correta": 0,
+   "explicacao": "A **cápsula** teve **especificidade de 53%**, com lesões mínimas que não são Crohn. Além disso, **17%** dos pacientes tinham obstrução parcial assintomática, o que favorece imagem seccional antes dela.",
+   "ref": "Gore & Levine — Delgado: técnicas de exame"
+  },
+  {
+   "enunciado": "Recém-diagnosticado com ileíte de Crohn na colonoscopia, paciente precisa mapear o restante do delgado. O que recomenda a ECCO-ESGAR como primeira linha?",
+   "opcoes": [
+    "RM ou ultrassom intestinal",
+    "Trânsito baritado seriado",
+    "TC em todos os controles",
+    "Cápsula antes de outra imagem",
+    "Enteroscopia de rotina"
+   ],
+   "correta": 0,
+   "explicacao": "A **ECCO-ESGAR** (Maaser, 2019) prefere **enterografia por RM ou ultrassom intestinal**, sem radiação. A TC fica para urgência ou indisponibilidade, e a cápsula, após excluir estenose.",
+   "ref": "Gore & Levine — Delgado: técnicas de exame"
+  },
+  {
+   "enunciado": "Dois serviços descrevem a mesma ileíte com termos diferentes. Qual problema o consenso SAR/SPR/AGA de 2018 (Bruining) buscou resolver?",
+   "opcoes": [
+    "Falta de padrão nos termos e na técnica",
+    "Falta de tratamento para doença ativa",
+    "Falta de escore endoscópico validado",
+    "Falta de limite de dose de radiação",
+    "Falta de critérios para indicar cirurgia"
+   ],
+   "correta": 0,
+   "explicacao": "O consenso padronizou a **técnica** e a **terminologia** da enterografia por TC e RM no Crohn, com termos para inflamação ativa, estenose e doença penetrante, o que melhora a comunicação e o seguimento.",
+   "ref": "Gore & Levine — Delgado: técnicas de exame"
+  },
+  {
+   "enunciado": "Ultrassom intestinal mede parede ileal de 4,5 mm, com Doppler aumentado. Qual o limite habitual e como classificar?",
+   "opcoes": [
+    "3 mm; parede espessada",
+    "5 mm; parede normal",
+    "7 mm; parede normal",
+    "2 mm; parede normal",
+    "6 mm; valor indefinido"
+   ],
+   "correta": 0,
+   "explicacao": "Acima de cerca de **3 mm**, a parede do delgado é considerada **espessada** no ultrassom. Doppler aumentado, perda da estratificação e gordura ecogênica reforçam inflamação ativa.",
+   "ref": "Gore & Levine — Delgado: técnicas de exame"
+  },
+  {
+   "enunciado": "Relatório cita SICUS com 375 mL de solução de PEG antes do exame. O que essa técnica acrescenta ao ultrassom intestinal comum?",
+   "opcoes": [
+    "Distensão da luz por contraste oral",
+    "Realce por microbolhas venosas",
+    "Elasticidade por onda de cisalhamento",
+    "Imagem por sonda endorretal",
+    "Fusão com a imagem da RM"
+   ],
+   "correta": 0,
+   "explicacao": "**SICUS** é o ultrassom do delgado com **contraste oral**, que distende as alças e melhora a detecção de lesões proximais e **estenoses**. Microbolhas venosas são outra técnica, o CEUS.",
+   "ref": "Gore & Levine — Delgado: técnicas de exame"
+  },
+  {
+   "enunciado": "Ultrassom intestinal normal em paciente obeso com suspeita de Crohn no jejuno. Por que não se pode encerrar a investigação?",
+   "opcoes": [
+    "Jejuno proximal é mal visto ao ultrassom",
+    "Jejuno proximal não é afetado por Crohn",
+    "Ultrassom só detecta doença já fibrótica",
+    "Ultrassom só avalia alças dilatadas",
+    "Ultrassom não mede a parede da alça"
+   ],
+   "correta": 0,
+   "explicacao": "O ultrassom é **operador-dependente** e vê mal o **jejuno proximal e a pelve profunda**, sobretudo em obesos. A enterografia por RM ou a cápsula completam a avaliação.",
+   "ref": "Gore & Levine — Delgado: técnicas de exame"
+  },
+  {
+   "enunciado": "Duas semanas após cápsula endoscópica, a radiografia ainda mostra o dispositivo no quadrante inferior direito. O que ocorreu e qual a causa provável?",
+   "opcoes": [
+    "Retenção em estenose do delgado",
+    "Retenção em divertículo gástrico",
+    "Migração para a cavidade peritoneal",
+    "Trânsito normal do cólon direito",
+    "Falha da bateria do dispositivo"
+   ],
+   "correta": 0,
+   "explicacao": "A **retenção** (dispositivo no tubo digestivo por **duas semanas** ou mais) ocorre em geral acima de **estenose** por Crohn, AINE ou tumor. No Crohn estabelecido, usa-se antes a cápsula de patência.",
+   "ref": "Gore & Levine — Delgado: técnicas de exame"
+  },
+  {
+   "enunciado": "Cápsula mostra massa ulcerada no jejuno médio. Por que o paciente ainda precisa de outro procedimento antes do tratamento?",
+   "opcoes": [
+    "A cápsula não colhe amostra",
+    "A cápsula não registra vídeo",
+    "A cápsula não chega ao jejuno",
+    "A cápsula não localiza sangue",
+    "A cápsula não vê a mucosa"
+   ],
+   "correta": 0,
+   "explicacao": "A **cápsula** só gera imagem e **não permite biópsia nem tratamento**. A **enteroscopia assistida** faz os dois, e a TC avalia a extensão fora da mucosa. A localização pela cápsula é aproximada.",
+   "ref": "Gore & Levine — Delgado: técnicas de exame"
+  },
+  {
+   "enunciado": "Angiectasias que sangram foram vistas pela cápsula no jejuno médio, fora do alcance da endoscopia comum. Qual método permite tratá-las sem cirurgia?",
+   "opcoes": [
+    "Enteroscopia assistida por balão",
+    "Colonoscopia com ileoscopia",
+    "Cápsula de patência solúvel",
+    "Enteróclise por TC multifásica",
+    "Cintilografia com hemácias"
+   ],
+   "correta": 0,
+   "explicacao": "A **enteroscopia assistida por dispositivo** (balão único, duplo ou espiral) alcança o delgado profundo e permite **biópsia, coagulação e tatuagem**. A cápsula e a TC ajudam a escolher a via, oral ou anal.",
+   "ref": "Gore & Levine — Delgado: técnicas de exame"
+  },
+  {
+   "enunciado": "Menino de 3 anos tem sangramento retal indolor. A cintilografia com pertecnetato mostra foco no quadrante inferior direito, simultâneo ao estômago. O que o traçador marca?",
+   "opcoes": [
+    "Mucosa gástrica ectópica",
+    "Sangue ativo na luz do íleo",
+    "Tecido linfoide inflamado",
+    "Pâncreas ectópico do íleo",
+    "Mucosa do íleo ulcerada"
+   ],
+   "correta": 0,
+   "explicacao": "O **pertecnetato de 99mTc** é captado pela **mucosa gástrica ectópica** do **divertículo de Meckel**, com surgimento junto do estômago. A pesquisa de sangue ativo usa hemácias marcadas.",
+   "ref": "Gore & Levine — Delgado: técnicas de exame"
+  },
+  {
+   "enunciado": "Paciente com sangramento lento e intermitente tem angio-TC negativa. Por que a cintilografia com hemácias marcadas ainda pode ser positiva?",
+   "opcoes": [
+    "Detecta fluxo de 0,1 a 0,5 mL/min e por horas",
+    "Detecta fluxo de 5 a 10 mL/min e por segundos",
+    "Localiza com mais precisão que a angiografia",
+    "Mostra a causa estrutural do sangramento",
+    "Permite tratar o vaso durante o exame"
+   ],
+   "correta": 0,
+   "explicacao": "As **hemácias marcadas** ficam na circulação, permitem imagens por horas e detectam **0,1 a 0,5 mL/min**. A limitação é a **localização imprecisa**, porque o sangue se move na luz.",
+   "ref": "Gore & Levine — Delgado: técnicas de exame"
+  },
+  {
+   "enunciado": "Angio-TC mostrou extravasamento ativo em ramo jejunal e o paciente está instável. O que a angiografia por cateter oferece a mais nesse momento?",
+   "opcoes": [
+    "Embolização do vaso no mesmo ato",
+    "Maior sensibilidade que as hemácias",
+    "Biópsia da lesão que sangra",
+    "Avaliação de toda a mucosa",
+    "Detecção de sangue já parado"
+   ],
+   "correta": 0,
+   "explicacao": "A **angiografia** permite **embolizar** com cateter superseletivo. É menos sensível que a cintilografia para fluxo baixo. No sangramento do delgado, a embolização deve ser a mais distal possível, para reduzir isquemia.",
+   "ref": "Gore & Levine — Delgado: técnicas de exame"
+  },
+  {
+   "enunciado": "Paciente estável com melena tem endoscopia alta e colonoscopia normais, sem sintomas obstrutivos. Qual exame a ESGE (2022) coloca primeiro?",
    "opcoes": [
     "Cápsula endoscópica",
-    "Trânsito",
-    "TCE",
-    "Ileocolonoscopia"
+    "Enteróclise baritada",
+    "Laparoscopia com enteroscopia",
+    "Angiografia por cateter",
+    "Trânsito intestinal"
    ],
    "correta": 0,
-   "explicacao": "Cápsula: sensibilidade 83%, especificidade 53%.",
+   "explicacao": "A **ESGE** (Pennazio et al.) recomenda **cápsula** como primeiro exame do delgado no sangramento em paciente **estável**. Instabilidade favorece angio-TC e embolização. Risco de estenose pede imagem ou cápsula de patência antes.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Exames de primeira linha para avaliar o delgado no Crohn pela ECCO-ESGAR:",
+   "enunciado": "Paciente internado com melena evidente há 12 horas e endoscopias normais. Qual o momento ideal da cápsula segundo a ESGE (2022)?",
    "opcoes": [
-    "ERM ou ultrassom intestinal",
-    "Trânsito baritado",
-    "Angiografia",
-    "Cintilografia"
+    "Até 48 horas do episódio",
+    "Após 7 dias de estabilidade",
+    "Após 30 dias do episódio",
+    "Só na próxima recidiva",
+    "Após transfusão e alta"
    ],
    "correta": 0,
-   "explicacao": "Maaser 2019.",
+   "explicacao": "O rendimento é maior quando a cápsula é feita cedo, idealmente **até 48 horas** após o sangramento **evidente**. Com o tempo, lesões como angiectasias e pequenas úlceras deixam de sangrar ou cicatrizam.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Consenso de 2018 (SAR/SPR/AGA) sobre TCE e ERM padronizou:",
-   "opcoes": [
-    "Técnica e terminologia dos achados no Crohn",
-    "Classificação de pólipos",
-    "Escore de Lugano",
-    "TI-RADS"
-   ],
-   "correta": 0,
-   "explicacao": "Bruining et al. 2018.",
-   "ref": "Gore & Levine — Delgado: técnicas de exame"
-  },
-  {
-   "enunciado": "No ultrassom intestinal, espessura da parede do delgado é considerada anormal acima de cerca de:",
-   "opcoes": [
-    "3 mm",
-    "1 mm",
-    "8 mm",
-    "12 mm"
-   ],
-   "correta": 0,
-   "explicacao": "Corte habitual de cerca de 3 mm.",
-   "ref": "Gore & Levine — Delgado: técnicas de exame"
-  },
-  {
-   "enunciado": "SICUS significa:",
-   "opcoes": [
-    "Ultrassom do delgado com contraste oral",
-    "US com microbolhas venosas",
-    "Cintilografia do delgado",
-    "Cápsula com sensor"
-   ],
-   "correta": 0,
-   "explicacao": "Small intestine contrast ultrasonography.",
-   "ref": "Gore & Levine — Delgado: técnicas de exame"
-  },
-  {
-   "enunciado": "Limitação do ultrassom intestinal:",
-   "opcoes": [
-    "Dependência do operador e dificuldade no jejuno proximal e pelve",
-    "Radiação",
-    "Custo alto",
-    "Necessidade de sonda"
-   ],
-   "correta": 0,
-   "explicacao": "Operador-dependente.",
-   "ref": "Gore & Levine — Delgado: técnicas de exame"
-  },
-  {
-   "enunciado": "Principal risco da cápsula endoscópica:",
-   "opcoes": [
-    "Retenção em estenose",
-    "Perfuração por insuflação",
-    "Nefrotoxicidade",
-    "Radiação"
-   ],
-   "correta": 0,
-   "explicacao": "Retenção; usar cápsula de patência no Crohn estabelecido.",
-   "ref": "Gore & Levine — Delgado: técnicas de exame"
-  },
-  {
-   "enunciado": "A cápsula endoscópica não permite:",
-   "opcoes": [
-    "Biópsia nem terapêutica",
-    "Ver a mucosa do delgado",
-    "Detectar angiectasias",
-    "Avaliar o íleo"
-   ],
-   "correta": 0,
-   "explicacao": "Só imagem.",
-   "ref": "Gore & Levine — Delgado: técnicas de exame"
-  },
-  {
-   "enunciado": "Método que permite biópsia e terapêutica em todo o delgado:",
-   "opcoes": [
-    "Enteroscopia assistida por dispositivo",
-    "Cápsula",
-    "TCE",
-    "Ultrassom"
-   ],
-   "correta": 0,
-   "explicacao": "Balão único, duplo ou espiral.",
-   "ref": "Gore & Levine — Delgado: técnicas de exame"
-  },
-  {
-   "enunciado": "Cintilografia para divertículo de Meckel usa:",
-   "opcoes": [
-    "Pertecnetato de 99mTc (mucosa gástrica ectópica)",
-    "Hemácias marcadas",
-    "Gálio-67",
-    "FDG"
-   ],
-   "correta": 0,
-   "explicacao": "Captação pela mucosa gástrica ectópica.",
-   "ref": "Gore & Levine — Delgado: técnicas de exame"
-  },
-  {
-   "enunciado": "Cintilografia com hemácias marcadas detecta sangramentos a partir de cerca de:",
-   "opcoes": [
-    "0,1–0,5 mL/min",
-    "5 mL/min",
-    "10 mL/min",
-    "Só sangramento maciço"
-   ],
-   "correta": 0,
-   "explicacao": "Mais sensível que a angiografia, mas localiza mal.",
-   "ref": "Gore & Levine — Delgado: técnicas de exame"
-  },
-  {
-   "enunciado": "Vantagem da angiografia por cateter no sangramento:",
-   "opcoes": [
-    "Permite embolização",
-    "Detecta sangramento muito lento",
-    "Dispensa contraste",
-    "Não usa radiação"
-   ],
-   "correta": 0,
-   "explicacao": "Diagnóstico e tratamento.",
-   "ref": "Gore & Levine — Delgado: técnicas de exame"
-  },
-  {
-   "enunciado": "Pela ESGE 2022, primeiro exame na suspeita de sangramento do delgado em paciente estável:",
-   "opcoes": [
-    "Cápsula endoscópica",
-    "Angiografia",
-    "Trânsito",
-    "Cintilografia com pertecnetato"
-   ],
-   "correta": 0,
-   "explicacao": "Pennazio et al. 2023.",
-   "ref": "Gore & Levine — Delgado: técnicas de exame"
-  },
-  {
-   "enunciado": "Pela ESGE 2022, a cápsula no sangramento evidente deve ser feita idealmente:",
-   "opcoes": [
-    "Até 48 horas após o episódio",
-    "Após 30 dias",
-    "Só após duas colonoscopias",
-    "Apenas se a TC for positiva"
-   ],
-   "correta": 0,
-   "explicacao": "Maior rendimento precoce.",
-   "ref": "Gore & Levine — Delgado: técnicas de exame"
-  },
-  {
-   "enunciado": "Antes da cápsula no Crohn estabelecido, a ESGE recomenda:",
+   "enunciado": "Paciente com Crohn estabelecido e dor pós-prandial tem indicação de cápsula para atividade no jejuno. O que a ESGE recomenda antes?",
    "opcoes": [
     "Cápsula de patência",
-    "Enteróclise baritada",
-    "Laparoscopia",
-    "Angiografia"
+    "Colonoscopia repetida",
+    "Dilatação empírica",
+    "Corticoide por sete dias",
+    "Jejum de 48 horas"
    ],
    "correta": 0,
-   "explicacao": "Reduz a retenção.",
+   "explicacao": "A **cápsula de patência** é solúvel e testa a passagem. Se sair íntegra ou não estiver mais no corpo no prazo previsto, o risco de **retenção** é baixo. Imagem seccional também ajuda a excluir estenose.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Na revisão de Pal et al. (2025), espessura no neoíleo terminal que previu recorrência pós-operatória:",
+   "enunciado": "Seis meses após ressecção ileocecal por Crohn, ultrassom mede 6 mm no neoíleo terminal. Pela revisão de Pal et al. (2025), o que isso sugere?",
    "opcoes": [
-    "5 mm ou mais",
-    "1 mm",
-    "10 mm ou mais",
-    "Nenhum corte"
+    "Recorrência endoscópica provável",
+    "Parede normal após a cirurgia",
+    "Estenose tumoral da anastomose",
+    "Edema esperado por até um ano",
+    "Medida sem valor nesse local"
    ],
    "correta": 0,
-   "explicacao": "Sensibilidade 81–94%, especificidade 86–100%.",
+   "explicacao": "**5 mm ou mais** no **neoíleo terminal** previu **recorrência endoscópica**, com sensibilidade de 81 a 94% e especificidade de 86 a 100%. Doppler, linfonodos e calprotectina melhoram o desempenho.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   },
   {
-   "enunciado": "Na imagem abaixo (trânsito baritado), as linhas escuras alinhadas no eixo das alças correspondem a:",
+   "enunciado": "Observe o trânsito baritado com falhas alongadas e escuras alinhadas às alças. Qual detalhe, quando presente, confirma que se trata de verme vivo?",
    "opcoes": [
-    "Vermes (Ascaris)",
-    "Pregas espessadas",
-    "Bolhas de ar",
-    "Fístulas"
+    "Fio de bário no centro da falha",
+    "Halo de edema em torno da falha",
+    "Pregas convergindo para a falha",
+    "Calcificação ao longo da falha",
+    "Nível líquido dentro da falha"
    ],
    "correta": 0,
-   "explicacao": "Ascaridíase no trânsito.",
+   "explicacao": "O ***Ascaris*** ingere bário, e seu tubo digestivo aparece como **linha fina branca no centro** da falha alongada. As complicações são obstrução por bolo de vermes e migração para a via biliar.",
    "ref": "Gore & Levine — Delgado: técnicas de exame",
    "img": {
     "src": "img/rx_ascaris_delgado.jpg",
@@ -515,15 +553,16 @@
    }
   },
   {
-   "enunciado": "Jovem com Crohn que fará exames seriados de seguimento: exame seccional preferido:",
+   "enunciado": "Paciente de 16 anos com Crohn estável, sem dor aguda, precisa de controle anual do delgado. Qual exame seccional e em que situação ele deveria ser trocado pela TC?",
    "opcoes": [
-    "Enterografia por RM",
-    "TC multifásica",
-    "Trânsito baritado",
-    "Enteróclise convencional"
+    "RM; trocar se houver urgência",
+    "RM; trocar se houver estenose",
+    "TC; trocar se houver urgência",
+    "Trânsito; trocar se houver febre",
+    "TC; trocar por RM após os 40 anos"
    ],
    "correta": 0,
-   "explicacao": "Evitar radiação cumulativa.",
+   "explicacao": "A **enterografia por RM** evita **radiação cumulativa** nos controles. Na **urgência** (suspeita de perfuração, abscesso ou obstrução) ou sem acesso à RM, a TC é mais rápida. A RM avalia bem estenoses.",
    "ref": "Gore & Levine — Delgado: técnicas de exame"
   }
  ],
