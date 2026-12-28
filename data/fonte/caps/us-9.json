@@ -71,15 +71,16 @@
    }
   },
   {
-   "enunciado": "Massa renal de 45 mm com áreas císticas e componente sólido. A próxima etapa é:",
+   "enunciado": "Observe a US do rim com massa cístico-sólida de 45 mm. A função renal é normal. Qual o melhor próximo passo?",
    "opcoes": [
-    "Caracterização com TC ou RM com contraste (suspeita de carcinoma)",
-    "Nenhum seguimento",
-    "Punção para esvaziar o cisto",
-    "US em 5 anos"
+    "RM ou TC com contraste",
+    "US de controle em um ano",
+    "Punção para alívio do cisto",
+    "Cintilografia com DMSA",
+    "Radiografia com contraste oral"
    ],
    "correta": 0,
-   "explicacao": "Lesão **cístico-sólida** é suspeita de **carcinoma de células renais**. Caracterizar com TC/RM (Bosniak 2019) e estadiar (veia renal, cava, linfonodos).",
+   "explicacao": "A **parte sólida vascularizada** faz suspeitar de **carcinoma**. TC ou RM mostram **realce**, extensão, **veia renal** e linfonodos. Punção do líquido não exclui câncer. Controle anual atrasaria o diagnóstico.",
    "ref": "Rumack — Rins e trato urinário",
    "img": {
     "src": "img/us_crc_cistico.jpg",
@@ -90,15 +91,16 @@
    }
   },
   {
-   "enunciado": "Mulher com dor lombar. Corte longitudinal do rim. O achado é:",
+   "enunciado": "Observe a US do rim dilatado de mulher com dor lombar. Que achado desse exame sugere obstrução de longa duração?",
    "opcoes": [
-    "Hidronefrose acentuada com afilamento do parênquima",
-    "Cistos parapiélicos",
-    "Pelve extrarrenal",
-    "Doença policística"
+    "Parênquima fino",
+    "Pelve cheia de líquido",
+    "Cálices que se comunicam",
+    "Reforço acústico posterior",
+    "Rim móvel com a respiração"
    ],
    "correta": 0,
-   "explicacao": "Pelve e cálices **dilatados e comunicantes**, com parênquima afilado: hidronefrose acentuada. Cistos parapiélicos não se comunicam entre si.",
+   "explicacao": "O **afilamento do parênquima** indica **cronicidade** e perda de função. Pelve e **cálices comunicantes** definem **hidronefrose**, mas não o tempo. **Cistos** parapiélicos não se comunicam.",
    "ref": "Rumack — Rins e trato urinário",
    "img": {
     "src": "img/us_hidronefrose.jpg",
@@ -109,15 +111,16 @@
    }
   },
   {
-   "enunciado": "Criança com dor abdominal intermitente. Pelve renal muito dilatada, cálices dilatados e ureter não visível. A causa mais provável é:",
+   "enunciado": "Observe a US do rim de criança com dor abdominal em crises. O ureter não é visto. Qual exame mede função e drenagem?",
    "opcoes": [
-    "Estenose da junção ureteropiélica",
-    "Refluxo vesicoureteral grau V",
-    "Válvula de uretra posterior",
-    "Ureterocele"
+    "Renograma com MAG3 e diurético",
+    "Uretrocistografia miccional",
+    "Cintilografia com DMSA",
+    "TC sem contraste",
+    "Urografia retrógrada"
    ],
    "correta": 0,
-   "explicacao": "Pelve muito dilatada com **ureter normal**: **estenose da JUP**, a causa mais comum de hidronefrose congênita.",
+   "explicacao": "A **estenose da junção ureteropiélica** dilata pelve e cálices com **ureter normal**. O **renograma diurético** dá função de cada rim e **drenagem**. DMSA mostra só córtex e cicatriz.",
    "ref": "Rumack — Rins e trato urinário",
    "img": {
     "src": "img/us_jup.jpg",
@@ -128,195 +131,211 @@
    }
   },
   {
-   "enunciado": "Nódulo renal cortical de 1,5 cm, muito hiperecoico, em paciente assintomático. O que confirma angiomiolipoma?",
+   "enunciado": "Nódulo renal ecogênico de 1,5 cm, com sombra tênue, tem 45 UH na TC sem contraste. Por que não chamá-lo de angiomiolipoma?",
    "opcoes": [
-    "Gordura macroscópica na TC sem contraste ou na RM",
-    "A hiperecogenicidade no US basta",
-    "Sombra acústica posterior",
-    "Fluxo ao Doppler"
+    "Falta gordura visível; pode ser carcinoma",
+    "Falta calcificação; pode ser oncocitoma",
+    "Falta realce; pode ser cisto simples",
+    "É pequeno demais; só acima de 4 cm",
+    "É ecogênico demais; deve ser hipoecoico"
    ],
    "correta": 0,
-   "explicacao": "Carcinomas pequenos também podem ser hiperecoicos. A confirmação é a **gordura macroscópica** na TC sem contraste (densidade negativa) ou na RM.",
+   "explicacao": "Cerca de um terço dos **carcinomas pequenos** é **ecogênico**. O diagnóstico do **angiomiolipoma** exige **gordura macroscópica** (densidade negativa). Há também a forma pobre em gordura: RM ou biópsia.",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "No Bosniak 2019, uma protrusão de 4 mm de margens obtusas que realça corresponde a:",
+   "enunciado": "Cisto renal com protrusão que realça, de 3 mm, com margens obtusas; em outro, protrusão de 2 mm com margens agudas. Como a Bosniak 2019 classifica?",
    "opcoes": [
-    "Nódulo (classe IV)",
-    "Parede irregular (classe III)",
-    "Septo minimamente espessado (IIF)",
-    "Calcificação (classe II)"
+    "III e IV",
+    "IV e III",
+    "IIF e III",
+    "IV e IV",
+    "IIF e IIF"
    ],
    "correta": 0,
-   "explicacao": "Protrusão **≥ 4 mm de margens obtusas** ou **qualquer** protrusão de margens agudas = **nódulo** = classe IV. Protrusões ≤ 3 mm obtusas = parede irregular (III).",
+   "explicacao": "Protrusão **obtusa até 3 mm** é **irregularidade**: classe **III**. **Nódulo** é a obtusa de **4 mm ou mais** ou a **aguda de qualquer tamanho**: classe **IV** (Silverman, 2019).",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "Sinais diretos de estenose significativa de artéria renal ao Doppler:",
+   "enunciado": "Pico na artéria renal de 280 cm/s e na aorta de 70 cm/s. O que concluir?",
    "opcoes": [
-    "Pico sistólico > ~180-200 cm/s e razão renal-aórtica > 3,5",
-    "Índice de resistividade < 0,5",
-    "Tempo de aceleração < 0,05 s",
-    "Fluxo diastólico reverso"
+    "Razão de 4; estenose significativa",
+    "Razão de 4; artéria normal",
+    "Razão de 0,25; estenose leve",
+    "Razão de 0,25; exame inválido",
+    "Razão de 3,5; oclusão completa"
    ],
    "correta": 0,
-   "explicacao": "Sinais **diretos**: pico sistólico alto no local e **razão renal-aórtica > 3,5**. O **tardus parvus** (tempo de aceleração > 0,07 s) é sinal indireto, a jusante.",
+   "explicacao": "280 ÷ 70 = **4**. **Pico acima de 180 a 200 cm/s** e **razão acima de 3,5** indicam estenose significativa. **Tardus parvus** intrarrenal reforça, mas é menos sensível.",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "Diabético com febre e sepse urinária. US com focos ecogênicos com sombra 'suja' no parênquima renal. A hipótese é:",
+   "enunciado": "Diabética em sepse: focos ecogênicos com sombra suja no parênquima do rim. Por que a TC deve ser feita logo?",
    "opcoes": [
-    "Pielonefrite enfisematosa",
-    "Nefrocalcinose medular",
-    "Angiomiolipoma",
-    "Pielonefrite xantogranulomatosa"
+    "Mostra a extensão do gás",
+    "Mostra a bactéria causadora",
+    "Mostra a função de cada rim",
+    "Evita o uso de antibiótico",
+    "Exclui diabetes descompensado"
    ],
    "correta": 0,
-   "explicacao": "Gás no parênquima em diabético séptico: **pielonefrite enfisematosa**, emergência; a TC define a extensão.",
+   "explicacao": "A **pielonefrite enfisematosa** é emergência. O gás **no parênquima ou perirrenal** tem pior prognóstico que o só no **coletor**. Trata-se com antibiótico e **drenagem**; nefrectomia em falha.",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "Na duplicidade pielocalicinal completa, pela regra de Weigert-Meyer:",
+   "enunciado": "Menina com duplicidade completa: polo superior dilatado e imagem cística dentro da bexiga. Onde se insere o ureter do polo superior?",
    "opcoes": [
-    "O polo superior tende a obstruir e o inferior a refluir",
-    "O polo inferior tende a obstruir e o superior a refluir",
-    "Ambos refluem",
-    "Nenhum tem relação com ureterocele"
+    "Mais baixo e medial",
+    "Mais alto e lateral",
+    "No ureter do polo inferior",
+    "No domo da bexiga",
+    "No lugar habitual do trígono"
    ],
    "correta": 0,
-   "explicacao": "O ureter do **polo superior** insere-se ectopicamente (inferior e medial), muitas vezes com **ureterocele**, e obstrui; o do **polo inferior** reflui.",
+   "explicacao": "Pela regra de **Weigert-Meyer**, o ureter do **polo superior** entra **ectópico, inferior e medial**, com **ureterocele** e obstrução. O do **polo inferior** é mais lateral e tende a **refluir**.",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "Na classificação UTD (2014), a partir de qual diâmetro anteroposterior a pelve renal é considerada dilatada no pós-natal?",
+   "enunciado": "Recém-nascido de 5 dias tem pelve renal de 12 mm no diâmetro anteroposterior, sem outros achados. Como interpretar pelo sistema UTD (2014)?",
    "opcoes": [
-    "10 mm",
-    "4 mm",
-    "7 mm",
-    "15 mm"
+    "Dilatada; o limite é 10 mm",
+    "Normal; o limite é 15 mm",
+    "Normal; o limite é 20 mm",
+    "Dilatada; o limite é 4 mm",
+    "Sem valor antes de um ano"
    ],
    "correta": 0,
-   "explicacao": "No pós-natal, pelve **≥ 10 mm** é dilatada. A UTD combina seis parâmetros de US para estratificar o risco.",
+   "explicacao": "No **pós-natal**, pelve de **10 mm ou mais** é dilatada. O sistema avalia também **cálices, parênquima, ureter e bexiga** (Nguyen, 2014). Exame nas **primeiras 48 h** pode subestimar.",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "Massa de ecogenicidade igual à do córtex, entre duas pirâmides, contínua com o córtex e com vasos normais ao Doppler. É:",
+   "enunciado": "Suposta massa entre duas pirâmides tem a mesma ecogenicidade do córtex. Que achado ao Doppler ou contraste encerra o caso?",
    "opcoes": [
-    "Coluna de Bertin hipertrofiada (pseudotumor)",
-    "Carcinoma de células renais",
-    "Angiomiolipoma",
-    "Linfoma"
+    "Vasos e realce iguais aos do córtex",
+    "Vasos em anel ao redor da massa",
+    "Ausência total de fluxo na massa",
+    "Lavagem antes do córtex ao redor",
+    "Pico alto com fluxo sem direção"
    ],
    "correta": 0,
-   "explicacao": "**Coluna de Bertin**: parênquima normal entre pirâmides, mesma ecogenicidade, vasos normais.",
+   "explicacao": "A **coluna de Bertin** é **córtex normal** entre pirâmides, **contínua** e sem deformar o contorno. **Realce igual** em todas as fases confirma. **Tumor** desvia vasos ou realça diferente.",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "Rins aumentados com inúmeros cistos bilaterais, cistos hepáticos e história familiar. O diagnóstico e uma associação importante são:",
+   "enunciado": "Homem de 40 anos com rins de 18 cm repletos de cistos e cistos no fígado tem cefaleia súbita intensa. O que é preciso excluir?",
    "opcoes": [
-    "Doença renal policística autossômica dominante; aneurismas intracranianos",
-    "Doença cística adquirida; carcinoma",
-    "Esclerose tuberosa; angiomiolipomas",
-    "Rim em esponja medular; nefrocalcinose"
+    "Aneurisma cerebral roto",
+    "Hemangioblastoma do cerebelo",
+    "Trombose do seio sagital",
+    "Metástase de carcinoma renal",
+    "Angiomiolipoma do cérebro"
    ],
    "correta": 0,
-   "explicacao": "**DRPAD**: rins grandes com cistos bilaterais, cistos hepáticos; associa-se a **aneurismas intracranianos**.",
+   "explicacao": "Na **doença policística autossômica dominante**, há mais **aneurismas intracranianos**, cistos hepáticos e doença valvar. **Hemangioblastoma** é da von Hippel-Lindau.",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "Angiomiolipomas múltiplos bilaterais devem levantar a suspeita de:",
+   "enunciado": "Mulher de 28 anos com nódulos ecogênicos com gordura nos dois rins e convulsões na infância. O que a TC de tórax pode mostrar?",
    "opcoes": [
-    "Esclerose tuberosa",
-    "Doença de von Hippel-Lindau",
-    "DRPAD",
-    "Linfoma"
+    "Cistos pulmonares difusos",
+    "Fibrose com faveolamento",
+    "Bronquiectasias centrais",
+    "Nódulos com cavitação",
+    "Massas de mediastino"
    ],
    "correta": 0,
-   "explicacao": "AMLs **múltiplos** sugerem **esclerose tuberosa**.",
+   "explicacao": "**Angiomiolipomas múltiplos e bilaterais** sugerem **esclerose tuberosa**. Mulheres podem ter **linfangioleiomiomatose**, com **cistos** de parede fina. Tubérculos corticais causam as crises.",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "Fusão dos polos inferiores dos rins, anterior à aorta, corresponde a:",
+   "enunciado": "Os polos inferiores dos rins se unem à frente da aorta. Que vaso explica por que esses rins pararam baixo?",
    "opcoes": [
-    "Rim em ferradura",
-    "Ectopia cruzada",
-    "Duplicidade",
-    "Agenesia renal"
+    "Artéria mesentérica inferior",
+    "Artéria mesentérica superior",
+    "Veia renal esquerda",
+    "Artéria renal direita",
+    "Tronco celíaco"
    ],
    "correta": 0,
-   "explicacao": "**Ferradura**: fusão dos polos inferiores abaixo da AMI; mais obstrução da JUP, litíase e trauma.",
+   "explicacao": "O istmo do **rim em ferradura** fica preso sob a **mesentérica inferior** na ascensão. Há mais **estenose da junção**, **cálculos**, infecção e lesão em **trauma**.",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "Hidronefrose com debris ecogênicos e nível líquido-debris em paciente febril indica:",
+   "enunciado": "Mulher com febre de 39 °C, cálculo no ureter e pelve renal dilatada com nível de debris. Qual a conduta antes de tratar o cálculo?",
    "opcoes": [
-    "Pionefrose (drenagem urgente)",
-    "Hidronefrose simples",
-    "Pielonefrite sem obstrução",
-    "Cisto parapiélico"
+    "Desobstruir com urgência",
+    "Litotripsia imediata",
+    "Apenas hidratação",
+    "Terapia expulsiva em casa",
+    "TC com contraste em 72 h"
    ],
    "correta": 0,
-   "explicacao": "**Pionefrose**: sistema obstruído infectado, emergência urológica (nefrostomia ou cateter duplo J).",
+   "explicacao": "A **pionefrose** é **infecção sob pressão**, com risco de choque. **Nefrostomia ou duplo J** com antibiótico vem primeiro. A remoção do cálculo espera o controle da sepse.",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "O artefato de cintilação (twinkling) ao Doppler colorido ajuda a:",
+   "enunciado": "Foco ecogênico de 4 mm no rim, sem sombra. O Doppler mostra mosaico de cores atrás dele. O que isso indica?",
    "opcoes": [
-    "Identificar cálculos pequenos",
-    "Medir velocidade arterial",
-    "Diagnosticar trombose venosa",
-    "Detectar refluxo vesicoureteral"
+    "Provável cálculo",
+    "Aneurisma da artéria",
+    "Fístula arteriovenosa",
+    "Tumor vascularizado",
+    "Calcificação de artéria"
    ],
    "correta": 0,
-   "explicacao": "**Twinkling**: sinal de cor atrás de cálculos; ajuda nos pequenos ou sem sombra.",
+   "explicacao": "A **cintilação** surge em superfície **áspera** e ajuda em cálculos **pequenos e sem sombra**. O espectro mostra **ruído**, não fluxo. Pode ocorrer em outros calcificados.",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "Massa hipoecoica no seio renal que preserva o contorno do rim, em paciente com hematúria, sugere:",
+   "enunciado": "Homem fumante com hematúria tem massa hipoecoica no seio renal, sem cálculo. O contorno do rim está preservado. Que parte do trato precisa ser vista também?",
    "opcoes": [
-    "Carcinoma urotelial da pelve",
-    "Angiomiolipoma",
-    "Cisto parapiélico",
-    "Coluna de Bertin"
+    "Ureteres e bexiga",
+    "Próstata e uretra",
+    "Adrenais e cava",
+    "Baço e pâncreas",
+    "Testículos e epidídimos"
    ],
    "correta": 0,
-   "explicacao": "**Carcinoma urotelial**: massa no seio renal, padrão infiltrativo que preserva o contorno.",
+   "explicacao": "O **carcinoma urotelial** infiltra a partir do **seio** e mantém a **forma do rim**. É **multifocal**: exigem-se **urografia por TC e cistoscopia**. O carcinoma de células renais faz saliência.",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "Diante de carcinoma de células renais ao US, o que deve ser procurado obrigatoriamente?",
+   "enunciado": "Massa renal de 9 cm à direita, com varicocele direita que não esvazia deitado. O que procurar primeiro no Doppler?",
    "opcoes": [
-    "Trombo tumoral na veia renal e na cava",
-    "Cálculos vesicais",
-    "Refluxo vesicoureteral",
-    "Hipertrofia da coluna de Bertin"
+    "Trombo na veia renal e na cava",
+    "Estenose da artéria renal",
+    "Fístula na artéria espermática",
+    "Trombose da artéria ilíaca",
+    "Fluxo reverso na veia porta"
    ],
    "correta": 0,
-   "explicacao": "Avaliar **veia renal e cava** (trombo tumoral), linfonodos e o rim contralateral.",
+   "explicacao": "O **carcinoma de células renais** invade a **veia renal** e a **cava**. A altura do trombo define a cirurgia. **Varicocele direita** isolada e fixa é sinal de alerta.",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "Pelve renal dilatada que se esvazia após micção, sem cálices dilatados, em adulto assintomático, com bexiga muito cheia no exame inicial. A interpretação é:",
+   "enunciado": "Pelve renal bilateral de 12 mm em adulto sem sintomas, com bexiga de 700 mL. O que fazer antes de laudar hidronefrose?",
    "opcoes": [
-    "Dilatação funcional por bexiga cheia (falso positivo)",
-    "Obstrução da JUP",
-    "Pionefrose",
-    "Refluxo grave"
+    "Repetir após a micção",
+    "Pedir TC com contraste",
+    "Passar cateter duplo J",
+    "Medir a creatinina apenas",
+    "Fazer renograma"
    ],
    "correta": 0,
-   "explicacao": "**Bexiga muito cheia** causa dilatação transitória; reavaliar após micção.",
+   "explicacao": "A **bexiga muito cheia** eleva a pressão e dilata a **pelve**. Se some **após urinar**, é **funcional**. Persistência com **cálices dilatados** requer investigação.",
    "ref": "Rumack — Rins e trato urinário"
   },
   {
-   "enunciado": "Rins pequenos (< 9 cm), hiperecoicos e com córtex fino indicam:",
+   "enunciado": "Paciente com creatinina de 5 tem rins de 8 cm, muito ecogênicos e com córtex fino. Por que a biópsia costuma ser evitada?",
    "opcoes": [
-    "Doença renal crônica",
-    "Pielonefrite aguda",
-    "Nefropatia por contraste aguda",
-    "Rins normais"
+    "O dano é crônico e irreversível",
+    "O rim pequeno não tem glomérulos",
+    "A ecogenicidade impede ver a agulha",
+    "A creatinina normaliza sozinha",
+    "A biópsia causa obstrução do ureter"
    ],
    "correta": 0,
-   "explicacao": "Rins **pequenos e ecogênicos** com córtex afilado: **doença renal crônica**, em geral sem indicação de biópsia.",
+   "explicacao": "**Rins pequenos, ecogênicos e finos** indicam **doença crônica**. A biópsia muda pouco a conduta e **sangra mais**. Rins de tamanho **normal** com creatinina alta merecem investigação de causa aguda.",
    "ref": "Rumack — Rins e trato urinário"
   }
  ],

@@ -16,15 +16,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Definição de aneurisma da aorta abdominal:",
+   "enunciado": "A aorta suprarrenal mede 2,2 cm e a infrarrenal, 3,1 cm, em homem de 70 anos. Como laudar?",
    "opcoes": [
-    "Diâmetro ≥ 3,0 cm",
-    "≥ 2,0 cm",
-    "≥ 5,5 cm",
-    "≥ 1,5 cm"
+    "Aneurisma",
+    "Ectasia leve",
+    "Aorta normal",
+    "Pseudoaneurisma",
+    "Dissecção"
    ],
    "correta": 0,
-   "explicacao": "Ou ≥ 50% do segmento normal.",
+   "explicacao": "**3 cm ou mais** define **aneurisma**. Outro critério é **50% ou mais** acima do segmento normal. **Ectasia** fica entre o normal e 3 cm.",
    "ref": "Rumack — Retroperitônio"
   },
   {
@@ -48,27 +49,29 @@
    }
   },
   {
-   "enunciado": "Plano correto para medir o diâmetro do AAA:",
+   "enunciado": "Aorta tortuosa medida em corte transversal ao corpo dá 5,6 cm; perpendicular ao vaso, 4,9 cm. Qual valor usar?",
    "opcoes": [
-    "Perpendicular ao eixo longitudinal do vaso",
-    "Oblíquo",
-    "Longitudinal apenas no maior eixo",
-    "Coronal pelo flanco"
+    "4,9 cm",
+    "5,6 cm",
+    "A média dos dois",
+    "A soma dos dois",
+    "Nenhum dos dois"
    ],
    "correta": 0,
-   "explicacao": "Oblíquo superestima.",
+   "explicacao": "O plano deve ser **perpendicular ao eixo do vaso**. O corte **oblíquo** da aorta tortuosa **superestima** e pode indicar cirurgia sem necessidade.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Corte sagital (imagem) com duas medidas. Por que o diâmetro sagital máximo pode diferir do axial?",
+   "enunciado": "Observe a US sagital da aorta com duas medidas. Que fonte de erro explica a diferença entre medidas obtidas em planos diferentes?",
    "opcoes": [
-    "Tortuosidade/obliquidade do aneurisma",
-    "Erro do aparelho",
-    "Trombo",
-    "Artefato de reverberação"
+    "Tortuosidade do vaso",
+    "Frequência do transdutor",
+    "Ganho excessivo do Doppler",
+    "Jejum insuficiente",
+    "Pressão arterial alta"
    ],
    "correta": 0,
-   "explicacao": "Medir perpendicular ao eixo.",
+   "explicacao": "A **tortuosidade** faz o plano cortar o vaso **oblíquo**. No **sagital**, um corte fora do centro também **subestima**. Mantêm-se **mesma técnica** e plano nos controles.",
    "ref": "Rumack — Retroperitônio",
    "img": {
     "src": "img/us_aaa_sagital.jpg",
@@ -79,15 +82,16 @@
    }
   },
   {
-   "enunciado": "Trombo mural no AAA (imagem). Como medir o diâmetro?",
+   "enunciado": "Observe a US axial da aorta com trombo. A luz com fluxo mede 2,8 cm e o vaso inteiro, 5,1 cm. Qual valor guia a conduta?",
    "opcoes": [
-    "Diâmetro total, incluindo o trombo",
-    "Apenas a luz pérvia",
-    "Apenas o trombo",
-    "Não medir"
+    "5,1 cm",
+    "2,8 cm",
+    "2,3 cm",
+    "3,9 cm",
+    "7,9 cm"
    ],
    "correta": 0,
-   "explicacao": "Diâmetro externo.",
+   "explicacao": "O diâmetro **total**, com o **trombo**, reflete o risco. Medir só a **luz ao Doppler** subestima. A angiografia tem a mesma limitação.",
    "ref": "Rumack — Retroperitônio",
    "img": {
     "src": "img/us_aaa_trombo.jpg",
@@ -98,15 +102,16 @@
    }
   },
   {
-   "enunciado": "Aneurisma sacular (imagem). Considerar:",
+   "enunciado": "Observe a US da aorta com dilatação sacular. O paciente tem febre e hemocultura com Salmonella. Que achado reforça a causa infecciosa?",
    "opcoes": [
-    "Causa infecciosa (micótica) ou úlcera penetrante",
-    "Sempre degenerativo benigno",
-    "Artefato",
-    "Variante normal"
+    "Massa e gás ao redor, com crescimento rápido",
+    "Trombo mural calcificado e estável",
+    "Forma fusiforme por longo segmento",
+    "Parede fina com calcificação contínua",
+    "Diâmetro sem mudança em três anos"
    ],
    "correta": 0,
-   "explicacao": "Saculares merecem investigação.",
+   "explicacao": "O **aneurisma infectado** é **sacular, excêntrico**, cresce **rápido** e tem **tecido mole ou gás** ao redor. O **fusiforme** é o degenerativo. **Úlcera penetrante** também pode ser sacular.",
    "ref": "Rumack — Retroperitônio",
    "img": {
     "src": "img/us_aaa_sacular.jpg",
@@ -117,135 +122,146 @@
    }
   },
   {
-   "enunciado": "Localização mais comum do AAA:",
+   "enunciado": "Aneurisma começa 2 cm abaixo das artérias renais. Por que esse detalhe é importante para o tratamento endovascular?",
    "opcoes": [
-    "Infrarrenal",
-    "Suprarrenal",
-    "Torácica",
-    "Ilíaca isolada"
+    "Há colo para fixar a prótese",
+    "Há menor risco de infecção",
+    "Há fluxo maior para as pernas",
+    "Há menos trombo no saco",
+    "Há acesso pela artéria radial"
    ],
    "correta": 0,
-   "explicacao": "> 90%.",
+   "explicacao": "A maioria dos aneurismas é **infrarrenal**. O **colo** (comprimento, diâmetro, angulação) define se cabe **endoprótese padrão**. Sem colo, usam-se próteses **fenestradas** ou cirurgia.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "USPSTF 2019: rastreamento recomendado (B) para:",
+   "enunciado": "Pela USPSTF (2019), quem tem recomendação grau B para um US de rastreamento de aneurisma da aorta?",
    "opcoes": [
-    "Homens de 65-75 anos que já fumaram",
-    "Todas as mulheres acima de 50 anos",
-    "Homens de 40 anos",
-    "Crianças"
+    "Homem de 68 anos, ex-fumante",
+    "Mulher de 68 anos, nunca fumou",
+    "Homem de 50 anos, fumante",
+    "Homem de 80 anos, nunca fumou",
+    "Mulher de 55 anos, fumante"
    ],
    "correta": 0,
-   "explicacao": "US uma vez.",
+   "explicacao": "O grau **B** é para **homens de 65 a 75 anos que já fumaram**, **uma vez**. Nos que **nunca** fumaram, a oferta é **seletiva**.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "USPSTF: mulheres que nunca fumaram e sem história familiar:",
+   "enunciado": "Mulher de 70 anos, nunca fumou, sem história familiar, pede US da aorta. O que a USPSTF (2019) diz?",
    "opcoes": [
-    "Contra rastreamento de rotina (D)",
-    "Rastreamento anual",
-    "Rastreamento B",
-    "Rastreamento com TC"
+    "Não rastrear de rotina",
+    "Rastrear uma vez",
+    "Rastrear a cada ano",
+    "Evidência insuficiente",
+    "Rastrear só com TC"
    ],
    "correta": 0,
-   "explicacao": "Danos superam benefícios.",
+   "explicacao": "É recomendação **D**: os danos superam o benefício. A **evidência é insuficiente** para mulheres que **fumaram** ou têm **história familiar**.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Limiar usual de reparo eletivo do AAA em homens:",
+   "enunciado": "Mulher de 72 anos com aneurisma de 5,1 cm e homem de 72 anos com 5,1 cm, ambos assintomáticos. Pela ESVS (2024), o que difere?",
    "opcoes": [
-    "≥ 5,5 cm",
-    "≥ 3,0 cm",
-    "≥ 4,0 cm",
-    "≥ 7,0 cm"
+    "Nela, já se considera reparo",
+    "Nele, já se considera reparo",
+    "Nos dois, o reparo é urgente",
+    "Nos dois, o controle é a cada 3 anos",
+    "Nela, o limite é de 6 cm"
    ],
    "correta": 0,
-   "explicacao": "Mulheres ≥ 5,0 cm (ESVS 2024).",
+   "explicacao": "O limite é **5,5 cm em homens** e **5,0 cm em mulheres**, que rompem com diâmetros **menores**. Sintomas indicam tratamento em qualquer tamanho.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Outra indicação de reparo além do diâmetro:",
+   "enunciado": "Aneurisma de 4,3 cm passou a 5,4 cm em um ano, medido com a mesma técnica. Qual a conduta?",
    "opcoes": [
-    "Crescimento ≥ ~1 cm/ano ou aneurisma sintomático",
-    "Trombo mural",
-    "Calcificação",
-    "Idade > 65 anos"
+    "Avaliar reparo",
+    "Repetir em um ano",
+    "Repetir em três anos",
+    "Suspender o controle",
+    "Tratar só a pressão"
    ],
    "correta": 0,
-   "explicacao": "Crescimento rápido.",
+   "explicacao": "**Crescimento de cerca de 1 cm/ano ou mais** é indicação **independente do diâmetro**, como dor. Antes, confirma-se que a **medida é comparável**.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Vigilância de AAA de 4,5 cm:",
+   "enunciado": "Homem com aneurisma de 4,5 cm, estável e sem sintomas. Qual o intervalo do próximo US?",
    "opcoes": [
-    "Anual",
-    "A cada 10 anos",
-    "Diária",
-    "Desnecessária"
+    "Um ano",
+    "Um mês",
+    "Três anos",
+    "Cinco anos",
+    "Uma semana"
    ],
    "correta": 0,
-   "explicacao": "4,0-4,9 cm.",
+   "explicacao": "Entre **4,0 e 4,9 cm**, controle **anual**. De **3,0 a 3,9**, a cada **três anos**; perto do limite, a cada **seis meses**. **Parar de fumar** reduz o crescimento.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Suspeita de ruptura de AAA em paciente estável:",
+   "enunciado": "Homem estável com dor lombar e aorta de 6 cm; a US não mostra líquido. Isso afasta ruptura?",
    "opcoes": [
-    "Angio-TC",
-    "Apenas US",
-    "Radiografia",
-    "Arteriografia diagnóstica"
+    "Não; é preciso angio-TC",
+    "Sim; a US tem alta sensibilidade",
+    "Sim; ruptura causa sempre choque",
+    "Não; é preciso arteriografia",
+    "Não; é preciso repetir a US em 24 h"
    ],
    "correta": 0,
-   "explicacao": "US sem hematoma não exclui ruptura.",
+   "explicacao": "A US acha bem o **aneurisma**, mas **não exclui ruptura contida** no **retroperitônio**. **Estável** faz **angio-TC**; **instável** com aneurisma vai direto ao tratamento.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Manto hipoecoico periaórtico poupando a parede posterior, envolvendo ureteres:",
+   "enunciado": "Aneurisma com manto escuro que poupa a parede posterior, perda de peso e hidronefrose. Qual exame de sangue pode apontar a causa?",
    "opcoes": [
-    "Aneurisma inflamatório/fibrose retroperitoneal",
-    "Trombo mural",
-    "Dissecção",
-    "Artefato"
+    "IgG4",
+    "Troponina",
+    "Alfafetoproteína",
+    "Lipase",
+    "CK"
    ],
    "correta": 0,
-   "explicacao": "Associação com IgG4.",
+   "explicacao": "O **aneurisma inflamatório** tem **fibrose periaórtica** que poupa a parede **posterior** e envolve **ureteres**. Parte é doença por **IgG4**, com resposta a **corticoide**. Hematoma também entra no diferencial.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Flap móvel com fluxo distinto em duas luzes:",
+   "enunciado": "US mostra linha móvel na luz da aorta, com fluxo dos dois lados e velocidades diferentes. Que achado indica risco imediato para órgãos?",
    "opcoes": [
-    "Dissecção da aorta",
-    "Trombo",
-    "Duplicação",
-    "Aneurisma sacular"
+    "Ausência de fluxo na artéria mesentérica",
+    "Aorta com 2,5 cm de diâmetro",
+    "Calcificação da parede externa",
+    "Linha que se move a cada batimento",
+    "Fluxo mais lento em uma das luzes"
    ],
    "correta": 0,
-   "explicacao": "Angio-TC define extensão.",
+   "explicacao": "A **dissecção** separa luz **verdadeira e falsa**. **Má perfusão** de vísceras, rins ou pernas é complicação que muda a conduta. A **angio-TC** define extensão.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Endoleak mais comum após EVAR:",
+   "enunciado": "Após endoprótese, há fluxo no saco vindo de artéria lombar, e o saco encolheu 4 mm. Qual a conduta?",
    "opcoes": [
-    "Tipo II (ramos lombares/mesentérica inferior)",
-    "Tipo I",
-    "Tipo III",
-    "Tipo V"
+    "Controle",
+    "Reparo urgente",
+    "Retirar a prótese",
+    "Nova prótese no colo",
+    "Embolizar no mesmo dia"
    ],
    "correta": 0,
-   "explicacao": "CEUS detecta.",
+   "explicacao": "O **tipo II**, por **lombares ou mesentérica inferior**, é o **mais comum** e pode sumir. Trata-se se o **saco cresce**. Tipos **I e III** exigem correção.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Método de US mais sensível para endoleak:",
+   "enunciado": "Idoso com endoprótese e creatinina de 3,2 tem saco que cresceu; o Doppler é normal. Qual o próximo exame?",
    "opcoes": [
-    "CEUS (contraste por microbolhas)",
-    "Modo B apenas",
-    "Modo M",
-    "Elastografia"
+    "US com microbolhas",
+    "TC com contraste iodado",
+    "Radiografia do abdome",
+    "Cintilografia de hemácias",
+    "Arteriografia de rotina"
    ],
    "correta": 0,
-   "explicacao": "Reduz radiação.",
+   "explicacao": "O **US com contraste** é mais sensível que o Doppler para **vazamento** e **não é nefrotóxico**. Mostra a **direção e o tempo** do enchimento, que ajudam no tipo.",
    "ref": "Rumack — Retroperitônio"
   },
   {
@@ -269,27 +285,29 @@
    }
   },
   {
-   "enunciado": "Interface responsável pelo artefato de duplicação da aorta:",
+   "enunciado": "No epigástrio, a aorta aparece dupla no corte transversal, lado a lado. Como provar que é artefato?",
    "opcoes": [
-    "Músculo reto abdominal/gordura",
-    "Fígado/rim",
-    "Ar/líquido",
-    "Osso/músculo"
+    "Sair da linha média",
+    "Aumentar a frequência",
+    "Aumentar a profundidade",
+    "Usar gel aquecido",
+    "Pedir angio-TC"
    ],
    "correta": 0,
-   "explicacao": "Velocidades do som diferentes.",
+   "explicacao": "A **refração** na borda do **músculo reto com a gordura** cria **imagem dupla**. Sair da **linha média** ou girar elimina. Pode simular saco gestacional ou cálculo duplo na pelve.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "VCI ≤ 2,1 cm com colapso > 50% (sniff) sugere:",
+   "enunciado": "Cava inferior de 2,6 cm que colapsa 20% ao fungar. Como estimar a pressão do átrio direito?",
    "opcoes": [
-    "Pressão do átrio direito normal (~3 mmHg)",
-    "Pressão elevada (~15 mmHg)",
-    "Trombose",
-    "Tamponamento"
+    "Alta, cerca de 15 mmHg",
+    "Normal, cerca de 3 mmHg",
+    "Intermediária, cerca de 8 mmHg",
+    "Negativa, cerca de -5 mmHg",
+    "Não se pode estimar pela cava"
    ],
    "correta": 0,
-   "explicacao": "ASE.",
+   "explicacao": "**Acima de 2,1 cm com colapso menor que 50%** indica cerca de **15 mmHg**. **Até 2,1 com mais de 50%**, cerca de **3**. Quadros mistos, **8**. Ventilação mecânica invalida.",
    "ref": "Rumack — Retroperitônio"
   },
   {
@@ -313,51 +331,55 @@
    }
   },
   {
-   "enunciado": "Tumor que mais frequentemente estende trombo à VCI:",
+   "enunciado": "Trombo com fluxo arterial ocupa a cava inferior até as veias hepáticas. Qual órgão é a origem mais provável?",
    "opcoes": [
-    "Carcinoma de células renais",
-    "Adenoma adrenal",
-    "Linfoma",
-    "Angiomiolipoma"
+    "Rim",
+    "Adrenal",
+    "Fígado",
+    "Útero",
+    "Pâncreas"
    ],
    "correta": 0,
-   "explicacao": "Trombo tumoral.",
+   "explicacao": "O **carcinoma de células renais** é o que **mais se estende** à cava. **Hepatocarcinoma, carcinoma adrenal e leiomiomatose** são outros. O **nível superior** define a técnica cirúrgica.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Diferença entre trombo tumoral e brando na VCI:",
+   "enunciado": "Material sólido na cava inferior de paciente com câncer renal. Qual achado indica que é tumor, e não coágulo?",
    "opcoes": [
-    "Fluxo arterial interno no trombo tumoral",
-    "Ecogenicidade",
-    "Tamanho",
-    "Localização"
+    "Fluxo arterial no interior",
+    "Ausência de fluxo interno",
+    "Mobilidade com a respiração",
+    "Ecogenicidade baixa e uniforme",
+    "Presença de colaterais"
    ],
    "correta": 0,
-   "explicacao": "Doppler.",
+   "explicacao": "**Vasos arteriais ou realce** dentro do trombo indicam **tumor**. O **coágulo** não realça. Os dois podem coexistir. **Expansão** da veia também favorece tumor.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Tumor primário da VCI:",
+   "enunciado": "Mulher de 55 anos com massa sólida na cava média, sem tumor renal, adrenal ou hepático. Qual o tumor primário a considerar?",
    "opcoes": [
     "Leiomiossarcoma",
     "Lipossarcoma",
-    "Feocromocitoma",
-    "Linfoma"
+    "Hemangioma",
+    "Linfoma",
+    "Paraganglioma"
    ],
    "correta": 0,
-   "explicacao": "Raro.",
+   "explicacao": "O **leiomiossarcoma** é o primário **mais comum** da cava, com predomínio em **mulheres**. Nasce do **músculo liso** e cresce dentro ou fora do vaso.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Veia que cruza entre a aorta e a mesentérica superior:",
+   "enunciado": "Hematúria e dor no flanco em jovem magro: veia larga é comprimida entre a aorta e a mesentérica superior. Qual veia?",
    "opcoes": [
-    "Veia renal esquerda",
-    "Veia renal direita",
-    "Veia porta",
-    "Veia gonadal"
+    "Renal esquerda",
+    "Renal direita",
+    "Esplênica",
+    "Gonadal direita",
+    "Mesentérica inferior"
    ],
    "correta": 0,
-   "explicacao": "Pode haver variante retroaórtica.",
+   "explicacao": "No **fenômeno do quebra-nozes**, a **veia renal esquerda** é comprimida. Há **hematúria** e varicocele esquerda. A **3ª porção do duodeno** passa no mesmo espaço (síndrome da mesentérica superior).",
    "ref": "Rumack — Retroperitônio"
   },
   {
@@ -421,99 +443,107 @@
    }
   },
   {
-   "enunciado": "Limite de eixo curto para linfonodo retroperitoneal aumentado:",
+   "enunciado": "Homem com linfonodo para-aórtico de 8 mm de eixo curto, oval, com hilo; outro tem linfonodo de 14 mm. Qual é aumentado?",
    "opcoes": [
-    "> 1 cm",
-    "> 3 mm",
-    "> 3 cm",
-    "> 5 cm"
+    "O de 14 mm",
+    "O de 8 mm",
+    "Os dois",
+    "Nenhum dos dois",
+    "Depende só do eixo longo"
    ],
    "correta": 0,
-   "explicacao": "Para-aórticos.",
+   "explicacao": "No **retroperitônio**, o limite é **1 cm no eixo curto**. O **retrocrural** é menor (6 mm). Forma redonda, perda do hilo e **agrupamento** aumentam a suspeita.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Linfonodomegalias que elevam a aorta da coluna:",
+   "enunciado": "Massa hipoecoica homogênea fica entre a aorta e a coluna, elevando o vaso. Que doença é a mais provável?",
    "opcoes": [
     "Linfoma",
     "Fibrose retroperitoneal",
-    "Aneurisma",
-    "Artefato"
+    "Aneurisma inflamatório",
+    "Hematoma do psoas",
+    "Lipoma"
    ],
    "correta": 0,
-   "explicacao": "Aorta flutuante.",
+   "explicacao": "A **aorta flutuante** resulta de **linfonodos atrás** do vaso, típicos do **linfoma**. A **fibrose** envolve frente e lados, em geral **sem elevar** a aorta.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Metástase linfonodal de tumor de testículo:",
+   "enunciado": "Jovem com tumor no testículo direito e pelve sem linfonodos. Onde procurar a primeira metástase linfonodal?",
    "opcoes": [
-    "Para-aórticos na altura dos hilos renais",
-    "Inguinais primeiro",
-    "Pélvicos primeiro",
-    "Mediastinais primeiro"
+    "Entre a cava e a aorta, na altura dos rins",
+    "Na virilha direita, junto aos vasos",
+    "Junto à artéria ilíaca externa",
+    "Na base do mesentério do delgado",
+    "Na fossa supraclavicular direita"
    ],
    "correta": 0,
-   "explicacao": "Drenagem gonadal.",
+   "explicacao": "A drenagem segue os **vasos gonadais** até o **retroperitônio**: à **direita**, **interaortocaval**; à **esquerda**, **para-aórtica**. Virilha só com invasão da **bolsa escrotal** ou cirurgia prévia.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Fibrose retroperitoneal x linfoma:",
+   "enunciado": "Tecido ao redor da aorta com hidronefrose. Qual achado favorece linfoma sobre fibrose retroperitoneal?",
    "opcoes": [
-    "A fibrose geralmente não eleva a aorta",
-    "A fibrose eleva a aorta",
-    "São idênticos",
-    "Linfoma é sempre ecogênico"
+    "Aorta afastada da coluna",
+    "Ureteres puxados para a linha média",
+    "Placa abaixo das artérias renais",
+    "Resposta a corticoide mantida",
+    "Parede posterior poupada"
    ],
    "correta": 0,
-   "explicacao": "Desvio medial dos ureteres.",
+   "explicacao": "O **linfoma** é **volumoso**, afasta a **aorta da coluna** e empurra ureteres para fora. A **fibrose** é **placa** anterior e lateral, com ureteres **mediais**. Na dúvida, biópsia.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Desvio medial dos ureteres com hidronefrose bilateral:",
+   "enunciado": "Homem de 55 anos com dor lombar e creatinina de 6: hidronefrose dos dois lados, ureteres para dentro em L4 e manto na aorta. Que passo é mais urgente?",
    "opcoes": [
-    "Fibrose retroperitoneal",
-    "Linfoma",
-    "Aneurisma sacular",
-    "Lipossarcoma"
+    "Desobstruir os rins",
+    "Biópsia do manto",
+    "Corticoide por via oral",
+    "Reparo da aorta",
+    "PET-CT com FDG"
    ],
    "correta": 0,
-   "explicacao": "Manto periaórtico.",
+   "explicacao": "A **fibrose retroperitoneal** obstrui os **ureteres**. **Duplo J ou nefrostomia** protege o rim. Depois, biópsia se atípica e **corticoide**. Remédios e **câncer** podem ser causa.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Sarcoma retroperitoneal mais comum:",
+   "enunciado": "Massa retroperitoneal de 20 cm, com gordura e septos espessos, desloca o rim. Qual o melhor passo antes da ressecção em bloco?",
    "opcoes": [
-    "Lipossarcoma",
-    "Leiomiossarcoma",
-    "Rabdomiossarcoma",
-    "Angiossarcoma"
+    "Biópsia da parte sólida",
+    "Aspiração da gordura e observação",
+    "Quimioterapia sem confirmação",
+    "Enucleação por videolaparoscopia",
+    "Embolização e controle anual"
    ],
    "correta": 0,
-   "explicacao": "Componente gorduroso.",
+   "explicacao": "O **lipossarcoma** é o **mais comum** dos sarcomas retroperitoneais. O componente **sólido** pode ser **desdiferenciado**, alvo da biópsia. A **margem** é o maior fator de prognóstico.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Coleção no psoas com debris em paciente com espondilodiscite:",
+   "enunciado": "Homem com dor lombar e febre mantém o quadril fletido. US mostra coleção com ecos no músculo ao lado de L3 e L4. Que exame busca a origem?",
    "opcoes": [
-    "Abscesso do psoas",
-    "Hematoma sempre",
-    "Lipoma",
-    "Linfocele"
+    "RM da coluna",
+    "US do quadril",
+    "Colonoscopia",
+    "Cistografia",
+    "Ecodoppler venoso"
    ],
    "correta": 0,
-   "explicacao": "Drenagem guiada.",
+   "explicacao": "O **abscesso do psoas** vem com frequência de **espondilodiscite**, inclusive **tuberculosa**. Crohn, apendicite e rim são outras fontes. **Drenagem guiada** e cultura definem o antibiótico.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Hematoma retroperitoneal espontâneo, causa comum:",
+   "enunciado": "Idosa em uso de varfarina com dor na virilha, fraqueza para estender o joelho e queda da hemoglobina. Onde está a causa?",
    "opcoes": [
-    "Anticoagulação",
-    "Gestação",
-    "Asma",
-    "Hipotireoidismo"
+    "Hematoma no iliopsoas",
+    "Trombose da veia femoral",
+    "Hérnia inguinal",
+    "Fratura do fêmur",
+    "Abscesso do obturador"
    ],
    "correta": 0,
-   "explicacao": "Também trauma e ruptura de AAA.",
+   "explicacao": "O hematoma **espontâneo por anticoagulante** se forma no **iliopsoas** e comprime o **nervo femoral**. **TC** mostra **nível hematócrito** e extravasamento. Reverte-se o anticoagulante; embolização se persistir.",
    "ref": "Rumack — Retroperitônio"
   },
   {
@@ -537,27 +567,29 @@
    }
   },
   {
-   "enunciado": "Compartimento onde se acumulam coleções da pancreatite:",
+   "enunciado": "Pancreatite com coleção à frente do rim esquerdo, que se estende atrás do cólon descendente. Qual espaço está ocupado?",
    "opcoes": [
     "Pararrenal anterior",
     "Perirrenal",
     "Pararrenal posterior",
-    "Pré-sacral"
+    "Subcapsular do rim",
+    "Goteira paracólica"
    ],
    "correta": 0,
-   "explicacao": "Pâncreas, duodeno, cólons.",
+   "explicacao": "O **pararrenal anterior** contém **pâncreas, duodeno e cólons** fixos. O **perirrenal** tem rim e adrenal, separado pela **fáscia de Gerota**. O posterior só tem gordura.",
    "ref": "Rumack — Retroperitônio"
   },
   {
-   "enunciado": "Variante com segmento intra-hepático da VCI ausente:",
+   "enunciado": "Na US, as veias hepáticas entram direto no átrio e não se vê a cava atrás do fígado. Há vaso largo ao lado da aorta, atrás do pilar. Qual é?",
    "opcoes": [
-    "Continuação ázigos",
-    "VCI esquerda",
-    "Duplicação",
-    "Veia renal circum-aórtica"
+    "Ázigos",
+    "Porta",
+    "Renal direita",
+    "Mesentérica superior",
+    "Hemiázigos trombosada"
    ],
    "correta": 0,
-   "explicacao": "Relevante para cirurgias.",
+   "explicacao": "Na **interrupção da cava**, o sangue segue pela **ázigos**, **retrocrural**. Associa-se a **poliesplenia**. Importa em **cateterismo**, filtro de cava e cirurgia; imita linfonodo.",
    "ref": "Rumack — Retroperitônio"
   }
  ],
