@@ -40,7 +40,7 @@ GORE = {
   ('12', 'Peritônio e retroperitônio', [(108,'Anatomia e imagem do peritônio e do retroperitônio'),(109,'Vias de disseminação abdominal e pélvica'),(110,'Ascite e coleções peritoneais'),(111,'Lesões do mesentério e do omento'),(112,'Hérnias e parede abdominal')]),
   ('13', 'Pediatria', [(113,'Embriologia aplicada do trato GI'),(114,'Radiologia GI neonatal'),(115,'Esôfago pediátrico'),(116,'Estômago e duodeno pediátricos'),(117,'Delgado pediátrico'),(118,'Cólon pediátrico'),(119,'Vias biliares pediátricas'),(120,'Fígado pediátrico'),(121,'Pâncreas pediátrico'),(122,'Baço pediátrico'),(123,'Parede abdominal, peritônio e mesentério pediátricos')]),
   ('14', 'Problemas clínicos comuns', [(124,'Abdome agudo'),(125,'Hemorragia digestiva'),(126,'Trauma abdominal'),(127,'Resposta tumoral ao tratamento')]),
-  ('C', 'Complementar (fora do Gore & Levine)', [(201,'Rins e vias urinárias'),(202,'Adrenais'),(203,'Pelve feminina e masculina'),(204,'Física das radiações, radioproteção e RM (questões do CBR)')]),
+  ('C', 'Complementar (fora do Gore & Levine)', [(201,'Rins e vias urinárias'),(202,'Adrenais'),(203,'Pelve feminina e masculina')]),
  ]}
 
 WEBB = {
@@ -60,6 +60,15 @@ WEBB = {
   ('11', 'Cardiopatia isquêmica', [(39,'RM da cardiopatia isquêmica'),(40,'TC das coronárias e da cardiopatia isquêmica')]),
   ('12', 'Arritmias e procedimentos', [(41,'RM cardíaca para procedimentos de eletrofisiologia'),(42,'Angio-TC para procedimentos estruturais cardíacos')]),
   ('C', 'Complementar: TCAR (Webb, Müller & Naidich)', [(101,'TCAR: técnica e anatomia do lóbulo pulmonar secundário'),(102,'Glossário ilustrado de termos de TCAR')]),
+ ]}
+
+FISICA = {
+ 'livro': 'Bases Físicas e Tecnológicas em Diagnóstico por Imagem: Física Médica para Residentes (CBR e ABFM)', 'edicao': '2022',
+ 'nota': 'Segue o índice do livro do Colégio Brasileiro de Radiologia e da Associação Brasileira de Física Médica (2022), com texto próprio e literatura recente.',
+ 'partes': [
+  ('1', 'Raios X e imagem digital', [(1,'Bases físicas e tecnológicas dos raios X'),(2,'Fundamentos da radiologia digital'),(3,'Fluoroscopia'),(4,'Mamografia'),(5,'Tomografia computadorizada')]),
+  ('2', 'Medicina nuclear, RM e ultrassom', [(6,'Medicina nuclear'),(7,'Ressonância magnética'),(8,'Ultrassonografia')]),
+  ('3', 'Proteção e qualidade', [(9,'Proteção radiológica'),(10,'Normas regulatórias e controle de qualidade')]),
  ]}
 
 # questões com imagem já escritas → capítulo

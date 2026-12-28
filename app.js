@@ -50,14 +50,19 @@ let pratica=null; // {chave, tipo:'q'|'f', fila, pos, resp, certas}
 let rev=null;
 const ckey=(a,n)=>a+'.'+n;
 const partesId=id=>{const p=String(id).split('.');return {area:p[0],n:+p[1]}};
+// Questões que mudaram de capítulo: o histórico gravado com o id antigo continua valendo.
+const MOVIDAS={'abd.204.cbr-r22t-12':'fisica.1.cbr-r22t-12','abd.204.cbr-r22t-13':'fisica.9.cbr-r22t-13','abd.204.cbr-r22t-14':'fisica.4.cbr-r22t-14','abd.204.cbr-r22t-15':'fisica.9.cbr-r22t-15','abd.204.cbr-r22t-16':'fisica.7.cbr-r22t-16','abd.204.cbr-r24t-28':'fisica.1.cbr-r24t-28','abd.204.cbr-r24t-29':'fisica.1.cbr-r24t-29','abd.204.cbr-r24t-30':'fisica.1.cbr-r24t-30','abd.204.cbr-r24t-31':'fisica.9.cbr-r24t-31'};
+function porQid(rows){const m={},at={};for(const r of rows){const id=MOVIDAS[r.qid]||r.qid;const t=r.atualizado||r.ultima||'';if(m[id]&&at[id]>=t)continue;m[id]=rowParaSRS(r);if(id!==r.qid)m[id].area=partesId(id).area;at[id]=t}return m}
 function lerRota(){const h=decodeURIComponent(location.hash.slice(1)).split('/');const v=h[0]||'areas';
  if(v==='area'&&h[1])return {v,area:h[1]};
+ if(v==='cap'&&h[1]==='abd'&&h[2]==='204')return {v:'area',area:'fisica'};
  if(v==='cap'&&h[1]&&h[2])return {v,area:h[1],n:+h[2],aba:h[3]||'resumo'};
  return {v:['areas','revisao','desempenho','painel'].includes(v)?v:'areas'}}
 function hashDe(r){return r.v==='area'?'area/'+r.area:r.v==='cap'?`cap/${r.area}/${r.n}/${r.aba||'resumo'}`:r.v}
 async function getJSON(p){const r=await fetch(p,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);return r.json()}
 async function carregaCap(a,n){const k=ckey(a,n);if(caps[k])return caps[k];const c=await getJSON(`data/caps/${a}-${n}.json`);caps[k]=c;return c}
-function concluidos(){return (perfil&&perfil.capitulos)||{}}
+const capsValidos=o=>Object.fromEntries(Object.entries(o||{}).filter(([k])=>CAPI[k])); // ignora capítulos que saíram do índice
+function concluidos(){return capsValidos(perfil&&perfil.capitulos)}
 function itemPorId(id){const {area,n}=partesId(id);const c=caps[ckey(area,n)];if(!c)return null;return c.questoes.find(q=>q.id===id)||c.flash.find(q=>q.id===id)||null}
 
 // ---------- estatísticas ----------
@@ -142,7 +147,7 @@ async function tudo(q){const out=[];for(let p=0;p<100;p++){const {data,error}=aw
 async function pull(){
  try{
   const rs=await tudo(()=>sb.from('rev_respostas').select('*').eq('user_id',uid));
-  meu={};for(const r of rs)meu[r.qid]=rowParaSRS(r);
+  meu=porQid(rs);
   const {data:p}=await sb.from('rev_perfis').select('*').eq('user_id',uid).maybeSingle();perfil=p||null;
   if(!perfil||perfil.nome!==usuario.email){perfil={...(perfil||{}),inicio:(perfil&&perfil.inicio)||hoje(),capitulos:(perfil&&perfil.capitulos)||{}};try{await gravarPerfil()}catch(e){}}
   const {data:adm}=await sb.rpc('rev_is_admin');dono=!!adm;
@@ -153,10 +158,10 @@ async function carregaPainel(){
  try{
   const ps=await tudo(()=>sb.from('rev_perfis').select('*'));
   const rs=await tudo(()=>sb.from('rev_respostas').select('qid,user_id,area,tema,acertos,erros,hist,atualizado'));
-  const porU={};for(const r of rs)(porU[r.user_id]||(porU[r.user_id]={}))[r.qid]=rowParaSRS(r);
+  const porU={};for(const r of rs)(porU[r.user_id]||(porU[r.user_id]=[])).push(r);
   alunos={};
-  for(const p of ps){const m=porU[p.user_id]||{};const r=resumoDe(m);
-   alunos[p.user_id]={nome:p.nome,email:p.email,inicio:p.inicio,atualizado:p.atualizado,capitulos:p.capitulos||{},resp:m,...r}}
+  for(const p of ps){const m=porQid(porU[p.user_id]||[]);const r=resumoDe(m);
+   alunos[p.user_id]={nome:p.nome,email:p.email,inicio:p.inicio,atualizado:p.atualizado,capitulos:capsValidos(p.capitulos),resp:m,...r}}
   render();
  }catch(e){aviso('Não consegui carregar o painel dos residentes.')}
 }
