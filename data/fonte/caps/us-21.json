@@ -16,15 +16,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Mulher de 60 anos com nódulo palpável. O US mostra a lesão da imagem: hipoecoica, irregular, não paralela, com margens espiculadas. A categoria BI-RADS mais adequada é:",
+   "enunciado": "Observe a US de mama de mulher de 60 anos com nódulo palpável. A biópsia por fragmento mostra \"fibrose\". Qual a conduta?",
    "opcoes": [
-    "5",
-    "3",
-    "2",
-    "0"
+    "Repetir por discordância",
+    "Alta com exame anual",
+    "US em seis meses",
+    "Antibiótico e retorno",
+    "Nada, pela idade"
    ],
    "correta": 0,
-   "explicacao": "Forma **irregular**, orientação **não paralela** e margens **espiculadas**: achado **altamente sugestivo** de malignidade, **BI-RADS 5** (≥ 95%).",
+   "explicacao": "Nódulo **irregular, não paralelo e espiculado** é **BI-RADS 5** (95% ou mais). **Fibrose** não explica a imagem: resultado **discordante**, com nova biópsia a vácuo ou cirurgia.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed.",
    "img": {
     "src": "img/us_mama_cdi.jpg",
@@ -35,147 +36,159 @@
    }
   },
   {
-   "enunciado": "No léxico BI-RADS para US, as margens \"não circunscritas\" incluem:",
+   "enunciado": "Nódulo sólido oval, com pequenas ondulações de 1 a 2 mm em parte da borda. Pelo BI-RADS, como descrever e que efeito isso tem?",
    "opcoes": [
-    "Indistinta, angular, microlobulada e espiculada",
-    "Circunscrita, lisa e oval",
-    "Paralela e não paralela",
-    "Reforço e sombra"
+    "Microlobulada; margem não circunscrita",
+    "Circunscrita; margem benigna",
+    "Espiculada; categoria 5 obrigatória",
+    "Indistinta; categoria 3",
+    "Macrolobulada; categoria 2"
    ],
    "correta": 0,
-   "explicacao": "Margem **não circunscrita**: **indistinta, angular, microlobulada, espiculada**.",
+   "explicacao": "**Não circunscrita** inclui **indistinta, angular, microlobulada e espiculada**. Basta **parte** da margem ser assim. Isso tira da categoria **3** e leva a **biópsia**.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Orientação \"não paralela\" de um nódulo mamário significa:",
+   "enunciado": "Nódulo mamário mede 9 mm no eixo da pele e 13 mm em profundidade. O que essa orientação sugere?",
    "opcoes": [
-    "Eixo maior perpendicular à pele (mais alto que largo)",
-    "Nódulo paralelo ao músculo peitoral",
-    "Nódulo com reforço acústico",
-    "Nódulo circunscrito"
+    "Cresce através dos planos do tecido",
+    "Cresce ao longo dos planos do tecido",
+    "É comprimido pelo transdutor",
+    "Está cheio de líquido",
+    "É linfonodo dentro da mama"
    ],
    "correta": 0,
-   "explicacao": "**Não paralela** = mais alta que larga, característica **suspeita**.",
+   "explicacao": "É **não paralela** (mais alta que larga), característica **suspeita**. O **fibroadenoma** costuma ser **paralelo** à pele. Nódulos **pequenos e redondos** também contam como não paralelos.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Nódulo sólido oval, circunscrito, paralelo e hipoecoico, não palpável, em mulher de 35 anos. A categoria e a conduta são:",
+   "enunciado": "Nódulo oval, circunscrito, paralelo, de 12 mm, achado na primeira US de mulher de 35 anos. Aos seis meses, mede 16 mm. O que fazer?",
    "opcoes": [
-    "BI-RADS 3, US em 6 meses",
-    "BI-RADS 4A, biópsia",
-    "BI-RADS 2, rotina",
-    "BI-RADS 5, biópsia"
-   ],
-   "correta": 0,
-   "explicacao": "Aspecto típico de **fibroadenoma** não palpável: **BI-RADS 3** (≤ 2%), seguimento de **curto intervalo** (6 meses).",
-   "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
-  },
-  {
-   "enunciado": "O risco de malignidade da categoria BI-RADS 3 é:",
-   "opcoes": [
-    "≤ 2%",
-    "2-10%",
-    "10-50%",
-    "≥ 95%"
-   ],
-   "correta": 0,
-   "explicacao": "BI-RADS 3: **≤ 2%**. 4A > 2-10%, 4B > 10-50%, 4C > 50-< 95%, 5 ≥ 95%.",
-   "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
-  },
-  {
-   "enunciado": "A categoria BI-RADS 4B corresponde a risco de malignidade de:",
-   "opcoes": [
-    "> 10% a ≤ 50%",
-    "> 2% a ≤ 10%",
-    "> 50% a < 95%",
-    "≥ 95%"
-   ],
-   "correta": 0,
-   "explicacao": "**4B**: > 10% a ≤ 50%.",
-   "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
-  },
-  {
-   "enunciado": "Uma paciente com carcinoma comprovado por biópsia faz US para estadiamento antes da neoadjuvância. A categoria BI-RADS é:",
-   "opcoes": [
-    "6",
-    "5",
-    "4C",
-    "0"
-   ],
-   "correta": 0,
-   "explicacao": "**BI-RADS 6**: malignidade **comprovada por biópsia** antes do tratamento definitivo.",
-   "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
-  },
-  {
-   "enunciado": "Biópsia de nódulo BI-RADS 5 retorna \"tecido mamário com fibrose\". A conduta é:",
-   "opcoes": [
-    "Considerar discordante e repetir a biópsia (vácuo ou cirúrgica)",
-    "Seguimento em 6 meses",
+    "Biópsia",
+    "Mais seis meses de controle",
     "Alta",
-    "Mamografia em 1 ano"
+    "Mamografia em dois anos",
+    "Classificar como 2"
    ],
    "correta": 0,
-   "explicacao": "Resultado benigno em lesão **BI-RADS 5** é **discordante**: nova biópsia.",
+   "explicacao": "Era **BI-RADS 3**. O **aumento de mais de 20% no diâmetro em seis meses** (aqui, 33%) muda para **4A** e leva a **biópsia**. Se **estável por 2 anos**, passa a **2**.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Lesão anecoica, circunscrita, de parede fina e com reforço acústico posterior é classificada como:",
+   "enunciado": "Uma paciente recusa controle em seis meses de lesão BI-RADS 3 e quer saber a chance de câncer. O que responder?",
    "opcoes": [
-    "BI-RADS 2 (cisto simples)",
-    "BI-RADS 3",
-    "BI-RADS 4A",
-    "BI-RADS 0"
+    "Até 2%",
+    "Cerca de 10%",
+    "Zero",
+    "Cerca de 25%",
+    "50%"
    ],
    "correta": 0,
-   "explicacao": "**Cisto simples**: BI-RADS **2**, sem necessidade de seguimento.",
+   "explicacao": "**BI-RADS 3: até 2%**. O controle em **6, 12 e 24 meses** é seguro. **Ansiedade, gestação planejada ou perda de seguimento** podem justificar biópsia.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Cisto com nódulo mural sólido vascularizado ao Doppler deve ser classificado como:",
+   "enunciado": "Nódulo com chance estimada de câncer de 30%. Qual a subcategoria, e o que se espera de resultado benigno?",
    "opcoes": [
-    "BI-RADS 4 (biópsia)",
-    "BI-RADS 2",
-    "BI-RADS 3",
-    "BI-RADS 1"
+    "4B; aceito se houver concordância",
+    "4A; sempre discordante",
+    "4C; aceito se houver concordância",
+    "3; dispensa a biópsia",
+    "5; sempre discordante"
    ],
    "correta": 0,
-   "explicacao": "**Componente sólido** (nódulo mural com fluxo) torna a lesão **complexa cística e sólida**: suspeita, BI-RADS **4**.",
+   "explicacao": "**4A: acima de 2 a 10%; 4B: acima de 10 a 50%; 4C: acima de 50 a menos de 95%**. Em **4B**, benigno pode ser aceito se **explica a imagem**.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Microcistos agrupados (pequenos cistos anecoicos com septos finos, sem componente sólido) não palpáveis geralmente são:",
+   "enunciado": "Mulher com câncer comprovado na mama direita faz US antes da quimioterapia, que mostra nódulo irregular novo na mama esquerda. Qual a categoria final?",
    "opcoes": [
-    "BI-RADS 3",
-    "BI-RADS 5",
-    "BI-RADS 4C",
-    "BI-RADS 6"
+    "4 ou 5, pela mama esquerda",
+    "6, pelas duas mamas",
+    "3, pela mama esquerda",
+    "0, até a mamografia",
+    "2, pela mama direita"
    ],
    "correta": 0,
-   "explicacao": "**Microcistos agrupados** são exemplo clássico de **BI-RADS 3** (ou 2 quando tipicamente benignos/estáveis).",
+   "explicacao": "O **6** é só para o câncer **já comprovado**. Se há **outra lesão suspeita**, a categoria final reflete a que **exige ação**: **4 ou 5**, com biópsia.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Mulher de 45 anos com nódulo de crescimento rápido, 6 cm, lobulado, com fendas císticas internas. A hipótese principal é:",
+   "enunciado": "Biópsias: A, nódulo BI-RADS 5 com \"tecido fibroso\"; B, nódulo oval BI-RADS 4A com \"fibroadenoma\". O que fazer?",
    "opcoes": [
-    "Tumor filoide",
-    "Fibroadenoma simples",
-    "Cisto simples",
-    "Lipoma"
+    "Repetir A; aceitar B",
+    "Aceitar A; repetir B",
+    "Repetir A e B",
+    "Aceitar A e B",
+    "Operar A e B"
    ],
    "correta": 0,
-   "explicacao": "**Tumor filoide**: idade maior que a do fibroadenoma, **crescimento rápido**, grande, com **fendas císticas**; exige excisão com margens.",
+   "explicacao": "**Concordância** é comparar histologia e **imagem**. **Fibroadenoma** explica B. **Fibrose** não explica um **5**: **nova biópsia**. A clipagem ajuda a provar o local.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Mulher com derrame papilar sanguinolento espontâneo e uniductal. O US mostra a imagem. A causa mais comum é:",
+   "enunciado": "Mulher de 48 anos com cisto de 2 cm, sem ecos, com parede fina e reforço, que dói. Qual a conduta?",
    "opcoes": [
-    "Papiloma intraductal",
-    "Carcinoma ductal invasivo",
-    "Ectasia ductal",
+    "Aspirar só se ela desejar alívio",
+    "Biópsia de fragmento da parede",
+    "US em seis meses",
+    "Retirada cirúrgica",
+    "RM com contraste"
+   ],
+   "correta": 0,
+   "explicacao": "**Cisto simples** é **BI-RADS 2**. A punção é para **sintoma**. Líquido **sanguinolento** ou parte sólida residual pede citologia ou biópsia. Líquido claro pode ser desprezado.",
+   "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
+  },
+  {
+   "enunciado": "Cisto de 3 cm com projeção sólida de 8 mm que tem fluxo ao Doppler. Que parte deve ser biopsiada?",
+   "opcoes": [
+    "A projeção sólida, com clipe",
+    "O líquido do centro do cisto",
+    "A parede oposta à projeção",
+    "O tecido normal em volta",
+    "O linfonodo axilar"
+   ],
+   "correta": 0,
+   "explicacao": "A lesão **complexa sólida e cística** é **BI-RADS 4**. **Papiloma, carcinoma papilífero** e outros. O cisto pode **esvaziar** na punção: deixa-se **clipe**. Debris não têm fluxo.",
+   "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
+  },
+  {
+   "enunciado": "Achado não palpável: grupo de cistos de 2 a 3 mm com septos finos, sem parte sólida, em mulher de 44 anos. Que mudança indicaria biópsia?",
+   "opcoes": [
+    "Surgimento de parte sólida",
+    "Desaparecimento de um dos cistos",
+    "Persistência após a menstruação",
+    "Reforço acústico posterior",
+    "Septos de 0,5 mm"
+   ],
+   "correta": 0,
+   "explicacao": "**Microcistos agrupados** são **BI-RADS 2 ou 3**, por **metaplasia apócrina**. **Componente sólido, fluxo** ou margem não circunscrita levam a **4**.",
+   "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
+  },
+  {
+   "enunciado": "Mulher de 45 anos com nódulo lobulado que passou de 3 para 6 cm em quatro meses, com fendas císticas. A biópsia diz \"lesão fibroepitelial celular\". O que fazer?",
+   "opcoes": [
+    "Retirar com margens",
+    "US em seis meses",
+    "Tratar com tamoxifeno",
+    "Aspirar as fendas",
+    "Alta, por ser benigna"
+   ],
+   "correta": 0,
+   "explicacao": "O **filoide** cresce **rápido** e tem **fendas**. A agulha não o separa bem do **fibroadenoma**. A **recidiva** depende da **margem**. Metástase, na forma maligna, vai ao **pulmão**.",
+   "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
+  },
+  {
+   "enunciado": "Observe a US retroareolar de mulher com descarga com sangue por um ducto. O que a biópsia precisa excluir além da causa benigna mais comum?",
+   "opcoes": [
+    "Carcinoma ductal in situ",
+    "Doença de Paget óssea",
+    "Sarcoma mamário",
+    "Abscesso subareolar",
     "Galactocele"
    ],
    "correta": 0,
-   "explicacao": "**Papiloma intraductal** é a causa mais comum de derrame papilar **sanguinolento uniductal**; ao US, lesão dentro de **ducto dilatado**.",
+   "explicacao": "O **papiloma** é a causa **mais comum** de descarga **sanguinolenta uniductal**. **Carcinoma in situ** é a segunda preocupação. **Fluxo** no nódulo exclui **secreção espessa**.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed.",
    "img": {
     "src": "img/us_mama_papiloma.jpg",
@@ -186,39 +199,42 @@
    }
   },
   {
-   "enunciado": "Qual tipo de carcinoma de mama pode se apresentar como nódulo circunscrito com reforço acústico posterior, simulando lesão benigna?",
+   "enunciado": "Mulher de 38 anos com BRCA1 e nódulo oval, quase circunscrito, muito escuro, com reforço posterior. Por que não chamar de fibroadenoma?",
    "opcoes": [
-    "Triplo-negativo ou mucinoso",
-    "Tubular",
-    "Lobular invasivo clássico",
-    "Carcinoma in situ de baixo grau"
+    "Pode ser triplo-negativo",
+    "Pode ser lobular invasivo",
+    "Pode ser tubular",
+    "Pode ser cisto oleoso",
+    "Pode ser cicatriz radial"
    ],
    "correta": 0,
-   "explicacao": "**Triplo-negativo**, **mucinoso** e o padrão **medular** podem ser **circunscritos** com **reforço posterior**: armadilha clássica.",
+   "explicacao": "O **triplo-negativo**, comum em **BRCA1**, pode ser **circunscrito com reforço**, por ser muito celular. **Mucinoso** também. Em **alto risco**, nódulo novo tem limiar **baixo** para biópsia.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "O carcinoma lobular invasivo ao US costuma:",
+   "enunciado": "Carcinoma lobular invasivo mede 1,5 cm na US. Que exame costuma mudar o plano cirúrgico nesse tipo?",
    "opcoes": [
-    "Ser sutil, com área hipoecoica mal definida e sombra, e ser subestimado em tamanho",
-    "Ser sempre circunscrito",
-    "Ter reforço posterior",
-    "Ter calcificações grosseiras"
+    "RM das mamas",
+    "TC do tórax",
+    "Mamografia do outro lado",
+    "Cintilografia óssea",
+    "US do abdome"
    ],
    "correta": 0,
-   "explicacao": "O **lobular** é **sutil**, infiltrativo, frequentemente **multifocal** e **subestimado**; a RM ajuda no estadiamento.",
+   "explicacao": "O **lobular** cresce em **fila**, com pouca reação: a US mostra área **mal definida com sombra** e **subestima**. A **RM** acha **outros focos** e doença na mama oposta.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "A imagem mostra nódulo pequeno, espiculado, com sombra acústica posterior. O tipo histológico de bom prognóstico que tipicamente tem esse aspecto é:",
+   "enunciado": "Observe a US com nódulo pequeno, espiculado e com sombra. Que lesão benigna tem aspecto igual e se associa ao tumor de bom prognóstico desse tipo?",
    "opcoes": [
-    "Carcinoma tubular",
-    "Tumor filoide",
+    "Cicatriz radial",
     "Fibroadenoma",
-    "Linfoma"
+    "Hamartoma",
+    "Lipoma",
+    "Cisto oleoso"
    ],
    "correta": 0,
-   "explicacao": "O **carcinoma tubular** é pequeno, **espiculado** e com **sombra**, de bom prognóstico.",
+   "explicacao": "O **carcinoma tubular** é **pequeno, espiculado**, de **bom prognóstico**, e pode surgir em **cicatriz radial**. A imagem não separa: faz-se **biópsia**. **Necrose gordurosa** também imita.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed.",
    "img": {
     "src": "img/us_mama_tubular.jpg",
@@ -229,15 +245,16 @@
    }
   },
   {
-   "enunciado": "Qual achado em linfonodo axilar é mais sugestivo de metástase?",
+   "enunciado": "Observe a US axilar. Em qual parte do linfonodo a agulha deve entrar para achar metástase inicial?",
    "opcoes": [
-    "Espessamento cortical focal (> 3 mm) com compressão do hilo",
-    "Hilo gorduroso preservado",
-    "Forma oval alongada",
-    "Cortical fina e uniforme"
+    "Córtex mais espesso",
+    "Hilo ecogênico",
+    "Vaso do hilo",
+    "Gordura ao redor",
+    "Borda de cortical mais fina"
    ],
    "correta": 0,
-   "explicacao": "**Espessamento cortical** (sobretudo **focal/excêntrico**) e **perda/compressão do hilo** são os achados mais suspeitos.",
+   "explicacao": "As metástases chegam pelos **linfáticos aferentes** ao **córtex**. **Espessamento focal acima de 3 mm** e **hilo comprimido** são os sinais. **Perda do hilo** tem o maior valor preditivo.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed.",
    "img": {
     "src": "img/us_mama_linfonodo.jpg",
@@ -248,219 +265,237 @@
    }
   },
   {
-   "enunciado": "Linfonodo axilar metastático comprovado em paciente que fará quimioterapia neoadjuvante deve:",
+   "enunciado": "Linfonodo axilar positivo antes da quimioterapia; após, a axila é normal na US. Por que o clipe foi importante?",
    "opcoes": [
-    "Ser marcado com clipe",
-    "Ser ressecado antes da quimioterapia",
-    "Ser apenas acompanhado",
-    "Ser drenado"
+    "Permite retirar o linfonodo que era positivo",
+    "Permite medir a dose da quimioterapia",
+    "Permite dispensar qualquer cirurgia",
+    "Permite ver o tumor na mama",
+    "Permite evitar a mamografia"
    ],
    "correta": 0,
-   "explicacao": "O **clipe** permite localizar o linfonodo após a neoadjuvância (cirurgia axilar dirigida).",
+   "explicacao": "A **dissecção axilar dirigida** retira o **linfonodo marcado** e os **sentinelas**, com menor **falso negativo**. Sem clipe, ele pode não ser achado após resposta completa.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Mulher sem câncer de mama, vacinada no braço esquerdo há 10 dias, com linfonodo axilar esquerdo de cortical levemente espessada. A conduta mais adequada é:",
+   "enunciado": "Mulher vacinada no braço esquerdo há 10 dias tem linfonodo axilar esquerdo com cortical de 4 mm difusa. Se ela tivesse câncer na mama esquerda, o que mudaria?",
    "opcoes": [
-    "Considerar reativo e fazer seguimento clínico ou curto",
-    "Biópsia imediata obrigatória",
-    "Mastectomia",
-    "PET-CT"
+    "Seria indicada a biópsia",
+    "Seria indicada alta",
+    "Seria indicado antibiótico",
+    "Seria indicada nova vacina",
+    "Nada mudaria"
    ],
    "correta": 0,
-   "explicacao": "**Linfonodomegalia reativa pós-vacinação** ipsilateral é comum e transitória; conduta clínica/seguimento conforme o contexto.",
+   "explicacao": "Sem câncer, considera-se **reativo**, com seguimento **clínico ou curto**. Com câncer **do mesmo lado**, não se atribui à vacina sem **prova**. Vacina-se no braço **oposto**.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Mulher de 25 anos com nódulo palpável na mama. O exame inicial recomendado é:",
+   "enunciado": "Gestante de 25 anos com nódulo palpável há um mês. Qual o primeiro exame?",
    "opcoes": [
     "US",
     "Mamografia",
-    "RM",
-    "Tomossíntese"
+    "RM com gadolínio",
+    "Tomossíntese",
+    "Só observar até o parto"
    ],
    "correta": 0,
-   "explicacao": "Abaixo de **30 anos**, o **US** é o exame inicial para queixa palpável.",
+   "explicacao": "**Abaixo de 30 anos, gestantes e lactantes** começam pela **US**. Se há suspeita, a **mamografia** pode ser feita na gestação. **RM com gadolínio** é evitada nela.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Mulher de 45 anos com nódulo palpável. A avaliação recomendada é:",
+   "enunciado": "Mulher de 45 anos com nódulo palpável. A mamografia mostra mama densa, sem achado. O que falta?",
    "opcoes": [
-    "Mamografia diagnóstica e US",
-    "Apenas US",
-    "Apenas RM",
-    "Apenas exame clínico"
+    "US dirigida ao local",
+    "Mamografia em um ano",
+    "Nada, está normal",
+    "Cintilografia mamária",
+    "Exame de sangue CA 15-3"
    ],
    "correta": 0,
-   "explicacao": "A partir de **40 anos**: **mamografia diagnóstica + US**.",
+   "explicacao": "Aos **40 anos ou mais**, faz-se **mamografia e US**. Mamografia **negativa não exclui** câncer em nódulo palpável. **Achado clínico suspeito** leva a biópsia mesmo com imagem normal.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Lactante com mama dolorosa, febre e coleção com debris e hiperemia periférica ao US. A conduta é:",
+   "enunciado": "Lactante com febre e coleção de 3 cm com debris. Ela pergunta se deve parar de amamentar. Qual a orientação junto com a punção?",
    "opcoes": [
-    "Aspiração guiada por US e antibiótico",
-    "Mastectomia",
-    "Biópsia core",
-    "Apenas compressas"
+    "Manter a amamentação ou a ordenha",
+    "Parar nas duas mamas por um mês",
+    "Parar e tomar cabergolina",
+    "Manter só com mama enfaixada",
+    "Parar até a US normalizar"
    ],
    "correta": 0,
-   "explicacao": "**Abscesso puerperal**: **aspiração guiada por US** (repetida se necessário) e **antibiótico**.",
+   "explicacao": "**Aspiração guiada e antibiótico** tratam a maioria. **Esvaziar a mama** ajuda. Pode ser preciso **repetir** a punção. Coleção que não melhora pede **biópsia da parede**.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Abscesso subareolar recidivante com fístula em mulher não lactante e tabagista sugere:",
+   "enunciado": "Mulher de 40 anos, não lactante, com terceiro abscesso junto à aréola e fístula na pele. Que hábito deve ser tratado para reduzir recidiva?",
    "opcoes": [
-    "Mastite periductal (abscesso não puerperal)",
-    "Abscesso puerperal",
-    "Carcinoma inflamatório",
-    "Galactocele"
+    "Tabagismo",
+    "Consumo de cafeína",
+    "Uso de sutiã com aro",
+    "Sedentarismo",
+    "Uso de desodorante"
    ],
    "correta": 0,
-   "explicacao": "O abscesso **não puerperal** periareolar associa-se ao **tabagismo** e à metaplasia escamosa dos ductos, com recidiva e fístulas.",
+   "explicacao": "Na **mastite periductal**, o **cigarro** causa **metaplasia escamosa** e obstrução do ducto. O tratamento definitivo é a retirada do **trajeto e ducto**. Afastar câncer, conforme a idade.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Espessamento difuso da pele, edema e dilatação de linfáticos dérmicos, sem resposta a antibiótico, em mulher de 55 anos. A hipótese a excluir é:",
+   "enunciado": "Mama vermelha e inchada há três semanas, sem melhora com antibiótico; US mostra pele de 6 mm e linfáticos dilatados, sem nódulo. Qual exame fecha o diagnóstico temido?",
    "opcoes": [
-    "Carcinoma inflamatório",
-    "Mastite puerperal",
-    "Ginecomastia",
-    "Lipoma"
+    "Biópsia da pele",
+    "Hemocultura",
+    "Dosagem de prolactina",
+    "Punção do linfático",
+    "Mamografia em 6 meses"
    ],
    "correta": 0,
-   "explicacao": "Edema/espessamento de pele **refratário** em mulher não lactante: excluir **carcinoma inflamatório** (biópsia).",
+   "explicacao": "O **carcinoma inflamatório** tem **êmbolos nos linfáticos da derme**. **Biópsia da pele** e busca de nódulo para fragmento. O tratamento começa por **quimioterapia**.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Homem de 70 anos com nódulo endurecido excêntrico ao mamilo, irregular. A hipótese principal é:",
+   "enunciado": "Homem de 70 anos com nódulo endurecido, irregular, 2 cm para fora do mamilo. Que gene deve ser testado se confirmado?",
    "opcoes": [
-    "Carcinoma de mama masculino",
-    "Ginecomastia",
-    "Lipoma",
-    "Linfonodo intramamário"
+    "BRCA2",
+    "RET",
+    "APC",
+    "VHL",
+    "CFTR"
    ],
    "correta": 0,
-   "explicacao": "No homem, **ginecomastia** é retroareolar e simétrica ao mamilo; nódulo **excêntrico** e irregular sugere **carcinoma**.",
+   "explicacao": "**Nódulo excêntrico e irregular** no homem é **câncer** até prova. **Ginecomastia** é **atrás do mamilo**. **BRCA2** é a mutação mais ligada; todo homem com câncer de mama deve ser testado.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Ginecomastia típica no US de homem jovem deve ser classificada como:",
+   "enunciado": "Adolescente de 15 anos com área escura em leque atrás do mamilo, sensível, dos dois lados. Qual a conduta?",
    "opcoes": [
-    "BI-RADS 2, sem biópsia",
-    "BI-RADS 4",
-    "BI-RADS 3",
-    "BI-RADS 5"
+    "Orientar; costuma regredir",
+    "Biópsia de fragmento",
+    "Mamografia de rotina",
+    "RM com contraste",
+    "Cirurgia imediata"
    ],
    "correta": 0,
-   "explicacao": "Ginecomastia típica é **benigna (BI-RADS 2)**.",
+   "explicacao": "**Ginecomastia** típica é **BI-RADS 2**. A **puberal** regride em **1 a 2 anos**. No adulto, buscar **remédios, cirrose, tumor testicular**. Massa excêntrica muda a conduta.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "No US de implante mamário, linhas ecogênicas paralelas dentro do implante (\"sinal da escada\") indicam:",
+   "enunciado": "US de implante mostra linhas claras paralelas no interior, sem alteração fora dele. Qual exame confirma e qual sinal se espera?",
    "opcoes": [
-    "Ruptura intracapsular",
-    "Ruptura extracapsular",
-    "Contratura capsular",
-    "Seroma tardio"
+    "RM; linguine",
+    "TC; duplo contorno",
+    "Mamografia; halo claro",
+    "RM; tempestade de neve",
+    "TC; nível líquido"
    ],
    "correta": 0,
-   "explicacao": "**Sinal da escada** = ruptura **intracapsular** (na RM, sinal do **linguine**).",
+   "explicacao": "As **linhas paralelas (escada)** são o **invólucro colapsado**: ruptura **intracapsular**. A **RM** tem a maior acurácia, com o **linguine**. **Dobras radiais** chegam à borda e simulam.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Silicone livre no parênquima com aspecto ecogênico e sombra suja (\"tempestade de neve\") indica:",
+   "enunciado": "Área muito clara que borra tudo atrás, junto ao implante e em linfonodo da axila. O que significa no linfonodo?",
    "opcoes": [
-    "Ruptura extracapsular",
-    "Ruptura intracapsular",
-    "Implante íntegro",
-    "BIA-ALCL"
+    "Silicone que migrou",
+    "Metástase calcificada",
+    "Gás de infecção",
+    "Gordura normal do hilo",
+    "Clipe metálico"
    ],
    "correta": 0,
-   "explicacao": "**Snowstorm** = silicone **extracapsular**.",
+   "explicacao": "A **tempestade de neve** é **silicone livre**: ruptura **extracapsular**. Os **linfonodos** podem captar silicone, mesmo por vazamento lento. Pode formar **granuloma** que imita câncer.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Seroma periprotético que surge 8 anos após implante texturizado. A conduta é:",
+   "enunciado": "Mulher com implante texturizado há 8 anos tem aumento súbito da mama; US mostra 150 mL de líquido ao redor. Que marcador pedir no líquido?",
    "opcoes": [
-    "Aspirar guiado por US e enviar para citologia com CD30",
-    "Observar",
-    "Drenar e descartar o líquido",
-    "Trocar o implante sem investigar"
+    "CD30",
+    "CD20",
+    "HER2",
+    "S100",
+    "KIT"
    ],
    "correta": 0,
-   "explicacao": "Seroma **tardio** após implante **texturizado**: suspeitar de **BIA-ALCL**; aspirar e pesquisar **CD30**.",
+   "explicacao": "O **linfoma anaplásico associado ao implante** surge em média **7 a 10 anos** após, como **seroma tardio**. Aspira-se para **citologia com CD30**. A cura costuma vir com **retirada do implante e cápsula**.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Pela recomendação da USPSTF de 2024, o rastreamento mamográfico de mulheres de risco habitual é:",
+   "enunciado": "Mulher de 42 anos, risco habitual, nos Estados Unidos. O que a USPSTF (2024) recomenda, e o que mudou?",
    "opcoes": [
-    "Bienal dos 40 aos 74 anos",
-    "Anual dos 50 aos 69 anos",
-    "Bienal dos 50 aos 74 anos apenas",
-    "Anual a partir dos 30 anos"
+    "Mamografia bienal; antes, decisão individual",
+    "Mamografia anual; antes, bienal aos 40",
+    "Nada até 50; antes, bienal aos 40",
+    "US anual; antes, mamografia anual",
+    "RM bienal; antes, US anual"
    ],
    "correta": 0,
-   "explicacao": "USPSTF 2024: **mamografia bienal dos 40 aos 74 anos**.",
+   "explicacao": "A **USPSTF 2024** indica **bienal dos 40 aos 74**. Antes, entre **40 e 49** era decisão **individual**. Considerou **insuficiente** a evidência para US ou RM em mama densa.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Pelas recomendações brasileiras de 2023 (CBR, SBM e Febrasgo), mulheres de risco habitual devem fazer mamografia:",
+   "enunciado": "A mesma mulher de 42 anos, no Brasil. O que recomendam CBR, Mastologia e Febrasgo (2023)?",
    "opcoes": [
-    "Anual a partir dos 40 anos",
-    "Bienal dos 50 aos 69 anos",
-    "Somente com sintomas",
-    "A cada 3 anos após os 50"
+    "Mamografia anual",
+    "Mamografia bienal",
+    "US anual isolada",
+    "Início aos 50 anos",
+    "RM anual"
    ],
    "correta": 0,
-   "explicacao": "CBR/SBM/Febrasgo 2023: **mamografia anual a partir dos 40 anos**.",
+   "explicacao": "As entidades brasileiras recomendam **mamografia anual a partir dos 40 anos** (Urban, 2023). É mais frequente que a **USPSTF** (bienal). US suplementar é discutido em **mama densa**.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Pelo ACR (2023), a modalidade suplementar recomendada para mulheres com mamas extremamente densas é:",
+   "enunciado": "Mulher de 50 anos, mamas extremamente densas, sem outros riscos. Pelo ACR (2023), qual exame soma à mamografia, e se houver marca-passo incompatível?",
    "opcoes": [
-    "RM (US como alternativa se a RM não for possível)",
-    "PET-CT",
-    "Termografia",
-    "Cintilografia"
+    "RM; se não puder, US",
+    "US; se não puder, RM",
+    "TC; se não puder, US",
+    "RM; se não puder, nada",
+    "Tomossíntese; se não puder, TC"
    ],
    "correta": 0,
-   "explicacao": "O ACR recomenda **RM suplementar** em mamas extremamente densas; **US** é alternativa.",
+   "explicacao": "O **ACR** recomenda **RM suplementar** em **mama extremamente densa**, com **US** como alternativa. **Densidade** reduz a sensibilidade da mamografia e aumenta o risco.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Após RM mostrar realce suspeito de 8 mm, o próximo passo habitual é:",
+   "enunciado": "RM mostra realce de 8 mm suspeito; a US dirigida não acha nada. Qual o próximo passo?",
    "opcoes": [
-    "US de segunda olhada para tentar biópsia guiada por US",
-    "Mastectomia",
-    "Seguimento em 1 ano",
-    "PAAF às cegas"
+    "Biópsia guiada por RM",
+    "RM em dois anos",
+    "Alta, pela US normal",
+    "Biópsia guiada por TC às cegas",
+    "Mamografia anual"
    ],
    "correta": 0,
-   "explicacao": "**Second-look US** busca a lesão para biópsia guiada por US; se não encontrada, biópsia guiada por **RM**.",
+   "explicacao": "A US de **segunda olhada** facilita a biópsia, mas, quando negativa, **não exclui** câncer. Realce **suspeito** sem correspondente vai a **biópsia por RM**.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Qual é a referência de ecogenicidade usada no léxico BI-RADS para US?",
+   "enunciado": "No BI-RADS, um nódulo com o mesmo tom da gordura subcutânea é chamado de quê?",
    "opcoes": [
-    "Gordura",
-    "Tecido fibroglandular",
-    "Músculo peitoral",
-    "Pele"
+    "Isoecoico",
+    "Hipoecoico",
+    "Hiperecoico",
+    "Anecoico",
+    "Heterogêneo"
    ],
    "correta": 0,
-   "explicacao": "No BI-RADS, a ecogenicidade é comparada à **gordura** (isoecoico = igual à gordura).",
+   "explicacao": "A referência é a **gordura**, não a glândula. **Lipoma** é **iso ou hiperecoico**. Quase todo **câncer** é **hipoecoico**, mas a maioria dos **fibroadenomas** também: ecogenicidade isolada não define.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed."
   },
   {
-   "enunciado": "Pequeno nódulo hipoecoico irregular de 7 mm, como na imagem, em mulher de 71 anos. A conduta é:",
+   "enunciado": "Observe a US de mama de mulher de 71 anos com lesão de 7 mm. Se for confirmado câncer, o que examinar no mesmo aparelho para planejar a cirurgia?",
    "opcoes": [
-    "Biópsia percutânea guiada por US",
-    "Seguimento em 6 meses",
-    "Classificar como BI-RADS 2",
-    "Repetir em 2 anos"
+    "A axila do mesmo lado",
+    "O fígado",
+    "A tireoide",
+    "A pelve",
+    "As artérias carótidas"
    ],
    "correta": 0,
-   "explicacao": "Forma **irregular** e margens não circunscritas mesmo em lesão pequena: **suspeito**, indicar **biópsia** (core).",
+   "explicacao": "**Forma irregular e margem não circunscrita** pedem **biópsia guiada**. A **axila** é avaliada na mesma sessão: linfonodo alterado também é puncionado. Metástase à distância não se busca de rotina no estádio inicial.",
    "ref": "Rumack — Mama; ACR BI-RADS 5ª ed.",
    "img": {
     "src": "img/us_mama_ca7mm.jpg",
