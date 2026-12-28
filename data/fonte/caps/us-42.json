@@ -16,27 +16,29 @@
  ],
  "questoes": [
   {
-   "enunciado": "Plano correto para medir o diâmetro biparietal:",
+   "enunciado": "O corte usado para medir a cabeça mostra os hemisférios do cerebelo. Qual o erro e o efeito na medida?",
    "opcoes": [
-    "Axial transtalâmico com cavum do septo pelúcido e foice na linha média",
-    "Axial pelo cerebelo",
-    "Coronal pelas órbitas",
-    "Sagital médio"
+    "Plano inclinado; medida incorreta",
+    "Plano correto; sem erro",
+    "Plano alto; mede a menos sempre",
+    "Plano baixo; mede só as órbitas",
+    "Plano coronal; mede a altura"
    ],
    "correta": 0,
-   "explicacao": "Transtalâmico.",
+   "explicacao": "O plano correto é **axial** com **tálamos, cavum** e **foice** simétrica, **sem cerebelo**. A inclinação altera **diâmetro** e **circunferência**. A calota deve estar inteira e oval.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Técnica de medida do DBP (imagem):",
+   "enunciado": "Observe a técnica de medida do diâmetro biparietal. O serviço mede de borda externa a borda externa, mas usa tabela feita com borda externa a interna. O que ocorre?",
    "opcoes": [
-    "Da borda externa da calota proximal à borda interna da distal",
-    "Bordas internas de ambos os lados",
-    "Bordas externas de ambos os lados",
-    "Do occipital ao frontal"
+    "O valor sai maior que o da tabela",
+    "O valor sai menor que o da tabela",
+    "Nada muda",
+    "O feto parece mais novo",
+    "A circunferência cai"
    ],
    "correta": 0,
-   "explicacao": "Outer-to-inner.",
+   "explicacao": "A técnica deve ser **a mesma da curva** usada. **Externa a interna** é a de Hadlock. Em **externa a externa**, soma-se a espessura do osso: a idade fica **superestimada**.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal",
    "img": {
     "src": "img/us_dbp_10sem.jpg",
@@ -47,207 +49,224 @@
    }
   },
   {
-   "enunciado": "Na circunferência cefálica, a elipse é posicionada:",
+   "enunciado": "A elipse da circunferência da cabeça foi posta sobre a pele. Qual a consequência?",
    "opcoes": [
-    "Na borda externa da calota",
-    "Na borda interna",
-    "No nível do cerebelo",
-    "Incluindo a pele do couro cabeludo"
+    "Medida maior; pode ocultar cabeça pequena",
+    "Medida menor; pode sugerir microcefalia",
+    "Sem efeito",
+    "Medida maior; indica hidrocefalia",
+    "Medida menor; indica dolicocefalia"
    ],
    "correta": 0,
-   "explicacao": "Borda externa.",
+   "explicacao": "A elipse fica na **borda externa do osso**, sem a **pele**. Também se calcula por **1,57 × (biparietal + occipitofrontal)**, medidos de borda externa a borda externa. Independe da **forma** da cabeça.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Índice cefálico baixo (dolicocefalia), comum em apresentação pélvica, faz com que:",
+   "enunciado": "Feto pélvico: diâmetro biparietal equivale a 27 semanas; circunferência da cabeça, abdome e fêmur, a 30. Qual a explicação?",
    "opcoes": [
-    "O DBP subestime a idade gestacional; preferir a CC",
-    "O DBP superestime a IG",
-    "A CA seja inválida",
-    "O fêmur seja inválido"
+    "Cabeça alongada",
+    "Microcefalia",
+    "Restrição assimétrica",
+    "Hidrocefalia",
+    "Trissomia 18"
    ],
    "correta": 0,
-   "explicacao": "Usar CC.",
+   "explicacao": "Na **dolicocefalia** (índice cefálico abaixo de **0,74**), o biparietal **subestima**. A **circunferência** corrige. É comum em **pélvico** e com **pouco líquido**. Na **braquicefalia**, ocorre o contrário.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Plano correto da circunferência abdominal:",
+   "enunciado": "O corte do abdome fetal mostra os dois rins e o cordão entrando na parede. Por que refazer?",
    "opcoes": [
-    "Estômago e veia umbilical intra-hepática (J), sem rins, seção circular",
-    "Rins e bexiga",
-    "Coração quatro câmaras",
-    "Inserção do cordão"
+    "Está baixo demais",
+    "Está alto demais",
+    "Está no plano sagital",
+    "Falta mostrar a bexiga",
+    "Falta mostrar o coração"
    ],
    "correta": 0,
-   "explicacao": "Plano padrão.",
+   "explicacao": "O corte certo tem **estômago**, **veia umbilical em J** no fígado, **coluna** e forma **redonda**. **Rins** ou **cordão** indicam corte **baixo**; **coração**, corte **alto**. Costela única de cada lado mostra simetria.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Medida biométrica mais sensível para alterações do crescimento fetal:",
+   "enunciado": "Feto com pouca oferta de energia usa a reserva do fígado. Que medida da biometria cai primeiro?",
    "opcoes": [
-    "Circunferência abdominal",
-    "DBP",
+    "Circunferência do abdome",
+    "Circunferência da cabeça",
     "Fêmur",
-    "Úmero"
+    "Diâmetro do cerebelo",
+    "Diâmetro biparietal"
    ],
    "correta": 0,
-   "explicacao": "Reflete fígado e gordura.",
+   "explicacao": "O **fígado** perde **glicogênio** e a **gordura** diminui: cai a **circunferência abdominal**. É também a que mais **pesa** no peso estimado e a mais difícil de medir bem.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Ao medir o fêmur, deve-se:",
+   "enunciado": "Fêmur medido com o feixe quase paralelo ao osso, incluindo a ponta fina da extremidade. Quais os erros?",
    "opcoes": [
-    "Medir a diáfise ossificada com feixe perpendicular, excluindo epífise e esporão",
-    "Incluir a epífise distal",
-    "Medir com o feixe paralelo ao osso",
-    "Medir a fíbula"
+    "Ângulo encurta; a ponta alonga",
+    "Ângulo alonga; a ponta encurta",
+    "Os dois encurtam",
+    "Os dois alongam",
+    "Nenhum altera a medida"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "O feixe deve ficar **perpendicular** ou quase. Mede-se a **diáfise ossificada**, sem **epífise** e sem o **esporão** distal. Usa-se o fêmur mais **próximo** do transdutor.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Erro aproximado do peso fetal estimado pelas fórmulas de Hadlock:",
+   "enunciado": "Peso estimado de 4.000 g com erro de 15%. Qual a faixa provável do peso real?",
    "opcoes": [
-    "± 10-15%",
-    "± 1%",
-    "± 50%",
-    "Não há erro"
+    "3.400 a 4.600 g",
+    "3.900 a 4.100 g",
+    "3.700 a 4.300 g",
+    "3.000 a 5.000 g",
+    "4.000 a 4.600 g"
    ],
    "correta": 0,
-   "explicacao": "Maior nos extremos.",
+   "explicacao": "15% de 4.000 = **600 g**. O erro das fórmulas de **Hadlock** é de **10 a 15%**, maior em fetos **muito pequenos e muito grandes**. Por isso, o peso sozinho não decide a via de parto.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "No terceiro trimestre, a datação pela biometria:",
+   "enunciado": "Primeira US às 34 semanas pela data da menstruação, confiável; a biometria indica 31. O que fazer?",
    "opcoes": [
-    "Tem erro de até ± 3 semanas e não deve redatar a gestação",
-    "É mais precisa que o CCN",
-    "Tem erro de 1 dia",
-    "Substitui a DUM sempre"
+    "Manter a data e investigar o crescimento",
+    "Mudar a data para 31 semanas",
+    "Usar a média das duas",
+    "Mudar a data para 34 semanas e parar o seguimento",
+    "Esperar o parto"
    ],
    "correta": 0,
-   "explicacao": "Não redatar.",
+   "explicacao": "No **terceiro trimestre**, o erro chega a **3 semanas**. Redatar pode **esconder restrição** de crescimento. Faz-se **Doppler** e nova biometria em **2 semanas**.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Definição de feto pequeno para a idade gestacional:",
+   "enunciado": "Peso estimado no percentil 8, com Doppler normal, líquido normal e curva estável. Os pais são baixos. Qual o termo adequado?",
    "opcoes": [
-    "PFE ou CA < percentil 10",
-    "PFE < percentil 50",
-    "CF < percentil 90",
-    "DBP < percentil 25"
+    "Pequeno para a idade",
+    "Restrição precoce",
+    "Restrição tardia",
+    "Macrossomia",
+    "Normal, sem termo"
    ],
    "correta": 0,
-   "explicacao": "PIG.",
+   "explicacao": "**Percentil menor que 10** define **pequeno para a idade**. A maioria é **constitucional**. **Restrição** exige **percentil menor que 3** ou sinais de **insuficiência** da placenta (Doppler, queda na curva).",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Pelo consenso Delphi, parâmetro ISOLADO suficiente para RCF precoce:",
+   "enunciado": "Feto de 28 semanas, peso no percentil 9. Qual achado isolado já basta para restrição precoce pelo consenso Delphi de 2016?",
    "opcoes": [
     "Diástole ausente na artéria umbilical",
-    "IP da ACM normal",
-    "PFE no p40",
-    "ILA de 12 cm"
+    "Índice da umbilical no percentil 90",
+    "Índice das uterinas no percentil 90",
+    "Líquido reduzido",
+    "Placenta grau 2"
    ],
    "correta": 0,
-   "explicacao": "Ou CA/PFE < p3.",
+   "explicacao": "Bastam sozinhos: **peso ou abdome menor que o percentil 3** ou **diástole ausente** na umbilical. **Percentil menor que 10** precisa de **uterina ou umbilical acima do percentil 95** (Gordijn, 2016).",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Na RCF tardia (≥ 32 semanas), marcador Doppler mais útil, pois a artéria umbilical costuma ser normal:",
+   "enunciado": "Feto de 37 semanas, peso no percentil 7, artéria umbilical normal. Por que ainda pedir a cerebral média?",
    "opcoes": [
-    "Razão cerebroplacentária baixa",
-    "Ducto venoso com onda a reversa",
-    "Artéria uterina no 1º tri",
-    "Veia umbilical pulsátil"
+    "A umbilical é pouco sensível nessa fase",
+    "A cerebral prevê trissomia",
+    "A umbilical não existe no termo",
+    "A cerebral mede o líquido",
+    "A cerebral mostra anemia em todos"
    ],
    "correta": 0,
-   "explicacao": "RCP < p5.",
+   "explicacao": "Na restrição **tardia**, a lesão da placenta é **menor** e a **umbilical** é normal. A **razão cerebroplacentária menor que o percentil 5** revela **redistribuição** e risco no parto.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Característica da RCF precoce:",
+   "enunciado": "Restrição de crescimento às 26 semanas. Que doença materna deve ser vigiada com pressão e exames?",
    "opcoes": [
-    "Associação com pré-eclâmpsia e deterioração sequencial do Doppler",
-    "Doppler umbilical sempre normal",
-    "Mais frequente que a tardia",
-    "Sem relação com placenta"
+    "Pré-eclâmpsia",
+    "Hipertireoidismo",
+    "Colestase",
+    "Lúpus cutâneo",
+    "Diabetes gestacional"
    ],
    "correta": 0,
-   "explicacao": "Grave, previsível.",
+   "explicacao": "A restrição **precoce** (antes de 32 semanas) liga-se à **pré-eclâmpsia** em mais da metade. O Doppler piora em **sequência**: umbilical, cerebral, **ducto venoso**. O desafio é o **momento** do parto.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "RCF simétrica precoce sugere principalmente:",
+   "enunciado": "Às 21 semanas, cabeça, abdome e fêmur estão todos no percentil 2, com líquido aumentado e data certa. Qual a causa provável?",
    "opcoes": [
-    "Causa intrínseca: aneuploidia ou infecção congênita",
-    "Insuficiência placentária tardia",
-    "Diabetes materno",
-    "Gestação prolongada"
+    "Trissomia 18",
+    "Pré-eclâmpsia",
+    "Tabagismo recente",
+    "Diabetes gestacional",
+    "Data errada"
    ],
    "correta": 0,
-   "explicacao": "Intrínseca.",
+   "explicacao": "Restrição **precoce, simétrica** e com **polidrâmnio** aponta **aneuploidia**. **Infecção** (CMV) e síndromes também. **Insuficiência** da placenta cursa com **pouco** líquido. Indica-se teste invasivo.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "RCF assimétrica (CA pequena, cabeça preservada) é típica de:",
+   "enunciado": "Feto de 33 semanas: cabeça no percentil 40, abdome no 2 e fêmur no 30. O que mantém a cabeça crescendo?",
    "opcoes": [
-    "Insuficiência placentária ('poupança cerebral')",
-    "Trissomia 18 sempre",
-    "Infecção por CMV",
-    "Acondroplasia"
+    "Fluxo desviado para o cérebro",
+    "Excesso de líquido",
+    "Hormônio do crescimento",
+    "Hidrocefalia",
+    "Glicose alta da mãe"
    ],
    "correta": 0,
-   "explicacao": "Brain sparing.",
+   "explicacao": "A **insuficiência placentária** leva à **vasodilatação** cerebral e vasoconstrição periférica. O **abdome** cai primeiro. O **índice** da cerebral média fica **baixo**. O termo é proteção **parcial**.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Na RCF assimétrica, a relação CC/CA está:",
+   "enunciado": "Circunferência da cabeça de 300 mm e do abdome de 250 mm às 34 semanas. A razão é 1,2, e o esperado é perto de 1,0. O que isso sugere?",
    "opcoes": [
-    "Aumentada",
-    "Diminuída",
-    "Normal",
-    "Não se aplica"
+    "Restrição assimétrica",
+    "Macrossomia",
+    "Restrição simétrica",
+    "Microcefalia",
+    "Crescimento normal"
    ],
    "correta": 0,
-   "explicacao": "CA reduzida.",
+   "explicacao": "300 ÷ 250 = **1,2**. A razão é **maior que 1** no início, perto de **1** às 34 a 36 semanas e **menor** no termo. **Alta** indica **abdome pequeno**; **baixa**, macrossomia ou cabeça pequena.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Critério de oligoâmnio pelo maior bolsão vertical:",
+   "enunciado": "Quatro bolsões verticais medem 1,8; 1,5; 1,0 e 0 cm. O que concluir pelos dois métodos?",
    "opcoes": [
-    "< 2 cm",
-    "< 8 cm",
-    "< 5 cm",
-    "< 10 cm"
+    "Oligoâmnio nos dois",
+    "Normal nos dois",
+    "Oligoâmnio só pelo índice",
+    "Oligoâmnio só pelo bolsão",
+    "Polidrâmnio nos dois"
    ],
    "correta": 0,
-   "explicacao": "MBV.",
+   "explicacao": "Maior bolsão = **1,8** (corte menor que **2**). Índice = 1,8 + 1,5 + 1,0 = **4,3** (corte menor ou igual a **5**). O **bolsão** gera menos **induções** sem piorar o resultado.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Critério de polidrâmnio pelo ILA:",
+   "enunciado": "Quatro quadrantes medem 8, 7, 6 e 5 cm. Qual o índice e como classificar?",
    "opcoes": [
-    "≥ 24-25 cm",
-    "≥ 8 cm",
-    "≥ 15 cm",
-    "≥ 5 cm"
+    "26 cm; polidrâmnio",
+    "26 cm; normal",
+    "8 cm; normal",
+    "6,5 cm; oligoâmnio",
+    "21 cm; polidrâmnio"
    ],
    "correta": 0,
-   "explicacao": "ILA.",
+   "explicacao": "8 + 7 + 6 + 5 = **26**. **Polidrâmnio**: índice de **24 a 25 cm ou mais**, ou bolsão de **8 cm ou mais**. A maioria leve é **idiopática**; a grave pede busca de malformação.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Feto que não preenche o diâmetro AP da cavidade uterina, cercado por muito líquido (imagem):",
+   "enunciado": "Observe o feto cercado por grande volume de líquido. Que complicação no momento da ruptura das membranas deve ser prevista?",
    "opcoes": [
-    "Polidrâmnio",
-    "Oligoâmnio",
-    "Anidrâmnio",
-    "Normal"
+    "Prolapso do cordão",
+    "Restrição de crescimento",
+    "Hipoplasia pulmonar",
+    "Compressão do feto",
+    "Placenta acreta"
    ],
    "correta": 0,
-   "explicacao": "Excesso de líquido.",
+   "explicacao": "No **polidrâmnio**: **prolapso do cordão, descolamento, parto prematuro, atonia** e apresentação anômala. O feto que não preenche a cavidade é sinal **subjetivo** útil.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal",
    "img": {
     "src": "img/us_polidramnio.jpg",
@@ -258,27 +277,29 @@
    }
   },
   {
-   "enunciado": "Causa de polidrâmnio relacionada ao trato gastrointestinal fetal:",
+   "enunciado": "Polidrâmnio de 34 cm e estômago com aspecto de duas bolhas. Por que o líquido subiu?",
    "opcoes": [
-    "Atresia de esôfago ou duodenal",
-    "Agenesia renal",
-    "Válvula de uretra posterior",
-    "Rotura de membranas"
+    "O líquido não é absorvido",
+    "O feto não consegue engolir",
+    "O rim produz mais",
+    "A mãe tem diabetes",
+    "A placenta tem tumor"
    ],
    "correta": 0,
-   "explicacao": "Obstrução alta.",
+   "explicacao": "Na **atresia duodenal**, o feto engole, mas o líquido **não chega** ao intestino que absorve. Na **esofágica**, não passa ao estômago. Obstrução **baixa** (cólon) em geral não altera.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Gestante com polidrâmnio (imagem). Causa materna a investigar:",
+   "enunciado": "Observe a gestante com bolsão amplo. Se o feto for grande e a morfologia normal, qual o mecanismo do excesso de líquido?",
    "opcoes": [
-    "Diabetes",
-    "Hipotireoidismo isolado",
-    "Anemia ferropriva",
-    "Asma"
+    "Urina em excesso por glicose alta",
+    "Deglutição ausente",
+    "Vazamento de líquor",
+    "Insuficiência da placenta",
+    "Retenção de urina"
    ],
    "correta": 0,
-   "explicacao": "Diabetes.",
+   "explicacao": "No **diabetes**, a **glicose** do feto causa **diurese osmótica**. Pede-se **teste de tolerância**. O feto tem **abdome grande**. Controle da glicemia reduz o líquido.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal",
    "img": {
     "src": "img/us_polidramnio2.jpg",
@@ -289,51 +310,55 @@
    }
   },
   {
-   "enunciado": "Causa mais comum de oligoâmnio:",
+   "enunciado": "Líquido quase ausente às 27 semanas; rins, bexiga e crescimento são normais. O que perguntar à gestante?",
    "opcoes": [
-    "Rotura prematura de membranas",
-    "Diabetes",
-    "Atresia de esôfago",
-    "Anencefalia"
+    "Se perdeu líquido pela vagina",
+    "Se tem febre reumática",
+    "Se viajou de avião",
+    "Se o pai tem rins policísticos",
+    "Se toma ferro"
    ],
    "correta": 0,
-   "explicacao": "RPM.",
+   "explicacao": "A **ruptura das membranas** é a causa **mais comum**. **Bexiga e rins normais** a favorecem. Exame **especular** confirma. **Restrição** e malformação urinária são as outras.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Oligoâmnio grave precoce por agenesia renal bilateral leva a:",
+   "enunciado": "Dois fetos perderam todo o líquido: A às 18 semanas; B às 32. Qual tem maior risco de pulmão pequeno?",
    "opcoes": [
-    "Hipoplasia pulmonar (sequência de Potter)",
-    "Hidropisia",
-    "Macrossomia",
-    "Polidrâmnio"
+    "A; o pulmão está na fase de formação",
+    "B; o pulmão precisa de mais espaço",
+    "Iguais",
+    "A; o líquido protege do frio",
+    "B; o feto é maior"
    ],
    "correta": 0,
-   "explicacao": "Potter.",
+   "explicacao": "A fase **canalicular** (16 a 24 semanas) depende do **líquido** para distender o pulmão. Perda **antes de 22 a 24 semanas** traz alto risco de **hipoplasia**. Depois, é incomum.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Medicamento materno associado a oligoâmnio:",
+   "enunciado": "Gestante hipertensa manteve o remédio que usava antes. Às 25 semanas, líquido reduzido e feto com rins claros. Qual remédio?",
    "opcoes": [
-    "Inibidores da ECA",
-    "Insulina",
-    "Ácido fólico",
-    "Levotiroxina"
+    "Enalapril",
+    "Metildopa",
+    "Nifedipino",
+    "Hidralazina",
+    "Labetalol"
    ],
    "correta": 0,
-   "explicacao": "Toxicidade renal fetal.",
+   "explicacao": "Os **inibidores da ECA** e os **bloqueadores da angiotensina** reduzem a filtração do **rim fetal**: **oligoâmnio**, insuficiência renal e falha do crânio. **Anti-inflamatórios** também reduzem o líquido.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Na artéria umbilical, a progressão da insuficiência placentária mostra:",
+   "enunciado": "Artéria umbilical em três exames: diástole reversa, diástole reduzida, diástole ausente. Qual a ordem de piora?",
    "opcoes": [
-    "Aumento do IP → diástole zero → diástole reversa",
-    "Diminuição do IP",
-    "Fluxo contínuo sem pulsatilidade",
-    "Aumento da VPS apenas"
+    "Reduzida, ausente, reversa",
+    "Reversa, ausente, reduzida",
+    "Ausente, reduzida, reversa",
+    "Reduzida, reversa, ausente",
+    "Ausente, reversa, reduzida"
    ],
    "correta": 0,
-   "explicacao": "Sequência.",
+   "explicacao": "A **resistência** sobe quando cerca de **30%** dos vasos da placenta se perdem; com **60 a 70%**, a diástole **some** ou **inverte**. **Reversa** indica alto risco de morte fetal.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
@@ -377,75 +402,81 @@
    }
   },
   {
-   "enunciado": "Razão cerebroplacentária é calculada por:",
+   "enunciado": "Índice da cerebral média de 1,1 e da artéria umbilical de 1,4 às 35 semanas. Qual a razão e o significado?",
    "opcoes": [
-    "IP da ACM / IP da artéria umbilical",
-    "IP da AU / IP da ACM",
-    "VPS da ACM / VPS da aorta",
-    "IR da uterina / IR da AU"
+    "0,79; redistribuição",
+    "1,27; normal",
+    "0,79; normal",
+    "2,5; anemia",
+    "1,27; redistribuição"
    ],
    "correta": 0,
-   "explicacao": "RCP.",
+   "explicacao": "1,1 ÷ 1,4 = **0,79**. Valor **menor que 1** (ou que o percentil 5) indica **redistribuição**. A conta inversa daria 1,27 e engano. Normalmente a cerebral tem **maior** resistência.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "VPS da ACM > 1,5 MoM sugere:",
+   "enunciado": "Pico da cerebral média de 1,6 múltiplo da mediana em feto com restrição grave de crescimento, sem anticorpos. Que outra explicação existe?",
    "opcoes": [
-    "Anemia fetal moderada/grave",
-    "RCF",
-    "Macrossomia",
-    "Hipóxia crônica com centralização"
+    "Hipóxia do feto",
+    "Data errada",
+    "Excesso de líquido",
+    "Hidrocefalia",
+    "Trissomia 21"
    ],
    "correta": 0,
-   "explicacao": "Aloimunização, parvovírus.",
+   "explicacao": "Acima de **1,5**, pensar em **anemia**. Na **restrição grave**, o pico também pode subir, com índice **baixo**. O contexto e as outras artérias definem. **Ângulo** errado e agitação alteram.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Para medir a VPS da ACM corretamente:",
+   "enunciado": "O pico da cerebral média foi medido com ângulo de 50 graus, sem correção. Qual o efeito?",
    "opcoes": [
-    "Ângulo de insonação próximo de 0°, segmento proximal",
-    "Ângulo de 90°",
-    "Segmento distal junto à calota",
-    "Sem correção de ângulo, em qualquer ponto"
+    "Valor menor que o real; pode perder anemia",
+    "Valor maior que o real; falsa anemia",
+    "Nenhum efeito",
+    "Índice de pulsatilidade errado apenas",
+    "Frequência cardíaca errada"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "A velocidade depende do **cosseno**: 50 graus dá **64%** do valor. Mede-se perto de **zero grau**, no **terço proximal**, com feto **parado**. O **índice** de pulsatilidade não depende do ângulo.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Achado do ducto venoso que indica acidemia e frequentemente motiva o parto na RCF precoce:",
+   "enunciado": "Feto de 28 semanas com restrição e diástole reversa na umbilical. No ducto venoso, a onda da contração atrial está abaixo da linha de base. O que isso indica?",
    "opcoes": [
-    "Onda a ausente ou reversa",
-    "Onda a anterógrada",
-    "Fluxo trifásico normal",
-    "IP baixo"
+    "Falência do coração e acidose",
+    "Fluxo normal",
+    "Anemia leve",
+    "Sono do feto",
+    "Cardiopatia sem gravidade"
    ],
    "correta": 0,
-   "explicacao": "Disfunção cardíaca.",
+   "explicacao": "A **onda a ausente ou reversa** no **ducto venoso** indica **acidemia** e risco de morte em dias. Com viabilidade, motiva **parto** após **corticoide** e sulfato. O exame também usa a **variabilidade** da cardiotocografia.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Incisura protodiastólica persistente nas artérias uterinas no segundo trimestre indica:",
+   "enunciado": "Artérias uterinas com entalhe dos dois lados e índice alto às 23 semanas; na gestação anterior, houve pré-eclâmpsia. O que ocorreu na placenta?",
    "opcoes": [
-    "Placentação deficiente (risco de pré-eclâmpsia e RCF)",
-    "Normalidade",
-    "Anemia fetal",
-    "Placenta prévia"
+    "Artérias espirais não se dilataram",
+    "Placenta invadiu o músculo",
+    "Placenta se inseriu no colo",
+    "Cordão se inseriu nas membranas",
+    "Vilosidades viraram cistos"
    ],
    "correta": 0,
-   "explicacao": "Invasão trofoblástica falha.",
+   "explicacao": "O **trofoblasto** deveria transformar as **artérias espirais** em vasos largos. A falha mantém **resistência** alta: **pré-eclâmpsia e restrição**. O entalhe é **normal** até cerca de 20 a 24 semanas.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Doppler da aorta fetal (imagem). Na avaliação de rotina do bem-estar fetal, os vasos mais usados são:",
+   "enunciado": "Observe o Doppler da aorta fetal. Qual conjunto de vasos orienta a decisão de parto na restrição precoce?",
    "opcoes": [
-    "Artéria umbilical, ACM e ducto venoso",
-    "Aorta e renais",
-    "Carótidas e vertebrais",
-    "Femorais"
+    "Umbilical, cerebral e ducto",
+    "Aorta, renal e cava",
+    "Uterina, ilíaca e ovariana",
+    "Carótida, jugular e vertebral",
+    "Pulmonar, porta e esplênica"
    ],
    "correta": 0,
-   "explicacao": "Protocolo padrão.",
+   "explicacao": "A **umbilical** mostra a **placenta**; a **cerebral**, a **adaptação**; o **ducto venoso**, o **coração**. A aorta é usada em pesquisa e soma pouco à rotina.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal",
    "img": {
     "src": "img/us_doppler_aorta_fetal.jpg",
@@ -456,51 +487,55 @@
    }
   },
   {
-   "enunciado": "Número de parâmetros do perfil biofísico fetal (incluindo cardiotocografia):",
+   "enunciado": "Feto em 30 minutos: moveu-se quatro vezes, fechou e abriu a mão, sem movimento respiratório, bolsão de 3 cm e cardiotocografia reativa. Qual a nota?",
    "opcoes": [
-    "5, cada um valendo 0 ou 2",
-    "3, cada um 0 a 3",
-    "4, cada um 0 a 1",
-    "10, cada um 0 a 1"
+    "8 de 10",
+    "10 de 10",
+    "6 de 10",
+    "4 de 10",
+    "5 de 10"
    ],
    "correta": 0,
-   "explicacao": "Manning.",
+   "explicacao": "**Movimento 2, tônus 2, respiração 0, líquido 2, cardiotocografia 2 = 8**. Com **líquido normal**, 8 é tranquilizador. Cada item vale **0 ou 2**, nunca 1.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Parâmetro do perfil biofísico considerado marcador CRÔNICO:",
+   "enunciado": "Perfil biofísico de 8 em 10, com perda de pontos pelo líquido. Por que preocupa mais do que perder pontos pela respiração?",
    "opcoes": [
-    "Volume de líquido amniótico",
-    "Movimentos respiratórios",
-    "Tônus",
-    "Reatividade da CTG"
+    "Líquido baixo mostra hipóxia prolongada",
+    "Respiração é o item de menor precisão",
+    "Líquido vale o dobro",
+    "Respiração só existe no termo",
+    "Líquido muda em minutos"
    ],
    "correta": 0,
-   "explicacao": "Perfusão renal.",
+   "explicacao": "O **oligoâmnio** reflete queda da **perfusão renal** por dias: marcador **crônico**. Os outros são **agudos**. **8 com líquido baixo** exige investigação e, conforme a idade, **parto**.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Na hipóxia progressiva, o último parâmetro do PBF a desaparecer é:",
+   "enunciado": "Em feto com hipóxia que piora, qual a sequência de perda dos itens agudos?",
    "opcoes": [
-    "Tônus",
-    "Movimentos respiratórios",
-    "Reatividade da CTG",
-    "Movimentos corporais"
+    "Reatividade, respiração, movimento, tônus",
+    "Tônus, movimento, respiração, reatividade",
+    "Movimento, tônus, reatividade, respiração",
+    "Respiração, tônus, movimento, reatividade",
+    "Tônus, respiração, reatividade, movimento"
    ],
    "correta": 0,
-   "explicacao": "Primeiro a surgir na embriogênese.",
+   "explicacao": "Os centros que surgem **por último** são os **mais sensíveis**. O **tônus** aparece primeiro na formação e some **por último**: sua perda indica hipóxia **grave**.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Faixa normal da frequência cardíaca fetal no 2º/3º trimestre (imagem com medida de 155 bpm):",
+   "enunciado": "Observe o Doppler com a frequência cardíaca do feto. Se a linha de base fosse 105, com boa variabilidade e feto ativo, no termo, como interpretar?",
    "opcoes": [
-    "110-160 bpm",
-    "60-90 bpm",
-    "180-220 bpm",
-    "40-60 bpm"
+    "Achado benigno provável",
+    "Taquicardia",
+    "Sofrimento grave certo",
+    "Bloqueio total certo",
+    "Arritmia letal"
    ],
    "correta": 0,
-   "explicacao": "Normal.",
+   "explicacao": "O normal é **110 a 160**. **100 a 110** com **variabilidade** pode ser normal no **termo**. **Menos de 100** pede avaliar **bloqueio, hipóxia** e se o pulso é da **mãe**.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal",
    "img": {
     "src": "img/us_fc_fetal_doppler.jpg",
@@ -511,27 +546,29 @@
    }
   },
   {
-   "enunciado": "No diabetes materno com macrossomia, o crescimento fetal é tipicamente:",
+   "enunciado": "Mãe diabética: circunferência da cabeça do feto no percentil 60 e do abdome no 98, às 37 semanas. Que risco no parto decorre dessa forma?",
    "opcoes": [
-    "Assimétrico com CA desproporcionalmente aumentada",
-    "Simétrico reduzido",
-    "Com cabeça grande e abdome pequeno",
-    "Normal sempre"
+    "Distocia de ombro",
+    "Ruptura do útero",
+    "Prolapso de cordão",
+    "Placenta prévia",
+    "Inversão do útero"
    ],
    "correta": 0,
-   "explicacao": "Distocia de ombro.",
+   "explicacao": "A **insulina** fetal acumula **gordura** no tronco e no fígado: **abdome e ombros** largos. Acima de **4.500 g** em diabética, discute-se **cesárea**. A **hipoglicemia** neonatal também é risco.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   },
   {
-   "enunciado": "Síndrome de supercrescimento com macroglossia, onfalocele e visceromegalia:",
+   "enunciado": "Feto no percentil 99, com língua saliente, rins grandes e placenta espessa e cística. Qual alteração genética procurar?",
    "opcoes": [
-    "Beckwith-Wiedemann",
-    "Turner",
-    "Potter",
-    "Edwards"
+    "Metilação em 11p15",
+    "Trissomia 13",
+    "Deleção 22q11",
+    "Mutação de FGFR3",
+    "Mutação de CFTR"
    ],
    "correta": 0,
-   "explicacao": "BWS.",
+   "explicacao": "**Beckwith-Wiedemann** pode vir com **displasia mesenquimal** da placenta. **Simpson-Golabi-Behmel** e **Pallister-Killian** são outros **supercrescimentos**. O **diabetes** materno é a causa comum a excluir.",
    "ref": "Rumack — Biometria, crescimento e vitalidade fetal"
   }
  ],

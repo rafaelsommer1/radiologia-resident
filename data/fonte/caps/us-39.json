@@ -16,39 +16,42 @@
  ],
  "questoes": [
   {
-   "enunciado": "A partir de que idade gestacional o líquido amniótico é formado principalmente pela urina fetal?",
+   "enunciado": "Feto sem rins tem líquido amniótico normal às 13 semanas. Como é possível?",
    "opcoes": [
-    "~16 semanas",
-    "~8 semanas",
-    "~30 semanas",
-    "~38 semanas"
+    "O líquido vem das membranas",
+    "O feto usa os rins da mãe",
+    "O exame dos rins estava errado",
+    "O feto engole menos líquido",
+    "A bexiga guarda urina antiga"
    ],
    "correta": 0,
-   "explicacao": "Função renal.",
+   "explicacao": "Só após cerca de **16 semanas** a **urina** domina o volume. Antes, o líquido vem de **membranas, pele e placenta**. Na **agenesia renal**, o oligoâmnio surge depois disso.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Principal causa de morte em anomalias renais bilaterais com oligoâmnio:",
+   "enunciado": "Recém-nascido com agenesia renal bilateral morre em horas. A causa imediata da morte é:",
    "opcoes": [
-    "Hipoplasia pulmonar",
-    "Insuficiência cardíaca",
-    "Hemorragia",
+    "Hipoplasia do pulmão",
+    "Uremia progressiva",
+    "Hiperpotassemia",
+    "Hipertensão",
     "Infecção"
    ],
    "correta": 0,
-   "explicacao": "Potter.",
+   "explicacao": "Sem **líquido** na fase de formação, o pulmão fica **hipoplásico**. A sequência de **Potter** soma face **achatada** e membros **deformados**. A diálise não resolve o pulmão.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Rins fetais em corte transversal (imagem). Para confirmar a presença das artérias renais usa-se:",
+   "enunciado": "Observe os rins fetais em corte transversal. Para ver as artérias renais, por que o corte coronal com cor é melhor que o transversal?",
    "opcoes": [
-    "Doppler colorido no corte coronal da aorta",
-    "Modo M",
-    "Elastografia",
-    "Corte sagital da cabeça"
+    "O vaso alinha-se ao feixe",
+    "O rim fica maior",
+    "A aorta desaparece",
+    "A bexiga serve de janela",
+    "O feto se move menos"
    ],
    "correta": 0,
-   "explicacao": "Artérias renais.",
+   "explicacao": "No **coronal**, as **artérias renais** saem da **aorta** em ângulo que favorece o **Doppler**. Sua ausência sustenta **agenesia**. Vaso **suprarrenal** ou lombar pode enganar.",
    "ref": "Rumack — Trato urogenital fetal",
    "img": {
     "src": "img/us_rins_fetais.jpg",
@@ -79,111 +82,120 @@
    }
   },
   {
-   "enunciado": "UTD A1 com ≥ 28 semanas corresponde a DAPPR de:",
+   "enunciado": "Pelve renal de 8 mm no feto de 32 semanas, sem dilatação dos cálices e com parênquima normal. Qual a categoria UTD?",
    "opcoes": [
-    "7 a < 10 mm",
-    "4 a < 7 mm",
-    "≥ 10 mm",
-    "≥ 15 mm"
+    "A1",
+    "A2-3",
+    "Normal",
+    "P1",
+    "P3"
    ],
    "correta": 0,
-   "explicacao": "Thresholds.",
+   "explicacao": "**A1**: **4 a menos de 7 mm** antes de 28 semanas e **7 a menos de 10 mm** depois, sem outros achados. **P** é usado só **após o nascimento**. Abaixo de 7 mm no terceiro trimestre é normal.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Qual achado classifica a dilatação como UTD A2-3 mesmo com DAPPR baixo?",
+   "enunciado": "Pelve de 6 mm às 22 semanas, com cálices periféricos dilatados e parênquima fino. Qual a categoria e por quê?",
    "opcoes": [
-    "Dilatação calicinal periférica ou parênquima anormal",
-    "Dilatação calicinal central isolada",
-    "Pelve de 5 mm com 20 semanas",
-    "Bexiga normal"
+    "A2-3; pelos cálices e parênquima",
+    "A1; pela medida da pelve",
+    "Normal; pela idade gestacional",
+    "P2; pelos cálices",
+    "A1; por ser unilateral"
    ],
    "correta": 0,
-   "explicacao": "Fatores de risco.",
+   "explicacao": "O **pior achado** define a categoria. **Cálice periférico, parênquima anormal, ureter, bexiga** ou **oligoâmnio** elevam a **A2-3**, mesmo com medida pequena.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Seguimento recomendado para UTD A1:",
+   "enunciado": "Feto com UTD A1 às 21 semanas. Que plano segue o consenso de 2014?",
    "opcoes": [
-    "Novo US com ≥ 32 semanas e US pós-natal",
-    "Derivação fetal",
-    "Nenhum",
-    "Ressonância imediata"
+    "US com 32 semanas ou mais",
+    "US semanal até o parto",
+    "Nenhum outro exame",
+    "Punção da pelve renal",
+    "Parto com 34 semanas"
    ],
    "correta": 0,
-   "explicacao": "UTD.",
+   "explicacao": "Em **A1**, um exame com **32 semanas ou mais**. Se **persistir**, há US **após o parto**. **A2-3** é revista em **4 a 6 semanas**, com avaliação especializada.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Primeiro US pós-natal em dilatação não grave deve ser feito:",
+   "enunciado": "Recém-nascido com UTD A1 persistente fez US com 12 horas de vida, normal. Qual o problema?",
    "opcoes": [
-    "Após 48 horas de vida",
-    "Nas primeiras 6 horas",
-    "Só com 1 ano",
-    "Antes do parto"
+    "Cedo demais; pode subestimar",
+    "Tarde demais; já resolveu",
+    "Nenhum; o exame encerra o caso",
+    "Faltou contraste",
+    "Faltou sedação"
    ],
    "correta": 0,
-   "explicacao": "Desidratação fisiológica.",
+   "explicacao": "Nas primeiras **48 horas**, há pouca **urina** e a dilatação pode **sumir**. O exame é feito **após 48 horas**. Exceções **urgentes**: suspeita de **válvula**, oligoâmnio ou dilatação grave bilateral.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Causa mais comum de dilatação do trato urinário fetal:",
+   "enunciado": "Pelve renal de 5 mm às 20 semanas, isolada. O que a maioria desses fetos terá ao nascer?",
    "opcoes": [
-    "Transitória/fisiológica",
-    "Válvula de uretra posterior",
-    "Rim multicístico",
-    "Agenesia"
+    "Rins normais",
+    "Obstrução cirúrgica",
+    "Refluxo grave",
+    "Displasia",
+    "Válvula de uretra"
    ],
    "correta": 0,
-   "explicacao": "Transitória.",
+   "explicacao": "A causa mais comum é **transitória**. Quanto **maior** a dilatação, maior a chance de doença: **junção** e **refluxo**. É também marcador **fraco** de trissomia 21.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Causa patológica mais comum de hidronefrose fetal, sem ureter dilatado:",
+   "enunciado": "Pelve de 16 mm às 34 semanas, em bala, com cálices redondos. Ureter não visto e bexiga normal. Qual a causa?",
    "opcoes": [
     "Obstrução da junção ureteropélvica",
-    "Válvula de uretra posterior",
+    "Refluxo vesicoureteral",
     "Megaureter",
+    "Válvula de uretra posterior",
     "Ureterocele"
    ],
    "correta": 0,
-   "explicacao": "JUP.",
+   "explicacao": "**Ureter não dilatado e bexiga normal** apontam a **junção ureteropélvica**. **Urinoma** em volta do rim indica obstrução grave. O rim oposto deve ser examinado.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Ureter tortuoso dilatado até a bexiga normal:",
+   "enunciado": "Tubo tortuoso sem ecos atrás da bexiga do feto, ligado à pelve renal. Que observação distingue de alça intestinal?",
    "opcoes": [
-    "Megaureter",
-    "Obstrução JUP",
-    "VUP",
-    "Agenesia"
+    "Segue até o rim e não tem conteúdo",
+    "Tem conteúdo claro no terceiro trimestre",
+    "Tem parede com pregas",
+    "Fica na linha média",
+    "Aparece só em meninas"
    ],
    "correta": 0,
-   "explicacao": "Megaureter.",
+   "explicacao": "O **ureter normal** não é visto no feto. Se visto, há **megaureter**: **refluxo**, obstrução da junção com a bexiga ou primário. O **cólon** tem **mecônio** ecogênico.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Regra de Weigert-Meyer no rim duplo:",
+   "enunciado": "Rim fetal com dois sistemas; o de cima está dilatado e o de baixo é normal. Onde o ureter de cima costuma terminar?",
    "opcoes": [
-    "Polo superior obstrui (ureterocele), inferior reflui",
-    "Polo inferior obstrui, superior reflui",
-    "Ambos refluem",
-    "Ambos obstruem"
+    "Abaixo e medial ao normal",
+    "Acima e lateral ao normal",
+    "Na mesma abertura",
+    "No intestino",
+    "Na pelve do rim oposto"
    ],
    "correta": 0,
-   "explicacao": "Inserção ectópica.",
+   "explicacao": "Pela regra de **Weigert-Meyer**, o ureter **superior** termina **mais baixo e medial**, com **ureterocele** e **obstrução**. O **inferior** entra mais **alto e lateral**, com **refluxo**.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Cisto de parede fina dentro da bexiga associado a rim duplo:",
+   "enunciado": "Linha curva fina dentro da bexiga do feto, com cálices superiores dilatados à direita. Se essa estrutura for grande, que efeito pode ter?",
    "opcoes": [
-    "Ureterocele",
-    "Divertículo de Hutch",
-    "Cisto de úraco",
-    "Válvula"
+    "Obstruir a saída da bexiga",
+    "Causar hérnia inguinal",
+    "Aumentar o líquido amniótico",
+    "Romper a aorta",
+    "Impedir a deglutição"
    ],
    "correta": 0,
-   "explicacao": "Ureterocele.",
+   "explicacao": "A **ureterocele** de rim **duplo** pode **ocupar a uretra** e dilatar **os dois lados**, com oligoâmnio. A bexiga deve ser vista **parcialmente cheia**, senão some.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
@@ -207,15 +219,16 @@
    }
   },
   {
-   "enunciado": "Esquema (imagem) de bexiga distendida trabeculada com dilatação bilateral. O sinal ultrassonográfico típico da uretra posterior dilatada é:",
+   "enunciado": "Observe o esquema com bexiga distendida e dilatação dos dois lados. No US, a imagem em buraco de fechadura é formada por quais partes?",
    "opcoes": [
-    "Sinal do buraco de fechadura (keyhole)",
-    "Sinal do lambda",
-    "Dupla bolha",
-    "Sinal do limão"
+    "Bexiga e uretra posterior",
+    "Bexiga e ureter",
+    "Pelve e cálice",
+    "Ureter e ureterocele",
+    "Bexiga e úraco"
    ],
    "correta": 0,
-   "explicacao": "Keyhole.",
+   "explicacao": "Na **válvula de uretra posterior**, a **bexiga** de parede grossa continua com a **uretra dilatada**. O sinal também ocorre em **atresia** e prune belly. Só em **meninos**.",
    "ref": "Rumack — Trato urogenital fetal",
    "img": {
     "src": "img/esq_valvula_uretra_posterior.jpg",
@@ -226,63 +239,68 @@
    }
   },
   {
-   "enunciado": "Sinal de mau prognóstico renal na LUTO:",
+   "enunciado": "Feto com obstrução da uretra: rins brancos com cistos na periferia. Antes de propor derivação, o que esse achado mostra?",
    "opcoes": [
-    "Rins ecogênicos com cistos corticais",
-    "Bexiga cheia",
-    "Líquido normal",
-    "Pelve de 5 mm"
+    "Displasia já instalada",
+    "Obstrução recente",
+    "Rim com reserva normal",
+    "Infecção tratável",
+    "Refluxo leve"
    ],
    "correta": 0,
-   "explicacao": "Displasia.",
+   "explicacao": "**Cisto cortical** e **ecogenicidade** alta indicam **displasia** irreversível. A derivação ajuda o **líquido** e o pulmão, mas não recupera o rim. **Urina** fetal e idade completam a avaliação.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Síndrome de Eagle-Barrett (prune belly) inclui:",
+   "enunciado": "Menino com abdome enrugado, testículos não descidos e bexiga enorme sem válvula. O que falta na parede?",
    "opcoes": [
-    "Deficiência da musculatura abdominal, criptorquidia e megabexiga",
-    "Encefalocele e polidactilia",
-    "Macroglossia",
-    "Onfalocele supraumbilical"
+    "Músculo",
+    "Pele",
+    "Peritônio",
+    "Gordura",
+    "Nervos"
    ],
    "correta": 0,
-   "explicacao": "Tríade.",
+   "explicacao": "Em **Eagle-Barrett** (prune belly), há **falta de músculo abdominal, criptorquidia** e **vias urinárias dilatadas**. A bexiga tem parede **fina**; na **válvula**, parede **grossa**.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "No ensaio PLUTO, a derivação vesicoamniótica:",
+   "enunciado": "No ensaio PLUTO (31 gestações), a derivação pareceu melhorar a sobrevida, mas quase nenhuma criança teve função renal normal. Como aconselhar?",
    "opcoes": [
-    "Sugeriu maior sobrevida, mas sem benefício conclusivo e função renal normal rara",
-    "Provou benefício claro na função renal",
-    "Aumentou a mortalidade",
-    "Não teve complicações"
+    "Pode ajudar a viver, mas não salva o rim",
+    "Cura a doença na maioria",
+    "Está proibida em qualquer caso",
+    "Deve ser feita em todos os fetos",
+    "Substitui o tratamento após o parto"
    ],
    "correta": 0,
-   "explicacao": "Morris 2013.",
+   "explicacao": "O ensaio parou **cedo** por falta de participantes: resultado **inconclusivo**. O ganho provável é pelo **pulmão**. Muitos sobreviventes precisam de **diálise ou transplante** (Morris, 2013).",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Parâmetros da urina fetal usados para avaliar função renal na LUTO:",
+   "enunciado": "Urina do feto obstruído: sódio e cálcio baixos, osmolalidade baixa. O que isso sugere?",
    "opcoes": [
-    "Sódio, cloro, cálcio, osmolalidade e beta-2-microglobulina",
-    "Glicose e amilase",
-    "Bilirrubina",
-    "Ureia materna"
+    "Rim ainda reabsorve bem",
+    "Rim já em displasia grave",
+    "Contaminação por líquido",
+    "Trissomia",
+    "Desidratação fetal"
    ],
    "correta": 0,
-   "explicacao": "Bioquímica.",
+   "explicacao": "O rim fetal normal **reabsorve sódio** e gera urina **diluída**. **Sódio, cloro, cálcio, osmolalidade e beta-2-microglobulina altos** indicam **dano**. Punções seriadas são mais confiáveis.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Megabexiga no primeiro trimestre (imagem, 13 semanas) é definida por diâmetro longitudinal:",
+   "enunciado": "Observe o feto de 13 semanas com bexiga grande. A partir de que medida no eixo longo se usa esse nome no primeiro trimestre?",
    "opcoes": [
-    "≥ 7 mm",
-    "≥ 2 mm",
-    "≥ 30 mm",
-    "Qualquer bexiga visível"
+    "7 mm",
+    "3 mm",
+    "15 mm",
+    "20 mm",
+    "10 mm"
    ],
    "correta": 0,
-   "explicacao": "7 mm.",
+   "explicacao": "**7 mm ou mais** no eixo **longitudinal** define **megabexiga** entre 10 e 14 semanas. A bexiga normal é vista a partir de cerca de **11 a 12 semanas** e se esvazia.",
    "ref": "Rumack — Trato urogenital fetal",
    "img": {
     "src": "img/us_megabexiga_13s.jpg",
@@ -293,15 +311,16 @@
    }
   },
   {
-   "enunciado": "Megabexiga de 12 semanas (imagem) com diâmetro entre 7 e 15 mm associa-se principalmente a:",
+   "enunciado": "Observe a bexiga do feto de 12 semanas. Com medida de 10 mm e cariótipo normal, o que é mais provável?",
    "opcoes": [
-    "Aneuploidia (trissomias 13 e 18), podendo regredir",
-    "Sempre VUP",
-    "Agenesia renal",
-    "Normalidade sempre"
+    "Regressão espontânea",
+    "Obstrução completa",
+    "Morte fetal certa",
+    "Extrofia",
+    "Displasia renal certa"
    ],
    "correta": 0,
-   "explicacao": "Intermediária.",
+   "explicacao": "Entre **7 e 15 mm**, cerca de **um quarto** tem **trissomia 13 ou 18**. Com cariótipo **normal**, a maioria **resolve**. Reavaliar em 1 a 2 semanas.",
    "ref": "Rumack — Trato urogenital fetal",
    "img": {
     "src": "img/us_megabexiga_12s.jpg",
@@ -312,207 +331,224 @@
    }
   },
   {
-   "enunciado": "Megabexiga > 15 mm no primeiro trimestre geralmente indica:",
+   "enunciado": "Bexiga de 24 mm às 13 semanas em feto masculino, com uretra dilatada. O que esperar?",
    "opcoes": [
-    "Uropatia obstrutiva progressiva",
+    "Obstrução que progride",
+    "Resolução na maioria",
+    "Trissomia 21 na maioria",
+    "Bexiga normal às 20 semanas",
+    "Polidrâmnio"
+   ],
+   "correta": 0,
+   "explicacao": "**Acima de 15 mm**, predomina **obstrução** grave (válvula, atresia), com displasia e **oligoâmnio** a partir de 16 semanas. A chance de aneuploidia é menor que na faixa intermediária.",
+   "ref": "Rumack — Trato urogenital fetal"
+  },
+  {
+   "enunciado": "Rim fetal esquerdo com cistos de vários tamanhos, sem tecido entre eles que pareça normal. O direito é normal. Qual a evolução do rim doente?",
+   "opcoes": [
+    "Reduz de tamanho com o tempo",
+    "Cresce até romper",
+    "Vira câncer na maioria",
+    "Recupera a função",
+    "Causa insuficiência renal"
+   ],
+   "correta": 0,
+   "explicacao": "O **rim displásico multicístico** não funciona e **involui**. O rim oposto **hipertrofia**. O risco de tumor é muito baixo: **não** se retira de rotina.",
+   "ref": "Rumack — Trato urogenital fetal"
+  },
+  {
+   "enunciado": "Lesão renal fetal com espaços sem ecos. Que manobra separa hidronefrose de rim multicístico?",
+   "opcoes": [
+    "Ver se há união central",
+    "Contar todos os espaços",
+    "Medir o rim oposto",
+    "Medir o líquido",
+    "Ver o sexo do feto"
+   ],
+   "correta": 0,
+   "explicacao": "Na **hidronefrose**, os **cálices comunicam-se** com a **pelve central** e há **parênquima** em volta. No **multicístico**, os cistos são **isolados** e o maior não fica no centro.",
+   "ref": "Rumack — Trato urogenital fetal"
+  },
+  {
+   "enunciado": "Os dois rins do feto têm cistos sem parênquima normal, e não há líquido às 20 semanas. Qual o prognóstico?",
+   "opcoes": [
+    "Letal",
+    "Bom com derivação",
+    "Bom com diálise no útero",
+    "Reservado, com cirurgia",
+    "Variável"
+   ],
+   "correta": 0,
+   "explicacao": "Sem **nenhum rim funcional**, há **anidrâmnio** e **hipoplasia pulmonar**. A derivação não ajuda, pois não se forma urina. Oferecem-se teste **genético** e exame dos pais.",
+   "ref": "Rumack — Trato urogenital fetal"
+  },
+  {
+   "enunciado": "Feto com rim multicístico à direita. Em cerca de um terço dos casos, o rim esquerdo tem o quê?",
+   "opcoes": [
+    "Refluxo ou obstrução da junção",
+    "Tumor de Wilms",
+    "Rim multicístico também",
+    "Trombose da veia",
+    "Cálculo"
+   ],
+   "correta": 0,
+   "explicacao": "O **rim único funcional** precisa ser avaliado: **refluxo** é a anomalia mais comum, seguida da **junção ureteropélvica**. O prognóstico depende dele.",
+   "ref": "Rumack — Trato urogenital fetal"
+  },
+  {
+   "enunciado": "Rins 4 desvios-padrão acima da média, brancos e sem limite entre córtex e medula; bexiga não vista e pouco líquido. Quais pais têm maior chance de gerar esse feto?",
+   "opcoes": [
+    "Saudáveis, os dois portadores",
+    "Um deles com rins policísticos",
+    "Mãe diabética",
+    "Pai com trissomia balanceada",
+    "Mãe com lúpus"
+   ],
+   "correta": 0,
+   "explicacao": "A **doença renal policística recessiva** (**PKHD1**) vem de pais **portadores**: risco de **25%** a cada gestação. A **dominante** tem **pai ou mãe afetado** e líquido normal.",
+   "ref": "Rumack — Trato urogenital fetal"
+  },
+  {
+   "enunciado": "Criança com doença policística recessiva sobrevive ao período neonatal. Que complicação do fígado surge?",
+   "opcoes": [
+    "Hipertensão portal",
+    "Hepatite autoimune",
+    "Hepatocarcinoma precoce",
+    "Cistos infectados em todos",
+    "Cirrose por ferro"
+   ],
+   "correta": 0,
+   "explicacao": "A **fibrose hepática congênita** causa **hipertensão portal**, com baço grande e varizes, mas função do fígado **preservada**. Pode vir com **Caroli** e colangite.",
+   "ref": "Rumack — Trato urogenital fetal"
+  },
+  {
+   "enunciado": "Rins do feto pouco aumentados, claros na periferia e escuros nas pirâmides; líquido normal. Qual exame ajuda mais?",
+   "opcoes": [
+    "US dos rins dos pais",
+    "TC do feto",
+    "Urina da mãe",
+    "Punção do rim",
+    "Sorologia para CMV"
+   ],
+   "correta": 0,
+   "explicacao": "O córtex claro com **medula preservada** e **líquido normal** sugerem forma **dominante**. **HNF1B** (cistos e diabetes) é diferencial importante. Na **recessiva**, a diferenciação some e falta líquido.",
+   "ref": "Rumack — Trato urogenital fetal"
+  },
+  {
+   "enunciado": "Rins enormes, encefalocele e seis dedos. Que diferencial cromossômico deve ser excluído pelo cariótipo?",
+   "opcoes": [
+    "Trissomia 13",
     "Trissomia 21",
-    "Variante normal",
-    "Gemelaridade"
+    "45,X",
+    "47,XXY",
+    "Triploidia"
    ],
    "correta": 0,
-   "explicacao": "Obstrução.",
+   "explicacao": "**Meckel-Gruber** (recessiva, letal) e **trissomia 13** compartilham **polidactilia, rins císticos** e defeitos do sistema nervoso. **Holoprosencefalia** e fenda mediana favorecem a **trissomia 13**.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Múltiplos cistos de tamanhos variados, não comunicantes, sem parênquima normal:",
+   "enunciado": "Sem líquido às 18 semanas, a bexiga não aparece em 60 minutos. O que o Doppler deve buscar?",
    "opcoes": [
-    "Rim displásico multicístico",
-    "Obstrução JUP",
-    "DRPAR",
-    "Nefroma mesoblástico"
+    "Artérias renais",
+    "Artérias uterinas",
+    "Ducto venoso",
+    "Artéria cerebral média",
+    "Veia porta"
    ],
    "correta": 0,
-   "explicacao": "RDMC.",
+   "explicacao": "**Sem artérias renais, sem bexiga e sem líquido**: **agenesia bilateral**, letal. As **suprarrenais** grandes podem parecer rins. O diferencial é **ruptura de membranas**, em que rins e bexiga existem.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Como diferenciar hidronefrose de RDMC?",
+   "enunciado": "Suprarrenal fetal longa e reta na loja vazia. Que erro essa imagem pode causar?",
    "opcoes": [
-    "Na hidronefrose os cálices convergem para a pelve central",
-    "No RDMC há pelve central dilatada",
-    "Pelo Doppler da artéria umbilical",
-    "Não é possível"
+    "Ser tomada por rim",
+    "Ser tomada por baço",
+    "Ser tomada por tumor maligno",
+    "Ser tomada por estômago",
+    "Ser tomada por vértebra"
    ],
    "correta": 0,
-   "explicacao": "Comunicação.",
+   "explicacao": "A suprarrenal **deitada** ocorre porque o **rim** não está ali para dobrá-la. Ela tem **centro claro** fino, sem pelve. Procurar o rim na **pelve** ou fundido.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "RDMC bilateral:",
+   "enunciado": "Loja renal esquerda vazia, com líquido e bexiga normais. Rim direito de tamanho normal. O que procurar?",
    "opcoes": [
-    "Letal (anidrâmnio)",
-    "Benigno",
-    "Sempre involui sem consequência",
-    "Causa polidrâmnio"
-   ],
-   "correta": 0,
-   "explicacao": "Bilateral.",
-   "ref": "Rumack — Trato urogenital fetal"
-  },
-  {
-   "enunciado": "Anomalia contralateral no RDMC ocorre em cerca de:",
-   "opcoes": [
-    "Um terço (refluxo, JUP)",
-    "Nunca",
-    "Todos",
-    "1%"
-   ],
-   "correta": 0,
-   "explicacao": "Contralateral.",
-   "ref": "Rumack — Trato urogenital fetal"
-  },
-  {
-   "enunciado": "Rins muito aumentados e hiperecogênicos bilateralmente com oligoâmnio:",
-   "opcoes": [
-    "DRPAR",
-    "DRPAD",
-    "Agenesia",
-    "Rim pélvico"
-   ],
-   "correta": 0,
-   "explicacao": "Recessiva.",
-   "ref": "Rumack — Trato urogenital fetal"
-  },
-  {
-   "enunciado": "DRPAR associa-se a:",
-   "opcoes": [
-    "Fibrose hepática congênita",
-    "Aneurismas cerebrais no feto",
-    "Rim em ferradura",
-    "Cistos ovarianos"
-   ],
-   "correta": 0,
-   "explicacao": "PKHD1.",
-   "ref": "Rumack — Trato urogenital fetal"
-  },
-  {
-   "enunciado": "Rins aumentados ecogênicos com diferenciação corticomedular acentuada e líquido normal:",
-   "opcoes": [
-    "DRPAD (pesquisar os pais)",
-    "DRPAR",
-    "Agenesia",
-    "RDMC"
-   ],
-   "correta": 0,
-   "explicacao": "Dominante.",
-   "ref": "Rumack — Trato urogenital fetal"
-  },
-  {
-   "enunciado": "Encefalocele occipital + rins policísticos + polidactilia pós-axial:",
-   "opcoes": [
-    "Síndrome de Meckel-Gruber",
-    "Trissomia 21",
-    "Beckwith-Wiedemann",
-    "Prune belly"
-   ],
-   "correta": 0,
-   "explicacao": "Meckel.",
-   "ref": "Rumack — Trato urogenital fetal"
-  },
-  {
-   "enunciado": "Anidrâmnio, bexiga não visível e ausência de artérias renais ao Doppler:",
-   "opcoes": [
-    "Agenesia renal bilateral",
-    "Agenesia unilateral",
-    "VUP leve",
-    "DRPAD"
-   ],
-   "correta": 0,
-   "explicacao": "Potter.",
-   "ref": "Rumack — Trato urogenital fetal"
-  },
-  {
-   "enunciado": "Sinal da adrenal 'deitada' (lying-down) indica:",
-   "opcoes": [
-    "Fossa renal vazia (agenesia ou ectopia)",
-    "Neuroblastoma",
-    "Hemorragia adrenal",
-    "Normalidade"
-   ],
-   "correta": 0,
-   "explicacao": "Fossa vazia.",
-   "ref": "Rumack — Trato urogenital fetal"
-  },
-  {
-   "enunciado": "Antes de diagnosticar agenesia renal unilateral deve-se procurar:",
-   "opcoes": [
-    "Rim pélvico (ectópico)",
-    "Cisto de úraco",
+    "Rim na pelve",
+    "Baço acessório",
+    "Cisto do úraco",
     "Ureterocele",
-    "Hidrocele"
+    "Hérnia diafragmática"
    ],
    "correta": 0,
-   "explicacao": "Ectopia.",
+   "explicacao": "O **rim ectópico** é confundido com alça ao lado da bexiga. Se fosse **agenesia** unilateral, o rim oposto tenderia a ser **grande**. Nas meninas, avaliar **útero** depois.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Rim em ferradura associa-se a:",
+   "enunciado": "Polos inferiores dos rins do feto unidos à frente da aorta; há higroma cervical. Qual o cariótipo provável?",
    "opcoes": [
-    "Turner e trissomia 18",
-    "Trissomia 21 exclusivamente",
-    "Gastrosquise",
-    "Meckel-Gruber"
+    "45,X",
+    "47,XXY",
+    "Trissomia 21",
+    "47,XYY",
+    "Normal"
    ],
    "correta": 0,
-   "explicacao": "Ferradura.",
+   "explicacao": "O **rim em ferradura** liga-se a **Turner**, e o **higroma** reforça. Também ocorre na **trissomia 18**. A subida é barrada pela **artéria mesentérica inferior**. Isolado, é em geral benigno.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Tumor renal sólido fetal mais comum, frequentemente com polidrâmnio:",
+   "enunciado": "Massa renal sólida de 6 cm em feto de 32 semanas, com muito líquido. Qual a mais provável e o tratamento?",
    "opcoes": [
-    "Nefroma mesoblástico",
-    "Wilms",
-    "Angiomiolipoma",
-    "Carcinoma de células claras"
+    "Nefroma mesoblástico; cirurgia",
+    "Wilms; quimioterapia no feto",
+    "Neuroblastoma; observação",
+    "Angiomiolipoma; embolização",
+    "Carcinoma; radioterapia"
    ],
    "correta": 0,
-   "explicacao": "Mesoblástico.",
+   "explicacao": "O **nefroma mesoblástico** é o tumor renal **mais comum** do feto e recém-nascido. Dá **polidrâmnio** e parto prematuro. **Wilms** é raro antes de 6 meses. **Nefrectomia** costuma curar.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Massa suprarrenal cística no terceiro trimestre, mais à direita:",
+   "enunciado": "Massa cística suprarrenal direita às 35 semanas. O tumor nessa idade costuma ter que comportamento?",
    "opcoes": [
-    "Neuroblastoma",
-    "Nefroma mesoblástico",
-    "RDMC",
-    "Ureterocele"
+    "Regressão ou bom prognóstico",
+    "Metástase óssea precoce em todos",
+    "Morte antes do parto",
+    "Resistência a todo tratamento",
+    "Transformação em Wilms"
    ],
    "correta": 0,
-   "explicacao": "Neuroblastoma.",
+   "explicacao": "O **neuroblastoma** fetal é frequentemente **cístico**, à **direita**, e tem **excelente** prognóstico: pequenos podem ser **observados**. A **hemorragia** suprarrenal reduz em semanas.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Diferencial de massa suprarrenal fetal à esquerda com artéria sistêmica nutridora:",
+   "enunciado": "Massa clara acima do rim esquerdo, vista às 21 semanas, com vaso da aorta. Por que a idade e o lado pesam contra neuroblastoma?",
    "opcoes": [
-    "Sequestro pulmonar extralobar subdiafragmático",
-    "Neuroblastoma",
-    "Hemorragia adrenal",
-    "Cisto renal"
+    "Ele surge mais tarde e à direita",
+    "Ele surge mais cedo e à esquerda",
+    "Ele não recebe sangue",
+    "Ele é sempre bilateral",
+    "Ele só ocorre após 1 ano"
    ],
    "correta": 0,
-   "explicacao": "Sequestro.",
+   "explicacao": "O **sequestro extralobar** abaixo do diafragma é do **segundo trimestre**, à **esquerda**, sólido e claro. O **neuroblastoma** é do **terceiro trimestre**, mais à **direita** e cístico.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "Tubérculo genital com 14 semanas (imagem). No feto feminino, o tubérculo é:",
+   "enunciado": "Observe o períneo do feto de 14 semanas. Se o tubérculo apontasse para a cabeça, formando ângulo de 50 graus com a coluna, qual o sexo provável?",
    "opcoes": [
-    "Paralelo ao eixo do corpo",
-    "Vertical (> 30°)",
-    "Ausente",
-    "Bífido"
+    "Masculino",
+    "Feminino",
+    "Não pode ser estimado",
+    "Ambíguo",
+    "Feminino com hiperplasia adrenal"
    ],
    "correta": 0,
-   "explicacao": "Ângulo.",
+   "explicacao": "O **ângulo maior que 30 graus** sugere **masculino**; **paralelo ou menor que 10**, **feminino**. De 10 a 30 é indeterminado. A acurácia é boa a partir de **12 a 13 semanas**.",
    "ref": "Rumack — Trato urogenital fetal",
    "img": {
     "src": "img/us_tuberculo_genital_14s.jpg",
@@ -523,27 +559,29 @@
    }
   },
   {
-   "enunciado": "Massa cística pélvica retrovesical em feto feminino:",
+   "enunciado": "Massa cística com nível, em gota, entre a bexiga e o reto de feto feminino. Dilatou os dois ureteres. Que malformação complexa pode causá-la?",
    "opcoes": [
-    "Hidrometrocolpos",
-    "Ureterocele",
-    "Megabexiga",
-    "Cisto de úraco"
+    "Cloaca persistente",
+    "Válvula de uretra",
+    "Extrofia",
+    "Prune belly",
+    "Gastrosquise"
    ],
    "correta": 0,
-   "explicacao": "Obstrução vaginal.",
+   "explicacao": "O **hidrometrocolpos** vem de **hímen imperfurado, septo, atresia** ou **cloaca persistente**. Com **polidactilia** e cardiopatia, pensar em **McKusick-Kaufman**. O **nível** é de muco e debris.",
    "ref": "Rumack — Trato urogenital fetal"
   },
   {
-   "enunciado": "'Sinal da tulipa' na genitália fetal sugere:",
+   "enunciado": "Pênis curto e curvo para baixo entre as duas pregas do escroto no US fetal. Qual o diagnóstico?",
    "opcoes": [
     "Hipospádia grave",
-    "Hidrocele",
-    "Genitália feminina normal",
-    "Testículo descido"
+    "Válvula de uretra",
+    "Genital feminino normal",
+    "Extrofia",
+    "Hidrocele"
    ],
    "correta": 0,
-   "explicacao": "Hipospádia.",
+   "explicacao": "O **sinal da tulipa** é o pênis **encurvado** entre pregas escrotais **bífidas**. Associa-se a **restrição de crescimento**. Hiperplasia adrenal e alteração do **sexo** são diferenciais: pede teste genético.",
    "ref": "Rumack — Trato urogenital fetal"
   }
  ],
