@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Estômago e duodeno: diagnóstico diferencial.\n- Malfertheiner P, Megraud F, Rokkas T, et al. Management of Helicobacter pylori infection: the Maastricht VI/Florence consensus report. Gut. 2022;71(9):1724-1762. doi:10.1136/gutjnl-2022-327745\n- Casali PG, Blay JY, Abecassis N, et al. Gastrointestinal stromal tumours: ESMO-EURACAN-GENTURIS Clinical Practice Guidelines for diagnosis, treatment and follow-up. Ann Oncol. 2022;33(1):20-33. doi:10.1016/j.annonc.2021.09.005\n",
  "questoes": [
   {
-   "enunciado": "TC coronal (imagem): pregas gástricas gigantes no fundo e corpo. Com hipoproteinemia, o diagnóstico é:",
+   "enunciado": "Observe a TC coronal com pregas gástricas gigantes no fundo e no corpo. Qual achado de laboratório apoiaria Ménétrier em vez de gastrinoma?",
    "opcoes": [
-    "Doença de Ménétrier",
-    "Zollinger-Ellison",
-    "Linfoma",
-    "Gastrite por AINE"
+    "Albumina baixa com pouco ácido",
+    "Albumina normal com muito ácido",
+    "Gastrina dez vezes acima do normal",
+    "Cálcio alto com paratormônio alto",
+    "Cromogranina alta com cálcio normal"
    ],
    "correta": 0,
-   "explicacao": "Poupa antro.",
+   "explicacao": "**Ménétrier** cursa com **hipoproteinemia e hipocloridria**. O **gastrinoma** também engrossa pregas, porém com hipercloridria, gastrina muito alta e, na NEM-1, cálcio alto.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_menetrier_cor.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Ménétrier caracteristicamente:",
+   "enunciado": "Observe a TC com pregas gástricas gigantes. Qual região do estômago, se poupada, reforça a hipótese de Ménétrier?",
    "opcoes": [
-    "Poupa o antro",
-    "Acomete só o antro",
-    "Causa hipercloridria",
-    "Cursa com hiperproteinemia"
+    "Antro",
+    "Fundo",
+    "Corpo alto",
+    "Grande curvatura",
+    "Corpo distal"
    ],
    "correta": 0,
-   "explicacao": "Distribuição.",
+   "explicacao": "**Ménétrier** predomina em **fundo e corpo**, sobretudo na grande curvatura, e tipicamente **poupa o antro**. Gastrite por H. pylori faz o oposto. Parte dos casos envolve o antro, por isso a biópsia profunda é necessária.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_menetrier_cor.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Pregas espessadas com muito líquido no estômago e úlceras pós-bulbares:",
+   "enunciado": "Observe a TC com pregas gigantes. Em outro paciente, as pregas grossas vêm com muito líquido em jejum e úlceras além do bulbo. Qual tumor procurar e onde?",
    "opcoes": [
-    "Zollinger-Ellison",
-    "Ménétrier",
-    "Gastrite atrófica",
-    "Linite"
+    "Gastrinoma, no duodeno e pâncreas",
+    "Insulinoma, no corpo do pâncreas",
+    "Glucagonoma, na cauda do pâncreas",
+    "GIST, no jejuno proximal",
+    "Linfoma, no íleo terminal"
    ],
    "correta": 0,
-   "explicacao": "Gastrinoma.",
+   "explicacao": "Pregas espessas, **hipersecreção** e **úlceras pós-bulbares** compõem **Zollinger-Ellison**. O **gastrinoma** costuma ser pequeno, no triângulo entre cístico-colédoco, duodeno e colo do pâncreas.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_menetrier_cor.jpg",
@@ -61,15 +64,16 @@
    }
   },
   {
-   "enunciado": "Estudo baritado (imagem): pequenos depósitos de bário com halo no antro. Achado:",
+   "enunciado": "Observe o estudo baritado com pequenos depósitos de bário com halo no antro. Qual característica os separa de úlceras?",
    "opcoes": [
-    "Erosões varioliformes",
-    "Pólipos hiperplásicos",
-    "Varizes",
-    "Pâncreas ectópico"
+    "São rasos e não atravessam a mucosa",
+    "São fundos e atravessam a submucosa",
+    "São únicos e têm pregas convergentes",
+    "São fixos e deformam a parede vizinha",
+    "São grandes e têm borda nodular elevada"
    ],
    "correta": 0,
-   "explicacao": "Halo de edema.",
+   "explicacao": "**Erosões varioliformes** são defeitos rasos, puntiformes, com **halo de edema**, que não atravessam a muscular da mucosa. Pregas convergentes e deformidade são de úlcera, e borda nodular, de carcinoma.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/abd_erosoes_gastricas_baritado.jpg",
@@ -80,15 +84,16 @@
    }
   },
   {
-   "enunciado": "Causa mais comum de erosões gástricas:",
+   "enunciado": "Observe o estudo baritado com erosões antrais em paciente com teste de H. pylori negativo. Que pergunta da história tem mais chance de revelar a causa?",
    "opcoes": [
-    "AINE",
-    "Linfoma",
-    "Crohn",
-    "Sífilis"
+    "Uso de anti-inflamatórios",
+    "Viagem a área endêmica",
+    "Consumo de peixe cru",
+    "Histórico de asma e alergia",
+    "Exposição a radiação"
    ],
    "correta": 0,
-   "explicacao": "Medicamento.",
+   "explicacao": "**AINEs** são causa muito comum de erosões, ao lado de H. pylori, álcool e estresse. Com teste negativo, a história medicamentosa rende mais. Peixe cru lembra anisaquíase, e alergia, gastrite eosinofílica.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/abd_erosoes_gastricas_baritado.jpg",
@@ -99,15 +104,16 @@
    }
   },
   {
-   "enunciado": "Sinal de úlcera gástrica benigna:",
+   "enunciado": "Observe o estudo baritado com erosões. Em outro exame, há uma úlcera gástrica. Qual conjunto aponta benignidade?",
    "opcoes": [
-    "Projeção além do contorno com pregas lisas convergentes",
-    "Pregas amputadas",
-    "Cratera dentro do contorno",
-    "Massa ao redor"
+    "Cratera além do contorno e pregas lisas",
+    "Cratera dentro do contorno e pregas lisas",
+    "Cratera além do contorno e pregas em clava",
+    "Cratera dentro do contorno e borda nodular",
+    "Cratera em massa e pregas amputadas"
    ],
    "correta": 0,
-   "explicacao": "Benigna.",
+   "explicacao": "**Projeção além do contorno** luminal com **pregas lisas até a borda** favorece úlcera **benigna**. Cratera dentro do contorno, em massa, com pregas em clava ou amputadas favorece carcinoma.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/abd_erosoes_gastricas_baritado.jpg",
@@ -118,15 +124,16 @@
    }
   },
   {
-   "enunciado": "Sinal de Carman indica:",
+   "enunciado": "Observe o estudo baritado. Em outro paciente, a compressão da pequena curvatura revela cratera em meia-lua com convexidade voltada para a luz. Qual a conduta?",
    "opcoes": [
-    "Úlcera maligna",
-    "Úlcera benigna",
-    "Gastrite",
-    "Varizes"
+    "Biopsiar, por suspeita de carcinoma",
+    "Tratar e dar alta, por úlcera benigna",
+    "Repetir em um ano, por divertículo",
+    "Observar, por área gástrica normal",
+    "Embolizar, por malformação vascular"
    ],
    "correta": 0,
-   "explicacao": "Meia-lua.",
+   "explicacao": "O **sinal de Carman** indica **carcinoma ulcerado**: cratera em meia-lua limitada por borda tumoral elevada. A biópsia endoscópica e o estadiamento por TC vêm a seguir.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/abd_erosoes_gastricas_baritado.jpg",
@@ -137,15 +144,16 @@
    }
   },
   {
-   "enunciado": "Colarinho de Hampton:",
+   "enunciado": "Observe o estudo baritado com erosões. Em úlceras benignas, qual a diferença entre a linha de Hampton e o colar da úlcera?",
    "opcoes": [
-    "Linha radiotransparente fina na base de úlcera benigna",
-    "Massa ao redor de úlcera maligna",
-    "Pólipo",
-    "Prega gigante"
+    "A linha é fina; o colar é espesso, por edema",
+    "A linha é espessa; o colar é fino, por edema",
+    "A linha indica tumor; o colar, benignidade",
+    "A linha é vista de frente; o colar, só na TC",
+    "A linha contém gás; o colar contém gordura"
    ],
    "correta": 0,
-   "explicacao": "Benigna.",
+   "explicacao": "A **linha de Hampton** é uma faixa radiotransparente de cerca de 1 mm na boca da úlcera (mucosa solapada). O **colar** é faixa mais larga, por **edema**. Os dois são sinais de benignidade.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/abd_erosoes_gastricas_baritado.jpg",
@@ -216,15 +224,16 @@
    }
   },
   {
-   "enunciado": "Metástases gástricas hipervasculares:",
+   "enunciado": "Observe a TC arterial com lesões hipervasculares no estômago e no fígado. Qual par de primários costuma gerar metástases gástricas com esse realce?",
    "opcoes": [
-    "Carcinoma de células renais e melanoma",
-    "Próstata",
-    "Mama ductal",
-    "Colo do útero"
+    "Rim e melanoma",
+    "Mama lobular e pulmão",
+    "Cólon e pâncreas",
+    "Ovário e esôfago",
+    "Próstata e bexiga"
    ],
    "correta": 0,
-   "explicacao": "Hipervascular.",
+   "explicacao": "**Carcinoma de células renais** e **melanoma** dão metástases **hipervasculares**. Mama lobular infiltra como linite, e cólon e pâncreas são em geral hipovasculares e chegam por contiguidade.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_metastase_gastrica_ccr.jpg",
@@ -255,39 +264,42 @@
    }
   },
   {
-   "enunciado": "Pólipos de glândulas fúndicas associam-se a:",
+   "enunciado": "Endoscopia mostra dezenas de pólipos sésseis pequenos no fundo de mulher de 24 anos que nunca usou inibidor de bomba. Qual exame deve ser considerado?",
    "opcoes": [
-    "Inibidores de bomba de prótons e PAF",
-    "H. pylori",
-    "Ménétrier",
-    "Zollinger-Ellison"
+    "Colonoscopia, pela polipose familiar",
+    "Cintilografia, pela mucosa ectópica",
+    "TC de tórax, pela tríade de Carney",
+    "Ecoendoscopia, pela invasão profunda",
+    "Teste respiratório, pela gastrite nodular"
    ],
    "correta": 0,
-   "explicacao": "Fundo.",
+   "explicacao": "**Pólipos de glândulas fúndicas** ligam-se a **inibidores de bomba** e à **PAF**. Em jovem com muitos pólipos e sem o fármaco, a **colonoscopia** e o teste genético entram na investigação.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial"
   },
   {
-   "enunciado": "Pólipo gástrico mais comum:",
+   "enunciado": "Paciente com gastrite crônica por H. pylori tem vários pólipos lisos, sésseis, menores que 1 cm, no corpo e no antro. Qual tipo é o mais provável nesse contexto?",
    "opcoes": [
     "Hiperplásico",
     "Adenomatoso",
+    "Glândulas fúndicas",
     "Hamartomatoso",
-    "Inflamatório fibroide"
+    "Fibroide inflamatório"
    ],
    "correta": 0,
-   "explicacao": "Frequência.",
+   "explicacao": "O **hiperplásico** é múltiplo, pequeno, séssil e surge em **mucosa com gastrite crônica**. O de glândulas fúndicas aparece no fundo com mucosa normal, com relação inversa ao H. pylori. O adenoma é maior e solitário, no antro.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial"
   },
   {
-   "enunciado": "Seriografia (imagem): carcinoma gástrico avançado. Achado de malignidade na úlcera:",
+   "enunciado": "Observe a seriografia com lesão ulcerada no corpo gástrico. Qual comportamento das pregas ao redor da cratera sustenta malignidade?",
    "opcoes": [
-    "Pregas nodulares amputadas antes da cratera",
-    "Pregas lisas até a borda",
-    "Colarinho de Hampton",
-    "Projeção além do contorno"
+    "Param antes da cratera, nodulares",
+    "Chegam até a borda, finas e lisas",
+    "Passam sobre a lesão, sem alteração",
+    "Afastam-se por halo liso de edema",
+    "Desaparecem à insuflação completa"
    ],
    "correta": 0,
-   "explicacao": "Maligna.",
+   "explicacao": "Pregas **nodulares, amputadas ou fundidas antes da cratera** indicam infiltração do **carcinoma**. Pregas finas até a borda são de úlcera benigna, e pregas que passam sobre a lesão, de tumor submucoso.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/abd_gastrico_borrmann2.jpg",
@@ -298,15 +310,16 @@
    }
   },
   {
-   "enunciado": "Estômago pequeno, rígido e tubular:",
+   "enunciado": "Observe a seriografia de carcinoma gástrico. Em outro paciente, o estômago é pequeno, rígido e tubular, e não distende. Por que a biópsia superficial pode ser negativa?",
    "opcoes": [
-    "Linite plástica",
-    "Ménétrier",
-    "Gastrite erosiva",
-    "Hérnia"
+    "O tumor se espalha pela submucosa",
+    "O tumor cresce apenas na serosa",
+    "O tumor é sempre necrótico no centro",
+    "O tumor é formado só por muco livre",
+    "O tumor fica restrito aos linfonodos"
    ],
    "correta": 0,
-   "explicacao": "Infiltrativo.",
+   "explicacao": "A **linite plástica** é carcinoma difuso que infiltra a **submucosa com fibrose**, e a mucosa pode estar íntegra. Biópsias profundas ou ecoendoscopia aumentam o rendimento.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/abd_gastrico_borrmann2.jpg",
@@ -317,15 +330,16 @@
    }
   },
   {
-   "enunciado": "Metástase que causa linite plástica:",
+   "enunciado": "Observe a seriografia de carcinoma gástrico. Mulher de 60 anos tem estômago rígido com histologia de células em fila indiana. Qual primário extragástrico deve ser excluído?",
    "opcoes": [
-    "Carcinoma lobular de mama",
-    "Carcinoma renal",
-    "Melanoma",
-    "Tireoide"
+    "Mama, tipo lobular",
+    "Mama, tipo ductal",
+    "Cólon, tipo mucinoso",
+    "Pulmão, pequenas células",
+    "Tireoide, tipo medular"
    ],
    "correta": 0,
-   "explicacao": "Mama.",
+   "explicacao": "O **carcinoma lobular de mama** infiltra com células em **fila indiana** e imita **linite plástica** primária. A imunoistoquímica separa os dois, o que muda o tratamento de cirúrgico para sistêmico.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/abd_gastrico_borrmann2.jpg",
@@ -336,15 +350,16 @@
    }
   },
   {
-   "enunciado": "Armadilha de espessamento antral na TC:",
+   "enunciado": "Observe a seriografia. Na TC de outro paciente, o antro parece espesso, mas na fase tardia a parede fica fina. Como redigir a conclusão?",
    "opcoes": [
-    "Estômago pouco distendido",
-    "Linfoma",
-    "GIST",
-    "Ménétrier"
+    "Contração antral, sem lesão evidente",
+    "Carcinoma antral, estadiar com PET",
+    "Linfoma antral, biópsia guiada por TC",
+    "Gastrite grave, tratamento imediato",
+    "Estenose fixa, dilatação endoscópica"
    ],
    "correta": 0,
-   "explicacao": "Distensão.",
+   "explicacao": "**Estômago pouco distendido** simula espessamento, sobretudo no **antro**. A **mudança entre as fases** prova contração. Espessamento persistente, assimétrico ou com gordura alterada pede endoscopia.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/abd_gastrico_borrmann2.jpg",
@@ -355,15 +370,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): espessamento gástrico difuso de linfoma B. Achado que favorece linfoma sobre carcinoma:",
+   "enunciado": "Observe a TC com espessamento gástrico difuso por linfoma B. Qual combinação o separa do adenocarcinoma?",
    "opcoes": [
-    "Espessamento acentuado sem obstrução, cruzando o piloro",
-    "Obstrução precoce",
-    "Linfonodos pequenos perigástricos",
-    "Lesão focal pequena"
+    "Parede muito grossa, sem obstrução",
+    "Parede fina, com obstrução precoce",
+    "Parede rígida, com luz muito reduzida",
+    "Massa exofítica, com necrose central",
+    "Úlcera única, com pregas convergentes"
    ],
    "correta": 0,
-   "explicacao": "Distensível.",
+   "explicacao": "**Espessamento acentuado sem obstrução**, às vezes cruzando o **piloro**, favorece **linfoma**. Rigidez e luz reduzida sugerem linite, massa exofítica com necrose, GIST.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_linfoma_gastrico_b.jpg",
@@ -374,15 +390,16 @@
    }
   },
   {
-   "enunciado": "Linfoma MALT gástrico associa-se a:",
+   "enunciado": "Observe a TC de linfoma gástrico. No subtipo MALT de baixo grau, localizado, qual informação de laboratório muda o tratamento inicial?",
    "opcoes": [
-    "H. pylori, podendo regredir com erradicação",
-    "EBV obrigatoriamente",
-    "AINE",
-    "Ménétrier"
+    "Pesquisa de H. pylori positiva",
+    "Gastrina sérica elevada",
+    "Vitamina B12 sérica baixa",
+    "Antígeno CEA elevado",
+    "Eosinófilos aumentados"
    ],
    "correta": 0,
-   "explicacao": "Maastricht VI.",
+   "explicacao": "Com ***H. pylori* positivo**, a **erradicação** é o primeiro tratamento e pode levar à **regressão** do MALT (Maastricht VI). O linfoma difuso de grandes células B requer imunoquimioterapia.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_linfoma_gastrico_b.jpg",
@@ -393,15 +410,16 @@
    }
   },
   {
-   "enunciado": "Linfonodos abaixo das veias renais e esplenomegalia favorecem:",
+   "enunciado": "Observe a TC de espessamento gástrico. Qual achado extragástrico pesa mais a favor de linfoma do que de carcinoma?",
    "opcoes": [
-    "Linfoma",
-    "Carcinoma gástrico",
-    "GIST",
-    "Pâncreas ectópico"
+    "Baço grande e linfonodos infrarrenais",
+    "Nódulo hepático único e ascite",
+    "Linfonodo único na pequena curvatura",
+    "Implantes no fundo de saco e ovários",
+    "Linfonodo supraclavicular esquerdo"
    ],
    "correta": 0,
-   "explicacao": "Sistêmico.",
+   "explicacao": "**Esplenomegalia e linfonodos abaixo das veias renais** indicam doença sistêmica, típica de **linfoma**. Implantes pélvicos, ovarianos e Virchow são clássicos do carcinoma.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_linfoma_gastrico_b.jpg",
@@ -412,15 +430,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): lesão hipervascular duodenal. Diagnóstico mais provável:",
+   "enunciado": "Observe a TC com lesão duodenal de realce intenso na fase arterial. Qual lesão não tumoral comum no bulbo pode ter aspecto semelhante e precisa de endoscopia para ser separada?",
    "opcoes": [
-    "Tumor neuroendócrino",
-    "Adenocarcinoma",
-    "Lipoma",
-    "Divertículo"
+    "Hiperplasia das glândulas de Brunner",
+    "Divertículo cheio de contraste oral",
+    "Úlcera cicatrizada com retração",
+    "Lipoma com densidade negativa",
+    "Hematoma da parede do duodeno"
    ],
    "correta": 0,
-   "explicacao": "Realce arterial.",
+   "explicacao": "**TNE** é a principal hipótese para nódulo **hipervascular**, mas a **hiperplasia de Brunner** e o pâncreas ectópico também realçam. Lipoma e hematoma não realçam, e o divertículo se comunica com a luz.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_tne_duodeno.jpg",
@@ -431,15 +450,16 @@
    }
   },
   {
-   "enunciado": "Triângulo do gastrinoma inclui:",
+   "enunciado": "Observe a TC com nódulo duodenal hipervascular. Em paciente com gastrina alta, qual dos pontos abaixo fica fora do triângulo do gastrinoma?",
    "opcoes": [
-    "Junção cístico-colédoco, 2ª/3ª porção do duodeno e colo do pâncreas",
-    "Fundo gástrico",
-    "Cólon direito",
-    "Íleo terminal"
+    "Cauda do pâncreas",
+    "Colo do pâncreas",
+    "Segunda porção do duodeno",
+    "Terceira porção do duodeno",
+    "Junção cístico-colédoco"
    ],
    "correta": 0,
-   "explicacao": "Localização.",
+   "explicacao": "O **triângulo** é formado pela **junção cístico-colédoco**, pela transição da **2ª para a 3ª porção** e pelo **colo do pâncreas**. A cauda fica fora e é sede mais comum de insulinoma e tumores não funcionantes.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_tne_duodeno.jpg",
@@ -450,15 +470,16 @@
    }
   },
   {
-   "enunciado": "Duodeno em C alargado com sinal do 3 invertido:",
+   "enunciado": "Observe a TC de lesão duodenal. No duodenograma de outro paciente, o arco está alargado e a face medial desenha um 3 invertido. O que produz esse desenho?",
    "opcoes": [
-    "Massa pancreática (Frostberg)",
-    "Divertículo",
-    "Úlcera",
-    "Wilkie"
+    "Massa pancreática com papila fixa",
+    "Divertículo com papila no fundo",
+    "Pâncreas anular com luz dupla",
+    "Úlcera medial com colar de edema",
+    "Rim direito com cisto volumoso"
    ],
    "correta": 0,
-   "explicacao": "Contiguidade.",
+   "explicacao": "O **sinal de Frostberg** (3 invertido) resulta de **massa da cabeça do pâncreas** ou edema que empurra a face medial, enquanto a **papila** permanece fixa. A pancreatite também o produz, e a TC define.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_adenocarcinoma_duodeno.jpg",
@@ -469,15 +490,16 @@
    }
   },
   {
-   "enunciado": "Adenocarcinoma duodenal é mais comum:",
+   "enunciado": "Observe a TC de adenocarcinoma duodenal. Por que tumores na sede mais comum costumam ser descobertos menores que os da terceira porção?",
    "opcoes": [
-    "Na região periampular",
-    "No bulbo",
-    "Na 4ª porção",
-    "No ângulo de Treitz"
+    "A região da papila causa icterícia cedo",
+    "A região do bulbo causa perfuração cedo",
+    "A região da papila sangra de forma maciça",
+    "A terceira porção é mais visível no exame",
+    "A terceira porção não permite metástases"
    ],
    "correta": 0,
-   "explicacao": "Ampola.",
+   "explicacao": "A sede mais comum é a **periampular**, e a **icterícia precoce** antecipa o diagnóstico. Tumores da 3ª e 4ª porções crescem até obstruir ou sangrar e podem escapar à endoscopia comum.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_adenocarcinoma_duodeno.jpg",
@@ -488,15 +510,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): ângulo aortomesentérico agudo com compressão da 3ª porção. Diagnóstico:",
+   "enunciado": "Observe a TC com ângulo agudo entre a aorta e a mesentérica superior e compressão do duodeno. Que tratamento inicial é coerente com a causa?",
    "opcoes": [
-    "Síndrome de Wilkie",
-    "Pâncreas anular",
-    "Hematoma",
-    "Linfoma"
+    "Suporte nutricional para ganhar peso",
+    "Stent metálico na artéria mesentérica",
+    "Ressecção da terceira porção duodenal",
+    "Anticoagulação por tempo prolongado",
+    "Corticoide em dose alta por oito semanas"
    ],
    "correta": 0,
-   "explicacao": "AMS.",
+   "explicacao": "Na **síndrome de Wilkie**, a perda da gordura mesentérica fecha o ângulo. **Recuperar peso**, com sonda além da compressão, costuma resolver. A **duodenojejunostomia** fica para a falha.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_wilkie.jpg",
@@ -507,15 +530,16 @@
    }
   },
   {
-   "enunciado": "Pâncreas anular causa:",
+   "enunciado": "Observe a TC de compressão da terceira porção do duodeno. Em outra paciente, o estreitamento é na segunda porção, com tecido que realça como o pâncreas em torno da alça. Qual a causa?",
    "opcoes": [
-    "Estreitamento da 2ª porção do duodeno",
-    "Compressão da 3ª porção",
-    "Úlcera bulbar",
-    "Divertículo"
+    "Falha na rotação do botão ventral",
+    "Falha na fusão dos ductos dorsais",
+    "Falha na recanalização do duodeno",
+    "Falha na fixação do ângulo de Treitz",
+    "Falha na regressão do ducto vitelino"
    ],
    "correta": 0,
-   "explicacao": "Embriologia.",
+   "explicacao": "O **pâncreas anular** resulta da **rotação anormal do botão ventral** e envolve a **2ª porção**. Falha de fusão dos ductos é pâncreas divisum, falha de recanalização é atresia e ducto vitelino é Meckel.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_wilkie.jpg",
@@ -526,15 +550,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): grande divertículo junto à papila. Complicação possível:",
+   "enunciado": "Observe a TC com grande divertículo junto à papila. O paciente tem colangite de repetição sem cálculos. O que o endoscopista deve saber antes da CPRE?",
    "opcoes": [
-    "Colangite/pancreatite (síndrome de Lemmel)",
-    "Linite",
-    "Ménétrier",
-    "Zollinger"
+    "A canulação da papila será mais difícil",
+    "A CPRE está formalmente contraindicada",
+    "A bile drena direto no divertículo",
+    "O divertículo desaparece com a papilotomia",
+    "O risco principal é a embolia gasosa"
    ],
    "correta": 0,
-   "explicacao": "Lemmel.",
+   "explicacao": "O **divertículo periampular** pode causar **colangite e pancreatite** (Lemmel), e a papila na borda ou dentro dele torna a **canulação difícil**. O laudo deve descrever essa relação.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_diverticulo_justapapilar.jpg",
@@ -545,99 +570,107 @@
    }
   },
   {
-   "enunciado": "Hiperplasia das glândulas de Brunner:",
+   "enunciado": "Falhas de enchimento arredondadas e múltiplas ocupam o bulbo e a segunda porção proximal, em pedra de calçamento. Qual dado favorece glândulas de Brunner sobre adenomas de polipose?",
    "opcoes": [
-    "Nódulos múltiplos no bulbo/2ª porção",
-    "Úlceras",
-    "Pregas gigantes no fundo",
-    "Estenose antral"
+    "Predomínio proximal, acima da papila",
+    "Predomínio distal, abaixo da papila",
+    "Presença de pólipos no cólon",
+    "Aspecto rendado com bário retido",
+    "História familiar de câncer do cólon"
    ],
    "correta": 0,
-   "explicacao": "Bulbo.",
+   "explicacao": "As **glândulas de Brunner** ficam **acima da papila**. Os adenomas da **PAF** se concentram na papila e abaixo dela, com pólipos colônicos. Bário rendado é de adenoma viloso.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial"
   },
   {
-   "enunciado": "Prolapso da mucosa antral no bulbo:",
+   "enunciado": "Falha em guarda-chuva na base do bulbo se reduz quando o antro relaxa. Qual achado confirmaria prolapso da mucosa antral?",
    "opcoes": [
-    "Falha em guarda-chuva na base do bulbo",
-    "Úlcera",
-    "Divertículo",
-    "Pólipo pediculado"
+    "Pregas do antro contínuas pelo piloro",
+    "Pedículo fixo na parede do bulbo",
+    "Densidade de gordura dentro da falha",
+    "Úlcera central com colar de edema",
+    "Realce arterial intenso e persistente"
    ],
    "correta": 0,
-   "explicacao": "Muda com peristalse.",
+   "explicacao": "No **prolapso**, as **pregas antrais** atravessam o piloro e a falha **muda com a peristalse**. Pólipo tem pedículo e forma constantes, lipoma tem gordura e TNE realça.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial"
   },
   {
-   "enunciado": "Varizes gástricas isoladas sugerem:",
+   "enunciado": "TC mostra veias tortuosas na parede do fundo gástrico, fígado de contornos lisos e veia porta normal. Qual doença do órgão vizinho deve ser procurada como causa?",
    "opcoes": [
-    "Trombose da veia esplênica",
-    "Cirrose sem trombose",
-    "Ménétrier",
-    "Linfoma"
+    "Pancreatite ou tumor do pâncreas",
+    "Hepatite crônica com fibrose",
+    "Trombose da cava inferior",
+    "Insuficiência cardíaca direita",
+    "Esquistossomose hepatoesplênica"
    ],
    "correta": 0,
-   "explicacao": "Hipertensão segmentar.",
+   "explicacao": "**Varizes gástricas isoladas** com fígado normal sugerem **trombose da veia esplênica**, que corre junto ao pâncreas e trombosa em **pancreatite ou carcinoma**. É a hipertensão portal segmentar.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial"
   },
   {
-   "enunciado": "Obstrução da saída gástrica benigna mais comum em adultos:",
+   "enunciado": "Obstrução da saída gástrica em adulto com biópsias negativas e canal pilórico liso, simétrico e encurtado. Qual a causa benigna mais comum?",
    "opcoes": [
-    "Úlcera péptica cicatricial",
-    "Estenose hipertrófica do piloro",
-    "Linfoma",
-    "GIST"
+    "Cicatriz de úlcera péptica",
+    "Doença de Crohn do antro",
+    "Gastrite eosinofílica mural",
+    "Hipertrofia pilórica do adulto",
+    "Tuberculose do piloro"
    ],
    "correta": 0,
-   "explicacao": "Péptica.",
+   "explicacao": "A **úlcera péptica cicatrizada** é a principal causa **benigna**. No conjunto, a neoplasia é hoje a mais comum. Biópsia negativa não exclui tumor infiltrativo, e o seguimento é necessário.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial"
   },
   {
-   "enunciado": "Espessamento parietal estratificado (em alvo) no estômago sugere:",
+   "enunciado": "TC mostra parede gástrica espessa em alvo: mucosa realçada, faixa interna hipodensa e camada externa realçada. O que a estratificação preservada favorece?",
    "opcoes": [
-    "Edema/inflamação",
-    "Carcinoma",
-    "Linfoma",
-    "GIST"
+    "Edema por inflamação ou congestão",
+    "Carcinoma difuso com fibrose densa",
+    "Linfoma com infiltração homogênea",
+    "GIST com crescimento exofítico",
+    "Metástase com infiltração lobular"
    ],
    "correta": 0,
-   "explicacao": "Camadas preservadas.",
+   "explicacao": "**Camadas preservadas** indicam **edema da submucosa**, como em gastrite, úlcera, pancreatite vizinha ou hipertensão portal. Tumores infiltrativos **apagam** a estratificação e realçam de forma homogênea ou heterogênea.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial"
   },
   {
-   "enunciado": "Úlcera de AINE tende a ocorrer:",
+   "enunciado": "Úlcera única na grande curvatura do antro, na parte de declive. Por que não se deve presumir malignidade apenas pela posição?",
    "opcoes": [
-    "Na grande curvatura/parede dependente do antro",
-    "No fundo",
-    "Na cárdia",
-    "No bulbo apenas"
+    "Comprimidos depositados ali causam úlceras",
+    "Carcinoma nunca ocorre na grande curvatura",
+    "Úlceras por H. pylori predominam nesse ponto",
+    "A posição garante cicatrização sem biópsia",
+    "O antro não tem glândulas que malignizam"
    ],
    "correta": 0,
-   "explicacao": "Pingo.",
+   "explicacao": "Úlceras por **AINE** surgem na **porção de declive do antro**, na grande curvatura. A posição isolada não define, mas como toda úlcera gástrica, essa também deve ser **biopsiada**.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial"
   },
   {
-   "enunciado": "Pregas gástricas normais no corpo distendido medem até cerca de:",
+   "enunciado": "TC com estômago bem distendido mede pregas de 11 mm no corpo. Como classificar e qual a próxima etapa?",
    "opcoes": [
-    "5 mm",
-    "15 mm",
-    "1 mm",
-    "10 mm"
+    "Espessadas; correlacionar com endoscopia",
+    "Normais; o limite no corpo é de 15 mm",
+    "Normais; o limite no corpo é de 12 mm",
+    "Finas; pesquisar gastrite atrófica",
+    "Indefinidas; pregas não são mensuráveis"
    ],
    "correta": 0,
-   "explicacao": "Normal.",
+   "explicacao": "Pregas do corpo distendido têm até cerca de **5 mm**. Acima disso, pensa-se em **H. pylori**, Ménétrier, gastrinoma, linfoma e varizes. A distensão é condição para medir.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial"
   },
   {
-   "enunciado": "Lesão com densidade de gordura na parede gástrica:",
+   "enunciado": "Observe a TC com lesão na parede do antro de baixa densidade. O ROI mede -95 UH. Quando essa lesão, benigna, merece tratamento?",
    "opcoes": [
-    "Lipoma",
-    "GIST",
-    "Pâncreas ectópico",
-    "Metástase"
+    "Se sangrar, obstruir ou invaginar",
+    "Sempre, pelo risco de malignizar",
+    "Sempre, para confirmar a histologia",
+    "Se for maior que 1 cm em qualquer caso",
+    "Se aparecer em fase arterial"
    ],
    "correta": 0,
-   "explicacao": "UH negativa.",
+   "explicacao": "Densidade negativa confirma **lipoma**, sem necessidade de biópsia. Trata-se quando há **sangramento por ulceração, obstrução ou intussuscepção**. A transformação maligna não é uma preocupação prática.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/tc_lipoma_gastrico.jpg",
@@ -648,15 +681,16 @@
    }
   },
   {
-   "enunciado": "Seriografia (imagem): grande lesão submucosa de contornos lisos. Diferencial principal:",
+   "enunciado": "Observe a seriografia com grande lesão submucosa de contornos lisos. Qual exame define o tipo mesenquimal, já que a imagem não separa GIST de leiomioma?",
    "opcoes": [
-    "GIST/leiomioma",
-    "Carcinoma precoce",
-    "Erosões",
-    "Varizes"
+    "Imunoistoquímica para KIT e desmina",
+    "PET-CT com FDG em duas fases",
+    "TC de baixa dose sem contraste",
+    "Dosagem sérica de CEA e CA 19-9",
+    "Teste respiratório para H. pylori"
    ],
    "correta": 0,
-   "explicacao": "Mesenquimal.",
+   "explicacao": "**GIST** expressa **KIT e DOG1**, e **leiomioma**, **desmina** e actina. O material vem de ecoendoscopia com punção ou da peça. A seriografia só aponta a origem submucosa.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial",
    "img": {
     "src": "img/rx_leiomioma_gastrico_setas.jpg",
@@ -667,27 +701,29 @@
    }
   },
   {
-   "enunciado": "Úlcera duodenal pós-bulbar única deve lembrar:",
+   "enunciado": "Úlcera única na segunda porção do duodeno, em paciente sem anti-inflamatórios e com H. pylori negativo. Qual das hipóteses é prioritária?",
    "opcoes": [
-    "Zollinger-Ellison",
-    "AINE apenas",
-    "H. pylori sempre",
-    "Crohn"
+    "Gastrinoma",
+    "Úlcera péptica comum",
+    "Lipoma ulcerado",
+    "Divertículo duodenal",
+    "Hiperplasia de Brunner"
    ],
    "correta": 0,
-   "explicacao": "Atípica.",
+   "explicacao": "Úlcera **pós-bulbar** é atípica, e sem as causas comuns levanta **Zollinger-Ellison**. Crohn, isquemia, linfoma e adenocarcinoma também entram, e por isso a biópsia é indicada, ao contrário da úlcera do bulbo.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial"
   },
   {
-   "enunciado": "Gastrite eosinofílica:",
+   "enunciado": "Paciente com asma tem pregas antrais espessas e estreitamento do piloro. O hemograma mostra eosinófilos de 18%. O que confirmaria o diagnóstico?",
    "opcoes": [
-    "Espessamento de pregas antrais com eosinofilia",
-    "Pregas gigantes no fundo",
-    "Linite",
-    "Úlceras pós-bulbares"
+    "Eosinófilos abundantes na biópsia",
+    "Granuloma caseoso na biópsia",
+    "Bacilo espiralado na biópsia",
+    "Células em anel de sinete",
+    "Depósitos de amiloide na parede"
    ],
    "correta": 0,
-   "explicacao": "Alergia.",
+   "explicacao": "A **gastrite eosinofílica** cursa com **pregas antrais espessas**, atopia e **eosinofilia**, e a biópsia mostra infiltrado eosinofílico. Na forma muscular, a amostra superficial pode falhar. Parasitose deve ser excluída.",
    "ref": "Gore & Levine — Estômago e duodeno: diagnóstico diferencial"
   }
  ],
