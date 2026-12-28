@@ -201,3 +201,22 @@ nav button.on{ background:linear-gradient(135deg,var(--ar),var(--ar2)); color:#f
 
 .qtag{height:auto;min-height:1.5rem;white-space:normal;line-height:1.3;padding-block:2px}
 .qtag.cbr{background:color-mix(in oklab,var(--color-warning) 22%,var(--color-base-100));border-color:color-mix(in oklab,var(--color-warning) 55%,transparent)}
+/* simulado */
+select{ width:100%; min-height:2.75rem; padding:0 .75rem; border-radius:var(--radius-field); border:1px solid var(--color-base-300); background:var(--color-base-100); color:inherit; font:inherit }
+.simform{ display:grid; gap:14px; margin-top:14px; max-width:460px }
+.opt.sel,.opt.sel:hover{ border-color:var(--ar); background-color:color-mix(in oklch, var(--ar) 12%, transparent); box-shadow:0 0 0 3px color-mix(in oklch, var(--ar) 18%, transparent) }
+.provabar{ position:sticky; top:calc(var(--hdr,0px) + 6px); z-index:9; display:flex; align-items:center; gap:12px; margin-bottom:14px; padding:8px 10px 8px 16px; border-radius:var(--radius-box); border:1px solid var(--color-base-300); background:var(--color-base-100); box-shadow:0 4px 14px rgb(0 0 0 / .08) }
+.provabar .t{ flex:1; min-width:0; font-size:.875rem; line-height:1.3 }
+.provabar b{ font-size:1.125rem; font-variant-numeric:tabular-nums }
+.provabar b.fim{ color:var(--color-error) }
+.nums{ display:grid; grid-template-columns:repeat(auto-fill,minmax(44px,1fr)); gap:6px; margin-top:10px }
+.num1{ min-height:44px; border-radius:var(--radius-field); border:1px solid var(--color-base-300); background:transparent; color:inherit; font:inherit; font-variant-numeric:tabular-nums; cursor:pointer }
+.num1.feita{ background:color-mix(in oklch, var(--ar) 18%, transparent); border-color:var(--ar) }
+.num1.marc::after{ content:" ★" }
+.num1.certa{ background:color-mix(in oklch, var(--color-success) 18%, transparent); border-color:var(--color-success) }
+.num1.errada{ background:color-mix(in oklch, var(--color-error) 16%, transparent); border-color:var(--color-error) }
+.num1.branco{ background:var(--color-base-300) }
+.num1.atual,.num1:focus-visible{ outline:2px solid var(--color-base-content); outline-offset:1px }
+@media (max-width:600px){ nav{ padding-inline:8px; gap:2px } nav button{ padding-inline:7px } }
+/* o DaisyUI tem um componente .stat próprio que empilhava os três cartões */
+main .stat{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; padding:0; border:0 }
