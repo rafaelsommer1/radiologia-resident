@@ -4,15 +4,16 @@
  "referencias": "- Rumack CM, Levine D. Tratado de Ultrassonografia Diagnóstica, 5ª ed. — Transplante de órgãos.\n- Langdon J, Sharbidre K, Garner MS, Robbin M, Scoutt LM. Renal transplant ultrasound: assessment of complications and advanced applications. Abdom Radiol (NY). 2025;50(6):2558-2585. doi:10.1007/s00261-024-04731-9\n- Ghonge NP, Goyal N, Vohra S, Chowdhury V. Renal transplant evaluation: multimodality imaging of post-transplant complications. Br J Radiol. 2021;94(1124):20201253. doi:10.1259/bjr.20201253\n- Volkan-Salanci B, Erbas B. Imaging in renal transplants: an update. Semin Nucl Med. 2021;51(4):364-379. doi:10.1053/j.semnuclmed.2020.12.011\n- Pan FS, Wang Y, Yang DP, et al. Evaluation of transplant renal artery stenosis in pediatric recipients using duplex and high-frequency contrast-enhanced ultrasound compared with computed tomography angiography. Ultrasound Med Biol. 2026;52(6):1181-1190. doi:10.1016/j.ultrasmedbio.2026.02.027\n- Kununa A, Zaltzman J. Dual compression of the transplant ureter and renal artery by the gravid uterus: a novel mechanism of allograft dysfunction in pregnancy. Can J Kidney Health Dis. 2026;13:20543581261509847. doi:10.1177/20543581261509847\n- Songtanin B, Brittan K, Sanchez S, Le M. Diagnostic performance of contrast-enhanced ultrasound in diagnosing hepatic artery occlusion after liver transplantation: a systematic review and meta-analysis. Clin Transplant. 2023;37(11):e15070. doi:10.1111/ctr.15070\n- Brookmeyer CE, Bhatt S, Fishman EK, Sheth S. Multimodality imaging after liver transplant: top 10 important complications. Radiographics. 2022;42(3):702-721. doi:10.1148/rg.210108\n- Caserta MP, Perez RL, Brown DM, Adler CR, et al. Pancreas transplantation: anatomy, imaging, and complications. Radiographics. 2025;45(9):e240180. doi:10.1148/rg.240180\n- Swensson J, Nagaraju S, O'Brien D, et al. Contrast-enhanced ultrasound of the transplant pancreas in the post-operative setting. Clin Transplant. 2019;33(12):e13733. doi:10.1111/ctr.13733\n",
  "questoes": [
   {
-   "enunciado": "Exame de primeira linha para o rim transplantado:",
+   "enunciado": "Três dias após transplante renal, a creatinina parou de cair. Qual o primeiro exame de imagem e o que ele responde melhor?",
    "opcoes": [
-    "Ultrassom com Doppler",
-    "TC com contraste",
-    "Angiografia",
-    "Cintilografia óssea"
+    "US com Doppler; vasos, coleções e obstrução",
+    "US com Doppler; tipo exato de rejeição",
+    "TC com contraste; tipo exato de rejeição",
+    "Cintilografia; estenose da artéria",
+    "RM com gadolínio; grau de fibrose"
    ],
    "correta": 0,
-   "explicacao": "Sem nefrotoxicidade.",
+   "explicacao": "O **US com Doppler** não é nefrotóxico e mostra **trombose, coleção e hidronefrose**. **Rejeição e necrose tubular** têm achados **inespecíficos**: **biópsia**.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
@@ -36,159 +37,172 @@
    }
   },
   {
-   "enunciado": "Anastomose arterial mais comum do rim transplantado:",
+   "enunciado": "Onde posicionar o Doppler para ver a anastomose arterial habitual do rim transplantado?",
    "opcoes": [
-    "Terminolateral na artéria ilíaca externa",
-    "Na aorta torácica",
-    "Na artéria esplênica",
-    "Na mesentérica superior"
+    "Artéria ilíaca externa",
+    "Aorta infrarrenal",
+    "Artéria epigástrica",
+    "Artéria femoral comum",
+    "Artéria ilíaca interna"
    ],
    "correta": 0,
-   "explicacao": "Patch de Carrel.",
+   "explicacao": "A anastomose costuma ser **terminolateral** na **ilíaca externa**, com **retalho de aorta** no doador falecido. No doador vivo, pode ser **terminoterminal na ilíaca interna**.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Reimplante do ureter do enxerto:",
+   "enunciado": "O ureter do rim transplantado é implantado na bexiga. Por que isso facilita dilatação leve sem obstrução?",
    "opcoes": [
-    "Ureteroneocistostomia",
-    "Ureteroureterostomia sempre",
-    "Conduto ileal",
-    "Nefrostomia permanente"
+    "Permite refluxo e perde o tônus nervoso",
+    "Cria um estreitamento obrigatório",
+    "Fica acima do nível da pelve renal",
+    "Recebe urina do rim nativo",
+    "Reduz a capacidade da bexiga"
    ],
    "correta": 0,
-   "explicacao": "Na bexiga.",
+   "explicacao": "Na **ureteroneocistostomia**, o ureter fica **desnervado** e pode **refluir**. A dilatação **leve** é comum. **Aumento progressivo** com creatinina em alta sugere **estenose**.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Leve dilatação pielocalicinal no rim transplantado:",
+   "enunciado": "Rim transplantado com dilatação leve da pelve e bexiga com 500 mL. A creatinina é estável. Qual o próximo passo?",
    "opcoes": [
-    "É comum; reavaliar com bexiga vazia e comparar",
-    "É sempre obstrução",
-    "Indica rejeição",
-    "Indica trombose"
+    "Repetir com a bexiga vazia",
+    "Nefrostomia imediata",
+    "Biópsia do enxerto",
+    "TC com contraste",
+    "Trocar o imunossupressor"
    ],
    "correta": 0,
-   "explicacao": "Desnervação, refluxo.",
+   "explicacao": "A **bexiga cheia** e a **desnervação** causam dilatação leve. Se **persiste e cresce**, com piora da função, investiga-se **obstrução**. Comparar com exames antigos.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "IR intrarrenal normal no enxerto renal:",
+   "enunciado": "Artéria interlobar do enxerto: pico de 40 cm/s e diástole final de 12 cm/s. Qual o índice de resistência?",
    "opcoes": [
-    "Menor que cerca de 0,8",
-    "Maior que 0,9",
-    "Exatamente 1,0",
-    "Zero"
+    "0,70; normal",
+    "0,30; baixo",
+    "0,70; alto",
+    "0,85; alto",
+    "1,30; diástole reversa"
    ],
    "correta": 0,
-   "explicacao": "IR.",
+   "explicacao": "(40 − 12) ÷ 40 = **0,70**. O normal é **menor que cerca de 0,8**. Diástole **reversa** dá índice **acima de 1**.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "IR elevado no rim transplantado:",
+   "enunciado": "Índice de resistência do enxerto subiu de 0,68 para 0,88. O que isso permite afirmar?",
    "opcoes": [
-    "É inespecífico",
-    "É diagnóstico de rejeição",
-    "É diagnóstico de NTA",
-    "É sempre artefato"
+    "Há disfunção, sem causa definida",
+    "Há rejeição aguda, sem dúvida",
+    "Há estenose da artéria do enxerto",
+    "Há necrose tubular, sem dúvida",
+    "Há fístula arteriovenosa"
    ],
    "correta": 0,
-   "explicacao": "Biópsia.",
+   "explicacao": "O **índice alto** ocorre em **rejeição, necrose tubular, obstrução, compressão e trombose venosa**. É **inespecífico**. **Estenose e fístula** o **reduzem**.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Complicação vascular mais comum do transplante renal:",
+   "enunciado": "Oito meses após transplante renal, a pressão ficou difícil de controlar e a creatinina subiu com inibidor da ECA. Qual complicação vascular suspeitar?",
    "opcoes": [
-    "Estenose da artéria renal do enxerto",
+    "Estenose da artéria do enxerto",
     "Trombose da veia renal",
-    "Fístula arteriovenosa espontânea",
-    "Aneurisma da aorta"
+    "Pseudoaneurisma do hilo",
+    "Fístula arteriovenosa",
+    "Trombose da veia ilíaca"
    ],
    "correta": 0,
-   "explicacao": "Estenose.",
+   "explicacao": "A **estenose da artéria** é a complicação vascular **mais comum**, entre **3 meses e 2 anos**, perto da **anastomose**. **Angioplastia com stent** trata a maioria.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Razão de velocidade renal/ilíaca sugestiva de estenose da artéria do enxerto no adulto:",
+   "enunciado": "Pico de 270 cm/s na anastomose do enxerto e de 120 cm/s na artéria ilíaca. O que concluir pela razão?",
    "opcoes": [
-    "Maior que cerca de 1,8",
-    "Menor que 0,5",
-    "Igual a 1",
-    "Qualquer valor"
+    "2,25; favorece estenose",
+    "2,25; artéria normal",
+    "0,44; favorece estenose",
+    "1,5; artéria normal",
+    "3,9; favorece oclusão"
    ],
    "correta": 0,
-   "explicacao": "Kununa 2026 cita ≥1,8.",
+   "explicacao": "270 ÷ 120 = **2,25**, acima de cerca de **1,8**. **Tardus parvus** intrarrenal reforça. A razão corrige o efeito de **fluxo alto** na ilíaca.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Onda intrarrenal a jusante de estenose arterial:",
+   "enunciado": "Artérias interlobares do enxerto com subida lenta e índice de 0,45. Onde o Doppler deve ser colocado em seguida?",
    "opcoes": [
-    "Tardus parvus",
-    "Alta resistência com diástole reversa",
-    "Fluxo venoso pulsátil",
-    "Ausência de sinal"
+    "Artéria renal e anastomose",
+    "Veia renal e veia ilíaca",
+    "Ureter e bexiga",
+    "Coleções ao redor do rim",
+    "Rins nativos"
    ],
    "correta": 0,
-   "explicacao": "Subida lenta.",
+   "explicacao": "**Tardus parvus** (subida lenta, índice baixo) indica **estenose proximal**: artéria do enxerto ou **ilíaca** antes dela. Procura-se **pico alto** e turbulência.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Pan 2026 (pediatria): critérios combinados de Doppler para estenose da artéria do enxerto:",
+   "enunciado": "Criança transplantada: razão renal-ilíaca de 3,8 e índice interlobar de 0,45. No estudo de Pan (2026), esses critérios juntos têm especificidade de 95% e sensibilidade de 52%. O que isso significa?",
    "opcoes": [
-    "Razão ≥ 3,5 e IR interlobar ≤ 0,49 (alta especificidade)",
-    "Razão ≥ 1 apenas",
-    "IR > 0,9",
-    "Velocidade < 50 cm/s"
+    "Positivo ajuda a confirmar; negativo não exclui",
+    "Positivo não ajuda; negativo exclui a estenose",
+    "Positivo e negativo têm o mesmo valor",
+    "Só o negativo dispensa angio-TC",
+    "O critério serve para rastreamento"
    ],
    "correta": 0,
-   "explicacao": "Especificidade 95,1%.",
+   "explicacao": "**Alta especificidade** confirma; **baixa sensibilidade** perde quase metade. Criança com suspeita clínica e critério negativo precisa de **outro exame**, como US com contraste ou angio-TC.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Velocidade alta na anastomose arterial sem tardus parvus e com razão renal/ilíaca normal (Kununa 2026):",
+   "enunciado": "Gestante com enxerto renal: pico de 283 cm/s na anastomose, razão renal-ilíaca de 1,35 e ondas intrarrenais normais. O que é mais provável?",
    "opcoes": [
-    "Pode não ser estenose (ex.: compressão extrínseca)",
-    "É sempre estenose grave",
-    "Indica trombose venosa",
-    "Indica rejeição"
+    "Compressão pelo útero",
+    "Estenose grave",
+    "Trombose da artéria",
+    "Fístula arteriovenosa",
+    "Rejeição aguda"
    ],
    "correta": 0,
-   "explicacao": "Usar razão e onda intrarrenal.",
+   "explicacao": "**Razão abaixo de 1,8** e falta de **tardus parvus** vão contra estenose. No relato de Kununa (2026), tudo **regrediu após o parto**. Pico isolado não basta.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Trombose da veia renal do enxerto ao Doppler:",
+   "enunciado": "Primeiro dia após transplante: enxerto inchado e doloroso, sem fluxo na veia e com diástole reversa nas artérias. O que fazer?",
    "opcoes": [
-    "Ausência de fluxo venoso e diástole arterial reversa",
-    "Fluxo venoso aumentado",
-    "IR baixo",
-    "Tardus parvus"
+    "Reoperar com urgência",
+    "Biópsia em 48 horas",
+    "Aumentar imunossupressor",
+    "Repetir o Doppler em uma semana",
+    "Diurético em dose alta"
    ],
    "correta": 0,
-   "explicacao": "Enxerto aumentado.",
+   "explicacao": "A **trombose da veia renal** ocorre na **primeira semana** e destrói o enxerto em **horas**. **Diástole reversa com veia sem fluxo** é a combinação típica.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Outras causas de diástole arterial reversa no enxerto além da trombose venosa:",
+   "enunciado": "Diástole reversa nas artérias do enxerto, mas com fluxo normal na veia renal. Que causas restam?",
    "opcoes": [
-    "Rejeição grave e NTA grave",
-    "Linfocele pequena",
-    "Bexiga vazia",
-    "Cisto simples"
+    "Rejeição e necrose tubular graves",
+    "Estenose arterial e fístula",
+    "Linfocele pequena e refluxo",
+    "Trombose venosa e infarto",
+    "Desidratação leve e febre"
    ],
    "correta": 0,
-   "explicacao": "Sempre examinar a veia.",
+   "explicacao": "A diástole reversa reflete **resistência muito alta**: **trombose venosa, rejeição grave, necrose tubular grave, compressão**. A **veia pérvia** exclui a primeira. Segue-se **biópsia**.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "TC (imagem): área sem realce em rim. No enxerto, infarto segmentar sugere:",
+   "enunciado": "Observe a TC com área do rim sem realce. No enxerto, que fato da cirurgia torna o infarto segmentar mais provável?",
    "opcoes": [
-    "Oclusão arterial segmentar (artéria polar)",
-    "Linfocele",
-    "Pielonefrite crônica",
-    "NTA"
+    "Artéria polar que não foi reimplantada",
+    "Veia renal com anastomose longa",
+    "Ureter com cateter duplo J",
+    "Uso de rim esquerdo do doador",
+    "Drenagem linfática do hilo"
    ],
    "correta": 0,
-   "explicacao": "Infarto.",
+   "explicacao": "Rim com **várias artérias** pode perder um **ramo polar**. Há **cunha sem fluxo** ao Doppler ou sem bolhas. A **polar inferior** também irriga o **ureter**: risco de necrose.",
    "ref": "Rumack — Transplante de órgãos",
    "img": {
     "src": "img/tc_infarto_renal.jpg",
@@ -199,99 +213,107 @@
    }
   },
   {
-   "enunciado": "Fístula arteriovenosa no enxerto renal ocorre principalmente:",
+   "enunciado": "Enxerto renal com jato de cores no polo inferior e função normal, dez dias após biópsia. Qual a conduta?",
    "opcoes": [
-    "Após biópsia",
-    "Por rejeição",
-    "Por linfocele",
-    "Congênita"
+    "Observar",
+    "Embolizar de urgência",
+    "Retirar o enxerto",
+    "Anticoagular",
+    "Repetir a biópsia"
    ],
    "correta": 0,
-   "explicacao": "Iatrogênica.",
+   "explicacao": "A **fístula arteriovenosa** é quase sempre **pós-biópsia**, e a maioria **some**. **Hematúria persistente, hipertensão** ou queda da função indicam **embolização** seletiva.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Sinais de fístula arteriovenosa:",
+   "enunciado": "Que combinação de achados ao Doppler define fístula arteriovenosa no enxerto?",
    "opcoes": [
-    "Aliasing, vibração tecidual, baixa resistência e veia arterializada",
-    "Ausência de fluxo",
-    "Tardus parvus",
-    "Fluxo venoso normal"
+    "Artéria de baixa resistência e veia pulsátil",
+    "Artéria de alta resistência e veia sem fluxo",
+    "Fluxo em vaivém no colo de um saco",
+    "Subida lenta com índice baixo em todo o rim",
+    "Falta de cor em área de cunha"
    ],
    "correta": 0,
-   "explicacao": "FAV.",
+   "explicacao": "O desvio direto dá **baixa resistência**, alta velocidade, **vibração dos tecidos** e **veia arterializada**. **Vaivém** é pseudoaneurisma; **subida lenta**, estenose.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Pseudoaneurisma ao Doppler:",
+   "enunciado": "Imagem cística de 2 cm no hilo do enxerto tem fluxo em redemoinho e onda em vaivém no colo. Por que não puncionar para cultura?",
    "opcoes": [
-    "Fluxo yin-yang e onda vai e vem no colo",
-    "Fluxo laminar simples",
-    "Ausência de fluxo",
-    "Fluxo venoso"
+    "É lesão arterial, com risco de sangrar",
+    "É cisto simples, sem utilidade",
+    "É linfocele, que não infecta",
+    "É cálice dilatado, com urina",
+    "É tumor, com risco de implante"
    ],
    "correta": 0,
-   "explicacao": "Pseudoaneurisma.",
+   "explicacao": "O **pseudoaneurisma** surge após **biópsia** ou por **infecção na anastomose** (extrarrenal, com risco de ruptura). Todo cisto perto do hilo recebe **Doppler** antes de agulha.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Coleção perienxerto mais comum, semanas a meses após a cirurgia, frequentemente septada:",
+   "enunciado": "Seis semanas após transplante renal: coleção septada de 7 cm entre o enxerto e a bexiga, com creatinina do líquido igual à do soro. O que é?",
    "opcoes": [
     "Linfocele",
     "Urinoma",
-    "Hematoma",
-    "Abscesso"
+    "Abscesso",
+    "Hematoma agudo",
+    "Divertículo da bexiga"
    ],
    "correta": 0,
-   "explicacao": "Linfocele.",
+   "explicacao": "A **linfocele** surge entre **1 e 2 meses**, com **septos**. **Urinoma** é **precoce**, com creatinina **alta** no líquido. **Hematoma** é imediato e ecogênico.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Complicação da linfocele:",
+   "enunciado": "Linfocele de 9 cm no paciente transplantado. Que achado na US obriga a tratar, mesmo sem dor?",
    "opcoes": [
-    "Compressão do ureter com hidronefrose",
-    "Trombose da artéria hepática",
-    "Pancreatite",
-    "Pneumoperitônio"
+    "Hidronefrose do enxerto",
+    "Septos finos no interior",
+    "Localização medial ao enxerto",
+    "Conteúdo sem ecos",
+    "Ausência de fluxo na parede"
    ],
    "correta": 0,
-   "explicacao": "Efeito de massa.",
+   "explicacao": "A coleção pode **comprimir o ureter** ou a **veia ilíaca** (edema da perna). Trata-se com **drenagem com esclerose** ou **fenestração** para o peritônio.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Urinoma após transplante renal resulta geralmente de:",
+   "enunciado": "Sexto dia após transplante: queda da diurese, dor e coleção crescente perto da bexiga. O líquido tem creatinina de 40. O que falhou?",
    "opcoes": [
-    "Fístula da ureteroneocistostomia ou necrose ureteral",
-    "Linfocele",
-    "Rejeição",
-    "Biópsia"
+    "Anastomose do ureter",
+    "Anastomose da artéria",
+    "Ligadura de linfáticos",
+    "Fechamento da pele",
+    "Anastomose da veia"
    ],
    "correta": 0,
-   "explicacao": "Precoce.",
+   "explicacao": "O **urinoma** vem de **fístula na ureteroneocistostomia** ou **necrose do ureter** por isquemia, nas **duas primeiras semanas**. Trata-se com **cateter, nefrostomia** ou cirurgia.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Exame que confirma urinoma:",
+   "enunciado": "Coleção junto ao enxerto, e a punção tem risco por alças no trajeto. Que exame sem agulha pode provar que é urina?",
    "opcoes": [
-    "Cintilografia renal com traçador fora do sistema urinário ou punção com creatinina alta",
-    "Doppler arterial",
-    "Radiografia",
-    "Elastografia"
+    "Cintilografia renal com fase tardia",
+    "US com contraste venoso",
+    "Radiografia com contraste oral",
+    "TC sem contraste",
+    "RM sem contraste em T1"
    ],
    "correta": 0,
-   "explicacao": "Urinoma.",
+   "explicacao": "O **traçador** excretado **aparece fora** do trato urinário na fase **tardia**. **TC com fase excretora** também mostra, com o risco do contraste. A punção mostra **creatinina e potássio altos**.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "US (imagem): sistema coletor dilatado. Causa mais comum de obstrução tardia do enxerto renal:",
+   "enunciado": "Observe a US com sistema coletor dilatado. Em enxerto renal com seis meses, qual o lugar mais provável do estreitamento?",
    "opcoes": [
-    "Estenose da ureteroneocistostomia",
-    "Cálculo no rim nativo",
-    "Tumor de bexiga",
-    "Válvula de uretra"
+    "Ureter distal, no implante da bexiga",
+    "Junção ureteropiélica",
+    "Ureter médio, por cálculo",
+    "Uretra prostática",
+    "Infundíbulo do polo superior"
    ],
    "correta": 0,
-   "explicacao": "Isquemia do ureter distal.",
+   "explicacao": "A **estenose distal** responde por cerca de **90%** das obstruções do enxerto. A causa é **isquemia**. O paciente **não sente dor**, pois o rim é **desnervado**.",
    "ref": "Rumack — Transplante de órgãos",
    "img": {
     "src": "img/us_hidronefrose.jpg",
@@ -302,51 +324,55 @@
    }
   },
   {
-   "enunciado": "Por que o ureter distal do enxerto é vulnerável à isquemia?",
+   "enunciado": "Na retirada do rim do doador, a gordura entre o polo inferior e o ureter é preservada. Que complicação isso evita?",
    "opcoes": [
-    "Depende da irrigação da artéria renal do enxerto",
-    "Tem irrigação dupla",
-    "Fica intraperitoneal",
-    "É sempre duplicado"
+    "Necrose e estenose do ureter",
+    "Trombose da veia renal",
+    "Rejeição celular aguda",
+    "Linfocele pélvica",
+    "Refluxo vesicoureteral"
    ],
    "correta": 0,
-   "explicacao": "Estenose isquêmica.",
+   "explicacao": "O ureter do enxerto depende só dos ramos da **artéria renal** (inclusive a **polar inferior**), que correm nessa gordura. O **distal** é o mais longe da fonte.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Causa mais comum de função tardia do enxerto na primeira semana:",
+   "enunciado": "Rim de doador falecido com 26 horas de isquemia fria não produz urina no segundo dia; vasos pérvios e sem hidronefrose. Qual a causa mais provável?",
    "opcoes": [
     "Necrose tubular aguda",
     "Rejeição crônica",
-    "PTLD",
-    "Linfocele"
+    "Estenose da artéria",
+    "Infecção por poliomavírus",
+    "Linfoma pós-transplante"
    ],
    "correta": 0,
-   "explicacao": "NTA.",
+   "explicacao": "A **necrose tubular** é a causa **mais comum** de função tardia; o risco cresce com a **isquemia fria**. Melhora em **dias a semanas**. Se demora, **biópsia** exclui rejeição.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Diagnóstico de rejeição do enxerto renal:",
+   "enunciado": "Enxerto renal inchado, com córtex ecogênico e índice de resistência de 0,9, no 20º dia. Que exame orienta o tratamento?",
    "opcoes": [
-    "Biópsia",
-    "IR > 0,8",
-    "Enxerto aumentado",
-    "Pirâmides proeminentes"
+    "Biópsia do enxerto",
+    "RM com difusão",
+    "TC com contraste",
+    "US com elastografia",
+    "PET-CT com FDG"
    ],
    "correta": 0,
-   "explicacao": "Achados inespecíficos.",
+   "explicacao": "**Rejeição, necrose tubular e toxicidade por tacrolimo** parecem iguais na imagem. A **biópsia** define tipo e grau. A US serve de **guia** e exclui causas cirúrgicas.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "TC (imagem): rim transplantado antigo calcificado. Corresponde a:",
+   "enunciado": "Observe a TC com massa calcificada na fossa ilíaca de paciente em diálise. Que dado da história explica o achado?",
    "opcoes": [
-    "Enxerto que falhou, atrófico e calcificado",
-    "Rim normal",
-    "Tumor renal",
-    "Abscesso"
+    "Transplante antigo que falhou",
+    "Radioterapia da pelve na infância",
+    "Tuberculose do ceco tratada",
+    "Tumor de ovário operado",
+    "Fratura antiga do ilíaco"
    ],
    "correta": 0,
-   "explicacao": "Rejeição crônica.",
+   "explicacao": "O **enxerto rejeitado** fica **atrófico e calcificado**. Em geral é deixado no local. **Febre e dor** sem infecção sugerem **intolerância ao enxerto**, que leva à retirada.",
    "ref": "Rumack — Transplante de órgãos",
    "img": {
     "src": "img/tc_rim_transplantado_calcificado.jpg",
@@ -357,27 +383,29 @@
    }
   },
   {
-   "enunciado": "PTLD no transplante renal:",
+   "enunciado": "Transplantado renal há 9 meses, com massa hipoecoica no hilo do enxerto e carga viral alta de Epstein-Barr. O que a biópsia pode mostrar?",
    "opcoes": [
-    "Massa no hilo, no enxerto ou linfonodos, ligada ao EBV",
-    "Sempre benigna",
-    "Ligada ao HPV",
-    "Só no fígado"
+    "Doença linfoproliferativa",
+    "Angiomiolipoma",
+    "Rejeição celular",
+    "Carcinoma urotelial",
+    "Granuloma por BCG"
    ],
    "correta": 0,
-   "explicacao": "PTLD.",
+   "explicacao": "A **doença linfoproliferativa pós-transplante** liga-se ao **EBV** e ocorre mais no **primeiro ano**. No rim, prefere o **hilo**. O passo inicial é **reduzir a imunossupressão**.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Esquema (imagem): transplante split hepático. Número de anastomoses de todo transplante hepático:",
+   "enunciado": "Observe o esquema de transplante hepático. Das anastomoses desse enxerto, qual falha compromete mais diretamente a via biliar?",
    "opcoes": [
-    "Quatro: arterial, portal, venosa hepática/cava e biliar",
-    "Duas",
-    "Uma",
-    "Seis"
+    "Arterial",
+    "Portal",
+    "Da veia hepática",
+    "Da cava superior",
+    "Do ducto pancreático"
    ],
    "correta": 0,
-   "explicacao": "Quatro.",
+   "explicacao": "Há **quatro** ligações: **artéria, porta, veia hepática ou cava e ducto biliar**. Os ductos do enxerto dependem **só da artéria hepática**: trombose causa **necrose biliar**.",
    "ref": "Rumack — Transplante de órgãos",
    "img": {
     "src": "img/esq_transplante_hepatico_split.jpg",
@@ -388,39 +416,42 @@
    }
   },
   {
-   "enunciado": "Doppler arterial normal do enxerto hepático:",
+   "enunciado": "Artéria hepática do enxerto: índice de 0,42 e tempo de aceleração de 130 ms. O que isso indica?",
    "opcoes": [
-    "IR ~0,5-0,8 e tempo de aceleração < 80 ms",
-    "IR > 0,95",
-    "Sem fluxo diastólico",
-    "TA > 150 ms"
-   ],
-   "correta": 0,
-   "explicacao": "Normal.",
-   "ref": "Rumack — Transplante de órgãos"
-  },
-  {
-   "enunciado": "Complicação vascular mais grave do transplante hepático:",
-   "opcoes": [
-    "Trombose da artéria hepática",
+    "Estenose da artéria a montante",
+    "Onda normal do enxerto",
     "Trombose da veia porta",
-    "Estenose da cava",
-    "FAV"
+    "Rejeição em fase inicial",
+    "Congestão da veia hepática"
    ],
    "correta": 0,
-   "explicacao": "Necrose biliar.",
+   "explicacao": "O normal é índice de **0,5 a 0,8** e aceleração **abaixo de 80 ms**. **Tardus parvus** sugere **estenose** ou colaterais após trombose. Segue-se angio-TC.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "TC (imagem): infarto hepático cuneiforme. No enxerto, sugere:",
+   "enunciado": "Cinco dias após transplante hepático, não há fluxo na artéria hepática, no hilo e dentro do fígado. Por que agir em horas?",
    "opcoes": [
-    "Trombose da artéria hepática",
-    "Rejeição",
-    "Edema periportal",
-    "Hemangioma"
+    "Há risco de necrose dos ductos",
+    "Há risco de esplenomegalia",
+    "Há risco de varizes do esôfago",
+    "Há risco de ascite tardia",
+    "Há risco de recidiva do tumor"
    ],
    "correta": 0,
-   "explicacao": "Infarto.",
+   "explicacao": "A **trombose da artéria hepática** é a complicação vascular **mais grave**: **necrose biliar, abscessos, perda do enxerto**. Exige **revascularização** ou novo transplante.",
+   "ref": "Rumack — Transplante de órgãos"
+  },
+  {
+   "enunciado": "Observe a TC com infarto hepático. Por que esse achado é raro no fígado nativo, mas não no enxerto?",
+   "opcoes": [
+    "O enxerto perde as colaterais arteriais",
+    "O enxerto perde o fluxo da veia porta",
+    "O enxerto tem mais tecido adiposo",
+    "O enxerto tem cápsula mais espessa",
+    "O enxerto recebe menos oxigênio da porta"
+   ],
+   "correta": 0,
+   "explicacao": "O fígado nativo tem **dupla irrigação** e **colaterais** (frênicas, peribiliares), cortadas na cirurgia. **Infarto** no enxerto obriga a examinar a **artéria hepática**.",
    "ref": "Rumack — Transplante de órgãos",
    "img": {
     "src": "img/abd_infarto_hepatico.jpg",
@@ -431,27 +462,29 @@
    }
   },
   {
-   "enunciado": "Songtanin 2023: CEUS para oclusão da artéria hepática:",
+   "enunciado": "Doppler não acha a artéria hepática do enxerto em paciente obeso. O US com contraste mostra a artéria toda pérvia. Com sensibilidade de 97% e especificidade de 99%, o que fazer?",
    "opcoes": [
-    "Sensibilidade ~97% e especificidade ~99%",
-    "Inferior ao Doppler",
-    "Sensibilidade 50%",
-    "Não validado"
+    "Dispensar a arteriografia de urgência",
+    "Fazer arteriografia da mesma forma",
+    "Reoperar por provável oclusão",
+    "Repetir o contraste a cada hora",
+    "Desprezar o exame e fazer TC"
    ],
    "correta": 0,
-   "explicacao": "Metanálise.",
+   "explicacao": "O US com microbolhas é muito acurado para **oclusão** (Songtanin, 2023): resultado **normal** praticamente **exclui**. **Artéria fina, edema e pressão baixa** causam falso Doppler sem fluxo.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Doppler (imagem): velocidades da veia porta. Critério de estenose portal anastomótica:",
+   "enunciado": "Observe o Doppler da veia porta. No enxerto, a velocidade é 30 cm/s antes da anastomose e 130 cm/s nela. O que concluir?",
    "opcoes": [
-    "Velocidade focal ~3-4 vezes maior que antes da anastomose",
-    "Fluxo hepatopetal",
-    "IR alto",
-    "Velocidade igual"
+    "Provável estenose portal",
+    "Porta normal do enxerto",
+    "Provável trombose completa",
+    "Fístula arterioportal",
+    "Hipertensão do coração direito"
    ],
    "correta": 0,
-   "explicacao": "Estenose portal.",
+   "explicacao": "130 ÷ 30 = **4,3**. **Aumento focal de 3 a 4 vezes** sugere **estenose** da anastomose. **Diferença de calibre** entre doador e receptor pode simular; sinais de **hipertensão portal** decidem.",
    "ref": "Rumack — Transplante de órgãos",
    "img": {
     "src": "img/abd_doppler_porta.jpg",
@@ -462,27 +495,29 @@
    }
   },
   {
-   "enunciado": "Estenose de veias hepáticas/cava após transplante hepático é mais comum:",
+   "enunciado": "Criança com segmento lateral esquerdo de doador vivo tem ascite e veia hepática com onda plana. Que complicação é mais comum nesse tipo de cirurgia?",
    "opcoes": [
-    "No piggyback, doador vivo e criança",
-    "No enxerto inteiro convencional",
-    "Nunca",
-    "Em idosos"
+    "Estenose da veia hepática",
+    "Trombose da veia cava superior",
+    "Aneurisma da artéria hepática",
+    "Fístula biliopleural",
+    "Estenose da veia esplênica"
    ],
    "correta": 0,
-   "explicacao": "Brookmeyer.",
+   "explicacao": "A **obstrução da saída venosa** é mais comum em **piggyback, doador vivo e crianças**. **Onda sem fases** e pico alto na anastomose sugerem. **Angioplastia** trata.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Ilustração (imagem): transplante de pâncreas. Principal causa de perda precoce do enxerto:",
+   "enunciado": "Observe a ilustração do transplante de pâncreas. No segundo dia, a glicemia sobe e o enxerto está grande, sem fluxo venoso e com diástole reversa. O que ocorreu?",
    "opcoes": [
-    "Trombose venosa",
+    "Trombose da veia",
     "Rejeição crônica",
-    "PTLD",
-    "Cistite"
+    "Fístula do duodeno",
+    "Pseudocisto",
+    "Estenose do ducto"
    ],
    "correta": 0,
-   "explicacao": "Trombose.",
+   "explicacao": "A **trombose venosa** é a principal causa **não imune** de perda **precoce**, por **baixo fluxo** no enxerto. Exige cirurgia ou trombectomia. A **diástole reversa** é a pista.",
    "ref": "Rumack — Transplante de órgãos",
    "img": {
     "src": "img/esq_transplante_pancreas.jpg",
@@ -493,15 +528,16 @@
    }
   },
   {
-   "enunciado": "Esquema (imagem): pâncreas-rim com drenagem portal. Nesse caso, a veia do enxerto pancreático vai para:",
+   "enunciado": "Observe o esquema com drenagem portal do pâncreas. Que vantagem fisiológica ela oferece sobre a drenagem para a veia ilíaca?",
    "opcoes": [
-    "Veia mesentérica superior",
-    "Veia ilíaca",
-    "Veia renal",
-    "Ázigos"
+    "A insulina passa primeiro pelo fígado",
+    "A insulina evita passar pelo fígado",
+    "A amilase pode ser medida na urina",
+    "O enxerto fica livre de rejeição",
+    "O enxerto dispensa artéria própria"
    ],
    "correta": 0,
-   "explicacao": "Portal.",
+   "explicacao": "Na drenagem **portal**, a veia vai à **mesentérica superior**: primeira passagem **hepática**. Na **sistêmica** (ilíaca), há **hiperinsulinemia**. Amilase urinária é da drenagem **exócrina vesical**.",
    "ref": "Rumack — Transplante de órgãos",
    "img": {
     "src": "img/esq_transplante_pancreas_rim_portal.jpg",
@@ -512,39 +548,42 @@
    }
   },
   {
-   "enunciado": "CEUS normal do pâncreas transplantado (Swensson 2019):",
+   "enunciado": "US com contraste do pâncreas transplantado: realce uniforme aos 20 s, com saída até os 90 s. Como interpretar?",
    "opcoes": [
-    "Realce rápido e uniforme, lavagem até ~90 s",
-    "Sem realce",
-    "Realce periférico apenas",
-    "Realce após 5 min"
+    "Normal",
+    "Trombose venosa",
+    "Necrose do enxerto",
+    "Trombose arterial",
+    "Neuroendócrino"
    ],
    "correta": 0,
-   "explicacao": "Normal.",
+   "explicacao": "O enxerto **normal** realça de modo **rápido e uniforme** e lava até cerca de **90 s** (Swensson, 2019). **Áreas sem bolhas** indicam **necrose ou trombose**.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "Vantagem do CEUS em transplantados renais:",
+   "enunciado": "Transplantado renal com creatinina de 4 tem dúvida de infarto cortical. Por que o US com microbolhas é o exame ideal?",
    "opcoes": [
-    "Contraste não nefrotóxico que avalia perfusão e vasos",
-    "Usa iodo",
-    "Usa gadolínio",
-    "Exige radiação"
+    "Mostra perfusão sem dano renal",
+    "Mostra a excreção do contraste",
+    "Mostra o tipo de rejeição",
+    "Mostra o ureter em toda extensão",
+    "Mostra calcificações finas"
    ],
    "correta": 0,
-   "explicacao": "Microbolhas.",
+   "explicacao": "As **microbolhas** ficam no **vaso** e saem pelo **pulmão**: sem **nefrotoxicidade**. Mostram **infarto** e **necrose cortical**. Como **não são excretadas**, não avaliam o ureter.",
    "ref": "Rumack — Transplante de órgãos"
   },
   {
-   "enunciado": "TC (imagem): trombose portal. Fator de risco para trombose portal após transplante hepático:",
+   "enunciado": "Observe a TC com trombose portal. Se esse paciente fosse à lista de transplante hepático, o que mudaria no plano cirúrgico?",
    "opcoes": [
-    "Trombose portal prévia ou grandes shunts",
-    "Esteatose do doador apenas",
-    "Tacrolimo",
-    "Idade jovem"
+    "Seria preciso trombectomia ou enxerto venoso",
+    "O transplante seria proibido em definitivo",
+    "A artéria hepática seria dispensada",
+    "A anastomose biliar seria feita primeiro",
+    "O enxerto teria de ser de doador vivo"
    ],
    "correta": 0,
-   "explicacao": "Portal.",
+   "explicacao": "**Trombose portal prévia** e **grandes shunts** aumentam a trombose no enxerto. Planeja-se **trombectomia, enxerto venoso** ou outra fonte de fluxo. Não é contraindicação absoluta.",
    "ref": "Rumack — Transplante de órgãos",
    "img": {
     "src": "img/abd_trombose_porta.jpg",

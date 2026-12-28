@@ -46,15 +46,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "US transvaginal de mulher de 42 anos com sangramento intermenstrual. A imagem mostra uma lesão ecogênica, ovalada e bem delimitada dentro da cavidade, contornada por líquido. A hipótese mais provável é:",
+   "enunciado": "Observe a US transvaginal de mulher com sangramento entre as menstruações. Qual achado ao Doppler reforça o diagnóstico mais provável?",
    "opcoes": [
-    "Pólipo endometrial",
-    "Leiomioma subseroso",
-    "Adenomiose focal",
-    "Cisto de Naboth"
+    "Vaso nutridor único",
+    "Fluxo em anel ao redor",
+    "Vasos cruzando o miométrio",
+    "Ausência de fluxo na lesão",
+    "Mosaico de alta velocidade"
    ],
    "correta": 0,
-   "explicacao": "Lesão **ecogênica, ovalada, intracavitária**, contornada por líquido: **pólipo endometrial**. Ao Doppler, o **vaso pedicular único** reforça o diagnóstico.",
+   "explicacao": "O **pólipo** é **ecogênico, liso**, com **vaso pedicular único**. O **mioma submucoso** é escuro, com fluxo **periférico**. Histeroscopia retira e fornece histologia.",
    "ref": "Rumack — Útero",
    "img": {
     "src": "img/us_polipo.jpg",
@@ -65,255 +66,276 @@
    }
   },
   {
-   "enunciado": "Mulher de 60 anos com sangramento pós-menopausa. Endométrio homogêneo, bem visualizado, com 3 mm. A interpretação é:",
+   "enunciado": "Mulher de 60 anos teve um sangramento pós-menopausa; o endométrio tem 3 mm. Dois meses depois, sangra de novo. Qual a conduta?",
    "opcoes": [
-    "Baixo risco de carcinoma; o endométrio fino tem alto valor preditivo negativo",
-    "Indica histerectomia",
-    "Exige RM obrigatoriamente",
-    "Não tem valor; sempre biópsia antes do US"
+    "Biópsia do endométrio",
+    "US anual e observação",
+    "Reposição hormonal",
+    "Nenhuma; exclui câncer",
+    "Ablação do endométrio"
    ],
    "correta": 0,
-   "explicacao": "Endométrio **≤ 4 mm** (ACOG), homogêneo e completamente visualizado, tem **alto valor preditivo negativo** para carcinoma. Sangramento persistente ainda exige investigação.",
+   "explicacao": "**Até 4 mm** tem **alto valor preditivo negativo** no **primeiro** episódio. **Sangramento persistente** exige **histologia**, pois tumores **não endometrioides** ocorrem em endométrio fino.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Na classificação FIGO dos leiomiomas, um mioma submucoso com 50% ou mais de seu volume no miométrio é do tipo:",
+   "enunciado": "Mioma toca o endométrio e tem 60% do volume dentro do miométrio. Qual o tipo FIGO, e o que ele muda na cirurgia?",
    "opcoes": [
-    "2",
-    "0",
-    "1",
-    "5"
+    "2; ressecção histeroscópica mais difícil",
+    "1; ressecção histeroscópica mais fácil",
+    "0; saída por torção do pedículo",
+    "5; ressecção só por laparoscopia",
+    "7; cirurgia sem abrir o útero"
    ],
    "correta": 0,
-   "explicacao": "**Tipo 2**: submucoso com ≥ 50% intramural. Tipo 0 é pediculado intracavitário; tipo 1, < 50% intramural; tipo 5, subseroso ≥ 50% intramural.",
+   "explicacao": "**Tipo 2** tem **50% ou mais** intramural: maior risco de **ressecção incompleta** e perfuração. **Tipo 1**, menos de 50%. A distância até a **serosa** deve constar no laudo.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Qual achado ao Doppler favorece adenomiose em vez de leiomioma?",
+   "enunciado": "Área heterogênea na parede posterior do útero, sem limites. Que padrão ao Doppler indicaria mioma, e não adenomiose?",
    "opcoes": [
-    "Vasos que atravessam a lesão (fluxo translesional)",
-    "Fluxo circunferencial em anel",
-    "Ausência completa de fluxo",
-    "Vaso pedicular único"
+    "Vasos circundando a lesão",
+    "Vasos retos que a atravessam",
+    "Falta de fluxo no útero",
+    "Fluxo só no endométrio",
+    "Vaso único vindo do ovário"
    ],
    "correta": 0,
-   "explicacao": "O **mioma** tem **fluxo circunferencial**; a **adenomiose** mostra **vasos atravessando** a área afetada. Vaso pedicular único sugere pólipo.",
+   "explicacao": "O **mioma** desloca vasos: fluxo **em anel**. Na **adenomiose**, os vasos **atravessam** a área. A adenomiose também tem **limites imprecisos** e sombra em **leque**.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Pela revisão de 2022 dos critérios MUSA, qual destes é um achado DIRETO de adenomiose?",
+   "enunciado": "Mulher com dismenorreia. Achados: A, útero globoso; B, cistos no miométrio; C, brotos ecogênicos subendometriais. Pela revisão MUSA (2022), quais são diretos?",
    "opcoes": [
-    "Cistos miometriais",
-    "Útero globoso",
-    "Sombras em leque",
-    "Assimetria das paredes"
+    "B e C",
+    "A e B",
+    "A e C",
+    "Só A",
+    "A, B e C"
    ],
    "correta": 0,
-   "explicacao": "Achados **diretos** (tecido ectópico): **cistos miometriais**, **ilhas hiperecoicas** e **linhas e brotos ecogênicos subendometriais**. Os demais são indiretos.",
+   "explicacao": "Os **diretos** mostram **tecido ectópico**: **cistos, ilhas hiperecoicas, linhas e brotos**. **Útero globoso, assimetria, sombra em leque** são **indiretos** (Harmsen, 2022).",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "No plano coronal 3D, o fundo uterino tem contorno externo convexo e há um septo que divide a cavidade. O diagnóstico e o tratamento são:",
+   "enunciado": "Mulher com três abortos: no 3D coronal, há duas cavidades e contorno do fundo com sulco de 20 mm. Por que não se indica ressecção de septo?",
    "opcoes": [
-    "Útero septado, ressecção histeroscópica",
-    "Útero bicorno, metroplastia histeroscópica",
-    "Útero didelfo, sem tratamento",
-    "Útero arqueado, histerectomia"
+    "É útero bicorno",
+    "É útero arqueado",
+    "É útero em T",
+    "É útero unicorno",
+    "É útero normal"
    ],
    "correta": 0,
-   "explicacao": "Fundo externo **convexo** com divisão interna: **útero septado**, tratado por **histeroscopia**. No bicorno há reentrância externa profunda.",
+   "explicacao": "**Sulco externo profundo (acima de 1 cm)** indica **bicorno**. O **septado** tem fundo externo **liso** e é tratado por **histeroscopia**. O corte **coronal 3D** é decisivo.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Puérpera com sangramento 3 semanas após o parto. Material ecogênico na cavidade com vascularização ao Doppler. A hipótese principal é:",
+   "enunciado": "Três semanas após o parto, há sangramento e material ecogênico de 2 cm na cavidade, sem fluxo. O que é mais provável e qual a conduta inicial?",
    "opcoes": [
-    "Restos ovulares",
-    "Endometrite sem restos",
-    "Coágulo avascular",
-    "Hematometra por estenose cervical"
+    "Coágulo; observar se estável",
+    "Coriocarcinoma; quimioterapia",
+    "Pólipo; histeroscopia imediata",
+    "Mioma; embolização",
+    "Restos ovulares; histerectomia"
    ],
    "correta": 0,
-   "explicacao": "Material ecogênico **com vascularização** na cavidade após gestação: **restos ovulares**. A ausência de fluxo não exclui.",
+   "explicacao": "**Sem fluxo**, favorece **coágulo**, embora restos avasculares existam. **Com fluxo** no material, **restos ovulares**. Estabilidade permite **esperar** e repetir com beta-hCG.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Paciente usuária de tamoxifeno. Endométrio espessado com pequenos cistos. Sobre esse achado:",
+   "enunciado": "Mulher de 63 anos usa tamoxifeno, sem sangramento, e tem endométrio de 12 mm com cistos. O que a diretriz desaconselha?",
    "opcoes": [
-    "Reflete alterações induzidas pelo tamoxifeno; a investigação é guiada por sangramento",
-    "É sempre carcinoma",
-    "Indica parar o tamoxifeno imediatamente",
-    "É artefato e deve ser ignorado"
+    "Rastreio por US em quem não sangra",
+    "Biópsia em quem sangra",
+    "Exame ginecológico anual",
+    "Informar o risco de câncer",
+    "Histeroscopia em pólipo com sangramento"
    ],
    "correta": 0,
-   "explicacao": "O tamoxifeno causa endométrio espessado com **cistos subendometriais**; aumenta o risco de pólipos, hiperplasia e carcinoma, e a amostragem é guiada principalmente pelo **sangramento**.",
+   "explicacao": "O **tamoxifeno** dá **cistos subendometriais e pólipos**, e a espessura prediz mal o câncer. Investiga-se **quem sangra**. O risco de **carcinoma** é maior na **pós-menopausa**.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Massa sólida anexial direita que, ao Doppler, recebe vasos que vêm do útero, com o ovário direito visto separado. A hipótese mais provável é:",
+   "enunciado": "Massa sólida anexial de 7 cm em mulher de 45 anos. O Doppler mostra vasos que passam do útero para a massa. Que outra condição fecha o diagnóstico benigno?",
    "opcoes": [
-    "Leiomioma subseroso pediculado",
-    "Fibroma ovariano",
-    "Teratoma maduro",
-    "Hidrossalpinge"
+    "Ovário do mesmo lado visto normal",
+    "Líquido livre em grande volume",
+    "Fluxo de baixa resistência na massa",
+    "CA 125 acima de 200",
+    "Massa que não tem sombra"
    ],
    "correta": 0,
-   "explicacao": "**Ponte vascular** com o útero e **ovário separado** da lesão: **mioma pediculado subseroso** (FIGO 7), que simula massa anexial.",
+   "explicacao": "O **sinal da ponte vascular** e **ovário separado** indicam **mioma subseroso pediculado**. Sem ver o ovário, **fibroma** ainda é possível. RM ajuda nos duvidosos.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Sobre o DIU de levonorgestrel ao US, é correto:",
+   "enunciado": "Paciente usa SIU de levonorgestrel; a US não mostra linha brilhante na cavidade. O que procurar antes de dizer que não está lá?",
    "opcoes": [
-    "É menos ecogênico que o de cobre e se reconhece pela sombra acústica da haste",
-    "É mais ecogênico que o de cobre, com reverberação intensa",
-    "Não aparece no US",
-    "Só pode ser localizado na RM"
+    "Sombra entre as duas pontas",
+    "Reverberação em degraus",
+    "Halo de fluxo ao Doppler",
+    "Cisto no fundo da cavidade",
+    "Calcificação na serosa"
    ],
    "correta": 0,
-   "explicacao": "O SIU de levonorgestrel é menos ecogênico: veem-se a **sombra da haste** e as extremidades. O **cobre** é muito ecogênico, com reverberação.",
+   "explicacao": "O **SIU hormonal** é **pouco ecogênico**: vê-se a **sombra da haste** e as **extremidades**. O de **cobre** é brilhante. O **3D coronal** mostra os braços.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Endométrio na fase secretora tem tipicamente aspecto:",
+   "enunciado": "Endométrio com três linhas, 9 mm, e outro exame da mesma mulher com endométrio de 13 mm, todo claro. O que mudou entre eles?",
    "opcoes": [
-    "Espesso e homogeneamente ecogênico",
-    "Trilaminar",
-    "Linha fina hipoecoica",
-    "Com cistos subendometriais"
+    "Ocorreu a ovulação",
+    "Surgiu hiperplasia",
+    "Iniciou a menopausa",
+    "Surgiu um pólipo",
+    "Houve aborto"
    ],
    "correta": 0,
-   "explicacao": "**Secretor**: espesso e **ecogênico homogêneo**; o **trilaminar** é do proliferativo.",
+   "explicacao": "O **trilaminar** é da fase **proliferativa** tardia. Após a **ovulação**, o endométrio **secretor** é **espesso e ecogênico**. **Pólipos** são melhor vistos no **início** do ciclo.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Como se mede corretamente a espessura endometrial ao US?",
+   "enunciado": "Pós-menopausa com 5 mm de líquido na cavidade; cada camada endometrial mede 2 mm. Que espessura vai no laudo?",
    "opcoes": [
-    "Plano sagital, maior espessura, duas camadas, excluindo líquido intracavitário",
-    "Plano transversal, uma camada",
-    "Incluindo o líquido da cavidade",
-    "Medindo a zona juncional"
+    "4 mm",
+    "9 mm",
+    "7 mm",
+    "5 mm",
+    "2 mm"
    ],
    "correta": 0,
-   "explicacao": "Sagital, na maior espessura, **ambas as camadas**; se houver líquido, somam-se as camadas sem o líquido.",
+   "explicacao": "Soma-se **cada camada** e **exclui-se o líquido**: 2 + 2 = **4 mm**. A medida é no **sagital**, na maior espessura. Incluir líquido levaria a **biópsia** sem necessidade.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Útero aumentado, globoso, com parede posterior mais espessa que a anterior, cistos miometriais e estrias ecogênicas em leque. O diagnóstico é:",
+   "enunciado": "Mulher de 42 anos com sangramento intenso: útero globoso, parede posterior com o dobro da anterior e cistos. Qual medida na RM confirma, em caso de dúvida?",
    "opcoes": [
-    "Adenomiose difusa",
-    "Leiomiomatose",
-    "Sarcoma uterino",
-    "Útero normal pós-parto"
+    "Zona juncional de 12 mm ou mais",
+    "Endométrio de 12 mm ou mais",
+    "Miométrio de 12 mm ou mais",
+    "Colo com 12 mm ou mais",
+    "Líquido com 12 mm ou mais"
    ],
    "correta": 0,
-   "explicacao": "**Globoso**, **assimetria de paredes**, **cistos miometriais** e **sombras em leque**: adenomiose (MUSA).",
+   "explicacao": "A **adenomiose** alarga a **zona juncional** na RM (**12 mm ou mais**), com **focos claros** em T2. O US transvaginal por equipe treinada tem desempenho semelhante.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Sobre o leiomiossarcoma uterino, é correto afirmar:",
+   "enunciado": "Mioma que cresce após a menopausa, com necrose irregular. Qual procedimento deve ser evitado pelo risco de espalhar tumor?",
    "opcoes": [
-    "Não há achado de US que o diferencie com segurança de um mioma atípico",
-    "Sempre tem calcificações grosseiras",
-    "É o tumor uterino mais comum",
-    "É sempre anecoico"
+    "Morcelação",
+    "Histerectomia total",
+    "RM com difusão",
+    "Dosagem de LDH",
+    "Biópsia do endométrio"
    ],
    "correta": 0,
-   "explicacao": "Nenhum achado exclui com segurança; crescimento em pós-menopausa e necrose irregular aumentam a suspeita; RM ajuda.",
+   "explicacao": "Nenhum achado de US **exclui leiomiossarcoma**. **Crescimento pós-menopausa** e **necrose** aumentam a suspeita. A **morcelação** sem proteção dissemina. A **RM** com difusão ajuda.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Mioma submucoso pediculado inteiramente dentro da cavidade é FIGO tipo:",
+   "enunciado": "Mioma de 2 cm preso por haste fina, todo dentro da cavidade, e outro preso por haste à serosa. Quais os tipos FIGO?",
    "opcoes": [
-    "0",
-    "1",
-    "2",
-    "7"
+    "0 e 7",
+    "1 e 6",
+    "0 e 6",
+    "2 e 5",
+    "3 e 7"
    ],
    "correta": 0,
-   "explicacao": "**Tipo 0** = intracavitário pediculado; tipo 7 = subseroso pediculado.",
+   "explicacao": "**Zero** é **pediculado na cavidade**; **sete**, **pediculado subseroso**. O tipo **6** é subseroso com menos da metade no miométrio. O tipo 0 é ideal para **histeroscopia**.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Mioma que toca a serosa e o endométrio ao mesmo tempo é classificado como:",
+   "enunciado": "Mioma de 9 cm tem menos da metade na cavidade e também menos da metade além da serosa. Como escrever pela FIGO?",
    "opcoes": [
-    "Híbrido (ex.: 2-5)",
-    "Tipo 4",
-    "Tipo 8",
-    "Tipo 3"
+    "2-5",
+    "0-7",
+    "3-4",
+    "8",
+    "5-2"
    ],
    "correta": 0,
-   "explicacao": "Lesões que tocam **endométrio e serosa** são **híbridas**, com dois números (submucoso-subseroso).",
+   "explicacao": "O **híbrido** leva **dois números**: primeiro a relação com o **endométrio**, depois com a **serosa**. **2** e **5** têm, cada um, **50% ou mais** intramural.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Pequenos cistos anecoicos no colo uterino, assintomáticos, correspondem a:",
+   "enunciado": "US mostra vários cistos de até 8 mm no colo uterino, sem componente sólido, em mulher sem sintomas. O que fazer?",
    "opcoes": [
-    "Cistos de Naboth",
-    "Carcinoma cervical",
-    "Pólipo endocervical",
-    "Adenomiose cervical"
-   ],
-   "correta": 0,
-   "explicacao": "**Cistos de Naboth**: cistos de retenção benignos e frequentes.",
-   "ref": "Rumack — Útero"
-  },
-  {
-   "enunciado": "Defeito anecoico em cunha na parede anterior do istmo, em paciente com cesárea prévia e sangramento pós-menstrual, corresponde a:",
-   "opcoes": [
-    "Istmocele (nicho da cicatriz de cesárea)",
-    "Mioma intramural",
-    "Pólipo endometrial",
-    "Gestação ectópica cervical"
-   ],
-   "correta": 0,
-   "explicacao": "**Istmocele**: nicho na cicatriz de cesárea, pode acumular sangue e causar sangramento pós-menstrual.",
-   "ref": "Rumack — Útero"
-  },
-  {
-   "enunciado": "DIU com a haste no colo e os braços abaixo do istmo é descrito como:",
-   "opcoes": [
-    "DIU baixo (mal posicionado)",
-    "DIU normoposicionado",
-    "DIU encravado no miométrio",
-    "Perfuração uterina"
-   ],
-   "correta": 0,
-   "explicacao": "Haste no istmo/colo = **DIU baixo**; o normal tem os braços no **fundo**.",
-   "ref": "Rumack — Útero"
-  },
-  {
-   "enunciado": "O DIU não é visto no útero nem na pelve ao US, e a paciente não percebeu expulsão. O próximo passo é:",
-   "opcoes": [
-    "Radiografia simples do abdome para procurar perfuração",
-    "Repetir o US em 1 ano",
-    "Considerar expulsão sem confirmar",
+    "Nada, sem controle",
+    "Conização do colo",
+    "RM com contraste",
+    "Punção dos cistos",
     "Histerectomia"
    ],
    "correta": 0,
-   "explicacao": "Sem DIU no útero, a **radiografia** localiza o dispositivo fora do útero (**perfuração**) ou confirma a expulsão.",
+   "explicacao": "Os **cistos de Naboth** são **glândulas obstruídas**. **Cistos profundos agrupados com parte sólida** e corrimento aquoso levantam **adenocarcinoma tipo gástrico**.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Sangramento abundante semanas após aborto, com emaranhado de vasos de alta velocidade no miométrio ao Doppler. O cuidado principal é:",
+   "enunciado": "Mulher com duas cesáreas tem escape escuro por dias após a menstruação. No istmo anterior, há falha em cunha com 2 mm de miométrio residual. Por que essa medida importa?",
    "opcoes": [
-    "Evitar curetagem às cegas (aumento vascular miometrial/MAV)",
-    "Curetagem imediata",
-    "Ignorar, é achado normal",
-    "Indicar histerectomia sempre"
+    "Define risco e via de reparo",
+    "Define o risco de câncer",
+    "Define a fase do ciclo",
+    "Define o tipo de anticoncepcional",
+    "Define a chance de mioma"
    ],
    "correta": 0,
-   "explicacao": "**Aumento vascular miometrial**/MAV adquirida, muitas vezes com restos: curetagem às cegas pode causar sangramento grave.",
+   "explicacao": "A **istmocele** retém sangue e causa **escape, dor e infertilidade**. **Miométrio residual fino (menor que cerca de 3 mm)** torna a histeroscopia arriscada, e prefere-se reparo por **laparoscopia ou via vaginal**.",
    "ref": "Rumack — Útero"
   },
   {
-   "enunciado": "Qual anomalia mülleriana tem maior associação com anomalias renais?",
+   "enunciado": "DIU de cobre com a ponta da haste dentro do canal cervical, em mulher sem sintomas que deseja contracepção. Qual o problema?",
    "opcoes": [
-    "Útero unicorno e didelfo",
-    "Útero arqueado",
-    "Útero septado",
-    "Útero normal com septo vaginal"
+    "Menor eficácia; considerar troca",
+    "Maior risco de câncer do colo",
+    "Perfuração certa do miométrio",
+    "Risco de infertilidade definitiva",
+    "Nenhum; é a posição ideal"
    ],
    "correta": 0,
-   "explicacao": "Defeitos de **formação/fusão** (unicorno, didelfo) associam-se a **agenesia renal**: avaliar os rins.",
+   "explicacao": "O **DIU baixo** (haste no **istmo ou colo**) pode falhar ou ser **expulso**. O normal tem os **braços no fundo**. Decide-se com sintomas e tipo de DIU.",
+   "ref": "Rumack — Útero"
+  },
+  {
+   "enunciado": "Fio do DIU não visível e US sem DIU no útero. A radiografia mostra o DIU na fossa ilíaca. O que ocorreu?",
+   "opcoes": [
+    "Perfuração com migração",
+    "Expulsão pela vagina",
+    "Erro na técnica da US",
+    "Gravidez ectópica",
+    "Posição habitual do DIU"
+   ],
+   "correta": 0,
+   "explicacao": "A **radiografia** do abdome separa **expulsão** (não aparece) de **perfuração**. O de **cobre** causa **aderências** e deve ser retirado, em geral por **laparoscopia**.",
+   "ref": "Rumack — Útero"
+  },
+  {
+   "enunciado": "Seis semanas após aborto, há sangramento e enovelado de vasos no miométrio, com velocidade de 90 cm/s. A paciente está estável. Por que não curetar logo?",
+   "opcoes": [
+    "Pode causar hemorragia grave",
+    "Pode espalhar o tumor",
+    "Pode fechar o colo do útero",
+    "Pode impedir a US seguinte",
+    "Pode elevar o beta-hCG"
+   ],
+   "correta": 0,
+   "explicacao": "O **aumento vascular miometrial** acompanha **restos ovulares** e pode **regredir**. **Curetagem às cegas** arrisca **hemorragia**. **Embolização** é opção se há sangramento ativo.",
+   "ref": "Rumack — Útero"
+  },
+  {
+   "enunciado": "Mulher com útero unicorno. Que exame adicional simples deve ser feito no mesmo dia, e por quê?",
+   "opcoes": [
+    "US dos rins; pode faltar um",
+    "US da tireoide; pode haver nódulo",
+    "US do fígado; pode haver cisto",
+    "Ecocardiograma; pode haver CIV",
+    "US da mama; pode haver tumor"
+   ],
+   "correta": 0,
+   "explicacao": "Os ductos **müllerianos e mesonéfricos** se formam juntos. **Unicorno e didelfo** associam-se a **agenesia renal** do lado afetado. **Corno rudimentar** com endométrio também deve ser procurado.",
    "ref": "Rumack — Útero"
   }
  ],
