@@ -16,51 +16,55 @@
  ],
  "questoes": [
   {
-   "enunciado": "Por que o rastreamento de aneuploidias é oferecido a todas as gestantes?",
+   "enunciado": "Um serviço só oferece rastreamento de trissomia 21 a gestantes acima de 35 anos. Qual a principal falha?",
    "opcoes": [
-    "A maioria dos fetos afetados nasce de mães jovens",
-    "Só mães jovens têm risco",
-    "É exigência apenas legal",
-    "A idade não influencia o risco"
+    "A maioria dos casos nasce de mães mais jovens",
+    "O risco individual é maior nas mais jovens",
+    "A trissomia 21 não depende da idade",
+    "O US é mais sensível acima de 35 anos",
+    "O teste não funciona acima de 35 anos"
    ],
    "correta": 0,
-   "explicacao": "Maior número de gestações.",
+   "explicacao": "O **risco individual** sobe com a idade, mas há **muito mais gestações** em mulheres jovens: ali está a maioria dos casos. O **ACOG** (2020) oferece rastreio e teste invasivo a **todas**.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Componentes do teste combinado do primeiro trimestre:",
+   "enunciado": "Gestante com 12 semanas faz rastreamento combinado. Além da idade e da translucência nucal, que dosagens entram no cálculo?",
    "opcoes": [
-    "Idade materna, TN, beta-hCG livre e PAPP-A",
-    "AFP, estriol e inibina",
-    "Apenas cfDNA",
-    "Apenas TN"
+    "Beta-hCG livre e PAPP-A",
+    "Alfafetoproteína e estriol",
+    "Inibina A e estriol",
+    "Progesterona e estradiol",
+    "Lactogênio e TSH"
    ],
    "correta": 0,
-   "explicacao": "Combinado.",
+   "explicacao": "O **combinado** soma **idade, translucência, beta-hCG livre e PAPP-A**, com detecção de cerca de **90%** para 5% de falsos positivos. **Alfafetoproteína, estriol, hCG e inibina** são do **quádruplo**, no segundo trimestre.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Perfil bioquímico do primeiro trimestre na trissomia 21:",
+   "enunciado": "Doze semanas: beta-hCG livre de 2,1 e PAPP-A de 0,4 múltiplos da mediana, com translucência alta. Que trissomia tem esse perfil?",
    "opcoes": [
-    "Beta-hCG livre elevado e PAPP-A baixo",
-    "Ambos baixos",
-    "Ambos altos",
-    "Beta-hCG baixo e PAPP-A alto"
+    "21",
+    "18",
+    "13",
+    "16",
+    "22"
    ],
    "correta": 0,
-   "explicacao": "T21.",
+   "explicacao": "Na **trissomia 21**, o **beta-hCG livre sobe** e a **PAPP-A cai**. Nas **18 e 13**, os **dois caem**. PAPP-A baixa com cariótipo normal prevê **restrição de crescimento**.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Perfil bioquímico nas trissomias 18 e 13:",
+   "enunciado": "Translucência alta, com beta-hCG livre de 0,2 e PAPP-A de 0,2 múltiplos da mediana, e feto pequeno com onfalocele. O que é mais provável?",
    "opcoes": [
-    "Beta-hCG livre e PAPP-A baixos",
-    "Beta-hCG alto e PAPP-A baixo",
-    "Ambos altos",
-    "Normais"
+    "Trissomia 18",
+    "Trissomia 21",
+    "Turner",
+    "Triploidia de origem paterna",
+    "Klinefelter"
    ],
    "correta": 0,
-   "explicacao": "T18/T13.",
+   "explicacao": "**Os dois marcadores baixos** são de **18 ou 13**. **Onfalocele e crescimento restrito precoce** favorecem a **18**. Na triploidia **paterna**, o hCG é muito **alto**.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
@@ -84,63 +88,68 @@
    }
   },
   {
-   "enunciado": "O DNA fetal livre no sangue materno é majoritariamente de origem:",
+   "enunciado": "DNA fetal livre indica trissomia 13, mas o líquido amniótico tem cariótipo normal. Que origem do DNA explica?",
    "opcoes": [
-    "Placentária (trofoblasto)",
-    "Hepática fetal",
-    "Medula óssea fetal",
-    "Materna exclusivamente"
+    "Placenta",
+    "Fígado do feto",
+    "Sangue do feto",
+    "Medula da mãe",
+    "Líquido amniótico"
    ],
    "correta": 0,
-   "explicacao": "Mosaicismo confinado.",
+   "explicacao": "O DNA \"fetal\" vem do **trofoblasto**. **Mosaicismo confinado à placenta** gera resultado alterado com feto **normal**. Por isso, positivo exige **teste invasivo** antes de decidir.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Sensibilidade aproximada do cfDNA para trissomia 21 (metanálise 2017):",
+   "enunciado": "DNA fetal livre positivo para trissomia 21 em gestante de 22 anos. A sensibilidade é maior que 99%. Por que a chance de o feto ser afetado é menor que isso?",
    "opcoes": [
-    "> 99%",
-    "50%",
-    "75%",
-    "85%"
+    "A doença é rara nessa idade",
+    "O teste não é feito abaixo de 25 anos",
+    "A sensibilidade cai com a idade",
+    "O DNA vem do líquido amniótico",
+    "O teste só vale com US alterado"
    ],
    "correta": 0,
-   "explicacao": "Alta.",
+   "explicacao": "O **valor preditivo positivo** depende da **prevalência**: em jovens, há mais falsos positivos entre os positivos. É **rastreamento**, não diagnóstico (Gil, 2017). Confirma-se com teste **invasivo**.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Causa de resultado discordante do cfDNA:",
+   "enunciado": "DNA fetal livre indica cromossomo Y, mas o US mostra feto feminino. Um dos sacos vistos às 6 semanas sumiu. Qual a explicação?",
    "opcoes": [
-    "Mosaicismo confinado à placenta ou gêmeo evanescente",
-    "Datação pelo CCN",
-    "Feto masculino",
-    "Uso de ácido fólico"
+    "Gêmeo que parou de se desenvolver",
+    "Erro na coleta do sangue",
+    "Hiperplasia adrenal no feto",
+    "Tumor materno",
+    "Trissomia 21 do feto"
    ],
    "correta": 0,
-   "explicacao": "Discordância.",
+   "explicacao": "O **gêmeo evanescente** segue liberando DNA da **placenta**. Outras causas: **mosaicismo**, transplante ou tumor da **mãe**. História e US precoce entram no pedido.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Biópsia de vilo corial é realizada em geral entre:",
+   "enunciado": "Gestante de 12 semanas com alto risco quer resultado o mais cedo possível. Que teste invasivo é adequado hoje?",
    "opcoes": [
-    "11 e 14 semanas",
-    "4 e 6 semanas",
-    "20 e 24 semanas",
-    "Após 30 semanas"
+    "Biópsia de vilo corial",
+    "Amniocentese",
+    "Cordocentese",
+    "Biópsia de pele fetal",
+    "Lavado do colo uterino"
    ],
    "correta": 0,
-   "explicacao": "Primeiro trimestre.",
+   "explicacao": "A **biópsia de vilo** é feita entre **11 e 14 semanas**; **amniocentese**, a partir de **15 a 16**. Antes de 10, a biópsia de vilo se ligou a **defeitos de membros**. O vilo pode ter **mosaicismo** placentário.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Faixa de CCN para medir a translucência nucal:",
+   "enunciado": "Feto com CCN de 84 mm hoje. A gestante quer adiar em três dias a medida da translucência nucal. O que responder?",
    "opcoes": [
-    "45 a 84 mm",
-    "10 a 40 mm",
-    "90 a 120 mm",
-    "Qualquer"
+    "Perde o prazo da medida",
+    "A medida fica mais precisa",
+    "Não muda nada até 100 mm",
+    "O prazo só acaba às 16 semanas",
+    "A medida pode ser feita por prega nucal amanhã"
    ],
    "correta": 0,
-   "explicacao": "11-13+6.",
+   "explicacao": "A faixa é de **45 a 84 mm** de CCN. Passado o limite, restam **DNA fetal livre, quádruplo** e a **prega nucal** do segundo trimestre (15 a 20 semanas).",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
@@ -164,39 +173,42 @@
    }
   },
   {
-   "enunciado": "Posição fetal que aumenta falsamente a medida da TN:",
+   "enunciado": "Dois operadores medem a translucência do mesmo feto: 3,1 mm com o pescoço estendido e 2,4 mm em posição neutra. Qual vale?",
    "opcoes": [
-    "Hiperextensão do pescoço",
-    "Posição neutra",
-    "Flexão",
-    "Decúbito lateral"
+    "2,4 mm",
+    "3,1 mm",
+    "2,7 mm, a média",
+    "A soma, 5,5 mm",
+    "Nenhuma; repetir com 15 semanas"
    ],
    "correta": 0,
-   "explicacao": "Hiperextensão aumenta; flexão reduz.",
+   "explicacao": "A **hiperextensão** pode **aumentar** em cerca de 0,6 mm, e a **flexão** pode **reduzir**. Vale a **maior** medida entre as **tecnicamente corretas**, não a maior de todas.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Calipers da TN devem ser posicionados:",
+   "enunciado": "Na medida da translucência, os cursores foram postos por fora das linhas ecogênicas. O que acontece com o risco calculado?",
    "opcoes": [
-    "Na borda interna das linhas ecogênicas ('on-to-on')",
-    "Na borda externa",
-    "Incluindo a membrana amniótica",
-    "Na pele da fronte"
+    "Fica maior que o real",
+    "Fica menor que o real",
+    "Não se altera",
+    "Só muda na trissomia 18",
+    "Vira inválido só acima de 35 anos"
    ],
    "correta": 0,
-   "explicacao": "Técnica.",
+   "explicacao": "Os cursores vão na **borda interna** das linhas, sobre elas (**em cima com em cima**). Por fora, a medida **aumenta**. A espessura das linhas não é parte do líquido.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Feto de 11 semanas com TN aumentada e osso nasal ausente (imagem). Conduta:",
+   "enunciado": "Observe o perfil do feto de 11 semanas com nuca espessa. Que osso não é visto e por que isso aumenta o risco?",
    "opcoes": [
-    "Oferecer teste invasivo e ecocardiografia fetal",
-    "Nenhuma, é normal",
-    "Repetir apenas com 30 semanas",
-    "Interromper sem confirmação"
+    "Osso nasal; falta em muitos com trissomia 21",
+    "Mandíbula; falta em muitos com trissomia 18",
+    "Maxila; falta em muitos com Turner",
+    "Fêmur; falta em muitos com triploidia",
+    "Osso occipital; falta em muitos com Noonan"
    ],
    "correta": 0,
-   "explicacao": "Alto risco.",
+   "explicacao": "O **osso nasal** está **ausente** em cerca de **60 a 70%** dos fetos com **trissomia 21** nessa fase. Junto à **translucência alta**, indica **teste invasivo e ecocardiograma**.",
    "ref": "Rumack — Anomalias cromossômicas",
    "img": {
     "src": "img/us_tn_aumentada_t21.jpg",
@@ -207,15 +219,16 @@
    }
   },
   {
-   "enunciado": "Feto do primeiro trimestre com medida nucal de 4,2 mm (imagem):",
+   "enunciado": "Observe o feto do primeiro trimestre com medida nucal de 4,2 mm. O casal pede só o DNA fetal livre. Que limitação explicar?",
    "opcoes": [
-    "TN aumentada (≥ 3,5 mm), alto risco de aneuploidia e cardiopatia",
-    "TN normal",
-    "Prega nucal do 2º trimestre normal",
-    "Medida sem significado"
+    "Não vê microdeleções e outras doenças",
+    "Não detecta trissomia 21",
+    "Só funciona após 20 semanas",
+    "Não pode ser feito com nuca aumentada",
+    "Aumenta o risco de aborto"
    ],
    "correta": 0,
-   "explicacao": "Acima do p99.",
+   "explicacao": "**3,5 mm ou mais** é acima do **percentil 99**. Boa parte das alterações é **atípica**: oferece-se **teste invasivo com microarray**, além de **ecocardiograma**.",
    "ref": "Rumack — Anomalias cromossômicas",
    "img": {
     "src": "img/us_tn_espessa_t21.jpg",
@@ -226,51 +239,55 @@
    }
   },
   {
-   "enunciado": "TN aumentada com cariótipo normal ainda se associa a:",
+   "enunciado": "Translucência de 4 mm, microarray normal. Às 20 semanas, há estenose pulmonar e nuca ainda espessa. Que síndrome genética pesquisar?",
    "opcoes": [
-    "Cardiopatias congênitas e síndromes genéticas (ex.: Noonan)",
-    "Nenhum risco adicional",
-    "Placenta prévia",
-    "Macrossomia"
-   ],
-   "correta": 0,
-   "explicacao": "Ecocardiograma.",
-   "ref": "Rumack — Anomalias cromossômicas"
-  },
-  {
-   "enunciado": "Higroma cístico septado volumoso associa-se mais fortemente a:",
-   "opcoes": [
-    "Síndrome de Turner",
-    "Trissomia 21",
-    "Triploidia diândrica",
-    "Trissomia 13"
-   ],
-   "correta": 0,
-   "explicacao": "45,X.",
-   "ref": "Rumack — Anomalias cromossômicas"
-  },
-  {
-   "enunciado": "Para considerar o osso nasal presente, ele deve ser:",
-   "opcoes": [
-    "Mais ecogênico que a pele sobrejacente",
-    "Menos ecogênico que a pele",
-    "Invisível",
-    "Igual ao palato"
-   ],
-   "correta": 0,
-   "explicacao": "Três linhas.",
-   "ref": "Rumack — Anomalias cromossômicas"
-  },
-  {
-   "enunciado": "Perfil fetal de cerca de 21 semanas sem osso nasal visível (imagem). Aneuploidia associada:",
-   "opcoes": [
-    "Trissomia 21",
+    "Noonan",
+    "Down",
     "Turner",
-    "Triploidia",
-    "Trissomia 13 exclusivamente"
+    "Patau",
+    "DiGeorge"
    ],
    "correta": 0,
-   "explicacao": "Marcador de T21.",
+   "explicacao": "A **síndrome de Noonan** (genes da via RAS) tem **nuca espessa, estenose pulmonar, cardiomiopatia** e microarray **normal**. Exige **painel de genes** ou exoma.",
+   "ref": "Rumack — Anomalias cromossômicas"
+  },
+  {
+   "enunciado": "Feto feminino de 13 semanas com bolsas septadas no pescoço que chegam ao dorso, e edema de todo o corpo. Qual o cariótipo mais provável?",
+   "opcoes": [
+    "45,X",
+    "47,XX,+21",
+    "47,XX,+13",
+    "69,XXX",
+    "46,XX"
+   ],
+   "correta": 0,
+   "explicacao": "O **higroma cístico septado** grande com **hidropisia** é típico de **Turner**, com alta perda. **Trissomia 21** também causa higroma, em geral menor. Prognóstico é pior que o da translucência simples.",
+   "ref": "Rumack — Anomalias cromossômicas"
+  },
+  {
+   "enunciado": "No perfil de 12 semanas, há linha sob a pele do nariz, com brilho igual ao da pele. O osso nasal está presente?",
+   "opcoes": [
+    "Não; deve ser mais brilhante que a pele",
+    "Sim; qualquer linha basta",
+    "Sim; deve ser igual à pele",
+    "Não; deve ser mais escuro que a pele",
+    "Não; só aparece após 20 semanas"
+   ],
+   "correta": 0,
+   "explicacao": "Veem-se **três linhas**: **pele, ponta do nariz** e **osso**, mais brilhante que a pele. Linha **fraca** conta como **ausente**. O ângulo do feixe deve ser de **45 ou 135 graus**.",
+   "ref": "Rumack — Anomalias cromossômicas"
+  },
+  {
+   "enunciado": "Observe o perfil de feto de cerca de 21 semanas. Que achado cardíaco, se presente, reforçaria muito a aneuploidia suspeita?",
+   "opcoes": [
+    "Defeito do septo atrioventricular",
+    "Coarctação da aorta",
+    "Foco brilhante no ventrículo",
+    "Transposição das artérias",
+    "Ventrículo esquerdo hipoplásico"
+   ],
+   "correta": 0,
+   "explicacao": "**Osso nasal ausente** no segundo trimestre é marcador **forte** de **trissomia 21**; o **defeito atrioventricular** é a cardiopatia mais típica. **Coarctação** é de Turner. **Foco brilhante** isolado pesa pouco.",
    "ref": "Rumack — Anomalias cromossômicas",
    "img": {
     "src": "img/us_osso_nasal_ausente.jpg",
@@ -281,39 +298,42 @@
    }
   },
   {
-   "enunciado": "Onda a reversa no ducto venoso no primeiro trimestre associa-se a:",
+   "enunciado": "Ducto venoso às 12 semanas com onda a reversa, translucência normal e DNA fetal livre de baixo risco. O que ainda falta?",
    "opcoes": [
-    "Aneuploidias e cardiopatias",
-    "Gestação normal",
-    "Placenta prévia",
-    "Diabetes"
+    "Avaliar o coração do feto",
+    "Repetir o DNA fetal livre",
+    "Coletar sangue do cordão",
+    "Iniciar aspirina",
+    "Nada mais"
    ],
    "correta": 0,
-   "explicacao": "Marcador.",
+   "explicacao": "A **onda a reversa** associa-se a **aneuploidia e cardiopatia**. Com genética de baixo risco, resta o **ecocardiograma**. **Vazamento da tricúspide** é outro marcador.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Taquicardia fetal no primeiro trimestre é mais associada a:",
+   "enunciado": "Feto de 12 semanas com 185 batimentos por minuto, cérebro sem linha média e onfalocele. Qual a trissomia?",
    "opcoes": [
-    "Trissomia 13 e Turner",
-    "Trissomia 18",
-    "Triploidia",
-    "Normalidade sempre"
+    "13",
+    "18",
+    "21",
+    "16",
+    "9"
    ],
    "correta": 0,
-   "explicacao": "FCF.",
+   "explicacao": "A **trissomia 13** cursa com **taquicardia** no primeiro trimestre, **holoprosencefalia**, onfalocele e polidactilia. Na **18 e triploidia**, a frequência tende a ser **baixa**.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Megabexiga de 9 mm no primeiro trimestre (imagem) associa-se a:",
+   "enunciado": "Observe o feto do primeiro trimestre com bexiga de 9 mm. Se o cariótipo for normal, o que costuma acontecer?",
    "opcoes": [
-    "Risco aumentado de aneuploidia (trissomias)",
-    "Normalidade",
-    "Agenesia renal",
-    "Mola"
+    "Some sozinha na maioria",
+    "Rompe na maioria",
+    "Evolui para agenesia renal",
+    "Causa hidropisia na maioria",
+    "Exige derivação imediata"
    ],
    "correta": 0,
-   "explicacao": "7-15 mm.",
+   "explicacao": "**7 a 15 mm** tem cerca de **25%** de risco de **trissomias**. Com **cromossomos normais**, cerca de **90% resolvem**. Acima de **15 mm**, a causa é quase sempre **obstrução**.",
    "ref": "Rumack — Anomalias cromossômicas",
    "img": {
     "src": "img/us_megabexiga_t21.jpg",
@@ -324,27 +344,29 @@
    }
   },
   {
-   "enunciado": "Megabexiga > 15 mm no primeiro trimestre sugere principalmente:",
+   "enunciado": "Feto masculino de 13 semanas com bexiga de 22 mm e pouco líquido. Qual a causa provável e a consequência mais grave?",
    "opcoes": [
-    "Uropatia obstrutiva progressiva",
-    "Trissomia 21 sempre",
-    "Normalidade",
-    "Hidronefrose materna"
+    "Obstrução uretral; pulmão pequeno",
+    "Trissomia 21; cardiopatia",
+    "Refluxo; infecção",
+    "Rim multicístico; hipertensão",
+    "Bexiga neurogênica; pé torto"
    ],
    "correta": 0,
-   "explicacao": "Obstrução.",
+   "explicacao": "**Acima de 15 mm** sugere **válvula ou atresia da uretra**. A falta de **líquido** leva a **hipoplasia pulmonar** e displasia renal. **Fechadura** (uretra posterior dilatada) reforça.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Medida da prega nucal no plano transcerebelar (imagem). Valor considerado aumentado entre 18 e 22 semanas:",
+   "enunciado": "Observe o plano do cerebelo com medida da prega nucal. Em 19 semanas, o valor foi de 6,5 mm. Como agir se for o único achado?",
    "opcoes": [
-    "≥ 6 mm",
-    "≥ 2 mm",
-    "≥ 12 mm",
-    "≥ 1 mm"
+    "Oferecer teste genético",
+    "Repetir às 30 semanas",
+    "Desprezar por ser isolado",
+    "Fazer cordocentese de urgência",
+    "Diagnosticar higroma"
    ],
    "correta": 0,
-   "explicacao": "Soft marker forte.",
+   "explicacao": "**6 mm ou mais** é marcador **forte** de **trissomia 21**, mesmo isolado, ao contrário do foco cardíaco ou cisto de plexo. O corte não pode incluir a **coluna** ou estar muito inclinado.",
    "ref": "Rumack — Anomalias cromossômicas",
    "img": {
     "src": "img/us_prega_nucal.jpg",
@@ -355,63 +377,68 @@
    }
   },
   {
-   "enunciado": "Cardiopatia mais característica da trissomia 21:",
+   "enunciado": "Na posição de quatro câmaras, as valvas atrioventriculares estão no mesmo nível, com falha no centro do coração. Qual a chance de aneuploidia e qual é?",
    "opcoes": [
-    "Defeito do septo atrioventricular",
-    "Transposição das grandes artérias",
-    "Coarctação",
-    "Ebstein"
+    "Cerca de metade; trissomia 21",
+    "Cerca de 1%; trissomia 18",
+    "Cerca de 10%; Turner",
+    "Quase nenhuma; é isolada",
+    "Cerca de metade; triploidia"
    ],
    "correta": 0,
-   "explicacao": "DSAV.",
+   "explicacao": "No **defeito do septo atrioventricular**, as valvas ficam **alinhadas**, sem o desnível normal da tricúspide. Cerca de **metade** tem **trissomia 21**. Associado a **isomerismo**, o cariótipo costuma ser normal.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Sinal da dupla bolha fetal associa-se à trissomia 21 porque indica:",
+   "enunciado": "Duas bolhas no abdome fetal que se comunicam, às 26 semanas, com muito líquido. Que proporção tem trissomia 21?",
    "opcoes": [
-    "Atresia duodenal",
-    "Atresia de esôfago",
-    "Gastrosquise",
-    "Hérnia diafragmática"
+    "Cerca de 30%",
+    "Cerca de 1%",
+    "Cerca de 5%",
+    "Cerca de 80%",
+    "Quase 100%"
    ],
    "correta": 0,
-   "explicacao": "~30%.",
+   "explicacao": "A **dupla bolha** com comunicação é **obstrução duodenal**: **atresia**, pâncreas anular ou má rotação. Cerca de **um terço** tem **trissomia 21**. Aparece em geral após **20 semanas**.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Intestino hiperecogênico fetal pode associar-se a:",
+   "enunciado": "Alças do feto brancas como osso, às 19 semanas, sem outros achados. Além do cariótipo, que testes pedir?",
    "opcoes": [
-    "Trissomia 21, fibrose cística, CMV e sangue deglutido",
-    "Apenas normalidade",
-    "Apenas macrossomia",
-    "Placenta prévia"
+    "Gene CFTR e sorologia para CMV",
+    "Gene RET e sorologia para sífilis",
+    "Glicose e hemoglobina glicada",
+    "Alfafetoproteína e cálcio",
+    "Anti-Ro e anti-La"
    ],
    "correta": 0,
-   "explicacao": "Diferencial.",
+   "explicacao": "O **intestino hiperecogênico** exige brilho **igual ao osso**. Causas: **trissomia 21, fibrose cística, CMV, sangue deglutido, placenta insuficiente**. Reduzir ganho e frequência evita falso achado.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Marcador menor isolado com cfDNA de baixo risco geralmente:",
+   "enunciado": "Foco brilhante no ventrículo esquerdo, isolado, às 20 semanas, com DNA fetal livre de baixo risco. O que dizer?",
    "opcoes": [
-    "Não muda a conduta",
-    "Indica amniocentese obrigatória",
-    "Indica interrupção",
-    "Indica RM fetal"
+    "Achado sem importância clínica",
+    "Há cardiopatia estrutural",
+    "É preciso amniocentese",
+    "É preciso ecocardiograma mensal",
+    "Há risco de infarto do feto"
    ],
    "correta": 0,
-   "explicacao": "Contexto.",
+   "explicacao": "O **marcador menor isolado** com DNA de **baixo risco** não muda a conduta. Evita-se gerar **ansiedade**. **Prega nucal** e **osso nasal ausente** pesam mais.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Mão fechada com indicador sobre o médio e mínimo sobre o anelar (imagem) é típica de:",
+   "enunciado": "Observe a mão do recém-nascido, com dedos sobrepostos. Em US fetal, que comportamento da mão deixa o sinal mais confiável?",
    "opcoes": [
-    "Trissomia 18",
-    "Trissomia 21",
-    "Turner",
-    "Síndrome de Down mosaico"
+    "Ela nunca abre durante o exame",
+    "Ela abre e fecha com frequência",
+    "Ela fica junto à boca",
+    "Ela só fecha em um dos lados",
+    "Ela fica aberta com dedos afastados"
    ],
    "correta": 0,
-   "explicacao": "Edwards.",
+   "explicacao": "Na **trissomia 18**, a mão fica **fechada de modo fixo**, com **indicador sobre o médio** e **mínimo sobre o anelar**. Feto normal fecha e **abre**. Outras causas: artrogripose.",
    "ref": "Rumack — Anomalias cromossômicas",
    "img": {
     "src": "img/foto_mao_dedos_sobrepostos.jpg",
@@ -422,39 +449,42 @@
    }
   },
   {
-   "enunciado": "Achados típicos da trissomia 18:",
+   "enunciado": "Feto de 24 semanas, pequeno, com muito líquido, pé em mata-borrão e comunicação interventricular. Por que a soma de crescimento restrito e polidrâmnio chama atenção?",
    "opcoes": [
-    "RCF precoce, polidrâmnio, cardiopatia, pé em mata-borrão e cistos do plexo coroide",
-    "Macrossomia e macroglossia",
-    "Higroma isolado",
-    "Fenda labial mediana e polidactilia"
+    "Sugere aneuploidia, como a 18",
+    "Sugere diabetes mal controlado",
+    "Sugere placenta insuficiente isolada",
+    "Sugere ruptura de membranas",
+    "Sugere data errada"
    ],
    "correta": 0,
-   "explicacao": "Edwards.",
+   "explicacao": "Na **placenta insuficiente**, o líquido **diminui**. **Feto pequeno com muito líquido** lembra **trissomia 18**. **Cisto de plexo, mãos fechadas e cardiopatia** completam o quadro.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Crânio em morango (strawberry skull) é associado a:",
+   "enunciado": "Crânio fetal com occipital achatado e ponta na frente, em corte axial às 20 semanas. O que examinar para confirmar a síndrome associada?",
    "opcoes": [
-    "Trissomia 18",
-    "Trissomia 21",
-    "Turner",
-    "Triploidia"
+    "Mãos, coração e pés",
+    "Rins e bexiga",
+    "Placenta e cordão",
+    "Tireoide e timo",
+    "Fígado e baço"
    ],
    "correta": 0,
-   "explicacao": "Edwards.",
+   "explicacao": "O **crânio em morango** é descrito na **trissomia 18**. Não confundir com **limão** (recorte **frontal**), da espinha bífida, nem com **trevo**, de displasia tanatofórica.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Cisto do plexo coroide (imagem) com mãos fechadas e cardiopatia sugere:",
+   "enunciado": "Observe o crânio fetal com cisto no plexo coroide. O feto tem mãos fechadas e cardiopatia. Se nada mais houvesse, em gestante de baixo risco, qual seria a conduta?",
    "opcoes": [
-    "Trissomia 18",
-    "Normalidade",
-    "Turner",
-    "Trissomia 21"
+    "Tranquilizar, sem controle",
+    "Amniocentese de rotina",
+    "RM fetal de rotina",
+    "Punção do cisto",
+    "US a cada duas semanas"
    ],
    "correta": 0,
-   "explicacao": "Associado.",
+   "explicacao": "O **cisto de plexo isolado** é **variante**, presente em 1 a 2%, e some até cerca de **28 semanas**. **Com outros achados**, sugere **trissomia 18**: teste genético.",
    "ref": "Rumack — Anomalias cromossômicas",
    "img": {
     "src": "img/us_fetal_cisto_plexo.jpg",
@@ -465,15 +495,16 @@
    }
   },
   {
-   "enunciado": "Holoprosencefalia alobar (imagem) com fenda labial mediana e polidactilia sugere:",
+   "enunciado": "Observe o crânio fetal com cavidade única. O feto tem fenda labial no meio e seis dedos. O risco de repetir em outra gestação depende de quê?",
    "opcoes": [
-    "Trissomia 13",
-    "Trissomia 21",
-    "Turner",
-    "Triploidia digínica"
+    "Cariótipo do feto e dos pais",
+    "Idade gestacional do diagnóstico",
+    "Uso de vitaminas no terceiro trimestre",
+    "Sexo do feto",
+    "Peso da placenta"
    ],
    "correta": 0,
-   "explicacao": "Patau.",
+   "explicacao": "A **holoprosencefalia** com **fenda mediana e polidactilia** é de **trissomia 13**. Se for por **translocação** de um dos pais, a repetição é maior. **Diabetes** materno é outra causa.",
    "ref": "Rumack — Anomalias cromossômicas",
    "img": {
     "src": "img/us_fetal_holoprosencefalia_alobar.jpg",
@@ -484,87 +515,94 @@
    }
   },
   {
-   "enunciado": "Rins aumentados e ecogênicos com polidactilia pós-axial sugerem:",
+   "enunciado": "Rins grandes e brancos, seis dedos e saída de tecido pelo occipital, com cariótipo normal. Qual a doença e a chance de repetir?",
    "opcoes": [
-    "Trissomia 13 (ou Meckel-Gruber)",
-    "Trissomia 21",
-    "Turner",
-    "Normalidade"
+    "Meckel-Gruber; 25%",
+    "Trissomia 13; 1%",
+    "Turner; 1%",
+    "Beckwith-Wiedemann; 50%",
+    "Policística dominante; 50%"
    ],
    "correta": 0,
-   "explicacao": "Rins.",
+   "explicacao": "**Meckel-Gruber**: **encefalocele, rins císticos e polidactilia**, **recessiva** (25%). Imita **trissomia 13**: o **cariótipo** separa. É letal.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Achado cardiovascular típico da síndrome de Turner:",
+   "enunciado": "Feto feminino com higroma, edema dos pés e ventrículos com tamanhos diferentes, o esquerdo menor. Que cardiopatia procurar?",
    "opcoes": [
     "Coarctação da aorta",
-    "DSAV",
-    "Ebstein",
-    "TGA"
+    "Defeito atrioventricular",
+    "Tetralogia de Fallot",
+    "Anomalia de Ebstein",
+    "Transposição"
    ],
    "correta": 0,
-   "explicacao": "Turner.",
+   "explicacao": "Em **Turner**, as lesões são do **lado esquerdo**: **coarctação, valva aórtica bicúspide, coração esquerdo hipoplásico**. A **desproporção** dos ventrículos é a pista fetal.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Rim em ferradura associa-se especialmente a:",
+   "enunciado": "Feto com rins unidos à frente da aorta. Que outros sinais fariam pensar em Turner, e não em trissomia 18?",
    "opcoes": [
-    "Síndrome de Turner (e trissomia 18)",
-    "Trissomia 21 sempre",
-    "Triploidia diândrica",
-    "Mola completa"
+    "Higroma e coarctação",
+    "Mãos fechadas e onfalocele",
+    "Cisto de plexo e pé em mata-borrão",
+    "Fenda mediana e polidactilia",
+    "Dupla bolha e nuca espessa"
    ],
    "correta": 0,
-   "explicacao": "Turner.",
+   "explicacao": "O **rim em ferradura** ocorre nas **duas**. **Higroma, hidropisia, coarctação** e sexo **feminino** são de **Turner**. **Mãos fechadas, onfalocele, feto pequeno** são da **18**.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Triploidia diândrica (conjunto extra paterno) apresenta:",
+   "enunciado": "Placenta grossa com cistos, hCG muito alto e feto com sindactilia. De onde veio o conjunto extra de cromossomos?",
    "opcoes": [
-    "Placenta aumentada com cistos (mola parcial)",
-    "Placenta pequena e RCF grave",
-    "Feto normal",
-    "Higroma isolado"
+    "Do pai",
+    "Da mãe",
+    "Dos dois",
+    "Do gêmeo que sumiu",
+    "Da placenta"
    ],
    "correta": 0,
-   "explicacao": "Tipo I.",
+   "explicacao": "Na **triploidia diândrica**, dois espermatozoides fecundam um óvulo: **mola parcial**, **hCG alto**. A **mãe** tem risco de **pré-eclâmpsia precoce** e neoplasia trofoblástica.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Triploidia digínica apresenta:",
+   "enunciado": "Feto de 17 semanas com corpo muito pequeno, cabeça relativamente grande e placenta fina; hCG e PAPP-A muito baixos. O que é mais provável?",
    "opcoes": [
-    "RCF precoce e grave assimétrica com placenta pequena",
-    "Placenta molar",
-    "Macrossomia",
-    "Polidrâmnio com placenta grande"
-   ],
-   "correta": 0,
-   "explicacao": "Tipo II.",
-   "ref": "Rumack — Anomalias cromossômicas"
-  },
-  {
-   "enunciado": "Sindactilia do 3º e 4º dedos é característica de:",
-   "opcoes": [
-    "Triploidia",
+    "Triploidia de origem materna",
+    "Triploidia de origem paterna",
     "Trissomia 21",
-    "Turner",
-    "Trissomia 13"
+    "Infecção por CMV",
+    "Acondroplasia"
    ],
    "correta": 0,
-   "explicacao": "Triploidia.",
+   "explicacao": "A **triploidia digínica** dá **restrição assimétrica grave** e **placenta pequena**, sem mola. A **paterna** tem placenta **grande e cística**. As duas são letais.",
    "ref": "Rumack — Anomalias cromossômicas"
   },
   {
-   "enunciado": "Aneuploidia NÃO relacionada à idade materna:",
+   "enunciado": "Feto com restrição de crescimento às 16 semanas e união do terceiro com o quarto dedo. Qual exame fecha o diagnóstico?",
    "opcoes": [
-    "Monossomia X (Turner)",
-    "Trissomia 21",
-    "Trissomia 18",
-    "Trissomia 13"
+    "Cariótipo",
+    "Sorologia para toxoplasmose",
+    "Doppler da cerebral média",
+    "Gene FGFR3",
+    "Glicemia materna"
    ],
    "correta": 0,
-   "explicacao": "Turner.",
+   "explicacao": "**Sindactilia do 3º e 4º dedos** é característica de **triploidia**. O DNA fetal livre **comum** pode **não detectar** triploidia materna: exige **cariótipo ou técnica com SNP**.",
+   "ref": "Rumack — Anomalias cromossômicas"
+  },
+  {
+   "enunciado": "Gestante de 23 anos com feto com Turner pergunta se a idade influiu. O que explicar?",
+   "opcoes": [
+    "Não; independe da idade materna",
+    "Sim; o risco cai após 35 anos",
+    "Sim; o risco dobra a cada ano",
+    "Não; vem sempre de translocação",
+    "Sim; é maior antes de 20 anos"
+   ],
+   "correta": 0,
+   "explicacao": "Na **monossomia X**, falta em geral o **X do pai**, sem relação com a **idade materna**. A repetição é **rara**. **Trissomias 21, 18 e 13** aumentam com a idade.",
    "ref": "Rumack — Anomalias cromossômicas"
   }
  ],
