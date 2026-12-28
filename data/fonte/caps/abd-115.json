@@ -4,27 +4,29 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Esôfago pediátrico.\n- Krishnan U, Mousa H, Dall'Oglio L, et al. ESPGHAN-NASPGHAN guidelines for the evaluation and treatment of gastrointestinal and nutritional complications in children with esophageal atresia-tracheoesophageal fistula. J Pediatr Gastroenterol Nutr. 2016;63(5):550-570. doi:10.1097/MPG.0000000000001401\n- van Lennep M, Mussies C, Benninga MA, et al. Clinical yield of esophagogastroduodenoscopy and pH-impedance testing in esophageal atresia patients performed according to international guidelines. Dis Esophagus. 2025;38(2). doi:10.1093/dote/doaf022\n- Mubarak A, Benninga MA, Broekaert I, et al. Diagnosis, management, and prevention of button battery ingestion in childhood: an ESPGHAN position paper. J Pediatr Gastroenterol Nutr. 2021;73(1):129-136. doi:10.1097/MPG.0000000000003048\n- Schmidt YM, Muensterer O, Wendling-Keim D. The use of honey in button battery ingestions: a systematic review. Front Pediatr. 2023;11:1259780. doi:10.3389/fped.2023.1259780\n- Nugud AA, Tzivinikos C, Assa A, et al. Pediatric magnet ingestion, diagnosis, management, and prevention: an ESPGHAN position paper. J Pediatr Gastroenterol Nutr. 2023;76(4):523-532. doi:10.1097/MPG.0000000000003702\n- Worhunsky DJ, Levy BE, Stephens EH, et al. Vascular rings. Semin Pediatr Surg. 2021;30(6):151128. doi:10.1016/j.sempedsurg.2021.151128\n- Hamersley ERS, Baldassari C. Pediatric esophageal dysphagia. Otolaryngol Clin North Am. 2024;57(4):581-587. doi:10.1016/j.otc.2024.02.015\n- Amil-Dias J, Oliva S, Papadopoulou A, et al. Diagnosis and management of eosinophilic esophagitis in children: an update from ESPGHAN. J Pediatr Gastroenterol Nutr. 2024;79(2):394-437. doi:10.1002/jpn3.12188\n- Aceves SS, Alexander JA, Baron TH, et al. Endoscopic approach to eosinophilic esophagitis: American Society for Gastrointestinal Endoscopy Consensus Conference. Gastrointest Endosc. 2022;96(4):576-592.e1. doi:10.1016/j.gie.2022.05.013\n",
  "questoes": [
   {
-   "enunciado": "Forma mais comum de atresia de esôfago (Gross):",
+   "enunciado": "Dois recém-nascidos com atresia de esôfago, ambos com gás no abdome. Um deles tem mais uma fístula, no coto de cima. Seu tipo de Gross é:",
    "opcoes": [
-    "Tipo C, com fístula distal",
-    "Tipo A, isolada",
-    "Tipo E, fístula em H",
-    "Tipo B, fístula proximal"
+    "D",
+    "A",
+    "B",
+    "C",
+    "E"
    ],
    "correta": 0,
-   "explicacao": "Cerca de 85% dos casos.",
+   "explicacao": "**C**: só fístula distal (85%). **D**: duas fístulas. **B**: só proximal, sem gás. **A**: nenhuma. **E**: fístula em **H** sem atresia. A segunda fístula pode escapar na cirurgia.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Radiografia de recém-nascido (imagem): sonda enrolada no coto superior e estômago com ar. Classificação mais provável:",
+   "enunciado": "Observe a radiografia da atresia. Por que ventilação com pressão alta é perigosa nesse bebê?",
    "opcoes": [
-    "Gross C (fístula distal)",
-    "Gross A",
-    "Fístula em H isolada",
-    "Estenose congênita"
+    "O ar vai para o estômago",
+    "O ar rompe o coto superior",
+    "O ar fecha a traqueia",
+    "O ar sai pelo coto",
+    "O ar desloca o fígado"
    ],
    "correta": 0,
-   "explicacao": "O ar gástrico entra pela fístula distal.",
+   "explicacao": "Pela **fístula distal**, o ar distende o **estômago**, que pode **romper** e empurrar o diafragma. O suco ácido volta ao **pulmão**. Cirurgia precoce fecha a fístula.",
    "ref": "Gore & Levine — Esôfago pediátrico",
    "img": {
     "src": "img/rx_atresia_esofago_tipo_c.jpg",
@@ -35,75 +37,81 @@
    }
   },
   {
-   "enunciado": "Atresia de esôfago com abdome totalmente sem gás:",
+   "enunciado": "Atresia de esôfago sem gás abdominal. Após 2 meses de gastrostomia, qual exame decide a hora da anastomose?",
    "opcoes": [
-    "Atresia isolada (tipo A), com grande distância entre os cotos",
-    "Tipo C",
-    "Fístula em H",
-    "Atresia duodenal"
+    "Medida da distância dos cotos",
+    "Cintilografia do estômago",
+    "TC do crânio",
+    "US do piloro",
+    "pHmetria"
    ],
    "correta": 0,
-   "explicacao": "Sem fístula distal.",
+   "explicacao": "No tipo **A**, sondas ou dilatadores nos **dois cotos** sob fluoroscopia mostram a distância, em **corpos vertebrais**. Os cotos **crescem** com o tempo. Sem sucesso: alongar ou substituir.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Técnica para pesquisar fístula em H:",
+   "enunciado": "Esofagograma por deglutição é normal em bebê com forte suspeita de fístula em H. Por que repetir com sonda?",
    "opcoes": [
-    "Contraste por sonda no esôfago, decúbito ventral, tracionando a sonda",
-    "Deglutição em ortostase sem sonda",
-    "Enema opaco",
-    "TC sem contraste"
+    "A pressão abre a fístula",
+    "A sonda fecha a fístula",
+    "A deglutição dá alergia",
+    "O bário trata",
+    "A sonda evita o piloro"
    ],
    "correta": 0,
-   "explicacao": "Fístula em H.",
+   "explicacao": "A fístula é **oblíqua** e colaba. Encher o esôfago por segmentos, **puxando** a sonda, com o bebê de **bruços**, a abre. Contraste na árvore brônquica pode vir de **aspiração**: ver o início.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Achado cardiovascular que muda o acesso cirúrgico na atresia de esôfago:",
+   "enunciado": "O ecocardiograma antes da correção mostra aorta descendo à direita. O que isso muda?",
    "opcoes": [
-    "Arco aórtico à direita",
-    "Persistência do canal arterial",
-    "Forame oval patente",
-    "Dextrocardia isolada"
+    "O lado da toracotomia",
+    "O tipo de atresia",
+    "A dose de contraste",
+    "A idade da cirurgia para 1 ano",
+    "A escolha da sonda"
    ],
    "correta": 0,
-   "explicacao": "Ecocardiografia pré-operatória.",
+   "explicacao": "A via usual é a **direita**, longe da aorta. Com **arco direito** (cerca de 2 a 5%), muitos operam pela **esquerda**. Ver também **cardiopatia**, que pesa mais na sobrevida.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Associação a pesquisar na atresia de esôfago:",
+   "enunciado": "Recém-nascido com atresia de esôfago e sem ânus. O achado de imagem na coluna que completa três itens do VACTERL é:",
    "opcoes": [
-    "VACTERL",
-    "Síndrome de Turner",
-    "Beckwith-Wiedemann obrigatória",
-    "Neurofibromatose"
+    "Hemivértebra",
+    "Espinha bífida oculta em S1",
+    "Costela cervical",
+    "Sacro horizontal",
+    "Vértebra alta"
    ],
    "correta": 0,
-   "explicacao": "Vertebral, anorretal, cardíaca, TE, renal e membros.",
+   "explicacao": "**Vertebral**, **Anorretal**, **TE**: três itens. Faltam **C**oração, **R**im e membros. US da **medula** busca ancoramento. **CHARGE** também dá atresia.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Complicação mais comum após anastomose da atresia de esôfago:",
+   "enunciado": "Menino de 18 meses, operado de atresia do esôfago, engasga com pão. O contraste estreita em anel na junção dos cotos. O tratamento inicial é:",
    "opcoes": [
-    "Estenose da anastomose",
-    "Carcinoma",
-    "Acalasia",
-    "Varizes"
+    "Dilatação",
+    "Nova toracotomia",
+    "Radioterapia",
+    "Stent definitivo",
+    "Antifúngico"
    ],
    "correta": 0,
-   "explicacao": "Costuma exigir dilatações.",
+   "explicacao": "A **estenose** da anastomose é a complicação tardia mais comum (30 a 40% ou mais). **Refluxo** e tensão pioram. Fístula **precoce** e fístula que **volta** também ocorrem.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Recém-nascido com atresia de esôfago (imagem) e dupla bolha. A associação mostrada é:",
+   "enunciado": "Observe a radiografia: sonda no coto e dupla bolha. Por que o estômago e o duodeno estão tão cheios de ar?",
    "opcoes": [
-    "Atresia de esôfago com obstrução duodenal por pâncreas anular",
-    "Hirschsprung",
-    "Má rotação isolada",
-    "Estenose pilórica"
+    "Entra pela fístula e não sai",
+    "Entra pela boca e sai",
+    "Vem do cólon",
+    "Vem do pulmão rompido",
+    "Vem de infecção"
    ],
    "correta": 0,
-   "explicacao": "Hellerhoff: atresia III B e estenose duodenal por pâncreas anular.",
+   "explicacao": "A fístula **distal** enche, e o **duodeno** bloqueado (aqui por pâncreas **anular**) retém. Risco de **ruptura** gástrica. Sem fístula, estômago e duodeno ficariam cheios de **líquido**.",
    "ref": "Gore & Levine — Esôfago pediátrico",
    "img": {
     "src": "img/rx_atresia_esofago_pancreas_anular.jpg",
@@ -114,99 +122,107 @@
    }
   },
   {
-   "enunciado": "Contraste a evitar quando há risco de aspiração:",
+   "enunciado": "Bebê com tosse ao mamar vai fazer esofagograma. Qual contraste, se aspirado, puxa água e pode dar edema do pulmão?",
    "opcoes": [
     "Iodado hiperosmolar",
-    "Bário diluído",
-    "Iodado iso-osmolar",
-    "Iodado de baixa osmolaridade"
+    "Iodado isosmolar",
+    "Bário",
+    "Ar",
+    "Gadolínio diluído"
    ],
    "correta": 0,
-   "explicacao": "Hiperosmolar aspirado causa edema pulmonar.",
+   "explicacao": "O **hiperosmolar** (diatrizoato) inunda o alvéolo. **Isosmolar** é o mais seguro no risco de aspirar. **Bário** no pulmão é pouco irritante, mas no **mediastino** inflama.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Contraste indicado na suspeita de perfuração esofágica na criança:",
+   "enunciado": "Criança sente dor e tem gás no pescoço após dilatação do esôfago. Não há risco de aspiração, mas pode haver. O melhor contraste inicial é:",
    "opcoes": [
-    "Iodado hidrossolúvel de baixa osmolaridade ou iso-osmolar",
+    "Hidrossolúvel isosmolar",
     "Bário denso",
-    "Gadolínio oral",
-    "Ar apenas"
+    "Diatrizoato puro",
+    "Ar sob pressão",
+    "Gadolínio"
    ],
    "correta": 0,
-   "explicacao": "Hidrossolúvel.",
+   "explicacao": "Na **perfuração**, bário causa **mediastinite**; diatrizoato aspirado causa **edema**. O **isosmolar** evita os dois. Se negativo e a suspeita segue, repetir com bário ou **TC**.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Estenose congênita do esôfago por restos traqueobrônquicos localiza-se geralmente:",
+   "enunciado": "Menino de 1 ano: estreitamento curto no terço distal do esôfago. Três dilatações sem melhora. A US endoscópica mostra focos claros na parede. A causa é:",
    "opcoes": [
-    "No terço distal",
-    "No cricofaríngeo",
-    "No terço médio, junto ao arco",
-    "Na faringe"
+    "Cartilagem na parede",
+    "Refluxo",
+    "Membrana fina",
+    "Moniliase",
+    "Varizes"
    ],
    "correta": 0,
-   "explicacao": "Responde mal à dilatação.",
+   "explicacao": "**Restos traqueobrônquicos** (cartilagem) não cedem à dilatação e podem **romper**: ressecar. Outras formas: **membrana** e espessamento fibromuscular, que respondem. Associa-se a atresia.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Estenose congênita costuma se manifestar quando:",
+   "enunciado": "Bebê mamava bem. Aos 7 meses, regurgita papa com pedaços, sem ácido. Essa cronologia sugere:",
    "opcoes": [
-    "A criança começa a comer alimentos sólidos",
-    "Ao nascer, com abdome sem gás",
-    "Na adolescência sempre",
-    "Nunca causa sintomas"
+    "Estenose congênita",
+    "Atresia tipo C",
+    "Estenose do piloro",
+    "Acalasia do idoso",
+    "Hérnia de Bochdalek"
    ],
    "correta": 0,
-   "explicacao": "Clínica.",
+   "explicacao": "O leite passa, e o **sólido** para: estenose **congênita** ou membrana. Refluxo dá estenose com **esofagite**. **Anel vascular** entra no diferencial, com estridor.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Anel vascular sintomático mais comum:",
+   "enunciado": "Lactente com estridor. Esofagograma: marca à direita, mais alta, à esquerda, mais baixa, e atrás. A anomalia é:",
    "opcoes": [
-    "Duplo arco aórtico",
-    "Arteria lusoria",
-    "Sling da artéria pulmonar",
-    "Compressão pela inominada"
+    "Arco aórtico duplo",
+    "Sling pulmonar",
+    "Artéria inominada",
+    "Subclávia direita aberrante",
+    "Coarctação"
    ],
    "correta": 0,
-   "explicacao": "Impressões bilaterais.",
+   "explicacao": "O **duplo arco** cerca traqueia e esôfago: marcas dos **dois lados** e atrás. É o anel **completo** sintomático mais comum. O arco **direito** costuma ser maior. Angio-TC guia.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Única anomalia vascular que produz impressão anterior no esôfago:",
+   "enunciado": "Lactente com estridor. No perfil, o esôfago é marcado pela frente, e a traqueia, por trás. O vaso que passa entre eles é:",
    "opcoes": [
-    "Sling da artéria pulmonar",
-    "Duplo arco aórtico",
-    "Arteria lusoria",
-    "Arco à direita com ligamento"
+    "Artéria pulmonar esquerda",
+    "Subclávia direita",
+    "Arco aórtico direito",
+    "Veia ázigo",
+    "Tronco inominado"
    ],
    "correta": 0,
-   "explicacao": "A pulmonar esquerda passa entre a traqueia e o esôfago.",
+   "explicacao": "No **sling**, a pulmonar **esquerda** nasce da direita e passa entre **traqueia** e **esôfago**. É a única marca **anterior** no esôfago. Hiperinsuflação do pulmão é comum.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Sling da artéria pulmonar associa-se a:",
+   "enunciado": "Sling da artéria pulmonar vai à cirurgia. O que pesquisar na via aérea, pois muda a operação?",
    "opcoes": [
-    "Estenose traqueal por anéis cartilaginosos completos",
-    "Atresia duodenal",
-    "Acalasia",
-    "Hérnia de hiato"
+    "Anéis traqueais completos",
+    "Pólipo de laringe",
+    "Fístula em H",
+    "Corpo estranho",
+    "Atresia das coanas"
    ],
    "correta": 0,
-   "explicacao": "Associação clássica.",
+   "explicacao": "Cerca de metade ou mais tem **estenose traqueal** longa por anéis em **O**. Corrige-se junto (**traqueoplastia** em deslizamento). **Broncoscopia** e TC definem.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Esofagograma (imagem): impressão oblíqua posterior no esôfago superior. Diagnóstico mais provável:",
+   "enunciado": "Observe o esofagograma com marca oblíqua por trás. O vaso causador nasce onde?",
    "opcoes": [
-    "Artéria subclávia direita aberrante (lusoria)",
-    "Duplo arco aórtico",
-    "Sling da artéria pulmonar",
-    "Cisto broncogênico anterior"
+    "Último ramo do arco à esquerda",
+    "Primeiro ramo do arco aórtico",
+    "Tronco da artéria pulmonar",
+    "Aorta ascendente",
+    "Artéria vertebral"
    ],
    "correta": 0,
-   "explicacao": "Lusoria cruza por trás do esôfago.",
+   "explicacao": "A subclávia **direita aberrante** nasce **depois** da subclávia esquerda e cruza atrás do esôfago, para cima e à direita. Pode ter base larga (**Kommerell**). Nervo laríngeo **não recorrente**.",
    "ref": "Gore & Levine — Esôfago pediátrico",
    "img": {
     "src": "img/rf_arteria_lusoria.jpg",
@@ -217,75 +233,81 @@
    }
   },
   {
-   "enunciado": "A arteria lusoria isolada:",
+   "enunciado": "TC por outro motivo: subclávia direita passa atrás do esôfago, com arco à esquerda. A criança come bem. A conduta é:",
    "opcoes": [
-    "Não forma anel e geralmente é assintomática",
-    "Sempre forma anel completo",
-    "Comprime a traqueia anteriormente",
-    "Passa entre traqueia e esôfago"
+    "Nenhuma",
+    "Cirurgia programada",
+    "Stent",
+    "Dilatar o esôfago",
+    "Anticoagular"
    ],
    "correta": 0,
-   "explicacao": "Disfagia lusória quando sintomática.",
+   "explicacao": "A **lusoria** com arco **esquerdo** não fecha **anel**: quase sempre sem sintoma. Operar só com **disfagia** importante ou aneurisma. Lembrar a ligação com **Down**.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "A artéria inominada pode comprimir:",
+   "enunciado": "Bebê com estridor e pausas respiratórias. A traqueia é achatada pela frente, abaixo da entrada do tórax. O esofagograma é normal. A suspeita é:",
    "opcoes": [
-    "A traqueia anteriormente, sem impressão esofágica",
-    "O esôfago anteriormente",
-    "O esôfago posteriormente",
-    "O duodeno"
+    "Compressão pela inominada",
+    "Arco aórtico duplo",
+    "Artéria subclávia aberrante",
+    "Divertículo de Kommerell",
+    "Acalasia"
    ],
    "correta": 0,
-   "explicacao": "Compressão traqueal.",
+   "explicacao": "A artéria **inominada** cruza a **frente** da traqueia; o esôfago não é tocado. Frequente após correção de **atresia**, com **traqueomalácia**. Grave: aortopexia.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Exame que define a anatomia dos anéis vasculares para a cirurgia:",
+   "enunciado": "Esofagograma sugere anel vascular. O cirurgião quer saber qual arco dominante e se há parte sem luz. O exame é:",
    "opcoes": [
-    "Angio-TC ou angio-RM",
-    "Radiografia simples",
+    "Angio-TC",
+    "Radiografia em perfil",
     "Cintilografia",
-    "US abdominal"
+    "US do pescoço",
+    "Novo esofagograma"
    ],
    "correta": 0,
-   "explicacao": "Esofagograma sugere; TC/RM define.",
+   "explicacao": "**Angio-TC** ou **angio-RM** mostram arco **dominante**, ramos e traqueia. Parte **atrésica** não aparece, mas o desenho dos ramos a **sugere**. A incisão é do lado do arco **menor**.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Papel da seriografia no lactente que vomita:",
+   "enunciado": "Pediatra pede seriografia para \"ver refluxo\" em bebê de 3 meses que golfa e ganha peso. A resposta é:",
    "opcoes": [
-    "Anatômico: excluir má rotação, obstrução e hérnia",
-    "Diagnosticar doença do refluxo",
-    "Quantificar o refluxo",
-    "Substituir a pH-impedanciometria"
+    "Exame não indicado",
+    "Fazer com bário denso",
+    "Fazer com sonda",
+    "Trocar por TC",
+    "Fazer com sedação"
    ],
    "correta": 0,
-   "explicacao": "Refluxo visto no exame não é doença.",
+   "explicacao": "A **seriografia** é anatômica: vômito **bilioso**, em jato, falha de crescimento. Golfar com bom peso é **fisiológico**. Refluxo visto não prova doença, e ausência não exclui.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Diagnóstico funcional da doença do refluxo na criança:",
+   "enunciado": "Criança com tosse noturna e exame anatômico normal. Qual método mede refluxo ácido e não ácido e os liga à tosse?",
    "opcoes": [
-    "pH-impedanciometria (e endoscopia com biópsia quando indicada)",
-    "Esofagograma",
+    "pH-impedanciometria",
     "Seriografia",
-    "US do piloro"
+    "US do esôfago",
+    "Manometria isolada",
+    "Radiografia de tórax"
    ],
    "correta": 0,
-   "explicacao": "Refluxo.",
+   "explicacao": "A **impedância** detecta líquido e gás de qualquer pH e cruza com **sintomas**. **Endoscopia** com biópsia avalia esofagite e **eosinofílica**.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Esofagograma (imagem): refluxo de contraste a partir de hérnia de hiato. Na criança, ver refluxo durante o exame:",
+   "enunciado": "Observe o esofagograma com refluxo e hérnia. Qual achado do exame, e não o refluxo em si, deve pesar na conduta?",
    "opcoes": [
-    "Não indica doença do refluxo por si só",
-    "Confirma a doença",
-    "Exclui má rotação",
-    "Indica cirurgia"
+    "A hérnia de hiato",
+    "O volume do refluxo",
+    "A altura do refluxo",
+    "O número de episódios",
+    "A cor do contraste"
    ],
    "correta": 0,
-   "explicacao": "O exame é anatômico.",
+   "explicacao": "O exame é **anatômico**: **hérnia**, estenose, má rotação. Episódios de refluxo são comuns em **sadios** e não medem gravidade. Hérnia grande pode exigir cirurgia.",
    "ref": "Gore & Levine — Esôfago pediátrico",
    "img": {
     "src": "img/rx_refluxo_hernia.jpg",
@@ -296,111 +318,120 @@
    }
   },
   {
-   "enunciado": "Vômito bilioso no lactente exige excluir primeiro:",
+   "enunciado": "Bebê de 10 dias em exame para \"refluxo\". A mãe conta que o vômito é verde. O protocolo muda para:",
    "opcoes": [
-    "Volvo do intestino médio",
-    "Refluxo fisiológico",
-    "Esofagite eosinofílica",
-    "Estenose pilórica"
+    "Seguir até o jejuno já",
+    "Só filmar o esôfago",
+    "Esperar 1 hora",
+    "Fazer pHmetria",
+    "Encerrar o exame"
    ],
    "correta": 0,
-   "explicacao": "Urgência.",
+   "explicacao": "Vômito **verde**: excluir **volvo**. Documentar duodeno em **perfil** e a junção **duodenojejunal** na 1ª passagem, antes que alças a cubram.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Local mais comum de impactação de corpo estranho no esôfago da criança:",
+   "enunciado": "Moeda parada no esôfago de criança. Se estiver no 1º estreitamento, a radiografia mostra a moeda na altura de:",
    "opcoes": [
-    "Músculo cricofaríngeo",
-    "Junção esofagogástrica",
-    "Piloro",
-    "Duodeno"
+    "Clavículas",
+    "Carina",
+    "Diafragma",
+    "Bulbo duodenal",
+    "Ângulo da mandíbula"
    ],
    "correta": 0,
-   "explicacao": "Primeiro estreitamento.",
+   "explicacao": "O **cricofaríngeo** (C6 a T1) retém 60 a 75%. Seguem o **arco aórtico** e a junção gastroesofágica. Parada em local **incomum**: buscar estenose ou anel.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Moeda no esôfago aparece na incidência frontal como:",
+   "enunciado": "Radiografia frontal mostra moeda vista de borda, em linha vertical, no meio do tórax. Ela deve estar:",
    "opcoes": [
-    "Disco (de face)",
-    "Linha (de perfil)",
-    "Duplo contorno",
-    "Invisível"
+    "Na traqueia",
+    "No esôfago",
+    "No pericárdio",
+    "Na pleura",
+    "No estômago"
    ],
    "correta": 0,
-   "explicacao": "Esôfago achatado anteroposteriormente.",
+   "explicacao": "No **esôfago**, que é achatado, a moeda aparece de **face** na frontal. Na **traqueia**, alinha-se no plano **sagital**, pois os anéis abrem para trás. O **perfil** resolve.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Sinal radiográfico da bateria em botão na incidência frontal:",
+   "enunciado": "Disco metálico no esôfago com anel duplo na frontal. O perfil mostra degrau. O tempo até a retirada deve ser de:",
    "opcoes": [
-    "Duplo contorno (halo)",
-    "Disco homogêneo sem borda",
-    "Linha fina",
-    "Nível hidroaéreo"
-   ],
-   "correta": 0,
-   "explicacao": "No perfil, degrau.",
-   "ref": "Gore & Levine — Esôfago pediátrico"
-  },
-  {
-   "enunciado": "Tempo ideal para retirar bateria impactada no esôfago (ESPGHAN 2021):",
-   "opcoes": [
-    "Menos de 2 horas",
+    "Até 2 horas",
+    "Até 12 horas",
     "Até 24 horas",
-    "Até 7 dias",
-    "Não precisa retirar"
+    "Até 3 dias",
+    "Sem prazo"
    ],
    "correta": 0,
-   "explicacao": "Emergência.",
+   "explicacao": "**Halo** e **degrau** são de **bateria**. Lesão por **hidróxido** no polo **negativo** começa em minutos. Moeda não tem halo e pode esperar até **24 h** se não há sintomas.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "ESPGHAN 2021: diagnóstico tardio (>12 h) com bateria impactada no esôfago. Antes da retirada:",
+   "enunciado": "Bateria no esôfago vista às 14 h. O endoscopista propõe esperar o jejum até 20 h. A resposta correta é:",
    "opcoes": [
-    "TC para avaliar lesão vascular",
-    "Esperar eliminação",
-    "Ressonância",
-    "Repetir radiografia em 7 dias"
+    "Não esperar o jejum",
+    "Esperar 6 horas",
+    "Esperar 8 horas",
+    "Dar comida e esperar",
+    "Repetir a radiografia às 20 h"
    ],
    "correta": 0,
-   "explicacao": "Risco de fístula aortoesofágica.",
+   "explicacao": "A **ESPGHAN** (2021) pede retirada em **menos de 2 horas**, sem atrasar por **jejum**. Mel ou sucralfato só como ponte. Lesão pode seguir **depois** da retirada.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "ESPGHAN 2021: medidas que podem ser consideradas até 12 h enquanto se aguarda a endoscopia:",
+   "enunciado": "Bateria presa no esôfago há cerca de 20 horas, em criança que vomitou sangue vivo. O que fazer antes de puxá-la?",
    "opcoes": [
-    "Mel e sucralfato, sem atrasar a endoscopia",
-    "Indução de vômito",
-    "Bário oral",
-    "Laxantes"
+    "Angio-TC",
+    "Esofagograma",
+    "Dar mel",
+    "Alta com retorno",
+    "Cintilografia"
    ],
    "correta": 0,
-   "explicacao": "Mubarak 2021.",
+   "explicacao": "Após **12 h**, há risco de fístula **aortoesofágica**: a TC mostra a distância à **aorta**. O sangramento **sentinela** precede o maciço. Retirar com equipe **cardiotorácica** pronta.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "ESPGHAN 2021: bateria além do esôfago, diagnóstico precoce e criança assintomática:",
+   "enunciado": "Criança engoliu bateria há 1 hora. O hospital com endoscopia fica a 40 minutos. O que a ESPGHAN admite no caminho?",
    "opcoes": [
-    "Radiografia de controle em 7 a 14 dias, se não eliminada",
-    "Laparotomia imediata",
-    "Endoscopia sempre",
-    "TC imediata"
+    "Mel ou sucralfato",
+    "Vômito induzido",
+    "Leite com carvão",
+    "Laxante",
+    "Suco de limão em casa"
    ],
    "correta": 0,
-   "explicacao": "Mudança em relação às diretrizes antigas (2 a 4 dias).",
+   "explicacao": "Até **12 h** da ingestão, **mel** (> 1 ano) ou **sucralfato** protegem a mucosa, sem **atrasar** a retirada. Vômito pode **reimpactar** ou causar aspiração.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Esofagograma (imagem): osso impactado no esôfago superior como falha de enchimento. Quando a radiografia é normal e a suspeita persiste:",
+   "enunciado": "Bateria no estômago, visto 3 horas após a ingestão, em criança de 7 anos sem sintomas. Pela ESPGHAN 2021, a conduta é:",
    "opcoes": [
-    "Esofagograma com pouco contraste ou TC",
-    "Alta sem exames",
-    "RM de urgência",
-    "Cintilografia óssea"
+    "Radiografia em 7 a 14 dias",
+    "Endoscopia em 2 horas",
+    "TC no mesmo dia",
+    "Internar até sair",
+    "Cirurgia"
    ],
    "correta": 0,
-   "explicacao": "Objetos pouco radiopacos.",
+   "explicacao": "Diagnóstico **precoce** (até 12 h), além do esôfago e **sem sintoma**: controle em **7 a 14 dias** se não saiu. Sintoma, **ímã** junto ou diagnóstico **tardio** mudam a conduta.",
+   "ref": "Gore & Levine — Esôfago pediátrico"
+  },
+  {
+   "enunciado": "Observe o esofagograma com osso preso. Por que não encher o esôfago de bário quando a endoscopia é certa?",
+   "opcoes": [
+    "Bário atrapalha a endoscopia",
+    "Bário dissolve o osso",
+    "Bário dá alergia",
+    "Bário fura a parede",
+    "Bário some rápido"
+   ],
+   "correta": 0,
+   "explicacao": "Bário **cobre** a visão e pode ser **aspirado** na obstrução total. Usar pouco contraste **isosmolar** ou **TC** sem contraste, que vê osso, espinha e **complicações**.",
    "ref": "Gore & Levine — Esôfago pediátrico",
    "img": {
     "src": "img/rf_corpo_estranho_osso_esofago.jpg",
@@ -411,51 +442,55 @@
    }
   },
   {
-   "enunciado": "Maior risco na ingestão de ímãs:",
+   "enunciado": "Radiografia: duas esferas de metal coladas, com pequeno espaço entre elas, em alças do delgado. O risco vem de:",
    "opcoes": [
-    "Múltiplos ímãs ou ímã com outro objeto metálico",
-    "Ímã único pequeno",
-    "Ímã de geladeira de borracha único",
-    "Nenhum risco"
+    "Parede presa entre elas",
+    "Intoxicação por ferro",
+    "Corrente elétrica",
+    "Reação alérgica",
+    "Corte pela borda"
    ],
    "correta": 0,
-   "explicacao": "Atração entre alças: necrose e fístulas.",
+   "explicacao": "**Ímãs** em alças vizinhas se atraem: **necrose**, fístula, volvo. O **espaço** entre eles sugere parede presa. **Um** ímã só: observar, sem outro metal por perto.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Lesão por álcali no esôfago:",
+   "enunciado": "Criança bebeu soda cáustica. Por que esse agente fura mais o esôfago do que um ácido?",
    "opcoes": [
-    "Necrose de liquefação, penetração profunda",
-    "Necrose de coagulação superficial",
-    "Sem risco de estenose",
-    "Lesa apenas o estômago"
+    "Dissolve o tecido e penetra",
+    "Forma crosta que protege",
+    "Só atinge o estômago",
+    "Evapora rápido",
+    "É neutralizado pela saliva"
    ],
    "correta": 0,
-   "explicacao": "Cáusticos.",
+   "explicacao": "**Álcali**: **liquefação**, profunda. **Ácido**: **coagulação**, com crosta, mais no **estômago**. Endoscopia em 12 a 48 h. TC ajuda na necrose de toda a **parede**.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Estenose pós-cáustica tipicamente:",
+   "enunciado": "Dois meses após beber soda cáustica, a criança não engole sólidos. O esofagograma deve mostrar:",
    "opcoes": [
-    "Surge semanas depois, longa e irregular",
-    "Surge em minutos",
-    "É curta e membranosa",
-    "Não exige dilatação"
-   ],
-   "correta": 0,
-   "explicacao": "Cáusticos.",
-   "ref": "Gore & Levine — Esôfago pediátrico"
-  },
-  {
-   "enunciado": "Esofagograma (imagem): múltiplos anéis concêntricos fixos. Diagnóstico mais provável na criança com impactação alimentar:",
-   "opcoes": [
-    "Esofagite eosinofílica",
-    "Esôfago felino transitório",
-    "Acalasia",
+    "Estreitamento longo e irregular",
+    "Anel fino e curto",
+    "Dilatação sem estreitamento",
+    "Divertículo",
     "Varizes"
    ],
    "correta": 0,
-   "explicacao": "Esôfago traqueizado.",
+   "explicacao": "A **estenose** surge de **3 a 8 semanas**. É **longa**, às vezes múltipla. Risco tardio de **carcinoma escamoso**. **Dilatação** repetida ou substituição.",
+   "ref": "Gore & Levine — Esôfago pediátrico"
+  },
+  {
+   "enunciado": "Observe o esofagograma com anéis fixos. Se os anéis fossem finos, transversais e sumissem em segundos, seria:",
+   "opcoes": [
+    "Contração passageira",
+    "Esofagite eosinofílica",
+    "Estenose cáustica",
+    "Acalasia",
+    "Candidíase"
+   ],
+   "correta": 0,
+   "explicacao": "O esôfago **felino** é transitório e pode acompanhar refluxo. Anéis **fixos** e grossos: **eosinofílica**, com esôfago de calibre **pequeno** e impactação. Biópsia confirma.",
    "ref": "Gore & Levine — Esôfago pediátrico",
    "img": {
     "src": "img/rf_esofagite_eosinofilica.jpg",
@@ -466,39 +501,42 @@
    }
   },
   {
-   "enunciado": "Critério histológico de esofagite eosinofílica:",
+   "enunciado": "Adolescente com alergia e comida presa. Endoscopia de aspecto normal. Biópsias com 22 eosinófilos por campo. A leitura é:",
    "opcoes": [
-    "Pelo menos 15 eosinófilos por campo de grande aumento",
-    "5 neutrófilos por campo",
-    "Metaplasia intestinal",
-    "Displasia"
+    "Esofagite eosinofílica",
+    "Esôfago de Barrett",
+    "Esofagite só por refluxo",
+    "Candidíase",
+    "Esofagite por cáustico"
    ],
    "correta": 0,
-   "explicacao": "Biópsia.",
+   "explicacao": "O corte é **≥ 15** eosinófilos por campo de grande aumento, com sintomas e sem outra causa. Mucosa pode parecer **normal**: colher várias biópsias em **dois níveis**.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "ESPGHAN 2024 na esofagite eosinofílica pediátrica:",
+   "enunciado": "Esofagite eosinofílica em criança que não melhora com inibidor de ácido, corticoide tópico e dieta. O que a diretriz ESPGHAN 2024 acrescenta?",
    "opcoes": [
-    "Dietas de eliminação empíricas simplificadas e biológicos na doença refratária",
-    "Cirurgia como primeira linha",
-    "Abandono das biópsias",
-    "Radioterapia"
+    "Biológico",
+    "Radioterapia",
+    "Cirurgia antirrefluxo",
+    "Antifúngico contínuo",
+    "Toxina botulínica"
    ],
    "correta": 0,
-   "explicacao": "Amil-Dias 2024.",
+   "explicacao": "O **dupilumabe** entra na doença **refratária**. Dietas começam mais **simples** (tirar 1 ou 2 alimentos) e sobem se preciso. Estenose: **dilatar** com cuidado.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Esofagograma (imagem): acalasia. Síndrome a lembrar na criança com acalasia:",
+   "enunciado": "Observe o esofagograma com acalasia. A criança chora sem lágrimas. Que glândula avaliar com urgência?",
    "opcoes": [
-    "Triplo A (Allgrove)",
-    "VACTERL",
-    "Down",
-    "Turner"
+    "Adrenal",
+    "Tireoide",
+    "Paratireoide",
+    "Hipófise",
+    "Timo"
    ],
    "correta": 0,
-   "explicacao": "Acalasia, alacrimia e insuficiência adrenal.",
+   "explicacao": "**Allgrove** (triplo A): **acalasia**, **alacrimia** e insuficiência **adrenal** resistente ao ACTH, que pode dar hipoglicemia e choque. Gene **AAAS**.",
    "ref": "Gore & Levine — Esôfago pediátrico",
    "img": {
     "src": "img/rf_acalasia_esofagograma.jpg",
@@ -509,27 +547,29 @@
    }
   },
   {
-   "enunciado": "van Lennep 2025: proporção de exames de vigilância na atresia que mudaram a conduta:",
+   "enunciado": "Criança operada de atresia do esôfago, em consulta de rotina. Vale manter endoscopia e pH-impedância de vigilância? Van Lennep (2025) viu que:",
    "opcoes": [
-    "56,1%",
-    "5%",
-    "90%",
-    "0%"
+    "Mais da metade mudou a conduta",
+    "Nenhum exame mudou a conduta",
+    "Só 5% mudaram a conduta",
+    "Todos tinham câncer",
+    "A vigilância piorou a dieta"
    ],
    "correta": 0,
-   "explicacao": "23 de 41.",
+   "explicacao": "Em **23 de 41** crianças em vigilância (**56,1%**), o resultado mudou a conduta; mesmo sem sintomas, 8 de 18. Procuram-se esofagite, **Barrett**, eosinofílica e estenose. Sintoma **não prediz** bem a lesão.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   },
   {
-   "enunciado": "Nos pacientes operados de atresia, disfagia ou estenose refratária deve lembrar:",
+   "enunciado": "Criança operada de atresia: a estenose volta após cinco dilatações, mesmo com ácido bem controlado. O próximo passo é:",
    "opcoes": [
-    "Esofagite eosinofílica",
-    "Acalasia idiopática",
-    "Carcinoma precoce",
-    "Varizes"
+    "Biópsias do esôfago",
+    "Mais uma dilatação igual",
+    "TC do crânio",
+    "Suspender o antiácido",
+    "Seriografia semanal"
    ],
    "correta": 0,
-   "explicacao": "Associação mais frequente que na população geral.",
+   "explicacao": "**Esofagite eosinofílica** é mais frequente em quem teve **atresia** e mantém a estenose. O tratamento muda: dieta ou **corticoide** tópico. Também rever fístula e refluxo.",
    "ref": "Gore & Levine — Esôfago pediátrico"
   }
  ],

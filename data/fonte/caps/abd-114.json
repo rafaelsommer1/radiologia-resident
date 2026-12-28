@@ -36,15 +36,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Recém-nascido com salivação excessiva; radiografia com e sem contraste mostra sonda dobrada no coto superior e bolha gástrica com ar. Diagnóstico:",
+   "enunciado": "Observe as radiografias: sonda dobrada no coto superior e ar no estômago. Se o cirurgião optar por broncoscopia antes da correção, o que ele procura?",
    "opcoes": [
-    "Atresia de esôfago com fístula traqueoesofágica distal",
-    "Atresia de esôfago sem fístula",
-    "Fístula em H isolada",
-    "Estenose hipertrófica do piloro"
+    "Outra fístula, no coto superior",
+    "Corpo estranho na laringe",
+    "Sequestro pulmonar à esquerda",
+    "Hérnia de hiato",
+    "Pólipo na laringe"
    ],
    "correta": 0,
-   "explicacao": "Gás no abdome = fístula distal (Gross C / Vogt III B), o tipo mais comum.",
+   "explicacao": "O gás prova a fístula **distal** (tipo **C**, cerca de 85%). A broncoscopia mostra o nível dela, busca fístula **proximal** (tipo D) e **traqueomalácia**.",
    "ref": "Gore & Levine — Radiologia GI neonatal",
    "img": {
     "src": "img/rx_atresia_esofago_tipo_c.jpg",
@@ -55,63 +56,68 @@
    }
   },
   {
-   "enunciado": "Atresia de esôfago com abdome sem gás sugere:",
+   "enunciado": "Recém-nascido saliva muito, a sonda para em T3 e o abdome não tem gás algum. O que essa radiografia antecipa ao cirurgião?",
    "opcoes": [
-    "Ausência de fístula distal (atresia pura), em geral com long gap",
-    "Fístula distal",
-    "Fístula em H",
-    "Atresia duodenal associada obrigatória"
+    "Distância longa entre os cotos",
+    "Fístula distal de grosso calibre",
+    "Necrose da parede gástrica",
+    "Pulmões imaturos",
+    "Necrose do estômago"
    ],
    "correta": 0,
-   "explicacao": "Gross A / Vogt II.",
+   "explicacao": "Sem gás, não há fístula **distal**: tipo **A** (ou **B**). Os cotos ficam longe (**long gap**), e a correção é **adiada**, com gastrostomia. O estômago é pequeno por falta de uso.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Tipo mais comum de atresia de esôfago:",
+   "enunciado": "Atresia de esôfago com fístula em cada coto. Comparada ao tipo mais comum, essa forma (Gross D) aparece na radiografia como:",
    "opcoes": [
-    "Atresia proximal com fístula distal (Gross C)",
-    "Atresia pura",
-    "Fístula em H",
-    "Fístula proximal e distal"
+    "Igual, com gás no abdome",
+    "Sem gás no abdome",
+    "Com dupla bolha",
+    "Com sonda no estômago",
+    "Com pneumotórax"
    ],
    "correta": 0,
-   "explicacao": "Cerca de 85%.",
+   "explicacao": "O tipo **C** é cerca de **85%**. O **D** tem fístula **proximal e distal**: também há gás, e a radiografia não separa. **A** e **B** não têm gás. No **H**, a sonda passa.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Fístula traqueoesofágica em H manifesta-se tipicamente por:",
+   "enunciado": "Lactente de 4 meses tosse sempre que mama e teve três pneumonias. A sonda chega ao estômago. Qual exame investiga a hipótese principal?",
    "opcoes": [
-    "Tosse ao mamar e pneumonias de repetição",
-    "Salivação ao nascer com sonda que não progride",
-    "Vômitos biliosos",
-    "Distensão abdominal maciça"
+    "Esofagograma com sonda tracionada",
+    "Seriografia só do duodeno",
+    "Enema opaco",
+    "US do piloro",
+    "Cintilografia com pertecnetato"
    ],
    "correta": 0,
-   "explicacao": "Não há atresia; esofagograma sob pressão.",
+   "explicacao": "É a fístula em **H**, sem atresia. Contraste **isosmolar** por sonda, sob leve pressão, com o bebê de bruços ou de lado. O trajeto sobe da frente do esôfago à **traqueia**. Broncoscopia ajuda.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "A associação VACTERL inclui:",
+   "enunciado": "Recém-nascido com atresia de esôfago. Que exame de triagem procura o \"R\" da associação VACTERL?",
    "opcoes": [
-    "Anomalias vertebrais, anorretais, cardíacas, traqueoesofágicas, renais e de membros",
-    "Visceromegalia e hipoglicemia",
-    "Catarata e surdez",
-    "Vasculites"
+    "US dos rins",
+    "Radiografia do rádio",
+    "Ressonância do crânio",
+    "Raspado ósseo",
+    "Cintilografia do fígado"
    ],
    "correta": 0,
-   "explicacao": "Investigar sempre na atresia de esôfago e anorretal.",
+   "explicacao": "**V**ertebral, **A**norretal, **C**ardíaca, **TE**, **R**enal, membros (**L**). US renal, **ecocardiograma**, radiografia da coluna e US da medula. Três ou mais itens definem.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Radiografia de recém-nascido com sinal da dupla bolha. O que define atresia duodenal?",
+   "enunciado": "Observe a radiografia com dupla bolha e sem gás distal. Por que não é preciso contraste antes da cirurgia?",
    "opcoes": [
-    "Ausência de gás distal",
-    "Presença de muito gás distal",
-    "Pneumatose",
-    "Calcificações"
+    "O ar já mostra a obstrução",
+    "O contraste nunca passa",
+    "O bebê não pode engolir",
+    "A causa é sempre volvo",
+    "O cólon está perfurado"
    ],
    "correta": 0,
-   "explicacao": "Com gás distal: estenose, membrana, pâncreas anular ou volvo.",
+   "explicacao": "O **ar** é o contraste. Sem gás distal, bolhas dilatadas: **atresia** duodenal. Com gás distal, a dúvida é estenose, membrana, pâncreas anular ou **volvo**, e aí se estuda já.",
    "ref": "Gore & Levine — Radiologia GI neonatal",
    "img": {
     "src": "img/rx_dupla_bolha_pancreas_anular.jpg",
@@ -122,111 +128,120 @@
    }
   },
   {
-   "enunciado": "Síndrome mais associada à atresia duodenal:",
+   "enunciado": "US fetal de 28 semanas: duas bolhas cheias de líquido que se comunicam e polidrâmnio. O que oferecer à família?",
    "opcoes": [
-    "Síndrome de Down",
-    "Síndrome de Turner",
-    "Síndrome de Marfan",
-    "Síndrome de Beckwith-Wiedemann"
+    "Cariótipo fetal",
+    "Parto imediato",
+    "Amniodrenagem de rotina",
+    "Cirurgia no feto",
+    "Nada, é achado normal"
    ],
    "correta": 0,
-   "explicacao": "Cerca de um terço dos casos.",
+   "explicacao": "**Atresia duodenal**: cerca de **um terço** com trissomia do **21**. Mostrar que as bolhas se **comunicam** afasta cisto. Pedir **ecocardiograma** fetal. Polidrâmnio por falta de absorção.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Dupla bolha com algum gás distal num neonato com vômitos biliosos. Conduta de imagem prioritária:",
+   "enunciado": "Recém-nascido de 5 dias com vômito verde, dupla bolha discreta e algum gás distal. A equipe quer agendar para amanhã. Por que discordar?",
    "opcoes": [
-    "Excluir má rotação com volvo",
-    "Aguardar 7 dias",
-    "Enema baritado",
-    "TC de crânio"
+    "Pode ser volvo",
+    "Pode ser refluxo",
+    "Pode ser alergia",
+    "O bário precisa de preparo",
+    "O gás distal afasta urgência"
    ],
    "correta": 0,
-   "explicacao": "Emergência cirúrgica.",
+   "explicacao": "Dupla bolha com **gás distal** pode ser **má rotação** com volvo. O intestino pode necrosar em **horas**. **US** ou seriografia já; se instável, cirurgia direta.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Aspecto em 'biruta' (windsock) no duodeno sugere:",
+   "enunciado": "Seriografia em criança de 1 ano: o contraste desenha um saco dentro da 2ª para a 3ª porção do duodeno, contornado por linha clara. O nome da lesão é:",
    "opcoes": [
     "Membrana duodenal",
+    "Divertículo de Meckel",
     "Pâncreas anular",
-    "Úlcera duodenal",
-    "Volvo"
+    "Hematoma da parede",
+    "Úlcera"
    ],
    "correta": 0,
-   "explicacao": "Membrana que se projeta distalmente.",
+   "explicacao": "A **biruta** é a membrana com pequeno furo esticada pela peristalse. Pode aparecer **tarde**. A **papila** costuma ficar perto da membrana: risco na cirurgia. **Hematoma** dá mola enrolada.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Vômito bilioso em recém-nascido deve ser considerado até prova em contrário:",
+   "enunciado": "Recém-nascido de 4 dias, bem até ontem, vomita verde. Abdome mole e radiografia normal. A conduta é:",
    "opcoes": [
-    "Má rotação com volvo do intestino médio",
-    "Refluxo fisiológico",
-    "Estenose do piloro",
-    "Gastroenterite viral"
+    "Estudo da rotação já",
+    "Alta com retorno",
+    "Antirrefluxo",
+    "Repetir a radiografia em 12 h",
+    "Fórmula hidrolisada"
    ],
    "correta": 0,
-   "explicacao": "Risco de necrose de todo o intestino médio.",
+   "explicacao": "**Volvo** até prova em contrário. Radiografia e exame físico **normais** não afastam no início. Distensão, sangue e choque são **tardios**. US do **redemoinho** ou seriografia.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Posição normal da junção duodenojejunal na seriografia:",
+   "enunciado": "Seriografia: na frontal, a junção duodenojejunal está à esquerda da coluna, no nível do bulbo. Por que olhar ainda o perfil?",
    "opcoes": [
-    "À esquerda do pedículo vertebral esquerdo, na altura do bulbo duodenal",
-    "À direita da coluna",
-    "Na pelve",
-    "Na linha média abaixo de L4"
+    "Ver se o duodeno corre atrás",
+    "Ver o tamanho do ceco",
+    "Medir o piloro",
+    "Ver a vesícula",
+    "Ver o reto"
    ],
    "correta": 0,
-   "explicacao": "No perfil, duodeno retroperitoneal (posterior).",
+   "explicacao": "No perfil, 2ª, 3ª e 4ª porções ficam **posteriores** (retroperitoneais). Duodeno que vem para a **frente** sugere má rotação mesmo com frontal duvidosa. Sonda e alças **deslocam** a junção.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Aspecto do duodeno em 'saca-rolhas' na seriografia indica:",
+   "enunciado": "Seriografia: o contraste desce em espiral pela 3ª porção do duodeno e afila. Em qual eixo o intestino está girando?",
    "opcoes": [
-    "Volvo do intestino médio",
-    "Membrana duodenal",
-    "Pâncreas anular",
-    "Duodeno normal"
+    "Artéria mesentérica superior",
+    "Artéria mesentérica inferior",
+    "Tronco celíaco",
+    "Veia porta",
+    "Úraco"
    ],
    "correta": 0,
-   "explicacao": "Corkscrew.",
+   "explicacao": "O **saca-rolhas** é o duodeno e jejuno torcidos no pedículo da **mesentérica superior**. Obstrução em **bico** também ocorre. Leva a cirurgia **imediata**.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Sinal do redemoinho no US neonatal significa:",
+   "enunciado": "US com Doppler no epigástrio de neonato: a veia dá voltas em torno da artéria no sentido horário. Qual dado do mesmo exame falaria em sofrimento da alça?",
    "opcoes": [
-    "VMS e mesentério girando em torno da AMS: volvo",
-    "Intussuscepção",
-    "Duplicação intestinal",
-    "Estenose do piloro"
+    "Parede sem fluxo",
+    "Fígado homogêneo",
+    "Piloro de 2 mm",
+    "Bexiga cheia",
+    "Rim à esquerda"
    ],
    "correta": 0,
-   "explicacao": "Whirlpool sign.",
+   "explicacao": "O **redemoinho** é volvo. Alças **dilatadas**, parede espessa ou sem **fluxo** e líquido livre sugerem isquemia. Não atrasar a cirurgia para medir.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Relação normal entre AMS e VMS no US:",
+   "enunciado": "US em bebê sem sintomas: veia mesentérica à esquerda da artéria. O laudo deve dizer:",
    "opcoes": [
-    "VMS à direita da AMS",
-    "VMS à esquerda da AMS",
-    "VMS posterior à aorta",
-    "Ambas na linha média sobrepostas"
+    "Sugere má rotação; confirmar",
+    "Confirma volvo",
+    "É normal",
+    "Exclui má rotação",
+    "Indica cirurgia sem mais exames"
    ],
    "correta": 0,
-   "explicacao": "Inversão sugere má rotação (não é absoluta).",
+   "explicacao": "O normal é a veia à **direita**. **Inversão** sugere má rotação, mas não é absoluta. Confirmar pela **3ª porção** do duodeno na US ou por **seriografia**.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Achado ultrassonográfico que, quando presente, exclui má rotação com boa confiabilidade:",
+   "enunciado": "US de lactente que vomita: a 3ª porção do duodeno passa entre a aorta e a artéria mesentérica. A probabilidade de má rotação fica:",
    "opcoes": [
-    "3ª porção do duodeno entre aorta e AMS (retromesentérica)",
-    "Ceco na fossa ilíaca direita",
-    "Estômago distendido",
-    "Ascite"
+    "Muito baixa",
+    "Muito alta",
+    "Igual à de antes",
+    "Cerca de metade",
+    "Impossível de estimar"
    ],
    "correta": 0,
-   "explicacao": "A posição do ceco é variável e não basta.",
+   "explicacao": "Duodeno **retromesentérico** indica rotação normal, com raras exceções. Em 2025 (Nguyen), posição **intraperitoneal** da 3ª porção teve acurácia de 98% para má rotação. **Ceco** é variável.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
@@ -250,99 +265,107 @@
    }
   },
   {
-   "enunciado": "Cirurgia de Ladd inclui:",
+   "enunciado": "Enema de criança operada de má rotação: todo o cólon à esquerda, sem apêndice. O achado é:",
    "opcoes": [
-    "Destorção do volvo, secção das bandas, alargamento do mesentério e apendicectomia",
-    "Gastrostomia isolada",
-    "Anastomose duodenojejunal apenas",
-    "Colostomia"
+    "Esperado após Ladd",
+    "Novo volvo",
+    "Hérnia interna",
+    "Colectomia prévia",
+    "Erro da cirurgia"
    ],
    "correta": 0,
-   "explicacao": "O ceco fica à esquerda após a cirurgia.",
+   "explicacao": "Ladd: destorcer, cortar **bandas**, **alargar** o mesentério e tirar o **apêndice**. O delgado fica à direita e o cólon, à esquerda. O intestino segue **não rodado**.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "'Tripla bolha' na radiografia neonatal sugere:",
+   "enunciado": "Radiografia de recém-nascido: três bolhas de ar no alto do abdome e nada abaixo. Diferente da dupla bolha, a causa principal é:",
    "opcoes": [
-    "Atresia jejunal proximal",
-    "Atresia duodenal",
-    "Hirschsprung",
-    "Íleo meconial"
+    "Isquemia no feto",
+    "Falta de recanalização",
+    "Pâncreas anular",
+    "Trissomia do 21",
+    "Músculo do piloro grosso"
    ],
    "correta": 0,
-   "explicacao": "Estômago, duodeno e jejuno proximal dilatados.",
+   "explicacao": "**Tripla bolha**: **atresia jejunal** proximal, por acidente **vascular**. Ligação com **Down** é rara. Outras atresias podem estar mais **abaixo**: o cirurgião testa todo o delgado.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Causa das atresias jejunoileais:",
+   "enunciado": "Atresia do jejuno, com delgado enrolado em volta de um vaso, como casca de maçã. A artéria que se ocluiu no feto foi:",
    "opcoes": [
-    "Evento vascular intrauterino",
-    "Falha de recanalização do lúmen",
-    "Infecção viral",
-    "Fibrose cística sempre"
+    "Mesentérica superior",
+    "Mesentérica inferior",
+    "Celíaca",
+    "Umbilical",
+    "Renal"
    ],
    "correta": 0,
-   "explicacao": "Por isso costumam ser isoladas (ao contrário da duodenal).",
+   "explicacao": "Atresias **jejunoileais** vêm de isquemia. Na **casca de maçã** (tipo IIIb), o ramo da **mesentérica superior** falta, e o íleo vive de colateral. Risco de intestino **curto**.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Microcólon no enema neonatal indica:",
+   "enunciado": "Recém-nascido distendido. O enema mostra cólon todo fino, menor que 1 cm. O contraste não passa do íleo final. Onde está o bloqueio?",
    "opcoes": [
-    "Obstrução ileal distal (atresia ileal ou íleo meconial)",
-    "Hirschsprung de segmento curto",
-    "Síndrome do cólon esquerdo pequeno",
-    "Normalidade"
+    "Íleo distal",
+    "Duodeno",
+    "Jejuno proximal",
+    "Reto",
+    "Piloro"
    ],
    "correta": 0,
-   "explicacao": "Cólon não usado.",
+   "explicacao": "**Microcólon** é cólon **sem uso**: atresia do **íleo** ou **íleo meconial**. Na obstrução **alta**, suco e células chegam, e o cólon é quase normal. **Aganglionose** total é diferencial.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Íleo meconial é marcador precoce de:",
+   "enunciado": "Recém-nascido com íleo entupido por mecônio grosso. O teste para a doença de base procura mutação no gene:",
    "opcoes": [
-    "Fibrose cística",
-    "Síndrome de Down",
-    "Hipotireoidismo",
-    "Diabetes materno"
+    "CFTR",
+    "RET",
+    "HFE",
+    "APC",
+    "STK11"
    ],
    "correta": 0,
-   "explicacao": "Mecônio espesso no íleo distal.",
+   "explicacao": "O **íleo meconial** é a primeira manifestação da **fibrose cística** em 10 a 20% dos casos. Teste do **suor**, tripsina e genética. **RET**: Hirschsprung.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Achado radiográfico típico do íleo meconial:",
+   "enunciado": "Obstrução baixa em neonato. Que aspecto da radiografia pende para íleo meconial, e não atresia do íleo?",
    "opcoes": [
-    "Muitas alças dilatadas com poucos níveis e mecônio 'bolhoso' no QID",
-    "Dupla bolha",
-    "Pneumatose",
-    "Abdome sem gás"
+    "Bolhas finas à direita, embaixo",
+    "Muitos níveis de líquido",
+    "Dupla bolha no epigástrio",
+    "Gás no reto",
+    "Gás na porta"
    ],
    "correta": 0,
-   "explicacao": "Mecônio espesso não forma níveis.",
+   "explicacao": "Mecônio com ar dá aspecto **bolhoso** (Neuhauser) e, por ser **grosso**, forma **poucos níveis**. Calibre das alças **varia**. Enema: microcólon com **pelotas** no íleo.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Enema hiperosmolar hidrossolúvel no íleo meconial não complicado:",
+   "enunciado": "Íleo meconial sem perfuração. Antes do enema com contraste hiperosmolar, qual cuidado é essencial?",
    "opcoes": [
-    "Pode ser terapêutico",
-    "É contraindicado sempre",
-    "É feito com bário",
-    "Serve só para Hirschsprung"
+    "Hidratar bem",
+    "Dar laxante",
+    "Sedar com propofol",
+    "Restringir líquidos",
+    "Dar bário por boca"
    ],
    "correta": 0,
-   "explicacao": "Atenção a hidratação e risco de perfuração.",
+   "explicacao": "O contraste **puxa água** para a luz e solta o mecônio, mas pode causar **desidratação** e choque. Perfuração é risco. Sucesso variável; repetir se avançou. Com **complicação**: cirurgia.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Radiografia de recém-nascido com grande massa que desloca as alças, com fina calcificação periférica. Diagnóstico:",
+   "enunciado": "Observe a radiografia com massa de casca calcificada. A casca de cálcio mostra que a perfuração ocorreu:",
    "opcoes": [
-    "Pseudocisto meconial (peritonite meconial)",
-    "Neuroblastoma",
-    "Teratoma sacrococcígeo",
-    "Hidronefrose"
+    "Antes do parto",
+    "Durante o parto",
+    "Horas após o parto",
+    "Após o enema",
+    "Na primeira mamada"
    ],
    "correta": 0,
-   "explicacao": "Perfuração intrauterina; aqui por atresia do íleo terminal, segundo o autor.",
+   "explicacao": "O mecônio **estéril** no peritônio inflama e **calcifica** em dias. **Pseudocisto**: perfuração contida. Causas: **atresia**, volvo, íleo meconial. Investigar **fibrose cística**.",
    "ref": "Gore & Levine — Radiologia GI neonatal",
    "img": {
     "src": "img/rx_cisto_meconial_atresia_ileal.jpg",
@@ -353,39 +376,42 @@
    }
   },
   {
-   "enunciado": "Calcificações peritoneais e escrotais num recém-nascido sugerem:",
+   "enunciado": "Recém-nascido com escroto endurecido. A radiografia mostra cálcio no escroto e no abdome. Que caminho o mecônio usou?",
    "opcoes": [
-    "Peritonite meconial",
-    "Enterocolite necrosante",
-    "Hirschsprung",
-    "Estenose do piloro"
+    "Conduto peritônio-vaginal",
+    "Canal femoral",
+    "Úraco",
+    "Artéria umbilical",
+    "Uretra"
    ],
    "correta": 0,
-   "explicacao": "Perfuração intestinal intrauterina.",
+   "explicacao": "**Peritonite meconial**: o mecônio passa pelo **processo vaginal** aberto. Se a perfuração já **fechou** e o bebê evacua, só se observa. Diferencial: **teratoma** e neuroblastoma calcificados.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Síndrome do cólon esquerdo pequeno associa-se a:",
+   "enunciado": "Recém-nascido de mãe diabética não evacua. Enema: cólon fino até a flexura esplênica e largo acima. Após o enema, o esperado é:",
    "opcoes": [
-    "Filho de mãe diabética",
-    "Síndrome de Down",
-    "Fibrose cística obrigatória",
-    "Prematuridade extrema"
+    "Melhora em dias",
+    "Colostomia",
+    "Recidiva por anos",
+    "Perfuração",
+    "Volvo"
    ],
    "correta": 0,
-   "explicacao": "Também sulfato de magnésio materno; calibre reduzido até a flexura esplênica.",
+   "explicacao": "É a síndrome do **cólon esquerdo pequeno**, por imaturidade. Ligada a **diabetes** materno e sulfato de **magnésio**. O enema trata. Se não melhora: biópsia para **Hirschsprung**.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Diagnóstico definitivo da doença de Hirschsprung:",
+   "enunciado": "Enema com zona de transição típica no sigmoide. Antes da cirurgia, ainda se exige:",
    "opcoes": [
-    "Biópsia retal (ausência de células ganglionares)",
-    "Enema contrastado",
-    "Radiografia simples",
-    "Manometria isolada sempre"
+    "Biópsia do reto",
+    "Nova radiografia",
+    "TC",
+    "Cintilografia",
+    "Arteriografia"
    ],
    "correta": 0,
-   "explicacao": "O enema sugere e mapeia a zona de transição.",
+   "explicacao": "Falta de células **ganglionares** e troncos nervosos grossos na biópsia por **sucção**. A zona vista no enema pode **não coincidir** com a real: confirma-se também na cirurgia.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
@@ -409,39 +435,42 @@
    }
   },
   {
-   "enunciado": "Índice retossigmoide no Hirschsprung:",
+   "enunciado": "Enema em perfil: reto de 2 cm e sigmoide de 4 cm. O índice retossigmoide é 0,5. Interpretação:",
    "opcoes": [
-    "Invertido (reto menor que o sigmoide, < 1)",
-    "Normal (> 1)",
-    "Sempre igual a 1",
-    "Não se aplica"
+    "Sugere Hirschsprung",
+    "Normal",
+    "Sugere constipação simples",
+    "Sugere colite",
+    "Sugere atresia anal"
    ],
    "correta": 0,
-   "explicacao": "Normalmente o reto é o segmento mais largo.",
+   "explicacao": "O **reto** deve ser a parte mais **larga**: índice **≥ 1**. Abaixo de 1 sugere aganglionose. Na **constipação** funcional, o reto é **grande** até o ânus.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Na aganglionose cólica total, o enema:",
+   "enunciado": "Recém-nascido com obstrução baixa. Enema: cólon de calibre normal, curto, de cantos arredondados e com refluxo ao íleo dilatado. Hipótese a não descartar:",
    "opcoes": [
-    "Pode ser normal ou mostrar cólon curto, sem zona de transição",
-    "Sempre mostra zona de transição no sigmoide",
-    "Mostra dupla bolha",
-    "Mostra pneumatose"
+    "Aganglionose de todo o cólon",
+    "Atresia da 2ª porção do duodeno",
+    "Proctocolite por leite de vaca",
+    "Pólipo juvenil",
+    "Estenose do piloro"
    ],
    "correta": 0,
-   "explicacao": "Enema normal não exclui.",
+   "explicacao": "O cólon em **\"ponto de interrogação\"** sugere aganglionose **total**, sem zona de transição. O enema pode ser **normal**. **Biópsia** decide. Mais ligada a mutação do **RET**.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Ilustração de doença de Hirschsprung. Segmento sempre acometido:",
+   "enunciado": "Observe a ilustração do Hirschsprung. No local estreito, a parede não relaxa porque faltam neurônios nos plexos:",
    "opcoes": [
-    "Reto (a aganglionose começa no reto e se estende proximalmente)",
-    "Ceco",
-    "Duodeno",
-    "Íleo terminal isoladamente"
+    "De Meissner e Auerbach",
+    "Celíaco e hipogástrico",
+    "Só o de Meissner",
+    "Pudendo e sacral",
+    "Vagal e frênico"
    ],
    "correta": 0,
-   "explicacao": "Forma retossigmoide é a mais comum.",
+   "explicacao": "Faltam gânglios na **submucosa** e no plexo **mioentérico**. O reto é **sempre** atingido; a doença sobe de forma **contínua**. Curta em 75 a 80%.",
    "ref": "Gore & Levine — Radiologia GI neonatal",
    "img": {
     "src": "img/dg_hirschsprung.jpg",
@@ -452,39 +481,42 @@
    }
   },
   {
-   "enunciado": "Complicação grave do Hirschsprung:",
+   "enunciado": "Criança operada de Hirschsprung tem distensão, febre e diarreia explosiva. Radiografia: alças largas, com corte do gás na pelve. A conduta é:",
    "opcoes": [
-    "Enterocolite associada",
-    "Intussuscepção",
-    "Estenose do piloro",
-    "Colangite"
+    "Antibiótico e lavagem do reto",
+    "Enema opaco para rever a sutura",
+    "Antidiarreico e dieta com fibra",
+    "Colonoscopia com biópsia",
+    "Seriografia do delgado"
    ],
    "correta": 0,
-   "explicacao": "Distensão, diarreia, irregularidade mucosa.",
+   "explicacao": "É **enterocolite** associada, principal causa de morte, antes ou **depois** da cirurgia. O **enema** é contraindicado. O gás que para na borda da pelve é o sinal do **corte**.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Na malformação anorretal, radiografia em perfil em decúbito ventral após ~24 h serve para:",
+   "enunciado": "Menino sem ânus. Radiografia de bruços após 24 h: o gás para bem acima da linha pubococcígea. Há mecônio na urina. A abordagem inicial é:",
    "opcoes": [
-    "Estimar a distância do coto retal ao períneo",
-    "Avaliar o esôfago",
-    "Procurar pneumatose",
-    "Medir o piloro"
+    "Colostomia",
+    "Correção pelo períneo já",
+    "Dilatação do ânus",
+    "Enema",
+    "Observar"
    ],
    "correta": 0,
-   "explicacao": "Classificação alta/intermediária/baixa.",
+   "explicacao": "Coto **alto** com fístula à **uretra** ou bexiga: colostomia e, depois, colostograma. Coto **baixo**: correção perineal. Esperar **24 h** para o gás chegar. US da **medula** e rins.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Radiografia de prematuro com distensão: pneumatose intestinal e gás intra-hepático. Diagnóstico:",
+   "enunciado": "Observe a radiografia do prematuro com gás na parede e no fígado. Na classificação de Bell, sem gás livre, o estágio é:",
    "opcoes": [
-    "Enterocolite necrosante",
-    "Íleo meconial",
-    "Hirschsprung",
-    "Atresia duodenal"
+    "II",
+    "I",
+    "III B",
+    "0",
+    "IV"
    ],
    "correta": 0,
-   "explicacao": "Pneumatose e gás portal.",
+   "explicacao": "**Pneumatose** e gás **portal** fazem estágio **II**. **Pneumoperitônio** é **IIIB**. O I tem só sinais vagos. Gás portal sozinho não obriga cirurgia. US mostra **bolhas** na porta.",
    "ref": "Gore & Levine — Radiologia GI neonatal",
    "img": {
     "src": "img/rx_nec_pneumatose.jpg",
@@ -495,75 +527,81 @@
    }
   },
   {
-   "enunciado": "Na ECN, a indicação cirúrgica clássica na radiografia é:",
+   "enunciado": "Prematuro com enterocolite tem radiografias a cada 6 horas. Qual mudança indica cirurgia de forma clara?",
    "opcoes": [
-    "Pneumoperitônio",
-    "Pneumatose isolada",
-    "Distensão leve",
-    "Gás no reto"
+    "Gás livre",
+    "Menos pneumatose",
+    "Gás no reto",
+    "Alça móvel",
+    "Sonda no jejuno"
    ],
    "correta": 0,
-   "explicacao": "Indica perfuração.",
+   "explicacao": "**Pneumoperitônio** é **perfuração**. **Alça fixa** e dilatada por 24 h ou mais e piora clínica são indicações **relativas**. Pneumatose que some pode ser melhora ou **necrose**.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Sinais de pneumoperitônio no neonato em decúbito dorsal:",
+   "enunciado": "Neonato em ventilação, não pode ser virado. A radiografia deitada é duvidosa para gás livre. Qual incidência pedir?",
    "opcoes": [
-    "Sinal da bola de futebol, sinal de Rigler e ligamento falciforme visível",
-    "Dupla bolha",
-    "Pneumatose linear",
-    "Sinal do redemoinho"
+    "Perfil com raio horizontal",
+    "Frontal em expiração",
+    "Oblíqua do tórax",
+    "Frontal com mais dose",
+    "Perfil da coluna"
    ],
    "correta": 0,
-   "explicacao": "Confirmar com decúbito lateral esquerdo ou perfil com raio horizontal.",
+   "explicacao": "Com o bebê deitado de costas e raio **horizontal**, o gás sobe e fica à frente do fígado, em triângulos. Na frontal: **bola de futebol**, **Rigler**, **falciforme**. US também vê.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Achado de US que favorece ECN grave:",
+   "enunciado": "Prematuro com enterocolite, radiografia inalterada. US: alça com parede de 0,8 mm, sem Doppler, e líquido com ecos. O que isso acrescenta?",
    "opcoes": [
-    "Perda da perfusão da parede ao Doppler e ascite complexa",
-    "Parede com 2 mm e peristalse normal",
-    "Ausência de líquido",
-    "Fezes no reto"
+    "Necrose provável",
+    "Cura",
+    "Fase inicial leve",
+    "Volvo sigmoide",
+    "Íleo meconial"
    ],
    "correta": 0,
-   "explicacao": "Afinamento da parede e ausência de fluxo sugerem necrose.",
+   "explicacao": "Primeiro a parede **engrossa** e fica vermelha ao Doppler; depois **afina** e perde fluxo: **necrose**. **Líquido** com ecos sugere perfuração sem gás livre.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Sequela tardia típica da ECN:",
+   "enunciado": "Bebê de 2 meses, ex-prematuro, teve enterocolite tratada sem cirurgia. Agora distende e vomita. Qual exame mostra a causa mais provável?",
    "opcoes": [
-    "Estenose do cólon",
-    "Atresia de esôfago",
-    "Pâncreas anular",
-    "Má rotação"
+    "Enema",
+    "Seriografia do esôfago",
+    "Cintilografia com DMSA",
+    "US do piloro",
+    "Mielografia"
    ],
    "correta": 0,
-   "explicacao": "Detectada por enema semanas depois.",
+   "explicacao": "**Estenose** ocorre em 10 a 30%, sobretudo no **cólon esquerdo**, semanas depois. O **enema** mapeia, inclusive antes de fechar estoma. Podem ser **várias**.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Gastrosquise x onfalocele:",
+   "enunciado": "Recém-nascido com alças para fora, sem saco, à direita do umbigo. Comparado ao defeito com saco, espera-se menos:",
    "opcoes": [
-    "Gastrosquise: à direita do umbigo, sem membrana; onfalocele: central, com membrana",
-    "Gastrosquise tem membrana",
-    "Onfalocele é sempre isolada",
-    "Ambas à direita do umbigo"
+    "Anomalia cromossômica",
+    "Atresia intestinal",
+    "Mãe jovem",
+    "Alça espessada",
+    "Íleo prolongado"
    ],
    "correta": 0,
-   "explicacao": "Onfalocele associa-se a anomalias cromossômicas e cardíacas.",
+   "explicacao": "**Gastrosquise**: isolada, com **atresia** em cerca de 10%. **Onfalocele**: central, com **membrana**, fígado às vezes, e ligação com **trissomias** e coração.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   },
   {
-   "enunciado": "Estenose hipertrófica do piloro: idade típica e critério de espessura muscular no US:",
+   "enunciado": "Menino de 5 semanas vomita em jato sem bile. US: músculo de 2,5 mm e canal que não abre em 10 minutos. A conduta é:",
    "opcoes": [
-    "2-8 semanas; ≥ 3 mm",
-    "Primeiro dia de vida; ≥ 1 mm",
-    "6 meses; ≥ 10 mm",
-    "Adolescência; ≥ 5 mm"
+    "Repetir a US em dias",
+    "Operar já",
+    "Descartar a doença",
+    "TC",
+    "Endoscopia"
    ],
    "correta": 0,
-   "explicacao": "Vômitos em jato não biliosos.",
+   "explicacao": "Critério: músculo **≥ 3 mm** e canal **≥ 15 mm**. Valor **limite** com quadro típico pode ser doença em **evolução** ou pilorospasmo. Hidratar e **repetir**.",
    "ref": "Gore & Levine — Radiologia GI neonatal"
   }
  ],
