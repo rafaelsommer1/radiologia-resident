@@ -36,15 +36,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Esofagograma (imagem) de paciente imunodeprimido com odinofagia: enduração, peristalse reduzida e nichos de bário em úlceras. Agente mais provável, por ser o mais comum:",
+   "enunciado": "Observe o esofagograma com úlceras e enduração. O paciente começou fluconazol e não melhorou em 5 dias. A conduta é:",
    "opcoes": [
-    "Candida",
-    "Citomegalovírus",
-    "Tuberculose",
-    "HPV"
+    "Endoscopia com biópsia",
+    "Dobrar por 30 dias",
+    "Trocar por antiácido",
+    "Dilatar",
+    "Radioterapia"
    ],
    "correta": 0,
-   "explicacao": "Candida é a causa mais comum de esofagite infecciosa.",
+   "explicacao": "***Candida*** é a mais comum, mas falha em **3 a 7 dias** pede **endoscopia**: **CMV**, **herpes**, resistência. Pode haver mais de um agente.",
    "ref": "Gore & Levine — Esofagites infecciosas",
    "img": {
     "src": "img/rf_esofagite_candida.jpg",
@@ -55,111 +56,120 @@
    }
   },
   {
-   "enunciado": "Agente mais comum de esofagite infecciosa:",
+   "enunciado": "Odinofagia em três pacientes imunodeprimidos sem exame feito. O agente mais provável em todos é:",
    "opcoes": [
     "Candida albicans",
-    "Herpes simples",
     "Citomegalovírus",
-    "Mycobacterium tuberculosis"
+    "Herpes simples",
+    "Aspergillus",
+    "Micobactéria"
    ],
    "correta": 0,
-   "explicacao": "Seguido de HSV e CMV.",
+   "explicacao": "Ordem: ***Candida***, **herpes**, **CMV**. Por isso o tratamento **empírico** com fluconazol é aceito na aids sem úlcera conhecida.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Achado clássico da esofagite por Candida no duplo contraste:",
+   "enunciado": "Placas no duplo contraste. O que mais favorece Candida e não esofagite de refluxo?",
    "opcoes": [
-    "Placas lineares discretas, longitudinais, separadas por mucosa normal",
-    "Úlcera única gigante distal",
-    "Pregas transversais finas",
-    "Estenose longa lisa"
+    "Mucosa normal entre as placas",
+    "Início na junção",
+    "Hérnia associada",
+    "Úlcera posterior única",
+    "Pregas grossas distais"
    ],
    "correta": 0,
-   "explicacao": "Terço superior e médio.",
+   "explicacao": "**Placas** discretas, no **eixo** do esôfago, terços superior e médio. **Refluxo**: granular **contínuo**, distal. **Acantose**: nódulos redondos, sem sintoma.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Esôfago 'felpudo' (shaggy esophagus) é típico de:",
+   "enunciado": "Esofagograma com contorno todo serrilhado e aspecto felpudo. O teste que se impõe, se ainda não feito, é:",
    "opcoes": [
-    "Candidíase avançada, sobretudo na AIDS",
-    "Acantose glicogênica",
-    "Herpes em imunocompetente",
-    "Esôfago felino"
+    "HIV",
+    "TSH",
+    "Glicose só",
+    "Hepatite A",
+    "PSA"
    ],
    "correta": 0,
-   "explicacao": "Pseudomembranas confluentes.",
+   "explicacao": "**Shaggy**: placas e **pseudomembranas** confluentes com bário entre elas. Típico de **aids** avançada. Úlceras verdadeiras podem estar ocultas.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Sobre candidíase oral e esofagite por Candida:",
+   "enunciado": "Aids e dor ao engolir. A boca está limpa. O residente descarta Candida. Isso está:",
    "opcoes": [
-    "A ausência de sapinho não exclui a esofagite",
-    "Sapinho está sempre presente",
-    "Sapinho exclui esofagite por CMV",
-    "Sapinho só ocorre em diabéticos"
+    "Errado; a boca pode estar limpa",
+    "Certo; a boca sempre tem placa",
+    "Certo; Candida não dói",
+    "Errado; a dor é do CMV",
+    "Certo; precisa de febre"
    ],
    "correta": 0,
-   "explicacao": "Parte considerável não tem candidíase oral.",
+   "explicacao": "Cerca de **25%** ou mais **não** têm sapinho. Já sapinho **com** odinofagia aumenta muito a chance. Tratar e reavaliar.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Fator de risco local para esofagite por Candida em imunocompetente:",
+   "enunciado": "Mulher com HIV negativo e acalasia tem placas no esôfago. O fator que levou à Candida é:",
    "opcoes": [
-    "Estase esofágica (acalasia, esclerodermia)",
-    "Hérnia de hiato pequena",
-    "Anel de Schatzki",
-    "Divertículo de tração"
+    "Estase",
+    "Refluxo",
+    "Alergia",
+    "Varizes",
+    "Radiação"
    ],
    "correta": 0,
-   "explicacao": "Estase favorece colonização.",
+   "explicacao": "**Estase**: acalasia, **esclerodermia**, estenose. Esvaziar o esôfago evita recidiva. Também corticoide **inalado** e diabetes.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Medicamento associado a candidíase esofágica em pacientes sem HIV:",
+   "enunciado": "Pessoa sem HIV com candidíase esofágica. No estudo de Kimchy (2023), que uso crônico foi mais comum que nos controles?",
    "opcoes": [
-    "Inibidor de bomba de prótons e corticoides",
-    "Paracetamol",
-    "Estatinas",
-    "Betabloqueadores"
+    "Inibidor de bomba de prótons",
+    "Losartana",
+    "Metformina",
+    "Estatina",
+    "Hormônio da tireoide"
    ],
    "correta": 0,
-   "explicacao": "Kimchy 2023.",
+   "explicacao": "**48% x 30%**. Também **corticoide** (35% x 17%), refluxo e **transplante**. 177 pacientes de vários centros. Associação **não** prova causa.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Paciente com esofagite eosinofílica em budesonida desenvolve odinofagia; placas no esofagograma sugerem:",
+   "enunciado": "Esofagite eosinofílica em uso de budesonida; nova odinofagia e placas longas. Em Spinelli (2026), isso ocorreu em 15%. A conduta é:",
    "opcoes": [
-    "Candidíase esofágica",
-    "Progressão para carcinoma",
-    "Acantose glicogênica",
-    "Esôfago de Barrett"
+    "Antifúngico",
+    "Subir a budesonida",
+    "Dilatar",
+    "Trocar a dieta",
+    "Suspender tudo para sempre"
    ],
    "correta": 0,
-   "explicacao": "15% em Spinelli 2026.",
+   "explicacao": "***Candida*** pelo corticoide **tópico**. **Antiácido** em dose alta foi possível fator de risco. Rever dose e técnica; enxaguar a boca.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Tratamento de primeira linha da esofagite por Candida:",
+   "enunciado": "Candidíase do esôfago tratada com nistatina bochechada, sem melhora. O motivo é que:",
    "opcoes": [
-    "Fluconazol sistêmico",
-    "Nistatina tópica isolada",
-    "Aciclovir",
-    "Ganciclovir"
+    "É preciso droga sistêmica",
+    "A dose era alta",
+    "O fungo é viral",
+    "Falta corticoide",
+    "A nistatina causa placas"
    ],
    "correta": 0,
-   "explicacao": "Tópicos não bastam (IDSA).",
+   "explicacao": "**Fluconazol** 200 a 400 mg por **14 a 21 dias**. Resistente: itraconazol, voriconazol ou **equinocandina**. **Tópico** só na boca.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Endoscopia (imagem) com placas brancas aderidas à mucosa esofágica. O escovado deve mostrar:",
+   "enunciado": "Observe a endoscopia com placas aderidas. Achar só leveduras, sem invasão, pode significar:",
    "opcoes": [
-    "Hifas e pseudo-hifas",
-    "Inclusões em olho de coruja",
-    "Células multinucleadas com Cowdry A",
-    "Granulomas caseosos"
+    "Colonização",
+    "Infecção certa",
+    "Herpes",
+    "Câncer",
+    "Barrett"
    ],
    "correta": 0,
-   "explicacao": "Candidíase esofágica.",
+   "explicacao": "**Hifas** e pseudo-hifas no epitélio indicam **infecção**. Leveduras soltas: contaminação da boca. **Biópsia** junto do escovado se dúvida.",
    "ref": "Gore & Levine — Esofagites infecciosas",
    "img": {
     "src": "img/endo_esofagite_candida.jpg",
@@ -170,15 +180,16 @@
    }
   },
   {
-   "enunciado": "Esofagograma (imagem): múltiplas pequenas bolsas de bário na parede do esôfago. Diagnóstico:",
+   "enunciado": "Observe as pequenas bolsas na parede. A cultura deu Candida. O papel do fungo é, em geral, de:",
    "opcoes": [
-    "Pseudodiverticulose intramural",
-    "Esofagite herpética",
-    "Varizes",
-    "Esôfago felino"
+    "Colonizador",
+    "Causa única",
+    "Tumor",
+    "Contaminante do bário",
+    "Marcador de HIV"
    ],
    "correta": 0,
-   "explicacao": "Ductos dilatados das glândulas submucosas.",
+   "explicacao": "Nasce de ductos dilatados por **inflamação** e **estenose**. ***Candida*** em metade, por **estase**. Tratar a estenose resolve a disfagia.",
    "ref": "Gore & Levine — Esofagites infecciosas",
    "img": {
     "src": "img/rx_pseudodiverticulose_esofago.jpg",
@@ -189,51 +200,55 @@
    }
   },
   {
-   "enunciado": "Pseudodiverticulose intramural associa-se principalmente a:",
+   "enunciado": "Pseudodiverticulose em segmento curto do terço distal. O achado associado mais provável nesse nível é:",
    "opcoes": [
-    "Estenose (geralmente péptica)",
-    "Varizes",
-    "Acalasia tipo II",
-    "Divertículo de Zenker"
+    "Estenose péptica",
+    "Zenker",
+    "Acalasia",
+    "Divertículo de tração",
+    "Fístula aórtica"
    ],
    "correta": 0,
-   "explicacao": "Candida coexiste com frequência, mas não é a causa.",
+   "explicacao": "**Focal** e distal: **estenose péptica**. **Difusa**: Candida, diabetes, álcool. Excluir **câncer** na estenose.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Segundo agente mais frequente de esofagite infecciosa:",
+   "enunciado": "Transplantado de medula com vesículas no lábio e dor ao engolir. O agente mais provável no esôfago é:",
    "opcoes": [
     "Herpes simples",
-    "Citomegalovírus",
-    "Tuberculose",
-    "Histoplasma"
+    "Candida",
+    "CMV",
+    "HIV",
+    "Tuberculose"
    ],
    "correta": 0,
-   "explicacao": "Também acomete imunocompetentes.",
+   "explicacao": "O **herpes** é o segundo em frequência. Lesão no **lábio** ajuda. Úlceras **pequenas** com halo. **Aciclovir** logo. CMV: mais tarde, maiores.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Múltiplas úlceras pequenas, puntiformes ou estreladas, com halo de edema e mucosa normal entre elas, no terço médio de jovem imunocompetente:",
+   "enunciado": "Jovem sadio, febre e odinofagia súbita. Úlceras estreladas com halo no terço médio. A evolução esperada é:",
    "opcoes": [
-    "Esofagite herpética",
-    "Esofagite por CMV",
-    "Candidíase",
-    "Carcinoma superficial"
+    "Cura em 1 a 2 semanas",
+    "Estenose certa",
+    "Câncer",
+    "Fístula",
+    "Morte frequente"
    ],
    "correta": 0,
-   "explicacao": "Padrão sugestivo de HSV.",
+   "explicacao": "**Herpes** no **imunocompetente**: curso **autolimitado**, às vezes após contato. Aciclovir encurta se grave. Diferencial: **comprimido**.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Endoscopia (imagem) de esofagite herpética. Onde biopsiar?",
+   "enunciado": "Observe a endoscopia do herpes. A amostra colhida só do fundo da úlcera deu negativa. Isso ocorre porque o vírus está no:",
    "opcoes": [
-    "Na borda da úlcera (epitélio escamoso)",
-    "Na base da úlcera",
-    "Na mucosa gástrica",
-    "Na submucosa profunda"
+    "Epitélio escamoso da borda",
+    "Endotélio do fundo",
+    "Músculo",
+    "Nervo",
+    "Muco"
    ],
    "correta": 0,
-   "explicacao": "O HSV infecta o epitélio.",
+   "explicacao": "**Herpes**: **borda**. **CMV**: **fundo** (endotélio, fibroblasto). Sem saber qual é, colher **dos dois**. PCR ajuda.",
    "ref": "Gore & Levine — Esofagites infecciosas",
    "img": {
     "src": "img/endo_esofagite_herpes.jpg",
@@ -244,303 +259,328 @@
    }
   },
   {
-   "enunciado": "Histologia característica do HSV:",
-   "opcoes": [
-    "Inclusões intranucleares Cowdry A e células multinucleadas",
-    "Inclusões em olho de coruja em endotélio",
-    "Hifas septadas",
-    "Granulomas caseosos"
-   ],
-   "correta": 0,
-   "explicacao": "Biópsia da borda da úlcera.",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Lesão inicial da esofagite herpética que precede as úlceras:",
-   "opcoes": [
-    "Vesículas",
-    "Placas brancas",
-    "Pólipos",
-    "Varizes"
-   ],
-   "correta": 0,
-   "explicacao": "Vesículas se rompem e formam úlceras rasas.",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Tratamento da esofagite herpética em imunodeprimido:",
+   "enunciado": "Biópsia de úlcera esofágica: núcleos em vidro fosco, várias células fundidas. O tratamento é:",
    "opcoes": [
     "Aciclovir",
+    "Ganciclovir",
     "Fluconazol",
-    "Prednisona",
-    "Ganciclovir obrigatório"
+    "Corticoide",
+    "Antiácido apenas"
    ],
    "correta": 0,
-   "explicacao": "Imunocompetente costuma ter curso autolimitado.",
+   "explicacao": "**Herpes**: **Cowdry A**, **multinucleadas**. **CMV**: célula **grande** com olho de coruja. Imunodeprimido: droga na **veia** se não engole.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Esofagite por CMV, aspecto radiológico típico:",
+   "enunciado": "Endoscopia precoce no transplantado com odinofagia: bolhas de 2 mm no terço médio. No dia seguinte, haveria:",
    "opcoes": [
-    "Uma ou poucas úlceras grandes, planas e ovaladas",
-    "Placas lineares difusas",
-    "Múltiplas úlceras puntiformes",
-    "Esôfago felino"
+    "Úlceras rasas em saca-bocado",
+    "Placas brancas aderidas",
+    "Úlcera única gigante",
+    "Estenose",
+    "Mucosa normal"
    ],
    "correta": 0,
-   "explicacao": "Terço médio e distal.",
+   "explicacao": "**Vesícula** rompe e vira **úlcera** com borda elevada. Fase avançada: **confluentes**, com exsudato, parecem *Candida*.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Onde biopsiar na suspeita de CMV?",
+   "enunciado": "Herpes do esôfago em paciente em quimioterapia, sem conseguir engolir. A escolha é:",
    "opcoes": [
-    "Na base da úlcera",
-    "Apenas na borda",
-    "Na mucosa normal distante",
-    "No estômago"
+    "Aciclovir na veia",
+    "Fluconazol oral",
+    "Nistatina",
+    "Só analgésico",
+    "Prednisona"
    ],
    "correta": 0,
-   "explicacao": "CMV infecta endotélio e fibroblastos da submucosa.",
+   "explicacao": "Imunodeprimido: **tratar** 14 a 21 dias. Resistência: **foscarnet**. Imunocompetente leve: só **sintoma**. Evitar corticoide.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Inclusões em 'olho de coruja' caracterizam:",
+   "enunciado": "Aids com CD4 de 20: úlcera oval, rasa, de 3 cm, no terço distal, mucosa boa em volta. O primeiro diferencial do CMV é a úlcera:",
    "opcoes": [
-    "Citomegalovírus",
-    "Herpes simples",
-    "Candida",
-    "HPV"
+    "Pelo próprio HIV",
+    "Pelo herpes",
+    "Pelo refluxo leve",
+    "Pelo fungo",
+    "Por comprimido no arco"
    ],
    "correta": 0,
-   "explicacao": "Confirmação por imuno-histoquímica.",
+   "explicacao": "**CMV** e **HIV**: **gigantes** (> 1 a 2 cm), planas, com halo fino. Iguais na imagem: **biópsia**. **Herpes**: < 1 cm, várias.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Tratamento da esofagite por CMV:",
+   "enunciado": "Endoscopista achou úlcera de 2 cm e suspeita de CMV. Ele deve biopsiar:",
    "opcoes": [
-    "Ganciclovir (ou valganciclovir/foscarnet)",
+    "O fundo da úlcera",
+    "Só a borda",
+    "A mucosa normal",
+    "O estômago",
+    "Não biopsiar"
+   ],
+   "correta": 0,
+   "explicacao": "O **CMV** infecta **endotélio** e fibroblasto: fundo. Colher também a **borda** para herpes. PCR no sangue não prova doença do órgão.",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "Laudo: célula aumentada com inclusão grande no núcleo e halo claro. O exame que complementa é:",
+   "opcoes": [
+    "Imuno-histoquímica para CMV",
+    "Coloração de Grocott",
+    "Ziehl",
+    "Ki-67",
+    "HER2"
+   ],
+   "correta": 0,
+   "explicacao": "**Olho de coruja**: **CMV**. **Grocott/PAS**: fungo. **Ziehl**: tuberculose. Avaliar também o **olho**: retinite no CD4 < 50.",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "CMV do esôfago em transplantado. Durante o ganciclovir, o exame a vigiar com mais cuidado é:",
+   "opcoes": [
+    "Hemograma",
+    "TSH",
+    "Amilase",
+    "Colesterol",
+    "Ferritina"
+   ],
+   "correta": 0,
+   "explicacao": "**Ganciclovir**: **neutropenia**. **Foscarnet**: **rim** e eletrólitos. **Valganciclovir** depois, por via oral. 3 a 6 semanas.",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "Aids, úlcera de 4 cm. Biópsias da borda e do fundo sem vírus nem fungo. O tratamento é:",
+   "opcoes": [
+    "Corticoide",
+    "Ganciclovir",
+    "Aciclovir",
+    "Radioterapia",
+    "Cirurgia"
+   ],
+   "correta": 0,
+   "explicacao": "**Úlcera idiopática do HIV**: exclusão. **Prednisona** ou talidomida e terapia **antirretroviral**. Pode fistulizar.",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "Médico quer dar corticoide na úlcera gigante sem biópsia. O perigo é:",
+   "opcoes": [
+    "Piorar CMV não reconhecido",
+    "Causar refluxo",
+    "Mascarar anemia",
+    "Curar a úlcera cedo demais",
+    "Perder peso"
+   ],
+   "correta": 0,
+   "explicacao": "**Corticoide** agrava **CMV** e favorece perfuração. Biópsias **múltiplas** antes. Imagem **não** separa as duas.",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "Homem de 24 anos: febre, manchas na pele, úlceras na boca e aftas no esôfago há 5 dias. Teste rápido de HIV negativo. O exame a pedir é:",
+   "opcoes": [
+    "Carga viral",
+    "Repetir em 1 ano",
+    "Endoscopia seriada",
+    "TC",
+    "Sorologia de Chagas"
+   ],
+   "correta": 0,
+   "explicacao": "**Infecção aguda** pelo HIV: **janela** do anticorpo. Teste de 4ª geração ou **RNA**. Úlceras pequenas, rasas.",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "Quem tem mais chance de esofagite por CMV?",
+   "opcoes": [
+    "Transplantado de rim há 3 meses",
+    "Jovem sadio com gripe",
+    "Asmático com bombinha",
+    "Gestante sem doença",
+    "Diabético com bom controle"
+   ],
+   "correta": 0,
+   "explicacao": "**Transplante**, aids com **CD4 < 50 a 100**, quimioterapia. Hoje cresce em pessoas **sem HIV** (Hoversten, 2020) e no **doente crítico** (Yeh, 2022).",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "Na coorte de Yeh (2022), a mortalidade hospitalar na esofagite por CMV foi 18%. A melhor interpretação é que:",
+   "opcoes": [
+    "O CMV marca doença grave",
+    "A úlcera mata 18%",
+    "O exame causa morte",
+    "O antiviral é inútil",
+    "A doença é leve"
+   ],
+   "correta": 0,
+   "explicacao": "Os doentes eram **críticos** e imunossuprimidos. Úlceras **múltiplas** e difusas foram o achado mais comum: nem sempre **única** e gigante.",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "Mulher com febre e disfagia: compressão do esôfago no nível da carina com úlcera no centro. TC: linfonodos com centro escuro. O bacilo chegou por:",
+   "opcoes": [
+    "Contato do linfonodo",
+    "Sangue",
+    "Deglutição do leite",
+    "Refluxo",
+    "Endoscopia"
+   ],
+   "correta": 0,
+   "explicacao": "A via mais comum da **tuberculose** esofágica é a **contiguidade**. Terço **médio**. Biópsia, **PCR** e cultura. Imita câncer.",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "Tuberculose no mediastino. O paciente tosse toda vez que bebe água. O contraste para provar a causa é:",
+   "opcoes": [
+    "Não iônico, em perfil",
+    "Diatrizoato",
+    "Bário denso, copo cheio",
+    "Gadolínio na veia",
+    "Ar"
+   ],
+   "correta": 0,
+   "explicacao": "**Fístula** para brônquio ou traqueia. Pode **fechar** com tratamento da **tuberculose**. Outras causas: **câncer**, trauma.",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "TC: linfonodos subcarinais com borda que realça e centro de 20 UH, junto a úlcera. O teste para guiar é:",
+   "opcoes": [
+    "Punção com pesquisa de bacilo",
+    "PSA",
+    "Biópsia do fígado por agulha",
+    "D-dímero",
+    "Eletroforese"
+   ],
+   "correta": 0,
+   "explicacao": "**Necrose** caseosa: **tuberculose**. Diferencial: metástase de **epidermoide**, histoplasmose. **EBUS** ou ecoendoscopia para puncionar.",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "Homem de 72 anos sem sintomas: nódulos lisos de 2 a 4 mm no terço médio, todos iguais. A conduta é:",
+   "opcoes": [
+    "Nada",
     "Fluconazol",
-    "Aciclovir em dose baixa",
+    "Aciclovir",
+    "Esofagectomia",
+    "Dilatação"
+   ],
+   "correta": 0,
+   "explicacao": "**Acantose glicogênica**: células com **glicogênio**, benigna, comum. ***Candida***: placas **alinhadas**, com odinofagia. Dúvida: endoscopia.",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "Acantose no esôfago todo, muitos pólipos no cólon, papilas na face e tireoide nodular. O gene é:",
+   "opcoes": [
+    "PTEN",
+    "APC",
+    "MLH1",
+    "STK11",
+    "RET"
+   ],
+   "correta": 0,
+   "explicacao": "**Cowden**: **hamartomas**; risco de câncer de **mama**, **tireoide**, útero e rim. A acantose **difusa** é pista.",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "Universitária com acne acorda com dor ao engolir. Duas úlceras rasas no nível da aorta. O tratamento é:",
+   "opcoes": [
+    "Parar o remédio e aguardar",
+    "Aciclovir",
+    "Fluconazol",
+    "Endoscopia com prótese",
     "Corticoide"
    ],
    "correta": 0,
-   "explicacao": "Antiviral específico.",
+   "explicacao": "**Doxiciclina**: cura em **7 a 10 dias**. Tomar com **água** e em pé. Imita **herpes**: a **história** decide.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Paciente com AIDS e úlcera esofágica gigante, biópsias negativas para CMV e HSV:",
-   "opcoes": [
-    "Úlcera idiopática do HIV, tratada com corticoide",
-    "Candidíase",
-    "Carcinoma epidermoide obrigatoriamente",
-    "Esofagite de refluxo"
-   ],
-   "correta": 0,
-   "explicacao": "Diagnóstico de exclusão.",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Por que a biópsia é essencial antes de tratar úlcera gigante na AIDS?",
-   "opcoes": [
-    "CMV exige antiviral e a úlcera do HIV responde a corticoide",
-    "Para dosar fluconazol",
-    "Para avaliar motilidade",
-    "Não é essencial"
-   ],
-   "correta": 0,
-   "explicacao": "Corticoide pioraria o CMV.",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Úlceras aftoides esofágicas com febre, exantema e úlceras orais na soroconversão sugerem:",
-   "opcoes": [
-    "Infecção primária pelo HIV",
-    "Doença de Chagas",
-    "Acantose glicogênica",
-    "Candidíase"
-   ],
-   "correta": 0,
-   "explicacao": "Úlceras pequenas na infecção aguda.",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Esofagite por CMV ocorre tipicamente em:",
-   "opcoes": [
-    "Imunodeprimidos graves (AIDS com CD4 muito baixo, transplante)",
-    "Jovens imunocompetentes",
-    "Gestantes",
-    "Idosos saudáveis"
-   ],
-   "correta": 0,
-   "explicacao": "Risco também em doentes críticos (Yeh 2022).",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Em coorte de 2022, a esofagite por CMV associou-se a:",
-   "opcoes": [
-    "Mortalidade hospitalar elevada (~18%)",
-    "Curso sempre benigno",
-    "Ausência de sangramento",
-    "Cura sem tratamento"
-   ],
-   "correta": 0,
-   "explicacao": "Úlceras múltiplas e difusas.",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Tuberculose esofágica ocorre mais frequentemente por:",
-   "opcoes": [
-    "Contiguidade a linfonodos mediastinais caseosos",
-    "Ingestão de escarro apenas",
-    "Via hematogênica isolada",
-    "Refluxo"
-   ],
-   "correta": 0,
-   "explicacao": "Linfonodos subcarinais.",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Complicação característica da tuberculose esofágica:",
-   "opcoes": [
-    "Fístula esofagobrônquica ou traqueal",
-    "Varizes",
-    "Acalasia",
-    "Esôfago felino"
-   ],
-   "correta": 0,
-   "explicacao": "Também trajetos fistulosos e estenoses.",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Na TC, linfonodos subcarinais com centro hipodenso adjacentes a úlcera esofágica sugerem:",
-   "opcoes": [
-    "Tuberculose",
-    "Candidíase",
-    "Herpes",
-    "Acantose glicogênica"
-   ],
-   "correta": 0,
-   "explicacao": "Necrose caseosa.",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Principal diferencial de placas no esôfago de idoso assintomático:",
-   "opcoes": [
-    "Acantose glicogênica",
-    "Candidíase avançada",
-    "CMV",
-    "Carcinoma espalhante"
-   ],
-   "correta": 0,
-   "explicacao": "Nódulos arredondados uniformes no terço médio.",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Acantose glicogênica difusa pode associar-se a:",
-   "opcoes": [
-    "Síndrome de Cowden",
-    "Doença de Chagas",
-    "Esclerodermia",
-    "AIDS"
-   ],
-   "correta": 0,
-   "explicacao": "Hamartomas múltiplos.",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Úlceras esofágicas no nível do arco aórtico em paciente que toma doxiciclina antes de dormir:",
-   "opcoes": [
-    "Esofagite por comprimido",
-    "Esofagite herpética obrigatoriamente",
-    "Esofagite por CMV",
-    "Tuberculose"
-   ],
-   "correta": 0,
-   "explicacao": "Pontos de estreitamento fisiológico.",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Medicamento NÃO tipicamente associado a esofagite por comprimido:",
+   "enunciado": "Lista de remédios de paciente com úlcera no terço médio. Qual não costuma causar esofagite por comprimido?",
    "opcoes": [
     "Omeprazol",
     "Doxiciclina",
+    "Alendronato",
     "Cloreto de potássio",
-    "Alendronato"
+    "Ibuprofeno"
    ],
    "correta": 0,
-   "explicacao": "AINE e quinidina também causam.",
+   "explicacao": "O **omeprazol** trata. **Potássio**, quinidina e **alendronato**: úlceras fundas, **estenose**. Tetraciclina e **anti-inflamatório**: rasas.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Defeitos serpiginosos que mudam de forma com a respiração e a distensão:",
+   "enunciado": "Pregas tortas no terço distal, mais cheias ao soltar o ar e quase ausentes ao inspirar. O próximo passo é ver:",
    "opcoes": [
+    "Fígado e baço",
+    "Anticorpo do HIV",
+    "Eosinófilos",
+    "Pulmão",
+    "Tireoide"
+   ],
+   "correta": 0,
+   "explicacao": "**Varizes**: mudam com **respiração** e distensão. Hipertensão **portal**: US com Doppler e **endoscopia**. **Carcinoma varicoide** não muda.",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "Suspeita de esofagite por vírus. Entre as fases do esofagograma, a que mais rende é:",
+   "opcoes": [
+    "Em pé, bário denso e gás",
+    "De bruços, bário fino",
+    "De costas, gole único",
+    "Perfil da faringe",
+    "Filme de 5 minutos"
+   ],
+   "correta": 0,
+   "explicacao": "O **duplo contraste** mostra úlceras de **2 a 3 mm**. Esofagite **leve** pode escapar: **endoscopia** dá o agente.",
+   "ref": "Gore & Levine — Esofagites infecciosas"
+  },
+  {
+   "enunciado": "Falhas arredondadas no esôfago que mudam de lugar no gole seguinte. O laudo correto é:",
+   "opcoes": [
+    "Artefato por ar ou alimento",
+    "Candida",
+    "Papilomas",
     "Varizes",
-    "Placas de Candida",
-    "Acantose glicogênica",
-    "Úlceras herpéticas"
+    "Metástases na submucosa"
    ],
    "correta": 0,
-   "explicacao": "Diferencial do esôfago felpudo.",
+   "explicacao": "**Bolhas** e **restos** se movem. ***Candida*** é **fixa** e alinhada. Lavar com água e repetir a imagem.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Técnica de escolha para detectar esofagite infecciosa no esofagograma:",
+   "enunciado": "Aids, odinofagia há 2 dias, sapinho na boca. A melhor primeira conduta é:",
    "opcoes": [
-    "Duplo contraste com bário de alta densidade",
-    "Contraste simples em decúbito ventral apenas",
-    "Contraste iodado hidrossolúvel",
-    "Radiografia simples"
+    "Fluconazol e rever em dias",
+    "Endoscopia em todos antes",
+    "Ganciclovir",
+    "TC do tórax",
+    "Corticoide"
    ],
    "correta": 0,
-   "explicacao": "Mostra a superfície mucosa.",
+   "explicacao": "Se melhora em **3 a 7 dias**: *Candida*. **Sem** melhora: endoscopia com biópsias. Evita exame em muitos.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Artefato que simula placas de Candida:",
+   "enunciado": "Quando pedir TC na esofagite infecciosa?",
    "opcoes": [
-    "Bolhas de ar e restos alimentares",
-    "Pregas longitudinais finas",
-    "Impressão do arco aórtico",
-    "Ondas primárias"
+    "Tosse ao beber e febre alta",
+    "Dor leve ao engolir",
+    "Sapinho",
+    "Controle de cura",
+    "Placas finas"
    ],
    "correta": 0,
-   "explicacao": "Repetir deglutição e mudar posição.",
+   "explicacao": "A TC busca **fístula**, **perfuração**, abscesso e **linfonodos**. Parede grossa é **inespecífica**. Pouco sensível para a mucosa.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   },
   {
-   "enunciado": "Conduta inicial frequente no paciente com AIDS e odinofagia sem úlcera conhecida:",
+   "enunciado": "Infecção adquirida há 30 anos, sem úlcera, com esôfago de 7 cm e palpitações. O teste é:",
    "opcoes": [
-    "Fluconazol empírico, endoscopia se falhar",
-    "Esofagectomia",
-    "Corticoide empírico",
-    "Radioterapia"
+    "Sorologia para Chagas",
+    "PCR para CMV",
+    "Cultura de fungo",
+    "Teste de HIV",
+    "PPD"
    ],
    "correta": 0,
-   "explicacao": "Endoscopia após 3-7 dias sem resposta.",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Papel da TC nas esofagites infecciosas:",
-   "opcoes": [
-    "Complicações (perfuração, fístula, abscesso) e doença associada",
-    "Diagnóstico de placas leves",
-    "Diferenciar HSV de CMV",
-    "Rastreamento rotineiro"
-   ],
-   "correta": 0,
-   "explicacao": "Pouco sensível para esofagite leve.",
-   "ref": "Gore & Levine — Esofagites infecciosas"
-  },
-  {
-   "enunciado": "Infecção que causa principalmente distúrbio de motilidade (megaesôfago), não esofagite ulcerada:",
-   "opcoes": [
-    "Doença de Chagas",
-    "Candidíase",
-    "Herpes",
-    "CMV"
-   ],
-   "correta": 0,
-   "explicacao": "Destruição do plexo mioentérico.",
+   "explicacao": "O ***T. cruzi*** destrói o **plexo mioentérico**: **megaesôfago**. As outras infecções **ulceram**. Ver coração e **cólon**.",
    "ref": "Gore & Levine — Esofagites infecciosas"
   }
  ],
