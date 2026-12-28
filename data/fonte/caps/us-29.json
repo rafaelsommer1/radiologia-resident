@@ -143,15 +143,16 @@
    }
   },
   {
-   "enunciado": "Doppler colorido sobre embrião de 7 semanas (imagem). Recomendação da ISUOG:",
+   "enunciado": "Observe o Doppler colorido sobre embrião de 7 semanas. Para registrar a atividade cardíaca, qual método a ISUOG recomenda preferir?",
    "opcoes": [
-    "Usar só com indicação, TI ≤ 1,0 e tempo mínimo",
-    "Usar de rotina em todos os exames",
-    "Proibido em qualquer caso",
-    "Indiferente"
+    "Modo M ou clipe em modo B",
+    "Doppler pulsado por 30 segundos",
+    "Doppler colorido em caixa ampla",
+    "Doppler contínuo",
+    "Elastografia do polo fetal"
    ],
    "correta": 0,
-   "explicacao": "ISUOG 2021.",
+   "explicacao": "O **pulsado** tem a **maior intensidade** temporal. Se necessário (11 a 14 semanas, ducto venoso), manter **TI ≤ 1,0** e exposição de **5 a 10 min**, no máximo 60. Em **embrião**: usar **TIS** até 10 semanas.",
    "ref": "Rumack — Segurança do ultrassom na gestação",
    "img": {
     "src": "img/us_doppler_embriao_7s.jpg",
@@ -181,15 +182,16 @@
    }
   },
   {
-   "enunciado": "Índices exibidos no monitor (imagem: MI 1.1, TIs 0.1). Interpretação:",
+   "enunciado": "Observe os índices no monitor: MI 1,1 e TIs 0,1. No terceiro trimestre, com o Doppler sobre a cabeça fetal, qual índice deve ser acompanhado, e por quê?",
    "opcoes": [
-    "Índice mecânico e índice térmico de tecidos moles",
-    "Doses de radiação",
-    "Frequência e profundidade",
-    "Ganho e TGC"
+    "TIB; por aquecimento do tecido junto ao osso",
+    "TIS; por não haver osso no trajeto",
+    "TIC; por ser usado em abdome fetal",
+    "MI; por medir aquecimento do osso",
+    "TIS; por medir cavitação"
    ],
    "correta": 0,
-   "explicacao": "Output Display Standard.",
+   "explicacao": "**TIS**: partes moles (até **10 semanas**). **TIB**: osso no foco (**após 10 semanas**). **TIC**: osso junto ao transdutor (crânio adulto). **MI**: efeitos **mecânicos**, cavitação. Todos seguem o **ALARA**.",
    "ref": "Rumack — Segurança do ultrassom na gestação",
    "img": {
     "src": "img/us_crl_12s.jpg",

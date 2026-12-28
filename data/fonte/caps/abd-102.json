@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Baço: anatomia normal e técnicas de exame.\n- Heller MT, Harisinghani M, Neitlich JD, Yeghiayan P, Berland LL. Managing incidental findings on abdominal and pelvic CT and MRI, part 3: white paper of the ACR Incidental Findings Committee II on splenic and nodal findings. J Am Coll Radiol. 2013;10(11):833-839. doi:10.1016/j.jacr.2013.05.020\n- Coccolini F, Montori G, Catena F, et al. Splenic trauma: WSES classification and guidelines for adult and pediatric patients. World J Emerg Surg. 2017;12:40. doi:10.1186/s13017-017-0151-4\n",
  "questoes": [
   {
-   "enunciado": "Gray (imagem): face visceral do baço. Impressões dessa face:",
+   "enunciado": "Observe a face visceral do baço. Em trauma com laceração junto à impressão **inferior**, que órgão vizinho deve ser examinado com mais atenção?",
    "opcoes": [
-    "Gástrica, renal, cólica e pancreática",
-    "Hepática e cardíaca",
-    "Vesical e uterina",
-    "Diafragmática apenas"
+    "Flexura esquerda do cólon",
+    "Cauda do pâncreas",
+    "Fundo gástrico",
+    "Suprarrenal direita",
+    "Lobo esquerdo do fígado"
    ],
    "correta": 0,
-   "explicacao": "Face visceral.",
+   "explicacao": "A face visceral tem as impressões **gástrica**, **renal**, **cólica** (extremidade anterior/inferior) e, junto ao hilo, a **pancreática**. A cauda do pâncreas chega ao **hilo** pelo ligamento esplenorrenal.",
    "ref": "Gore & Levine — Baço: anatomia e técnicas",
    "img": {
     "src": "img/dg_baco_visceral_gray.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Gray (imagem): estrutura que sai pelo hilo esplênico:",
+   "enunciado": "Observe o hilo do baço. Paciente com varizes **isoladas** de fundo gástrico e fígado normal. A oclusão de qual vaso, que nasce nesse hilo, explica o quadro?",
    "opcoes": [
     "Veia esplênica",
-    "Ureter",
-    "Ducto colédoco",
-    "Veia ázigo"
+    "Veia gástrica esquerda",
+    "Veia mesentérica inferior",
+    "Veia renal esquerda",
+    "Veia porta direita"
    ],
    "correta": 0,
-   "explicacao": "Hilo.",
+   "explicacao": "Na **trombose da veia esplênica** (pancreatite, câncer de pâncreas), o sangue drena pelas **gástricas curtas**: hipertensão portal **segmentar**, com varizes **gástricas isoladas**. A esplenectomia pode ser curativa.",
    "ref": "Gore & Levine — Baço: anatomia e técnicas",
    "img": {
     "src": "img/dg_baco_visceral_gray.jpg",
@@ -159,15 +161,16 @@
    }
   },
   {
-   "enunciado": "US (imagem): baço acessório. Ecogenicidade esperada:",
+   "enunciado": "Observe o US do quadrante superior esquerdo de paciente esplenectomizado por púrpura trombocitopênica imune, com nova queda das plaquetas. A relevância do nódulo é:",
    "opcoes": [
-    "Semelhante à do baço",
-    "Anecoica",
-    "Hiperecoica com sombra",
-    "Igual à gordura"
+    "Tecido esplênico residual, possível causa da recidiva",
+    "Linfonodo reativo, sem relação com a recidiva",
+    "Metástase peritoneal, com necessidade de PET",
+    "Varizes esplenorrenais, com risco de sangramento",
+    "Coto da artéria esplênica, com risco de trombose"
    ],
    "correta": 0,
-   "explicacao": "US.",
+   "explicacao": "O **baço acessório** ocorre em **10 a 30%**, a maioria no **hilo**. Pode **hipertrofiar** após esplenectomia e manter a destruição plaquetária. Tem ecogenicidade igual à do baço e vaso próprio.",
    "ref": "Gore & Levine — Baço: anatomia e técnicas",
    "img": {
     "src": "img/us_baco_acessorio.jpg",
@@ -190,15 +193,16 @@
    "ref": "Gore & Levine — Baço: anatomia e técnicas"
   },
   {
-   "enunciado": "Baço acessório intrapancreático (imagem) pode simular:",
+   "enunciado": "Observe a lesão da cauda pancreática na RM e na TC. Qual característica na **fase arterial** ajuda a distinguir essa lesão de um tumor neuroendócrino?",
    "opcoes": [
-    "Tumor neuroendócrino da cauda",
-    "Pseudocisto",
-    "Lipoma",
-    "Cálculo"
+    "Realce heterogêneo em faixas, como o do baço",
+    "Realce homogêneo, maior que o do baço",
+    "Ausência de realce em todas as fases",
+    "Realce periférico nodular descontínuo",
+    "Realce só na fase tardia"
    ],
    "correta": 0,
-   "explicacao": "Hipervascular.",
+   "explicacao": "O tecido esplênico tem realce **arciforme/heterogêneo** na fase arterial, que homogeneíza na portal. No **tumor neuroendócrino**, o sinal costuma diferir do baço em ao menos uma sequência.",
    "ref": "Gore & Levine — Baço: anatomia e técnicas",
    "img": {
     "src": "img/rm_tc_baco_acessorio_intrapancreatico.jpg",

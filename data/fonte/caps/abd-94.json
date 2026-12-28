@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Pâncreas: anatomia normal e técnicas de exame.\n- Al-Hawary MM, Francis IR, Chari ST, et al. Pancreatic ductal adenocarcinoma radiology reporting template: consensus statement of the Society of Abdominal Radiology and the American Pancreatic Association. Radiology. 2014;270(1):248-260. doi:10.1148/radiol.13131184\n- Tanaka M, Fernández-del Castillo C, Kamisawa T, et al. Revisions of international consensus Fukuoka guidelines for the management of IPMN of the pancreas. Pancreatology. 2017;17(5):738-753. doi:10.1016/j.pan.2017.07.007\n- Ohtsuka T, Fernandez-Del Castillo C, Furukawa T, et al. International evidence-based Kyoto guidelines for the management of intraductal papillary mucinous neoplasm of the pancreas. Pancreatology. 2024;24(2):255-270. doi:10.1016/j.pan.2023.12.009\n",
  "questoes": [
   {
-   "enunciado": "Gray (imagem): duodeno e pâncreas. O pâncreas localiza-se no espaço:",
+   "enunciado": "Observe a relação entre duodeno e pâncreas no desenho. Líquido da pancreatite que passa para trás do rim esquerdo dissecou qual estrutura?",
    "opcoes": [
-    "Pararrenal anterior",
-    "Perirrenal",
-    "Pararrenal posterior",
-    "Intraperitoneal livre"
+    "Fáscia renal posterior, entre suas lâminas",
+    "Fáscia transversal, no espaço pré-vesical",
+    "Peritônio parietal, na bolsa omental",
+    "Fáscia de Denonvilliers, na pelve",
+    "Cápsula renal, no espaço subcapsular"
    ],
    "correta": 0,
-   "explicacao": "Retroperitônio anterior.",
+   "explicacao": "Pâncreas, duodeno e cólon ascendente/descendente ficam no espaço **pararrenal anterior**. A **fáscia renal posterior** tem lâminas separáveis, contínuas com esse espaço: o líquido chega **atrás do rim** sem entrar no perirrenal.",
    "ref": "Gore & Levine — Pâncreas: anatomia e técnicas",
    "img": {
     "src": "img/dg_duodeno_pancreas_gray.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Gray (imagem): a cabeça do pâncreas está:",
+   "enunciado": "Observe o desenho do pâncreas. O processo uncinado normal na TC tem forma e posição:",
    "opcoes": [
-    "Dentro do 'C' duodenal",
-    "À esquerda da aorta",
-    "No hilo esplênico",
-    "Atrás do rim direito"
+    "Triangular, atrás da veia mesentérica superior",
+    "Arredondada, à frente da artéria mesentérica",
+    "Convexa, à esquerda da aorta",
+    "Tubular, atrás da veia cava",
+    "Bilobada, à frente do antro"
    ],
    "correta": 0,
-   "explicacao": "Cabeça no C duodenal.",
+   "explicacao": "O **uncinado** é uma cunha de bordas **retas ou côncavas**, **atrás da VMS**. Contorno **convexo** sugere massa, que pode **não** dilatar o colédoco nem o Wirsung.",
    "ref": "Gore & Levine — Pâncreas: anatomia e técnicas",
    "img": {
     "src": "img/dg_duodeno_pancreas_gray.jpg",
@@ -114,15 +116,16 @@
    "ref": "Gore & Levine — Pâncreas: anatomia e técnicas"
   },
   {
-   "enunciado": "CPRM (imagem) normal: ducto pancreático principal (de Wirsung) drena pela:",
+   "enunciado": "Compare com a CPRM normal mostrada: outro paciente, de 50 anos, tem ducto pancreático principal de 5 mm na cabeça e 4 mm no corpo, sem obstáculo visível. A interpretação é:",
    "opcoes": [
-    "Papila maior, com o colédoco",
-    "Papila menor",
-    "Vesícula",
-    "Jejuno"
+    "Dilatação, que pede busca da causa",
+    "Calibre normal para a idade",
+    "Variante anular do pâncreas",
+    "Dilatação esperada após refeição",
+    "Artefato da MIP em todos os casos"
    ],
    "correta": 0,
-   "explicacao": "Wirsung.",
+   "explicacao": "Limite aproximado do **Wirsung**: **3 mm na cabeça, 2 no corpo, 1 na cauda** (até cerca de 3,5 mm). Dilatação sem causa: buscar **adenocarcinoma** pequeno, **IPMN** de ducto principal, estenose.",
    "ref": "Gore & Levine — Pâncreas: anatomia e técnicas",
    "img": {
     "src": "img/abd_cprm_normal.jpg",
@@ -530,15 +533,16 @@
    "ref": "Gore & Levine — Pâncreas: anatomia e técnicas"
   },
   {
-   "enunciado": "Baço acessório intrapancreático (imagem): pista para o diagnóstico:",
+   "enunciado": "Observe a lesão da cauda pancreática na RM e na TC. Qual localização é a mais típica dessa variante?",
    "opcoes": [
-    "Mesmo sinal/realce do baço em todas as sequências",
-    "Gordura macroscópica",
-    "Cisto simples",
-    "Calcificação grosseira"
+    "Até 3 cm da ponta da cauda",
+    "No processo uncinado",
+    "No colo, junto à porta",
+    "Na cabeça, junto ao colédoco",
+    "No corpo, sobre a aorta"
    ],
    "correta": 0,
-   "explicacao": "Baço acessório.",
+   "explicacao": "O **baço acessório intrapancreático** fica quase sempre nos **3 cm distais** da cauda, com 1 a 3 cm. Segue o baço em **T1, T2, difusão** e no realce. Pode desenvolver **cisto epidermoide**.",
    "ref": "Gore & Levine — Pâncreas: anatomia e técnicas",
    "img": {
     "src": "img/rm_tc_baco_acessorio_intrapancreatico.jpg",

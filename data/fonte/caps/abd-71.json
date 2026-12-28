@@ -80,15 +80,16 @@
    }
   },
   {
-   "enunciado": "Agulha (imagem) com estilete entalhado e cânula cortante. Fornece:",
+   "enunciado": "Observe a agulha. Em suspeita de tumor de células germinativas ou sarcoma, por que ela é preferida à agulha fina?",
    "opcoes": [
-    "Fragmento para histologia (core)",
-    "Apenas células para citologia",
-    "Líquido para cultura apenas",
-    "Material para gasometria"
+    "Preserva a arquitetura do tecido",
+    "Reduz a zero o risco de sangramento",
+    "Dispensa a escolha do trajeto",
+    "Dispensa imagem durante a punção",
+    "Evita qualquer disseminação no trajeto"
    ],
    "correta": 0,
-   "explicacao": "Core.",
+   "explicacao": "A agulha de **fragmento (core)**, 14 a 20 G, fornece **histologia**. A **fina** (≥ 20 G) dá citologia. No **sarcoma**, o trajeto deve ser combinado com o **cirurgião**, pois pode ser ressecado.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/foto_agulha_core.jpg",
@@ -99,15 +100,16 @@
    }
   },
   {
-   "enunciado": "Tipo de amostra preferido para suspeita de linfoma:",
+   "enunciado": "Paciente com linfonodomegalia retroperitoneal e suspeita de linfoma. Será usada a agulha da imagem. Qual alvo dá o melhor rendimento e o melhor material?",
    "opcoes": [
-    "Biópsia por fragmento (core)",
-    "PAAF isolada",
-    "Lavado",
-    "Escovado"
+    "Linfonodo com maior SUV no PET, com fragmentos em solução a fresco",
+    "Linfonodo mais superficial, com fragmentos só em álcool",
+    "Linfonodo mais necrótico, com aspirado em lâmina",
+    "Linfonodo calcificado, com fragmentos em formol",
+    "Linfonodo menor que 1 cm, com lavado da agulha"
    ],
    "correta": 0,
-   "explicacao": "Arquitetura e imuno-histoquímica.",
+   "explicacao": "No **linfoma**, o maior **SUV** aponta possível **transformação**. Enviar material **a fresco** para **citometria de fluxo**, além de formol. PAAF isolada não mostra a arquitetura.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/foto_agulha_core.jpg",
@@ -166,15 +168,16 @@
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Esquema (imagem): biópsia hepática. Para lesão subcapsular, recomenda-se:",
+   "enunciado": "Observe o esquema da biópsia hepática. A abordagem **intercostal** à direita deve passar pela borda superior da costela. Qual outra precaução reduz complicação pleural?",
    "opcoes": [
-    "Atravessar uma faixa de parênquima normal antes da lesão",
-    "Puncionar direto a cápsula sobre a lesão",
-    "Usar sempre agulha 14 G",
-    "Acessar pelo hilo"
+    "Entrar abaixo do seio costofrênico, com US na expiração",
+    "Entrar acima da 7ª costela, em inspiração máxima",
+    "Entrar na linha hemiclavicular, sobre a vesícula",
+    "Entrar em decúbito ventral, sem imagem",
+    "Entrar na linha média, sobre o ligamento falciforme"
    ],
    "correta": 0,
-   "explicacao": "Tamponamento.",
+   "explicacao": "A punção rente à borda **superior** evita o feixe **neurovascular**. Lesão **subcapsular** pede trajeto com **parênquima normal**, que tampona. O seio costofrênico pode chegar à **10ª costela** na linha axilar.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/esq_biopsia_hepatica.jpg",
@@ -185,15 +188,16 @@
    }
   },
   {
-   "enunciado": "Doença hepática difusa em paciente com coagulopatia e ascite volumosa:",
+   "enunciado": "Paciente com ascite volumosa, INR de 2,1 e suspeita de hepatite autoimune. Observe o esquema da via percutânea. A via alternativa tem qual vantagem diagnóstica adicional?",
    "opcoes": [
-    "Biópsia transjugular",
-    "Biópsia percutânea com agulha grossa",
-    "Laparotomia",
-    "Não biopsiar nunca"
+    "Mede o gradiente de pressão venosa hepática",
+    "Colhe fragmentos maiores e sem fragmentação",
+    "Permite alvejar nódulo de 1 cm",
+    "Permite drenar as vias biliares",
+    "Dispensa contraste e radiação"
    ],
    "correta": 0,
-   "explicacao": "Transjugular.",
+   "explicacao": "A **transjugular** não rompe a **cápsula** e mede o **GPVH**: ≥ 5 mmHg, hipertensão portal; **≥ 10 mmHg**, clinicamente significativa; ≥ 12, risco de sangramento varicoso. Fragmentos costumam ser menores.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/esq_biopsia_hepatica.jpg",
@@ -336,15 +340,16 @@
    "ref": "Gore & Levine — Técnicas de biópsia percutânea"
   },
   {
-   "enunciado": "Procedimento classificado como de baixo risco de sangramento:",
+   "enunciado": "Observe o esquema do procedimento. Paciente cirrótico com INR de 1,9 e plaquetas de 45.000. Segundo as recomendações da SIR (2019), antes desse procedimento:",
    "opcoes": [
-    "Paracentese",
-    "Biópsia renal",
-    "Biópsia hepática",
-    "Nefrostomia"
+    "Não é preciso corrigir a coagulação de rotina",
+    "É preciso plasma até INR de 1,2",
+    "É preciso plaqueta até 100.000",
+    "É preciso suspender o procedimento",
+    "É preciso vitamina K por 5 dias"
    ],
    "correta": 0,
-   "explicacao": "Baixo risco.",
+   "explicacao": "**Paracentese** é de **baixo risco**: não há necessidade de corrigir INR ou plaquetas (> 20.000) de rotina. Retirada **> 5 L**: albumina **6 a 8 g/L**. Evitar os vasos **epigástricos inferiores**.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/esq_paracentese.jpg",
@@ -448,15 +453,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): controle após drenagem de abscesso periapendicular. O dreno aparece:",
+   "enunciado": "Observe a TC de controle após drenagem de abscesso periapendicular. Débito de 60 mL/dia, entérico, na 3ª semana. O próximo passo é:",
    "opcoes": [
-    "Em vários segmentos cortados no mesmo plano",
-    "Fora do abscesso",
-    "Dentro do ureter",
-    "Na veia cava"
+    "Estudo contrastado pelo dreno para pesquisar fístula",
+    "Retirada imediata do dreno",
+    "Troca por dreno mais fino",
+    "Antibiótico por mais 30 dias, sem imagem",
+    "Lavagem com álcool absoluto"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "Retirar o dreno com débito **< 10 a 20 mL/dia**, melhora clínica e cavidade resolvida. Débito alto **persistente** sugere **fístula**: **abscessograma**. Manter o dreno e reposicionar, se preciso.",
    "ref": "Gore & Levine — Técnicas de biópsia percutânea",
    "img": {
     "src": "img/tc_drenagem_abscesso.jpg",

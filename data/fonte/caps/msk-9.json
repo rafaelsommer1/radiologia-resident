@@ -56,15 +56,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Jovem de 18 anos com entorse do joelho em esporte. Radiografia em AP. O pequeno fragmento ósseo na borda lateral do platô tibial indica alta probabilidade de:",
+   "enunciado": "Jovem de 18 anos com entorse do joelho em esporte. Observe a radiografia em AP. Sobre o fragmento lateral, assinale a alternativa correta.",
    "opcoes": [
-    "Rotura do ligamento cruzado anterior",
-    "Rotura do ligamento colateral medial",
-    "Luxação da patela",
-    "Rotura do tendão patelar"
+    "Avulsão na borda lateral da tíbia, associada à rotura do ligamento cruzado anterior",
+    "Avulsão da cabeça da fíbula, associada à lesão do canto posterolateral",
+    "Avulsão da espinha tibial, associada à lesão do cruzado posterior",
+    "Avulsão da borda medial da tíbia, associada à lesão do cruzado posterior",
+    "Ossículo acessório lateral, sem associação com lesão ligamentar"
    ],
    "correta": 0,
-   "explicacao": "É a **fratura de Segond** (avulsão capsular/ligamento ântero-lateral na borda lateral do platô tibial), praticamente patognomônica de **rotura do LCA**. A Segond reversa (medial) associa-se ao LCP.",
+   "explicacao": "**Fratura de Segond**: avulsão capsular/anterolateral, com rotura do **LCA** em mais de 75% dos casos e lesão meniscal frequente. A **reversa** (medial) associa-se ao LCP; o sinal arcuato, à fíbula.",
    "ref": "Helms — RM do joelho",
    "img": {
     "src": "img/msk_segond_rx.jpg",
@@ -75,15 +76,16 @@
    }
   },
   {
-   "enunciado": "Mulher de 26 anos com massa na fossa poplítea. RM do joelho. A lesão é mais compatível com:",
+   "enunciado": "Mulher de 26 anos com massa na fossa poplítea. Observe a RM. Qual característica anatômica permite o diagnóstico com segurança?",
    "opcoes": [
-    "Cisto de Baker (poplíteo)",
-    "Aneurisma da artéria poplítea",
-    "Sarcoma sinovial",
-    "Cisto parameniscal"
+    "Colo entre o semimembranoso e a cabeça medial do gastrocnêmio",
+    "Colo entre o bíceps femoral e a cabeça lateral do gastrocnêmio",
+    "Contato amplo com a artéria poplítea",
+    "Origem no corno posterior do menisco lateral",
+    "Posição intra-articular, atrás do cruzado posterior"
    ],
    "correta": 0,
-   "explicacao": "Coleção cística lobulada de alto sinal em T2 com o **colo entre o semimembranoso e a cabeça medial do gastrocnêmio**: cisto de Baker. O cisto parameniscal fica junto ao menisco, com rotura horizontal associada.",
+   "explicacao": "O **cisto de Baker** tem colo típico. Massa poplítea \"cística\" **sem esse colo** exige contraste, para não confundir com sarcoma sinovial, mixoma ou aneurisma.",
    "ref": "Helms — RM do joelho",
    "img": {
     "src": "img/msk_baker_rm.jpg",
@@ -94,15 +96,16 @@
    }
   },
   {
-   "enunciado": "Homem de 25 anos após torção do joelho. RM em DP com saturação de gordura (sagital, coronal e axial). Qual estrutura está rota?",
+   "enunciado": "Homem de 25 anos após torção do joelho. Observe a RM (DP com saturação de gordura). Qual mecanismo explica melhor o conjunto de lesões?",
    "opcoes": [
-    "Ligamento cruzado anterior",
-    "Ligamento cruzado posterior",
-    "Tendão patelar",
-    "Tendão do quadríceps"
+    "Valgo com rotação e translação anterior da tíbia",
+    "Impacto direto na tíbia com joelho fletido",
+    "Hiperextensão pura com carga no compartimento anterior",
+    "Varo com rotação interna e luxação da patela",
+    "Compressão axial com joelho estendido"
    ],
    "correta": 0,
-   "explicacao": "O LCA não aparece como banda contínua paralela à linha de Blumensaat no sagital, com derrame e **contusões ósseas**: rotura do LCA.",
+   "explicacao": "O **LCA** está roto, com derrame e edema ósseo. O **pivot shift** (valgo, flexão e rotação) provoca contusões no côndilo lateral e no platô posterolateral. Impacto na tíbia fletida lesa o **LCP**.",
    "ref": "Helms — RM do joelho",
    "img": {
     "src": "img/msk_lca_rm.jpg",
@@ -113,219 +116,237 @@
    }
   },
   {
-   "enunciado": "Para diagnosticar rotura meniscal na RM, o sinal intrameniscal deve:",
+   "enunciado": "Na RM, o corno posterior do menisco medial tem sinal linear que toca a superfície inferior em apenas **um** corte, em paciente sem cirurgia prévia. A melhor redação é:",
    "opcoes": [
-    "Tocar a superfície articular em pelo menos 2 cortes, ou haver forma anormal do menisco",
-    "Ser hiperintenso em T1",
-    "Estar presente em apenas 1 corte, desde que linear",
-    "Ser globular e central"
+    "Possível rotura, pois o contato em um único corte é menos específico",
+    "Rotura definida, pois um corte basta para o diagnóstico",
+    "Menisco normal, pois só sinais em T2 têm valor",
+    "Degeneração grau 1, pois o sinal é linear",
+    "Rotura cicatrizada, pois não há extrusão"
    ],
    "correta": 0,
-   "explicacao": "Pela **regra dos dois cortes**, o sinal precisa alcançar a superfície articular em 2 ou mais imagens (ou o menisco ter forma anormal). Sinal que não toca a superfície é degeneração (graus 1 e 2).",
+   "explicacao": "A **regra dos dois cortes** eleva o valor preditivo. Um corte só: \"**possível rotura**\". Correlacionar com a clínica e com sinais indiretos, como cisto parameniscal e extrusão.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "No sagital, aparece uma segunda estrutura escura paralela e abaixo do LCP. O achado sugere:",
+   "enunciado": "No sagital, há estrutura hipointensa paralela, anterior e inferior ao LCP. Por que esse sinal quase sempre se refere ao menisco **medial**?",
    "opcoes": [
-    "Rotura em alça de balde do menisco medial",
-    "Ligamento meniscofemoral normal",
-    "Rotura do LCP",
-    "Plica sinovial"
+    "Porque o cruzado anterior íntegro barra o fragmento do menisco lateral",
+    "Porque o menisco lateral não sofre alça de balde",
+    "Porque o ligamento de Wrisberg fixa o fragmento lateral",
+    "Porque o menisco medial é mais espesso no corpo",
+    "Porque o cruzado posterior se insere no menisco medial"
    ],
    "correta": 0,
-   "explicacao": "É o **sinal do duplo LCP**: o fragmento em alça de balde deslocado para a fossa intercondilar fica sob o LCP. Os meniscofemorais são finos e ficam junto ao LCP, não paralelos abaixo dele em toda a extensão.",
+   "explicacao": "O **duplo LCP** vem da alça de balde **medial** deslocada ao intercôndilo. Na alça **lateral**, o LCA íntegro impede essa posição; o sinal pode surgir se o LCA estiver roto.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Contusões ósseas no côndilo femoral lateral (sulco terminal) e no platô tibial lateral posterior indicam qual mecanismo e lesão?",
+   "enunciado": "Paciente com entorse em pivot shift. Além das contusões no côndilo lateral e no platô posterolateral, qual lesão meniscal pouco visível deve ser procurada na periferia do corno posterior **medial**?",
    "opcoes": [
-    "Pivot shift com rotura do LCA",
-    "Trauma de painel com rotura do LCP",
-    "Luxação lateral da patela",
-    "Hiperextensão com lesão do canto póstero-medial"
+    "Lesão em rampa (ramp lesion)",
+    "Rotura em bico de papagaio",
+    "Menisco discoide roto",
+    "Cisto parameniscal anterior",
+    "Rotura da raiz anterior"
    ],
    "correta": 0,
-   "explicacao": "As contusões \"em beijo\" no **compartimento lateral** são marca do **pivot shift**, mecanismo de rotura do LCA.",
+   "explicacao": "A **ramp lesion** é a separação **meniscocapsular** posteromedial, associada à rotura do **LCA**. Líquido entre o corno posterior e a cápsula e edema no platô posteromedial são pistas.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Contusões na faceta medial da patela e na face lateral do côndilo femoral lateral, com lesão do ligamento patelofemoral medial, indicam:",
+   "enunciado": "Adolescente com hemartrose. RM: contusão na faceta medial da patela e na face lateral do côndilo lateral. Qual par de informações o laudo não pode omitir?",
    "opcoes": [
-    "Luxação lateral transitória da patela",
-    "Rotura do LCA",
-    "Fratura subcondral por insuficiência",
-    "Síndrome do trato iliotibial"
+    "Estado do ligamento patelofemoral medial e presença de fragmento condral",
+    "Estado do cruzado posterior e do tendão poplíteo",
+    "Estado da raiz meniscal e do tendão quadricipital",
+    "Espessura do trato iliotibial e da gordura de Hoffa",
+    "Estado do semimembranoso e do nervo fibular"
    ],
    "correta": 0,
-   "explicacao": "Esse par de contusões resulta do impacto quando a patela luxa lateralmente e volta: **luxação lateral transitória**, frequentemente não percebida pelo paciente.",
+   "explicacao": "É **luxação lateral transitória da patela**. O **LPFM** é o principal restritor medial, e o **fragmento osteocondral** muda a conduta. Descrever também tróclea, altura patelar e TA-GT.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Menisco lateral visto com aspecto em gravata-borboleta em 4 cortes sagitais consecutivos de 4 mm, em criança com estalido no joelho, sugere:",
+   "enunciado": "Criança com estalido no joelho. RM: menisco lateral em gravata-borboleta em 4 cortes sagitais de 4 mm, sem ligamento coronário posterior. O tipo e seu risco são:",
    "opcoes": [
-    "Menisco discoide",
-    "Rotura radial",
-    "Menisco normal",
-    "Cisto parameniscal"
+    "Variante de Wrisberg, com hipermobilidade do corno posterior",
+    "Discoide completo estável, sem risco de rotura",
+    "Discoide incompleto, com fixação dupla posterior",
+    "Menisco em anel, com rotura da raiz anterior",
+    "Menisco normal, com artefato de volume parcial"
    ],
    "correta": 0,
-   "explicacao": "Normalmente a gravata-borboleta aparece em **2** cortes consecutivos; **3 ou mais** indicam **menisco discoide**, mais comum no lateral e com maior risco de rotura.",
+   "explicacao": "O menisco **discoide** é quase sempre **lateral**. Na variante de **Wrisberg**, faltam as fixações posteriores (resta o meniscofemoral), o que gera **instabilidade** e estalido.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Extrusão do menisco medial de 5 mm no coronal, com rotura radial a 2 mm da inserção tibial posterior, corresponde a:",
+   "enunciado": "Mulher de 58 anos com dor súbita posterior e estalo ao agachar. RM: rotura radial a 2 mm da inserção tibial posterior do menisco medial, extrusão de 5 mm. O efeito biomecânico equivale a:",
    "opcoes": [
-    "Rotura de raiz meniscal (tipo 2A de LaPrade)",
-    "Degeneração meniscal grau 2",
-    "Alça de balde",
-    "Menisco normal com extrusão fisiológica"
+    "Meniscectomia total, por perda da tensão circunferencial",
+    "Degeneração meniscal, sem perda funcional",
+    "Lesão do cruzado anterior, com translação tibial",
+    "Rotura horizontal, com preservação da tensão circunferencial",
+    "Plica mediopatelar, com atrito patelofemoral"
    ],
    "correta": 0,
-   "explicacao": "Rotura radial completa a até 9 mm da inserção é **tipo 2** de LaPrade; a menos de 3 mm, **2A**. A extrusão > 3 mm reforça a perda da função de aro do menisco.",
+   "explicacao": "A **raiz** ancora as fibras circunferenciais. Sua rotura (LaPrade 2A) leva a extrusão > 3 mm, **fratura subcondral por insuficiência** e artrose rápida.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Lesão de cartilagem e osso subcondral na face lateral do côndilo femoral medial de adolescente, com linha de alto sinal em T2 sob o fragmento, indica:",
+   "enunciado": "Adolescente com lesão osteocondral no côndilo femoral medial. Qual achado em T2 indica instabilidade em paciente com **fise aberta**, por ser mais específico nesse grupo?",
    "opcoes": [
-    "Osteocondrite dissecante instável",
-    "Fratura subcondral por insuficiência",
-    "Contusão óssea simples",
-    "Osteocondrite estável"
+    "Linha com sinal igual ao do líquido, associada a falha da placa subcondral",
+    "Edema medular discreto na base da lesão",
+    "Realce da medula adjacente",
+    "Fragmento com sinal de gordura preservado",
+    "Cisto subcondral isolado menor que 5 mm"
    ],
    "correta": 0,
-   "explicacao": "Local típico da **osteocondrite dissecante**. Linha de **líquido** sob o fragmento (alto sinal em T2), cistos ou defeito da cartilagem indicam **instabilidade**.",
+   "explicacao": "Os critérios de De Smet são muito sensíveis, mas pouco específicos no **esqueleto imaturo**. Líquido **igual ao articular** ao redor, segunda linha externa escura e **rupturas múltiplas** da placa aumentam a especificidade.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Sinal do 'duplo LCP' na RM sagital indica:",
+   "enunciado": "Qual dos sinais abaixo **não** indica rotura meniscal em alça de balde?",
    "opcoes": [
-    "Rotura em alça de balde do menisco medial com fragmento no intercôndilo",
-    "Rotura do LCP",
-    "Duplicação congênita do LCP",
-    "Plica mediopatelar"
+    "Cunha hiperintensa entre o poplíteo e o menisco lateral",
+    "Fragmento no intercôndilo no coronal",
+    "Ausência da gravata-borboleta em cortes periféricos",
+    "Duplo corno anterior no sagital",
+    "Duplo cruzado posterior no sagital"
    ],
    "correta": 0,
-   "explicacao": "Fragmento meniscal deslocado paralelo e anterior ao LCP: **duplo LCP**, alça de balde do medial.",
+   "explicacao": "O **hiato poplíteo** normal cria interface entre menisco lateral e tendão, armadilha clássica. Os outros quatro são sinais de **alça de balde**.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Sinal do 'menisco invertido' (flipped meniscus) corresponde a:",
+   "enunciado": "No sagital, o corno anterior do menisco lateral parece ter o dobro da altura e o corno posterior não é visto. A interpretação é:",
    "opcoes": [
-    "Fragmento deslocado para o corno anterior, parecendo corno anterior muito grande",
-    "Menisco discoide",
-    "Cisto parameniscal",
-    "Extrusão meniscal"
+    "Corno posterior deslocado sobre o anterior (flipped meniscus)",
+    "Menisco discoide completo",
+    "Ligamento transverso junto ao corno anterior",
+    "Cisto parameniscal anterior",
+    "Meniscectomia parcial prévia"
    ],
    "correta": 0,
-   "explicacao": "Fragmento **dobrado** sobre o corno anterior: corno anterior aparece aumentado.",
+   "explicacao": "No **menisco invertido**, o fragmento posterior vira sobre o anterior. O **ligamento transverso** pode imitar rotura do corno anterior, mas não faz o posterior sumir.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Contusões no côndilo femoral lateral e no platô tibial posterolateral (pivot shift) sugerem:",
+   "enunciado": "Contusão \"em beijo\" na face **anterior** do côndilo femoral e do platô tibial sugere qual mecanismo e quais estruturas em risco?",
    "opcoes": [
-    "Rotura do LCA",
-    "Luxação da patela",
-    "Rotura do LCP",
-    "Rotura do LCM isolada"
+    "Hiperextensão; cruzados e canto posterolateral",
+    "Pivot shift; cruzado anterior isolado",
+    "Painel; tendão patelar",
+    "Luxação da patela; retináculo medial",
+    "Clip em valgo; trato iliotibial"
    ],
    "correta": 0,
-   "explicacao": "**Pivot shift**: contusões em 'beijo' no côndilo lateral e platô posterolateral = **LCA**.",
+   "explicacao": "O padrão das contusões revela o mecanismo: **hiperextensão** = anterior em fêmur e tíbia; **painel** = tíbia proximal anterior (LCP); **clip** = côndilo lateral (LCM).",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Contusões na faceta medial da patela e na face lateral do côndilo femoral lateral sugerem:",
+   "enunciado": "Em paciente com luxação recidivante da patela, qual medida indica lateralização significativa da tuberosidade tibial?",
    "opcoes": [
-    "Luxação lateral transitória da patela",
-    "Rotura do LCA",
-    "Fratura de Segond",
-    "Rotura do tendão quadricipital"
+    "Distância TA-GT acima de 20 mm",
+    "Índice de Insall-Salvati de 1,0",
+    "Ângulo do sulco de 138°",
+    "Profundidade troclear de 6 mm",
+    "Inclinação patelar lateral de 5°"
    ],
    "correta": 0,
-   "explicacao": "**Luxação lateral transitória da patela**; ver também o retináculo medial/LPFM.",
+   "explicacao": "**TA-GT > 20 mm** é anormal na TC (15 a 20, limítrofe); a RM subestima alguns milímetros. Os demais valores são normais: Insall-Salvati alto > 1,2 a 1,3; ângulo do sulco > 145° indica displasia.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Menisco discoide é mais comum no:",
+   "enunciado": "Sobre a anatomia que imita rotura do menisco, assinale a alternativa correta.",
    "opcoes": [
-    "Menisco lateral",
-    "Menisco medial",
-    "Ambos igualmente",
-    "Ligamento cruzado"
+    "O ligamento meniscofemoral, na inserção no corno posterior lateral, pode simular rotura vertical",
+    "O ligamento transverso, na inserção no corno posterior medial, pode simular rotura radial",
+    "O tendão poplíteo, junto ao corno anterior medial, pode simular rotura horizontal",
+    "O tendão semimembranoso, junto ao corno anterior lateral, pode simular fragmento",
+    "A plica infrapatelar, junto ao menisco medial, pode simular alça de balde"
    ],
    "correta": 0,
-   "explicacao": "O **discoide** é quase sempre **lateral**; gravata-borboleta em ≥ 3 cortes sagitais de 4-5 mm.",
+   "explicacao": "Os **meniscofemorais** (Humphry e Wrisberg) inserem-se no **corno posterior do menisco lateral**. O **transverso** une os cornos **anteriores**; o **poplíteo** passa junto ao corno posterior lateral.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Cisto parameniscal geralmente associa-se a:",
+   "enunciado": "Homem de 45 anos com nódulo na interlinha lateral. RM: lesão cística multiloculada em contato com o menisco lateral, que tem sinal horizontal até a borda periférica. A aspiração isolada do cisto:",
    "opcoes": [
-    "Rotura meniscal horizontal comunicante",
-    "Rotura do LCA",
-    "Osteonecrose",
-    "Bursite pré-patelar"
+    "Tende a falhar, pois a rotura mantém a comunicação",
+    "É curativa, pois o cisto não se comunica com o menisco",
+    "É contraindicada, por risco de lesão da artéria poplítea",
+    "Confirma malignidade se houver líquido viscoso",
+    "Substitui a avaliação do menisco por RM"
    ],
    "correta": 0,
-   "explicacao": "**Cisto parameniscal** = rotura meniscal (frequentemente horizontal) que comunica com o cisto.",
+   "explicacao": "O **cisto parameniscal** decorre de rotura **horizontal** (ou complexa), com efeito de válvula. O tratamento aborda a **rotura**.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Cisto de Baker localiza-se entre:",
+   "enunciado": "Paciente em anticoagulação com dor na panturrilha. Coleção heterogênea estende-se da fossa poplítea medial para baixo, **superficial** ao gastrocnêmio medial. Além de TVP, o diagnóstico provável é:",
    "opcoes": [
-    "Cabeça medial do gastrocnêmio e tendão do semimembranáceo",
-    "LCA e LCP",
-    "Tendão patelar e tíbia",
-    "Trato iliotibial e côndilo lateral"
+    "Cisto de Baker roto com hemorragia",
+    "Rotura do plantar delgado",
+    "Rotura do gastrocnêmio medial",
+    "Síndrome compartimental do sóleo",
+    "Aneurisma poplíteo roto"
    ],
    "correta": 0,
-   "explicacao": "**Baker**: bursa gastrocnêmio-semimembranácea, comunica com a articulação.",
+   "explicacao": "O líquido do **Baker roto** desce **superficial** à cabeça medial do gastrocnêmio. Na rotura do gastrocnêmio medial ou do plantar delgado, a coleção fica **entre gastrocnêmio e sóleo**.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Edema subcondral do côndilo femoral medial com linha hipointensa subcondral em idoso, de início súbito, sugere:",
+   "enunciado": "Mulher de 63 anos com dor súbita no joelho medial, sem trauma. RM: linha hipointensa subcondral no côndilo medial, com edema extenso. Qual lesão associada do mesmo compartimento é a mais relacionada?",
    "opcoes": [
-    "Fratura subcondral por insuficiência (antes chamada SONK)",
-    "Osteocondrite dissecante",
-    "Contusão por pivot shift",
-    "Infarto medular"
+    "Rotura da raiz do menisco medial",
+    "Rotura do cruzado posterior",
+    "Menisco discoide medial",
+    "Condromalácia da patela",
+    "Bursite da pata de ganso"
    ],
    "correta": 0,
-   "explicacao": "**Fratura subcondral por insuficiência**, associada a rotura da raiz meniscal posterior.",
+   "explicacao": "A **fratura subcondral por insuficiência** (antiga SONK) resulta de sobrecarga: **rotura de raiz, extrusão** e osso frágil. Extensão grande e depressão da placa predizem colapso.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Rotura do LCA na RM é sugerida por:",
+   "enunciado": "Qual sinal secundário tem maior especificidade para rotura **aguda** do LCA?",
    "opcoes": [
-    "Descontinuidade das fibras, orientação horizontalizada e translação tibial anterior",
-    "Ligamento hipointenso e retilíneo",
-    "Espessamento isolado do LCP",
-    "Derrame pequeno isolado"
+    "Contusão combinada no côndilo lateral e no platô posterolateral",
+    "Derrame articular volumoso",
+    "Curvatura acentuada do cruzado posterior",
+    "Edema da gordura de Hoffa",
+    "Rotura do corno posterior do menisco medial"
    ],
    "correta": 0,
-   "explicacao": "Sinais diretos (fibras descontínuas, eixo anormal) e indiretos (contusões, translação tibial anterior, LCP 'arqueado').",
+   "explicacao": "O padrão de **pivot shift** é muito específico no adulto. LCP curvo e translação tibial anterior > 5 a 7 mm também ajudam, mas aparecem ainda em roturas **crônicas**.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Edema da gordura de Hoffa superolateral, entre o tendão patelar e o côndilo lateral, associa-se a:",
+   "enunciado": "Mulher jovem com dor anterior e edema na porção **superolateral** da gordura de Hoffa. Qual alteração patelofemoral é a mais associada?",
    "opcoes": [
-    "Atrito (impingement) da gordura de Hoffa por patela alta/desalinhamento",
-    "Rotura do LCA",
-    "Cisto de Baker roto",
-    "Osteocondroma"
+    "Patela alta com mau alinhamento lateral",
+    "Patela baixa com fibrose",
+    "Patela bipartida com sincondrose rompida",
+    "Tendinopatia patelar proximal",
+    "Plica suprapatelar completa"
    ],
    "correta": 0,
-   "explicacao": "**Impingement superolateral de Hoffa**: patela alta, tróclea displásica, maltracking.",
+   "explicacao": "O **impacto superolateral de Hoffa** ocorre entre o tendão patelar e o côndilo lateral, em **patela alta** e desalinhamento. Tendinopatia patelar dá edema **junto ao polo inferior**.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "RM sagital DP com supressão de gordura mostra coleção multiloculada de alto sinal junto ao ligamento cruzado posterior. Diagnóstico:",
+   "enunciado": "Observe a RM sagital (DP com supressão de gordura). A formação junto ao cruzado posterior tem fibras ligamentares preservadas. Qual a melhor conduta em paciente assintomático?",
    "opcoes": [
-    "Cisto gangliônico do cruzado",
-    "Rotura do LCP",
-    "Cisto de Baker",
-    "Lipoma da gordura de Hoffa"
+    "Acompanhamento clínico, sem intervenção",
+    "Reconstrução do cruzado posterior",
+    "Biópsia percutânea, por suspeita de sarcoma sinovial",
+    "Aspiração imediata, por risco de infecção",
+    "Ressecção do menisco medial"
    ],
    "correta": 0,
-   "explicacao": "Gânglio intra-articular.",
+   "explicacao": "O **cisto gangliônico** do cruzado é multiloculado e com sinal de líquido. Se houver dor ou bloqueio da extensão, trata-se por aspiração ou artroscopia. O ligamento íntegro afasta rotura.",
    "ref": "Helms — RM do joelho",
    "img": {
     "src": "img/msk_ganglio_lcp.jpg",
@@ -336,15 +357,16 @@
    }
   },
   {
-   "enunciado": "Menino de 12 anos com fragmento ósseo avulsionado do polo inferior da patela (radiografia, TC e reconstrução). Lesão a lembrar, que a radiografia subestima:",
+   "enunciado": "Menino de 12 anos com dor súbita ao saltar e incapacidade de estender o joelho. Observe as imagens. Por que a RM pode ser necessária?",
    "opcoes": [
-    "Fratura em manga (sleeve fracture)",
-    "Osgood-Schlatter",
-    "Patela bipartida",
-    "Osteocondrite dissecante"
+    "Porque o fragmento de cartilagem é maior que o osso visível na radiografia",
+    "Porque a TC não identifica o fragmento ósseo",
+    "Porque a lesão se associa à rotura do cruzado anterior",
+    "Porque é preciso excluir osteossarcoma da patela",
+    "Porque a radiografia superestima o desvio do fragmento"
    ],
    "correta": 0,
-   "explicacao": "Grande componente cartilaginoso.",
+   "explicacao": "A **fratura em manga** arranca **cartilagem** e periósteo do polo inferior com pequeno osso. Sem redução, a patela pode alongar-se ou duplicar-se e o mecanismo extensor falha.",
    "ref": "Helms — RM do joelho",
    "img": {
     "src": "img/msk_avulsao_polo_inferior_patela.jpg",
@@ -355,75 +377,81 @@
    }
   },
   {
-   "enunciado": "Apofisite de tração do polo inferior da patela:",
+   "enunciado": "Atleta de 11 anos com dor no polo inferior da patela de início **gradual**, extensão ativa preservada e pequenas calcificações no local. O diagnóstico é:",
    "opcoes": [
     "Sinding-Larsen-Johansson",
+    "Fratura em manga da patela",
     "Osgood-Schlatter",
-    "Sever",
-    "Köhler"
+    "Patela bipartida dolorosa",
+    "Tendinopatia do quadríceps"
    ],
    "correta": 0,
-   "explicacao": "Osgood é na tuberosidade tibial.",
+   "explicacao": "**Sinding-Larsen-Johansson**: tração crônica no polo **inferior da patela**. A **fratura em manga** é aguda, com perda da extensão. **Osgood-Schlatter** é na tuberosidade tibial.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Na tendinopatia patelar (joelho do saltador), a alteração predomina:",
+   "enunciado": "Saltador com dor infrapatelar. No US e na RM, o local típico da tendinopatia patelar é:",
    "opcoes": [
-    "No terço proximal e posterior do tendão",
-    "No terço distal anterior",
-    "No tendão do quadríceps",
-    "Na tuberosidade tibial"
+    "Porção proximal, posterior e central, junto ao polo inferior",
+    "Porção proximal, anterior e lateral, junto à pele",
+    "Porção média, em toda a circunferência",
+    "Porção distal, na inserção da tuberosidade",
+    "Porção proximal, posterior e lateral, junto a Hoffa"
    ],
    "correta": 0,
-   "explicacao": "Junto ao polo inferior.",
+   "explicacao": "A área **posterior e central (ou medial)** da inserção proximal sofre maior carga. Achados: espessamento, hipoecogenicidade, neovasos e sinal alto em T2 nos casos sintomáticos.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "LCA espessado com sinal intermediário entre fibras contínuas (talo de aipo):",
+   "enunciado": "RM de paciente de 50 anos: LCA volumoso, mal definido em T1/DP, com fibras íntegras e paralelas em T2 e cisto intraósseo tibial. Ao exame, joelho **estável**. O diagnóstico é:",
    "opcoes": [
-    "Degeneração mucoide",
-    "Rotura completa",
-    "Rotura parcial aguda",
-    "Reconstrução"
+    "Degeneração mucoide do cruzado anterior",
+    "Rotura completa crônica do cruzado anterior",
+    "Rotura parcial aguda do cruzado anterior",
+    "Enxerto com impacto no teto",
+    "Sinovite vilonodular do intercôndilo"
    ],
    "correta": 0,
-   "explicacao": "Não causa instabilidade.",
+   "explicacao": "Aspecto em **talo de aipo**: fibras contínuas separadas por material mucoide. Joelho **estável**. É comum confundir com rotura; gânglios e cistos intraósseos podem coexistir.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Cisto parameniscal geralmente indica:",
+   "enunciado": "Mulher com nódulo doloroso na interlinha **medial**. A RM mostra coleção junto ao ligamento colateral medial. Qual achado favorece bursite do colateral medial, e não cisto parameniscal?",
    "opcoes": [
-    "Rotura horizontal do menisco adjacente",
-    "Rotura do LCA",
-    "Osteonecrose",
-    "Sinovite vilonodular"
+    "Coleção vertical entre as camadas superficial e profunda do ligamento, sem rotura meniscal",
+    "Coleção com colo que atravessa o menisco até a articulação",
+    "Coleção multiloculada com rotura horizontal adjacente",
+    "Coleção posterior ao semimembranoso",
+    "Coleção superficial à pata de ganso"
    ],
    "correta": 0,
-   "explicacao": "Procure a rotura.",
+   "explicacao": "A **bursa do LCM** fica entre as camadas do ligamento, alongada no eixo vertical. A **bursa anserina** fica distal e medial. O **cisto parameniscal** toca menisco roto.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Cisto do tibiofibular proximal pode comprimir:",
+   "enunciado": "Homem com pé caído progressivo. RM: estrutura cística tubular ao longo do nervo fibular comum, com cauda até a tibiofibular proximal, e atrofia do tibial anterior. O diagnóstico é:",
    "opcoes": [
-    "Nervo fibular comum",
-    "Nervo tibial",
-    "Nervo safeno",
-    "Nervo femoral"
+    "Cisto gangliônico intraneural",
+    "Schwannoma cístico",
+    "Cisto de Baker lateral",
+    "Cisto parameniscal lateral",
+    "Trombose da veia fibular"
    ],
    "correta": 0,
-   "explicacao": "Pé caído.",
+   "explicacao": "O **gânglio intraneural** entra pelo **ramo articular** da tibiofibular proximal. O tratamento precisa **desconectar** esse ramo para evitar recidiva.",
    "ref": "Helms — RM do joelho"
   },
   {
-   "enunciado": "Rotura de cisto de Baker pode simular clinicamente:",
+   "enunciado": "Paciente com rotura do LCP. Sobre a imagem, assinale a alternativa correta.",
    "opcoes": [
-    "Trombose venosa profunda",
-    "Rotura do LCA",
-    "Fratura de Segond",
-    "Artrite séptica"
+    "O ligamento pode ficar espessado e contínuo, com sinal aumentado, mesmo roto",
+    "O ligamento roto quase sempre mostra coto livre e hiato com líquido",
+    "A lesão isolada decorre de pivot shift",
+    "A fratura de Segond clássica é o sinal ósseo associado",
+    "A sensibilidade da RM é baixa na fase aguda"
    ],
    "correta": 0,
-   "explicacao": "Dor e edema na panturrilha.",
+   "explicacao": "O **LCP** roto costuma parecer **contínuo, espesso (> 7 mm)** e com sinal intermediário. Mecanismo típico: **painel**. A avulsão da tíbia posterior é outra forma de lesão.",
    "ref": "Helms — RM do joelho"
   }
  ],

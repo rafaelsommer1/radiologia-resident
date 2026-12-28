@@ -9,15 +9,16 @@
  "referencias": "- Montalban X, et al. Diagnosis of multiple sclerosis: 2024 revisions of the McDonald criteria. Lancet Neurol. 2025;24(10):850-865. doi:10.1016/S1474-4422(25)00270-4\n- Saidha S, et al. The use of optical coherence tomography and visual evoked potentials in the 2024 McDonald diagnostic criteria for multiple sclerosis. Lancet Neurol. 2025;24(10):880-892. doi:10.1016/S1474-4422(25)00275-3\n",
  "questoes": [
   {
-   "enunciado": "RM (imagem): lesões com anel que restringem difusão no centro. Diagnóstico mais provável:",
+   "enunciado": "Observe as sequências da RM. Paciente com fístula arteriovenosa pulmonar. Qual achado da **perfusão** apoia a principal hipótese em relação a glioblastoma?",
    "opcoes": [
-    "Abscessos piogênicos",
-    "Glioblastoma",
-    "Metástases necróticas",
-    "Desmielinização tumefativa"
+    "rCBV baixo na parede que realça",
+    "rCBV alto na parede que realça",
+    "rCBV alto no edema ao redor",
+    "Retorno à linha de base abaixo de 50%",
+    "Permeabilidade alta com rCBV alto"
    ],
    "correta": 0,
-   "explicacao": "Pus viscoso restringe.",
+   "explicacao": "**Abscesso piogênico**: centro com **ADC baixo**, cápsula fina e **rCBV baixo**. **Glioblastoma**: parede irregular, rCBV **alto**, infiltração no edema. Shunt pulmonar (**telangiectasia hemorrágica hereditária**) é fator de risco.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização",
    "img": {
     "src": "img/rm_abscessos_cerebrais_sequencias.jpg",
@@ -28,15 +29,16 @@
    }
   },
   {
-   "enunciado": "No abscesso, a parede da cápsula é mais fina:",
+   "enunciado": "Observe as lesões na RM. Piora súbita, com cefaleia e meningismo. Qual região da cápsula rompe com mais frequência e qual o sinal na imagem?",
    "opcoes": [
-    "Do lado ventricular (medial)",
-    "Do lado cortical",
-    "Igual em todo o anel",
-    "Apenas inferiormente"
+    "Medial; ependimite com nível de pus que restringe no ventrículo",
+    "Lateral; empiema subdural com restrição na convexidade",
+    "Superior; trombose do seio sagital com delta vazio",
+    "Inferior; herniação uncal com infarto da ACP",
+    "Anterior; pneumoencéfalo no espaço subaracnóideo"
    ],
    "correta": 0,
-   "explicacao": "Risco de ruptura ventricular.",
+   "explicacao": "A cápsula é mais **fina** no lado **ventricular**, menos vascularizado. A rotura causa **ventriculite**: nível com **restrição à difusão**, realce **ependimário** e mortalidade alta.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização",
    "img": {
     "src": "img/rm_abscessos_cerebrais_sequencias.jpg",
@@ -47,15 +49,16 @@
    }
   },
   {
-   "enunciado": "Sinal duplo no SWI da cápsula de abscesso:",
+   "enunciado": "Observe as sequências da RM. O sinal do duplo anel no SWI é formado por duas bordas concêntricas. A interna corresponde a:",
    "opcoes": [
-    "Anel interno hiperintenso e externo hipointenso",
-    "Dois anéis de realce",
-    "Nível líquido-líquido",
-    "Calcificação dupla"
+    "Tecido de granulação, com hipersinal em relação à cavidade",
+    "Hemossiderina, com hipossinal em relação à cavidade",
+    "Calcificação, com hipossinal completo",
+    "Pus, com hipersinal difuso",
+    "Gordura, com hipersinal em T1"
    ],
    "correta": 0,
-   "explicacao": "Ajuda a diferenciar de GBM.",
+   "explicacao": "**Duplo anel (SWI)**: anel **externo hipointenso** (radicais livres/cápsula) e **interno hiperintenso** (granulação). Favorece **abscesso** sobre **glioblastoma**, cuja borda escura costuma ser irregular e incompleta.",
    "ref": "Osborn — Introdução à infecção, inflamação e desmielinização",
    "img": {
     "src": "img/rm_abscessos_cerebrais_sequencias.jpg",

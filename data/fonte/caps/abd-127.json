@@ -310,15 +310,16 @@
    }
   },
   {
-   "enunciado": "Angiografia (imagem): CHC com blush tumoral antes da quimioembolização. Na avaliação de resposta pelo mRECIST mede-se:",
+   "enunciado": "Observe a angiografia antes da quimioembolização. Na RM de controle, o tumor de 6 cm tem necrose, com área viável de 2,5 cm em fase arterial. Antes, a área viável media 6 cm. Pelo mRECIST, há:",
    "opcoes": [
-    "O maior diâmetro do tumor viável com realce arterial",
-    "O diâmetro total incluindo necrose",
-    "O produto dos diâmetros",
-    "A densidade em UH"
+    "Resposta parcial",
+    "Doença estável",
+    "Resposta completa",
+    "Progressão",
+    "Resposta não avaliável"
    ],
    "correta": 0,
-   "explicacao": "Tumor viável.",
+   "explicacao": "**mRECIST** mede o maior diâmetro **viável** (realce arterial): queda de 58% = **resposta parcial** (≥ 30%). Pelo **RECIST 1.1**, o tamanho total de 6 cm seria **doença estável**.",
    "ref": "Gore & Levine — Resposta tumoral ao tratamento",
    "img": {
     "src": "img/abd_chc_blush.jpg",
@@ -377,15 +378,16 @@
    "ref": "Gore & Levine — Resposta tumoral ao tratamento"
   },
   {
-   "enunciado": "Angiografia (imagem): CHC após quimioembolização. Na TC de controle, o lipiodol retido aparece:",
+   "enunciado": "Observe a angiografia após quimioembolização convencional. Na TC trifásica de controle, há áreas muito densas no tumor. Como avaliar tumor viável com mais segurança?",
    "opcoes": [
-    "Muito hiperdenso, dificultando avaliar realce residual",
-    "Hipodenso",
-    "Isodenso",
-    "Invisível"
+    "RM com subtração das fases arterial e pré-contraste",
+    "TC só na fase portal, com janela óssea",
+    "US modo B, pela mudança de ecogenicidade",
+    "Alfafetoproteína isolada, por ser específica",
+    "TC sem contraste, pela medida em UH"
    ],
    "correta": 0,
-   "explicacao": "RM com subtração é preferida.",
+   "explicacao": "O **lipiodol** é **hiperdenso** na TC e esconde o realce. A **RM com subtração** separa realce verdadeiro de hipersinal T1 espontâneo por necrose hemorrágica. Usar **LI-RADS TR**.",
    "ref": "Gore & Levine — Resposta tumoral ao tratamento",
    "img": {
     "src": "img/ag_chc_pos_tace.jpg",
@@ -537,15 +539,16 @@
    "ref": "Gore & Levine — Resposta tumoral ao tratamento"
   },
   {
-   "enunciado": "PET-CT e TC (imagem): metástase miocárdica primeiro hipermetabólica no PET e visível na TC 5 meses depois. A imagem ilustra que:",
+   "enunciado": "Observe o PET-CT e a TC feita 5 meses depois. Ao interpretar o PET inicial com foco miocárdico intenso, qual preparo reduz falso-positivo?",
    "opcoes": [
-    "A alteração metabólica pode preceder a alteração morfológica",
-    "A TC é sempre mais sensível",
-    "O PET não detecta metástases",
-    "A lesão regrediu"
+    "Jejum com dieta pobre em carboidrato",
+    "Dieta rica em carboidrato na véspera",
+    "Insulina logo antes da injeção",
+    "Hidratação com soro glicosado",
+    "Betabloqueador oral na manhã do exame"
    ],
    "correta": 0,
-   "explicacao": "Descrição da fonte.",
+   "explicacao": "O miocárdio normal usa **glicose**, sobretudo após carboidrato ou insulina. A dieta **cetogênica** com jejum suprime a captação e revela **metástase** ou inflamação. O achado metabólico pode anteceder o morfológico.",
    "ref": "Gore & Levine — Resposta tumoral ao tratamento",
    "img": {
     "src": "img/pet_tc_metastase_miocardica_evolucao.jpg",

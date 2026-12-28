@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Vias biliares: diagnóstico diferencial.\n- Foley KG, Lahaye MJ, Thoeni RF, et al. Management and follow-up of gallbladder polyps: updated joint guidelines between the ESGAR, EAES, EFISDS and ESGE. Eur Radiol. 2022;32(5):3358-3368. doi:10.1007/s00330-021-08384-w\n- Yokoe M, Hata J, Takada T, et al. Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis. J Hepatobiliary Pancreat Sci. 2018;25(1):41-54. doi:10.1002/jhbp.515\n",
  "questoes": [
   {
-   "enunciado": "US (imagem): vesícula com parede espessada e cálculo. Achado que mais favorece colecistite aguda:",
+   "enunciado": "Observe o US da vesícula. No estudo clássico de Ralls (1985), qual das combinações abaixo teve valor preditivo positivo acima de 90% para a doença?",
    "opcoes": [
-    "Sinal de Murphy ultrassonográfico com cálculo impactado",
-    "Parede estriada em cirrótico",
-    "Vesícula contraída pós-prandial",
-    "Pólipo fixo"
+    "Cálculo com sinal de Murphy ultrassonográfico",
+    "Vesícula distendida com lama biliar",
+    "Líquido perivesicular sem cálculo",
+    "Vesícula contraída com cálculo",
+    "Parede espessada sem cálculo"
    ],
    "correta": 0,
-   "explicacao": "Murphy + cálculo.",
+   "explicacao": "**Ralls (1985)**: cálculo + **Murphy ultrassonográfico**, VPP de **92%**; cálculo + parede espessa, 95%. **Analgesia**, diabetes e **gangrena** podem apagar o Murphy.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/us_colecistite.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Espessamento estriado da parede da vesícula sem distensão, em paciente com hipoalbuminemia:",
+   "enunciado": "Compare com o US mostrado: outro paciente tem parede de 9 mm, **estriada**, vesícula **não** distendida, sem cálculo, com transaminases de 3.000 U/L. A causa mais provável é:",
    "opcoes": [
-    "Edema por causa extrabiliar",
+    "Hepatite aguda",
+    "Colecistite acalculosa",
     "Colecistite gangrenosa",
-    "Carcinoma",
-    "Adenomiomatose"
+    "Carcinoma da vesícula",
+    "Adenomiomatose difusa"
    ],
    "correta": 0,
-   "explicacao": "Causa sistêmica.",
+   "explicacao": "**Hepatite aguda**, insuficiência cardíaca, cirrose, hipoalbuminemia, **dengue** e sepse causam **edema** da parede. Pista: vesícula **colapsada**, sem Murphy nem impactação.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/us_colecistite.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Membranas intraluminais e parede irregular na vesícula:",
+   "enunciado": "Paciente com a doença do US evolui com queda da dor e piora da leucocitose. Na TC, qual achado é o mais específico de gangrena?",
    "opcoes": [
-    "Colecistite gangrenosa",
-    "Adenomiomatose",
-    "Pólipos de colesterol",
-    "Edema"
+    "Falhas de realce da parede com gás ou membranas",
+    "Parede de 5 mm com realce uniforme",
+    "Cálculo de 2 cm no infundíbulo",
+    "Realce hepático ao redor da vesícula",
+    "Distensão de 4,5 cm no eixo curto"
    ],
    "correta": 0,
-   "explicacao": "Gangrena.",
+   "explicacao": "**Colecistite gangrenosa**: parede **sem realce** ou irregular, **membranas**, **gás**, abscesso. A denervação reduz o **Murphy**. O **realce hepático** adjacente transitório indica colecistite aguda, sem provar gangrena.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/us_colecistite.jpg",
@@ -97,15 +100,16 @@
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial"
   },
   {
-   "enunciado": "Pelas TG18, a colecistite enfisematosa ou gangrenosa classifica-se como:",
+   "enunciado": "Paciente com a doença do US há 80 horas, leucócitos de 19.000 e massa palpável, sem disfunção orgânica. Pela TG18, a gravidade é:",
    "opcoes": [
-    "Grau II (moderada)",
+    "Grau II",
     "Grau I",
-    "Sempre grau III",
-    "Não entra na graduação"
+    "Grau III",
+    "Grau IV",
+    "Não graduável"
    ],
    "correta": 0,
-   "explicacao": "Inflamação local acentuada.",
+   "explicacao": "**Grau II**: leucócitos **> 18.000**, **massa** palpável, > **72 h** ou inflamação local acentuada (gangrena, abscesso, enfisematosa). **Grau III**: **disfunção orgânica**. Grau I: sem esses critérios.",
    "ref": "Gore & Levine — Vias biliares: diagnóstico diferencial",
    "img": {
     "src": "img/us_colecistite.jpg",

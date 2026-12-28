@@ -31,15 +31,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Criança com dor no QID. US (imagem): apêndice alargado, parede estratificada e gordura hiperecogênica. Diagnóstico:",
+   "enunciado": "Criança de 8 anos com dor no quadrante inferior direito há 2 dias. Observe o US. Qual achado é o mais específico de **perfuração**?",
    "opcoes": [
-    "Apendicite aguda",
-    "Adenite mesentérica",
-    "Intussuscepção",
-    "Apêndice normal"
+    "Perda da submucosa, com coleção",
+    "Diâmetro do apêndice de 7 mm",
+    "Hiperemia da parede ao Doppler",
+    "Linfonodos mesentéricos de 6 mm",
+    "Apendicolito isolado na luz"
    ],
    "correta": 0,
-   "explicacao": "Confirmado na cirurgia, segundo a fonte.",
+   "explicacao": "Sugerem perfuração: **perda da submucosa ecogênica**, **coleção**, gás ou apendicolito **fora da luz**. A **hiperemia** pode desaparecer na fase gangrenosa. Apendicolito na luz aumenta o risco, mas não prova.",
    "ref": "Gore & Levine — Cólon pediátrico",
    "img": {
     "src": "img/us_apendicite.jpg",
@@ -62,15 +63,16 @@
    "ref": "Gore & Levine — Cólon pediátrico"
   },
   {
-   "enunciado": "US do QID (imagem): estrutura tubular compressível de 4 mm anterior aos vasos ilíacos. Interpretação:",
+   "enunciado": "Criança com dor abdominal. Observe a estrutura tubular vista ao US, anterior aos vasos ilíacos. Quais critérios permitem considerá-la normal?",
    "opcoes": [
-    "Apêndice normal",
-    "Apendicite",
-    "Ureter dilatado",
-    "Divertículo de Meckel"
+    "Fundo cego, compressível, sem peristalse e até 6 mm",
+    "Fundo cego, não compressível, com peristalse e 8 mm",
+    "Sem fundo cego, com peristalse e até 12 mm",
+    "Fundo cego, não compressível, com apendicolito e 7 mm",
+    "Sem fundo cego, compressível, com válvulas e 10 mm"
    ],
    "correta": 0,
-   "explicacao": "Compressível e < 6 mm.",
+   "explicacao": "**Apêndice normal**: **≤ 6 mm**, **compressível**, fundo **cego**, **sem peristalse**, gordura vizinha normal. O **íleo terminal** tem peristalse e não termina em fundo cego. Até 8 mm sem inflamação é zona cinzenta.",
    "ref": "Gore & Levine — Cólon pediátrico",
    "img": {
     "src": "img/us_apendice_normal.jpg",
@@ -129,15 +131,16 @@
    "ref": "Gore & Levine — Cólon pediátrico"
   },
   {
-   "enunciado": "TC sem contraste em criança de 11 anos (imagem): focos hiperdensos no lúmen do apêndice. Interpretação:",
+   "enunciado": "Criança de 11 anos com dor no quadrante inferior direito. Observe a TC sem contraste. Os focos hiperdensos na luz do apêndice implicam:",
    "opcoes": [
-    "Sinal sugestivo de apendicite",
-    "Apêndice normal",
-    "Ingestão de bário",
-    "Mucocele"
+    "Maior risco de perfuração e de falha do tratamento só com antibiótico",
+    "Contraste oral prévio, com exclusão de apendicite",
+    "Tumor carcinoide, com indicação de colectomia direita",
+    "Mucocele, com risco de pseudomixoma",
+    "Corpo estranho, com indicação de colonoscopia"
    ],
    "correta": 0,
-   "explicacao": "Segundo a fonte, pista de apendicite.",
+   "explicacao": "**Apendicolito** associa-se a obstrução, **perfuração** e **falha** do tratamento antibiótico exclusivo (estudo **CODA**, 2020). Achado incidental sem inflamação não define apendicite.",
    "ref": "Gore & Levine — Cólon pediátrico",
    "img": {
     "src": "img/abd_apend_hiperdenso.jpg",
@@ -232,15 +235,16 @@
    "ref": "Gore & Levine — Cólon pediátrico"
   },
   {
-   "enunciado": "Enema opaco (imagem) identificado pela fonte como Hirschsprung. Diagnóstico definitivo:",
+   "enunciado": "Observe o enema de criança com constipação desde o nascimento. A biópsia mostrou aganglionose. Quadro de febre, distensão e diarreia explosiva nesse paciente indica:",
    "opcoes": [
-    "Biópsia retal",
-    "Repetir enema",
-    "Radiografia em 24 h",
-    "Colonoscopia virtual"
+    "Enterocolite associada; evitar o enema contrastado",
+    "Volvo do sigmoide; indicar enema terapêutico",
+    "Íleo meconial; usar contraste hiperosmolar",
+    "Colite por Clostridioides; repetir o enema",
+    "Alergia alimentar; trocar a dieta"
    ],
    "correta": 0,
-   "explicacao": "Ausência de células ganglionares.",
+   "explicacao": "A **enterocolite** é a principal causa de morte na **doença de Hirschsprung**. A radiografia pode mostrar o **corte retossigmoide**. O enema é **contraindicado** pelo risco de perfuração.",
    "ref": "Gore & Levine — Cólon pediátrico",
    "img": {
     "src": "img/rx_enema_hirschsprung.jpg",
@@ -354,15 +358,16 @@
    "ref": "Gore & Levine — Cólon pediátrico"
   },
   {
-   "enunciado": "Imagem (US) identificada pela fonte como colite pseudomembranosa. Agente:",
+   "enunciado": "Criança após uso de clindamicina. Observe o US do cólon. Que achado da **TC** corresponde a contraste preso entre pregas muito espessadas?",
    "opcoes": [
-    "Clostridioides difficile",
-    "Salmonella",
-    "Rotavírus",
-    "Yersinia"
+    "Sinal do acordeão",
+    "Sinal do pente",
+    "Sinal do halo de gordura",
+    "Sinal do cano de chumbo",
+    "Sinal do redemoinho"
    ],
    "correta": 0,
-   "explicacao": "Espessamento acentuado; sinal do acordeão na TC.",
+   "explicacao": "**Colite pseudomembranosa** (*Clostridioides difficile*): espessamento **acentuado** (média > 10 mm) por edema submucoso. O **acordeão** é sugestivo, mas não exclusivo. **Pente**: vasos retos na doença de Crohn.",
    "ref": "Gore & Levine — Cólon pediátrico",
    "img": {
     "src": "img/us_colite_pseudomembranosa.jpg",

@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Fígado: anatomia normal e técnicas de exame.\n- European Association for the Study of the Liver. EASL Clinical Practice Guidelines on non-invasive tests for evaluation of liver disease severity and prognosis — 2021 update. J Hepatol. 2021;75(3):659-689. doi:10.1016/j.jhep.2021.05.025\n- de Franchis R, Bosch J, Garcia-Tsao G, Reiberger T, Ripoll C; Baveno VII Faculty. Baveno VII — Renewing consensus in portal hypertension. J Hepatol. 2022;76(4):959-974. doi:10.1016/j.jhep.2021.12.022\n- Chernyak V, Fowler KJ, Kamaya A, et al. Liver Imaging Reporting and Data System (LI-RADS) version 2018: imaging of hepatocellular carcinoma in at-risk patients. Radiology. 2018;289(3):816-830. doi:10.1148/radiol.2018181494\n",
  "questoes": [
   {
-   "enunciado": "Gray (imagem): face superior do fígado. Área sem peritônio entre os ligamentos coronários:",
+   "enunciado": "Observe a face superior do fígado no desenho. Trauma com laceração da área sem peritônio pode causar sangramento em qual espaço?",
    "opcoes": [
-    "Área nua",
-    "Porta hepatis",
-    "Fossa da vesícula",
-    "Fissura umbilical"
+    "Retroperitônio, ao redor da cava",
+    "Bolsa omental, atrás do estômago",
+    "Goteira parietocólica esquerda",
+    "Espaço pré-vesical",
+    "Pericárdio"
    ],
    "correta": 0,
-   "explicacao": "Área nua.",
+   "explicacao": "A **área nua** fica entre as folhas do **ligamento coronário**, sem peritônio. O sangue vai ao **retroperitônio** e o **FAST pode ser negativo**. Também por isso **ascite** não se acumula ali; derrame **pleural**, sim.",
    "ref": "Gore & Levine — Fígado: anatomia e técnicas",
    "img": {
     "src": "img/dg_figado_superior_gray.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Gray (imagem): o ligamento falciforme na superfície separa, na segmentação funcional:",
+   "enunciado": "Observe o ligamento que divide a superfície do fígado no desenho. Tumor situado imediatamente à **direita** dele, à frente da porta, fica em qual segmento?",
    "opcoes": [
-    "Segmento IV dos segmentos II e III",
-    "Lobo direito do esquerdo funcional",
-    "Segmento V do VI",
-    "Caudado do VII"
+    "IV",
+    "II",
+    "III",
+    "V",
+    "VIII"
    ],
    "correta": 0,
-   "explicacao": "Fissura umbilical.",
+   "explicacao": "O **falciforme/fissura umbilical** separa **IV** de **II e III**. O **V e o VIII** ficam à direita da **veia hepática média**. **IVa** é superior e **IVb**, inferior ao plano da porta.",
    "ref": "Gore & Levine — Fígado: anatomia e técnicas",
    "img": {
     "src": "img/dg_figado_superior_gray.jpg",
@@ -78,15 +80,16 @@
    "ref": "Gore & Levine — Fígado: anatomia e técnicas"
   },
   {
-   "enunciado": "Esquema (imagem) dos segmentos de Couinaud. Estruturas que correm ENTRE os segmentos:",
+   "enunciado": "Observe o esquema de Couinaud. Lesão entre a veia hepática **direita** e a **média**, acima do plano da bifurcação portal, está no segmento:",
    "opcoes": [
-    "Veias hepáticas",
-    "Ramos portais",
-    "Ductos biliares segmentares",
-    "Artérias segmentares"
+    "VIII",
+    "V",
+    "VII",
+    "IVa",
+    "VI"
    ],
    "correta": 0,
-   "explicacao": "Veias hepáticas.",
+   "explicacao": "Entre **direita e média** = setor **anterior direito**: **VIII** acima e **V** abaixo do plano portal. Atrás da direita: **VII** acima e **VI** abaixo. As **veias hepáticas** são intersegmentares; as portas, centrais.",
    "ref": "Gore & Levine — Fígado: anatomia e técnicas",
    "img": {
     "src": "img/dg_segmentos_hepaticos.jpg",
@@ -97,15 +100,16 @@
    }
   },
   {
-   "enunciado": "Linha de Cantlie divide:",
+   "enunciado": "Observe o esquema de Couinaud. Hepatectomia **esquerda** formal, seguindo a linha de Cantlie, retira quais segmentos?",
    "opcoes": [
-    "Lobos direito e esquerdo funcionais (da fossa da vesícula à cava)",
-    "Segmentos II e III",
-    "Setores anterior e posterior direitos",
-    "Caudado do restante"
+    "II, III e IV",
+    "II e III",
+    "IV, V e VIII",
+    "I, II e III",
+    "II, III, IV, V e VIII"
    ],
    "correta": 0,
-   "explicacao": "Veia hepática média.",
+   "explicacao": "**Esquerda**: **II, III e IV** (com ou sem I). **Setorectomia lateral esquerda**: II e III. **Trissetorectomia esquerda**: II, III, IV, V e VIII. **Direita**: V a VIII. Cantlie: da **fossa da vesícula** à cava.",
    "ref": "Gore & Levine — Fígado: anatomia e técnicas",
    "img": {
     "src": "img/dg_segmentos_hepaticos.jpg",

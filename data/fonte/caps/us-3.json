@@ -189,15 +189,16 @@
    }
   },
   {
-   "enunciado": "Na imagem de CEUS, múltiplas lesões hepáticas hipoecoicas na fase tardia em paciente com câncer de cólon. O achado representa:",
+   "enunciado": "Observe o CEUS com múltiplas lesões em fase tardia. Por que as microbolhas mostram o defeito melhor que um contraste iodado na mesma fase?",
    "opcoes": [
-    "Lavagem, sugestiva de metástases",
-    "Hemangiomas",
-    "Esteatose focal",
-    "Hiperplasia nodular focal"
+    "Ficam no espaço intravascular, sem interstício",
+    "São captadas por hepatócitos normais",
+    "Saem pelos rins em 2 minutos",
+    "Ligam-se a células tumorais",
+    "Dissolvem-se em bile"
    ],
    "correta": 0,
-   "explicacao": "Metástases mostram lavagem precoce e intensa, aparecendo como defeitos hipoecoicos já na fase portal.",
+   "explicacao": "O contraste **iodado e o gadolínio** extravasam para o **interstício** e podem mascarar washout. As microbolhas são **intravasculares**; **Sonazoid** também é fagocitado por **Kupffer** (fase pós-vascular). Metástase: washout **< 60 s**.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia",
    "img": {
     "src": "img/us_ceus_metastase.jpg",
@@ -208,15 +209,16 @@
    }
   },
   {
-   "enunciado": "Na imagem de US convencional e CEUS de lesão hepática com realce arterial e padrão vascular característico (seta), em mulher jovem assintomática, o padrão clássico esperado é:",
+   "enunciado": "Observe o US e o CEUS da lesão hepática em mulher jovem. No Doppler convencional, o traçado da artéria central é, em geral:",
    "opcoes": [
-    "Realce arterial centrífugo em roda de raios, sem lavagem tardia (hiperplasia nodular focal)",
-    "Realce periférico nodular centrípeto",
-    "Lavagem precoce e intensa",
-    "Ausência de realce"
+    "Arterial de baixa resistência",
+    "Arterial de alta resistência, sem diástole",
+    "Venoso contínuo, periférico",
+    "Venoso trifásico",
+    "Ausente em todos os casos"
    ],
    "correta": 0,
-   "explicacao": "A HNF tem artéria central com realce centrífugo (roda de raios) e permanece iso/hiperecoica nas fases tardias.",
+   "explicacao": "**HNF**: artéria central com **baixa resistência** e distribuição em **raios**. No **adenoma**, há veias **periféricas** com traçado contínuo ou bifásico. No CEUS: **centrífugo**, sem washout.",
    "ref": "Rumack — Agentes de contraste em ultrassonografia",
    "img": {
     "src": "img/abd_hnf_ceus.jpg",

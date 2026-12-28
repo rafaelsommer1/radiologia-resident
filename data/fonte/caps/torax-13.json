@@ -403,15 +403,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem) de COVID-19: padrão típico:",
+   "enunciado": "Observe a TC de paciente com infecção por SARS-CoV-2 e dispneia no 10º dia. Piora súbita com D-dímero muito alto e pouca mudança do parênquima. O próximo exame é:",
    "opcoes": [
-    "Vidro fosco bilateral periférico e posterior",
-    "Consolidação lobar única",
-    "Cavitação",
-    "Árvore em brotamento"
+    "Angio-TC das artérias pulmonares",
+    "TCAR em expiração",
+    "RM cardíaca com realce tardio",
+    "Cintilografia com gálio",
+    "US de tireoide"
    ],
    "correta": 0,
-   "explicacao": "Típico.",
+   "explicacao": "O padrão **típico** é vidro fosco **bilateral, periférico e posterior**, com pico de extensão entre o **9º e o 13º dia**. **Embolia/trombose** ocorre em parte relevante dos graves e explica hipoxemia **desproporcional**.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_pneumonia_covid19.jpg",
@@ -422,15 +423,16 @@
    }
   },
   {
-   "enunciado": "Achado ATÍPICO para COVID-19 (RSNA):",
+   "enunciado": "Compare com a TC mostrada. Paciente com PCR positivo para SARS-CoV-2 tem árvore em brotamento e cavidade no lobo superior direito. A melhor interpretação é:",
    "opcoes": [
-    "Nódulos centrolobulares e árvore em brotamento",
-    "Vidro fosco periférico bilateral",
-    "Halo invertido",
-    "Vidro fosco multifocal arredondado"
+    "Achado atípico; procurar outra infecção associada",
+    "Achado típico; dispensa outros testes",
+    "Achado indeterminado; repetir a TC em 24 h",
+    "Achado negativo; exclui a infecção",
+    "Achado típico; sugere embolia séptica"
    ],
    "correta": 0,
-   "explicacao": "Atípico.",
+   "explicacao": "Categorias **RSNA**: **árvore em brotamento**, consolidação lobar isolada, **cavitação** e septos lisos com derrame são **atípicos**. Pensar em **tuberculose** ou coinfecção bacteriana.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_pneumonia_covid19.jpg",
@@ -441,15 +443,16 @@
    }
   },
   {
-   "enunciado": "Categoria RSNA para vidro fosco unilateral sem distribuição específica:",
+   "enunciado": "Compare com a TC mostrada. Outro paciente tem poucas áreas pequenas de vidro fosco, sem forma arredondada nem distribuição periférica. Pelo CO-RADS e pela RSNA, equivale a:",
    "opcoes": [
-    "Indeterminado",
-    "Típico",
-    "Atípico",
-    "Negativo"
+    "CO-RADS 3; indeterminado",
+    "CO-RADS 5; típico",
+    "CO-RADS 1; negativo",
+    "CO-RADS 2; atípico",
+    "CO-RADS 6; típico"
    ],
    "correta": 0,
-   "explicacao": "Indeterminado.",
+   "explicacao": "**RSNA indeterminado** ≈ **CO-RADS 3**. **Típico** ≈ 5; **atípico** ≈ 2; **negativo** ≈ 1. **CO-RADS 6** = PCR positivo.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_pneumonia_covid19.jpg",
@@ -460,15 +463,16 @@
    }
   },
   {
-   "enunciado": "Halo invertido na COVID-19 reflete:",
+   "enunciado": "Paciente com a doença da imagem, no 14º dia, tem halo invertido e bandas arqueadas perilobulares. Qual mecanismo e qual tratamento se associam a esse padrão?",
    "opcoes": [
-    "Padrão de pneumonia em organização",
-    "Hemorragia",
-    "Infarto",
-    "Fungo"
+    "Pneumonia em organização; corticoide",
+    "Hemorragia alveolar; plasmaférese",
+    "Infarto pulmonar; trombólise",
+    "Fibrose estabelecida; antifibrótico",
+    "Infecção fúngica; anfotericina"
    ],
    "correta": 0,
-   "explicacao": "Fase tardia.",
+   "explicacao": "**Halo invertido**, **bandas perilobulares** e consolidação em faixas indicam **organização**. Dexametasona reduziu a mortalidade nos que precisam de **oxigênio** (RECOVERY). Excluir fungo se houver cavitação.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_pneumonia_covid19.jpg",

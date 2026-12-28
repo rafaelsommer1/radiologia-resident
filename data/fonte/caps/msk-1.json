@@ -36,15 +36,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Mulher de 61 anos torceu o tornozelo, tem dor à palpação da borda posterior do maléolo lateral e não consegue apoiar. Radiografia em AP e perfil. A indicação do exame e o achado são:",
+   "enunciado": "Mulher de 61 anos com entorse do tornozelo, dor na borda posterior do maléolo lateral e incapacidade de apoiar. Com base nas radiografias em AP e perfil, assinale a alternativa correta.",
    "opcoes": [
-    "Indicado pela regra de Ottawa; fratura do maléolo lateral tipo Weber B",
-    "Não indicado; entorse sem fratura",
-    "Indicado só pela idade; fratura de Weber C",
-    "Não indicado; fratura de estresse"
+    "Fratura da fíbula no nível da sindesmose (Weber B), cuja estabilidade depende também do complexo medial",
+    "Fratura da fíbula abaixo da sindesmose (Weber A), por avulsão e habitualmente estável",
+    "Fratura da fíbula acima da sindesmose (Weber C), com lesão obrigatória da membrana interóssea",
+    "Fratura bimaleolar com luxação posterior do tálus e fragmento do maléolo posterior",
+    "Ausência de fratura; o traço corresponde a ossículo acessório subfibular corticado"
    ],
    "correta": 0,
-   "explicacao": "Dor na **borda posterior do maléolo lateral** e incapacidade de apoiar preenchem a **regra de Ottawa**. A fratura do maléolo lateral na altura da sindesmose é **Weber B**.",
+   "explicacao": "O traço oblíquo da fíbula começa **no nível da sindesmose**: **Weber B**. Pode ser estável ou não; o alargamento do espaço claro medial indica lesão do deltoide e instabilidade. Weber A fica abaixo e Weber C acima da sindesmose.",
    "ref": "Helms — Exames desnecessários",
    "img": {
     "src": "img/msk_weber_b.jpg",
@@ -55,243 +56,263 @@
    }
   },
   {
-   "enunciado": "Homem de 40 anos com dor lombar há 10 dias, sem sinais de alerta e exame neurológico normal. A conduta de imagem recomendada é:",
+   "enunciado": "Homem de 40 anos, lombalgia mecânica há 10 dias, sem trauma, febre, câncer prévio ou déficit neurológico. O médico solicita RM \"para adiantar\". Qual a orientação mais adequada?",
    "opcoes": [
-    "Nenhum exame de imagem neste momento",
-    "Radiografia da coluna lombar com oblíquas",
-    "RM da coluna lombar",
-    "TC da coluna lombar"
+    "Não realizar imagem agora e reavaliar se a dor persistir por cerca de 6 semanas ou surgirem sinais de alerta",
+    "Realizar radiografia com oblíquas, pois a espondilólise precisa ser excluída antes do tratamento",
+    "Realizar RM sem contraste, pois a detecção precoce de hérnia melhora o desfecho funcional",
+    "Realizar TC de baixa dose, que substitui a RM na dor lombar de até 4 semanas",
+    "Realizar RM com contraste, para diferenciar causa inflamatória de degenerativa"
    ],
    "correta": 0,
-   "explicacao": "Sem sinais de alerta, a imagem de rotina na dor lombar aguda **não melhora o desfecho** e pode causar dano (ACP, Chou 2011).",
+   "explicacao": "Na lombalgia aguda sem sinais de alerta, a imagem de rotina **não melhora o desfecho** e aumenta intervenções (ACP, Chou 2011). A imagem entra após falha do tratamento conservador ou com sinais de alerta.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Qual destes achados justifica RM de urgência em paciente com dor lombar?",
+   "enunciado": "Quatro pacientes com lombalgia chegam ao pronto-socorro. Em qual deles a RM deve ser feita em caráter de urgência?",
    "opcoes": [
-    "Retenção urinária e anestesia em sela",
-    "Dor que piora ao sentar",
-    "Dor irradiada até o joelho",
-    "Dor há 3 semanas"
+    "Mulher de 45 anos com ciatalgia bilateral, retenção urinária e hipoestesia perineal",
+    "Homem de 30 anos com dor irradiada até o joelho há 3 semanas e força preservada",
+    "Mulher de 70 anos com dor crônica que piora ao caminhar e melhora ao sentar",
+    "Homem de 50 anos com ciatalgia unilateral há 4 semanas e reflexo aquileu diminuído",
+    "Mulher de 28 anos com dor noturna que melhora com exercício há 8 meses"
    ],
    "correta": 0,
-   "explicacao": "Retenção urinária e anestesia em sela sugerem **síndrome da cauda equina**, um sinal de alerta que exige RM de urgência.",
+   "explicacao": "Retenção urinária, anestesia em sela e ciatalgia bilateral indicam **síndrome da cauda equina**, urgência cirúrgica. Os demais quadros (radiculopatia estável, estenose, espondiloartrite) admitem investigação eletiva.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Na revisão sistemática de Brinjikji et al. (2015), a prevalência de degeneração discal em assintomáticos de 80 anos foi de aproximadamente:",
+   "enunciado": "Laudo de RM lombar de homem assintomático de 80 anos descreve degeneração discal multinível. Segundo a revisão de Brinjikji et al. (2015), a prevalência desse achado em assintomáticos dessa idade é de cerca de:",
    "opcoes": [
     "96%",
     "37%",
-    "50%",
-    "15%"
+    "52%",
+    "68%",
+    "80%"
    ],
    "correta": 0,
-   "explicacao": "A degeneração discal subiu de cerca de **37% aos 20 anos** para **96% aos 80** em assintomáticos: grande parte é envelhecimento normal.",
+   "explicacao": "A degeneração discal foi de cerca de **37% aos 20 anos** a **96% aos 80 anos** em pessoas sem dor. O achado precisa de correlação clínica antes de ser apontado como causa dos sintomas.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Pela regra de Ottawa, qual achado indica radiografia do pé após trauma?",
+   "enunciado": "Paciente com trauma em inversão e dor no mediopé. Pelas regras de Ottawa, qual achado, isoladamente, indica radiografia do **pé** (e não do tornozelo)?",
    "opcoes": [
-    "Dor à palpação na base do 5º metatarso",
-    "Edema no dorso do pé",
-    "Equimose no calcanhar",
-    "Dor na face anterior do tornozelo"
+    "Dor à palpação do osso navicular",
+    "Dor à palpação da ponta do maléolo medial",
+    "Dor à palpação da borda posterior do maléolo lateral",
+    "Edema e equimose no dorso do antepé",
+    "Dor à inversão passiva do retropé"
    ],
    "correta": 0,
-   "explicacao": "Para o **pé**: dor na **base do 5º metatarso** ou no **navicular**, ou incapacidade de dar 4 passos.",
+   "explicacao": "Critérios do pé: dor óssea na **base do 5º metatarsal** ou no **navicular**, ou incapacidade de dar 4 passos. Dor nos maléolos indica série do **tornozelo**; edema e equimose não são critérios.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Qual é a característica principal das regras de Ottawa do tornozelo?",
+   "enunciado": "Uma regra clínica de imagem tem sensibilidade próxima de 100% e especificidade de cerca de 40%, como as regras de Ottawa do tornozelo. Qual a consequência prática?",
    "opcoes": [
-    "Sensibilidade perto de 100% com especificidade modesta",
-    "Especificidade perto de 100% com sensibilidade baixa",
-    "Só valem para adultos",
-    "Substituem o exame físico"
+    "O resultado negativo permite dispensar a radiografia com segurança, mas o positivo confirma fratura em poucos casos",
+    "O resultado positivo confirma a fratura, mas o negativo exige radiografia para exclusão",
+    "Os resultados positivo e negativo têm o mesmo valor, porque a acurácia global é alta",
+    "O resultado negativo só é útil quando a prevalência de fratura passa de 50%",
+    "O resultado positivo permite indicar TC sem radiografia prévia"
    ],
    "correta": 0,
-   "explicacao": "As regras servem para **excluir** fratura: sensibilidade perto de 100%, especificidade modesta, e reduzem em 30% a 40% as radiografias desnecessárias (Bachmann 2003), inclusive em crianças.",
+   "explicacao": "Alta sensibilidade serve para **excluir** (regra negativa afasta fratura). A especificidade modesta gera muitos falsos-positivos: a maioria das radiografias indicadas ainda será normal.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Qual critério NÃO faz parte do NEXUS para dispensar imagem da coluna cervical?",
+   "enunciado": "Homem de 68 anos, sóbrio, alerta, sem dor na linha média, sem déficit e sem lesão distrativa após colisão. Em relação à imagem da coluna cervical, assinale a alternativa correta.",
    "opcoes": [
-    "Idade abaixo de 65 anos",
-    "Ausência de dor na linha média posterior",
-    "Ausência de intoxicação",
-    "Ausência de déficit neurológico focal"
+    "O NEXUS dispensaria a imagem, mas a regra canadense a indica pela idade",
+    "O NEXUS e a regra canadense dispensam a imagem nesse paciente",
+    "O NEXUS indica a imagem pela idade, e a regra canadense a dispensa",
+    "O NEXUS e a regra canadense indicam a imagem pelo mecanismo",
+    "Nenhuma das regras se aplica a pacientes alertas e sem déficit"
    ],
    "correta": 0,
-   "explicacao": "A **idade ≥ 65 anos** é fator de alto risco da **regra canadense**, não do NEXUS. O NEXUS usa: sem dor na linha média, sem intoxicação, alerta normal, sem déficit focal e sem lesão que distraia.",
+   "explicacao": "Os cinco critérios do **NEXUS** são clínicos e **não incluem idade**. Na **regra canadense**, idade **≥ 65 anos** é fator de alto risco e indica imagem.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Pela regra de Ottawa do joelho, indica radiografia:",
+   "enunciado": "Mulher de 35 anos, trauma direto do joelho com derrame moderado. Consegue dar quatro passos e fletir a 100°, e tem dor à palpação isolada da patela. Pela regra de Ottawa do joelho:",
    "opcoes": [
-    "Incapacidade de fletir o joelho a 90°",
-    "Idade acima de 40 anos",
-    "Derrame articular",
-    "Dor na interlinha medial"
+    "A radiografia está indicada pela dor isolada na patela",
+    "A radiografia está indicada pelo derrame articular",
+    "A radiografia está indicada pelo mecanismo direto",
+    "A radiografia não está indicada, pois ela consegue apoiar",
+    "A radiografia não está indicada, pois a idade é menor que 55 anos"
    ],
    "correta": 0,
-   "explicacao": "Critérios: idade ≥ 55, dor isolada na patela, dor na cabeça da fíbula, incapacidade de fletir a 90° e incapacidade de dar 4 passos.",
+   "explicacao": "Basta **um** critério: idade ≥ 55 anos, **dor isolada na patela**, dor na cabeça da fíbula, incapacidade de fletir a 90° ou de dar 4 passos. Derrame não é critério.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "No trauma craniano de adulto com indicação de imagem, o exame adequado é:",
+   "enunciado": "Adulto com queda de 2 m, Glasgow 14 persistente há 2 horas e dois episódios de vômito. Sobre a investigação por imagem, é correto afirmar:",
    "opcoes": [
-    "TC de crânio",
-    "Radiografia de crânio em duas incidências",
-    "RM de crânio de urgência",
-    "Radiografia de crânio e, se houver fratura, TC"
+    "A TC de crânio sem contraste está indicada, e a radiografia de crânio normal não a dispensaria",
+    "A radiografia de crânio deve ser feita primeiro, e a TC só se houver fratura",
+    "A TC só está indicada se houver déficit focal ou crise convulsiva",
+    "A RM é o exame inicial, por maior sensibilidade para lesão axonal",
+    "A TC com contraste é preferível, para detectar extravasamento ativo"
    ],
    "correta": 0,
-   "explicacao": "A radiografia de crânio não avalia o encéfalo; quando há indicação, faz-se **TC**.",
+   "explicacao": "Glasgow < 15 após 2 h e ≥ 2 vômitos são de **alto risco** na regra canadense. Lesão intracraniana ocorre **sem fratura**, por isso a radiografia normal não exclui nada relevante.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Paciente jovem com trauma torácico leve e dor em um arco costal. O exame que pode mudar a conduta é:",
+   "enunciado": "Jovem com trauma torácico leve e dor pontual em um arco costal, estável. Por que a radiografia de tórax em PA é preferível à série de costelas?",
    "opcoes": [
-    "Radiografia de tórax",
-    "Série de costelas",
-    "TC de tórax de rotina",
-    "Cintilografia óssea"
+    "Porque pesquisa pneumotórax, hemotórax e contusão, que mudam a conduta",
+    "Porque tem maior sensibilidade para fratura costal sem desvio",
+    "Porque detecta fraturas de cartilagem costal não vistas na série",
+    "Porque a série de costelas é contraindicada na fase aguda",
+    "Porque permite medir o desvio da fratura para indicar fixação"
    ],
    "correta": 0,
-   "explicacao": "O que muda a conduta são as **complicações** (pneumotórax, hemotórax, contusão), vistas na radiografia de tórax; contar fraturas costais sem complicação raramente muda o tratamento.",
+   "explicacao": "A fratura costal isolada tem tratamento sintomático. O que muda a conduta são as **complicações**. A radiografia de tórax perde muitas fraturas, mas isso raramente importa.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Pela regra de Ottawa do tornozelo, qual achado indica radiografia?",
+   "enunciado": "Entorse de tornozelo há 3 horas. O paciente deu quatro passos mancando na sala de emergência. Tem edema lateral volumoso e dor à palpação **anterior** ao maléolo lateral, sem dor óssea nos maléolos, no navicular ou na base do 5º metatarsal. Conduta:",
    "opcoes": [
-    "Dor à palpação na borda posterior dos 6 cm distais do maléolo lateral",
-    "Edema difuso do tornozelo",
-    "Equimose lateral",
-    "Dor ao movimento passivo"
+    "Dispensar a radiografia, pois nenhum critério de Ottawa está presente",
+    "Radiografar o tornozelo pelo edema volumoso",
+    "Radiografar o tornozelo porque ele manca ao apoiar",
+    "Radiografar o pé e o tornozelo pela dor anterior",
+    "Solicitar RM para estadiar a lesão ligamentar"
    ],
    "correta": 0,
-   "explicacao": "Dor à palpação na **borda posterior/ponta dos 6 cm distais** de um maléolo, ou incapacidade de dar **4 passos**, indica radiografia.",
+   "explicacao": "Mancar conta como **conseguir apoiar**. Dor anterior ao maléolo corresponde ao **talofibular anterior**, sem dor óssea nos 6 cm distais posteriores: regra negativa.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "A incapacidade de apoiar o peso e dar quatro passos, logo após o trauma e na sala de emergência, na regra de Ottawa do tornozelo:",
+   "enunciado": "Sobre o critério de apoio nas regras de Ottawa do tornozelo, assinale a alternativa correta.",
    "opcoes": [
-    "Indica radiografia",
-    "Dispensa radiografia",
-    "Indica RM",
-    "Indica TC"
+    "Considera-se a incapacidade de dar quatro passos tanto logo após o trauma quanto no atendimento",
+    "Considera-se apenas a incapacidade de apoiar logo após o trauma",
+    "Considera-se apenas a incapacidade de apoiar no atendimento",
+    "Considera-se incapaz o paciente que consegue apoiar, mas manca",
+    "Considera-se a incapacidade de ficar na ponta do pé acometido"
    ],
    "correta": 0,
-   "explicacao": "A incapacidade de dar **4 passos** é critério de radiografia pela regra de Ottawa.",
+   "explicacao": "O critério exige incapacidade de dar **4 passos nos dois momentos**. Quem transfere o peso duas vezes para cada pé, mesmo mancando, é considerado capaz.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Na regra de Ottawa do joelho, qual destes é critério para radiografia?",
+   "enunciado": "Qual dos pacientes abaixo, com trauma agudo do joelho, **não** preenche critério da regra de Ottawa para radiografia?",
    "opcoes": [
-    "Idade ≥ 55 anos",
-    "Derrame articular leve",
-    "Dor na interlinha medial",
-    "Entorse em rotação"
+    "Homem de 40 anos com derrame, dor na interlinha medial e flexão de 110°",
+    "Mulher de 57 anos com dor leve e marcha normal",
+    "Homem de 30 anos com dor à palpação da cabeça da fíbula",
+    "Mulher de 25 anos com flexão limitada a 70°",
+    "Homem de 45 anos que não consegue dar quatro passos"
    ],
    "correta": 0,
-   "explicacao": "Critérios: **idade ≥ 55**, dor isolada na patela, dor na cabeça da fíbula, flexão < 90° e incapacidade de apoiar (4 passos).",
+   "explicacao": "Derrame e dor na interlinha sugerem lesão meniscal, mas **não são critérios**. Os demais têm idade ≥ 55, dor na cabeça da fíbula, flexão < 90° ou incapacidade de apoio.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Na regra canadense da coluna cervical, qual fator classifica o paciente como de alto risco (imagem indicada)?",
+   "enunciado": "Pela regra canadense da coluna cervical, qual dado, isoladamente, já obriga a imagem, sem testar a rotação do pescoço?",
    "opcoes": [
-    "Idade ≥ 65 anos",
-    "Dor cervical tardia",
-    "Capacidade de rodar o pescoço 45°",
-    "Acidente simples por colisão traseira"
+    "Parestesia nos membros",
+    "Dor cervical de início tardio",
+    "Colisão traseira simples",
+    "Paciente sentado na sala de emergência",
+    "Ausência de dor na linha média"
    ],
    "correta": 0,
-   "explicacao": "Alto risco: **idade ≥ 65**, mecanismo perigoso ou parestesias nas extremidades.",
+   "explicacao": "Alto risco: idade ≥ 65 anos, mecanismo perigoso ou **parestesia nas extremidades**. As outras opções são fatores de **baixo risco**, que permitem testar a rotação ativa de 45°.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Lombalgia aguda há 2 semanas, sem sinais de alarme. A conduta de imagem é:",
+   "enunciado": "Mulher de 52 anos, lombalgia há 2 semanas, sem déficit. Tratou câncer de mama há 4 anos. Qual a conduta de imagem?",
    "opcoes": [
-    "Nenhum exame de imagem inicialmente",
-    "RM lombar imediata",
-    "Radiografia lombar em 3 incidências",
-    "TC lombar"
+    "Solicitar imagem já, preferencialmente RM, pelo antecedente de câncer",
+    "Aguardar 6 semanas, como em qualquer lombalgia sem déficit",
+    "Aguardar 6 semanas e então solicitar radiografia com oblíquas",
+    "Solicitar radiografia e encerrar a investigação se for normal",
+    "Solicitar cintilografia, que exclui metástase lítica com segurança"
    ],
    "correta": 0,
-   "explicacao": "Sem sinais de alarme, **não** se pede imagem nas primeiras ~6 semanas; os achados degenerativos são comuns em assintomáticos.",
+   "explicacao": "**Câncer prévio** é sinal de alerta e antecipa a imagem. A radiografia só mostra a lesão após grande perda de osso trabecular; a RM é mais sensível para metástase medular.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Qual destes é sinal de alarme na lombalgia que justifica imagem precoce?",
+   "enunciado": "Homem de 38 anos, usuário de drogas intravenosas, com lombalgia progressiva há 10 dias e febre. Radiografia lombar normal. Próximo passo:",
    "opcoes": [
-    "Febre com uso de drogas intravenosas",
-    "Dor que piora ao sentar",
-    "Dor irradiada até o joelho",
-    "Contratura paravertebral"
+    "RM da coluna com contraste, por suspeita de infecção espinhal",
+    "Repetir a radiografia em 6 semanas se a dor persistir",
+    "TC sem contraste, que exclui espondilodiscite na primeira semana",
+    "Alta com anti-inflamatório, pois a radiografia normal afasta infecção",
+    "Cintilografia óssea, por ser mais específica que a RM"
    ],
    "correta": 0,
-   "explicacao": "Sinais de alarme: **febre/infecção**, **câncer prévio**, perda de peso, déficit neurológico progressivo, síndrome da cauda equina, trauma significativo.",
+   "explicacao": "**Febre e uso de drogas IV** são sinais de alerta. A radiografia só se altera após 2 a 4 semanas na espondilodiscite; a **RM com contraste** é o exame de escolha e avalia abscesso epidural.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Pela regra canadense de TC de crânio, qual achado é de alto risco para intervenção neurocirúrgica?",
+   "enunciado": "Na regra canadense de TC de crânio, qual achado é de **alto risco** (intervenção neurocirúrgica) e não apenas de risco médio?",
    "opcoes": [
-    "Escala de Glasgow < 15 duas horas após o trauma",
-    "Cefaleia leve",
-    "Amnésia de 10 minutos",
-    "Tontura isolada"
+    "Dois episódios de vômito",
+    "Amnésia retrógrada maior que 30 minutos",
+    "Atropelamento de pedestre",
+    "Ejeção de veículo",
+    "Queda de altura maior que 1 metro"
    ],
    "correta": 0,
-   "explicacao": "Alto risco: **GCS < 15 em 2 h**, suspeita de fratura aberta/deprimida, sinais de fratura de base, **≥ 2 vômitos**, idade ≥ 65.",
+   "explicacao": "Alto risco: Glasgow < 15 em 2 h, suspeita de fratura aberta/afundamento, sinais de fratura de base, **≥ 2 vômitos** e idade ≥ 65. Amnésia ≥ 30 min e mecanismo perigoso são de **risco médio** (lesão na TC).",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "No trauma craniano, a radiografia de crânio:",
+   "enunciado": "Na regra canadense de TC de crânio, a presença de equimose retroauricular em paciente com Glasgow 15 indica:",
    "opcoes": [
-    "Não é indicada; quando há indicação de imagem, faz-se TC",
-    "É o primeiro exame",
-    "Substitui a TC em adultos",
-    "É obrigatória antes da TC"
+    "TC, por ser sinal de fratura da base do crânio e fator de alto risco",
+    "TC apenas se houver também perda de consciência acima de 5 minutos",
+    "Radiografia de crânio com incidência de Towne antes da TC",
+    "Observação clínica, pois o Glasgow é normal",
+    "RM, porque a TC não avalia a base do crânio"
    ],
    "correta": 0,
-   "explicacao": "A radiografia de crânio **não muda a conduta**; a TC sem contraste é o exame quando indicado.",
+   "explicacao": "O **sinal de Battle** sugere fratura do osso temporal. Sinais de fratura de base (Battle, olhos de guaxinim, hemotímpano, fístula liquórica) são de **alto risco** mesmo com Glasgow 15.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Na suspeita de fratura de costela por trauma leve, a radiografia de tórax é útil principalmente para:",
+   "enunciado": "Idoso com fraturas do 10º ao 12º arcos costais à esquerda após queda. Hemodinamicamente estável, com dor abdominal. Qual a implicação para a investigação por imagem?",
    "opcoes": [
-    "Procurar complicações como pneumotórax e hemotórax",
-    "Confirmar todas as fraturas de costela",
-    "Avaliar consolidação",
-    "Dispensar o exame clínico"
+    "Avaliar lesão de órgão abdominal superior, sobretudo do baço, com TC com contraste",
+    "Avaliar lesão do plexo braquial e dos vasos subclávios com angio-TC",
+    "Avaliar lesão traqueobrônquica com broncoscopia de rotina",
+    "Realizar série de costelas para contar as fraturas antes de outra decisão",
+    "Encerrar a investigação, pois costelas inferiores não se associam a lesão visceral"
    ],
    "correta": 0,
-   "explicacao": "Séries de costela raramente mudam a conduta; o que importa são as **complicações** (pneumotórax, hemotórax, contusão).",
+   "explicacao": "Fraturas de **costelas inferiores** associam-se a lesão de **baço, fígado e rins**. Já as fraturas do 1º ao 3º arcos levantam a suspeita de trauma de alta energia com lesão vascular ou do plexo.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Pela revisão de Brinjikji (2015), o que acontece com a prevalência de degeneração discal em assintomáticos com a idade?",
+   "enunciado": "Ao laudar RM lombar de pessoa de 45 anos com degeneração e abaulamento discais discretos, qual frase está mais de acordo com a literatura (Brinjikji 2015)?",
    "opcoes": [
-    "Aumenta muito, chegando à maioria dos idosos",
-    "Diminui",
-    "Fica estável em ~10%",
-    "Só aparece após cirurgia"
+    "Achados comuns em pessoas sem dor nessa faixa etária; correlacionar com a clínica",
+    "Achados que explicam a lombalgia, pois são raros em assintomáticos nessa idade",
+    "Achados que indicam evolução para hérnia extrusa em poucos anos",
+    "Achados que contraindicam o tratamento conservador",
+    "Achados que só ocorrem em trabalhadores com carga pesada"
    ],
    "correta": 0,
-   "explicacao": "A degeneração discal em assintomáticos vai de cerca de **um terço aos 20 anos** a **quase todos aos 80**: achado comum, não necessariamente causa da dor.",
+   "explicacao": "Degeneração e abaulamento são frequentes em assintomáticos e **aumentam com a idade**. Informar essa prevalência no laudo ajuda a evitar cascata de exames e procedimentos.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "A TC mostra gás epidural junto a disco degenerado, sem coleção nem destruição das placas terminais. Interpretação mais adequada:",
+   "enunciado": "Paciente com lombalgia crônica, afebril, PCR normal. Observe a TC. Qual a interpretação do gás visto no canal vertebral?",
    "opcoes": [
-    "Achado degenerativo (fenômeno de vácuo)",
-    "Espondilodiscite por anaeróbios",
-    "Fístula esofágica",
-    "Pneumomediastino"
+    "Gás de origem discal (fenômeno de vácuo) que alcançou o espaço epidural",
+    "Abscesso epidural por germe produtor de gás",
+    "Pneumorraque por fratura da base do crânio",
+    "Fístula entre o cólon e o espaço epidural",
+    "Embolia gasosa no plexo venoso vertebral por punção"
    ],
    "correta": 0,
-   "explicacao": "Gás discal e epidural acompanha a degeneração; infecção exige outros sinais.",
+   "explicacao": "Há gás **nos discos degenerados** e no canal, sem coleção nem erosão das placas. O gás do vácuo discal pode migrar por fissura anular para o espaço epidural. Infecção cursa com destruição das placas e clínica compatível.",
    "ref": "Helms — Exames desnecessários",
    "img": {
     "src": "img/msk_gas_epidural_osteocondrose.jpg",
@@ -302,15 +323,16 @@
    }
   },
   {
-   "enunciado": "A radiografia mostra avulsão da base do quinto metatarsal. Qual critério de Ottawa do pé se relaciona a essa fratura?",
+   "enunciado": "Paciente com trauma em inversão. Observe as radiografias do pé. Qual estrutura é classicamente implicada na avulsão desse fragmento?",
    "opcoes": [
-    "Dor à palpação na base do quinto metatarsal",
-    "Dor no maléolo medial apenas",
-    "Edema difuso do tornozelo",
-    "Dor na cabeça do primeiro metatarsal"
+    "Tendão do fibular curto",
+    "Tendão do fibular longo",
+    "Tendão do tibial posterior",
+    "Ligamento de Lisfranc",
+    "Tendão do fibular terceiro"
    ],
    "correta": 0,
-   "explicacao": "Base do 5º MT e navicular são os pontos do pé.",
+   "explicacao": "A avulsão da **tuberosidade do 5º metatarsal** resulta da tração do **fibular curto** e da banda lateral da fáscia plantar. O fibular longo se insere na base do 1º metatarsal e no cuneiforme medial.",
    "ref": "Helms — Exames desnecessários",
    "img": {
     "src": "img/msk_avulsao_base_mt5.jpg",
@@ -321,75 +343,81 @@
    }
   },
   {
-   "enunciado": "Fratura do quinto metatarsal na junção metáfise-diáfise, com pior consolidação:",
+   "enunciado": "Atleta com dor lateral no pé. Traço transverso na junção metafisodiafisária do 5º metatarsal, alcançando a articulação entre o 4º e o 5º metatarsais. Sobre essa lesão:",
    "opcoes": [
+    "É a fratura de Jones, em zona de irrigação limítrofe, com maior risco de pseudartrose",
+    "É a avulsão da tuberosidade, com consolidação habitual sem cirurgia",
+    "É a apófise normal, paralela ao eixo longo do osso",
+    "É a fratura de estresse da diáfise proximal, sempre distal à articulação 4-5",
+    "É a lesão de Lisfranc, por comprometer a articulação intermetatarsal"
+   ],
+   "correta": 0,
+   "explicacao": "O traço na **zona 2** (articulação 4º-5º metatarsais) define a **fratura de Jones**. Zona 1: avulsão da tuberosidade. Zona 3: fratura de estresse diafisária proximal, também com risco de pseudartrose.",
+   "ref": "Helms — Exames desnecessários"
+  },
+  {
+   "enunciado": "Menino de 12 anos com trauma em inversão. Linha radiolucente na base do 5º metatarsal, **longitudinal** e paralela à diáfise, lateral. Interpretação mais provável:",
+   "opcoes": [
+    "Apófise de crescimento normal",
+    "Fratura-avulsão da tuberosidade",
     "Fratura de Jones",
-    "Avulsão da tuberosidade",
-    "Fratura de Lisfranc",
-    "Fratura de março do 2º metatarsal"
+    "Fratura de estresse da diáfise",
+    "Os vesalianum fraturado"
    ],
    "correta": 0,
-   "explicacao": "Diferenciar da avulsão.",
+   "explicacao": "A **apófise** é longitudinal e paralela ao eixo; a **fratura por avulsão** costuma ser **transversal**. As duas podem coexistir: valorizar o ponto de dor.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Apófise normal da base do quinto metatarsal em adolescentes diferencia-se de fratura porque:",
+   "enunciado": "Um serviço passou a pedir RM para toda lombalgia aguda. Qual efeito é esperado, segundo a literatura?",
    "opcoes": [
-    "É longitudinal, paralela ao eixo do osso",
-    "É transversal ao eixo",
-    "Tem bordas irregulares",
-    "Sempre é dolorosa"
+    "Mais diagnósticos incidentais e mais cirurgias, sem ganho em dor ou função",
+    "Menos cirurgias, por melhor seleção dos pacientes",
+    "Melhora da função em um ano, por tratamento precoce da hérnia",
+    "Redução de custos, por evitar consultas repetidas",
+    "Aumento da detecção de câncer que compensa o custo"
    ],
    "correta": 0,
-   "explicacao": "Fratura costuma ser transversal.",
+   "explicacao": "Ensaios e revisões mostram que imagem precoce sem sinais de alerta **não melhora** dor nem função e aumenta **intervenções e custos**.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Achados degenerativos na RM lombar de pessoas assintomáticas são:",
+   "enunciado": "Radiografias normais do tornozelo em paciente que preenche Ottawa, com dor persistente e incapacidade de apoio após 7 a 10 dias. Qual exame melhor detecta fratura oculta e lesão osteocondral no mesmo estudo?",
    "opcoes": [
-    "Frequentes e aumentam com a idade",
-    "Raros",
-    "Sempre causa de dor",
-    "Indicação de cirurgia"
+    "RM sem contraste",
+    "Radiografia com estresse em varo",
+    "Ultrassonografia dinâmica",
+    "Cintilografia óssea trifásica",
+    "Artrografia convencional"
    ],
    "correta": 0,
-   "explicacao": "Evitar a cascata.",
+   "explicacao": "A **RM** mostra edema medular, traço oculto, lesão da cúpula do tálus e ligamentos. A cintilografia é sensível, mas pouco específica; o US não avalia osso subcondral.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Pontos ósseos das regras de Ottawa do pé:",
+   "enunciado": "Em qual situação o critério de \"pedir imagem apenas após 6 semanas de tratamento\" na lombalgia **não** se aplica?",
    "opcoes": [
-    "Base do quinto metatarsal e navicular",
-    "Calcâneo e tálus",
-    "Cuboide e cuneiformes",
-    "Hálux e sesamoides"
+    "Déficit motor progressivo no membro inferior",
+    "Dor irradiada para a nádega sem déficit",
+    "Contratura paravertebral com limitação da flexão",
+    "Dor que piora ao sentar e melhora ao caminhar",
+    "Terceiro episódio de dor no último ano"
    ],
    "correta": 0,
-   "explicacao": "Mais incapacidade de apoiar.",
+   "explicacao": "**Déficit neurológico progressivo** é sinal de alerta e exige imagem imediata. As demais situações são compatíveis com lombalgia mecânica inespecífica.",
    "ref": "Helms — Exames desnecessários"
   },
   {
-   "enunciado": "Na lombalgia aguda inespecífica sem sinais de alerta, a conduta de imagem recomendada é:",
+   "enunciado": "Mulher de 74 anos, em corticoterapia crônica, com dor lombar súbita após tossir. Exame neurológico normal. Sobre a investigação:",
    "opcoes": [
-    "Não fazer imagem de rotina",
-    "RM imediata",
-    "TC imediata",
-    "Cintilografia"
+    "A imagem está indicada, pela suspeita de fratura por insuficiência",
+    "A imagem só está indicada se não houver melhora em 6 semanas",
+    "A imagem só está indicada após trauma de alta energia",
+    "A densitometria deve ser feita antes de qualquer imagem da coluna",
+    "A RM com contraste é o exame inicial obrigatório"
    ],
    "correta": 0,
-   "explicacao": "Sinais de alerta mudam a conduta.",
-   "ref": "Helms — Exames desnecessários"
-  },
-  {
-   "enunciado": "Sinal de alerta que justifica imagem precoce na lombalgia:",
-   "opcoes": [
-    "Déficit neurológico progressivo ou suspeita de câncer/infecção",
-    "Dor há 3 dias sem outros achados",
-    "Dor que melhora com repouso",
-    "Idade de 30 anos"
-   ],
-   "correta": 0,
-   "explicacao": "Red flags.",
+   "explicacao": "**Idade avançada, osteoporose e corticoide** são fatores de alerta para fratura mesmo com trauma mínimo. A radiografia é aceitável como primeiro exame; a RM define se a fratura é recente.",
    "ref": "Helms — Exames desnecessários"
   }
  ],
