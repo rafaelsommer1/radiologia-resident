@@ -4,75 +4,81 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Anomalias pulmonares congênitas e malformações vasculares.\n- Pederiva F, Rothenberg SS, Hall N, et al. Congenital lung malformations. Nat Rev Dis Primers. 2023;9(1):60. doi:10.1038/s41572-023-00470-1\n- Dias JF, Dias MB, Rocha G. Congenital lung malformations: a comprehensive overview of current knowledge — narrative review. Arch Bronconeumol. 2026;62(2):104-112. doi:10.1016/j.arbres.2025.09.021\n- Pederiva F, Dalena P, Pasqua N, et al. Risk of malignant transformation and infections in congenital lung malformations in adults: a systematic review. Eur Respir Rev. 2025;34(176):240254. doi:10.1183/16000617.0254-2024\n- Salibe-Filho W, Oliveira FR, Terra-Filho M. Update on pulmonary arteriovenous malformations. J Bras Pneumol. 2023;49(2):e20220359. doi:10.36416/1806-3756/e20220359\n- Raptis DA, Short R, Robb C, et al. CT appearance of pulmonary arteriovenous malformations and mimics. Radiographics. 2022;42(1):56-68. doi:10.1148/rg.210076\n- Hering K, Sutphin P, Kalva S. Posttreatment monitoring of pulmonary arteriovenous malformations: challenges and approaches. Chest. 2025;168(6):1471-1480. doi:10.1016/j.chest.2025.06.014\n",
  "questoes": [
   {
-   "enunciado": "Incidência aproximada das malformações congênitas do pulmão (Pederiva 2023):",
+   "enunciado": "Em um estado com 100 mil nascimentos por ano, quantos casos de malformação congênita do pulmão se esperam (Pederiva, 2023)?",
    "opcoes": [
-    "4 a cada 10 mil nascidos vivos",
-    "1 a cada 100",
-    "1 a cada 1 milhão",
-    "4 a cada 100 mil"
+    "40",
+    "4",
+    "400",
+    "1.000",
+    "2"
    ],
    "correta": 0,
-   "explicacao": "Raras.",
+   "explicacao": "**4 por 10 mil** × 100 mil = **40**. Incluem **CPAM, sequestro, hiperinsuflação lobar, cisto broncogênico e atresia brônquica**. Hoje a maioria é vista na **US** pré-natal.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Exame pós-natal que avalia parênquima, via aérea e vasos de uma malformação pulmonar:",
+   "enunciado": "Recém-nascido sem sintomas com lesão do pulmão vista no pré-natal. A radiografia é normal. O que fazer?",
    "opcoes": [
-    "Angio-TC",
-    "Radiografia em perfil",
-    "Ultrassonografia transtorácica",
-    "Cintilografia V/Q"
+    "Angio-TC nos primeiros meses",
+    "Nada; a lesão sumiu",
+    "Cirurgia no primeiro dia",
+    "Broncoscopia",
+    "Cintilografia"
    ],
    "correta": 0,
-   "explicacao": "Confirma o diagnóstico.",
+   "explicacao": "A radiografia **normal não exclui**: muitas ficam escondidas. A **angio-TC** mostra **parênquima, via aérea e artéria sistêmica**. Sem sintomas, faz-se em geral até os **6 meses**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Diferença fundamental entre CPAM e sequestro:",
+   "enunciado": "Lesão cística do lobo inferior que tem artéria da aorta e também cistos ligados ao brônquio. Como classificar?",
    "opcoes": [
-    "CPAM comunica com a via aérea e tem vasos pulmonares; sequestro tem artéria sistêmica",
-    "CPAM tem artéria sistêmica; sequestro tem vasos pulmonares",
-    "Ambos têm artéria sistêmica",
-    "Nenhuma"
+    "Lesão híbrida",
+    "CPAM pura",
+    "Sequestro puro",
+    "Atresia",
+    "Enfisema lobar"
    ],
    "correta": 0,
-   "explicacao": "Lesões híbridas combinam.",
+   "explicacao": "A **CPAM** comunica com a **via aérea** e tem vasos **pulmonares**. O **sequestro** tem artéria **sistêmica**. Os dois juntos: **híbrida**. Identificar a artéria evita **hemorragia** na cirurgia.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "CPAM tipo 1 caracteriza-se por:",
+   "enunciado": "CPAM com um cisto de 6 cm e outros menores em volta. Qual o tipo de Stocker e o prognóstico?",
    "opcoes": [
-    "Cistos grandes (macrocística)",
-    "Aspecto sólido microcístico",
-    "Ausência de cistos",
-    "Calcificações"
+    "1; bom",
+    "3; ruim",
+    "2; ruim por outras malformações",
+    "0; letal",
+    "4; sempre maligno"
    ],
    "correta": 0,
-   "explicacao": "Stocker.",
+   "explicacao": "O tipo **1** tem cistos **maiores que 2 cm** e é o mais comum. O **2**, cistos pequenos, associa-se a **outras malformações**. O **3** parece **sólido**. O **0** é letal.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Neoplasia associada à CPAM tipo 1:",
+   "enunciado": "Mulher de 30 anos com CPAM tipo 1 nunca operada: consolidação nova junto ao cisto, sem febre. O que excluir?",
    "opcoes": [
-    "Adenocarcinoma mucinoso",
-    "Carcinoma de pequenas células",
-    "Mesotelioma",
-    "Linfoma"
+    "Adenocarcinoma",
+    "Carcinoma escamoso",
+    "Carcinoide",
+    "Linfoma",
+    "Hamartoma"
    ],
    "correta": 0,
-   "explicacao": "Risco de malignidade.",
+   "explicacao": "A CPAM tipo **1** tem **células mucosas** com mutação de **KRAS**. A **infecção** é mais comum, mas falta de resposta ao tratamento pede biópsia. É argumento a favor de **ressecar**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Tumor pediátrico que é diferencial da CPAM tipo 4 e se associa a DICER1:",
+   "enunciado": "Criança de 2 anos com cisto grande no pulmão e pneumotórax. A família tem bócio e nefroma cístico. Que gene e que tumor?",
    "opcoes": [
-    "Blastoma pleuropulmonar",
-    "Neuroblastoma",
-    "Hepatoblastoma",
-    "Rabdomiossarcoma vesical"
+    "DICER1; blastoma",
+    "RB1; retinoblastoma",
+    "TSC2; angiomiolipoma",
+    "FLCN; tumor renal",
+    "KRAS; adenocarcinoma"
    ],
    "correta": 0,
-   "explicacao": "Dias 2026.",
+   "explicacao": "O **blastoma pleuropulmonar tipo I** é **cístico** e imita CPAM **tipo 4**. **DICER1** liga-se a **bócio, nefroma cístico** e tumor de Sertoli-Leydig. Muda a conduta: **ressecar e rastrear**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
@@ -96,63 +102,68 @@
    }
   },
   {
-   "enunciado": "Achado que define o sequestro broncopulmonar:",
+   "enunciado": "Consolidação crônica no lobo inferior. Que achado na angio-TC fecha o diagnóstico de sequestro?",
    "opcoes": [
-    "Suprimento arterial sistêmico e ausência de comunicação brônquica normal",
-    "Veia anômala para a cava inferior",
-    "Cistos que comunicam com a via aérea",
-    "Artéria nutridora pulmonar e veia pulmonar dilatadas"
+    "Artéria vinda da aorta",
+    "Artéria pulmonar larga",
+    "Veia ázigos dilatada",
+    "Brônquio com muco",
+    "Cálcio no centro"
    ],
    "correta": 0,
-   "explicacao": "Geralmente da aorta.",
+   "explicacao": "O **sequestro** recebe **artéria sistêmica** e não tem ligação normal com o **brônquio**. **Pneumonia crônica** pode atrair artérias **intercostais**, mas não um ramo único da aorta.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Tipo de sequestro mais comum:",
+   "enunciado": "Entre 20 pacientes com sequestro, quantos se espera que tenham a forma intralobar?",
    "opcoes": [
-    "Intralobar",
+    "15",
+    "5",
+    "10",
+    "2",
+    "20"
+   ],
+   "correta": 0,
+   "explicacao": "A **intralobar** soma cerca de **75%**: 20 × 0,75 = **15**. Fica **dentro** da pleura do lobo. A **extralobar** tem **pleura própria** e é achada mais cedo.",
+   "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
+  },
+  {
+   "enunciado": "Sequestro com drenagem para a veia ázigos. Qual a forma mais provável?",
+   "opcoes": [
     "Extralobar",
-    "Subdiafragmático",
-    "Mediastinal"
+    "Intralobar",
+    "Híbrida",
+    "CPAM tipo 1",
+    "Cimitarra"
    ],
    "correta": 0,
-   "explicacao": "~75%.",
+   "explicacao": "**Intralobar**: veias **pulmonares**. **Extralobar**: veias **sistêmicas** (ázigos, cava, porta). Informar a **veia** é importante para a cirurgia. Há exceções nas duas formas.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Drenagem venosa do sequestro intralobar:",
+   "enunciado": "Homem de 28 anos com pneumonias sempre no mesmo ponto. Qual segmento é o mais típico de sequestro?",
    "opcoes": [
-    "Veias pulmonares",
-    "Veia ázigos",
-    "Veia cava inferior",
-    "Veia porta"
-   ],
-   "correta": 0,
-   "explicacao": "Extralobar: sistêmica.",
-   "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
-  },
-  {
-   "enunciado": "Localização clássica do sequestro intralobar:",
-   "opcoes": [
-    "Segmento posterobasal do lobo inferior esquerdo",
+    "Basal posterior esquerdo",
+    "Apical direito",
+    "Língula",
     "Lobo médio",
-    "Ápice direito",
-    "Língula"
+    "Superior direito anterior"
    ],
    "correta": 0,
-   "explicacao": "Lobos inferiores.",
+   "explicacao": "O **intralobar** prefere o **lobo inferior esquerdo**, segmento **posterobasal**. No mesmo local, à direita ou à esquerda, **corpo estranho** e tumor devem ser excluídos por broncoscopia.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Imagem: angio-TC com vaso da aorta abdominal para o lobo inferior direito e drenagem para o átrio esquerdo. Diagnóstico:",
+   "enunciado": "Observe a angio-TC: artéria da aorta abdominal vai ao lobo inferior direito e a drenagem vai ao átrio esquerdo. O que o cirurgião precisa saber sobre essa artéria?",
    "opcoes": [
-    "Sequestro intralobar",
-    "Sequestro extralobar",
-    "Síndrome da cimitarra",
-    "MAVP"
+    "Sobe pelo ligamento pulmonar",
+    "Passa pelo hilo",
+    "Sai da pulmonar",
+    "Vem da coronária",
+    "Termina na veia cava"
    ],
    "correta": 0,
-   "explicacao": "Drenagem pulmonar = intralobar.",
+   "explicacao": "É **sequestro intralobar**. A artéria vem da aorta **torácica baixa ou abdominal** e passa pelo **ligamento pulmonar inferior**: cortada sem ver, retrai e **sangra**. Pode ser **embolizada** antes.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares",
    "img": {
     "src": "img/tc_sequestro_pulmonar_vr.jpg",
@@ -163,39 +174,42 @@
    }
   },
   {
-   "enunciado": "Sequestro extralobar caracteriza-se por:",
+   "enunciado": "Recém-nascido operado de hérnia diafragmática: achada massa com pleura própria entre o pulmão e o diafragma. O que é e que risco de infecção tem?",
    "opcoes": [
-    "Pleura própria, drenagem venosa sistêmica, diagnóstico neonatal",
-    "Pleura do lobo e drenagem pulmonar",
-    "Diagnóstico típico em idosos",
-    "Localização no lobo médio"
+    "Sequestro extralobar; baixo",
+    "Sequestro intralobar; alto",
+    "CPAM; alto",
+    "Cisto broncogênico; alto",
+    "Neuroblastoma; nenhum"
    ],
    "correta": 0,
-   "explicacao": "Associação com hérnia diafragmática.",
+   "explicacao": "O **extralobar** tem **pleura própria** e veia **sistêmica**: raramente **infecta**, por não ter contato com o ar. Liga-se à **hérnia diafragmática**. **Neuroblastoma** é diferencial abaixo do diafragma.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Apresentação típica do sequestro intralobar no adulto:",
+   "enunciado": "Adulto com sequestro intralobar. Qual a queixa mais comum que leva ao diagnóstico?",
    "opcoes": [
-    "Pneumonias de repetição no mesmo local",
-    "Hemoptise maciça súbita apenas",
-    "Pneumotórax hipertensivo",
-    "Assintomático sempre"
+    "Pneumonia de repetição",
+    "Dor no ombro",
+    "Rouquidão",
+    "Perda de peso",
+    "Chiado desde o nascimento"
    ],
    "correta": 0,
-   "explicacao": "Mais de 30% com infecções recorrentes (Pederiva 2025).",
+   "explicacao": "Mais de **30%** têm **infecções repetidas** (Pederiva, 2025). **Hemoptise** também ocorre, pela artéria **sistêmica** de alta pressão. Alguns são achados por acaso.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Imagem: radiografia em perfil de paciente com sequestro. Onde a lesão costuma estar?",
+   "enunciado": "Observe a radiografia em perfil com sequestro. A opacidade fica sobre a coluna, junto ao diafragma. Que sinal ela provoca?",
    "opcoes": [
-    "Lobo inferior, junto ao diafragma",
-    "Ápice pulmonar",
-    "Mediastino anterior",
-    "Língula"
+    "Coluna mais clara embaixo",
+    "Espaço claro atrás do esterno maior",
+    "Traqueia curva",
+    "Diafragma ausente à frente",
+    "Hilo encoberto"
    ],
    "correta": 0,
-   "explicacao": "Base posterior.",
+   "explicacao": "A lesão é **posterior e basal**: a coluna deixa de **escurecer** para baixo. **Hérnia de Bochdalek** e massa neurogênica ficam no mesmo local. A **angio-TC** mostra a artéria.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares",
    "img": {
     "src": "img/rx_sequestro_pulmonar.jpg",
@@ -206,75 +220,81 @@
    }
   },
   {
-   "enunciado": "Atresia brônquica na TC:",
+   "enunciado": "Jovem sem sintomas: imagem ramificada de muco junto ao hilo e segmento distal mais escuro. Como o ar chega além do bloqueio?",
    "opcoes": [
-    "Broncocele com hiperinsuflação do território distal",
-    "Massa com artéria sistêmica",
-    "Cistos múltiplos com nível",
-    "Consolidação lobar com broncograma"
+    "Pelos poros entre segmentos",
+    "Pelo brônquio atrésico",
+    "Pela pleura",
+    "Pelo esôfago",
+    "Pela artéria"
    ],
    "correta": 0,
-   "explicacao": "Ventilação colateral.",
+   "explicacao": "Na **atresia brônquica**, o muco acumula (**broncocele**) e o segmento **hiperinsufla** por **ventilação colateral**. Excluir **tumor endobrônquico** e aspergilose alérgica, que não têm o segmento escuro isolado.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Lobo mais acometido pela atresia brônquica e pela hiperinsuflação lobar congênita:",
+   "enunciado": "Lactente com lobo muito escuro que empurra o mediastino. Quais os três lobos mais atingidos, do mais ao menos comum?",
    "opcoes": [
-    "Lobo superior esquerdo",
-    "Lobo inferior direito",
-    "Lobo médio",
-    "Lobo inferior esquerdo"
+    "Superior esquerdo, médio, superior direito",
+    "Inferior direito, inferior esquerdo, médio",
+    "Médio, inferior esquerdo, língula",
+    "Superior direito, inferior direito, médio",
+    "Inferior esquerdo, superior esquerdo, médio"
    ],
    "correta": 0,
-   "explicacao": "Na hiperinsuflação: LSE > lobo médio > LSD.",
+   "explicacao": "É a **hiperinsuflação lobar congênita**, por cartilagem fraca ou compressão. O lobo **superior esquerdo** também é o preferido da **atresia brônquica**. **Lobos inferiores** são raros.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Recém-nascido com hiperinsuflação lobar congênita pode inicialmente mostrar o lobo:",
+   "enunciado": "Primeiro dia de vida: lobo superior esquerdo opaco e mediastino desviado para a direita. No terceiro dia, o lobo está escuro. O que explica?",
    "opcoes": [
-    "Opaco, por líquido pulmonar fetal retido",
-    "Calcificado",
-    "Com nível hidroaéreo",
-    "Normal sempre"
+    "Líquido fetal retido que saiu",
+    "Pneumonia que curou",
+    "Derrame que drenou",
+    "Sangue que sumiu",
+    "Atelectasia que abriu"
    ],
    "correta": 0,
-   "explicacao": "Depois hipertransparente.",
+   "explicacao": "Na **hiperinsuflação lobar**, o líquido demora a sair pelo brônquio **estreito**. Não é **pneumotórax**: há **vasos** no lobo. **Drenar** seria um erro grave.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Na agenesia ou hipoplasia pulmonar, o mediastino desvia-se:",
+   "enunciado": "Hemitórax esquerdo opaco em lactente, coração puxado para a esquerda. O que a TC mostra na agenesia?",
    "opcoes": [
-    "Para o lado afetado",
-    "Para o lado oposto",
-    "Não se desvia",
-    "Para cima"
+    "Falta do brônquio",
+    "Pulmão com muco",
+    "Derrame",
+    "Alças de intestino",
+    "Pulmão hiperinsuflado"
    ],
    "correta": 0,
-   "explicacao": "Hemitórax pequeno.",
+   "explicacao": "O mediastino vai para o **lado afetado**. **Agenesia**: nada existe. **Atelectasia total** tem brônquio **obstruído** e artéria presente. **Derrame** e **hérnia** empurram para o lado **oposto**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Diferença entre agenesia e aplasia pulmonar:",
+   "enunciado": "TC: carina com um pequeno coto de brônquio principal direito e nenhum pulmão. Qual o nome?",
    "opcoes": [
-    "Aplasia tem brônquio rudimentar em fundo cego; agenesia não tem brônquio",
-    "Agenesia tem parênquima rudimentar",
-    "São sinônimos",
-    "Aplasia tem artéria normal"
+    "Aplasia",
+    "Agenesia",
+    "Hipoplasia",
+    "Atresia",
+    "Sequestro"
    ],
    "correta": 0,
-   "explicacao": "Hipoplasia: pulmão pequeno.",
+   "explicacao": "**Aplasia**: **coto** em fundo cego, sem pulmão. **Agenesia**: **sem** brônquio. **Hipoplasia**: brônquio, vasos e alvéolos **reduzidos**. O coto acumula secreção e pode **infectar**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Causa mais frequente de hipoplasia pulmonar:",
+   "enunciado": "Gestação com pouquíssimo líquido desde 18 semanas por agenesia renal. Que alteração pulmonar esperar?",
    "opcoes": [
-    "Secundária (hérnia diafragmática, oligoidrâmnio)",
-    "Primária idiopática",
-    "Infecção pós-natal",
-    "Tabagismo materno"
+    "Pulmões pequenos nos dois lados",
+    "Hiperinsuflação de um lobo",
+    "CPAM",
+    "Sequestro",
+    "Pulmões grandes e claros"
    ],
    "correta": 0,
-   "explicacao": "Compressão fetal.",
+   "explicacao": "A **hipoplasia secundária** é a mais comum: **oligoâmnio**, **hérnia diafragmática**, massas e doenças da **parede**. Pulmões **grandes e claros** sugerem obstrução da **laringe**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
@@ -298,123 +318,133 @@
    }
   },
   {
-   "enunciado": "MAVP causa principalmente:",
+   "enunciado": "Mulher de 34 anos com abscesso no cérebro e saturação de 90%. TC: nódulo ligado a dois vasos no pulmão. Qual o mecanismo do abscesso?",
    "opcoes": [
-    "Shunt direita-esquerda com risco de embolia paradoxal",
-    "Shunt esquerda-direita",
-    "Hipertensão pulmonar pré-capilar sempre",
-    "Hipercapnia"
+    "Falta de filtro dos capilares",
+    "Disseminação pelo ouvido",
+    "Trombose do seio",
+    "Baixa imunidade",
+    "Fístula do esôfago"
    ],
    "correta": 0,
-   "explicacao": "AVC, abscesso cerebral.",
+   "explicacao": "A **MAVP** liga artéria à veia: **shunt** direita-esquerda. **Coágulo, ar e bactéria** passam ao cérebro. Orientar **filtro de ar** no acesso venoso e **antibiótico** antes de tratamento dentário.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Doença mais associada às MAVP:",
+   "enunciado": "Homem com três MAVP, sangramentos do nariz e manchas vermelhas nos lábios; o pai tinha o mesmo. Que outro órgão rastrear?",
    "opcoes": [
-    "Telangiectasia hemorrágica hereditária",
-    "Síndrome de Marfan",
-    "Doença de Kawasaki",
-    "Esclerose tuberosa"
+    "Cérebro",
+    "Tireoide",
+    "Próstata",
+    "Baço",
+    "Pâncreas"
    ],
    "correta": 0,
-   "explicacao": "Rendu-Osler-Weber.",
+   "explicacao": "A **telangiectasia hemorrágica hereditária** (Curaçao: **epistaxe, telangiectasias, vísceras, família**) dá malformações no **cérebro, fígado e intestino**. **ENG**: mais pulmão; **ACVRL1**: mais fígado.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Achado de TC típico da MAVP:",
+   "enunciado": "Nódulo lobulado de 2 cm no lobo inferior. Que achado proíbe a biópsia com agulha?",
    "opcoes": [
-    "Nódulo com artéria nutridora e veia de drenagem calibrosas",
-    "Nódulo espiculado sem vasos",
-    "Cisto de parede fina apical",
-    "Consolidação com broncograma"
+    "Artéria e veia ligadas a ele",
+    "Espículas",
+    "Vidro fosco em volta",
+    "Cálcio central",
+    "Contato com a pleura"
    ],
    "correta": 0,
-   "explicacao": "Lobos inferiores.",
+   "explicacao": "A **MAVP** tem **artéria nutridora e veia de drenagem** e fica nos lobos **inferiores**. **TC sem contraste** com corte fino já mostra. Biópsia causa **hemorragia** ou embolia de ar.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Calibre da artéria nutridora a partir do qual se indica embolização de MAVP:",
+   "enunciado": "Três MAVP com artérias de 1,5, 2 e 4 mm em paciente sem sintomas. Qual tratar primeiro?",
    "opcoes": [
-    "3 mm",
-    "10 mm",
-    "1 mm",
-    "20 mm"
+    "A de 4 mm",
+    "A de 1,5 mm",
+    "A de 2 mm",
+    "Nenhuma",
+    "Só se sangrar"
    ],
    "correta": 0,
-   "explicacao": "Ou sintomas (Raptis 2022).",
+   "explicacao": "Indica-se **embolização** quando a artéria tem **3 mm** ou mais, ou há **sintomas** (Raptis, 2022). O que se mede é a **artéria**, não o saco. As menores são **acompanhadas**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Persistência de MAVP após embolização (Hering 2025):",
+   "enunciado": "Um ano após embolização, o saco da MAVP não diminuiu e a veia segue cheia. O que ocorreu, e com que frequência?",
    "opcoes": [
-    "Até 25%",
-    "Nunca ocorre",
-    "Mais de 90%",
-    "Exatamente 50%"
+    "Persistência; até 25%",
+    "Cura; 100%",
+    "Infecção; 5%",
+    "Tumor; 1%",
+    "Trombose; 60%"
    ],
    "correta": 0,
-   "explicacao": "Recanalização ou reperfusão.",
+   "explicacao": "Ocorre por **recanalização** das molas ou **reperfusão** por outros ramos (Hering, 2025). A **angio-RM** com tempo foi melhor que a TC (**89% e 95%** contra 82% e 81%). Trata-se de novo.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Intervalo de seguimento com TC sugerido após tratamento de MAVP (Salibe-Filho 2023):",
+   "enunciado": "MAVP embolizada, TC de controle do primeiro ano com sucesso. Quando repetir (Salibe-Filho, 2023)?",
    "opcoes": [
-    "A cada 3 a 5 anos",
-    "Semanal",
-    "Nunca",
-    "Mensal"
+    "Em 3 a 5 anos",
+    "Todo mês",
+    "Nunca mais",
+    "Em 20 anos",
+    "A cada 3 meses"
    ],
    "correta": 0,
-   "explicacao": "Depende do calibre dos vasos.",
+   "explicacao": "A **TC** segue a cada **3 a 5 anos**, conforme o **calibre** dos vasos: lesões pequenas podem **crescer**, sobretudo na **gestação** e puberdade. O saco tratado deve **encolher**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Exame de triagem para MAVP na suspeita de telangiectasia hemorrágica hereditária:",
+   "enunciado": "Eco com microbolhas: bolhas no átrio esquerdo após seis batimentos. O que isso sugere, em vez de forame oval?",
    "opcoes": [
-    "Ecocardiograma transtorácico com contraste (microbolhas)",
-    "Cintilografia óssea",
-    "Espirometria",
-    "Radiografia de seios da face"
+    "Desvio no pulmão",
+    "Trombo no átrio",
+    "Estenose mitral",
+    "Dissecção",
+    "Exame normal"
    ],
    "correta": 0,
-   "explicacao": "Seguida de TC se positivo.",
+   "explicacao": "Bolhas **tardias** (após **3 a 8** batimentos) vêm do **pulmão**; no **forame oval**, aparecem nos **primeiros 3**. É o rastreio da **telangiectasia hereditária**; se positivo, faz-se **TC**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Imitador da MAVP: dilatação focal de veia pulmonar junto ao átrio esquerdo sem artéria nutridora:",
+   "enunciado": "Nódulo junto ao átrio esquerdo que enche na fase venosa, sem artéria entrando. O que fazer?",
    "opcoes": [
-    "Variz de veia pulmonar",
-    "Sequestro",
-    "Cisto broncogênico",
-    "Atresia brônquica"
+    "Nada; é veia dilatada",
+    "Embolizar",
+    "Biopsiar",
+    "Operar com urgência",
+    "Anticoagular sempre"
    ],
    "correta": 0,
-   "explicacao": "Raptis 2022.",
+   "explicacao": "A **variz da veia pulmonar** realça junto ao **átrio** e **não tem artéria nutridora**: sem shunt. Pode acompanhar doença **mitral**. **Granuloma e broncocele** são outros imitadores.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Retorno venoso pulmonar anômalo parcial associa-se a qual comunicação interatrial?",
+   "enunciado": "Ventrículo direito grande sem causa. TC: veia do lobo superior direito entra na cava superior. Que defeito procurar?",
    "opcoes": [
-    "Tipo seio venoso",
-    "Ostium primum",
-    "Ostium secundum isolado",
-    "Seio coronário sem teto"
+    "Comunicação do seio venoso",
+    "Forame oval",
+    "Defeito do septo ventricular",
+    "Canal arterial",
+    "Valva bicúspide"
    ],
    "correta": 0,
-   "explicacao": "Shunt esquerda-direita.",
+   "explicacao": "O retorno **anômalo parcial** à direita associa-se à comunicação tipo **seio venoso**, que o **eco comum** pode não ver. **RM** mede o **Qp/Qs**. À esquerda, drena na **braquiocefálica**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Imagem: radiografia de criança com síndrome da cimitarra. A 'cimitarra' corresponde a:",
+   "enunciado": "Observe a radiografia da criança com síndrome da cimitarra. Que consequência tem a veia curva junto à borda direita do coração?",
    "opcoes": [
-    "Veia pulmonar anômala drenando para a veia cava inferior",
-    "Artéria sistêmica da aorta",
-    "Brônquio atrésico",
-    "Ducto torácico"
+    "Sobrecarga do lado direito",
+    "Cianose pelo pulmão",
+    "Hipertensão da porta",
+    "Isquemia do pulmão",
+    "Obstrução da traqueia"
    ],
    "correta": 0,
-   "explicacao": "Ao longo da borda cardíaca direita.",
+   "explicacao": "A veia anômala leva sangue **oxigenado** à **cava inferior**: shunt **esquerda-direita**. Se importante, corrige-se. Achado casual pequeno pode ser só observado.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares",
    "img": {
     "src": "img/rx_sindrome_cimitarra.jpg",
@@ -425,27 +455,29 @@
    }
   },
   {
-   "enunciado": "Achado associado à síndrome da cimitarra:",
+   "enunciado": "Coração no hemitórax direito, pulmão direito pequeno e veia curva até a cava. Por que o coração está à direita?",
    "opcoes": [
-    "Hipoplasia do pulmão direito e dextroposição cardíaca",
-    "Hiperinsuflação do pulmão direito",
-    "Pulmão esquerdo hipoplásico",
-    "Situs inversus total sempre"
+    "O pulmão pequeno o puxa",
+    "Houve inversão dos órgãos",
+    "O pulmão esquerdo tem massa",
+    "Há derrame à esquerda",
+    "A cava o traciona"
    ],
    "correta": 0,
-   "explicacao": "Síndrome venolobar.",
+   "explicacao": "É **dextroposição** (o ápice segue para a **esquerda**), por **hipoplasia** do pulmão direito, não dextrocardia. Podem coexistir **artéria sistêmica** da aorta e **comunicação interatrial**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Imagem: TC na síndrome da cimitarra. Lado tipicamente acometido:",
+   "enunciado": "Observe a TC da cimitarra. Além da veia anômala, que vaso deve ser procurado no lobo inferior direito?",
    "opcoes": [
-    "Direito",
-    "Esquerdo",
-    "Bilateral sempre",
-    "Nenhum"
+    "Artéria da aorta",
+    "Veia ázigos dupla",
+    "Artéria pulmonar dupla",
+    "Ducto torácico",
+    "Veia porta"
    ],
    "correta": 0,
-   "explicacao": "Pulmão direito.",
+   "explicacao": "A síndrome é quase sempre à **direita**. Parte do lobo pode ter **artéria sistêmica**, da aorta abdominal (parecido com **sequestro**), que aumenta o fluxo e a **hipertensão pulmonar**. Pode ser **embolizada**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares",
    "img": {
     "src": "img/tc_sindrome_cimitarra.jpg",
@@ -456,75 +488,81 @@
    }
   },
   {
-   "enunciado": "Ausência proximal da artéria pulmonar: achados típicos:",
+   "enunciado": "Adulto com hemoptise: hemitórax direito pequeno, hilo ausente, arco da aorta à esquerda. O que a TC mostra nas costelas e na pleura?",
    "opcoes": [
-    "Hemitórax e hilo pequenos com colaterais sistêmicas",
-    "Hemitórax grande hipertransparente com hilo grande",
-    "Cistos múltiplos",
-    "Massa mediastinal anterior"
+    "Colaterais grossas",
+    "Metástases",
+    "Placas de cálcio",
+    "Gordura",
+    "Nada"
    ],
    "correta": 0,
-   "explicacao": "Mais comum à direita.",
+   "explicacao": "Na **ausência proximal da artéria pulmonar**, ramos **brônquicos, intercostais** e outros suprem: **pleura serrilhada** e erosão de costelas. A ausência fica no lado **oposto** ao arco. **Embolização** trata a hemoptise.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Sling da artéria pulmonar: a artéria pulmonar esquerda:",
+   "enunciado": "Lactente com chiado: vaso entre a traqueia e o esôfago. Que alteração da via aérea procurar?",
    "opcoes": [
-    "Origina-se da direita e passa entre traqueia e esôfago",
-    "Origina-se da aorta",
-    "Passa à frente da traqueia",
-    "Drena para a cava"
+    "Anéis completos da traqueia",
+    "Fístula com o esôfago",
+    "Traqueia dupla",
+    "Pólipo",
+    "Corpo estranho"
    ],
    "correta": 0,
-   "explicacao": "Anéis traqueais completos.",
+   "explicacao": "No **sling**, a **pulmonar esquerda** nasce da **direita** e passa **atrás da traqueia**. **Anéis completos** causam estenose longa. É o único anel que marca o esôfago pela **frente**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Conduta nas malformações congênitas pulmonares sintomáticas:",
+   "enunciado": "Dois lactentes com CPAM: um com pneumonias repetidas, outro sem sintomas. O que é consenso?",
    "opcoes": [
-    "Ressecção cirúrgica",
-    "Observação sempre",
-    "Radioterapia",
-    "Quimioterapia"
+    "Operar o primeiro",
+    "Operar os dois",
+    "Não operar nenhum",
+    "Operar só o segundo",
+    "Embolizar os dois"
    ],
    "correta": 0,
-   "explicacao": "Assintomáticas: sem consenso.",
+   "explicacao": "**Sintomático**: **ressecção**. **Sem sintomas**: **não há consenso**; pesam **infecção**, risco de **tumor** e efeito da cirurgia. Alguns acompanham com **TC**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Em adultos com malformação congênita ressecada, proporção de peças com tumor (Pederiva 2025):",
+   "enunciado": "Adultos operados por malformação congênita: entre 200 peças, quantas teriam tumor (Pederiva, 2025)?",
    "opcoes": [
-    "11,7%",
-    "0%",
-    "50%",
-    "90%"
+    "23",
+    "2",
+    "60",
+    "100",
+    "5"
    ],
    "correta": 0,
-   "explicacao": "CPAM > 20%.",
+   "explicacao": "**11,7%** × 200 = cerca de **23**. Na **CPAM**, passou de **20%**. Três quartos dos adultos tinham **sintomas**. O dado vem de casos **operados**: superestima o risco geral.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Mutação somática confirmada na CPAM (Pederiva 2023):",
+   "enunciado": "CPAM tipo 1 retirada, com células mucosas. Que alteração genética liga essas células ao câncer?",
    "opcoes": [
     "KRAS",
-    "BRCA1",
+    "DICER1",
     "EGFR",
-    "ALK"
+    "BRCA1",
+    "TP53 herdada"
    ],
    "correta": 0,
-   "explicacao": "Ligação com malignidade.",
+   "explicacao": "A mutação **somática** de **KRAS** aparece na **CPAM** e no adenocarcinoma **mucinoso** (Pederiva, 2023). **DICER1** é do **blastoma pleuropulmonar**, em geral **herdada**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   },
   {
-   "enunciado": "Lesão em que o pulmão pode aparecer opaco no 1º dia e hipertransparente depois, com desvio do mediastino:",
+   "enunciado": "Neonato com lobo escuro, vasos finos dentro dele e mediastino desviado. A equipe quer drenar. Por que não?",
    "opcoes": [
-    "Hiperinsuflação lobar congênita",
-    "Sequestro intralobar",
-    "MAVP",
-    "Agenesia"
+    "Há vasos no lobo; não é pneumotórax",
+    "O ar sairá sozinho em minutos",
+    "O dreno não cabe",
+    "É derrame",
+    "É enfisema da pele"
    ],
    "correta": 0,
-   "explicacao": "Líquido fetal retido.",
+   "explicacao": "Na **hiperinsuflação lobar congênita**, os **vasos** chegam à periferia do lobo. No **pneumotórax**, não há vasos além da **linha da pleura**. O **dreno** perfuraria o pulmão. Grave: **lobectomia**.",
    "ref": "Webb & Higgins — Anomalias pulmonares congênitas e malformações vasculares"
   }
  ],

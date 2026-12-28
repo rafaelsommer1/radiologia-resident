@@ -4,382 +4,446 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging: Pulmonary and Cardiovascular Radiology, 4ª ed. (2024) — Edema pulmonar, SDRA e radiologia na UTI.\n- ARDS Definition Task Force; Ranieri VM, Rubenfeld GD, Thompson BT, et al. Acute respiratory distress syndrome: the Berlin Definition. JAMA. 2012;307(23):2526-2533. doi:10.1001/jama.2012.5669\n- Matthay MA, Arabi Y, Arroliga AC, et al. A New Global Definition of Acute Respiratory Distress Syndrome. Am J Respir Crit Care Med. 2024;209(1):37-47. doi:10.1164/rccm.202303-0558WS\n",
  "questoes": [
   {
-   "enunciado": "Radiografia no leito (imagem) em choque cardiogênico com opacidades bilaterais. Diagnóstico mais provável:",
+   "enunciado": "Observe a radiografia no leito, em choque cardiogênico. A pressão capilar é de 32 mmHg. Que fase do edema é esta?",
    "opcoes": [
-    "Edema pulmonar hidrostático",
+    "Alveolar",
+    "Redistribuição",
+    "Intersticial",
+    "Fibrose",
+    "Normal"
+   ],
+   "correta": 0,
+   "explicacao": "Acima de **25 mmHg**, o líquido enche os **alvéolos**. As pás de desfibrilação indicam a gravidade. **SDRA** e **hemorragia** imitam: pressão **normal** e coração pequeno favorecem essas.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_edema_pulmonar_choque_cardiogenico.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenoedem_bei_kardiogenem_Schock_72W_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia de tórax no leito (AP): edema pulmonar em choque cardiogênico. Pás d"
+   }
+  },
+  {
+   "enunciado": "Observe a radiografia. Em que ordem o edema aparece quando a pressão sobe devagar?",
+   "opcoes": [
+    "Vasos de cima, septos, alvéolos",
+    "Alvéolos, septos, vasos",
+    "Septos, alvéolos, vasos",
+    "Derrame, alvéolos, septos",
+    "Alvéolos, vasos, septos"
+   ],
+   "correta": 0,
+   "explicacao": "**12 a 18 mmHg**: vasos **superiores** cheios. **18 a 25**: **linhas** e vasos borrados. **Acima de 25**: **alveolar**. No **infarto súbito**, pode pular etapas. **Redistribuição** só vale **em pé**.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_edema_pulmonar_choque_cardiogenico.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenoedem_bei_kardiogenem_Schock_72W_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia de tórax no leito (AP): edema pulmonar em choque cardiogênico. Pás d"
+   }
+  },
+  {
+   "enunciado": "Observe o edema. Por que o centro do pulmão fica mais opaco que a periferia em alguns casos?",
+   "opcoes": [
+    "A periferia drena melhor",
+    "O centro recebe mais ar",
+    "A periferia não tem vasos",
+    "O coração irradia calor",
+    "O centro tem mais pleura"
+   ],
+   "correta": 0,
+   "explicacao": "A **asa de borboleta** ocorre quando o edema surge **rápido**; a drenagem **linfática** da periferia, com o movimento, ajuda a poupá-la. **Pneumocistose** e hemorragia também podem ser **centrais**.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_edema_pulmonar_choque_cardiogenico.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenoedem_bei_kardiogenem_Schock_72W_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia de tórax no leito (AP): edema pulmonar em choque cardiogênico. Pás d"
+   }
+  },
+  {
+   "enunciado": "Observe a radiografia. Qual conjunto favorece SDRA no lugar de edema do coração?",
+   "opcoes": [
+    "Pedículo estreito, periferia",
+    "Pedículo largo, derrame, septos",
+    "Coração grande, septos, derrame",
+    "Vasos de cima cheios, derrame",
+    "Melhora em 12 horas"
+   ],
+   "correta": 0,
+   "explicacao": "**Hidrostático**: **pedículo largo** (mais de **70 mm**), coração grande, **septos**, derrame. **SDRA**: periférico, sem septos, dura **dias**. Podem **coexistir**.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_edema_pulmonar_choque_cardiogenico.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenoedem_bei_kardiogenem_Schock_72W_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia de tórax no leito (AP): edema pulmonar em choque cardiogênico. Pás d"
+   }
+  },
+  {
+   "enunciado": "Observe as radiografias antes e depois de 3 dias. Que doença com a mesma imagem inicial não mudaria tão rápido?",
+   "opcoes": [
+    "Pneumonia extensa",
+    "Edema por excesso de soro",
+    "Edema neurogênico",
+    "Edema por pressão negativa",
+    "Colapso por muco"
+   ],
+   "correta": 0,
+   "explicacao": "O **edema** some em **horas a dias**, com diurético. **Pneumonia e SDRA** levam **semanas**. O predomínio à **esquerda** pode vir da posição ou de doença do outro pulmão.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_edema_pulmonar_recompensacao.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenoedem_etwas_asymmetrisch_und_Rekompensation_nach_3_Tagen_74W_-_CR_pa_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografias PA: edema pulmonar um pouco assimétrico (à esquerda) e recompensaçã"
+   }
+  },
+  {
+   "enunciado": "Observe o edema assimétrico. Em outro paciente, ele predomina no lobo superior direito, dois dias após infarto. Que estrutura rompeu?",
+   "opcoes": [
+    "Músculo papilar",
+    "Septo interventricular",
+    "Parede livre",
+    "Aorta",
+    "Valva tricúspide"
+   ],
+   "correta": 0,
+   "explicacao": "Na **insuficiência mitral** aguda, o jato vai à **veia pulmonar superior direita**. **Pneumonia** é a confusão comum: faltam febre e escarro. Pede **ecocardiograma** urgente.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_edema_pulmonar_recompensacao.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenoedem_etwas_asymmetrisch_und_Rekompensation_nach_3_Tagen_74W_-_CR_pa_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografias PA: edema pulmonar um pouco assimétrico (à esquerda) e recompensaçã"
+   }
+  },
+  {
+   "enunciado": "Observe o edema mais à esquerda. Que condição no pulmão direito o pouparia?",
+   "opcoes": [
+    "Embolia ou enfisema",
+    "Derrame",
+    "Pneumonia",
+    "Tumor pequeno",
+    "Placa de cálcio"
+   ],
+   "correta": 0,
+   "explicacao": "O edema só se forma onde há **sangue**: **enfisema, embolia** e artéria **ausente** poupam. Também **deitar de lado** concentra o edema **embaixo**. **Fibrose** altera a distribuição.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_edema_pulmonar_recompensacao.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenoedem_etwas_asymmetrisch_und_Rekompensation_nach_3_Tagen_74W_-_CR_pa_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografias PA: edema pulmonar um pouco assimétrico (à esquerda) e recompensaçã"
+   }
+  },
+  {
+   "enunciado": "Observe as linhas horizontais na base. Por que elas aparecem mais nas bases que nos ápices?",
+   "opcoes": [
+    "Pressão mais alta",
+    "Mais gordura",
+    "Mais ar",
+    "Pleura mais fina",
+    "Vasos menores"
+   ],
+   "correta": 0,
+   "explicacao": "A pressão **hidrostática** é maior embaixo e os **septos** são mais organizados. As linhas têm **1 a 2 cm** e tocam a **pleura**. Vasos **não chegam** a 1 cm da pleura.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_kerley_b_anotada.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_a_lung_with_Kerley_B_lines_-_annotated.jpg",
+    "credito": "Mikael Häggström · Wikimedia Commons",
+    "licenca": "CC0",
+    "alt": "Radiografia de tórax: linhas B de Kerley nítidas (setas) em paciente com cardiopatia, com coração aumentado, vasos pulmonares algo dilatados e pequeno derrame pleural (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe a radiografia com coração grande e derrame pequeno. De que lado o derrame do coração costuma predominar, e o que faz pensar em outra causa?",
+   "opcoes": [
+    "Direito; só à esquerda",
+    "Esquerdo; só à direita",
+    "Direito; nos dois",
+    "Esquerdo; nos dois",
+    "Sem lado; nenhum"
+   ],
+   "correta": 0,
+   "explicacao": "É em geral **bilateral**, maior à **direita**. **Só à esquerda**, com **febre** ou coração normal: puncionar. **Transudato** pelos critérios de **Light**; diurético pode confundir.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_kerley_b_anotada.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_a_lung_with_Kerley_B_lines_-_annotated.jpg",
+    "credito": "Mikael Häggström · Wikimedia Commons",
+    "licenca": "CC0",
+    "alt": "Radiografia de tórax: linhas B de Kerley nítidas (setas) em paciente com cardiopatia, com coração aumentado, vasos pulmonares algo dilatados e pequeno derrame pleural (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe as linhas do edema. O US à beira do leito mostra várias linhas verticais que descem da pleura. A que correspondem?",
+   "opcoes": [
+    "Septos com líquido",
+    "Costelas",
+    "Ar na pleura",
+    "Derrame",
+    "Vasos normais"
+   ],
+   "correta": 0,
+   "explicacao": "As **linhas B** do US: **três ou mais** por espaço, dos dois lados, indicam **síndrome intersticial**. Pleura **irregular** e áreas poupadas sugerem **SDRA**. **Linhas A** são de ar normal.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_kerley_b_anotada.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_a_lung_with_Kerley_B_lines_-_annotated.jpg",
+    "credito": "Mikael Häggström · Wikimedia Commons",
+    "licenca": "CC0",
+    "alt": "Radiografia de tórax: linhas B de Kerley nítidas (setas) em paciente com cardiopatia, com coração aumentado, vasos pulmonares algo dilatados e pequeno derrame pleural (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Paciente com sepse há 12 dias desenvolve opacidades bilaterais hoje, com PaO2/FiO2 de 180. Pela definição de Berlim, qual critério falha?",
+   "opcoes": [
+    "Tempo",
+    "Oxigenação",
+    "Imagem",
+    "Pressão expiratória",
+    "Nenhum"
+   ],
+   "correta": 0,
+   "explicacao": "O início deve ser em **até 1 semana** do insulto ou da piora respiratória. Procurar **novo** insulto: **pneumonia** do ventilador, aspiração. PEEP de **5** ou mais é exigida.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
+  },
+  {
+   "enunciado": "PaO2 de 90 mmHg com fração de oxigênio de 60% e PEEP de 8. Qual a gravidade por Berlim?",
+   "opcoes": [
+    "Moderada",
+    "Leve",
+    "Grave",
+    "Não é SDRA",
+    "Impossível calcular"
+   ],
+   "correta": 0,
+   "explicacao": "90 ÷ 0,6 = **150**. **Leve**: mais de 200 a 300; **moderada**: mais de 100 a 200; **grave**: até 100. Abaixo de **150**, a posição **prona** reduz a mortalidade.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
+  },
+  {
+   "enunciado": "Hospital sem gasometria e sem radiografia. Saturação de 90% com fração de oxigênio de 40%; US com doença bilateral. Pela definição global de 2024, há SDRA?",
+   "opcoes": [
+    "Sim; a razão é 225",
+    "Não; falta gasometria",
+    "Não; falta radiografia",
+    "Sim; a razão é 360",
+    "Não; a razão é 36"
+   ],
+   "correta": 0,
+   "explicacao": "90 ÷ 0,4 = **225**, abaixo de **315**, com saturação de até **97%**. O **US** por operador treinado vale. Em locais de **poucos recursos**, não se exige PEEP (Matthay, 2024).",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
+  },
+  {
+   "enunciado": "Paciente acordado, em cateter nasal de alto fluxo a 40 L/min, com opacidades bilaterais e PaO2/FiO2 de 190. Como classificar pela definição global de 2024?",
+   "opcoes": [
+    "SDRA não intubada",
+    "Não é SDRA",
+    "SDRA grave",
+    "Pneumonia apenas",
+    "SDRA só se intubado"
+   ],
+   "correta": 0,
+   "explicacao": "A nova definição inclui alto fluxo de **30 L/min ou mais**. A de **Berlim** exigia **PEEP de 5**. Reconhece casos **mais cedo**. A gravidade leve a grave é dada nos **intubados**.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
+  },
+  {
+   "enunciado": "TC na SDRA de 3 dias: da frente para trás, o pulmão passa de normal a vidro fosco e consolidação. Ao virar de bruços, o que ocorre?",
+   "opcoes": [
+    "As áreas de trás abrem",
+    "Nada muda",
+    "A consolidação aumenta atrás",
+    "Surge fibrose",
+    "O derrame some"
+   ],
+   "correta": 0,
+   "explicacao": "O peso do pulmão com **edema** comprime as partes **dependentes**. A posição **prona** redistribui e melhora a **oxigenação**. Se **não muda**, pensar em **pneumonia** no local.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
+  },
+  {
+   "enunciado": "Sobrevivente de SDRA: reticulado na parte da frente dos pulmões. Por que ali?",
+   "opcoes": [
+    "Recebeu mais ar e pressão",
+    "Teve mais edema",
+    "Teve menos oxigênio",
+    "Teve infecção",
+    "Teve colapso"
+   ],
+   "correta": 0,
+   "explicacao": "A região **anterior** ficou **aberta** e sofreu **estiramento** e oxigênio alto. A de trás, **colapsada**, foi protegida. É distribuição **incomum** em outras fibroses: ajuda a reconhecer.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
+  },
+  {
+   "enunciado": "SDRA em A, após pancreatite, e em B, após pneumonia. Qual a TC esperada em cada um?",
+   "opcoes": [
+    "A, simétrica; B, assimétrica",
+    "A, assimétrica; B, simétrica",
+    "Iguais",
+    "A, cavidades; B, cistos",
+    "A, normal; B, fibrose"
+   ],
+   "correta": 0,
+   "explicacao": "**Extrapulmonar**: vidro fosco **simétrico**, com colapso atrás. **Pulmonar**: **consolidação assimétrica**. A extrapulmonar tende a responder melhor à **PEEP**. Há sobreposição.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
+  },
+  {
+   "enunciado": "Falta de ar 3 horas após plasma, febre, pressão baixa e opacidades bilaterais. BNP normal. O que é?",
+   "opcoes": [
+    "TRALI",
+    "Sobrecarga de volume",
+    "Reação alérgica",
+    "Hemólise",
+    "Embolia"
+   ],
+   "correta": 0,
+   "explicacao": "A **TRALI** surge em **até 6 horas**, por **anticorpos** do doador: edema por **permeabilidade**. Na **sobrecarga (TACO)**, há pressão **alta**, BNP alto e derrame. Suporte e avisar o banco de sangue.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
+  },
+  {
+   "enunciado": "Jovem com laringoespasmo ao sair da anestesia: minutos depois, edema com coração normal. Qual a evolução esperada?",
+   "opcoes": [
+    "Melhora em 1 a 2 dias",
+    "Fibrose em semanas",
+    "Morte em horas",
+    "Cavidades",
+    "Melhora só com antibiótico"
+   ],
+   "correta": 0,
+   "explicacao": "O esforço contra a via aérea **fechada** gera pressão muito **negativa** e puxa líquido. Edema **central**, com septos. **Oxigênio e pressão positiva** resolvem em **24 a 48 horas**.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
+  },
+  {
+   "enunciado": "Pulmão colapsado há 5 dias por pneumotórax grande. Após o dreno, tosse e opacidade só desse lado. Como prevenir?",
+   "opcoes": [
+    "Reexpandir devagar",
+    "Usar aspiração forte",
+    "Dar antibiótico",
+    "Esperar 10 dias",
+    "Dar mais soro"
+   ],
+   "correta": 0,
+   "explicacao": "O **edema de reexpansão** ocorre em colapso de **3 dias** ou mais e reexpansão **rápida**. Limitar a cerca de **1,5 L** por vez no derrame. É **unilateral** e some em dias.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
+  },
+  {
+   "enunciado": "Observe o seio costofrênico fundo e escuro no paciente deitado. Ele está em ventilação e a pressão cai. O que fazer?",
+   "opcoes": [
+    "Descomprimir já",
+    "TC antes",
+    "Repetir em pé",
+    "Diurético",
+    "Observar 6 horas"
+   ],
+   "correta": 0,
+   "explicacao": "O **sulco profundo** é ar **anterior e basal**. Com **ventilação** e choque, pode ser **hipertensivo**: tratar **sem esperar** exame. O **US** (sem deslizamento) confirma em segundos.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_sinal_sulco_profundo_pneumotorax.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Deep_sulcus_sign_bei_Pneumothorax_im_Liegen_82M_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia em decúbito: sinal do sulco profundo (deep sulcus sign) por pneumotó"
+   }
+  },
+  {
+   "enunciado": "Observe a radiografia em decúbito. Por que o ápice pode parecer normal, apesar do pneumotórax?",
+   "opcoes": [
+    "O ar vai à frente e à base",
+    "O ar fica atrás",
+    "O ápice não tem pleura",
+    "O ar é absorvido no alto",
+    "O coração esconde"
+   ],
+   "correta": 0,
+   "explicacao": "**Deitado**, o ponto mais **alto** é a região **anteromedial e basal**. A linha no **ápice** é sinal do paciente em **pé**. Até metade é perdida na radiografia: **TC ou US**.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_sinal_sulco_profundo_pneumotorax.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Deep_sulcus_sign_bei_Pneumothorax_im_Liegen_82M_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia em decúbito: sinal do sulco profundo (deep sulcus sign) por pneumotó"
+   }
+  },
+  {
+   "enunciado": "Observe o sinal da base. Que outro achado, no mesmo filme, reforça o ar à frente do pulmão?",
+   "opcoes": [
+    "Coração muito nítido",
+    "Coração borrado",
+    "Hilo elevado",
+    "Costelas juntas",
+    "Diafragma apagado"
+   ],
+   "correta": 0,
+   "explicacao": "O ar delineia **coração, diafragma** e gordura pericárdica. O sinal do **duplo diafragma** mostra a inserção **anterior** e a cúpula. **Pulmão mais escuro** desse lado também.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_sinal_sulco_profundo_pneumotorax.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Deep_sulcus_sign_bei_Pneumothorax_im_Liegen_82M_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia em decúbito: sinal do sulco profundo (deep sulcus sign) por pneumotó"
+   }
+  },
+  {
+   "enunciado": "Observe as várias linhas que passam do limite do pulmão. O que seria um erro grave diante delas?",
+   "opcoes": [
+    "Drenar o tórax",
+    "Repetir a radiografia",
+    "Fazer US",
+    "Ajeitar o lençol",
+    "Comparar com o exame anterior"
+   ],
+   "correta": 0,
+   "explicacao": "São **dobras de pele**: seguem **fora** do tórax e têm **vasos** além delas. **Drenar** traz dano. Na dúvida, **reposicionar** e repetir ou fazer **US**.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_dobras_cutaneas_leito.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Hautfalten_in_Bettlunge_87M_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia no leito com o paciente um pouco oblíquo: dobras cutâneas; as múltip"
+   }
+  },
+  {
+   "enunciado": "Observe as dobras. Como é a borda da dobra e a da pleura no pneumotórax?",
+   "opcoes": [
+    "Faixa que se esfuma; linha fina branca",
+    "Linha fina branca; faixa que se esfuma",
+    "As duas são linhas brancas",
+    "As duas são faixas",
+    "Uma é preta; a outra, dupla"
+   ],
+   "correta": 0,
+   "explicacao": "A **dobra** é uma **borda** entre densidades: clara de um lado e abrupta do outro. A **pleura** é **linha branca** fina, com ar dos dois lados e **sem vasos** por fora.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_dobras_cutaneas_leito.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Hautfalten_in_Bettlunge_87M_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia no leito com o paciente um pouco oblíquo: dobras cutâneas; as múltip"
+   }
+  },
+  {
+   "enunciado": "Observe a radiografia no leito. Em outro paciente, um hemitórax está claro por igual, com vasos visíveis e sem broncograma. O que é?",
+   "opcoes": [
+    "Derrame posterior",
     "Pneumonia lobar",
-    "Fibrose pulmonar",
-    "Pneumotórax"
+    "Colapso total",
+    "Pneumotórax",
+    "Massa"
    ],
    "correta": 0,
-   "explicacao": "Contexto cardíaco.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_edema_pulmonar_choque_cardiogenico.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenoedem_bei_kardiogenem_Schock_72W_-_CR_ap_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia de tórax no leito (AP): edema pulmonar em choque cardiogênico. Pás d"
-   }
-  },
-  {
-   "enunciado": "Sequência radiográfica do edema hidrostático:",
-   "opcoes": [
-    "Redistribuição → intersticial → alveolar",
-    "Alveolar → intersticial → redistribuição",
-    "Derrame → redistribuição → alveolar",
-    "Intersticial → fibrose → alveolar"
-   ],
-   "correta": 0,
-   "explicacao": "Starling.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_edema_pulmonar_choque_cardiogenico.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenoedem_bei_kardiogenem_Schock_72W_-_CR_ap_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia de tórax no leito (AP): edema pulmonar em choque cardiogênico. Pás d"
-   }
-  },
-  {
-   "enunciado": "Distribuição clássica do edema alveolar cardiogênico:",
-   "opcoes": [
-    "Peri-hilar (asa de borboleta)",
-    "Periférica subpleural apical",
-    "Lobar única",
-    "Miliar"
-   ],
-   "correta": 0,
-   "explicacao": "Clássico.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_edema_pulmonar_choque_cardiogenico.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenoedem_bei_kardiogenem_Schock_72W_-_CR_ap_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia de tórax no leito (AP): edema pulmonar em choque cardiogênico. Pás d"
-   }
-  },
-  {
-   "enunciado": "Achado que favorece edema hidrostático sobre SDRA:",
-   "opcoes": [
-    "Pedículo vascular alargado e derrames",
-    "Coração normal",
-    "Opacidades periféricas sem derrames",
-    "Ausência de resposta a diurético"
-   ],
-   "correta": 0,
-   "explicacao": "Diferencial.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_edema_pulmonar_choque_cardiogenico.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenoedem_bei_kardiogenem_Schock_72W_-_CR_ap_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia de tórax no leito (AP): edema pulmonar em choque cardiogênico. Pás d"
-   }
-  },
-  {
-   "enunciado": "Radiografias (imagem) antes e 3 dias depois do tratamento: o que caracteriza o edema hidrostático?",
-   "opcoes": [
-    "Melhora rápida em horas a dias",
-    "Persistência por semanas",
-    "Cavitação",
-    "Fibrose residual obrigatória"
-   ],
-   "correta": 0,
-   "explicacao": "Evolução.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_edema_pulmonar_recompensacao.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenoedem_etwas_asymmetrisch_und_Rekompensation_nach_3_Tagen_74W_-_CR_pa_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografias PA: edema pulmonar um pouco assimétrico (à esquerda) e recompensaçã"
-   }
-  },
-  {
-   "enunciado": "Edema predominante no lobo superior direito sugere:",
-   "opcoes": [
-    "Insuficiência mitral",
-    "Estenose aórtica",
-    "Tromboembolia",
-    "Pericardite"
-   ],
-   "correta": 0,
-   "explicacao": "Jato regurgitante.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_edema_pulmonar_recompensacao.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenoedem_etwas_asymmetrisch_und_Rekompensation_nach_3_Tagen_74W_-_CR_pa_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografias PA: edema pulmonar um pouco assimétrico (à esquerda) e recompensaçã"
-   }
-  },
-  {
-   "enunciado": "Causa de edema assimétrico:",
-   "opcoes": [
-    "Enfisema com destruição do leito vascular",
-    "Hipoalbuminemia",
-    "Insuficiência renal",
-    "Hipervolemia simétrica"
-   ],
-   "correta": 0,
-   "explicacao": "Pulmão poupado.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_edema_pulmonar_recompensacao.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenoedem_etwas_asymmetrisch_und_Rekompensation_nach_3_Tagen_74W_-_CR_pa_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografias PA: edema pulmonar um pouco assimétrico (à esquerda) e recompensaçã"
-   }
-  },
-  {
-   "enunciado": "Radiografia (imagem): linhas finas horizontais periféricas nas bases. Correspondem a:",
-   "opcoes": [
-    "Septos interlobulares espessados (linhas B de Kerley)",
-    "Atelectasias laminares",
-    "Vasos normais",
-    "Dobras cutâneas"
-   ],
-   "correta": 0,
-   "explicacao": "Kerley B.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_kerley_b_anotada.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_a_lung_with_Kerley_B_lines_-_annotated.jpg",
-    "credito": "Mikael Häggström · Wikimedia Commons",
-    "licenca": "CC0",
-    "alt": "Radiografia de tórax: linhas B de Kerley nítidas (setas) em paciente com cardiopatia, com coração aumentado, vasos pulmonares algo dilatados e pequeno derrame pleural (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Linhas B de Kerley medem tipicamente:",
-   "opcoes": [
-    "Até cerca de 2 cm, perpendiculares à pleura",
-    "Mais de 5 cm, em direção ao hilo",
-    "Circulares",
-    "Verticais apicais"
-   ],
-   "correta": 0,
-   "explicacao": "Curtas.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_kerley_b_anotada.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_a_lung_with_Kerley_B_lines_-_annotated.jpg",
-    "credito": "Mikael Häggström · Wikimedia Commons",
-    "licenca": "CC0",
-    "alt": "Radiografia de tórax: linhas B de Kerley nítidas (setas) em paciente com cardiopatia, com coração aumentado, vasos pulmonares algo dilatados e pequeno derrame pleural (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Na TC, o edema intersticial mostra:",
-   "opcoes": [
-    "Espessamento liso de septos interlobulares",
-    "Espessamento nodular de septos",
-    "Faveolamento",
-    "Cistos de paredes finas"
-   ],
-   "correta": 0,
-   "explicacao": "Liso.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_kerley_b_anotada.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_a_lung_with_Kerley_B_lines_-_annotated.jpg",
-    "credito": "Mikael Häggström · Wikimedia Commons",
-    "licenca": "CC0",
-    "alt": "Radiografia de tórax: linhas B de Kerley nítidas (setas) em paciente com cardiopatia, com coração aumentado, vasos pulmonares algo dilatados e pequeno derrame pleural (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Critério de tempo na definição de Berlim:",
-   "opcoes": [
-    "Até 1 semana do insulto",
-    "Até 1 mês",
-    "Até 24 horas",
-    "Qualquer tempo"
-   ],
-   "correta": 0,
-   "explicacao": "Berlim.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
-  },
-  {
-   "enunciado": "SDRA moderada pela definição de Berlim:",
-   "opcoes": [
-    "PaO2/FiO2 entre 100 e 200",
-    "Entre 200 e 300",
-    "Até 100",
-    "Acima de 300"
-   ],
-   "correta": 0,
-   "explicacao": "Gravidade.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
-  },
-  {
-   "enunciado": "Novidade da definição global de SDRA (2024):",
-   "opcoes": [
-    "Aceita SpO2/FiO2 ≤ 315 e ultrassom pulmonar",
-    "Exige TC em todos",
-    "Exclui pacientes em alto fluxo",
-    "Exige biópsia"
-   ],
-   "correta": 0,
-   "explicacao": "Matthay 2024.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
-  },
-  {
-   "enunciado": "A definição global de 2024 inclui pacientes em cateter nasal de alto fluxo a partir de:",
-   "opcoes": [
-    "30 L/min",
-    "5 L/min",
-    "10 L/min",
-    "60 L/min obrigatoriamente"
-   ],
-   "correta": 0,
-   "explicacao": "Não intubados.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
-  },
-  {
-   "enunciado": "Padrão da SDRA na TC na fase exsudativa:",
-   "opcoes": [
-    "Gradiente com consolidação nas regiões dependentes",
-    "Consolidação apenas nos ápices",
-    "Cistos",
-    "Nódulos centrolobulares"
-   ],
-   "correta": 0,
-   "explicacao": "Gravidade.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
-  },
-  {
-   "enunciado": "Fibrose pós-SDRA predomina em regiões:",
-   "opcoes": [
-    "Anteriores (não dependentes)",
-    "Posteriores",
-    "Peri-hilares",
-    "Apenas nas bases"
-   ],
-   "correta": 0,
-   "explicacao": "Barotrauma.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
-  },
-  {
-   "enunciado": "SDRA de causa extrapulmonar tende a ser:",
-   "opcoes": [
-    "Mais simétrica, com mais vidro fosco",
-    "Mais assimétrica, com mais consolidação",
-    "Unilateral",
-    "Nodular"
-   ],
-   "correta": 0,
-   "explicacao": "Indireta.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
-  },
-  {
-   "enunciado": "TRALI ocorre:",
-   "opcoes": [
-    "Até 6 horas após transfusão",
-    "Após 72 horas",
-    "Após 2 semanas",
-    "Só em transplantados"
-   ],
-   "correta": 0,
-   "explicacao": "Transfusão.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
-  },
-  {
-   "enunciado": "Edema de pressão negativa ocorre após:",
-   "opcoes": [
-    "Obstrução da via aérea superior",
-    "Drenagem de pneumotórax",
-    "Pneumonectomia",
-    "Hemodiálise"
-   ],
-   "correta": 0,
-   "explicacao": "Laringoespasmo.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
-  },
-  {
-   "enunciado": "Edema de reexpansão ocorre:",
-   "opcoes": [
-    "No pulmão reexpandido após drenagem rápida",
-    "No pulmão contralateral",
-    "Nos ápices sempre",
-    "Só em crianças"
-   ],
-   "correta": 0,
-   "explicacao": "Unilateral.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
-  },
-  {
-   "enunciado": "Radiografia em decúbito (imagem): seio costofrênico esquerdo fundo e transparente. Diagnóstico:",
-   "opcoes": [
-    "Pneumotórax (sinal do sulco profundo)",
-    "Derrame subpulmonar",
-    "Paralisia diafragmática",
-    "Enfisema"
-   ],
-   "correta": 0,
-   "explicacao": "Decúbito.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_sinal_sulco_profundo_pneumotorax.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Deep_sulcus_sign_bei_Pneumothorax_im_Liegen_82M_-_CR_ap_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia em decúbito: sinal do sulco profundo (deep sulcus sign) por pneumotó"
-   }
-  },
-  {
-   "enunciado": "Em decúbito dorsal, o ar pleural se acumula preferencialmente:",
-   "opcoes": [
-    "Anterior e basal (anteromedial, subpulmonar)",
-    "Apical posterior",
-    "Fissura oblíqua",
-    "Mediastino"
-   ],
-   "correta": 0,
-   "explicacao": "Ponto mais alto.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_sinal_sulco_profundo_pneumotorax.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Deep_sulcus_sign_bei_Pneumothorax_im_Liegen_82M_-_CR_ap_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia em decúbito: sinal do sulco profundo (deep sulcus sign) por pneumotó"
-   }
-  },
-  {
-   "enunciado": "Outro sinal de pneumotórax em decúbito:",
-   "opcoes": [
-    "Hemidiafragma e borda cardíaca hipernítidos",
-    "Menisco lateral",
-    "Velamento graduado",
-    "Linhas B"
-   ],
-   "correta": 0,
-   "explicacao": "Ar anterior.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_sinal_sulco_profundo_pneumotorax.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Deep_sulcus_sign_bei_Pneumothorax_im_Liegen_82M_-_CR_ap_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia em decúbito: sinal do sulco profundo (deep sulcus sign) por pneumotó"
-   }
-  },
-  {
-   "enunciado": "Radiografia no leito (imagem): múltiplas linhas que ultrapassam o pulmão. Interpretação:",
-   "opcoes": [
-    "Dobras cutâneas",
-    "Pneumotórax bilateral",
-    "Bolhas",
-    "Fissuras acessórias"
-   ],
-   "correta": 0,
-   "explicacao": "Armadilha.",
+   "explicacao": "**Deitado**, o derrame forma **camada posterior**: **véu** com vasos visíveis. **Consolidação** apaga vasos e tem **broncograma**. O **US** detecta volumes a partir de **20 mL**.",
    "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
    "img": {
     "src": "img/rx_dobras_cutaneas_leito.jpg",
@@ -390,53 +454,16 @@
    }
   },
   {
-   "enunciado": "Característica que diferencia dobra cutânea de pneumotórax:",
+   "enunciado": "Observe o tubo no brônquio direito e o pulmão esquerdo colapsado. Após recuar o tubo 3 cm, o que verificar?",
    "opcoes": [
-    "Marcas pulmonares visíveis além da linha",
-    "Ausência de marcas além da linha",
-    "Linha pleural fina",
-    "Mudança de posição do mediastino"
-   ],
-   "correta": 0,
-   "explicacao": "Vasos.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_dobras_cutaneas_leito.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Hautfalten_in_Bettlunge_87M_-_CR_ap_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia no leito com o paciente um pouco oblíquo: dobras cutâneas; as múltip"
-   }
-  },
-  {
-   "enunciado": "Derrame pleural em decúbito na radiografia:",
-   "opcoes": [
-    "Velamento difuso graduado com vasos visíveis",
-    "Menisco lateral nítido",
-    "Nível hidroaéreo",
-    "Hipertransparência"
-   ],
-   "correta": 0,
-   "explicacao": "Em camadas.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_dobras_cutaneas_leito.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Hautfalten_in_Bettlunge_87M_-_CR_ap_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia no leito com o paciente um pouco oblíquo: dobras cutâneas; as múltip"
-   }
-  },
-  {
-   "enunciado": "Radiografia (imagem): tubo traqueal no brônquio direito e colapso esquerdo. Conduta:",
-   "opcoes": [
-    "Recuar o tubo",
-    "Drenar o tórax esquerdo",
-    "Broncoscopia de urgência obrigatória",
+    "Reexpansão e nova posição",
+    "Função do rim",
+    "Pressão do balão da sonda",
+    "Cor da pele apenas",
     "Nada"
    ],
    "correta": 0,
-   "explicacao": "Seletiva.",
+   "explicacao": "**Recuar** corrige; repetir **radiografia**. Se o pulmão não abre, há **muco**. O excesso de ar no **direito** pode causar **pneumotórax**. **Capnografia** não detecta intubação seletiva.",
    "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
    "img": {
     "src": "img/rx_tubo_traqueal_bronquio_direito_atelectasia.jpg",
@@ -447,15 +474,16 @@
    }
   },
   {
-   "enunciado": "Posição ideal da ponta do tubo endotraqueal (pescoço neutro):",
+   "enunciado": "Observe o tubo mal posicionado. Se a carina não fosse visível, que vértebras serviriam de guia?",
    "opcoes": [
-    "Cerca de 5 cm acima da carina",
-    "Na carina",
-    "No brônquio direito",
-    "Na laringe"
+    "T5 a T7",
+    "C5 a C7",
+    "T1 a T2",
+    "T9 a T10",
+    "L1 a L2"
    ],
    "correta": 0,
-   "explicacao": "3–7 cm.",
+   "explicacao": "A **carina** fica entre **T5 e T7** em quase todos. A ponta ideal está a **5 cm** dela, ao nível de **T3 a T4**, com o pescoço neutro. O **balão** não deve alargar a traqueia.",
    "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
    "img": {
     "src": "img/rx_tubo_traqueal_bronquio_direito_atelectasia.jpg",
@@ -466,15 +494,16 @@
    }
   },
   {
-   "enunciado": "Flexão do pescoço desloca a ponta do tubo:",
+   "enunciado": "Observe o tubo. Uma radiografia com o queixo no peito mostra a ponta a 3 cm da carina. Com o pescoço reto, onde ficaria?",
    "opcoes": [
-    "Para baixo (em direção à carina)",
-    "Para cima",
-    "Lateralmente",
-    "Não altera"
+    "A cerca de 5 cm",
+    "A cerca de 1 cm",
+    "No mesmo lugar",
+    "No brônquio",
+    "Fora da laringe"
    ],
    "correta": 0,
-   "explicacao": "Queixo para baixo, tubo para baixo.",
+   "explicacao": "**Flexão desce** cerca de **2 cm**; **extensão sobe** cerca de 2 cm. O tubo **segue o queixo**. Por isso, o laudo cita a posição do **pescoço**: aqui, não é preciso recuar.",
    "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
    "img": {
     "src": "img/rx_tubo_traqueal_bronquio_direito_atelectasia.jpg",
@@ -485,170 +514,181 @@
    }
   },
   {
-   "enunciado": "Intubação seletiva costuma ser no brônquio direito porque ele é:",
+   "enunciado": "Observe o tubo que entrou à direita. Que lobo do mesmo lado pode colapsar junto com o pulmão esquerdo?",
    "opcoes": [
-    "Mais vertical e mais largo",
-    "Mais longo",
-    "Mais anterior",
-    "Mais estreito"
-   ],
-   "correta": 0,
-   "explicacao": "Anatomia.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_tubo_traqueal_bronquio_direito_atelectasia.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Fehllage_Trachealtubus_im_rechten_Hauptbronchus_mit_Atelektase_links_79M_-_CR_ap_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia no leito: tubo traqueal mal posicionado no brônquio principal direit"
-   }
-  },
-  {
-   "enunciado": "Radiografia (imagem): cateter jugular direito com ponta desviando lateralmente. Posição:",
-   "opcoes": [
-    "Veia subclávia",
-    "Veia cava superior",
-    "Átrio direito",
-    "Ázigos"
-   ],
-   "correta": 0,
-   "explicacao": "Mal posicionado.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_cateter_jugular_subclavia.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Fehllage_Jugulariskatheter_in_V_subclavia_78W_-_CR_ap_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia no leito: cateter jugular direito mal posicionado, com a ponta desvi"
-   }
-  },
-  {
-   "enunciado": "Posição ideal da ponta do cateter venoso central:",
-   "opcoes": [
-    "Cava superior, perto da junção cavoatrial",
-    "Veia braquiocefálica",
-    "Ventrículo direito",
-    "Veia jugular"
-   ],
-   "correta": 0,
-   "explicacao": "Padrão.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_cateter_jugular_subclavia.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Fehllage_Jugulariskatheter_in_V_subclavia_78W_-_CR_ap_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia no leito: cateter jugular direito mal posicionado, com a ponta desvi"
-   }
-  },
-  {
-   "enunciado": "Marco radiográfico útil para a junção cavoatrial:",
-   "opcoes": [
-    "Carina",
-    "Botão aórtico",
-    "Clavícula",
-    "Diafragma"
-   ],
-   "correta": 0,
-   "explicacao": "Abaixo da carina.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_cateter_jugular_subclavia.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Fehllage_Jugulariskatheter_in_V_subclavia_78W_-_CR_ap_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia no leito: cateter jugular direito mal posicionado, com a ponta desvi"
-   }
-  },
-  {
-   "enunciado": "Após punção venosa central deve-se procurar:",
-   "opcoes": [
-    "Pneumotórax",
-    "Pneumoperitônio",
-    "Pneumatose",
-    "Hidronefrose"
-   ],
-   "correta": 0,
-   "explicacao": "Complicação.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
-   "img": {
-    "src": "img/rx_cateter_jugular_subclavia.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Fehllage_Jugulariskatheter_in_V_subclavia_78W_-_CR_ap_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia no leito: cateter jugular direito mal posicionado, com a ponta desvi"
-   }
-  },
-  {
-   "enunciado": "Ponta do cateter de Swan-Ganz muito distal arrisca:",
-   "opcoes": [
-    "Infarto pulmonar e pseudoaneurisma",
-    "Pneumoperitônio",
-    "Arritmia atrial apenas",
-    "Derrame pericárdico"
-   ],
-   "correta": 0,
-   "explicacao": "Distal.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
-  },
-  {
-   "enunciado": "Ponta ideal do balão intra-aórtico:",
-   "opcoes": [
-    "Logo abaixo do arco aórtico",
-    "Na aorta ascendente",
-    "Nas artérias renais",
-    "No arco"
-   ],
-   "correta": 0,
-   "explicacao": "Subclávia e renais.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
-  },
-  {
-   "enunciado": "Sonda nasogástrica seguindo o trajeto de um brônquio:",
-   "opcoes": [
-    "Está na via aérea e não deve ser usada",
-    "Está bem posicionada",
-    "Está no esôfago distal",
-    "Está no duodeno"
-   ],
-   "correta": 0,
-   "explicacao": "Risco.",
-   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
-  },
-  {
-   "enunciado": "Atelectasia mais comum no paciente crítico:",
-   "opcoes": [
-    "Lobo inferior esquerdo",
-    "Lobo superior direito",
+    "Superior direito",
+    "Médio",
+    "Inferior direito",
     "Língula",
-    "Lobo médio"
+    "Nenhum"
    ],
    "correta": 0,
-   "explicacao": "Retrocardíaca.",
+   "explicacao": "O brônquio direito é mais **vertical, largo e curto**. A saída do lobo **superior direito** fica a cerca de **2 cm** da carina e pode ser **tapada** pelo tubo.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_tubo_traqueal_bronquio_direito_atelectasia.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fehllage_Trachealtubus_im_rechten_Hauptbronchus_mit_Atelektase_links_79M_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia no leito: tubo traqueal mal posicionado no brônquio principal direit"
+   }
+  },
+  {
+   "enunciado": "Observe o cateter jugular com a ponta voltada para o lado. Quais os riscos de infundir droga ali?",
+   "opcoes": [
+    "Trombose e medida errada",
+    "Arritmia grave",
+    "Perfuração do átrio",
+    "Embolia do fígado",
+    "Nenhum"
+   ],
+   "correta": 0,
+   "explicacao": "A ponta na **subclávia** fica contra a **parede** de veia menor: **trombose**, dor, erosão. A **pressão venosa** é pouco confiável. **Reposicionar** antes de droga irritante.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_cateter_jugular_subclavia.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fehllage_Jugulariskatheter_in_V_subclavia_78W_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia no leito: cateter jugular direito mal posicionado, com a ponta desvi"
+   }
+  },
+  {
+   "enunciado": "Observe o cateter mal posicionado. Dentro do átrio direito, que complicação rara e fatal é temida?",
+   "opcoes": [
+    "Tamponamento",
+    "Hemotórax",
+    "Quilotórax",
+    "Síncope da tosse",
+    "Embolia de gordura"
+   ],
+   "correta": 0,
+   "explicacao": "O alvo é a **cava superior baixa**, na **junção cavoatrial**. No **átrio**, há **arritmia** e **perfuração** com **tamponamento**. Cateter de **diálise** é exceção: pode ficar no átrio.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_cateter_jugular_subclavia.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fehllage_Jugulariskatheter_in_V_subclavia_78W_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia no leito: cateter jugular direito mal posicionado, com a ponta desvi"
+   }
+  },
+  {
+   "enunciado": "Observe o cateter. Uma ponta está 4 cm abaixo da carina. Onde ela está?",
+   "opcoes": [
+    "Na junção cavoatrial",
+    "Na veia braquiocefálica",
+    "No ventrículo",
+    "Na cava inferior",
+    "Na ázigos"
+   ],
+   "correta": 0,
+   "explicacao": "A **junção cavoatrial** fica a cerca de **4 cm** (dois corpos vertebrais) **abaixo da carina**. A **carina** fica **acima** do limite do pericárdio. Referência útil quando a borda do coração não ajuda.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_cateter_jugular_subclavia.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fehllage_Jugulariskatheter_in_V_subclavia_78W_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia no leito: cateter jugular direito mal posicionado, com a ponta desvi"
+   }
+  },
+  {
+   "enunciado": "Observe a radiografia após cateter. Três tentativas à esquerda falharam e o acesso foi feito à direita. O que verificar?",
+   "opcoes": [
+    "Pneumotórax dos dois lados",
+    "Só o lado direito",
+    "Só a ponta",
+    "Fratura da clavícula",
+    "Ar no estômago"
+   ],
+   "correta": 0,
+   "explicacao": "Toda tentativa conta, também a **falha**. Buscar **pneumotórax**, **hemotórax** e alargamento do **mediastino**. Pode ser **tardio**. O **US** guiando reduz as complicações.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI",
+   "img": {
+    "src": "img/rx_cateter_jugular_subclavia.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fehllage_Jugulariskatheter_in_V_subclavia_78W_-_CR_ap_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia no leito: cateter jugular direito mal posicionado, com a ponta desvi"
+   }
+  },
+  {
+   "enunciado": "Cateter de Swan-Ganz com ponta a 5 cm do hilo, já na periferia. Dois dias depois, opacidade em cunha ali. O que ocorreu?",
+   "opcoes": [
+    "Infarto",
+    "Pneumonia",
+    "Colapso",
+    "Edema",
+    "Tumor"
+   ],
+   "correta": 0,
+   "explicacao": "A ponta deve ficar na artéria **principal ou interlobar**, até **2 cm** do hilo. **Distal**: **infarto** e **pseudoaneurisma**, que surge como nódulo e pode **sangrar** muito.",
    "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
   },
   {
-   "enunciado": "Aspiração em decúbito dorsal acomete:",
+   "enunciado": "Balão intra-aórtico com ponta metálica no topo do arco. Que vaso pode ser obstruído, e onde a ponta deveria estar?",
    "opcoes": [
-    "Segmentos posteriores dos superiores e superiores dos inferiores",
-    "Lobos médios apenas",
-    "Ápices anteriores",
-    "Língula"
+    "Subclávia; logo abaixo dela",
+    "Renal; na bifurcação da aorta",
+    "Coronária; na raiz",
+    "Carótida direita; no arco",
+    "Celíaco; no diafragma"
    ],
    "correta": 0,
-   "explicacao": "Dependentes.",
+   "explicacao": "A ponta vai logo **abaixo** da **subclávia esquerda**, perto da altura da **carina**. **Alto**: isquemia do **braço** ou cérebro. **Baixo**: artérias **renais e mesentérica**.",
    "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
   },
   {
-   "enunciado": "Barotrauma inclui:",
+   "enunciado": "Sonda para dieta: passa pela carina e desvia para a direita, com a ponta junto ao diafragma. O residente liberou a dieta. Qual o erro?",
    "opcoes": [
-    "Enfisema intersticial, pneumomediastino e pneumotórax",
-    "Edema hidrostático",
-    "Linhas de Kerley",
-    "Derrame"
+    "A sonda está no brônquio",
+    "A sonda está curta",
+    "A sonda está dobrada no estômago",
+    "A sonda está no duodeno",
+    "Nenhum"
    ],
    "correta": 0,
-   "explicacao": "Ventilação.",
+   "explicacao": "A sonda do **esôfago** cruza a **carina** na **linha média** e depois vai à **esquerda** abaixo do diafragma. No brônquio: **pneumonia** e **pneumotórax**. Retirar com material de **dreno** à mão.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
+  },
+  {
+   "enunciado": "UTI: opacidade atrás do coração, diafragma esquerdo apagado e hilo esquerdo baixo. O que mostra que é colapso, não pneumonia?",
+   "opcoes": [
+    "Hilo baixo",
+    "Diafragma apagado",
+    "Local atrás do coração",
+    "Lado esquerdo",
+    "Densidade da opacidade"
+   ],
+   "correta": 0,
+   "explicacao": "A perda de **volume** (hilo **baixo**, fissura **deslocada**, brônquios **juntos**) define colapso. O lobo **inferior esquerdo** é o mais comum. **Fisioterapia** e aspiração resolvem.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
+  },
+  {
+   "enunciado": "Homem encontrado deitado de costas após convulsão. Em quais segmentos procurar aspiração?",
+   "opcoes": [
+    "Posterior e superior",
+    "Anterior do superior e médio",
+    "Basais anteriores e língula",
+    "Apical e médio",
+    "Basais laterais apenas"
+   ],
+   "correta": 0,
+   "explicacao": "O material vai aos segmentos mais **baixos** da posição. **Em pé**: segmentos **basais**. **À direita** é mais comum. **Ácido** causa lesão em **horas**; **abscesso** surge em 1 a 2 semanas.",
+   "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
+  },
+  {
+   "enunciado": "Paciente em ventilação: bolhas ao longo dos vasos do pulmão, ar em volta do coração e no pescoço. Por qual caminho o ar chegou lá?",
+   "opcoes": [
+    "Bainha dos vasos",
+    "Fístula do esôfago",
+    "Ferida da pele",
+    "Seio da face",
+    "Peritônio"
+   ],
+   "correta": 0,
+   "explicacao": "No efeito **Macklin**, o alvéolo **rompe** e o ar segue a **bainha broncovascular** até o **mediastino** e pescoço. Pode abrir na pleura: **pneumotórax**. **Volume corrente baixo** previne.",
    "ref": "Webb & Higgins — Edema pulmonar, SDRA e UTI"
   }
  ],

@@ -4,686 +4,726 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging: Pulmonary and Cardiovascular Radiology, 4ª ed. (2024) — Nódulos, massas, cavidades e cistos.\n- MacMahon H, Naidich DP, Goo JM, et al. Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the Fleischner Society 2017. Radiology. 2017;284(1):228-243. doi:10.1148/radiol.2017161659\n- Christensen J, Prosper AE, Wu CC, et al. ACR Lung-RADS v2022: Assessment Categories and Management Recommendations. J Am Coll Radiol. 2024;21(3):473-488. doi:10.1016/j.jacr.2023.09.009\n- McWilliams A, Tammemagi MC, Mayo JR, et al. Probability of cancer in pulmonary nodules detected on first screening CT. N Engl J Med. 2013;369(10):910-919. doi:10.1056/NEJMoa1214726\n",
  "questoes": [
   {
-   "enunciado": "TC e radiografia (imagem): nódulo liso, estável há anos, com calcificação. Diagnóstico mais provável:",
+   "enunciado": "Observe a TC e a radiografia: nódulo liso, estável há anos, com cálcio. Se faltassem cálcio e gordura, o que mudaria na conduta?",
    "opcoes": [
-    "Hamartoma",
+    "Seria indeterminado",
+    "Seria benigno da mesma forma",
+    "Seria metástase com certeza",
+    "Seria cisto",
+    "Nada mudaria pela borda lisa"
+   ],
+   "correta": 0,
+   "explicacao": "O **hamartoma** típico tem **gordura** (cerca de metade) ou cálcio **em pipoca**. **Borda lisa** sozinha não prova benignidade: **metástase e carcinoide** também são lisos. A **estabilidade** de anos ajuda.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_rx_hamartoma_pulmonar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Hamartom_der_Lunge_78M_-_CT_axial_und_CR_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC axial e radiografia: hamartoma pulmonar (sem confirmação histológica, mas com"
+   }
+  },
+  {
+   "enunciado": "Observe o nódulo da imagem. Que tecido se calcifica para formar o desenho em pipoca?",
+   "opcoes": [
+    "Cartilagem",
+    "Osso maduro",
+    "Parede de vaso",
+    "Muco",
+    "Granuloma necrótico"
+   ],
+   "correta": 0,
+   "explicacao": "O **hamartoma** tem **cartilagem**, gordura, músculo e epitélio. **Granuloma** calcifica no **centro, em camadas ou por inteiro**. **Condrossarcoma** metastático também tem cartilagem: ver história.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_rx_hamartoma_pulmonar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Hamartom_der_Lunge_78M_-_CT_axial_und_CR_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC axial e radiografia: hamartoma pulmonar (sem confirmação histológica, mas com"
+   }
+  },
+  {
+   "enunciado": "Observe o nódulo. Se um ponto medisse -80 UH em corte fino, qual diferencial no oncológico impediria chamar de hamartoma sem pensar?",
+   "opcoes": [
+    "Metástase de lipossarcoma",
+    "Metástase de cólon",
     "Adenocarcinoma",
-    "Metástase",
-    "Carcinoide"
-   ],
-   "correta": 0,
-   "explicacao": "Benigno.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_rx_hamartoma_pulmonar.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Hamartom_der_Lunge_78M_-_CT_axial_und_CR_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC axial e radiografia: hamartoma pulmonar (sem confirmação histológica, mas com"
-   }
-  },
-  {
-   "enunciado": "Padrão de calcificação típico do hamartoma:",
-   "opcoes": [
-    "Em pipoca (condroide)",
-    "Excêntrica pontilhada",
-    "Amorfa",
-    "Periférica em casca"
-   ],
-   "correta": 0,
-   "explicacao": "Cartilagem.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_rx_hamartoma_pulmonar.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Hamartom_der_Lunge_78M_-_CT_axial_und_CR_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC axial e radiografia: hamartoma pulmonar (sem confirmação histológica, mas com"
-   }
-  },
-  {
-   "enunciado": "Gordura macroscópica em nódulo pulmonar liso sugere:",
-   "opcoes": [
-    "Hamartoma",
-    "Carcinoma epidermoide",
-    "Abscesso",
-    "Linfoma"
-   ],
-   "correta": 0,
-   "explicacao": "Densidade.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_rx_hamartoma_pulmonar.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Hamartom_der_Lunge_78M_-_CT_axial_und_CR_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC axial e radiografia: hamartoma pulmonar (sem confirmação histológica, mas com"
-   }
-  },
-  {
-   "enunciado": "Calcificação que NÃO garante benignidade:",
-   "opcoes": [
-    "Excêntrica",
-    "Difusa",
-    "Central",
-    "Laminada"
-   ],
-   "correta": 0,
-   "explicacao": "Pode ser maligna.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_rx_hamartoma_pulmonar.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Hamartom_der_Lunge_78M_-_CT_axial_und_CR_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC axial e radiografia: hamartoma pulmonar (sem confirmação histológica, mas com"
-   }
-  },
-  {
-   "enunciado": "Nódulo sólido estável por quanto tempo é considerado benigno?",
-   "opcoes": [
-    "2 anos",
-    "6 meses",
-    "1 ano",
-    "10 anos"
-   ],
-   "correta": 0,
-   "explicacao": "Regra clássica.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_rx_hamartoma_pulmonar.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Hamartom_der_Lunge_78M_-_CT_axial_und_CR_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC axial e radiografia: hamartoma pulmonar (sem confirmação histológica, mas com"
-   }
-  },
-  {
-   "enunciado": "TC (imagem): massa de contornos irregulares no lobo superior direito em tabagista. Diagnóstico mais provável:",
-   "opcoes": [
-    "Carcinoma pulmonar",
-    "Hamartoma",
-    "Granuloma calcificado",
-    "Linfonodo intrapulmonar"
-   ],
-   "correta": 0,
-   "explicacao": "Malignidade.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_adenocarcinoma_pulmonar.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Adenokarzinom_der_Lunge_im_Roentgenbild_63M_-_CT_axial_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC axial, janela de pulmão: adenocarcinoma de pulmão (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Achado morfológico mais associado a malignidade:",
-   "opcoes": [
-    "Contornos espiculados",
-    "Calcificação central",
-    "Gordura",
-    "Contorno liso perifissural"
-   ],
-   "correta": 0,
-   "explicacao": "Corona radiata.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_adenocarcinoma_pulmonar.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Adenokarzinom_der_Lunge_im_Roentgenbild_63M_-_CT_axial_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC axial, janela de pulmão: adenocarcinoma de pulmão (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Lesão pulmonar maior que 3 cm é chamada:",
-   "opcoes": [
-    "Massa",
-    "Nódulo",
-    "Micronódulo",
-    "Cisto"
-   ],
-   "correta": 0,
-   "explicacao": "Definição.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_adenocarcinoma_pulmonar.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Adenokarzinom_der_Lunge_im_Roentgenbild_63M_-_CT_axial_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC axial, janela de pulmão: adenocarcinoma de pulmão (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Falso-negativo clássico do PET-CT:",
-   "opcoes": [
-    "Adenocarcinoma de baixo grau/subsólido e carcinoide",
-    "Carcinoma epidermoide grande",
-    "Linfoma",
-    "Metástase de melanoma"
-   ],
-   "correta": 0,
-   "explicacao": "Baixa captação.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_adenocarcinoma_pulmonar.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Adenokarzinom_der_Lunge_im_Roentgenbild_63M_-_CT_axial_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC axial, janela de pulmão: adenocarcinoma de pulmão (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Tempo de duplicação típico do carcinoma sólido:",
-   "opcoes": [
-    "20 a 400 dias",
-    "Menos de 7 dias",
-    "Mais de 2 anos",
-    "Exatamente 1 ano"
-   ],
-   "correta": 0,
-   "explicacao": "Crescimento.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_adenocarcinoma_pulmonar.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Adenokarzinom_der_Lunge_im_Roentgenbild_63M_-_CT_axial_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC axial, janela de pulmão: adenocarcinoma de pulmão (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Fator do modelo de Brock que AUMENTA a probabilidade de câncer:",
-   "opcoes": [
-    "Localização no lobo superior",
-    "Maior número de nódulos",
-    "Sexo masculino",
-    "Contorno liso"
-   ],
-   "correta": 0,
-   "explicacao": "Brock.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_adenocarcinoma_pulmonar.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Adenokarzinom_der_Lunge_im_Roentgenbild_63M_-_CT_axial_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC axial, janela de pulmão: adenocarcinoma de pulmão (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "TC (imagem): múltiplos nódulos de tamanhos variados, bem definidos. Diagnóstico mais provável:",
-   "opcoes": [
-    "Metástases hematogênicas",
-    "Sarcoidose",
-    "Silicose",
-    "Bronquiolite"
-   ],
-   "correta": 0,
-   "explicacao": "Disseminação.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_metastases_pulmonares_colo_utero.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Multiple_Lungenmetastasen_bei_Zervixkarzinom_50W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC: múltiplas metástases pulmonares de carcinoma do colo do útero (descrição da "
-   }
-  },
-  {
-   "enunciado": "Distribuição típica das metástases hematogênicas:",
-   "opcoes": [
-    "Basal e periférica",
-    "Apical e central",
-    "Peribroncovascular",
-    "Perilinfática"
-   ],
-   "correta": 0,
-   "explicacao": "Fluxo.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_metastases_pulmonares_colo_utero.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Multiple_Lungenmetastasen_bei_Zervixkarzinom_50W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC: múltiplas metástases pulmonares de carcinoma do colo do útero (descrição da "
-   }
-  },
-  {
-   "enunciado": "Metástases cavitadas são mais comuns em:",
-   "opcoes": [
-    "Carcinoma epidermoide",
-    "Adenocarcinoma de mama",
-    "Carcinoma de tireoide folicular",
-    "Linfoma"
-   ],
-   "correta": 0,
-   "explicacao": "Necrose.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_metastases_pulmonares_colo_utero.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Multiple_Lungenmetastasen_bei_Zervixkarzinom_50W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC: múltiplas metástases pulmonares de carcinoma do colo do útero (descrição da "
-   }
-  },
-  {
-   "enunciado": "Metástases calcificadas sugerem:",
-   "opcoes": [
-    "Osteossarcoma",
-    "Melanoma",
-    "Coriocarcinoma",
-    "Carcinoma renal"
-   ],
-   "correta": 0,
-   "explicacao": "Matriz óssea.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_metastases_pulmonares_colo_utero.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Multiple_Lungenmetastasen_bei_Zervixkarzinom_50W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC: múltiplas metástases pulmonares de carcinoma do colo do útero (descrição da "
-   }
-  },
-  {
-   "enunciado": "Metástases com halo de vidro fosco (hemorrágicas):",
-   "opcoes": [
-    "Coriocarcinoma e angiossarcoma",
-    "Osteossarcoma",
-    "Tireoide papilífera",
-    "Próstata"
-   ],
-   "correta": 0,
-   "explicacao": "Hemorragia.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_metastases_pulmonares_colo_utero.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Multiple_Lungenmetastasen_bei_Zervixkarzinom_50W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC: múltiplas metástases pulmonares de carcinoma do colo do útero (descrição da "
-   }
-  },
-  {
-   "enunciado": "Linfangite carcinomatosa na TC:",
-   "opcoes": [
-    "Espessamento nodular de septos e interstício peribroncovascular",
-    "Septos lisos e derrame bilateral",
-    "Cistos difusos",
-    "Micronódulos aleatórios"
-   ],
-   "correta": 0,
-   "explicacao": "Nodular.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_metastases_pulmonares_colo_utero.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Multiple_Lungenmetastasen_bei_Zervixkarzinom_50W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC: múltiplas metástases pulmonares de carcinoma do colo do útero (descrição da "
-   }
-  },
-  {
-   "enunciado": "TC (imagem): pulmão esquerdo cístico em adulta, com vaso arterial vindo da aorta. Diagnóstico:",
-   "opcoes": [
-    "CPAM com componente de sequestro",
-    "LAM",
-    "Enfisema",
-    "Pneumatoceles"
-   ],
-   "correta": 0,
-   "explicacao": "Congênito.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/rx_tc_cpam_adulto.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:CPAM_linke_Lunge_im_Erwachsenenalter_58W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia e TC: malformação congênita das vias aéreas pulmonares (CPAM) de tod"
-   }
-  },
-  {
-   "enunciado": "Sequestro pulmonar caracteriza-se por:",
-   "opcoes": [
-    "Irrigação arterial sistêmica, geralmente da aorta",
-    "Irrigação pela artéria pulmonar",
-    "Drenagem para a ázigos obrigatória",
-    "Localização apical"
-   ],
-   "correta": 0,
-   "explicacao": "Arterial.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/rx_tc_cpam_adulto.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:CPAM_linke_Lunge_im_Erwachsenenalter_58W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia e TC: malformação congênita das vias aéreas pulmonares (CPAM) de tod"
-   }
-  },
-  {
-   "enunciado": "LAM:",
-   "opcoes": [
-    "Cistos redondos uniformes difusos em mulher jovem",
-    "Cistos bizarros superiores em fumante",
-    "Cistos basais com tumores renais",
-    "Poucos cistos com vidro fosco"
-   ],
-   "correta": 0,
-   "explicacao": "Esclerose tuberosa.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/rx_tc_cpam_adulto.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:CPAM_linke_Lunge_im_Erwachsenenalter_58W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia e TC: malformação congênita das vias aéreas pulmonares (CPAM) de tod"
-   }
-  },
-  {
-   "enunciado": "Histiocitose de células de Langerhans:",
-   "opcoes": [
-    "Nódulos e cistos bizarros superiores em fumantes, poupando seios costofrênicos",
-    "Cistos basais",
-    "Uniformes difusos",
-    "Só em crianças"
-   ],
-   "correta": 0,
-   "explicacao": "Tabagismo.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/rx_tc_cpam_adulto.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:CPAM_linke_Lunge_im_Erwachsenenalter_58W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia e TC: malformação congênita das vias aéreas pulmonares (CPAM) de tod"
-   }
-  },
-  {
-   "enunciado": "Birt-Hogg-Dubé:",
-   "opcoes": [
-    "Cistos basais, paramediastinais, tumores renais e fibrofoliculomas",
-    "Cistos apicais",
-    "Nódulos calcificados",
-    "Bolhas apicais"
-   ],
-   "correta": 0,
-   "explicacao": "Genético.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/rx_tc_cpam_adulto.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:CPAM_linke_Lunge_im_Erwachsenenalter_58W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia e TC: malformação congênita das vias aéreas pulmonares (CPAM) de tod"
-   }
-  },
-  {
-   "enunciado": "Enfisema centrolobular difere de cisto por:",
-   "opcoes": [
-    "Ausência de parede e artéria centrolobular no centro",
-    "Parede espessa",
-    "Nível líquido",
-    "Calcificação"
-   ],
-   "correta": 0,
-   "explicacao": "Diferencial.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/rx_tc_cpam_adulto.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:CPAM_linke_Lunge_im_Erwachsenenalter_58W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia e TC: malformação congênita das vias aéreas pulmonares (CPAM) de tod"
-   }
-  },
-  {
-   "enunciado": "TC (imagem): procedimento percutâneo em nódulo pulmonar. Complicação mais comum:",
-   "opcoes": [
-    "Pneumotórax",
-    "Embolia gasosa",
-    "Implante no trajeto",
-    "Hemotórax maciço"
-   ],
-   "correta": 0,
-   "explicacao": "Biópsia.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_biopsia_pulmonar_guiada.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenbiopsie_CT-gesteuert_75M_-_CT_axial_LF_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC axial, janela de pulmão: biópsia pulmonar guiada por TC (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Segunda complicação mais comum da biópsia pulmonar percutânea:",
-   "opcoes": [
-    "Hemorragia pulmonar",
-    "Embolia gasosa",
-    "Infecção",
-    "Tamponamento"
-   ],
-   "correta": 0,
-   "explicacao": "Sangramento.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_biopsia_pulmonar_guiada.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenbiopsie_CT-gesteuert_75M_-_CT_axial_LF_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC axial, janela de pulmão: biópsia pulmonar guiada por TC (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Fator que aumenta o risco de pneumotórax na biópsia:",
-   "opcoes": [
-    "Enfisema no trajeto",
-    "Lesão pleural",
-    "Lesão grande periférica",
-    "Paciente jovem"
-   ],
-   "correta": 0,
-   "explicacao": "Pulmão doente.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_biopsia_pulmonar_guiada.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenbiopsie_CT-gesteuert_75M_-_CT_axial_LF_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC axial, janela de pulmão: biópsia pulmonar guiada por TC (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "TC (imagem): cavidade de parede espessa com nível líquido. Mais provável:",
-   "opcoes": [
-    "Abscesso",
-    "Bolha",
-    "Cisto broncogênico",
-    "LAM"
-   ],
-   "correta": 0,
-   "explicacao": "Infecção.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_abscesso_pulmonar.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Pulmonaler_Abszess_-_CT_ax_WT_LF.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 3.0",
-    "alt": "TC axial: abscesso pulmonar após pneumonia necrosante; acima, janela de partes m"
-   }
-  },
-  {
-   "enunciado": "Parede de cavidade com 16 mm ou mais sugere:",
-   "opcoes": [
-    "Malignidade",
-    "Benignidade",
-    "Bolha",
-    "Pneumatocele"
-   ],
-   "correta": 0,
-   "explicacao": "Woodring.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_abscesso_pulmonar.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Pulmonaler_Abszess_-_CT_ax_WT_LF.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 3.0",
-    "alt": "TC axial: abscesso pulmonar após pneumonia necrosante; acima, janela de partes m"
-   }
-  },
-  {
-   "enunciado": "Parede de cavidade de até 4 mm é geralmente:",
-   "opcoes": [
-    "Benigna",
-    "Maligna",
-    "Metástase",
-    "Carcinoma"
-   ],
-   "correta": 0,
-   "explicacao": "Fina.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
-   "img": {
-    "src": "img/tc_abscesso_pulmonar.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Pulmonaler_Abszess_-_CT_ax_WT_LF.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 3.0",
-    "alt": "TC axial: abscesso pulmonar após pneumonia necrosante; acima, janela de partes m"
-   }
-  },
-  {
-   "enunciado": "Fleischner NÃO se aplica a:",
-   "opcoes": [
-    "Pacientes com câncer conhecido",
-    "Adultos de 50 anos com nódulo incidental",
-    "Ex-fumante com nódulo incidental",
-    "Nódulo achado em TC de abdome"
-   ],
-   "correta": 0,
-   "explicacao": "Exclusões.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
-  },
-  {
-   "enunciado": "Idade mínima para aplicar Fleischner:",
-   "opcoes": [
-    "35 anos",
-    "18 anos",
-    "50 anos",
-    "65 anos"
-   ],
-   "correta": 0,
-   "explicacao": "Jovens: infecção.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
-  },
-  {
-   "enunciado": "Nódulo sólido incidental de 7 mm em paciente de baixo risco (Fleischner):",
-   "opcoes": [
-    "TC em 6–12 meses",
-    "Sem seguimento",
-    "PET-CT imediato",
-    "Biópsia"
-   ],
-   "correta": 0,
-   "explicacao": "6–8 mm.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
-  },
-  {
-   "enunciado": "Nódulo sólido incidental de 4 mm em baixo risco:",
-   "opcoes": [
-    "Sem seguimento de rotina",
-    "TC em 3 meses",
-    "Biópsia",
-    "PET-CT"
-   ],
-   "correta": 0,
-   "explicacao": "< 6 mm.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
-  },
-  {
-   "enunciado": "Nódulo sólido maior que 8 mm (Fleischner):",
-   "opcoes": [
-    "Considerar TC em 3 meses, PET-CT ou biópsia",
-    "Sem seguimento",
-    "TC em 2 anos",
-    "Apenas radiografia"
-   ],
-   "correta": 0,
-   "explicacao": "Suspeito.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
-  },
-  {
-   "enunciado": "Vidro fosco puro de 8 mm:",
-   "opcoes": [
-    "TC em 6–12 meses, depois a cada 2 anos até 5 anos",
-    "Sem seguimento",
-    "Biópsia imediata",
-    "PET-CT"
-   ],
-   "correta": 0,
-   "explicacao": "Subsólido.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
-  },
-  {
-   "enunciado": "Medida de nódulo menor que 10 mm segundo Fleischner:",
-   "opcoes": [
-    "Média do maior e menor eixo",
-    "Apenas o maior eixo",
-    "Volume obrigatório",
-    "Soma dos eixos"
-   ],
-   "correta": 0,
-   "explicacao": "Padronização.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
-  },
-  {
-   "enunciado": "Lung-RADS 4A tem conduta:",
-   "opcoes": [
-    "TC em 3 meses (PET-CT se sólido ≥ 8 mm)",
-    "TC anual",
-    "TC em 6 meses",
-    "Sem seguimento"
-   ],
-   "correta": 0,
-   "explicacao": "Suspeito.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
-  },
-  {
-   "enunciado": "Nódulo justapleural liso menor que 10 mm no Lung-RADS v2022:",
-   "opcoes": [
-    "Categoria 2",
-    "Categoria 4B",
-    "Categoria 3",
-    "Categoria S"
-   ],
-   "correta": 0,
-   "explicacao": "Benigno.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
-  },
-  {
-   "enunciado": "Nódulo de via aérea segmentar no Lung-RADS v2022:",
-   "opcoes": [
-    "4A (4B se persistir)",
-    "2",
-    "1",
-    "S"
-   ],
-   "correta": 0,
-   "explicacao": "Vias aéreas.",
-   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
-  },
-  {
-   "enunciado": "Nódulo perifissural típico corresponde a:",
-   "opcoes": [
-    "Linfonodo intrapulmonar",
-    "Carcinoma",
-    "Metástase",
+    "Carcinoide",
     "Granuloma"
    ],
    "correta": 0,
-   "explicacao": "Benigno.",
+   "explicacao": "**Gordura** (-40 a -120 UH) em nódulo liso é quase sempre **hamartoma**. Exceções: **lipossarcoma, carcinoma de rim** e **pneumonia lipoídica**. O corte **fino** evita erro por volume parcial com ar.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_rx_hamartoma_pulmonar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Hamartom_der_Lunge_78M_-_CT_axial_und_CR_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC axial e radiografia: hamartoma pulmonar (sem confirmação histológica, mas com"
+   }
+  },
+  {
+   "enunciado": "Observe o nódulo com cálcio. Em outro paciente, o cálcio fica em um só lado do nódulo de 2 cm. Qual a leitura?",
+   "opcoes": [
+    "Ainda pode ser câncer",
+    "É hamartoma típico",
+    "É granuloma, sem dúvida",
+    "É cicatriz",
+    "É vaso"
+   ],
+   "correta": 0,
+   "explicacao": "**Excêntrico ou pontilhado** não exclui **câncer**. **Central, difuso, laminado e pipoca** são benignos. O **tamanho** e a borda pesam mais que a presença de cálcio.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_rx_hamartoma_pulmonar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Hamartom_der_Lunge_78M_-_CT_axial_und_CR_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC axial e radiografia: hamartoma pulmonar (sem confirmação histológica, mas com"
+   }
+  },
+  {
+   "enunciado": "Observe o nódulo estável. Por quanto tempo cada tipo precisa ficar estável: sólido e subsólido?",
+   "opcoes": [
+    "2 anos; 5 anos",
+    "5 anos; 2 anos",
+    "6 meses; 1 ano",
+    "1 ano; 1 ano",
+    "10 anos; 2 anos"
+   ],
+   "correta": 0,
+   "explicacao": "O **sólido** maligno costuma dobrar em **menos de 400 dias**: **2 anos** bastam. O **subsólido** cresce **devagar**: a Fleischner indica até **5 anos**. Comparar com o exame **mais antigo**.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_rx_hamartoma_pulmonar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Hamartom_der_Lunge_78M_-_CT_axial_und_CR_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC axial e radiografia: hamartoma pulmonar (sem confirmação histológica, mas com"
+   }
+  },
+  {
+   "enunciado": "Observe a massa irregular no lobo superior direito de fumante. O PET mostra captação nela e em um linfonodo 4R. Qual o passo que mais muda o tratamento?",
+   "opcoes": [
+    "Biópsia do linfonodo",
+    "Lobectomia direta",
+    "TC em 3 meses",
+    "Antibiótico",
+    "Radioterapia da massa"
+   ],
+   "correta": 0,
+   "explicacao": "O **4R** seria **N2** e muda de **cirurgia** para tratamento **combinado**. **EBUS** confirma e pode diagnosticar. **Falso positivo** é comum com sarcoidose e infecção.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_adenocarcinoma_pulmonar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Adenokarzinom_der_Lunge_im_Roentgenbild_63M_-_CT_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC axial, janela de pulmão: adenocarcinoma de pulmão (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe a borda da massa. A que correspondem as espículas na patologia?",
+   "opcoes": [
+    "Fibrose e tumor",
+    "Ar nos brônquios",
+    "Vasos normais",
+    "Pus",
+    "Cálcio"
+   ],
+   "correta": 0,
+   "explicacao": "A **corona radiata** vem de **reação desmoplásica** e extensão pelos **septos e linfáticos**. Valor preditivo alto, perto de **90%**. **Infecção em organização** e fibrose maciça também são espiculadas.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_adenocarcinoma_pulmonar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Adenokarzinom_der_Lunge_im_Roentgenbild_63M_-_CT_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC axial, janela de pulmão: adenocarcinoma de pulmão (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe a lesão. Qual a diferença de probabilidade entre lesões de 8 mm e de 35 mm sem outros dados?",
+   "opcoes": [
+    "A maior é bem mais suspeita",
+    "As duas têm o mesmo risco",
+    "A menor é mais suspeita",
+    "As duas são benignas",
+    "O tamanho só vale com cálcio"
+   ],
+   "correta": 0,
+   "explicacao": "**Mais de 3 cm** é **massa**, em geral **maligna**: parte-se para **tecido**. **Nódulo** é até 3 cm. Aos **8 mm**, o risco fica em **poucos por cento**, conforme o fumo.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_adenocarcinoma_pulmonar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Adenokarzinom_der_Lunge_im_Roentgenbild_63M_-_CT_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC axial, janela de pulmão: adenocarcinoma de pulmão (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe a TC com adenocarcinoma. Em outro paciente, lesão em vidro fosco de 2 cm tem SUV de 0,8. Como interpretar?",
+   "opcoes": [
+    "Não afasta câncer",
+    "Benigno; pode ter alta",
+    "Infecção ativa",
+    "Metástase",
+    "Cicatriz"
+   ],
+   "correta": 0,
+   "explicacao": "**Subsólido, lepídico, mucinoso e carcinoide** captam pouco. O PET é para **sólidos de 8 mm** ou mais. No subsólido, decide-se por **tamanho da parte sólida** e evolução.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_adenocarcinoma_pulmonar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Adenokarzinom_der_Lunge_im_Roentgenbild_63M_-_CT_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC axial, janela de pulmão: adenocarcinoma de pulmão (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe a massa. Um nódulo sólido passou de 10 para 12,6 mm em 6 meses. Quanto tempo levou para dobrar de volume?",
+   "opcoes": [
+    "6 meses",
+    "12 meses",
+    "3 meses",
+    "24 meses",
+    "1 mês"
+   ],
+   "correta": 0,
+   "explicacao": "**26%** a mais no diâmetro = **o dobro** do volume. **180 dias** está na faixa **maligna (20 a 400)**. A variação de medida é de até **1,5 a 2 mm**: confirmar com **volume**.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_adenocarcinoma_pulmonar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Adenokarzinom_der_Lunge_im_Roentgenbild_63M_-_CT_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC axial, janela de pulmão: adenocarcinoma de pulmão (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe a lesão. Duas pessoas têm nódulo de 9 mm idêntico. Qual tem maior risco pelo modelo de Brock?",
+   "opcoes": [
+    "Mulher, lobo superior, espiculado",
+    "Homem, lobo inferior, liso",
+    "Homem, lobo médio, com outros 8 nódulos",
+    "Mulher, lobo inferior, liso",
+    "Homem, lobo inferior, perifissural"
+   ],
+   "correta": 0,
+   "explicacao": "Aumentam: **mulher, idade, história familiar, enfisema, tamanho, lobo superior, espícula, parte sólida**. **Mais nódulos** diminuem o risco. **Perifissural** tem risco quase zero.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_adenocarcinoma_pulmonar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Adenokarzinom_der_Lunge_im_Roentgenbild_63M_-_CT_axial_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC axial, janela de pulmão: adenocarcinoma de pulmão (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe a TC com nódulos de tamanhos variados. O que a variação de tamanho sugere?",
+   "opcoes": [
+    "Chegada em levas",
+    "Infecção única",
+    "Exposição a pó",
+    "Origem benigna",
+    "Artefato"
+   ],
+   "correta": 0,
+   "explicacao": "Na **metástase**, os êmbolos vêm em **levas**: tamanhos **diferentes**. Na **tuberculose miliar**, são **iguais**, de 1 a 3 mm. O câncer de **colo do útero** é causa conhecida e pode **cavitar**.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_metastases_pulmonares_colo_utero.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Multiple_Lungenmetastasen_bei_Zervixkarzinom_50W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: múltiplas metástases pulmonares de carcinoma do colo do útero (descrição da "
+   }
+  },
+  {
+   "enunciado": "Observe as metástases. Que achado ligado ao nódulo apoia a origem pelo sangue?",
+   "opcoes": [
+    "Vaso que chega até ele",
+    "Brônquio com muco",
+    "Contato com a fissura",
+    "Septo espesso",
+    "Gordura"
+   ],
+   "correta": 0,
+   "explicacao": "O **vaso nutridor** e a posição **basal e periférica** indicam via **hematogênica**. O sinal não é exclusivo: **êmbolo séptico, infarto e MAVP** também. Os nódulos são **aleatórios** no lóbulo.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_metastases_pulmonares_colo_utero.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Multiple_Lungenmetastasen_bei_Zervixkarzinom_50W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: múltiplas metástases pulmonares de carcinoma do colo do útero (descrição da "
+   }
+  },
+  {
+   "enunciado": "Observe as metástases de colo do útero. Algumas cavitam. Qual o tipo histológico provável?",
+   "opcoes": [
+    "Epidermoide",
+    "Adenocarcinoma",
+    "Sarcoma",
+    "Pequenas células",
+    "Linfoma"
+   ],
+   "correta": 0,
+   "explicacao": "O **epidermoide** (colo, cabeça e pescoço) é a causa mais comum de metástase **cavitada**. **Adenocarcinoma** do cólon e **sarcoma** também podem. Parede costuma ser **irregular**.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_metastases_pulmonares_colo_utero.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Multiple_Lungenmetastasen_bei_Zervixkarzinom_50W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: múltiplas metástases pulmonares de carcinoma do colo do útero (descrição da "
+   }
+  },
+  {
+   "enunciado": "Observe os nódulos. Se fossem densos como osso em rapaz com dor no joelho, onde estaria o primário?",
+   "opcoes": [
+    "Osso",
+    "Tireoide",
+    "Cólon",
+    "Testículo",
+    "Pele"
+   ],
+   "correta": 0,
+   "explicacao": "O **osteossarcoma** produz **matriz óssea** na metástase. **Condrossarcoma, tireoide e mucinosos** também calcificam. A **cintilografia** óssea pode captar nas lesões do pulmão.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_metastases_pulmonares_colo_utero.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Multiple_Lungenmetastasen_bei_Zervixkarzinom_50W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: múltiplas metástases pulmonares de carcinoma do colo do útero (descrição da "
+   }
+  },
+  {
+   "enunciado": "Observe os nódulos bem definidos. Em outra mulher, os nódulos têm halo e a hCG é de 90.000. Qual o diagnóstico?",
+   "opcoes": [
+    "Coriocarcinoma",
+    "Osteossarcoma",
+    "Câncer de colo",
+    "Aspergilose",
+    "Câncer de mama"
+   ],
+   "correta": 0,
+   "explicacao": "O **halo** é **sangue**. **Coriocarcinoma e angiossarcoma** têm vasos frágeis. **hCG** muito alta decide sem biópsia. Tratar com **quimioterapia**.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_metastases_pulmonares_colo_utero.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Multiple_Lungenmetastasen_bei_Zervixkarzinom_50W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: múltiplas metástases pulmonares de carcinoma do colo do útero (descrição da "
+   }
+  },
+  {
+   "enunciado": "Observe a TC. Se a paciente tivesse falta de ar e septos nodulares sem distorção, por onde o tumor teria se espalhado?",
+   "opcoes": [
+    "Linfáticos",
+    "Brônquios",
+    "Pleura apenas",
+    "Alvéolos",
+    "Traqueia"
+   ],
+   "correta": 0,
+   "explicacao": "A **linfangite** ocupa **septos** e **bainhas**, muitas vezes a partir de metástase **no sangue**. Septos em **contas**. **Edema** é liso. Prognóstico ruim.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_metastases_pulmonares_colo_utero.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Multiple_Lungenmetastasen_bei_Zervixkarzinom_50W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC: múltiplas metástases pulmonares de carcinoma do colo do útero (descrição da "
+   }
+  },
+  {
+   "enunciado": "Observe o pulmão esquerdo cístico de adulta, com vaso vindo da aorta. O que esse vaso muda no planejamento da cirurgia?",
+   "opcoes": [
+    "Exige ligar a artéria",
+    "Contraindica a cirurgia",
+    "Permite só broncoscopia",
+    "Não muda nada",
+    "Exige transplante"
+   ],
+   "correta": 0,
+   "explicacao": "É **CPAM** com artéria **sistêmica** (componente de **sequestro**, lesão híbrida). O vaso sangra em **alta pressão**: ligar ou **embolizar** antes. **Bronquiectasia cística** é diferencial.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/rx_tc_cpam_adulto.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:CPAM_linke_Lunge_im_Erwachsenenalter_58W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia e TC: malformação congênita das vias aéreas pulmonares (CPAM) de tod"
+   }
+  },
+  {
+   "enunciado": "Observe a TC com artéria da aorta para o pulmão. Que outra situação adquirida pode criar artérias sistêmicas para o pulmão?",
+   "opcoes": [
+    "Infecção crônica",
+    "Enfisema",
+    "Asma",
+    "Embolia aguda",
+    "Pneumotórax"
+   ],
+   "correta": 0,
+   "explicacao": "Na **infecção crônica**, **bronquiectasia** e embolia **crônica**, artérias **brônquicas** e intercostais crescem. São **várias e finas**. O **sequestro** tem ramo **único e calibroso** da aorta.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/rx_tc_cpam_adulto.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:CPAM_linke_Lunge_im_Erwachsenenalter_58W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia e TC: malformação congênita das vias aéreas pulmonares (CPAM) de tod"
+   }
+  },
+  {
+   "enunciado": "Observe os cistos de um só pulmão. Se fossem redondos, iguais e difusos em mulher de 33 anos com derrame leitoso, o que seria?",
+   "opcoes": [
+    "LAM",
+    "Histiocitose",
+    "CPAM",
+    "LIP",
+    "Enfisema"
+   ],
+   "correta": 0,
+   "explicacao": "A **linfangioleiomiomatose** dá cistos **iguais** em **todas** as zonas, **quilotórax**, pneumotórax e **angiomiolipoma**. **VEGF-D** acima de **800** confirma. **Sirolimo** estabiliza.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/rx_tc_cpam_adulto.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:CPAM_linke_Lunge_im_Erwachsenenalter_58W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia e TC: malformação congênita das vias aéreas pulmonares (CPAM) de tod"
+   }
+  },
+  {
+   "enunciado": "Observe os cistos. Fumante de 28 anos tem cistos de formas estranhas e nódulos nos campos de cima. Que região fica livre?",
+   "opcoes": [
+    "Seios costofrênicos",
+    "Ápices",
+    "Terço médio",
+    "Hilos",
+    "Segmentos superiores"
+   ],
+   "correta": 0,
+   "explicacao": "A **histiocitose de Langerhans** **poupa as bases** e os **seios costofrênicos**. Os nódulos **cavitam** e viram cistos. **Parar de fumar** pode reverter. **LAM** não poupa.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/rx_tc_cpam_adulto.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:CPAM_linke_Lunge_im_Erwachsenenalter_58W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia e TC: malformação congênita das vias aéreas pulmonares (CPAM) de tod"
+   }
+  },
+  {
+   "enunciado": "Observe os cistos. Homem com pneumotórax repetido, cistos em forma de lente junto ao mediastino, e pápulas no rosto. Que exame anual é necessário?",
+   "opcoes": [
+    "RM dos rins",
+    "Mamografia",
+    "Colonoscopia",
+    "Densitometria",
+    "US da tireoide"
+   ],
+   "correta": 0,
+   "explicacao": "Em **Birt-Hogg-Dubé** (**FLCN**), os cistos são **basais e mediais**. Há **fibrofoliculomas** e tumor renal (**cromófobo/oncocítico**). **LAM** tem cistos redondos e difusos.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/rx_tc_cpam_adulto.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:CPAM_linke_Lunge_im_Erwachsenenalter_58W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia e TC: malformação congênita das vias aéreas pulmonares (CPAM) de tod"
+   }
+  },
+  {
+   "enunciado": "Observe os cistos com parede. Em outro paciente, os buracos não têm parede, e há um ponto no centro. Que ponto é esse?",
+   "opcoes": [
+    "Artéria do lóbulo",
+    "Nódulo de tumor",
+    "Muco",
+    "Veia do septo",
+    "Cálcio"
+   ],
+   "correta": 0,
+   "explicacao": "No **enfisema centrolobular**, a destruição cerca a **artéria centrolobular**. O **cisto** tem **parede fina** e não tem o ponto. **Cavidade** tem parede mais grossa.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/rx_tc_cpam_adulto.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:CPAM_linke_Lunge_im_Erwachsenenalter_58W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia e TC: malformação congênita das vias aéreas pulmonares (CPAM) de tod"
+   }
+  },
+  {
+   "enunciado": "Observe a biópsia guiada por TC. Se surgir ar na pleura de 1 cm, sem sintomas, o que fazer?",
+   "opcoes": [
+    "Observar e repetir RX",
+    "Drenar sempre",
+    "Operar",
+    "Dar alta imediata",
+    "Repetir logo a punção"
+   ],
+   "correta": 0,
+   "explicacao": "O **pneumotórax** é a complicação **mais comum** (cerca de **20 a 25%**); poucos precisam de **dreno**. **Oxigênio** e deitar sobre o **lado puncionado** ajudam. Dreno se houver **sintoma** ou aumento.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_biopsia_pulmonar_guiada.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenbiopsie_CT-gesteuert_75M_-_CT_axial_LF_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC axial, janela de pulmão: biópsia pulmonar guiada por TC (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe a biópsia. O paciente tosse sangue logo após. Como deve ser posicionado?",
+   "opcoes": [
+    "Lado da punção para baixo",
+    "Lado da punção para cima",
+    "Sentado",
+    "Em pé",
+    "De cabeça para baixo"
+   ],
+   "correta": 0,
+   "explicacao": "A **hemorragia** é a segunda complicação e costuma parar. Lado puncionado **para baixo** protege o pulmão **bom**. **Embolia de ar** é rara e grave: oxigênio a 100% e deitar.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_biopsia_pulmonar_guiada.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenbiopsie_CT-gesteuert_75M_-_CT_axial_LF_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC axial, janela de pulmão: biópsia pulmonar guiada por TC (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe o trajeto da agulha. Que escolha reduz a chance de pneumotórax?",
+   "opcoes": [
+    "Evitar fissuras e enfisema",
+    "Atravessar duas pleuras",
+    "Usar ângulo raso com a pleura",
+    "Fazer várias entradas",
+    "Usar agulha mais grossa"
+   ],
+   "correta": 0,
+   "explicacao": "Aumentam o risco: **enfisema, fissura cruzada, lesão pequena e profunda**, várias **entradas** e ângulo raso. Agulha **coaxial** permite várias amostras com **uma** entrada.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_biopsia_pulmonar_guiada.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lungenbiopsie_CT-gesteuert_75M_-_CT_axial_LF_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC axial, janela de pulmão: biópsia pulmonar guiada por TC (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe a cavidade com nível líquido após pneumonia. Que tratamento se faz primeiro?",
+   "opcoes": [
+    "Antibiótico prolongado",
+    "Lobectomia",
+    "Dreno torácico",
+    "Quimioterapia",
+    "Punção de rotina"
+   ],
+   "correta": 0,
+   "explicacao": "O **abscesso** do pulmão drena pelo **brônquio** e cura com **antibiótico** por semanas. **Drenar** só se falhar. O **empiema** precisa de **dreno**: tem forma de **lente** e ângulo obtuso.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_abscesso_pulmonar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pulmonaler_Abszess_-_CT_ax_WT_LF.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC axial: abscesso pulmonar após pneumonia necrosante; acima, janela de partes m"
+   }
+  },
+  {
+   "enunciado": "Observe a parede da cavidade. Pelo estudo clássico de Woodring, que espessura máxima fala a favor de câncer?",
+   "opcoes": [
+    "Mais de 15 mm",
+    "Mais de 4 mm",
+    "Mais de 2 mm",
+    "Menos de 4 mm",
+    "De 5 a 8 mm"
+   ],
+   "correta": 0,
+   "explicacao": "**Até 4 mm**: benigna em mais de **90%**. **5 a 15**: indefinida. **Acima de 15**: maligna na maioria. Mede-se no ponto **mais espesso**, sem o nível. **Abscesso** agudo pode ser grosso.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_abscesso_pulmonar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pulmonaler_Abszess_-_CT_ax_WT_LF.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC axial: abscesso pulmonar após pneumonia necrosante; acima, janela de partes m"
+   }
+  },
+  {
+   "enunciado": "Observe a cavidade do abscesso. Outro paciente tem cavidade de parede de 2 mm, sem sintomas, após pneumonia. O que é?",
+   "opcoes": [
+    "Pneumatocele",
+    "Câncer escamoso",
+    "Aspergiloma",
+    "Empiema",
+    "Metástase"
+   ],
+   "correta": 0,
+   "explicacao": "Parede **fina** (até **4 mm**) indica **benigno**. A **pneumatocele** surge após **estafilococo** ou trauma e some em **semanas a meses**. **Cisto** que engrossa merece controle.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos",
+   "img": {
+    "src": "img/tc_abscesso_pulmonar.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pulmonaler_Abszess_-_CT_ax_WT_LF.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 3.0",
+    "alt": "TC axial: abscesso pulmonar após pneumonia necrosante; acima, janela de partes m"
+   }
+  },
+  {
+   "enunciado": "Em qual paciente a diretriz da Fleischner se aplica?",
+   "opcoes": [
+    "Homem de 60 anos, nódulo casual de 7 mm",
+    "Mulher de 50 anos com câncer de mama",
+    "Transplantado de 45 anos",
+    "Homem de 28 anos sem doença",
+    "Pessoa em programa de rastreio"
+   ],
+   "correta": 0,
+   "explicacao": "**Não** se aplica a: **câncer conhecido, imunossuprimidos, menores de 35 anos** e **rastreio** (Lung-RADS). Nesses, o risco de **metástase** ou **infecção** muda os prazos.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
+  },
+  {
+   "enunciado": "Mulher de 26 anos com nódulo casual de 6 mm. Por que não seguir a tabela da Fleischner?",
+   "opcoes": [
+    "Nessa idade é quase sempre infecção",
+    "Nessa idade é quase sempre câncer",
+    "O nódulo é grande demais",
+    "Falta contraste",
+    "A tabela só vale para homens"
+   ],
+   "correta": 0,
+   "explicacao": "A diretriz é para **35 anos ou mais**. No jovem, câncer é raro: **evitar TC** repetida. Conduta **individual**, em geral sem seguimento ou com **um** controle.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
+  },
+  {
+   "enunciado": "Homem de 40 anos, que nunca fumou, com nódulo sólido único de 7 mm. E se fumasse 30 maços-ano?",
+   "opcoes": [
+    "Os dois: TC em 6 a 12 meses",
+    "Baixo: nada; fumante: biópsia",
+    "Os dois: PET já",
+    "Baixo: 3 meses; fumante: 24 meses",
+    "Os dois: nada"
+   ],
+   "correta": 0,
+   "explicacao": "**6 a 8 mm**: **TC em 6 a 12 meses**. **Baixo risco**: considerar 18 a 24. **Alto risco**: **fazer** 18 a 24. **Subsólido** tem outra tabela.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
+  },
+  {
+   "enunciado": "Nódulo sólido de 4 mm em mulher que nunca fumou. E se fosse fumante com nódulo espiculado no lobo superior?",
+   "opcoes": [
+    "Nada; TC opcional",
+    "TC em 3 meses; PET",
+    "TC anual; biópsia",
+    "PET; PET",
+    "Biópsia; cirurgia"
+   ],
+   "correta": 0,
+   "explicacao": "**Menor que 6 mm**: risco **abaixo de 1%**. No **baixo risco**, sem seguimento. No **alto risco**, **opcional** aos 12 meses. Vale também para **vários** nódulos pequenos.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
+  },
+  {
+   "enunciado": "Nódulo sólido de 11 mm, casual. Qual conjunto de opções a Fleischner oferece?",
+   "opcoes": [
+    "TC em 3 meses, PET ou biópsia",
+    "TC em 12 meses apenas",
+    "Nenhum seguimento",
+    "TC em 24 meses",
+    "Radiografia mensal"
+   ],
+   "correta": 0,
+   "explicacao": "**Mais de 8 mm**: escolhe-se pela **probabilidade** (Brock, borda, fumo). Risco baixo: **TC em 3 meses**. Médio: **PET**. Alto: **biópsia ou cirurgia**.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
+  },
+  {
+   "enunciado": "Dois nódulos subsólidos de 8 mm: um só vidro fosco e outro com parte sólida de 3 mm. Quais os primeiros controles?",
+   "opcoes": [
+    "6 a 12 meses; 3 a 6 meses",
+    "3 a 6 meses; 6 a 12 meses",
+    "24 meses; 12 meses",
+    "Nenhum; nenhum",
+    "1 mês; 1 mês"
+   ],
+   "correta": 0,
+   "explicacao": "**Vidro fosco puro de 6 mm** ou mais: 6 a 12 meses e depois a cada **2 anos** até **5**. **Parcialmente sólido**: 3 a 6 meses e **anual** por 5 anos. Parte sólida de **6 mm** ou mais é muito suspeita.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
+  },
+  {
+   "enunciado": "Nódulo com eixos de 9 e 6 mm no mesmo corte. Que valor se registra pela Fleischner?",
+   "opcoes": [
+    "8 mm",
+    "9 mm",
+    "6 mm",
+    "7 mm",
+    "15 mm"
+   ],
+   "correta": 0,
+   "explicacao": "A média é **7,5**, arredondada para **8 mm**. Lesões **maiores que 10 mm** registram-se nos **dois eixos**. Medir em janela de **pulmão**, no plano em que é **maior**, com corte **fino**.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
+  },
+  {
+   "enunciado": "Rastreio: nódulo sólido de 9 mm. No controle de 3 meses, igual. Qual a sequência de categorias no Lung-RADS 2022?",
+   "opcoes": [
+    "4A, depois 3",
+    "4A, depois 4B",
+    "3, depois 4A",
+    "4B, depois 2",
+    "2, depois 1"
+   ],
+   "correta": 0,
+   "explicacao": "**4A**: TC em **3 meses**; **PET** se a parte sólida tem **8 mm** ou mais. **Estável**: cai para **3** (6 meses) e depois para **2**. É o manejo **escalonado**.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
+  },
+  {
+   "enunciado": "Rastreio: nódulo de 8 mm encostado na pleura da costela, sólido, liso e triangular. Qual a categoria?",
+   "opcoes": [
+    "2",
+    "4A",
+    "3",
+    "4B",
+    "0"
+   ],
+   "correta": 0,
+   "explicacao": "**Justapleural** (fissura, mediastino, diafragma ou costela), **menor que 10 mm**, **liso** e **oval, lentiforme ou triangular**: **2**. Provável **linfonodo**. Antes, pelo tamanho, seria **4A**.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
+  },
+  {
+   "enunciado": "Nódulo em brônquio segmentar, 4A no primeiro exame, persiste após 3 meses. Qual a nova categoria e o exame?",
+   "opcoes": [
+    "4B; broncoscopia",
+    "3; TC em 6 meses",
+    "2; TC anual",
+    "4A; PET",
+    "1; nada"
+   ],
+   "correta": 0,
+   "explicacao": "Se **persiste**, não é **muco**: pode ser **carcinoide** ou carcinoma. **Subsegmentar**, múltiplo ou tubular sugere **secreção** (2). Pedir para **tossir** e repetir ajuda.",
+   "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
+  },
+  {
+   "enunciado": "Nódulo de 6 mm, oval, na fissura, com septo fino. Que característica o tornaria suspeito apesar do local?",
+   "opcoes": [
+    "Espículas ou fissura puxada",
+    "Forma triangular",
+    "Estar abaixo da carina",
+    "Ter septo",
+    "Ser liso"
+   ],
+   "correta": 0,
+   "explicacao": "O **perifissural típico** é **linfonodo** e dispensa seguimento. **Espícula, distorção da fissura** ou **câncer** conhecido mudam a conduta. Pode **crescer** e continuar benigno.",
    "ref": "Webb & Higgins — Nódulos, massas, cavidades e cistos"
   }
  ],

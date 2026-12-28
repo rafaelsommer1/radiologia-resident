@@ -4,63 +4,68 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Massas mediastinais.\n- Carter BW, Benveniste MF, Madan R, et al. ITMIG classification of mediastinal compartments and multidisciplinary approach to mediastinal masses. Radiographics. 2017;37(2):413-436. doi:10.1148/rg.2017160095\n- Askani E, Schlett CL, Bamberg F, Agarwal P. Lesions of the prevascular mediastinum. Radiologie (Heidelb). 2023;63(3):160-171. doi:10.1007/s00117-023-01125-8\n- Sreedher G, Tadros SS, Janitz E. Pediatric mediastinal masses. Pediatr Radiol. 2022;52(10):1935-1947. doi:10.1007/s00247-022-05409-4\n- Sorin V, Kirshenboim Z, Klug M, et al. The ninth edition TNM staging classification for thymic epithelial tumors. Semin Ultrasound CT MR. 2024;45(6):420-429. doi:10.1053/j.sult.2024.07.006\n- Klug M, Kirshenboim Z, Truong MT, et al. The ninth edition TNM staging system for thymic epithelial tumors: a comprehensive review. Radiol Cardiothorac Imaging. 2025;7(5):e250144. doi:10.1148/ryct.250144\n- Benveniste MFK, Betancourt Cuellar SL, Carter BW, et al. Thymic epithelial neoplasms: tumor-node-metastasis staging. Radiol Clin North Am. 2021;59(2):183-192. doi:10.1016/j.rcl.2020.11.006\n- Klug M, Strange CD, Truong MT, et al. Thymic imaging pitfalls and strategies for optimized diagnosis. Radiographics. 2024;44(5):e230091. doi:10.1148/rg.230091\n- Inaoka T, Takahashi K, Mineta M, et al. Thymic hyperplasia and thymus gland tumors: differentiation with chemical shift MR imaging. Radiology. 2007;243(3):869-876. doi:10.1148/radiol.2433060797\n- Wang X, Huang P, Wang Z, et al. Radiomics in thymic epithelial tumors: a scoping review of current status and advances. BMC Cancer. 2025;25(1):493. doi:10.1186/s12885-025-13909-3\n",
  "questoes": [
   {
-   "enunciado": "Pela classificação do ITMIG, o mediastino é dividido em:",
+   "enunciado": "Massa junto ao timo, outra na parede do esôfago e outra no forame da coluna. Que limites anatômicos o ITMIG usa entre a primeira e a segunda?",
    "opcoes": [
-    "Pré-vascular, visceral e paravertebral",
-    "Superior, médio e inferior",
-    "Anterior, médio e posterior pela radiografia em perfil",
-    "Cervical, torácico e abdominal"
+    "Face anterior do pericárdio",
+    "Linha pela traqueia no perfil",
+    "Borda do esterno",
+    "Arco da ázigos",
+    "Hilo direito"
    ],
    "correta": 0,
-   "explicacao": "Baseada na TC (Carter 2017).",
+   "explicacao": "O **pré-vascular** termina na face **anterior do pericárdio**; atrás está o **visceral**. O **paravertebral** começa **1 cm atrás** da borda anterior das vértebras. O padrão é a **TC** (Carter, 2017).",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Limite posterior do compartimento visceral (ITMIG):",
+   "enunciado": "Massa cujo centro fica 5 mm atrás da borda anterior do corpo vertebral, encostada no esôfago. Em que compartimento cai pelo ITMIG?",
    "opcoes": [
-    "Linha 1 cm atrás da margem anterior dos corpos vertebrais",
-    "Face posterior da traqueia",
-    "Face anterior da aorta descendente",
-    "Processos transversos"
+    "Visceral",
+    "Paravertebral",
+    "Pré-vascular",
+    "Parede do tórax",
+    "Retrocrural"
    ],
    "correta": 0,
-   "explicacao": "Atrás dela: paravertebral.",
+   "explicacao": "O limite posterior do **visceral** é a linha **1 cm atrás** da borda **anterior** das vértebras. Como 5 mm é menos que 1 cm, ainda é visceral: **cisto de duplicação**, esôfago, linfonodo.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Estrutura do compartimento pré-vascular:",
+   "enunciado": "Qual estrutura, quando aumentada, produz massa do compartimento pré-vascular?",
    "opcoes": [
     "Timo",
     "Esôfago",
     "Traqueia",
+    "Gânglio simpático",
     "Ducto torácico"
    ],
    "correta": 0,
-   "explicacao": "Também veia braquiocefálica esquerda.",
+   "explicacao": "**Pré-vascular**: **timo, gordura, linfonodos** e veia **braquiocefálica esquerda**. **Esôfago, traqueia e ducto** são viscerais. **Gânglio** é paravertebral.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Lesão atribuída ao compartimento:",
+   "enunciado": "Massa grande cruza dois compartimentos. O centro no maior corte está no paravertebral e a aorta foi empurrada para a frente. De onde ela vem?",
    "opcoes": [
-    "De onde parece originar-se (centro/maior volume)",
-    "Mais anterior que toca",
-    "Sempre o visceral",
-    "Definido pela radiografia"
+    "Paravertebral",
+    "Pré-vascular",
+    "Visceral",
+    "Pulmão",
+    "Não se pode dizer"
    ],
    "correta": 0,
-   "explicacao": "Regra do ITMIG.",
+   "explicacao": "A regra usa o **centro** no axial de **maior tamanho** e o **deslocamento** dos órgãos. Empurrar o visceral **para a frente** confirma origem **posterior**.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Imagem: radiografia com massa mediastinal à esquerda da coluna (timoma). Sinal que indica que uma massa NÃO é hilar:",
+   "enunciado": "Observe a massa mediastinal à esquerda. Se os vasos do hilo sumissem dentro dela, em vez de aparecerem, o que mudaria?",
    "opcoes": [
-    "Sinal do hilo encoberto (vasos hilares visíveis através da massa)",
-    "Broncograma aéreo",
-    "Sinal do halo",
-    "Sinal do crescente"
+    "A massa seria do hilo",
+    "A massa seria da parede",
+    "A massa seria do timo",
+    "Nada mudaria",
+    "A massa seria da coluna"
    ],
    "correta": 0,
-   "explicacao": "Massa anterior ou posterior ao hilo.",
+   "explicacao": "No **hilo encoberto**, os vasos vistos **através** provam que ela **não** é hilar. Se **somem**, há contato: massa **do hilo**. Vale para qualquer lado.",
    "ref": "Webb & Higgins — Massas mediastinais",
    "img": {
     "src": "img/rx_timoma_massa_mediastinal.jpg",
@@ -71,51 +76,55 @@
    }
   },
   {
-   "enunciado": "Massa no ápice cujo contorno superior desaparece acima da clavícula na radiografia PA está:",
+   "enunciado": "Duas massas do ápice: A some na clavícula; B segue nítida acima. Quais os diagnósticos mais prováveis?",
    "opcoes": [
-    "No mediastino anterior",
-    "No mediastino posterior",
-    "No pulmão",
-    "Na pleura"
+    "A, bócio; B, schwannoma",
+    "A, schwannoma; B, bócio",
+    "Os dois, bócio",
+    "A, Pancoast; B, timoma",
+    "A, neuroblastoma; B, linfoma"
    ],
    "correta": 0,
-   "explicacao": "Sinal cervicotorácico.",
+   "explicacao": "Sinal **cervicotorácico**: **anterior** some na clavícula; **posterior** tem **pulmão** em volta e fica nítida. **Bócio** desvia a traqueia. **Schwannoma** pode alargar o **forame**.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Contorno inferior de massa paravertebral que se afila abaixo do diafragma (sinal do iceberg) indica:",
+   "enunciado": "Massa ao lado da coluna: a borda lateral, na passagem para o abdome, abre para fora e some. E se ela fechasse em direção à coluna, ainda visível?",
    "opcoes": [
-    "Lesão posterior com extensão abdominal",
-    "Lesão anterior",
-    "Lesão pulmonar",
-    "Derrame"
+    "Estaria toda no tórax",
+    "Estaria no abdome",
+    "Seria do pulmão",
+    "Seria anterior",
+    "Seria do hilo"
    ],
    "correta": 0,
-   "explicacao": "Sinal toracoabdominal.",
+   "explicacao": "No sinal **toracoabdominal**, borda que **converge** e é vista toda: **no tórax**. Borda que **diverge** e some abaixo do diafragma (**iceberg**): continua no **abdome**.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Característica radiográfica de lesão mediastinal (não pulmonar):",
+   "enunciado": "Opacidade junto ao mediastino com ângulo agudo e borda irregular. Que origem é mais provável?",
    "opcoes": [
-    "Ângulos obtusos com o pulmão e margem lisa",
-    "Broncograma aéreo",
-    "Espículas",
-    "Ângulos agudos com cavitação"
+    "Pulmão",
+    "Mediastino",
+    "Pleura",
+    "Parede do tórax",
+    "Coluna"
    ],
    "correta": 0,
-   "explicacao": "Extrapulmonar.",
+   "explicacao": "Lesão **mediastinal** ou extrapulmonar: ângulo **obtuso** e borda **lisa**. **Pulmonar**: ângulo **agudo**, borda irregular, **broncograma**. Exceções existem: a **TC** decide.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Tumor primário mais comum do mediastino anterior em adultos:",
+   "enunciado": "Observe o timoma na TC. Se o paciente tivesse 22 anos, qual tumor do mesmo local seria mais provável?",
    "opcoes": [
+    "Linfoma",
     "Timoma",
-    "Schwannoma",
-    "Cisto broncogênico",
-    "Neuroblastoma"
+    "Carcinoma do timo",
+    "Timolipoma",
+    "Metástase"
    ],
    "correta": 0,
-   "explicacao": "Geralmente > 40 anos.",
+   "explicacao": "O **timoma** é o tumor primário mais comum da região **anterior** no adulto **acima dos 40**. No **jovem**: **linfoma** e **germinativos**. Miastenia muda essa chance.",
    "ref": "Webb & Higgins — Massas mediastinais",
    "img": {
     "src": "img/tc_timoma_axial.jpg",
@@ -126,27 +135,29 @@
    }
   },
   {
-   "enunciado": "Doença autoimune mais associada ao timoma:",
+   "enunciado": "Homem com massa no timo tem anemia grave com poucos reticulócitos e infecções repetidas. Quais as duas síndromes?",
    "opcoes": [
-    "Miastenia gravis",
-    "Artrite reumatoide",
-    "Lúpus",
-    "Esclerose sistêmica"
+    "Aplasia vermelha; Good",
+    "Hemólise; aids",
+    "Falta de ferro; mieloma",
+    "Miastenia; lúpus",
+    "Leucemia; neutropenia"
    ],
    "correta": 0,
-   "explicacao": "Também aplasia eritroide pura e hipogamaglobulinemia.",
+   "explicacao": "O **timoma** associa-se a **miastenia** (a mais comum), **aplasia pura da série vermelha** e **hipogamaglobulinemia** (Good). Nem sempre melhoram com a retirada.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Padrão típico de disseminação do timoma:",
+   "enunciado": "Timoma operado há 4 anos: nódulos lisos na pleura do lado direito, junto ao diafragma. O que são?",
    "opcoes": [
-    "Implantes pleurais (drop metastases)",
-    "Metástases hepáticas precoces",
-    "Linfangite pulmonar",
-    "Metástases ósseas blásticas"
+    "Implantes do timoma",
+    "Placas de asbesto",
+    "Mesotelioma",
+    "Empiema",
+    "Metástase de mama"
    ],
    "correta": 0,
-   "explicacao": "Distância é rara.",
+   "explicacao": "O timoma se espalha pela **pleura**, em geral **de um lado**, e raramente por **sangue ou linfonodo**. Por isso, o seguimento inclui toda a **pleura**. Recidiva pode surgir **anos** depois.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
@@ -170,75 +181,81 @@
    }
   },
   {
-   "enunciado": "Na RM com desvio químico, a hiperplasia tímica:",
+   "enunciado": "Timo aumentado aos 30 anos: sinal de 100 em fase e de 60 fora de fase; o músculo não muda. O que é?",
    "opcoes": [
-    "Perde sinal na fase oposta",
-    "Aumenta o sinal na fase oposta",
-    "Tem sinal igual ao do timoma",
-    "Não é avaliável"
+    "Hiperplasia",
+    "Timoma",
+    "Linfoma",
+    "Cisto",
+    "Carcinoma do timo"
    ],
    "correta": 0,
-   "explicacao": "Gordura microscópica (Inaoka 2007).",
+   "explicacao": "A **queda** indica **gordura microscópica**. A razão, corrigida pelo músculo, é de **0,6**, valor médio da **hiperplasia** no estudo de Inaoka (2007).",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Razão de desvio químico aproximada nos tumores tímicos (Inaoka 2007):",
+   "enunciado": "Massa do timo com razão de desvio químico de 1,0. O que isso diz?",
    "opcoes": [
-    "Cerca de 1,0 (sem queda de sinal)",
-    "Cerca de 0,3",
-    "Cerca de 0,6",
-    "Cerca de 2,0"
+    "Não há gordura misturada; sugere tumor",
+    "Há muita gordura; sugere timo normal",
+    "A massa é gordura pura",
+    "A massa é cisto com certeza",
+    "O exame é inválido"
    ],
    "correta": 0,
-   "explicacao": "Hiperplasia ~0,6.",
+   "explicacao": "**1,0** é **sem queda**. No estudo de Inaoka, **todas** as hiperplasias caíram, e **nenhum** tumor caiu. Mas **cisto** também não cai: ver **T2 e realce**. Queda **duvidosa** é armadilha.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Hiperplasia tímica de rebote ocorre tipicamente após:",
+   "enunciado": "Mulher com Graves tem timo grande e difuso. O que ocorre após tratar a tireoide?",
    "opcoes": [
-    "Quimioterapia, estresse, corticoide ou tratamento de Graves",
-    "Trauma craniano",
-    "Pneumonia lobar",
-    "Uso de anticoagulante"
+    "O timo diminui",
+    "O timo vira timoma",
+    "O timo calcifica",
+    "O timo cresce sempre",
+    "O timo cavita"
    ],
    "correta": 0,
-   "explicacao": "Mantém forma do timo.",
+   "explicacao": "A **hiperplasia** ocorre em **Graves**, após **quimioterapia, estresse** e corticoide. Mantém **forma de timo**. Regride com o controle da doença: evita-se **cirurgia**.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Timo após os 40 anos normalmente é:",
+   "enunciado": "TC de homem de 55 anos com gordura e traços finos no local do timo. O que concluir?",
    "opcoes": [
-    "Predominantemente gorduroso",
-    "Massa de partes moles de 4 cm",
-    "Cístico",
-    "Calcificado"
+    "Normal para a idade",
+    "Timolipoma",
+    "Hiperplasia",
+    "Lipossarcoma",
+    "Falta de timo por imunodeficiência"
    ],
    "correta": 0,
-   "explicacao": "Involução gordurosa.",
+   "explicacao": "O timo **involui** e é quase só **gordura** após os **40**. **Timolipoma** é **massa** com volume. **Nódulo** de partes moles nessa idade merece investigação.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Massa gordurosa volumosa e macia, com septos, que se molda ao coração no mediastino anterior:",
+   "enunciado": "Radiografia sugere coração enorme em jovem sem sintomas. A TC mostra gordura com septos que pende do timo e abraça o coração. O que é?",
    "opcoes": [
     "Timolipoma",
-    "Timoma",
-    "Seminoma",
-    "Schwannoma"
+    "Lipossarcoma",
+    "Hérnia de Morgagni",
+    "Teratoma",
+    "Gordura pericárdica normal"
    ],
    "correta": 0,
-   "explicacao": "Tecido tímico + gordura.",
+   "explicacao": "O **timolipoma** é **mole**, com **gordura e tecido tímico**, liga-se ao timo e chega a grandes tamanhos. **Lipossarcoma** tem partes **sólidas** e invade. **Hérnia** traz vasos do omento e falha no diafragma.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Imagem: massa cística com calcificação, fibrose e conteúdo de sebo e pelos. Diagnóstico:",
+   "enunciado": "Observe a massa cística com cálcio. A paciente expele pelos na tosse. O que ocorreu?",
    "opcoes": [
-    "Teratoma maduro",
-    "Seminoma",
-    "Linfoma",
-    "Cisto pericárdico"
+    "Teratoma rompeu no brônquio",
+    "Cisto hidático rompeu",
+    "Abscesso drenou",
+    "Tumor necrosou",
+    "Hérnia perfurou"
    ],
    "correta": 0,
-   "explicacao": "Gordura + cálcio + cisto.",
+   "explicacao": "O **teratoma maduro** tem **enzimas** que podem erodir e **romper** em brônquio, pleura ou pericárdio. **Tricoptise** é rara e típica. Consolidação vizinha e derrame sugerem ruptura.",
    "ref": "Webb & Higgins — Massas mediastinais",
    "img": {
     "src": "img/tc_teratoma_maduro_mediastino.jpg",
@@ -249,135 +266,146 @@
    }
   },
   {
-   "enunciado": "Achado praticamente diagnóstico de teratoma mediastinal:",
+   "enunciado": "Massa pré-vascular em que a parte de cima tem -80 UH, a de baixo, 10 UH, com linha horizontal entre elas. O que é?",
    "opcoes": [
-    "Nível líquido-gordura",
-    "Realce intenso homogêneo",
-    "Linfonodomegalia",
-    "Cavitação"
-   ],
-   "correta": 0,
-   "explicacao": "Gordura.",
-   "ref": "Webb & Higgins — Massas mediastinais"
-  },
-  {
-   "enunciado": "Homem jovem com massa mediastinal anterior homogênea, AFP normal e β-hCG discretamente elevado. Mais provável:",
-   "opcoes": [
-    "Seminoma",
-    "Tumor do saco vitelino",
     "Teratoma maduro",
-    "Timolipoma"
+    "Timoma cístico",
+    "Abscesso",
+    "Cisto do timo",
+    "Linfoma com necrose"
    ],
    "correta": 0,
-   "explicacao": "Seminoma não eleva AFP.",
+   "explicacao": "O **nível líquido-gordura** é raro e muito **específico**. Gordura **flutua**. **Abscesso** teria nível com **ar** (-1.000). **Dente ou osso** também são típicos.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Massa mediastinal anterior heterogênea com necrose em homem jovem e alfafetoproteína elevada sugere:",
+   "enunciado": "Homem de 28 anos: massa anterior homogênea, AFP normal, hCG um pouco alta, testículos normais. Qual o tratamento de base?",
    "opcoes": [
-    "Tumor de células germinativas não seminomatoso",
-    "Seminoma puro",
-    "Timoma",
-    "Bócio"
+    "Quimioterapia",
+    "Cirurgia ampla já",
+    "Iodo",
+    "Corticoide",
+    "Observação"
    ],
    "correta": 0,
-   "explicacao": "Associação com Klinefelter.",
+   "explicacao": "O **seminoma** pode elevar pouco a **hCG**, mas **nunca a AFP**. Responde muito bem à **cisplatina**. **AFP** alta define componente **não seminomatoso**, mesmo com histologia de seminoma.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Na investigação de homem jovem com massa mediastinal anterior, deve-se incluir:",
+   "enunciado": "Jovem alto, com testículos pequenos e mamas aumentadas, tem massa anterior com necrose e AFP de 3.000. Que síndrome aumenta esse risco?",
    "opcoes": [
-    "Marcadores (AFP, β-hCG) e ultrassonografia testicular",
-    "Cintilografia óssea apenas",
-    "Ecocardiograma apenas",
-    "Colonoscopia"
+    "Klinefelter",
+    "Marfan",
+    "Turner",
+    "Down",
+    "Noonan"
    ],
    "correta": 0,
-   "explicacao": "Tumores de células germinativas.",
+   "explicacao": "O **germinativo não seminomatoso** é **heterogêneo**, com necrose, e associa-se a **Klinefelter**. **AFP e hCG** dispensam biópsia em situação urgente. Há risco de **leucemia** associada.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Bócio mergulhante na TC:",
+   "enunciado": "Rapaz de 25 anos com massa anterior sólida. Que conjunto pedir antes da biópsia?",
    "opcoes": [
-    "Continuidade com a tireoide, alta atenuação espontânea e realce intenso",
-    "Gordura e cálcio",
-    "Densidade de água sem realce",
-    "Massa paravertebral com forame alargado"
+    "AFP, hCG e US dos testículos",
+    "PSA e US da próstata",
+    "TSH e cintilografia óssea",
+    "CEA e colonoscopia",
+    "CA 125 e US da pelve"
    ],
    "correta": 0,
-   "explicacao": "Iodo.",
+   "explicacao": "O tumor pode ser **metástase de testículo** ou **primário** do mediastino. **Marcadores** podem dar o diagnóstico. **DHL** ajuda no linfoma e no prognóstico.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Massa anterior no ângulo cardiofrênico direito com gordura e vasos omentais:",
+   "enunciado": "Massa do pescoço ao mediastino, com 95 UH sem contraste, cálcio e realce forte. Por que evitar iodo se houver nódulo autônomo?",
    "opcoes": [
-    "Hérnia de Morgagni",
-    "Hérnia de Bochdalek",
-    "Cisto broncogênico",
-    "Neurofibroma"
+    "Pode causar hipertireoidismo",
+    "Pode causar cálcio alto",
+    "Pode romper a massa",
+    "Pode esconder o cálcio",
+    "Pode reduzir a traqueia"
    ],
    "correta": 0,
-   "explicacao": "Anterior.",
+   "explicacao": "O **bócio** é denso pelo **iodo**, contínuo com a **tireoide**. A carga de iodo pode desencadear **tireotoxicose** e atrapalha a **radioiodoterapia** por semanas. A **traqueia** deve ser medida.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Causa mais comum de massa no compartimento visceral:",
+   "enunciado": "Massa com gordura no ângulo cardiofrênico direito. Que achado confirma hérnia de Morgagni em vez de coxim gorduroso?",
    "opcoes": [
-    "Linfonodomegalia",
-    "Cisto pericárdico",
-    "Timoma",
-    "Schwannoma"
+    "Vasos do omento entrando",
+    "Densidade de -100 UH",
+    "Contato com o coração",
+    "Borda lisa",
+    "Lado direito"
    ],
    "correta": 0,
-   "explicacao": "Metástases, linfoma, sarcoidose.",
+   "explicacao": "Os **vasos omentais** ou o **cólon** passam por falha **anterior**, atrás do esterno. O **coxim** não tem vasos vindos do abdome. **Bochdalek** é **posterior** e mais à esquerda.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Cisto de duplicação mais comum e localização típica:",
+   "enunciado": "Massa do compartimento visceral em mulher com câncer de mama. Qual a primeira hipótese, e que doença benigna mais imita?",
    "opcoes": [
-    "Cisto broncogênico, subcarinal ou paratraqueal direito",
-    "Cisto neuroentérico, cervical",
-    "Cisto tímico, paravertebral",
-    "Cisto pericárdico, subcarinal"
+    "Linfonodo; sarcoidose",
+    "Cisto; hérnia",
+    "Timoma; bócio",
+    "Neurogênico; abscesso",
+    "Leiomioma; acalasia"
    ],
    "correta": 0,
-   "explicacao": "Pode ser hiperdenso.",
+   "explicacao": "**Linfonodomegalia** é a causa mais comum no **visceral**. A **reação sarcoide** pode surgir em oncológico: **simétrica** e com captação. **EBUS** resolve.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Cisto broncogênico com densidade de 60 UH na TC. Explicação e exame para confirmar:",
+   "enunciado": "Criança com tosse e massa redonda abaixo da carina, com líquido e parede fina. De que estrutura do embrião veio?",
    "opcoes": [
-    "Conteúdo proteináceo ou cálcio; RM com sinal alto em T2",
-    "Tumor sólido; biópsia imediata",
-    "Hemorragia aguda; angiografia",
-    "Gordura; nenhuma"
+    "Broto brônquico",
+    "Notocorda",
+    "Crista neural",
+    "Timo",
+    "Somito"
    ],
    "correta": 0,
-   "explicacao": "RM mostra natureza cística.",
+   "explicacao": "O **broncogênico** é o cisto mais comum: **subcarinal** ou **paratraqueal direito**. Parede com **cartilagem e epitélio respiratório**. **Neuroentérico** vem da ligação com a **notocorda**. **Duplicação do esôfago** tem músculo.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Cisto neuroentérico associa-se a:",
+   "enunciado": "Cisto broncogênico provável, com 60 UH. Que achado na RM o confirmaria se o T1 for claro?",
    "opcoes": [
-    "Anomalias vertebrais",
-    "Miastenia gravis",
-    "Talassemia",
-    "Klinefelter"
+    "Nenhum realce na subtração",
+    "Queda fora de fase",
+    "Vazio de fluxo",
+    "Restrição intensa",
+    "Anel de hemossiderina"
    ],
    "correta": 0,
-   "explicacao": "Paravertebral.",
+   "explicacao": "**Proteína, sangue ou cálcio** elevam a densidade. O **T2** costuma ser alto, e o **T1** varia. **Sem realce** interno: cisto. **Restrição** intensa sugere pus ou tumor.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Imagem: pequeno cisto pericárdico incidental. Localização mais típica:",
+   "enunciado": "Lactente com cisto ao lado do esôfago. A radiografia mostra vértebras em borboleta logo acima. Que exame é obrigatório?",
    "opcoes": [
-    "Ângulo cardiofrênico direito",
-    "Janela aortopulmonar",
-    "Goteira paravertebral esquerda",
-    "Região subcarinal"
+    "RM da coluna",
+    "Cintilografia do timo",
+    "US do pescoço",
+    "Broncoscopia",
+    "Esofagograma só"
    ],
    "correta": 0,
-   "explicacao": "Unilocular, água.",
+   "explicacao": "O **cisto neuroentérico** liga-se a **anomalia vertebral**, em geral **acima** dele, e pode ter parte **dentro do canal**. O **broncogênico** não altera vértebras.",
+   "ref": "Webb & Higgins — Massas mediastinais"
+  },
+  {
+   "enunciado": "Observe o cisto pericárdico. Ele muda de forma quando a pessoa se vira. O que fazer se não houver sintomas?",
+   "opcoes": [
+    "Nada ou observar",
+    "Retirar logo",
+    "Puncionar de rotina",
+    "Quimioterapia",
+    "Antibiótico"
+   ],
+   "correta": 0,
+   "explicacao": "O local típico é o ângulo cardiofrênico **direito**. **Unilocular, água, sem realce** e **mole**. **Divertículo** do pericárdio comunica e varia. Se **comprime**, trata-se.",
    "ref": "Webb & Higgins — Massas mediastinais",
    "img": {
     "src": "img/rx_tc_cisto_pericardico.jpg",
@@ -408,123 +436,133 @@
    }
   },
   {
-   "enunciado": "Lesões mais comuns do compartimento paravertebral:",
+   "enunciado": "Massa lisa ao lado de T5 em adulto, com costela afinada por pressão. Qual a célula de origem mais comum nessa idade?",
    "opcoes": [
-    "Tumores neurogênicos",
-    "Timomas",
-    "Teratomas",
-    "Cistos pericárdicos"
+    "Schwann",
+    "Gânglio simpático",
+    "Cromafim",
+    "Osteoblasto",
+    "Linfócito"
    ],
    "correta": 0,
-   "explicacao": "Bainha nervosa (adulto) e gânglios simpáticos (criança).",
+   "explicacao": "No **adulto**: **schwannoma e neurofibroma**, da **bainha**. Na **criança**: **gânglio**. **Paraganglioma** realça muito. **Costela** com erosão lisa indica lentidão.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Em crianças, os tumores neurogênicos paravertebrais derivam principalmente de:",
+   "enunciado": "Criança de 2 anos com massa paravertebral vertical, olho caído e pupila pequena. Que marcador da urina pedir?",
    "opcoes": [
-    "Gânglios simpáticos (neuroblastoma, ganglioneuroblastoma, ganglioneuroma)",
-    "Bainhas nervosas",
-    "Meninges",
-    "Timo"
+    "Catecolaminas",
+    "hCG",
+    "Porfirina",
+    "Bence-Jones",
+    "Cálcio"
    ],
    "correta": 0,
-   "explicacao": "Adultos: schwannoma/neurofibroma.",
+   "explicacao": "O **neuroblastoma** vem do **simpático**: **ácido vanilmandélico e homovanílico** altos. **Horner** ocorre no ápice. **Ganglioneuroma** é a forma **benigna**, em criança maior.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Massa paravertebral com alargamento do forame neural e componente intraespinhal ('halter'). Exame para avaliar o canal:",
+   "enunciado": "Schwannoma com forame largo. O laudo da TC diz canal provavelmente livre. O que fazer antes da cirurgia?",
    "opcoes": [
-    "RM",
-    "Radiografia em perfil",
-    "PET-CT",
-    "Ultrassonografia"
+    "RM da coluna",
+    "Operar com base na TC",
+    "Cintilografia",
+    "PET",
+    "Repetir a TC com corte fino"
    ],
    "correta": 0,
-   "explicacao": "Tumor em halter.",
+   "explicacao": "Até **10%** dos neurogênicos entram no **canal**. A **RM** mostra **medula** e raiz. A parte **intraespinhal** é tratada antes ou junto, para não sangrar dentro do canal.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Tumor neurogênico paravertebral infantil, alongado e frequentemente calcificado:",
+   "enunciado": "Massa paravertebral de criança: alongada na vertical, com pontos de cálcio, e já cruza a linha média. Qual a mais provável?",
    "opcoes": [
     "Neuroblastoma",
     "Schwannoma",
-    "Neurofibroma plexiforme",
-    "Meningocele"
+    "Cisto neuroentérico",
+    "Meningocele",
+    "Linfoma"
    ],
    "correta": 0,
-   "explicacao": "Calcificação comum.",
+   "explicacao": "A forma **vertical**, por vários níveis, indica **cadeia simpática**. **Cálcio** é comum no **neuroblastoma**. **Schwannoma** é **redondo** e raro em criança. **MIBG** estadia.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Massas paravertebrais bilaterais lisas na região torácica baixa em paciente com talassemia:",
+   "enunciado": "Talassemia, com massas dos dois lados da coluna torácica baixa e costelas largas. Por que não biopsiar?",
    "opcoes": [
-    "Hematopoese extramedular",
-    "Neuroblastoma",
-    "Linfoma",
-    "Meningocele lateral"
+    "Há risco de sangrar",
+    "É sempre abscesso",
+    "É linfoma indolente",
+    "É variante normal",
+    "A agulha não chega"
    ],
    "correta": 0,
-   "explicacao": "Anemias hemolíticas crônicas.",
+   "explicacao": "A **hematopoese extramedular** é **bilateral, lisa** e pode ter **gordura** quando antiga. É muito **vascular**. **Transfusão** a reduz. Pode **comprimir a medula**.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Meningocele lateral associa-se a:",
+   "enunciado": "Massa paravertebral com densidade de água, sem realce, com forame largo, em paciente com manchas café com leite. O que é?",
    "opcoes": [
-    "Neurofibromatose tipo 1",
-    "Síndrome de Marfan isolada",
-    "Talassemia",
-    "Miastenia"
+    "Meningocele lateral",
+    "Schwannoma cístico",
+    "Abscesso",
+    "Cisto broncogênico",
+    "Hematoma"
    ],
    "correta": 0,
-   "explicacao": "Densidade de líquor.",
+   "explicacao": "Na **neurofibromatose tipo 1**, a **displasia da dura** deixa a meninge sair pelo forame, com **líquor**. **Continuidade** com o saco dural define. **Puncionar** traz risco de fístula.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Massa pré-vascular sólida, ressecável, com aspecto típico de timoma. Conduta frequente:",
+   "enunciado": "Massa anterior de 4 cm, lisa, sem linfonodos, em mulher de 58 anos com miastenia. A cirurgia é viável. Fazer biópsia antes?",
    "opcoes": [
-    "Ressecção cirúrgica sem biópsia transcapsular prévia",
-    "Biópsia transpleural sempre",
-    "Quimioterapia empírica",
-    "Seguimento anual"
+    "Não; retirar direto",
+    "Sim; sempre pela pleura",
+    "Sim; com agulha fina",
+    "Não; tratar com quimioterapia",
+    "Sim; por broncoscopia"
    ],
    "correta": 0,
-   "explicacao": "Evita implante pleural.",
+   "explicacao": "**Timoma típico e ressecável** vai direto à **cirurgia**: furar a cápsula pode semear a **pleura**. **Biópsia** quando há dúvida com **linfoma** ou doença **avançada**.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Lesão que dispensa biópsia por diagnóstico de imagem confiável:",
+   "enunciado": "Em qual destas massas a imagem basta e a biópsia não ajuda?",
    "opcoes": [
     "Cisto pericárdico típico",
-    "Massa sólida invasiva com linfonodos",
-    "Massa heterogênea com AFP elevada",
-    "Massa pré-vascular com derrame"
+    "Massa sólida anterior em jovem",
+    "Linfonodos assimétricos",
+    "Massa com invasão da cava",
+    "Massa paravertebral com destruição óssea"
    ],
    "correta": 0,
-   "explicacao": "Também teratoma com gordura, bócio, hérnia.",
+   "explicacao": "**Cisto pericárdico, teratoma com gordura, bócio, hérnia, aneurisma** e lipomatose são diagnósticos de **imagem**. As outras precisam de **tecido** para tratar.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "TNM 9 dos tumores epiteliais tímicos entrou em vigor em:",
+   "enunciado": "Timoma encapsulado de 7 cm e outro de 4 cm. Na 9ª edição do TNM, o tamanho passou a contar. Quais os T?",
    "opcoes": [
-    "Janeiro de 2025",
-    "2010",
-    "2017",
-    "2030"
+    "T1b e T1a",
+    "T1a e T1b",
+    "T2 e T1",
+    "T3 e T2",
+    "T1a nos dois"
    ],
    "correta": 0,
-   "explicacao": "Sorin 2024; Klug 2025.",
+   "explicacao": "Em vigor desde **janeiro de 2025**: **T1a** até **5 cm** e **T1b** acima. **T2**: pericárdio, pulmão ou frênico. **T3**: veia braquiocefálica, cava, parede. A 8ª não usava tamanho.",
    "ref": "Webb & Higgins — Massas mediastinais"
   },
   {
-   "enunciado": "Papel do PET-CT nos tumores tímicos (Klug 2024):",
+   "enunciado": "Massa do timo com SUV de 11, borda irregular e linfonodos. O que o PET acrescenta aqui e não acrescentaria no timoma comum?",
    "opcoes": [
-    "Não é rotina no timoma; útil no estadiamento do carcinoma tímico",
-    "Exame de escolha para separar hiperplasia de timoma",
-    "Sempre negativo no carcinoma",
-    "Substitui a TC"
+    "Estadiamento do carcinoma do timo",
+    "Prova de benignidade",
+    "Medida da invasão da pleura visceral",
+    "Diagnóstico de miastenia",
+    "Nada"
    ],
    "correta": 0,
-   "explicacao": "Sobreposição de captação.",
+   "explicacao": "O PET **não é rotina** no **timoma**. No **carcinoma** do timo, que é **ávido** e dá metástase em **linfonodo** e órgãos, é útil. Há **sobreposição** com linfoma e hiperplasia (Klug, 2024).",
    "ref": "Webb & Higgins — Massas mediastinais"
   }
  ],

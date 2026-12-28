@@ -4,15 +4,16 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging: Pulmonary and Cardiovascular Radiology, 4ª ed. (2024) — Infecções pulmonares.\n- Metlay JP, Waterer GW, Long AC, et al. Diagnosis and Treatment of Adults with Community-acquired Pneumonia. An Official Clinical Practice Guideline of the American Thoracic Society and Infectious Diseases Society of America. Am J Respir Crit Care Med. 2019;200(7):e45-e67. doi:10.1164/rccm.201908-1581ST\n- Simpson S, Kay FU, Abbara S, et al. Radiological Society of North America Expert Consensus Document on Reporting Chest CT Findings Related to COVID-19. Radiol Cardiothorac Imaging. 2020;2(2):e200152. doi:10.1148/ryct.2020200152\n- Emoru RD, Mrema LE, Ntinginya NE, Biraro IA, van Crevel R, Critchley JA. Accuracy of computer-aided chest x-ray interpretation for tuberculosis screening in people with diabetes mellitus: a systematic review. Trop Med Int Health. 2025;30(5):323-331. doi:10.1111/tmi.14103\n",
  "questoes": [
   {
-   "enunciado": "Radiografia (imagem): consolidação do LSD limitada inferiormente pela fissura. Padrão:",
+   "enunciado": "Observe a consolidação do lobo superior direito, reta na fissura. Que evolução na radiografia é esperada em adulto de 40 anos tratado?",
    "opcoes": [
-    "Pneumonia lobar",
-    "Broncopneumonia",
-    "Pneumonia intersticial",
-    "Atelectasia"
+    "Limpeza em cerca de 4 semanas",
+    "Limpeza em 24 horas",
+    "Cavidade em todos",
+    "Fibrose do lobo",
+    "Persistência por 6 meses"
    ],
    "correta": 0,
-   "explicacao": "Fissura.",
+   "explicacao": "A **fissura** limita a pneumonia **lobar**. Em **jovem saudável**, some em **2 a 4 semanas**; no **idoso** ou com doença pulmonar, até **8 a 12**. Se não some, investigar **tumor**.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/rx_pneumonia_lobar_lsd.jpg",
@@ -23,53 +24,16 @@
    }
   },
   {
-   "enunciado": "Agente clássico da pneumonia lobar:",
+   "enunciado": "Observe a pneumonia lobar. O paciente retirou o baço. Contra que germe a vacina é essencial?",
    "opcoes": [
-    "Streptococcus pneumoniae",
-    "Mycoplasma pneumoniae",
-    "Pneumocystis",
-    "CMV"
-   ],
-   "correta": 0,
-   "explicacao": "Pneumococo.",
-   "ref": "Webb & Higgins — Infecções pulmonares",
-   "img": {
-    "src": "img/rx_pneumonia_lobar_lsd.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Lobaerpneumonie_rechter_Oberlappen_89W_-_CR_pa_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia PA: pneumonia lobar do lobo superior direito, com a consolidação nit"
-   }
-  },
-  {
-   "enunciado": "Disseminação da pneumonia lobar ocorre por:",
-   "opcoes": [
-    "Poros de Kohn e canais de Lambert",
-    "Linfáticos",
-    "Via hematogênica",
-    "Brônquios centrais"
-   ],
-   "correta": 0,
-   "explicacao": "Colaterais.",
-   "ref": "Webb & Higgins — Infecções pulmonares",
-   "img": {
-    "src": "img/rx_pneumonia_lobar_lsd.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Lobaerpneumonie_rechter_Oberlappen_89W_-_CR_pa_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia PA: pneumonia lobar do lobo superior direito, com a consolidação nit"
-   }
-  },
-  {
-   "enunciado": "Fissura abaulada em consolidação lobar de etilista sugere:",
-   "opcoes": [
-    "Klebsiella",
     "Pneumococo",
-    "Mycoplasma",
-    "Legionella"
+    "Micoplasma",
+    "Legionella",
+    "Pseudomonas",
+    "Pneumocystis"
    ],
    "correta": 0,
-   "explicacao": "Volume.",
+   "explicacao": "O **pneumococo** é a causa clássica da pneumonia **lobar**. **Sem baço**, pode haver **sepse** fulminante: vacinar também contra **meningococo e Haemophilus**. **Antígeno na urina** ajuda.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/rx_pneumonia_lobar_lsd.jpg",
@@ -80,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Pneumonia redonda é mais comum em:",
+   "enunciado": "Observe a consolidação que cruza segmentos. O que permite que ela passe de um segmento a outro sem usar os brônquios?",
    "opcoes": [
-    "Crianças",
-    "Idosos",
-    "Transplantados",
-    "Neutropênicos"
+    "Poros entre os alvéolos",
+    "Linfáticos da pleura",
+    "Veias pulmonares",
+    "Artérias brônquicas",
+    "Nervos"
    ],
    "correta": 0,
-   "explicacao": "Pediatria.",
+   "explicacao": "Os **poros de Kohn** e os **canais de Lambert** deixam passar o líquido. Por isso, a lobar é **homogênea** e para na **fissura**. Na **broncopneumonia**, a rota é a **via aérea**.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/rx_pneumonia_lobar_lsd.jpg",
@@ -99,15 +64,56 @@
    }
   },
   {
-   "enunciado": "Radiografia (imagem) de jovem com quadro arrastado e opacidades bilaterais: agente atípico mais provável:",
+   "enunciado": "Observe a fissura reta. Em homem com alcoolismo, ela estaria curva para baixo e haveria escarro gelatinoso. Qual o germe?",
    "opcoes": [
-    "Mycoplasma",
     "Klebsiella",
-    "Anaeróbios",
-    "Aspergillus"
+    "Micoplasma",
+    "Influenza",
+    "Coxiella",
+    "Nocardia"
    ],
    "correta": 0,
-   "explicacao": "Atípico.",
+   "explicacao": "A **Klebsiella** gera muito **exsudato**: lobo **expandido**, com **necrose** e abscesso. **Pneumococo** também pode abaular. **Aspiração** é comum nesse grupo.",
+   "ref": "Webb & Higgins — Infecções pulmonares",
+   "img": {
+    "src": "img/rx_pneumonia_lobar_lsd.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lobaerpneumonie_rechter_Oberlappen_89W_-_CR_pa_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia PA: pneumonia lobar do lobo superior direito, com a consolidação nit"
+   }
+  },
+  {
+   "enunciado": "Observe a pneumonia do adulto. Menino de 5 anos com febre tem imagem redonda de 4 cm no lobo inferior. O que fazer?",
+   "opcoes": [
+    "Antibiótico e controle",
+    "Biópsia",
+    "TC com contraste já",
+    "Cirurgia",
+    "Quimioterapia"
+   ],
+   "correta": 0,
+   "explicacao": "A pneumonia **redonda** ocorre em **menores de 8 anos**, com poros **pouco desenvolvidos**. Em geral **pneumococo**. Controlar após o tratamento. Se persiste: **cisto, sequestro, neuroblastoma**.",
+   "ref": "Webb & Higgins — Infecções pulmonares",
+   "img": {
+    "src": "img/rx_pneumonia_lobar_lsd.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lobaerpneumonie_rechter_Oberlappen_89W_-_CR_pa_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia PA: pneumonia lobar do lobo superior direito, com a consolidação nit"
+   }
+  },
+  {
+   "enunciado": "Observe as opacidades nos dois lados. Jovem com tosse seca há 2 semanas e manchas em alvo na pele. Que alteração do sangue pode ocorrer?",
+   "opcoes": [
+    "Hemólise por anticorpo frio",
+    "Sódio muito alto",
+    "Eosinofilia intensa",
+    "Plaquetas muito altas",
+    "Cálcio alto"
+   ],
+   "correta": 0,
+   "explicacao": "O **micoplasma** causa quadro **arrastado**, **eritema multiforme** e **aglutininas a frio**. Imagem pior que o exame clínico. **Macrolídeo**. **Sódio baixo** sugere **Legionella**.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/rx_pneumonia_micoplasma.jpg",
@@ -118,15 +124,16 @@
    }
   },
   {
-   "enunciado": "TC típica de Mycoplasma:",
+   "enunciado": "Observe a pneumonia. Que achado na TC separa melhor o micoplasma do pneumococo?",
    "opcoes": [
-    "Espessamento brônquico, nódulos centrolobulares e vidro fosco lobular",
-    "Cavitação apical",
-    "Halo",
-    "Calcificações"
+    "Parede dos brônquios espessa",
+    "Broncograma aéreo",
+    "Derrame grande",
+    "Cavidade",
+    "Consolidação de um lobo"
    ],
    "correta": 0,
-   "explicacao": "Bronquiolite.",
+   "explicacao": "O **micoplasma** acomete o **bronquíolo**: parede **espessa**, nódulos **centrolobulares**, vidro fosco **lobular**. O pneumococo dá **consolidação** segmentar ou lobar.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/rx_pneumonia_micoplasma.jpg",
@@ -137,15 +144,16 @@
    }
   },
   {
-   "enunciado": "Broncopneumonia na TC:",
+   "enunciado": "Observe a radiografia. Outro paciente tem focos em vários lobos, com nódulos em volta dos bronquíolos. Qual germe do hospital é típico desse padrão?",
    "opcoes": [
-    "Nódulos centrolobulares e árvore em brotamento multifocais",
-    "Consolidação limitada por fissura",
-    "Micronódulos aleatórios",
-    "Cistos"
+    "Pseudomonas",
+    "Pneumococo",
+    "Coxiella",
+    "Pneumocystis",
+    "Histoplasma"
    ],
    "correta": 0,
-   "explicacao": "Bronquíolos.",
+   "explicacao": "A **broncopneumonia** tem **nódulos centrolobulares** e focos múltiplos: **estafilococo, Pseudomonas, Haemophilus**, anaeróbios. **Necrose** e abscesso são mais comuns que na lobar.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/rx_pneumonia_micoplasma.jpg",
@@ -156,15 +164,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): cavidade de parede espessa com nível líquido após pneumonia necrosante. Diagnóstico:",
+   "enunciado": "Observe a cavidade com nível após pneumonia. Que fator do paciente mais favorece essa doença?",
    "opcoes": [
-    "Abscesso pulmonar",
-    "Empiema",
-    "Pneumatocele",
-    "Bolha"
+    "Aspiração repetida",
+    "Uso diário de estatina",
+    "Asma leve",
+    "Hipertensão",
+    "Viagem de avião"
    ],
    "correta": 0,
-   "explicacao": "Parede espessa.",
+   "explicacao": "**Anaeróbios** da boca, por **aspiração** (álcool, convulsão), são a causa clássica. Sem dentes ou sem motivo de aspirar: pensar em **câncer**. **Klebsiella** e estafilococo também.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_abscesso_pulmonar.jpg",
@@ -175,15 +184,16 @@
    }
   },
   {
-   "enunciado": "Abscesso pulmonar forma com a parede torácica ângulo:",
+   "enunciado": "Observe o abscesso. Em duas radiografias, frente e perfil, o nível de líquido tem o mesmo comprimento. O que isso indica?",
    "opcoes": [
-    "Agudo",
-    "Obtuso",
-    "Reto sempre",
-    "Não forma ângulo"
+    "Forma esférica, no pulmão",
+    "Forma de lente, na pleura",
+    "Hérnia de hiato",
+    "Cisto do mediastino",
+    "Pneumotórax com líquido"
    ],
    "correta": 0,
-   "explicacao": "Esférico.",
+   "explicacao": "O **abscesso** é **redondo**, faz ângulo **agudo** e o nível é **igual** nas duas incidências. O **empiema** com ar é **alongado**: nível de comprimento **diferente**. Muda a conduta: dreno no empiema.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_abscesso_pulmonar.jpg",
@@ -194,15 +204,16 @@
    }
   },
   {
-   "enunciado": "Pneumatocele difere do abscesso por:",
+   "enunciado": "Observe a parede grossa. Criança em melhora após estafilococo tem cavidade fina que muda de tamanho. O que fazer?",
    "opcoes": [
-    "Paredes finas e caráter transitório",
-    "Parede espessa",
-    "Nível líquido obrigatório",
-    "Calcificação"
+    "Observar",
+    "Drenar",
+    "Operar",
+    "Trocar antibiótico",
+    "Biopsiar"
    ],
    "correta": 0,
-   "explicacao": "S. aureus.",
+   "explicacao": "A **pneumatocele** tem parede **fina** e some em **semanas a meses**. Só se trata se for **enorme** ou romper (**pneumotórax**). O **abscesso** tem parede grossa e sintomas.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_abscesso_pulmonar.jpg",
@@ -213,15 +224,16 @@
    }
   },
   {
-   "enunciado": "Aspiração em decúbito acomete:",
+   "enunciado": "Observe o abscesso. O paciente aspirou deitado de lado direito. Que segmento recebe o material?",
    "opcoes": [
-    "Segmentos posteriores dos superiores e superiores dos inferiores",
+    "Posterior do superior direito",
+    "Basal anterior esquerdo",
     "Língula",
-    "Lobo médio",
-    "Ápices anteriores"
+    "Basal medial direito",
+    "Anterior do superior esquerdo"
    ],
    "correta": 0,
-   "explicacao": "Dependentes.",
+   "explicacao": "**De costas**: **posterior** do superior e **superior** do inferior. **Do lado direito**: subsegmentos **axilares** do superior direito. **Em pé**: **basais**. A gravidade decide.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_abscesso_pulmonar.jpg",
@@ -232,15 +244,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): coleção pleural lenticular com pleuras espessadas separadas. Sinal:",
+   "enunciado": "Observe a coleção em forma de lente entre as pleuras. O líquido tem pH de 6,9 e pus. Qual a conduta além do antibiótico?",
    "opcoes": [
-    "Pleura dividida (empiema)",
-    "Crescente aéreo",
-    "Halo",
-    "Árvore em brotamento"
+    "Dreno",
+    "Broncoscopia",
+    "Diurético",
+    "Observação",
+    "Lavagem do pulmão"
    ],
    "correta": 0,
-   "explicacao": "Empiema.",
+   "explicacao": "A **pleura dividida** indica **exsudato** organizado, em geral **empiema**. **Pus, pH abaixo de 7,2** ou glicose baixa: **drenar**. **Fibrinolítico** com DNase ou **cirurgia** se falhar.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/torax_empiema.jpg",
@@ -251,15 +264,16 @@
    }
   },
   {
-   "enunciado": "Empiema forma com a parede ângulo:",
+   "enunciado": "Observe a coleção. O que ela faz com os vasos do pulmão ao lado, ao contrário do abscesso?",
    "opcoes": [
-    "Obtuso",
-    "Agudo",
-    "Reto",
-    "Nenhum"
+    "Empurra",
+    "Destrói",
+    "Engloba",
+    "Trombosa",
+    "Dilata"
    ],
    "correta": 0,
-   "explicacao": "Lenticular.",
+   "explicacao": "O **empiema** é **lenticular**, com ângulo **obtuso**, e **desloca** brônquios e vasos. O **abscesso** os **interrompe** de forma brusca. **Fístula broncopleural** põe ar no empiema.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/torax_empiema.jpg",
@@ -270,15 +284,16 @@
    }
   },
   {
-   "enunciado": "TC coronal (imagem): cavidade no lobo superior direito e micronódulos. Diagnóstico mais provável:",
+   "enunciado": "Observe a TC com cavidade e micronódulos. Qual a primeira medida no hospital?",
    "opcoes": [
-    "Tuberculose pós-primária ativa",
-    "Sarcoidose",
-    "Metástases",
-    "Pneumoconiose"
+    "Isolamento respiratório",
+    "Cirurgia",
+    "Corticoide",
+    "Alta com antibiótico comum",
+    "Biópsia da pleura"
    ],
    "correta": 0,
-   "explicacao": "Cavidade apical.",
+   "explicacao": "**Cavidade** com **disseminação brônquica** é muito **contagiosa**: **isolar**, colher **escarro** e teste molecular rápido. Testar **HIV**. **Câncer** cavitado e fungo são diferenciais.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_tuberculose_cavitaria_ativa.jpg",
@@ -289,15 +304,16 @@
    }
   },
   {
-   "enunciado": "Sinal tomográfico mais confiável de atividade da TB:",
+   "enunciado": "Observe a tuberculose. Um ano após tratar, a TC mostra faixas, cálcio e bronquiectasia, mas sem árvore em brotamento. O que concluir?",
    "opcoes": [
-    "Nódulos centrolobulares e árvore em brotamento",
-    "Calcificação",
-    "Fibrose apical",
-    "Bronquiectasia"
+    "Provável sequela",
+    "Doença ativa",
+    "Resistência ao remédio",
+    "Câncer",
+    "Nova infecção"
    ],
    "correta": 0,
-   "explicacao": "Disseminação endobrônquica.",
+   "explicacao": "A **atividade** é sugerida por **nódulos centrolobulares**, **árvore em brotamento**, consolidação e **cavidade** de parede grossa. **Estabilidade** por **6 meses** apoia sequela. O escarro decide.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_tuberculose_cavitaria_ativa.jpg",
@@ -308,15 +324,16 @@
    }
   },
   {
-   "enunciado": "Distribuição da TB pós-primária:",
+   "enunciado": "Observe a cavidade. Por que a tuberculose de reativação prefere os ápices?",
    "opcoes": [
-    "Segmentos apicais e posteriores dos superiores e superior dos inferiores",
-    "Lobo médio",
-    "Bases anteriores",
-    "Língula"
+    "Mais oxigênio no local",
+    "Mais sangue no local",
+    "Menos oxigênio",
+    "Mais muco",
+    "Menos ar"
    ],
    "correta": 0,
-   "explicacao": "Reativação.",
+   "explicacao": "O bacilo gosta de **oxigênio alto**, e a **drenagem linfática** é menor em cima. Segmentos **apical e posterior** e o **superior** do inferior. Só no **anterior** é incomum: pensar em câncer.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_tuberculose_cavitaria_ativa.jpg",
@@ -327,15 +344,16 @@
    }
   },
   {
-   "enunciado": "TB miliar mostra micronódulos com distribuição:",
+   "enunciado": "Observe os micronódulos. Se fossem todos de 2 mm, por igual, e tocassem a pleura, como a doença teria se espalhado?",
    "opcoes": [
-    "Aleatória",
-    "Centrolobular",
-    "Perilinfática",
-    "Subpleural apenas"
+    "Pelo sangue",
+    "Pelos brônquios",
+    "Pela pleura",
+    "Por contato",
+    "Pela linfa apenas"
    ],
    "correta": 0,
-   "explicacao": "Hematogênica.",
+   "explicacao": "**Miliar**: via **hematogênica**, padrão **aleatório**. **Pelo brônquio**: **centrolobular** com árvore em brotamento. O miliar pode ter **escarro negativo**: buscar em medula, fígado e líquor.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_tuberculose_cavitaria_ativa.jpg",
@@ -346,15 +364,16 @@
    }
   },
   {
-   "enunciado": "Linfonodo na TB primária na TC:",
+   "enunciado": "Observe a TC. Na criança com tuberculose primária, qual o aspecto do linfonodo e que achado do pulmão acompanha?",
    "opcoes": [
-    "Centro hipodenso com realce periférico",
-    "Calcificação em casca de ovo",
-    "Hiperdenso homogêneo",
-    "Gordura central"
+    "Centro escuro; consolidação",
+    "Realce intenso por igual; cisto",
+    "Gordura no centro; nódulo",
+    "Cálcio em casca; fibrose",
+    "Centro com ar; bolha"
    ],
    "correta": 0,
-   "explicacao": "Necrose caseosa.",
+   "explicacao": "A **necrose caseosa** dá **centro hipodenso** e **anel** de realce. **Linfonodo** com **foco** no pulmão forma o complexo primário; **calcificado**, é o de **Ranke**. **Colapso** por compressão é comum.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_tuberculose_cavitaria_ativa.jpg",
@@ -365,15 +384,16 @@
    }
   },
   {
-   "enunciado": "Aneurisma de Rasmussen é:",
+   "enunciado": "Observe a cavidade. O paciente tosse 300 mL de sangue; a TC mostra dilatação que realça como a artéria pulmonar na parede. Como tratar?",
    "opcoes": [
-    "Pseudoaneurisma de artéria pulmonar na parede de cavidade tuberculosa",
-    "Aneurisma de aorta torácica",
-    "Fístula broncopleural",
-    "Bola fúngica"
+    "Embolizar a artéria pulmonar",
+    "Embolizar só as brônquicas",
+    "Antibiótico apenas",
+    "Anticoagular",
+    "Radioterapia"
    ],
    "correta": 0,
-   "explicacao": "Hemoptise.",
+   "explicacao": "O **aneurisma de Rasmussen** é de ramo **pulmonar**. A maioria das hemoptises da tuberculose vem das **brônquicas**: se sua embolização **falha**, procurar o pulmonar. Proteger a via aérea.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_tuberculose_cavitaria_ativa.jpg",
@@ -384,15 +404,16 @@
    }
   },
   {
-   "enunciado": "TB em HIV com CD4 muito baixo:",
+   "enunciado": "Observe a forma clássica. Em paciente com HIV e CD4 de 40, como a tuberculose costuma aparecer?",
    "opcoes": [
-    "Padrão de primária, com linfonodos e menos cavitação",
-    "Cavitação apical exuberante",
-    "Sempre miliar",
-    "Radiografia sempre alterada"
+    "Linfonodos necróticos",
+    "Cavidade grande no ápice",
+    "Aspergiloma",
+    "Fibrose do ápice",
+    "Nódulo calcificado"
    ],
    "correta": 0,
-   "explicacao": "Imunidade.",
+   "explicacao": "Sem **imunidade celular**, não há granuloma eficaz nem cavitação: padrão **primário** ou **miliar**; a radiografia pode ser **normal**. Com o antirretroviral, pode piorar por **reconstituição imune**.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/tc_tuberculose_cavitaria_ativa.jpg",
@@ -483,15 +504,16 @@
    }
   },
   {
-   "enunciado": "Radiografia e TC (imagem) em HIV: vidro fosco difuso. Agente mais provável com CD4 < 200:",
+   "enunciado": "Observe o vidro fosco difuso em paciente com HIV e CD4 de 90. Que exame de sangue costuma estar alto e apoia o diagnóstico?",
    "opcoes": [
-    "Pneumocystis jirovecii",
-    "Pneumococo",
-    "Klebsiella",
-    "Legionella"
+    "Desidrogenase lática",
+    "Amilase",
+    "PSA",
+    "Galactomanana apenas",
+    "Eosinófilos"
    ],
    "correta": 0,
-   "explicacao": "PCP.",
+   "explicacao": "A **pneumocistose** dá vidro fosco com **DHL** e **betaglucana** altas. **TC normal** praticamente **exclui**. **Corticoide** se PaO2 menor que **70 mmHg**. Profilaxia com CD4 abaixo de **200**.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/rx_tc_pneumocistose_hiv.jpg",
@@ -502,15 +524,16 @@
    }
   },
   {
-   "enunciado": "Distribuição típica da pneumocistose na TC:",
+   "enunciado": "Observe o vidro fosco. Que região costuma ser poupada, e o que muda se o paciente usa pentamidina inalada?",
    "opcoes": [
-    "Central e superior, poupando a periferia",
-    "Periférica basal",
-    "Lobar",
-    "Miliar"
+    "Periferia; doença nos ápices",
+    "Centro; doença nas bases",
+    "Ápices; doença na pleura",
+    "Bases; nada",
+    "Nenhuma; cavidades"
    ],
    "correta": 0,
-   "explicacao": "Clássico.",
+   "explicacao": "A forma típica é **central** e **poupa a periferia**. A **pentamidina** chega pouco aos **ápices**: a doença surge ali, com **cistos**. **CMV** é o diferencial no imunossuprimido.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/rx_tc_pneumocistose_hiv.jpg",
@@ -521,15 +544,16 @@
    }
   },
   {
-   "enunciado": "Complicação dos cistos da pneumocistose:",
+   "enunciado": "Observe a pneumocistose. O paciente tem dor súbita no terceiro dia. A TC anterior mostrava cistos em cima. O que ocorreu?",
    "opcoes": [
     "Pneumotórax",
-    "Calcificação",
-    "Hemoptise maciça",
-    "Empiema"
+    "Embolia gordurosa",
+    "Infarto do coração",
+    "Fratura",
+    "Derrame maciço"
    ],
    "correta": 0,
-   "explicacao": "Cistos.",
+   "explicacao": "**Cistos** surgem em cerca de **um terço** e podem **romper**. Costumam **regredir** com tratamento. Pneumotórax em paciente com HIV deve fazer pensar em **pneumocistose**.",
    "ref": "Webb & Higgins — Infecções pulmonares",
    "img": {
     "src": "img/rx_tc_pneumocistose_hiv.jpg",
@@ -540,154 +564,166 @@
    }
   },
   {
-   "enunciado": "Achados incomuns na pneumocistose:",
+   "enunciado": "Observe o vidro fosco. Se houvesse derrame, nódulos em volta dos brônquios e lesões roxas na pele, qual outra doença?",
    "opcoes": [
-    "Derrame e linfonodomegalia",
-    "Vidro fosco",
-    "Cistos",
-    "Mosaico"
-   ],
-   "correta": 0,
-   "explicacao": "Diferencial.",
-   "ref": "Webb & Higgins — Infecções pulmonares",
-   "img": {
-    "src": "img/rx_tc_pneumocistose_hiv.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Pneumocystis_jiroveci_Pneumonie_53M_-_CR_und_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia e TC: pneumonia por Pneumocystis jirovecii em paciente infectado pel"
-   }
-  },
-  {
-   "enunciado": "Neutropênico com nódulo e halo em vidro fosco:",
-   "opcoes": [
-    "Aspergilose angioinvasiva",
+    "Sarcoma de Kaposi",
     "Pneumocistose",
+    "Micoplasma",
+    "Sarcoidose",
+    "Embolia"
+   ],
+   "correta": 0,
+   "explicacao": "**Derrame** e **linfonodo** são **incomuns** na pneumocistose. O **Kaposi** (herpes-vírus 8) dá nódulos em **chama** ao redor dos brônquios. **Linfoma** e **tuberculose** também devem ser vistos.",
+   "ref": "Webb & Higgins — Infecções pulmonares",
+   "img": {
+    "src": "img/rx_tc_pneumocistose_hiv.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pneumocystis_jiroveci_Pneumonie_53M_-_CR_und_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia e TC: pneumonia por Pneumocystis jirovecii em paciente infectado pel"
+   }
+  },
+  {
+   "enunciado": "Neutropênico febril há 7 dias: nódulo de 2 cm com halo. O que o halo representa e qual o tratamento?",
+   "opcoes": [
+    "Sangue; voriconazol",
+    "Edema; vancomicina",
+    "Tumor; quimioterapia",
+    "Pus; dreno",
+    "Fibrose; corticoide"
+   ],
+   "correta": 0,
+   "explicacao": "O **Aspergillus** invade **vasos**: **infarto** com **hemorragia** em volta. O halo é **precoce** e some em dias. **Galactomanana** ajuda. **Isavuconazol** é alternativa.",
+   "ref": "Webb & Higgins — Infecções pulmonares"
+  },
+  {
+   "enunciado": "Aspergilose tratada há 2 semanas: o nódulo cresceu e tem ar em meia-lua; os neutrófilos voltaram. O paciente está melhor. O que significa?",
+   "opcoes": [
+    "Recuperação",
+    "Falha do remédio",
+    "Nova infecção",
+    "Aspergiloma antigo",
+    "Câncer"
+   ],
+   "correta": 0,
+   "explicacao": "O **crescente aéreo** surge com a volta dos **neutrófilos**: o tecido **morto** se separa. O nódulo pode **aumentar** nos primeiros **10 dias**, mesmo melhorando. Risco de **hemoptise**.",
+   "ref": "Webb & Higgins — Infecções pulmonares"
+  },
+  {
+   "enunciado": "Transplante de medula: lesão de 5 cm com centro em vidro fosco e anel denso; galactomanana negativa, em uso de voriconazol. Que droga dar?",
+   "opcoes": [
+    "Anfotericina B lipossomal",
+    "Fluconazol",
+    "Aumentar o voriconazol",
+    "Caspofungina isolada",
+    "Ganciclovir"
+   ],
+   "correta": 0,
+   "explicacao": "O **halo invertido** no neutropênico sugere **mucormicose**, que **não** responde ao **voriconazol**. **Mais de 10 nódulos** e derrame também sugerem. **Cirurgia** precoce ajuda.",
+   "ref": "Webb & Higgins — Infecções pulmonares"
+  },
+  {
+   "enunciado": "Cavidade antiga de tuberculose com massa que muda de lugar ao virar de bruços. O paciente tem hemoptise. Qual o tratamento definitivo?",
+   "opcoes": [
+    "Cirurgia",
+    "Voriconazol por toda a vida",
+    "Corticoide",
+    "Quimioterapia",
+    "Antibiótico"
+   ],
+   "correta": 0,
+   "explicacao": "O **aspergiloma** é **saprófita**, em cavidade **prévia**; o remédio pouco penetra. **Ressecção** se houver função; **embolização** controla o sangramento. **Pleura espessa** pode surgir antes.",
+   "ref": "Webb & Higgins — Infecções pulmonares"
+  },
+  {
+   "enunciado": "Asmática com IgE muito alta e muco mais denso que o músculo em brônquios centrais dilatados. Qual o tratamento de base?",
+   "opcoes": [
+    "Corticoide",
+    "Cirurgia",
+    "Anfotericina",
+    "Antibiótico",
+    "Broncodilatador só"
+   ],
+   "correta": 0,
+   "explicacao": "A **aspergilose broncopulmonar alérgica** é **hipersensibilidade**, não invasão. **Muco hiperdenso** é muito específico. **Dedo de luva** e bronquiectasia **central**. Azólico poupa corticoide.",
+   "ref": "Webb & Higgins — Infecções pulmonares"
+  },
+  {
+   "enunciado": "Usuário de drogas na veia, com sopro e nódulos na periferia do pulmão, alguns cavitados. Que valva foi atingida?",
+   "opcoes": [
+    "Tricúspide",
+    "Mitral",
+    "Aórtica",
+    "Pulmonar só",
+    "Nenhuma"
+   ],
+   "correta": 0,
+   "explicacao": "Os **êmbolos sépticos** vêm da **tricúspide**, de **cateter** ou da **jugular** (Lemierre). **Vaso nutridor** e cunha na pleura. **Estafilococo** é o principal. Pedir **hemocultura** e eco.",
+   "ref": "Webb & Higgins — Infecções pulmonares"
+  },
+  {
+   "enunciado": "Mulher de 70 anos, magra: bronquiectasias na língula e no lobo médio. Uma cultura de escarro mostrou complexo avium. O que falta para o diagnóstico?",
+   "opcoes": [
+    "Segunda cultura positiva",
+    "Biópsia do osso",
+    "Teste tuberculínico",
+    "Sorologia",
+    "Nada"
+   ],
+   "correta": 0,
+   "explicacao": "Exige **clínica**, **imagem** e **duas** culturas de escarro, ou **uma** de lavado. O tratamento é longo e nem sempre imediato. Evitar **macrolídeo** isolado.",
+   "ref": "Webb & Higgins — Infecções pulmonares"
+  },
+  {
+   "enunciado": "Agricultor de 50 anos com lesões na boca, tosse e opacidades simétricas nos campos médios, com bases e ápices livres. Qual a causa?",
+   "opcoes": [
+    "Paracoccidioidomicose",
     "Tuberculose",
-    "Pneumococo"
+    "Histoplasmose",
+    "Sarcoidose",
+    "Silicose"
    ],
    "correta": 0,
-   "explicacao": "Halo.",
+   "explicacao": "A forma **crônica** da **paracoccidioidomicose** é **bilateral** e **central**, em **asa de morcego**, com **enfisema** e fibrose. **Tuberculose** é **apical** e pode coexistir. **Halo invertido** também ocorre.",
    "ref": "Webb & Higgins — Infecções pulmonares"
   },
   {
-   "enunciado": "Sinal do crescente aéreo na aspergilose angioinvasiva surge:",
+   "enunciado": "Explorador de cavernas, sem sintomas: nódulos calcificados no pulmão, no hilo e no baço. O que são?",
    "opcoes": [
-    "Na recuperação dos neutrófilos",
-    "No início",
-    "Só após cirurgia",
-    "Nunca"
-   ],
-   "correta": 0,
-   "explicacao": "Cavitação.",
-   "ref": "Webb & Higgins — Infecções pulmonares"
-  },
-  {
-   "enunciado": "Halo invertido em neutropênico sugere:",
-   "opcoes": [
-    "Mucormicose",
-    "Pneumococo",
-    "Edema",
+    "Sequela de histoplasmose",
+    "Metástase",
+    "Silicose",
+    "Tuberculose ativa",
     "Sarcoidose"
    ],
    "correta": 0,
-   "explicacao": "Fungo.",
+   "explicacao": "O **Histoplasma** vem de fezes de **morcego e aves**. Deixa **granulomas calcificados** no pulmão, linfonodo e **baço**. Complicações: **broncolito** e **mediastinite fibrosante**.",
    "ref": "Webb & Higgins — Infecções pulmonares"
   },
   {
-   "enunciado": "Bola fúngica móvel em cavidade preexistente:",
+   "enunciado": "Bebê com pneumonia grave, derrame e cavidades finas que surgem em 4 dias. Qual o germe e o risco imediato?",
    "opcoes": [
-    "Aspergiloma",
-    "Abscesso",
-    "Hidatidose obrigatoriamente",
-    "Tuberculoma"
+    "Estafilococo; pneumotórax",
+    "Micoplasma; hemólise",
+    "Vírus sincicial; fibrose",
+    "Clamídia; cegueira",
+    "Pneumococo; endocardite"
    ],
    "correta": 0,
-   "explicacao": "Saprofítico.",
+   "explicacao": "O **Staphylococcus aureus** dá **pneumatocele, empiema** e pneumotórax em **horas a dias**. No bebê, a radiografia muda **rápido**. Cobrir **MRSA** conforme a região.",
    "ref": "Webb & Higgins — Infecções pulmonares"
   },
   {
-   "enunciado": "ABPA na TC:",
+   "enunciado": "Homem de 60 anos, após hotel com ar-condicionado: febre, confusão, diarreia, sódio de 126 e consolidação que se espalha apesar de amoxicilina. Que teste pedir?",
    "opcoes": [
-    "Bronquiectasias centrais com impactação em dedo de luva",
-    "Cistos de paredes finas",
-    "Halo",
-    "Micronódulos aleatórios"
+    "Antígeno na urina",
+    "Teste tuberculínico",
+    "Betaglucana",
+    "Sorologia para HIV só",
+    "Eletroforese"
    ],
    "correta": 0,
-   "explicacao": "Asma.",
-   "ref": "Webb & Higgins — Infecções pulmonares"
-  },
-  {
-   "enunciado": "Êmbolos sépticos:",
-   "opcoes": [
-    "Nódulos periféricos cavitados com vaso nutridor",
-    "Consolidação lobar",
-    "Vidro fosco central",
-    "Linhas B"
-   ],
-   "correta": 0,
-   "explicacao": "Hematogênico.",
-   "ref": "Webb & Higgins — Infecções pulmonares"
-  },
-  {
-   "enunciado": "Síndrome de Lady Windermere:",
-   "opcoes": [
-    "MAC com bronquiectasias no lobo médio e língula em idosas",
-    "TB miliar",
-    "Pneumocistose",
-    "ABPA"
-   ],
-   "correta": 0,
-   "explicacao": "Micobactéria não tuberculosa.",
-   "ref": "Webb & Higgins — Infecções pulmonares"
-  },
-  {
-   "enunciado": "Paracoccidioidomicose pulmonar:",
-   "opcoes": [
-    "Opacidades bilaterais simétricas peri-hilares/médias em trabalhador rural",
-    "Cavidade apical única",
-    "Derrame isolado",
-    "Lobar unilateral"
-   ],
-   "correta": 0,
-   "explicacao": "Endêmica.",
-   "ref": "Webb & Higgins — Infecções pulmonares"
-  },
-  {
-   "enunciado": "Histoplasmose deixa como sequela:",
-   "opcoes": [
-    "Nódulos e linfonodos calcificados",
-    "Bronquiectasias centrais",
-    "Cistos",
-    "Pneumatoceles"
-   ],
-   "correta": 0,
-   "explicacao": "Calcificação.",
-   "ref": "Webb & Higgins — Infecções pulmonares"
-  },
-  {
-   "enunciado": "Pneumatoceles em criança com pneumonia sugerem:",
-   "opcoes": [
-    "Staphylococcus aureus",
-    "Mycoplasma",
-    "Vírus",
-    "Pneumococo"
-   ],
-   "correta": 0,
-   "explicacao": "Clássico.",
-   "ref": "Webb & Higgins — Infecções pulmonares"
-  },
-  {
-   "enunciado": "Legionella caracteriza-se por:",
-   "opcoes": [
-    "Consolidação de progressão rápida, multilobar",
-    "Cavitação apical crônica",
-    "Cistos",
-    "Nódulos calcificados"
-   ],
-   "correta": 0,
-   "explicacao": "Atípica grave.",
+   "explicacao": "A **Legionella** progride em **dias**, de um lobo a **vários**. **Betalactâmico** não funciona: usar **levofloxacino** ou **azitromicina**. O antígeno detecta o **sorogrupo 1**.",
    "ref": "Webb & Higgins — Infecções pulmonares"
   }
  ],
