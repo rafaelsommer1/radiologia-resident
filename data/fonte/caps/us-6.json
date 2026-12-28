@@ -51,15 +51,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Mulher de 45 anos com cólica biliar. Imagem da vesícula em corte transversal. O achado é:",
+   "enunciado": "Observe a US da vesícula de mulher com cólica biliar. O achado também estava presente há dois anos, sem sintomas. O que mudou a indicação de cirurgia?",
    "opcoes": [
-    "Cálculo com sombra acústica posterior",
-    "Pólipo de colesterol",
-    "Barro biliar",
-    "Adenomiomatose"
+    "O surgimento de cólica biliar",
+    "O tempo de presença do cálculo",
+    "A sombra acústica do cálculo",
+    "A idade acima de 40 anos",
+    "A posição do foco na vesícula"
    ],
    "correta": 0,
-   "explicacao": "Foco **ecogênico** na porção pendente com **sombra acústica posterior**: cálculo. Pólipo é fixo e sem sombra; barro forma nível sem sombra.",
+   "explicacao": "O **cálculo** é ecogênico, móvel e com **sombra**. **Assintomático**, é em geral observado. A **cólica biliar** indica **colecistectomia**. A imagem não diferencia as duas situações.",
    "ref": "Rumack — Vesícula e vias biliares",
    "img": {
     "src": "img/us_calculo.jpg",
@@ -70,15 +71,16 @@
    }
   },
   {
-   "enunciado": "Paciente de 80 anos em nutrição parenteral. US da vesícula. O achado na porção pendente é:",
+   "enunciado": "Observe a US da vesícula de paciente em nutrição parenteral. O material forma nível e não tem sombra. Por que ele se formou?",
    "opcoes": [
-    "Barro biliar",
-    "Carcinoma da vesícula",
-    "Colecistite enfisematosa",
-    "Vesícula de porcelana"
+    "Falta de contração da vesícula",
+    "Infecção por bactéria produtora de gás",
+    "Sangramento do ducto cístico",
+    "Descamação de tumor da vesícula",
+    "Refluxo do suco pancreático"
    ],
    "correta": 0,
-   "explicacao": "Material ecogênico **sem sombra**, formando **nível** na porção pendente: **barro biliar**, comum no jejum prolongado e na nutrição parenteral. Se simular massa (barro tumefativo), o Doppler mostra ausência de fluxo.",
+   "explicacao": "O **barro biliar** surge por **estase**: jejum, **nutrição parenteral**, gestação e uso de ceftriaxona. É **móvel, sem sombra**. Pode sumir ou evoluir para **cálculo** e pancreatite.",
    "ref": "Rumack — Vesícula e vias biliares",
    "img": {
     "src": "img/us_barro_biliar.jpg",
@@ -89,15 +91,16 @@
    }
   },
   {
-   "enunciado": "Mulher de 34 anos assintomática, US de rotina. A dobra no fundo da vesícula corresponde a:",
+   "enunciado": "Observe a US da vesícula com dobra no fundo, em mulher assintomática. O que escrever na conclusão?",
    "opcoes": [
-    "Barrete frígio, variante normal",
-    "Septo com vesícula duplicada",
-    "Adenomiomatose fúndica",
-    "Carcinoma do fundo"
+    "Variante anatômica, sem controle",
+    "Septo com risco de cálculos",
+    "Vesícula duplicada, a confirmar",
+    "Adenomiomatose do fundo",
+    "Espessamento a investigar"
    ],
    "correta": 0,
-   "explicacao": "A **dobra do fundo** (barrete frígio) é variante anatômica sem significado clínico. Não confundir com septo, adenomiomatose ou cálculo.",
+   "explicacao": "O **barrete frígio** é **dobra** do fundo, com parede fina e luz contínua. Não requer **seguimento** ou cirurgia. O estreitamento por **adenomiomatose** tem parede espessa.",
    "ref": "Rumack — Vesícula e vias biliares",
    "img": {
     "src": "img/us_barrete_frigio.jpg",
@@ -108,207 +111,224 @@
    }
   },
   {
-   "enunciado": "Pelas Diretrizes de Tóquio 2018, o diagnóstico DEFINITIVO de colecistite aguda exige:",
+   "enunciado": "Homem com Murphy positivo, sem febre, leucócitos e PCR normais, e US com parede de 5 mm e cálculo impactado. Pelas Diretrizes de Tóquio 2018, o diagnóstico é definitivo?",
    "opcoes": [
-    "Sinais locais + sinais sistêmicos + achado de imagem característico",
-    "Apenas cálculo impactado no US",
-    "Sinal de Murphy + febre",
-    "Leucocitose acima de 18 mil"
+    "Não; falta sinal sistêmico",
+    "Não; falta achado de imagem",
+    "Sim; bastam sinal local e imagem",
+    "Sim; basta a imagem",
+    "Não; falta disfunção orgânica"
    ],
    "correta": 0,
-   "explicacao": "**A** (sinais locais) + **B** (sistêmicos) = suspeito; **A + B + C** (imagem) = definitivo. Os critérios de 2013 foram mantidos em 2018.",
+   "explicacao": "**Definitivo** exige **A (local) + B (sistêmico) + C (imagem)**. **Suspeito** é um item de A mais um de B. Na prática, a impressão clínica ainda conta, e o caso segue em avaliação.",
    "ref": "Rumack — Vesícula e vias biliares"
   },
   {
-   "enunciado": "Pelas TG18, qual achado classifica a colecistite como grau III (grave)?",
+   "enunciado": "Colecistite com 20 mil leucócitos há quatro dias, em paciente com pressão, rins e consciência normais. Qual o grau pelas Diretrizes de Tóquio 2018?",
    "opcoes": [
-    "Disfunção orgânica, como hipotensão que exige vasopressor",
-    "Sintomas há mais de 72 horas",
-    "Leucócitos acima de 18 mil",
-    "Massa palpável no hipocôndrio direito"
+    "II",
+    "I",
+    "III",
+    "IV",
+    "Não classificável"
    ],
    "correta": 0,
-   "explicacao": "Grau III exige **disfunção orgânica**. Leucocitose > 18 mil, massa palpável, sintomas > 72 h e inflamação local acentuada definem o **grau II**.",
+   "explicacao": "O **grau II** tem **leucócitos acima de 18 mil, massa palpável, mais de 72 h** ou inflamação local acentuada. O **III** requer **disfunção orgânica**, e o **I**, nenhum desses.",
    "ref": "Rumack — Vesícula e vias biliares"
   },
   {
-   "enunciado": "Diabético com febre e dor no hipocôndrio direito. US com focos ecogênicos na parede da vesícula, com sombra 'suja' e reverberação. A hipótese é:",
+   "enunciado": "Diabético com dor no hipocôndrio direito: focos ecogênicos na parede da vesícula com sombra suja. Que exame confirma e por que há urgência?",
    "opcoes": [
-    "Colecistite enfisematosa",
-    "Adenomiomatose",
-    "Vesícula de porcelana",
-    "Colesterolose"
+    "TC; há risco de gangrena e perfuração",
+    "CPRM; há risco de cálculo no colédoco",
+    "Cintilografia; há risco de discinesia",
+    "US em jejum; há risco de erro técnico",
+    "Radiografia; há risco de fístula"
    ],
    "correta": 0,
-   "explicacao": "Gás na parede ou na luz em diabético com quadro infeccioso: **colecistite enfisematosa**, emergência cirúrgica. A cauda de cometa da adenomiomatose é intramural, sem quadro séptico.",
+   "explicacao": "A **colecistite enfisematosa** resulta de **isquemia e germes produtores de gás**, com mais **gangrena e perfuração**. A **TC** é a mais sensível ao gás. Diferenciar de **porcelana** (sombra limpa).",
    "ref": "Rumack — Vesícula e vias biliares"
   },
   {
-   "enunciado": "Espessamento focal do fundo da vesícula com artefatos em cauda de cometa sugere:",
+   "enunciado": "Fundo da vesícula com espessamento focal, pequenos cistos e cauda de cometa. Qual achado, se presente, tiraria a segurança do diagnóstico benigno?",
    "opcoes": [
-    "Adenomiomatose",
-    "Carcinoma da vesícula",
-    "Colecistite gangrenosa",
-    "Pólipo adenomatoso"
+    "Perda da interface com o fígado",
+    "Artefato de cintilação ao Doppler",
+    "Cálculos dentro da vesícula",
+    "Contração após refeição",
+    "Cistos de 2 a 3 mm na parede"
    ],
    "correta": 0,
-   "explicacao": "A **cauda de cometa** vem da reverberação nos cristais de colesterol dos **seios de Rokitansky-Aschoff**: adenomiomatose, benigna.",
+   "explicacao": "A **adenomiomatose** tem **seios com cristais** e cauda de cometa. **Invasão do fígado, contorno irregular ou fluxo intenso** levantam **carcinoma**. RM com **colar de pérolas** esclarece.",
    "ref": "Rumack — Vesícula e vias biliares"
   },
   {
-   "enunciado": "Pelo consenso da SRU (2022), um pólipo pediculado de 6 mm, em 'bola na parede', sem espessamento parietal adjacente, deve ter qual conduta?",
+   "enunciado": "Pelo consenso da SRU (2022), qual destes pólipos dispensa seguimento?",
    "opcoes": [
-    "Nenhum seguimento",
-    "US em 6 meses",
-    "Colecistectomia",
-    "Colangio-RM"
+    "Pediculado, haste fina, 8 mm",
+    "Séssil, 12 mm",
+    "Haste larga, 11 mm",
+    "Com espessamento focal ao lado, 9 mm",
+    "Pediculado, haste fina, 16 mm"
    ],
    "correta": 0,
-   "explicacao": "Pólipos de **risco extremamente baixo** até 9 mm **não precisam de seguimento**; a maioria é de colesterol.",
+   "explicacao": "O pólipo **em bola na parede ou de haste fina** tem risco **extremamente baixo**: **até 9 mm**, sem seguimento. **15 mm ou mais** vai a avaliação cirúrgica. **Espessamento vizinho** é risco indeterminado (Kamaya, 2022).",
    "ref": "Rumack — Vesícula e vias biliares"
   },
   {
-   "enunciado": "Cálculo impactado no infundíbulo comprimindo o ducto hepático comum, com dilatação das vias intra-hepáticas e colédoco distal normal, caracteriza:",
-   "opcoes": [
-    "Síndrome de Mirizzi",
-    "Coledocolitíase distal",
-    "Colangite esclerosante primária",
-    "Cisto de colédoco tipo I"
-   ],
-   "correta": 0,
-   "explicacao": "Na **síndrome de Mirizzi**, a compressão extrínseca do ducto hepático comum causa dilatação **acima** do ponto, com colédoco distal normal.",
-   "ref": "Rumack — Vesícula e vias biliares"
-  },
-  {
-   "enunciado": "Focos ecogênicos lineares com reverberação acompanhando a tríade portal, centrais, em paciente com papilotomia prévia, correspondem a:",
-   "opcoes": [
-    "Pneumobilia",
-    "Gás portal",
-    "Calcificações de ductos",
-    "Microlitíase intra-hepática"
-   ],
-   "correta": 0,
-   "explicacao": "**Pneumobilia** é central/hilar e acompanha os ductos; o **gás portal** vai para a periferia do fígado, levado pelo fluxo.",
-   "ref": "Rumack — Vesícula e vias biliares"
-  },
-  {
-   "enunciado": "Vesícula com sombra acústica densa em toda a parede, curvilínea, sem cálculos móveis. A hipótese é:",
-   "opcoes": [
-    "Vesícula em porcelana",
-    "Sinal WES por cálculos",
-    "Colecistite enfisematosa",
-    "Adenomiomatose"
-   ],
-   "correta": 0,
-   "explicacao": "Calcificação da **parede** com sombra curvilínea: **porcelana**. Diferenciar de WES (cálculos) e de gás (sombra suja).",
-   "ref": "Rumack — Vesícula e vias biliares"
-  },
-  {
-   "enunciado": "Espessamento focal ou difuso da parede com focos ecogênicos e artefatos em 'cauda de cometa' (seios de Rokitansky-Aschoff) indica:",
-   "opcoes": [
-    "Adenomiomatose",
-    "Carcinoma da vesícula",
-    "Colecistite xantogranulomatosa",
-    "Pólipo de colesterol"
-   ],
-   "correta": 0,
-   "explicacao": "**Cauda de cometa** = cristais de colesterol nos seios de Rokitansky-Aschoff: **adenomiomatose**, benigna.",
-   "ref": "Rumack — Vesícula e vias biliares"
-  },
-  {
-   "enunciado": "Qual o calibre do colédoco considerado normal, em geral, no adulto com vesícula in situ?",
-   "opcoes": [
-    "Até cerca de 6 mm",
-    "Até 12 mm",
-    "Até 2 mm",
-    "Até 20 mm"
-   ],
-   "correta": 0,
-   "explicacao": "Colédoco até **~6 mm** (pode ser maior em idosos e após colecistectomia).",
-   "ref": "Rumack — Vesícula e vias biliares"
-  },
-  {
-   "enunciado": "Massa que substitui a vesícula, invadindo o fígado adjacente, com cálculos aprisionados. A hipótese principal é:",
+   "enunciado": "Icterícia, vias intra-hepáticas dilatadas e colédoco distal fino; cálculo de 2 cm no infundíbulo. Que outra doença precisa ser afastada nesse mesmo quadro?",
    "opcoes": [
     "Carcinoma da vesícula",
-    "Colecistite aguda",
-    "Adenomiomatose",
-    "Barro tumefeito"
+    "Pancreatite autoimune",
+    "Tumor da ampola",
+    "Cisto de colédoco",
+    "Cirrose biliar primária"
    ],
    "correta": 0,
-   "explicacao": "Massa **substituindo a vesícula** com invasão hepática: **carcinoma**; fatores de risco incluem cálculos grandes e junção pancreatobiliar anômala.",
+   "explicacao": "A **síndrome de Mirizzi** é compressão do **hepático comum** por cálculo no infundíbulo ou cístico. O **carcinoma da vesícula** invade no mesmo nível e pode coexistir. Tumor da ampola dilataria **todo** o colédoco.",
    "ref": "Rumack — Vesícula e vias biliares"
   },
   {
-   "enunciado": "Barro biliar tumefeito simula pólipo. Qual achado favorece barro?",
+   "enunciado": "Linhas ecogênicas com reverberação no fígado: em um paciente são centrais; em outro, vão até a periferia, com pontos que se movem na veia porta. O que o segundo pode ter?",
    "opcoes": [
-    "Ausência de fluxo ao Doppler e mobilidade lenta com a mudança de decúbito",
-    "Fluxo interno ao Doppler",
-    "Fixo à parede",
-    "Crescimento em exames seriados"
+    "Isquemia intestinal",
+    "Papilotomia recente",
+    "Stent biliar pérvio",
+    "Fístula da vesícula com duodeno",
+    "Derivação biliodigestiva"
    ],
    "correta": 0,
-   "explicacao": "**Barro tumefeito** não tem fluxo e se move; pólipo é fixo e pode ter vaso.",
+   "explicacao": "O **gás portal** é **periférico** e se move com o fluxo; o **espectro Doppler** tem **picos**. Sugere **isquemia**, entre outras causas. A **pneumobilia** é **central**, levada pela bile ao hilo.",
    "ref": "Rumack — Vesícula e vias biliares"
   },
   {
-   "enunciado": "Pólipo de colesterol típico ao US é:",
+   "enunciado": "Vesícula com linha ecogênica curva e sombra densa. Que detalhe diferencia calcificação da parede de vesícula repleta de cálculos?",
    "opcoes": [
-    "Pequeno, ecogênico, fixo, sem sombra",
-    "Grande, hipoecoico, com fluxo intenso",
-    "Móvel com sombra",
-    "Séssil > 2 cm"
+    "Falta da faixa de bile entre duas linhas",
+    "Presença de sombra limpa posterior",
+    "Falta de dor à compressão",
+    "Presença de duas linhas paralelas",
+    "Ausência de fluxo ao Doppler"
    ],
    "correta": 0,
-   "explicacao": "Pólipos de **colesterol**: pequenos, ecogênicos, **sem sombra** e fixos; a maioria é benigna.",
+   "explicacao": "No **sinal parede-eco-sombra**, há **parede, bile fina e cálculo** (duas linhas). Na **porcelana**, **uma só** linha: a parede calcificada. O risco de câncer é menor do que se pensava.",
    "ref": "Rumack — Vesícula e vias biliares"
   },
   {
-   "enunciado": "Paciente com colangite e colédoco dilatado. Qual achado no US sugere obstrução maligna (em vez de cálculo)?",
+   "enunciado": "Vesícula com estreitamento do corpo por parede espessa com focos em cauda de cometa e cálculos presos no fundo. Qual a forma da doença?",
    "opcoes": [
-    "Dilatação biliar com massa na cabeça do pâncreas e vesícula distendida indolor",
-    "Cálculo com sombra no colédoco distal",
-    "Ar na via biliar",
-    "Parede vesicular espessada isolada"
+    "Adenomiomatose segmentar",
+    "Colecistite crônica escleroatrófica",
+    "Carcinoma infiltrativo difuso",
+    "Colesterolose com pólipos múltiplos",
+    "Vesícula em porcelana parcial"
    ],
    "correta": 0,
-   "explicacao": "**Vesícula distendida indolor** (Courvoisier) com massa pancreática sugere neoplasia periampular.",
+   "explicacao": "A **adenomiomatose** pode ser **fúndica, segmentar (anular) ou difusa**. Na **segmentar**, a vesícula fica em **ampulheta**, com **estase e cálculos** no fundo e sintomas.",
    "ref": "Rumack — Vesícula e vias biliares"
   },
   {
-   "enunciado": "Ar na via biliar central, com reverberação, após papilotomia, é:",
+   "enunciado": "Colédoco de 8 mm em homem de 30 anos com vesícula, dor biliar e fosfatase alcalina alta. Como proceder?",
    "opcoes": [
-    "Pneumobilia (aerobilia), esperada após papilotomia",
-    "Gás portal por isquemia",
-    "Abscesso hepático",
-    "Colecistite enfisematosa"
+    "CPRM ou ecoendoscopia",
+    "Nada; é normal até 10 mm",
+    "Colecistectomia imediata",
+    "CPRE diagnóstica",
+    "Repetir a US em um ano"
    ],
    "correta": 0,
-   "explicacao": "**Aerobilia** central é esperada após papilotomia, anastomose biliodigestiva ou fístula.",
+   "explicacao": "O normal vai até cerca de **6 mm**, com aumento por **idade** ou **colecistectomia**. Dilatação com **sintomas e enzimas alteradas** pede procurar **cálculo, estenose ou tumor**.",
    "ref": "Rumack — Vesícula e vias biliares"
   },
   {
-   "enunciado": "Na colecistite alitiásica, o papel do radiologista intervencionista é:",
+   "enunciado": "Massa sólida ocupa a fossa da vesícula, com cálculos presos no centro e limite perdido com o segmento V. Qual achado ao Doppler e na TC reforça câncer?",
    "opcoes": [
-    "Colecistostomia percutânea nos pacientes instáveis",
-    "Colangiografia por RM apenas",
-    "Embolização arterial",
-    "Nenhum"
+    "Vasos na massa e linfonodos no hilo",
+    "Falta de vasos e líquido ao redor",
+    "Hiperemia da parede com gás",
+    "Sombra suja com parede fina",
+    "Fluxo venoso ao redor da vesícula"
    ],
    "correta": 0,
-   "explicacao": "**Colecistostomia percutânea** é diagnóstica e terapêutica no paciente crítico.",
+   "explicacao": "O **carcinoma** se apresenta muitas vezes como **massa que substitui a vesícula**, com **cálculo aprisionado** e invasão do fígado. **Colecistite xantogranulomatosa** imita. Estadia-se por TC ou RM.",
    "ref": "Rumack — Vesícula e vias biliares"
   },
   {
-   "enunciado": "O sinal de Murphy ultrassonográfico é:",
+   "enunciado": "Material arredondado de 2 cm na vesícula, sem sombra. Muda de posição muito devagar e não tem fluxo. O que fazer?",
    "opcoes": [
-    "Dor máxima à compressão com o transdutor sobre a vesícula visualizada",
-    "Dor à palpação do ponto de McBurney",
-    "Parada da inspiração ao palpar o epigástrio",
-    "Dor lombar à percussão"
+    "Repetir a US em algumas semanas",
+    "Colecistectomia por câncer",
+    "TC de estadiamento",
+    "Biópsia percutânea",
+    "Drenagem da vesícula"
    ],
    "correta": 0,
-   "explicacao": "Dor **máxima** quando o transdutor comprime a **vesícula visualizada**.",
+   "explicacao": "O **barro tumefeito** forma massa **móvel e sem vasos**. A repetição mostra mudança de forma ou sumiço. **Fluxo interno, fixação** ou espessamento da base indicam **tumor**; o contraste resolve.",
+   "ref": "Rumack — Vesícula e vias biliares"
+  },
+  {
+   "enunciado": "Vários focos ecogênicos de 3 a 4 mm, presos à parede da vesícula, sem sombra e fixos no decúbito lateral. O que são e qual o risco?",
+   "opcoes": [
+    "Pólipos de colesterol; benignos",
+    "Adenomas; alto risco de câncer",
+    "Cálculos; risco de pancreatite",
+    "Metástases; doença avançada",
+    "Varizes; risco de sangramento"
+   ],
+   "correta": 0,
+   "explicacao": "Os **pólipos de colesterol** são **pequenos, múltiplos, ecogênicos, fixos e sem sombra**. Não são neoplasia. O **adenoma** costuma ser único e maior.",
+   "ref": "Rumack — Vesícula e vias biliares"
+  },
+  {
+   "enunciado": "Paciente com icterícia sem dor e vesícula de 11 cm, tensa e indolor. Os ductos intra-hepáticos estão dilatados. Onde é mais provável a obstrução e por qual doença?",
+   "opcoes": [
+    "Colédoco distal; tumor do pâncreas",
+    "Hilo hepático; tumor de Klatskin",
+    "Ducto cístico; cálculo impactado",
+    "Colédoco distal; cálculo crônico",
+    "Hepático comum; Mirizzi"
+   ],
+   "correta": 0,
+   "explicacao": "O **sinal de Courvoisier** indica obstrução **distal** progressiva, em geral **neoplásica**. No **cálculo crônico**, a vesícula é fibrosada e não distende. Em **Klatskin**, está colabada.",
+   "ref": "Rumack — Vesícula e vias biliares"
+  },
+  {
+   "enunciado": "Mulher sem cirurgia ou papilotomia tem ar na via biliar, alças dilatadas e foco ecogênico com sombra no íleo. Qual o diagnóstico?",
+   "opcoes": [
+    "Íleo biliar",
+    "Colangite enfisematosa",
+    "Isquemia mesentérica",
+    "Volvo do ceco",
+    "Úlcera duodenal perfurada"
+   ],
+   "correta": 0,
+   "explicacao": "**Aerobilia, obstrução do delgado e cálculo ectópico** formam a **tríade de Rigler**, por **fístula colecistoduodenal**. Aerobilia só é **esperada** após papilotomia, stent ou derivação.",
+   "ref": "Rumack — Vesícula e vias biliares"
+  },
+  {
+   "enunciado": "Homem na UTI, em choque, com vesícula distendida, parede de 7 mm e sem cálculos. O risco cirúrgico é proibitivo. Qual a conduta?",
+   "opcoes": [
+    "Drenagem percutânea da vesícula",
+    "Colecistectomia aberta imediata",
+    "Papilotomia por CPRE",
+    "Dieta por via oral e espera",
+    "Ablação da vesícula por álcool"
+   ],
+   "correta": 0,
+   "explicacao": "Na **colecistite alitiásica** do paciente crítico, a **colecistostomia guiada por US** trata a sepse e ajuda a **confirmar** o diagnóstico. A via **trans-hepática** reduz vazamento de bile.",
+   "ref": "Rumack — Vesícula e vias biliares"
+  },
+  {
+   "enunciado": "Paciente recebeu morfina antes da US. O sinal de Murphy ecográfico foi negativo, mas há cálculo e parede espessa. Como tratar essa informação?",
+   "opcoes": [
+    "O sinal perde valor após analgesia",
+    "O sinal negativo exclui colecistite",
+    "O sinal só vale após analgesia",
+    "O sinal positivo exigiria biópsia",
+    "O sinal só vale em diabéticos"
+   ],
+   "correta": 0,
+   "explicacao": "O **Murphy ecográfico** é dor **máxima** ao comprimir a **vesícula vista** na tela. **Analgesia, diabetes e gangrena** o tornam falso-negativo. Valorizam-se **cálculo impactado, parede e líquido**.",
    "ref": "Rumack — Vesícula e vias biliares"
   }
  ],
