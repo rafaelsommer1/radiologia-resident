@@ -4,159 +4,172 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Doenças do miocárdio.\n- Arbelo E, Protonotarios A, Gimeno JR, et al. 2023 ESC guidelines for the management of cardiomyopathies. Eur Heart J. 2023;44(37):3503-3626. doi:10.1093/eurheartj/ehad194\n- Schulz-Menger J, Collini V, Gröschel J, et al. 2025 ESC guidelines for the management of myocarditis and pericarditis. Eur Heart J. 2025;46(40):3952-4041. doi:10.1093/eurheartj/ehaf192\n- Ferreira VM, Schulz-Menger J, Holmvang G, et al. Cardiovascular magnetic resonance in nonischemic myocardial inflammation: expert recommendations. J Am Coll Cardiol. 2018;72(24):3158-3176. doi:10.1016/j.jacc.2018.09.072\n",
  "questoes": [
   {
-   "enunciado": "Exame central na caracterização tecidual das cardiomiopatias:",
+   "enunciado": "VE com parede de 16 mm no eco. Três causas possíveis: hipertrófica, amiloidose, Fabry. Que dado da RM as separa melhor?",
    "opcoes": [
-    "RM cardíaca",
-    "Radiografia de tórax",
-    "Ultrassonografia de carótidas",
-    "Cintilografia de perfusão pulmonar"
+    "T1, volume extracelular e realce",
+    "Fração de ejeção isolada",
+    "Tamanho do átrio esquerdo",
+    "Espessura do pericárdio",
+    "Frequência cardíaca"
    ],
    "correta": 0,
-   "explicacao": "Volumes, função e tecido.",
+   "explicacao": "A RM mostra o **tecido**: **amiloide**: T1 e volume extracelular **altos**; **Fabry**: T1 **baixo**; **hipertrófica**: realce em placas. O eco vê forma e função.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Realce tardio subendocárdico em território coronariano indica:",
+   "enunciado": "VE dilatado: em A, realce da borda interna no território da circunflexa; em B, linha no meio do septo. Qual tem causa coronária?",
    "opcoes": [
-    "Etiologia isquêmica",
-    "Miocardite",
-    "Amiloidose",
-    "Sarcoidose"
+    "A",
+    "B",
+    "As duas",
+    "Nenhuma",
+    "Só com angina"
    ],
    "correta": 0,
-   "explicacao": "Do subendocárdio para o epicárdio.",
+   "explicacao": "O infarto avança do **subendocárdio** para fora, em **território** de artéria. **Meio da parede**: **dilatada** não isquêmica. **Subepicárdio**: miocardite, **sarcoidose**.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Realce tardio subepicárdico na parede inferolateral basal, com troponina elevada e coronárias normais, sugere:",
+   "enunciado": "Homem de 24 anos com dor após virose e troponina alta. Realce subepicárdico inferolateral, coronárias normais. Que prognóstico teria realce no septo?",
    "opcoes": [
-    "Miocardite",
-    "Infarto agudo",
-    "Takotsubo",
-    "CMH"
+    "Pior",
+    "Melhor",
+    "Igual",
+    "Não existe esse padrão",
+    "Indicaria infarto"
    ],
    "correta": 0,
-   "explicacao": "Padrão não isquêmico.",
+   "explicacao": "A **miocardite** costuma atingir a parede **inferolateral**, com boa evolução. Realce **anterosseptal** no meio da parede tem mais eventos. **Infarto** começa no subendocárdio.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Pelos critérios de Lake Louise 2018, forte evidência de inflamação exige:",
+   "enunciado": "Suspeita de miocardite: T2 normal, T1 nativo alto e realce subepicárdico. Pelo Lake Louise de 2018, o critério está completo?",
    "opcoes": [
-    "Ao menos um critério baseado em T2 e um baseado em T1",
-    "Apenas realce tardio",
-    "Apenas derrame pericárdico",
-    "Fração de ejeção reduzida"
+    "Não; falta o T2",
+    "Sim; dois de T1 bastam",
+    "Sim; basta o realce",
+    "Não; falta a biópsia",
+    "Não; falta derrame"
    ],
    "correta": 0,
-   "explicacao": "Ferreira 2018.",
+   "explicacao": "Exige **um** critério de **T2** (edema) **e um** de **T1** (T1, volume extracelular ou realce). Só um **apoia**, com menos especificidade. T2 normal: fase **tardia** ou cicatriz.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Mapa T1 nativo BAIXO no miocárdio sugere:",
+   "enunciado": "T1 nativo baixo no miocárdio: A com T2* de 9 ms; B com T2* normal e parede de 15 mm. Quais as doenças?",
    "opcoes": [
-    "Doença de Fabry ou sobrecarga de ferro",
-    "Amiloidose",
-    "Edema agudo",
-    "Fibrose difusa"
+    "A ferro; B Fabry",
+    "A Fabry; B ferro",
+    "A amiloide; B Fabry",
+    "A ferro; B amiloide",
+    "A edema; B fibrose"
    ],
    "correta": 0,
-   "explicacao": "Lipídio ou ferro baixam o T1.",
+   "explicacao": "**Ferro e gordura** baixam o T1. **T2\\*** curto confirma **ferro**. **Fabry** acumula **glicolipídio**. T1 **alto**: edema, fibrose, **amiloide**. Na Fabry tardia, o T1 pode normalizar.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "T1 nativo e ECV muito elevados com realce subendocárdico difuso sugerem:",
+   "enunciado": "Idoso com parede espessa e ECG de baixa voltagem. Volume extracelular de 52%. Que doença, e qual o valor normal?",
    "opcoes": [
-    "Amiloidose cardíaca",
-    "Fabry",
-    "Coração de atleta",
-    "Takotsubo"
+    "Amiloidose; 25%",
+    "Hipertrófica; 50%",
+    "Fabry; 10%",
+    "Atleta; 40%",
+    "Hipertensão; 60%"
    ],
    "correta": 0,
-   "explicacao": "Depósito extracelular.",
+   "explicacao": "O normal é cerca de **25% a 30%**; **acima de 40%** é muito sugestivo de **amiloide**. O realce começa no **subendocárdio** e depois é **transmural**. Voltagem baixa com parede **grossa** é a pista.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "T2* miocárdico curto indica:",
+   "enunciado": "Talassemia: T2* do miocárdio de 14 ms. O que significa, e qual a conduta?",
    "opcoes": [
-    "Sobrecarga de ferro",
-    "Gordura",
-    "Edema",
-    "Amiloide"
+    "Há ferro; reforçar a quelação",
+    "Normal; repetir em 5 anos",
+    "Edema; corticoide",
+    "Fibrose; desfibrilador",
+    "Amiloide; biópsia"
    ],
    "correta": 0,
-   "explicacao": "Talassemia, hemocromatose.",
+   "explicacao": "T2* **abaixo de 20 ms**: ferro. **Abaixo de 10**: alto risco de falência. **Fígado** não prevê o coração. A ejeção pode estar **normal** no início. Medir no **septo**.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Critério de espessura para CMH no probando:",
+   "enunciado": "Irmão de paciente com cardiomiopatia hipertrófica tem parede de 13 mm, sem hipertensão. Como interpretar?",
    "opcoes": [
-    "15 mm ou mais",
-    "10 mm",
-    "8 mm",
-    "25 mm obrigatoriamente"
+    "Critério para parente",
+    "Normal; exige 15 mm",
+    "Normal; exige 20 mm",
+    "Atleta; ignorar",
+    "Amiloidose"
    ],
    "correta": 0,
-   "explicacao": "13 mm em familiares.",
+   "explicacao": "No **primeiro** caso da família: **15 mm** ou mais, sem outra causa. No **parente** de primeiro grau: **13 mm**. Medir na **diástole**, sem trabéculas. Teste **genético** ajuda.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Padrão mais comum da CMH:",
+   "enunciado": "RM: septo de 22 mm e parede lateral de 11. Que cinco dados, além disso, indicam risco de morte súbita?",
    "opcoes": [
-    "Septal assimétrica",
-    "Apical",
-    "Concêntrica",
-    "Médio-ventricular"
+    "Parede de 30 mm, realce, aneurisma, síncope, família",
+    "Idade, sexo, peso, altura, cor da pele",
+    "Átrio direito, cava, fígado, baço, rim",
+    "Cálcio, placa, trombo, stent, ponte",
+    "Derrame, espessura, cálcio, gordura, cisto"
    ],
    "correta": 0,
-   "explicacao": "Septal assimétrica.",
+   "explicacao": "A forma **septal assimétrica** é a mais comum. **Realce** acima de **15%** da massa, **aneurisma da ponta**, espessura **de 30 mm** e **história** orientam o **desfibrilador**.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Ventrículo esquerdo em 'ás de espadas' na diástole sugere CMH:",
+   "enunciado": "ECG com ondas T gigantes invertidas; eco normal. A RM mostra cavidade em ás de espadas. Por que o eco falhou?",
    "opcoes": [
-    "Apical",
-    "Septal",
-    "Médio-ventricular com obstrução",
-    "Concêntrica"
+    "A ponta é mal vista",
+    "A doença é do VD",
+    "O septo é fino",
+    "A doença é da valva",
+    "A cavidade é grande"
    ],
    "correta": 0,
-   "explicacao": "Variante apical.",
+   "explicacao": "A forma **apical** é mais comum em **asiáticos**. RM ou eco com **contraste** mostram a ponta. Buscar **aneurisma** apical com **trombo**. Diferencial: **endomiocardiofibrose**.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Movimento anterior sistólico (SAM) da valva mitral causa:",
+   "enunciado": "Hipertrófica com sopro que aumenta ao ficar em pé. A cine mostra jato escuro na saída do VE e jato para o átrio. O que ocorre com a mitral?",
    "opcoes": [
-    "Obstrução da via de saída do VE",
-    "Estenose mitral reumática",
-    "Insuficiência pulmonar",
-    "Derrame pericárdico"
+    "O folheto é puxado ao septo",
+    "O folheto rompeu",
+    "O anel calcificou",
+    "As comissuras fundiram",
+    "A corda está curta"
    ],
    "correta": 0,
-   "explicacao": "Com insuficiência mitral.",
+   "explicacao": "O **movimento anterior sistólico** estreita a saída e abre a mitral: jato para **trás**. Gradiente **de 30 mmHg** ou mais: obstrutiva. **Desidratação** piora. **50** ou mais: tratar.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Localização típica do realce tardio na CMH:",
+   "enunciado": "Realce em placas nos pontos onde o VD toca o septo, em parede de 21 mm. E se a parede fosse normal, com VD grande?",
    "opcoes": [
-    "Pontos de inserção do VD e segmentos mais hipertrofiados",
-    "Subendocárdio difuso",
-    "Subepicárdio lateral apenas",
-    "Pericárdio"
+    "Hipertrófica; hipertensão pulmonar",
+    "Primeiro, infarto; segundo, miocardite",
+    "Primeiro, amiloide; segundo, Fabry",
+    "Os dois são infarto",
+    "Os dois são sarcoidose"
    ],
    "correta": 0,
-   "explicacao": "Mesomiocárdico irregular.",
+   "explicacao": "Na **hipertrófica**, o realce está nos pontos de **inserção** e nas áreas mais **grossas**. Na **hipertensão pulmonar**, a tensão do **VD** marca os mesmos pontos. **Extensão** prevê risco.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "A figura mostra hipertrofia ventricular e realce tardio na doença de Fabry. Localização típica do realce na Fabry:",
+   "enunciado": "Observe a RM: parede grossa com realce na base inferolateral. Que outros sinais no homem jovem confirmam a suspeita?",
    "opcoes": [
-    "Parede inferolateral basal",
-    "Septo apical",
-    "Ventrículo direito livre",
-    "Átrio esquerdo"
+    "Dor nas mãos, córnea e rim",
+    "Pele elástica e lente deslocada",
+    "Bócio e tremor",
+    "Diarreia e rubor",
+    "Úlcera genital e uveíte"
    ],
    "correta": 0,
-   "explicacao": "Com T1 baixo.",
+   "explicacao": "A doença de **Fabry** é ligada ao **X** (alfa-galactosidase). **T1 baixo** aparece antes. **Miocardite** realça no mesmo local, mas **sem** hipertrofia. Existe **reposição** da enzima.",
    "ref": "Webb & Higgins — Doenças do miocárdio",
    "img": {
     "src": "img/rm_fabry_hipertrofia_realce.jpg",
@@ -167,27 +180,29 @@
    }
   },
   {
-   "enunciado": "Achado que favorece coração de atleta sobre CMH:",
+   "enunciado": "Remador com parede de 13 mm e cavidade grande. Após 3 meses parado, mede 10 mm. O que isso apoia?",
    "opcoes": [
-    "Regressão com destreino e ausência de realce",
-    "Espessura de 20 mm",
-    "SAM com obstrução",
-    "Realce nos pontos de inserção"
+    "Coração de atleta",
+    "Hipertrófica",
+    "Amiloidose",
+    "Fabry",
+    "Hipertensão"
    ],
    "correta": 0,
-   "explicacao": "Cavidade dilatada, hipertrofia leve.",
+   "explicacao": "**Atleta**: cavidade **grande**, parede igual, **T1** normal, **sem** realce, **regride**. **Hipertrófica**: cavidade **pequena**, parede desigual, **realce** e história da família.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "A RM da figura compara cardiomiopatia dilatada com coração normal. Achado típico da CMD:",
+   "enunciado": "Observe os corações. No dilatado, que valor da RM muda a indicação de desfibrilador?",
    "opcoes": [
-    "Cavidade dilatada com fração de ejeção reduzida",
-    "Hipertrofia septal de 20 mm",
-    "Balonamento apical transitório",
-    "Espessamento pericárdico"
+    "Ejeção abaixo de 35%",
+    "Ejeção abaixo de 60%",
+    "Átrio de 40 mm",
+    "Septo de 9 mm",
+    "Frequência de 80"
    ],
    "correta": 0,
-   "explicacao": "Paredes finas ou normais.",
+   "explicacao": "Na **dilatada**, volume **alto** e ejeção **baixa**. **35% ou menos** após **3 meses** de tratamento pesa. **Realce** do septo aumenta o risco mesmo com ejeção melhor. Excluir **coronária**.",
    "ref": "Webb & Higgins — Doenças do miocárdio",
    "img": {
     "src": "img/rm_cardiomiopatia_dilatada_normal.jpg",
@@ -198,63 +213,68 @@
    }
   },
   {
-   "enunciado": "Na cardiomiopatia dilatada, realce mesomiocárdico linear septal indica:",
+   "enunciado": "Duas pessoas com cardiomiopatia dilatada e ejeção de 40%: só uma tem linha de realce no septo. Quem tem mais risco de morte súbita?",
    "opcoes": [
-    "Maior risco de arritmia e morte súbita",
-    "Etiologia isquêmica",
-    "Achado benigno",
-    "Amiloidose"
+    "A que tem realce",
+    "A que não tem",
+    "Igual",
+    "Nenhuma",
+    "A mais jovem"
    ],
    "correta": 0,
-   "explicacao": "Independente da fração de ejeção.",
+   "explicacao": "A **fibrose** no meio do septo é substrato para **reentrada**. O risco é **independente** da ejeção. Pode indicar gene de alto risco (**LMNA, FLNC**). Entra na ESC **2023**.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Ausência de realce subendocárdico em território coronariano em VE dilatado ajuda a:",
+   "enunciado": "VE dilatado, sem realce algum na RM. Isso afasta doença das coronárias?",
    "opcoes": [
-    "Afastar cardiomiopatia isquêmica",
-    "Confirmar infarto",
-    "Diagnosticar Fabry",
-    "Diagnosticar pericardite"
+    "Torna infarto pouco provável",
+    "Confirma três artérias doentes",
+    "Confirma miocardite",
+    "Não informa nada",
+    "Confirma ferro"
    ],
    "correta": 0,
-   "explicacao": "Ou angio-TC de coronárias.",
+   "explicacao": "**Sem** realce subendocárdico: causa **isquêmica** é improvável, mas miocárdio **hibernante** pode não ter cicatriz. **Angio-TC** confirma. Realce de infarto pode ser só **coincidência**.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Na cardiomiopatia arritmogênica do VD, é critério de RM:",
+   "enunciado": "RM: gordura na parede do VD, com movimento e volume normais, em homem de 60 anos. Isso é cardiomiopatia arritmogênica?",
    "opcoes": [
-    "Acinesia/discinesia regional do VD com dilatação ou disfunção do VD",
-    "Gordura intramiocárdica isolada",
-    "Hipertrofia septal",
-    "Realce subendocárdico do VE"
+    "Não; gordura isolada não conta",
+    "Sim; gordura define",
+    "Sim; pela idade",
+    "Não; exige cálcio",
+    "Sim; basta o ECG normal"
    ],
    "correta": 0,
-   "explicacao": "Gordura isolada não é critério.",
+   "explicacao": "É preciso **acinesia, discinesia** ou contração fora de tempo **com** VD dilatado ou ejeção **reduzida**. Gordura no VD é comum em **idosos** e **obesos**. Há forma do **VE**.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Nova categoria introduzida pela ESC 2023:",
+   "enunciado": "RM: VE de tamanho normal, ejeção de 48%, realce em anel subepicárdico, sem doença coronária. Que categoria da ESC (2023) se aplica?",
    "opcoes": [
-    "Cardiomiopatia ventricular esquerda não dilatada",
-    "Cardiomiopatia de Takotsubo",
-    "Não compactação",
-    "Cardiomiopatia restritiva"
+    "VE não dilatado",
+    "Dilatada",
+    "Restritiva",
+    "Hipertrófica",
+    "Não compactada"
    ],
    "correta": 0,
-   "explicacao": "Arbelo 2023.",
+   "explicacao": "A **cardiomiopatia do VE não dilatado** tem **cicatriz** não isquêmica ou disfunção **sem** dilatação. Realce em **anel**: genes **DSP, FLNC**: risco de arritmia.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "A cintilografia da figura mostra amiloidose cardíaca. Captação cardíaca grau 2-3 com cadeia leve monoclonal negativa permite diagnosticar:",
+   "enunciado": "Observe a cintilografia óssea com o coração mais intenso que as costelas. Antes de dizer que é transtirretina, que exames são obrigatórios?",
    "opcoes": [
-    "Amiloidose por transtirretina (ATTR) sem biópsia",
-    "Amiloidose AL",
-    "Sarcoidose",
-    "Miocardite"
+    "Cadeias leves e imunofixação",
+    "TSH e cortisol",
+    "Troponina e D-dímero",
+    "Colesterol e glicose",
+    "ANCA e fator reumatoide"
    ],
    "correta": 0,
-   "explicacao": "Pirofosfato/difosfonatos.",
+   "explicacao": "Grau **2 ou 3** **sem** proteína monoclonal: **ATTR**, sem biópsia. **AL** também pode captar: é **urgência** de hematologia. Confirmar no **SPECT** que é miocárdio, e não sangue.",
    "ref": "Webb & Higgins — Doenças do miocárdio",
    "img": {
     "src": "img/cintilografia_amiloidose_cardiaca.jpg",
@@ -265,99 +285,107 @@
    }
   },
   {
-   "enunciado": "Na amiloidose cardíaca, são achados comuns:",
+   "enunciado": "Idoso: RM com paredes grossas nos dois ventrículos, septo entre os átrios de 9 mm, derrames. Que cirurgia nas mãos ele pode ter tido?",
    "opcoes": [
-    "Septo interatrial e valvas espessados, átrios dilatados, derrames",
-    "Cavidade dilatada com paredes finas",
-    "Aneurisma apical isolado",
-    "Gordura no VD"
+    "Túnel do carpo",
+    "Dedo amputado na infância",
+    "Fratura do punho",
+    "Gânglio",
+    "Sindactilia"
    ],
    "correta": 0,
-   "explicacao": "Hipertrofia concêntrica biventricular.",
+   "explicacao": "A **amiloidose** por transtirretina deposita-se no **ligamento do carpo**, anos antes. **Estenose do canal lombar** e ruptura do **bíceps** também. Septo e **valvas** espessos.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Dificuldade de anular o miocárdio no inversion time do realce tardio sugere:",
+   "enunciado": "Realce tardio: não se acha tempo que deixe o miocárdio preto; ele fica preto antes do sangue. O que significa?",
    "opcoes": [
+    "Muito contraste no miocárdio",
+    "Pouca dose de contraste",
+    "Arritmia",
+    "Aparelho com defeito",
+    "Contraste fora da veia"
+   ],
+   "correta": 0,
+   "explicacao": "Na **amiloidose**, o contraste **retém** no interstício e sai rápido do **sangue**: a ordem se **inverte**. A técnica **sensível à fase** ajuda. Medir o **volume extracelular**.",
+   "ref": "Webb & Higgins — Doenças do miocárdio"
+  },
+  {
+   "enunciado": "Mulher de 42 anos com bloqueio AV total e realce no septo basal que passa ao VD. A TC mostra linfonodos nos dois hilos. O que é?",
+   "opcoes": [
+    "Sarcoidose",
+    "Infarto",
     "Amiloidose",
+    "Chagas",
+    "Fabry"
+   ],
+   "correta": 0,
+   "explicacao": "**Bloqueio** em **menos de 60 anos** pede sarcoidose. Realce em **placas**, base do **septo**, no **meio** ou fora. **PET** mostra atividade. **Desfibrilador** é muitas vezes indicado.",
+   "ref": "Webb & Higgins — Doenças do miocárdio"
+  },
+  {
+   "enunciado": "PET para sarcoidose do coração: captação igual em toda a parede do VE, após café com açúcar. O que dizer?",
+   "opcoes": [
+    "Preparo falhou; repetir",
+    "Sarcoidose difusa",
     "Miocardite viral",
-    "Takotsubo",
-    "Fabry"
+    "Exame normal; excluir",
+    "Infarto antigo"
    ],
    "correta": 0,
-   "explicacao": "Miocárdio anula antes do sangue.",
+   "explicacao": "O coração usa **glicose**: precisa de dieta com **gordura**, **sem** carboidrato, e **jejum**. **Focal**: inflamação. **Falha na perfusão** com captação: ativa. Serve para **seguir** o corticoide.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Sarcoidose cardíaca tipicamente realça:",
+   "enunciado": "Três pacientes com transfusões: T2* de 8, 16 e 34 ms. Qual o risco de insuficiência cardíaca?",
    "opcoes": [
-    "Septo basal e parede lateral, com VD, em placas mesomiocárdicas/subepicárdicas",
-    "Subendocárdio difuso",
-    "Apenas o ápice",
-    "Apenas o pericárdio"
+    "Alto, com ferro, sem ferro",
+    "Sem ferro, com ferro, alto",
+    "Alto, alto, com ferro",
+    "Todos sem ferro",
+    "Com ferro, sem ferro, alto"
    ],
    "correta": 0,
-   "explicacao": "PET com FDG para atividade.",
+   "explicacao": "**Menor que 10**: alto risco. **10 a 20**: ferro leve a moderado. **Acima de 20**: sem ferro relevante. Quanto **mais** ferro, **mais curto** o T2*. Repetir a cada **ano**.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Exame que mostra inflamação ativa na sarcoidose cardíaca e orienta tratamento:",
+   "enunciado": "Mulher de área tropical: ponta do VE fechada, com realce fino do endocárdio e trombo por cima. Que exame de sangue pedir?",
    "opcoes": [
-    "PET com FDG com preparo dietético",
-    "Cintilografia com pirofosfato",
-    "Radiografia",
-    "Angio-TC de coronárias"
+    "Eosinófilos",
+    "Troponina",
+    "Creatinina",
+    "TSH",
+    "Ácido úrico"
    ],
    "correta": 0,
-   "explicacao": "Suprimir captação fisiológica.",
+   "explicacao": "O sinal das **três camadas** marca **endomiocardiofibrose** ou síndrome **hipereosinofílica**. Hipertrofia **apical**: sem trombo e sem realce **endocárdico**. Átrios **enormes**.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Valor de T2* miocárdico associado a alto risco de insuficiência cardíaca na sobrecarga de ferro:",
+   "enunciado": "Homem com melanoma, 3 semanas após a segunda dose de imunoterapia: fadiga, troponina alta e pálpebra caída. O que há, e por que a RM normal não basta?",
    "opcoes": [
-    "Menos de 10 ms",
-    "Mais de 40 ms",
-    "Entre 30 e 40 ms",
-    "Qualquer valor"
+    "Miocardite; ela pode falhar",
+    "Infarto; ela não vê infarto",
+    "Metástase; ela não vê tumor",
+    "Embolia; ela não vê vaso",
+    "Takotsubo; ela não vê edema"
    ],
    "correta": 0,
-   "explicacao": "Abaixo de 20 ms já indica depósito.",
+   "explicacao": "A miocardite por **inibidor de checkpoint** é rara e **grave**, nos primeiros **3 meses**. Pode vir com **miosite e miastenia**. Suspender e dar **corticoide**; **biópsia** na dúvida.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Padrão de 'três camadas' (miocárdio, endocárdio realçado e trombo) no ápice sugere:",
+   "enunciado": "Observe a ventriculografia após estresse. Que exame não pode faltar antes do diagnóstico?",
    "opcoes": [
-    "Endomiocardiofibrose/síndrome hipereosinofílica",
-    "CMH apical",
-    "Takotsubo",
-    "Fabry"
+    "Coronariografia",
+    "Cintilografia óssea",
+    "Doppler das pernas",
+    "TC do crânio",
+    "Espirometria"
    ],
    "correta": 0,
-   "explicacao": "Obliteração apical.",
-   "ref": "Webb & Higgins — Doenças do miocárdio"
-  },
-  {
-   "enunciado": "Miocardite pode ser causada por:",
-   "opcoes": [
-    "Inibidores de checkpoint imunológico",
-    "Estatinas",
-    "Betabloqueadores",
-    "Diuréticos"
-   ],
-   "correta": 0,
-   "explicacao": "Miocardite grave e precoce.",
-   "ref": "Webb & Higgins — Doenças do miocárdio"
-  },
-  {
-   "enunciado": "A ventriculografia da figura mostra balonamento apical com acinesia em mulher após estresse emocional. Diagnóstico:",
-   "opcoes": [
-    "Cardiomiopatia de Takotsubo",
-    "Infarto anterior extenso com coronária ocluída",
-    "CMH apical",
-    "Aneurisma chagásico"
-   ],
-   "correta": 0,
-   "explicacao": "Coronárias sem obstrução.",
+   "explicacao": "O **Takotsubo** imita **infarto**: coronárias **sem** obstrução culpada e movimento que passa de **um** território. **Recupera** em semanas. **Feocromocitoma** também causa.",
    "ref": "Webb & Higgins — Doenças do miocárdio",
    "img": {
     "src": "img/ventriculografia_takotsubo.jpg",
@@ -368,87 +396,94 @@
    }
   },
   {
-   "enunciado": "Na RM da cardiomiopatia de Takotsubo, espera-se:",
+   "enunciado": "Dor no peito e ponta parada na cine: RM com edema transmural da ponta e sem realce. E se houvesse realce subendocárdico?",
    "opcoes": [
-    "Edema no território disfuncional sem realce tardio significativo",
-    "Realce transmural em território da DA",
-    "Realce subendocárdico difuso",
-    "Gordura no VD"
+    "Primeiro, Takotsubo; segundo, infarto",
+    "Primeiro, infarto; segundo, Takotsubo",
+    "Os dois infarto",
+    "Os dois Takotsubo",
+    "Primeiro, amiloide; segundo, infarto"
    ],
    "correta": 0,
-   "explicacao": "Diferencia de infarto e miocardite.",
+   "explicacao": "No **Takotsubo**, há **edema** e quase nenhuma **necrose**. **Infarto**: realce em território. **Miocardite**: realce **subepicárdico**. Repetir em **3 meses** mostra a volta.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Padrão mais comum da Takotsubo:",
+   "enunciado": "Mulher de 66 anos: base do VE parada e ponta que contrai bem, coronárias normais, tumor da adrenal. O que ocorreu?",
    "opcoes": [
-    "Apical",
-    "Basal invertido",
-    "Focal",
-    "Médio-ventricular"
+    "Takotsubo invertido",
+    "Infarto inferior",
+    "Hipertrófica apical",
+    "Miocardite viral",
+    "Chagas"
    ],
    "correta": 0,
-   "explicacao": "Balonamento apical.",
+   "explicacao": "A forma **apical** é a mais comum (cerca de **80%**). A **basal** (invertida) aparece em mais **jovens** e com excesso de **catecolaminas**, como no **feocromocitoma**.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Critério clássico de RM para não compactação do VE:",
+   "enunciado": "RM em diástole: camada trabeculada de 14 mm e compacta de 5. Em outro, 9 e 5. Quem passa do critério clássico?",
    "opcoes": [
-    "Relação não compactado/compactado > 2,3 em diástole",
-    "Espessura septal > 15 mm",
-    "T1 baixo",
-    "Realce subendocárdico"
+    "O primeiro",
+    "O segundo",
+    "Os dois",
+    "Nenhum",
+    "Depende da sístole"
    ],
    "correta": 0,
-   "explicacao": "Petersen.",
+   "explicacao": "14 ÷ 5 = **2,8**; 9 ÷ 5 = **1,8**. Critério de RM: **acima de 2,3** na **diástole**. Muitas pessoas **normais** passam dele: só tem peso com **disfunção**, família ou arritmia.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Hipertrabeculação do VE também é encontrada em:",
+   "enunciado": "Gestante sem sintomas, ejeção normal, com muitas trabéculas no VE. Qual a conduta?",
    "opcoes": [
-    "Atletas, gestantes e doença falciforme",
-    "Somente em doença genética grave",
-    "Idosos com Fabry",
-    "Nunca em pessoas saudáveis"
+    "Não rotular como doença",
+    "Desfibrilador",
+    "Transplante",
+    "Anticoagular sempre",
+    "Interromper a gestação"
    ],
    "correta": 0,
-   "explicacao": "Fenótipo, não doença isolada.",
+   "explicacao": "A trabeculação aumenta com **sobrecarga** de volume: **gestação, atleta, falciforme**, e pode **regredir**. A ESC 2023 trata como **traço**, não doença própria. Rever após o parto.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Na cardiomiopatia chagásica, achado típico é:",
+   "enunciado": "Homem do interior da Bahia com AVC. VE com dilatação em dedo de luva na ponta e coronárias normais. Qual o exame de sangue, e qual o achado no abdome?",
    "opcoes": [
-    "Aneurisma apical do VE e alterações inferolaterais basais",
-    "Hipertrofia septal assimétrica",
-    "T1 baixo",
-    "Gordura no VD isolada"
+    "Sorologia; cólon dilatado",
+    "Ferritina; fígado escuro",
+    "Eosinófilos; baço grande",
+    "Cadeia leve; rim grande",
+    "ECA; linfonodos"
    ],
    "correta": 0,
-   "explicacao": "Realce no ápice e inferolateral.",
+   "explicacao": "A cardiopatia **chagásica** faz **aneurisma apical** com **trombo**. **Bloqueio de ramo direito** com hemibloqueio. **Megacólon** e **megaesôfago**. Septo costuma ser **poupado**.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "O realce tardio na cardiomiopatia chagásica:",
+   "enunciado": "Chagas com ejeção de 50%: a RM mostra realce em 12% da massa, em parte transmural. Que valor tem isso?",
    "opcoes": [
-    "Pode ser transmural e simular infarto; sua extensão tem valor prognóstico",
-    "Nunca ocorre",
-    "É sempre subendocárdico difuso",
-    "Restringe-se ao VD"
+    "Aumenta o risco de arritmia e morte",
+    "Prova infarto por coronária",
+    "Não tem valor",
+    "Indica cura",
+    "Indica fase aguda"
    ],
    "correta": 0,
-   "explicacao": "Padrões variados.",
+   "explicacao": "A **fibrose** surge antes da queda da ejeção e prevê **arritmia ventricular**. Padrão **variado**: transmural, meio ou fora; **ponta** e **inferolateral**. Pode simular **infarto**.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "A TC da figura mostra espessamento gorduroso do septo interatrial poupando a fossa oval. Diagnóstico:",
+   "enunciado": "Observe a gordura em forma de halter no septo entre os átrios. O que explica a cintura no meio?",
    "opcoes": [
-    "Hipertrofia lipomatosa do septo interatrial",
-    "Lipossarcoma cardíaco",
-    "Mixoma",
-    "Trombo atrial"
+    "A fossa oval é poupada",
+    "O tumor é duplo",
+    "O trombo se dividiu",
+    "A veia cruza o local",
+    "O artefato do ECG"
    ],
    "correta": 0,
-   "explicacao": "Benigna.",
+   "explicacao": "A hipertrofia **lipomatosa** tem mais de **20 mm** e poupa a **fossa oval**. **Lipoma**: redondo, com cápsula. **Mixoma**: nasce **na** fossa. Associa-se a idade e **obesidade**. Não operar.",
    "ref": "Webb & Higgins — Doenças do miocárdio",
    "img": {
     "src": "img/tc_hipertrofia_lipomatosa_septo_interatrial.jpg",
@@ -459,63 +494,68 @@
    }
   },
   {
-   "enunciado": "Hipertrofia lipomatosa do septo interatrial pode:",
+   "enunciado": "PET oncológico: foco quente no septo entre os átrios, que na TC é gordura. O que é?",
    "opcoes": [
-    "Captar FDG na PET (gordura marrom)",
-    "Infiltrar o pericárdio",
-    "Causar metástases",
-    "Acometer a fossa oval"
+    "Gordura marrom",
+    "Metástase",
+    "Mixoma",
+    "Trombo",
+    "Linfoma"
    ],
    "correta": 0,
-   "explicacao": "Armadilha na PET.",
+   "explicacao": "A hipertrofia **lipomatosa** pode ter **gordura marrom**, que capta **FDG**. Correlacionar com a **TC**: densidade negativa. Ambiente **aquecido** reduz. Evita biópsia.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Gordura intramiocárdica subendocárdica em território coronariano na TC sugere:",
+   "enunciado": "TC de tórax sem sincronização: faixa de -40 UH sob o endocárdio da parede anterior, fina. O que contar ao clínico?",
    "opcoes": [
-    "Infarto antigo",
-    "Cardiomiopatia arritmogênica",
-    "Fabry",
-    "Miocardite aguda"
+    "Provável infarto antigo",
+    "Lipoma",
+    "Trombo novo",
+    "Displasia do VD",
+    "Variante do atleta"
    ],
    "correta": 0,
-   "explicacao": "Sequela.",
+   "explicacao": "**Gordura subendocárdica** em **território** e parede **fina** é cicatriz de infarto. Gordura no **VD** com parede normal: idade. **Arritmogênica**: subepicárdica, com disfunção.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Cardiotoxicidade por antraciclinas é acompanhada por:",
+   "enunciado": "Mulher em uso de antraciclina: ejeção de 62% antes e 49% após 4 meses, sem sintomas. O que dizer?",
    "opcoes": [
-    "Fração de ejeção seriada (eco ou RM)",
-    "Escore de cálcio",
-    "Cintilografia óssea",
-    "Radiografia"
+    "Há cardiotoxicidade",
+    "Variação normal",
+    "Há infarto",
+    "Há miocardite viral",
+    "É cedo para medir"
    ],
    "correta": 0,
-   "explicacao": "Seguimento em série.",
+   "explicacao": "Queda de **10 pontos** ou mais para **menos de 50%**. **Strain** muda antes. Usar o **mesmo** método sempre; a **RM** é a mais reproduzível. **Trastuzumabe**: costuma ser reversível.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Diretrizes ESC 2025 de miocardite e pericardite caracterizam-se por:",
+   "enunciado": "Paciente com pericardite e troponina alta. Por que a diretriz ESC de 2025 trata as duas doenças juntas?",
    "opcoes": [
-    "Ser a primeira diretriz conjunta para as duas doenças",
-    "Excluir a RM",
-    "Tratar apenas de pericardite",
-    "Tratar apenas de crianças"
+    "Podem coexistir",
+    "São sempre a mesma doença",
+    "Usam o mesmo antibiótico",
+    "Não têm tratamento",
+    "Só afetam crianças"
    ],
    "correta": 0,
-   "explicacao": "Schulz-Menger 2025.",
+   "explicacao": "É a **primeira** conjunta (Schulz-Menger, 2025). **Miopericardite**: pericardite com lesão do músculo. A **RM** mostra **edema** e **realce** dos dois. Reduz a necessidade de biópsia.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   },
   {
-   "enunciado": "Miocardite é um dos diagnósticos possíveis do:",
+   "enunciado": "Mulher de 45 anos com infarto sem obstrução nas coronárias. Por que pedir RM em poucos dias?",
    "opcoes": [
-    "MINOCA (infarto com coronárias sem obstrução)",
-    "STEMI com oclusão",
-    "Dissecção aórtica",
-    "TEP"
+    "Muda o diagnóstico",
+    "Mede o cálcio da artéria",
+    "Mostra o stent",
+    "Substitui o ECG",
+    "Confirma embolia"
    ],
    "correta": 0,
-   "explicacao": "Troponina alta com coronárias normais.",
+   "explicacao": "**MINOCA** é ponto de partida: a RM separa **miocardite, Takotsubo e infarto** real por placa rota ou espasmo. Melhor nas primeiras **2 semanas**, antes de o edema sumir.",
    "ref": "Webb & Higgins — Doenças do miocárdio"
   }
  ],

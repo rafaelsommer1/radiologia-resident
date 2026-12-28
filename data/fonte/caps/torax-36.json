@@ -4,75 +4,81 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Massas cardíacas e paracardíacas.\n- Sauter JL, Dacic S, Galateau-Salle F, et al. The 2021 WHO classification of tumors of the pleura: advances since the 2015 classification. J Thorac Oncol. 2022;17(5):608-622. doi:10.1016/j.jtho.2021.12.014\n- Maleszewski JJ, Basso C, Burke A, et al. Dataset for the reporting of neoplasms of the heart, pericardium, and great vessels: recommendations from the ICCR. Virchows Arch. 2023;482(2):303-309. doi:10.1007/s00428-022-03473-7\n- Tyebally S, Chen D, Bhattacharyya S, et al. Cardiac tumors: JACC CardioOncology state-of-the-art review. JACC CardioOncol. 2020;2(2):293-311. doi:10.1016/j.jaccao.2020.05.009\n",
  "questoes": [
   {
-   "enunciado": "As 'massas' cardíacas mais comuns na prática são:",
+   "enunciado": "Laudo de eco sugere massa no coração em mulher sem câncer. Antes de pensar em tumor primário, o que é mais comum?",
    "opcoes": [
-    "Pseudomassas, trombos e metástases",
-    "Mixomas",
-    "Sarcomas",
-    "Linfomas primários"
+    "Trombo",
+    "Mixoma com haste",
+    "Sarcoma",
+    "Linfoma",
+    "Fibroma"
    ],
    "correta": 0,
-   "explicacao": "Primários são raros.",
+   "explicacao": "Ordem: **pseudomassas, trombo, vegetação, metástase** e só depois **primários** (raros). **Contexto**: arritmia, cateter, infarto, câncer. A **RM** dá o tecido.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Proporção aproximada de tumores cardíacos primários benignos:",
+   "enunciado": "Tumor primário do coração em 40 adultos. Quantos serão benignos, e qual o mais comum?",
    "opcoes": [
-    "Cerca de três quartos",
-    "Cerca de 10%",
-    "Todos",
-    "Nenhum"
+    "30; mixoma",
+    "10; mixoma",
+    "30; lipoma",
+    "20; rabdomioma",
+    "38; fibroma"
    ],
    "correta": 0,
-   "explicacao": "Maioria benigna.",
+   "explicacao": "Cerca de **75%** (40 × 0,75). **Mixoma** no adulto; **rabdomioma** na criança. Malignos: **sarcoma**. O benigno também pode **matar**: êmbolo, obstrução, arritmia.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Estrutura do átrio direito entre as veias cavas que pode simular massa:",
+   "enunciado": "Eco: saliência na parede de trás do átrio direito, entre as cavas. RM com sinal igual ao miocárdio em todas as sequências. O que é?",
    "opcoes": [
     "Crista terminal",
-    "Banda moderadora",
-    "Crista cumarínica",
-    "Fossa oval"
+    "Trombo",
+    "Mixoma",
+    "Metástase",
+    "Vegetação"
    ],
    "correta": 0,
-   "explicacao": "Variante normal.",
+   "explicacao": "A **crista terminal** é músculo **normal**. Outras: rede de **Chiari**, valva de **Eustáquio**. Mesmo **sinal** e realce do músculo, e **contrai** com ele. **Evita** cirurgia.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "A crista cumarínica (coumadin ridge) localiza-se entre:",
+   "enunciado": "TC: saliência com ponta redonda entre a aurícula esquerda e a veia superior esquerda. Por que o nome lembra um anticoagulante?",
    "opcoes": [
-    "Apêndice atrial esquerdo e veia pulmonar superior esquerda",
-    "Veias cavas",
-    "Valva aórtica e mitral",
-    "VD e VE"
+    "Imitava um trombo",
+    "O remédio a dissolve",
+    "O remédio a causa",
+    "Só surge em quem toma",
+    "Contém o remédio"
    ],
    "correta": 0,
-   "explicacao": "Simula trombo.",
+   "explicacao": "A crista da **varfarina** (coumadin) é dobra **normal**, com gordura e o ligamento de **Marshall**. **Trombo**: **dentro** da aurícula, falha na fase **tardia**.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "A massa intracardíaca mais comum é:",
+   "enunciado": "Massa no átrio direito de paciente com cateter de quimioterapia há 4 meses, sem realce. O que é mais provável?",
    "opcoes": [
     "Trombo",
     "Mixoma",
-    "Lipoma",
-    "Fibroelastoma"
+    "Angiossarcoma",
+    "Metástase",
+    "Lipoma"
    ],
    "correta": 0,
-   "explicacao": "Contexto clínico.",
+   "explicacao": "O **trombo** é a massa **mais comum**. Junto a **cateter**, ponta no átrio. **Sem realce** na primeira passagem e tarde. **Metástase** realça. Trombo **antigo** pode realçar na borda.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "A TC da figura mostra falha de enchimento no apêndice atrial esquerdo em paciente com fibrilação atrial. Para diferenciar trombo de mistura incompleta, usa-se:",
+   "enunciado": "Observe a falha na aurícula. Na fase de 60 segundos, a densidade é de 45 UH, e a da aorta é de 180. O que é?",
    "opcoes": [
-    "Fase tardia",
-    "Escore de cálcio",
-    "Janela óssea",
-    "Reconstrução MIP"
+    "Trombo",
+    "Fluxo lento",
+    "Músculo pectíneo",
+    "Mixoma",
+    "Gordura"
    ],
    "correta": 0,
-   "explicacao": "Mistura desaparece; trombo persiste.",
+   "explicacao": "Na fase **tardia**, a **mistura** some; o **trombo** persiste **escuro**. Razão aurícula/aorta **abaixo de 0,75** sugere falha. **Cardioversão** adiada; anticoagular por semanas.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas",
    "img": {
     "src": "img/tc_trombo_apendice_atrial_esquerdo.jpg",
@@ -83,27 +89,29 @@
    }
   },
   {
-   "enunciado": "Trombo no ápice do VE associa-se principalmente a:",
+   "enunciado": "Infarto anterior há 10 dias. Eco sem contraste não vê trombo. A RM mostra. Onde está, e por que o eco falhou?",
    "opcoes": [
-    "Infarto anterior com aneurisma ou acinesia apical",
-    "Estenose mitral",
-    "CIA",
-    "Pericardite"
+    "Ponta; é mal vista",
+    "Base; há cálcio",
+    "Septo; há fluxo",
+    "Átrio; é fino",
+    "VD; é grande"
    ],
    "correta": 0,
-   "explicacao": "Também CMD e Chagas.",
+   "explicacao": "**Ponta parada** forma trombo em **1 a 2 semanas**. A **RM com realce** é a mais sensível; o eco com **contraste** melhora. Também em **Chagas**, dilatada e Takotsubo.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "A TC da figura mostra aneurisma apical do VE com material hipoatenuante aderido. Trata-se de:",
+   "enunciado": "Observe o aneurisma com material escuro aderido. Que forma do trombo tem mais risco de embolia?",
    "opcoes": [
-    "Trombo mural",
-    "Mixoma",
-    "Lipoma",
-    "Fibroma"
+    "Saliente e móvel",
+    "Plana e com cálcio",
+    "Em lâmina fina antiga",
+    "Aderida em toda a base",
+    "Endurecida com casca"
    ],
    "correta": 0,
-   "explicacao": "Sem realce.",
+   "explicacao": "O trombo **mural** é **hipodenso**, sem realce, sobre parede **parada**. **Saliente** e **móvel**: risco maior. Anticoagular por **3 meses** ou mais e repetir a imagem.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas",
    "img": {
     "src": "img/tc_aneurisma_apical_trombo.jpg",
@@ -114,27 +122,29 @@
    }
   },
   {
-   "enunciado": "Na RM, a técnica que melhor separa trombo de tumor é:",
+   "enunciado": "Massa no VE: realce tardio com tempo de inversão de 600 ms mostra a massa toda preta e o miocárdio cinza. O que é?",
    "opcoes": [
-    "Realce tardio com tempo de inversão longo",
-    "Cine SSFP apenas",
-    "Difusão",
-    "Angio-RM sem contraste"
+    "Trombo",
+    "Tumor sem vasos",
+    "Metástase",
+    "Gordura",
+    "Hemangioma"
    ],
    "correta": 0,
-   "explicacao": "Trombo fica preto.",
+   "explicacao": "Com tempo **longo**, só o tecido **sem** contraste fica preto: **trombo**. **Tumor** fica cinza ou claro. **Necrose** pode enganar. É a melhor técnica para trombo **pequeno**.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "A TC da figura mostra massa aderida a cabo de marca-passo no átrio direito. Diagnóstico mais provável:",
+   "enunciado": "Observe a massa no fio do marca-passo. Há febre e duas hemoculturas positivas. Como muda a hipótese?",
    "opcoes": [
-    "Trombo",
-    "Angiossarcoma",
+    "Vegetação",
+    "Trombo comum",
     "Mixoma",
+    "Metástase",
     "Lipoma"
    ],
    "correta": 0,
-   "explicacao": "Associado a dispositivo.",
+   "explicacao": "A imagem **não** separa trombo de **vegetação**. **Febre**, cultura e êmbolos sépticos no **pulmão** decidem. **PET** mostra infecção na loja e no fio: **retirar** o sistema.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas",
    "img": {
     "src": "img/tc_trombo_cabo_marcapasso_ad.jpg",
@@ -145,51 +155,55 @@
    }
   },
   {
-   "enunciado": "Metástases cardíacas em relação aos tumores primários são:",
+   "enunciado": "Em autópsias: 5 tumores primários do coração. Quantas metástases seriam esperadas?",
    "opcoes": [
-    "Muito mais frequentes (20-40 vezes)",
-    "Mais raras",
-    "Igualmente frequentes",
-    "Inexistentes"
+    "100 a 200",
+    "5 a 10",
+    "1 a 2",
+    "20 a 30",
+    "1.000"
    ],
    "correta": 0,
-   "explicacao": "Ordem de grandeza clássica.",
+   "explicacao": "Metástases são **20 a 40 vezes** mais comuns. Vias: **linfa, sangue**, contato e **veia**. O **pericárdio** é o local mais frequente. Muitas não dão sintoma.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Tumor que, proporcionalmente, mais metastatiza para o coração:",
+   "enunciado": "Entre 100 pacientes com cada câncer avançado, em qual o coração é mais atingido? E qual mais aparece na prática?",
    "opcoes": [
-    "Melanoma",
-    "Carcinoma de próstata",
-    "Carcinoma de tireoide",
-    "Glioblastoma"
+    "Melanoma; pulmão",
+    "Pulmão; melanoma",
+    "Próstata; mama",
+    "Cólon; rim",
+    "Tireoide; fígado"
    ],
    "correta": 0,
-   "explicacao": "Pulmão e mama em número absoluto.",
+   "explicacao": "O **melanoma** tem maior **proporção** (até metade ou mais nas autópsias). **Pulmão** e **mama** dominam em **número** porque são comuns. **Linfoma** também.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Carcinoma de células renais alcança o átrio direito tipicamente por:",
+   "enunciado": "Homem com massa no rim direito e massa no átrio direito. Que caminho liga as duas, e que órgão tem comportamento igual?",
    "opcoes": [
-    "Extensão pela veia cava inferior",
-    "Via linfática",
-    "Contiguidade pericárdica",
-    "Veias pulmonares"
+    "Veia cava inferior; fígado",
+    "Artéria aorta; baço",
+    "Linfáticos; pâncreas",
+    "Veia ázigos; tireoide",
+    "Pleura; pulmão"
    ],
    "correta": 0,
-   "explicacao": "Também hepatocelular.",
+   "explicacao": "O carcinoma **renal** cresce **dentro** da veia renal e cava. **Hepatocarcinoma** e adrenal também. Dizer o **nível**: abaixo, no fígado, no **átrio**: muda a cirurgia.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "A figura mostra lesão miocárdica de carcinoma de mama hipermetabólica na PET-CT. Trata-se de:",
+   "enunciado": "Observe a metástase no miocárdio vista no PET antes da TC. Que captação normal pode esconder ou simular essa lesão?",
    "opcoes": [
-    "Metástase miocárdica",
-    "Trombo brando",
-    "Lipoma",
-    "Hipertrofia lipomatosa"
+    "Do miocárdio",
+    "Do osso da costela",
+    "Do rim",
+    "Da bexiga",
+    "Do cérebro"
    ],
    "correta": 0,
-   "explicacao": "Visível na TC 5 meses depois.",
+   "explicacao": "O **VE** capta de forma variável, muitas vezes na parede **lateral** e papilares. **Dieta** sem açúcar suprime. **RM** confirma. Metástase no coração indica doença **ampla**.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas",
    "img": {
     "src": "img/pet_tc_metastase_miocardica_mama.jpg",
@@ -200,51 +214,55 @@
    }
   },
   {
-   "enunciado": "Trombo tumoral diferencia-se de trombo brando por:",
+   "enunciado": "Carcinoma do rim com material na cava. Que três sinais dizem que é tumor e não coágulo?",
    "opcoes": [
-    "Realce e captação de FDG",
-    "Ausência de realce",
-    "Densidade de gordura",
-    "Calcificação"
+    "Realce, vaso largo e FDG",
+    "Cálcio, vaso fino e FDG zero",
+    "Ar, vaso normal e febre",
+    "Gordura, vaso fino e dor",
+    "Nível, vaso normal e sangue"
    ],
    "correta": 0,
-   "explicacao": "Trombo brando não realça.",
+   "explicacao": "O trombo **tumoral** **realça**, **alarga** a veia e capta. **Coágulo** pode estar **junto**, mais abaixo. Separar evita ressecção incompleta e define **anticoagulação**.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Metástase cardíaca hiperintensa em T1 sem contraste sugere:",
+   "enunciado": "Homem com lesão retirada das costas há 6 anos. Massa no VD com T1 claro sem contraste, que não apaga com supressão de gordura. O que é?",
    "opcoes": [
     "Melanoma",
-    "Carcinoma de pulmão",
-    "Linfoma",
-    "Mama"
+    "Lipoma",
+    "Trombo antigo",
+    "Fibroma",
+    "Cisto"
    ],
    "correta": 0,
-   "explicacao": "Melanina.",
+   "explicacao": "A **melanina** encurta o **T1**. **Lipoma**: apaga na supressão. **Sangue** de semanas também é claro em T1. Metástase de melanoma **sem** pigmento não brilha.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Tumor cardíaco primário mais comum no adulto:",
+   "enunciado": "Mulher de 50 anos com febre, perda de peso, AVC e massa no átrio esquerdo. Por que não é logo câncer?",
    "opcoes": [
-    "Mixoma",
-    "Fibroelastoma",
-    "Angiossarcoma",
-    "Lipoma"
+    "Mixoma causa sintomas gerais",
+    "Câncer não emboliza",
+    "Câncer não dá febre",
+    "Mixoma é sempre silencioso",
+    "O AVC exclui tumor"
    ],
    "correta": 0,
-   "explicacao": "Átrio esquerdo.",
+   "explicacao": "O **mixoma** produz **interleucina-6**: febre, anemia e perda de peso. Tríade: **obstrução, êmbolo, sintomas gerais**. **Endocardite** é diferencial. Operar **logo**.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "A TC da figura mostra grande massa no átrio esquerdo, com densidade de 25-30 UH e derrames pleurais. Diagnóstico mais provável:",
+   "enunciado": "Observe a massa no átrio esquerdo. Que incômodo postural o paciente pode relatar?",
    "opcoes": [
-    "Mixoma atrial",
-    "Angiossarcoma",
-    "Trombo no apêndice",
-    "Lipoma"
+    "Falta de ar ao sentar",
+    "Dor ao engolir",
+    "Dor ao deitar que some em pé",
+    "Tosse ao comer",
+    "Câimbra ao andar"
    ],
    "correta": 0,
-   "explicacao": "Pedículo na fossa oval.",
+   "explicacao": "O **mixoma** com pedículo cai na **mitral** ao **sentar** ou ficar em pé: falta de ar, **síncope** e sopro que muda. **Baixa** densidade (gelatinoso), às vezes **cálcio**.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas",
    "img": {
     "src": "img/tc_mixoma_atrial_esquerdo.jpg",
@@ -255,27 +273,29 @@
    }
   },
   {
-   "enunciado": "O mixoma atrial esquerdo fixa-se tipicamente:",
+   "enunciado": "Duas massas no átrio esquerdo: A presa à fossa oval por haste; B presa à parede de trás, junto às veias. Qual é provável mixoma?",
    "opcoes": [
-    "Ao septo interatrial, junto à fossa oval",
-    "À parede posterior junto às veias pulmonares",
-    "À valva aórtica",
-    "Ao ápice do VE"
+    "A",
+    "B",
+    "As duas",
+    "Nenhuma",
+    "Só se houver cálcio"
    ],
    "correta": 0,
-   "explicacao": "Pedículo.",
+   "explicacao": "**Mixoma**: **septo**, **fossa oval**, haste, no átrio **esquerdo** em 75%. **B** sugere **sarcoma**: base larga e invasão de **veia**. **Trombo**: aurícula ou parede de trás.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Na RM da figura (mixoma), o sinal típico em T2 é:",
+   "enunciado": "Observe a RM. A massa é clara em T2 e realça de modo irregular. Como diferenciar de trombo?",
    "opcoes": [
-    "Hiperintenso (estroma mixoide)",
-    "Muito hipointenso",
-    "Igual à gordura",
-    "Sem sinal"
+    "O trombo não realça",
+    "O trombo é claro em T2",
+    "O trombo tem haste",
+    "O trombo fica na fossa oval",
+    "O trombo capta FDG"
    ],
    "correta": 0,
-   "explicacao": "Realce heterogêneo.",
+   "explicacao": "O **mixoma** tem matriz com muita **água**: **T2 alto**; áreas de **sangue** e **cálcio** escuras. Realce **heterogêneo**. A **cine** mostra a haste e a passagem pela **mitral**.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas",
    "img": {
     "src": "img/rm_mixoma.jpg",
@@ -286,243 +306,263 @@
    }
   },
   {
-   "enunciado": "Complexo de Carney associa-se a:",
+   "enunciado": "Homem de 26 anos com terceiro mixoma, agora no VD, e pintas escuras nos lábios. O que procurar em outros órgãos?",
    "opcoes": [
-    "Mixomas múltiplos e recorrentes, lentigos e endocrinopatias",
-    "Rabdomiomas",
-    "Fibromas",
-    "Angiossarcoma"
+    "Tumor da adrenal",
+    "Pólipos no cólon e osteomas",
+    "Cistos no pâncreas e no rim",
+    "Nódulos na retina e no osso",
+    "Neurofibromas e glioma"
    ],
    "correta": 0,
-   "explicacao": "Locais atípicos.",
+   "explicacao": "O complexo de **Carney** (**PRKAR1A**) é **dominante**: mixomas **múltiplos**, em local **atípico**, que **voltam**. **Cushing** por adrenal. Seguir com eco **todo ano**, e a família.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Tumor valvar mais comum:",
+   "enunciado": "Eco: nódulo de 8 mm que treme, na valva aórtica normal. Qual o tumor, e o que o tamanho tem a ver com cirurgia?",
    "opcoes": [
-    "Fibroelastoma papilar",
+    "Fibroelastoma; 1 cm",
+    "Mixoma; acima de 5 cm",
+    "Sarcoma; qualquer um",
+    "Lipoma; nunca",
+    "Rabdomioma; acima de 2 cm"
+   ],
+   "correta": 0,
+   "explicacao": "É o tumor de **valva** mais comum. Embolia ou coluna móvel à **esquerda**: **retirar**, em geral poupando a valva. **Lambl**: fio fino na borda, do idoso.",
+   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
+  },
+  {
+   "enunciado": "Massa pequena na valva aórtica: em A, na face voltada para a aorta; em B, na face do VE, com valva perfurada. O que são?",
+   "opcoes": [
+    "A fibroelastoma; B vegetação",
+    "A vegetação; B fibroelastoma",
+    "Os dois vegetação",
+    "Os dois fibroelastoma",
+    "A trombo; B mixoma"
+   ],
+   "correta": 0,
+   "explicacao": "O **fibroelastoma** fica na face **aórtica** (ou **atrial** da mitral), sem destruir. A **vegetação** fica no lado de **menor** pressão do jato, com **destruição** e febre.",
+   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
+  },
+  {
+   "enunciado": "US de 28 semanas: três nódulos claros na parede dos ventrículos do feto. O que são, e o que acontece após o nascimento?",
+   "opcoes": [
+    "Rabdomiomas; diminuem",
+    "Mixomas; embolizam",
+    "Fibromas; crescem",
+    "Teratomas; rompem",
+    "Sarcomas; invadem"
+   ],
+   "correta": 0,
+   "explicacao": "O **rabdomioma** é o mais comum em **feto e criança**: **múltiplo**, regride na infância. Operar só se **obstrui** ou dá **arritmia**. **Everolimo** é opção.",
+   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
+  },
+  {
+   "enunciado": "Recém-nascido com três massas no coração. Que RM pedir, e o que buscar?",
+   "opcoes": [
+    "Crânio; túberes e nódulos",
+    "Coluna; disrafismo",
+    "Joelho; tumor",
+    "Fígado; ferro",
+    "Pelve; cisto"
+   ],
+   "correta": 0,
+   "explicacao": "**Rabdomiomas** múltiplos: **esclerose tuberosa** em mais de **80%**. **Túberes** e nódulos **subependimários**. Os do coração podem ser o **primeiro** sinal, no pré-natal.",
+   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
+  },
+  {
+   "enunciado": "Criança de 3 anos: massa única de 5 cm no septo, com cálcio, escura em T2 e muito clara no realce tardio. Que síndrome lembrar?",
+   "opcoes": [
+    "Gorlin",
+    "Esclerose tuberosa",
+    "Carney",
+    "Marfan",
+    "Down"
+   ],
+   "correta": 0,
+   "explicacao": "O **fibroma** é **único**, dentro da parede, com **cálcio**, e **não** regride: arritmia. Síndrome de **Gorlin** (**PTCH1**): carcinomas de pele, cistos da mandíbula. **Rabdomioma**: múltiplo, sem cálcio.",
+   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
+  },
+  {
+   "enunciado": "Massa no átrio direito clara em T1, escura com supressão de gordura e sem realce. Que achado levantaria lipossarcoma?",
+   "opcoes": [
+    "Partes sólidas com realce",
+    "Cápsula fina",
+    "Tamanho de 4 cm",
+    "Densidade de -100 UH",
+    "Falta de sintomas"
+   ],
+   "correta": 0,
+   "explicacao": "O **lipoma** é gordura **igual** em tudo, com **cápsula**. **Hipertrofia lipomatosa**: sem cápsula e poupa a **fossa oval**. **Lipossarcoma** é raríssimo no coração.",
+   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
+  },
+  {
+   "enunciado": "Homem com pressão alta em crises: massa no sulco entre átrio e ventrículo, muito clara em T2, com realce intenso. O que é preciso antes de operar?",
+   "opcoes": [
+    "Bloqueio alfa",
+    "Biópsia por cateter",
+    "Quimioterapia",
+    "Antibiótico",
+    "Radioterapia"
+   ],
+   "correta": 0,
+   "explicacao": "O **paraganglioma** fica no teto do átrio **esquerdo**, **sulco** ou raiz dos vasos. Pode ter ramo das **coronárias**. **DOTATATE** e metanefrinas. Gene **SDH**.",
+   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
+  },
+  {
+   "enunciado": "Homem de 40 anos: massa de 8 cm no átrio direito com derrame de sangue e nódulos nos pulmões. Qual o tumor?",
+   "opcoes": [
+    "Angiossarcoma",
     "Mixoma",
     "Lipoma",
-    "Fibroma"
+    "Fibroelastoma",
+    "Paraganglioma"
    ],
    "correta": 0,
-   "explicacao": "Pequeno, embólico.",
+   "explicacao": "O **angiossarcoma** é o **sarcoma** mais comum do coração no adulto: átrio **direito**, invade **pericárdio** e tem **metástase** no pulmão já no início. **Linfoma**: realce fraco.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Localização típica do fibroelastoma papilar:",
+   "enunciado": "RM: massa no átrio direito com realce em linhas que saem para o pericárdio. Citologia do líquido negativa. O que fazer?",
    "opcoes": [
-    "Face aórtica da valva aórtica ou face atrial da mitral",
-    "Parede livre do átrio direito",
-    "Septo interventricular",
-    "Pericárdio"
+    "Biópsia da massa",
+    "Alta",
+    "Anticoagular",
+    "Repetir em 6 meses",
+    "Só drenar"
    ],
    "correta": 0,
-   "explicacao": "Risco de AVC.",
+   "explicacao": "O padrão de **raios de sol** é realce ao longo de vasos no pericárdio: **angiossarcoma**. A citologia do líquido costuma ser **negativa**. **T1 alto** em partes: sangue.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Tumor cardíaco mais comum em crianças e fetos:",
+   "enunciado": "Massa no átrio esquerdo que entra na veia pulmonar superior, com base larga. Qual a conduta diferente do mixoma?",
    "opcoes": [
+    "Biópsia antes",
+    "Retirada simples",
+    "Anticoagular",
+    "Observar",
+    "Corticoide"
+   ],
+   "correta": 0,
+   "explicacao": "**Sarcoma** (indiferenciado, **leiomiossarcoma**): parede **posterior**, veias. **Pulmão** que entra pela veia é diferencial: ver o **pulmão**. Mixoma sai com a **base** do septo.",
+   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
+  },
+  {
+   "enunciado": "HIV: massa no átrio e VD direitos que envolve a coronária direita sem estreitá-la, com derrame. O que evitar?",
+   "opcoes": [
+    "Cirurgia antes da biópsia",
+    "Punção do líquido",
+    "PET",
+    "RM",
+    "Quimioterapia"
+   ],
+   "correta": 0,
+   "explicacao": "O **linfoma** (grandes células **B**) **envolve** vasos, realça **pouco** e capta muito **FDG**. Trata-se com **quimioterapia**. **Angiossarcoma**: heterogêneo, com necrose e sangue.",
+   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
+  },
+  {
+   "enunciado": "Quatro massas no coração. Qual tem mais sinais de malignidade?",
+   "opcoes": [
+    "6 cm, base larga e derrame",
+    "2 cm, com haste, na fossa oval",
+    "1 cm, móvel, na valva aórtica",
+    "3 cm, de gordura, com cápsula",
+    "4 cm, no fio do marca-passo"
+   ],
+   "correta": 0,
+   "explicacao": "**Maligno**: **acima de 5 cm**, base **larga**, **invade** câmara, gordura e pericárdio, **derrame**, lado **direito**, FDG alto. **Mixoma** grande com haste é exceção benigna.",
+   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
+  },
+  {
+   "enunciado": "Criança de 2 anos com taquicardia ventricular e massa única no VE com cálcio. Que tumor é, e por que não esperar?",
+   "opcoes": [
+    "Fibroma; não regride",
+    "Rabdomioma; some",
+    "Mixoma; emboliza",
+    "Teratoma; dói",
+    "Linfoma; cura só"
+   ],
+   "correta": 0,
+   "explicacao": "O **fibroma** é o **segundo** mais comum na infância. Risco de **arritmia** e morte súbita: **retirar**. **Rabdomioma**: vários, regridem. **Cálcio** aponta fibroma.",
+   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
+  },
+  {
+   "enunciado": "Feto com derrame pericárdico enorme e massa com cistos presa à raiz da aorta. O que é?",
+   "opcoes": [
+    "Teratoma",
     "Rabdomioma",
     "Mixoma",
     "Fibroma",
-    "Angiossarcoma"
-   ],
-   "correta": 0,
-   "explicacao": "Múltiplo.",
-   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
-  },
-  {
-   "enunciado": "Rabdomiomas cardíacos associam-se fortemente a:",
-   "opcoes": [
-    "Esclerose tuberosa",
-    "Neurofibromatose tipo 2",
-    "Síndrome de Gorlin",
-    "Complexo de Carney"
-   ],
-   "correta": 0,
-   "explicacao": "E costumam regredir.",
-   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
-  },
-  {
-   "enunciado": "Massa intramiocárdica única e grande no septo de criança, com calcificação, T2 baixo e realce tardio intenso:",
-   "opcoes": [
-    "Fibroma",
-    "Rabdomioma",
-    "Mixoma",
     "Hemangioma"
    ],
    "correta": 0,
-   "explicacao": "Associado a Gorlin.",
+   "explicacao": "O **teratoma** fica **dentro do pericárdio**, ligado à **raiz**: cistos, cálcio e gordura. Causa **tamponamento** e hidropisia: drenar no **útero** ou operar após o parto.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Lipoma cardíaco na RM:",
+   "enunciado": "Perfusão da RM: massa A clareia com o VE; B fica preta em tudo; C clareia pouco. O que são?",
    "opcoes": [
-    "Hiperintenso em T1 com queda na supressão de gordura e sem realce",
-    "Hipointenso em T1",
-    "Realce intenso",
-    "Hiperintenso em difusão"
+    "A hemangioma; B trombo; C mixoma",
+    "A trombo; B hemangioma; C lipoma",
+    "A lipoma; B sarcoma; C trombo",
+    "A cisto; B paraganglioma; C trombo",
+    "A fibroma; B mixoma; C trombo"
    ],
    "correta": 0,
-   "explicacao": "Gordura homogênea.",
+   "explicacao": "A **primeira passagem** mostra vasos: **hemangioma, angiossarcoma, paraganglioma**. **Trombo** e **cisto**: nada. **Mixoma**: pouco e irregular. **Fibroma**: pouco no início, **muito** tarde.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Paraganglioma cardíaco localiza-se tipicamente:",
+   "enunciado": "Suspeita de massa no coração em paciente com AVC. Qual a ordem lógica dos exames?",
    "opcoes": [
-    "No sulco atrioventricular ou na raiz dos grandes vasos, hipervascular",
-    "No ápice do VD",
-    "Na valva mitral",
-    "No apêndice atrial"
+    "Eco, eco pelo esôfago, RM ou TC",
+    "PET, RM, eco",
+    "Biópsia, eco, TC",
+    "TC, biópsia, eco",
+    "Radiografia, PET, biópsia"
    ],
    "correta": 0,
-   "explicacao": "Hiperintenso em T2.",
+   "explicacao": "O **eco** detecta. Pelo **esôfago**: massas pequenas de **átrio** e valva. **RM**: tecido. **TC**: cálcio, extensão e quem não pode fazer RM. **PET**: malignidade.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Tumor primário maligno mais comum do coração no adulto:",
+   "enunciado": "Mesotelioma do pericárdio: em que grupo a OMS 2021 o coloca?",
    "opcoes": [
-    "Angiossarcoma (sarcomas)",
-    "Linfoma",
-    "Mesotelioma",
-    "Rabdomiossarcoma"
+    "Com os da pleura",
+    "Com os do coração",
+    "Com os do timo",
+    "Com os do pulmão",
+    "Com os do mediastino"
    ],
    "correta": 0,
-   "explicacao": "Sarcomas.",
+   "explicacao": "Em **2015**, os do pericárdio ficavam com os do **coração**; em **2021**, foram para o grupo da **pleura** (Sauter, 2022): mesma **origem**. Raro; envolve o coração em **casca**.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Angiossarcoma cardíaco localiza-se tipicamente:",
+   "enunciado": "Laudo de patologia: mesotelioma difuso. O clínico pergunta se é benigno, pois falta a palavra maligno. O que responder?",
    "opcoes": [
-    "Átrio direito, com infiltração pericárdica e derrame hemorrágico",
-    "Átrio esquerdo junto à fossa oval",
-    "Valva aórtica",
-    "Septo interventricular de crianças"
+    "Todo mesotelioma é maligno",
+    "É benigno",
+    "É pré-câncer",
+    "É preciso esperar metástase",
+    "Só o localizado é maligno"
    ],
    "correta": 0,
-   "explicacao": "Realce em raios de sol.",
+   "explicacao": "Pela **OMS 2021**, **localizado** e **difuso** perderam o prefixo **por redundância** (Sauter, 2022). O tumor mesotelial **papilar bem diferenciado** tem nome e comportamento próprios.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   },
   {
-   "enunciado": "Sarcoma no átrio esquerdo diferencia-se do mixoma por:",
+   "enunciado": "Duas gorduras no septo entre os átrios: A em halter, sem cápsula; B em bola com cápsula, na fossa oval. O que são?",
    "opcoes": [
-    "Fixação na parede posterior junto às veias pulmonares e base larga",
-    "Pedículo na fossa oval",
-    "Mobilidade",
-    "Sinal alto em T2"
+    "A hipertrofia; B lipoma",
+    "A lipoma; B hipertrofia",
+    "Os dois lipomas",
+    "Os dois hipertrofia",
+    "A mixoma; B lipoma"
    ],
    "correta": 0,
-   "explicacao": "Sarcoma infiltra.",
-   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
-  },
-  {
-   "enunciado": "Linfoma cardíaco primário caracteriza-se por:",
-   "opcoes": [
-    "Massa infiltrativa nas câmaras direitas que envolve coronárias sem obstruí-las",
-    "Massa pediculada no AE",
-    "Calcificações grosseiras",
-    "Lesão valvar pequena"
-   ],
-   "correta": 0,
-   "explicacao": "Imunocomprometidos.",
-   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
-  },
-  {
-   "enunciado": "Sinal sugestivo de malignidade em massa cardíaca:",
-   "opcoes": [
-    "Base larga com infiltração e derrame pericárdico",
-    "Pedículo estreito",
-    "Localização na fossa oval",
-    "Ausência de realce"
-   ],
-   "correta": 0,
-   "explicacao": "Também > 5 cm e FDG alta.",
-   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
-  },
-  {
-   "enunciado": "Tumor cardíaco mais comum na infância depois do rabdomioma:",
-   "opcoes": [
-    "Fibroma",
-    "Mixoma",
-    "Lipoma",
-    "Angiossarcoma"
-   ],
-   "correta": 0,
-   "explicacao": "Segundo mais comum.",
-   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
-  },
-  {
-   "enunciado": "Teratoma cardíaco/pericárdico tipicamente:",
-   "opcoes": [
-    "É intrapericárdico na raiz dos grandes vasos, com derrame volumoso, em crianças",
-    "Ocorre no AE de idosos",
-    "É valvar",
-    "É hiperintenso em T1 homogêneo"
-   ],
-   "correta": 0,
-   "explicacao": "Cistos, gordura e cálcio.",
-   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
-  },
-  {
-   "enunciado": "Realce intenso na perfusão de primeira passagem sugere:",
-   "opcoes": [
-    "Tumor vascular (hemangioma, angiossarcoma)",
-    "Trombo",
-    "Lipoma",
-    "Cisto"
-   ],
-   "correta": 0,
-   "explicacao": "Trombo não realça.",
-   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
-  },
-  {
-   "enunciado": "Exame de primeira linha para massa cardíaca:",
-   "opcoes": [
-    "Ecocardiograma",
-    "PET-CT",
-    "RM",
-    "TC"
-   ],
-   "correta": 0,
-   "explicacao": "Contraste ecográfico ajuda.",
-   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
-  },
-  {
-   "enunciado": "Pela OMS 2021, os tumores pericárdicos passaram a ser classificados:",
-   "opcoes": [
-    "Junto com os tumores da pleura",
-    "Com os tumores cardíacos",
-    "Com os do mediastino",
-    "Com os de partes moles"
-   ],
-   "correta": 0,
-   "explicacao": "Sauter 2022.",
-   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
-  },
-  {
-   "enunciado": "Pela OMS 2021, os mesoteliomas localizado e difuso:",
-   "opcoes": [
-    "Deixaram de levar o prefixo 'maligno'",
-    "Passaram a ser benignos",
-    "Foram excluídos",
-    "Passaram a ser chamados sarcomas"
-   ],
-   "correta": 0,
-   "explicacao": "Sauter 2022.",
-   "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
-  },
-  {
-   "enunciado": "Hipertrofia lipomatosa do septo interatrial distingue-se do lipoma por:",
-   "opcoes": [
-    "Poupar a fossa oval, com forma em halteres",
-    "Ter realce intenso",
-    "Ser hipointensa em T1",
-    "Ocorrer em crianças"
-   ],
-   "correta": 0,
-   "explicacao": "Pseudomassa.",
+   "explicacao": "A **hipertrofia lipomatosa** poupa a **fossa oval** e pode captar **FDG**. **Lipoma**: **cápsula**, em qualquer parte. Nenhum realça. Arritmia atrial pode acompanhar a hipertrofia.",
    "ref": "Webb & Higgins — Massas cardíacas e paracardíacas"
   }
  ],

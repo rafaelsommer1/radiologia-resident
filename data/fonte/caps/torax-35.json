@@ -4,63 +4,68 @@
  "referencias": "- Henry TS, Ordovas KG (eds.). Webb & Higgins' Thoracic Imaging, 4ª ed. (2024) — Doenças do pericárdio.\n- Schulz-Menger J, Collini V, Gröschel J, et al. 2025 ESC guidelines for the management of myocarditis and pericarditis. Eur Heart J. 2025;46(40):3952-4041. doi:10.1093/eurheartj/ehaf192\n- Klein AL, Imazio M, Cremer P, et al. Phase 3 trial of interleukin-1 trap rilonacept in recurrent pericarditis. N Engl J Med. 2021;384(1):31-41. doi:10.1056/NEJMoa2027892\n",
  "questoes": [
   {
-   "enunciado": "Espessura normal do pericárdio na TC e na RM:",
+   "enunciado": "TC: pericárdio de 1,5 mm entre duas camadas de gordura. Em outro, parece ter 5 mm perto do VE, sem gordura. O que dizer do segundo?",
    "opcoes": [
-    "Até cerca de 2 mm",
-    "Até 6 mm",
-    "Até 10 mm",
-    "Não é visível normalmente"
+    "Pode ser falsa medida",
+    "Constrição certa",
+    "Metástase",
+    "Calcificação",
+    "Normal até 6 mm"
    ],
    "correta": 0,
-   "explicacao": "Linha fina entre gorduras.",
+   "explicacao": "O normal é até **2 mm**. **Sem gordura** junto ao **VE**, a borda some. Pequeno **líquido** ou movimento **aumentam** a medida. Medir na frente do **VD**, com **ECG**.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Volume normal de líquido pericárdico:",
+   "enunciado": "TC de rotina: 5 mm de líquido em torno da raiz da aorta, sem sintomas. O que é?",
    "opcoes": [
-    "15 a 50 mL",
-    "200 a 300 mL",
-    "Ausente",
-    "500 mL"
+    "Líquido normal",
+    "Dissecção limitada",
+    "Tamponamento",
+    "Linfonodo",
+    "Hematoma"
    ],
    "correta": 0,
-   "explicacao": "Seroso.",
+   "explicacao": "Há **15 a 50 mL** normais, que se juntam nos **recessos**. Densidade de **água**, sem realce, **molda-se** aos vasos. Conhecer os locais evita **PET** e biópsia.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Líquido no recesso aórtico superior pode simular:",
+   "enunciado": "TC: meia-lua de 8 UH atrás da ascendente, na altura da pulmonar direita, sem mudar em 2 anos. O residente sugere hematoma da aorta. Por que não é?",
    "opcoes": [
-    "Dissecção aórtica ou linfonodo",
-    "Pneumotórax",
-    "Embolia pulmonar",
-    "Atelectasia"
+    "Tem 8 UH",
+    "Tem 65 UH",
+    "Realça muito",
+    "Tem cálcio",
+    "Tem retalho"
    ],
    "correta": 0,
-   "explicacao": "Densidade de água, sem realce.",
+   "explicacao": "É o **recesso aórtico superior**. **Hematoma intramural**: **60 a 70 UH**, na **parede**. **Linfonodo**: redondo e com realce. **Cisto broncogênico** é outra possibilidade.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "O seio oblíquo do pericárdio localiza-se:",
+   "enunciado": "Paciente deitado após cirurgia: líquido atrás do átrio esquerdo, entre as veias pulmonares. Em que espaço está, e o que comprime?",
    "opcoes": [
-    "Atrás do átrio esquerdo",
-    "Atrás da aorta ascendente e do tronco pulmonar",
-    "À frente do ventrículo direito",
-    "Acima do arco aórtico"
+    "Seio oblíquo; átrio esquerdo",
+    "Seio transverso; aorta",
+    "Recesso superior; traqueia",
+    "Pleura; pulmão",
+    "Seio coronário; VD"
    ],
    "correta": 0,
-   "explicacao": "Seio transverso fica atrás das grandes artérias.",
+   "explicacao": "O seio **oblíquo** é fundo cego **atrás** do átrio esquerdo: **deitado**, o líquido junta-se ali. O **transverso** passa atrás da **aorta** e da pulmonar. O eco comum pode **não** ver.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "A TC da figura mostra derrame em torno do coração. Densidade de 0-20 UH sugere:",
+   "enunciado": "Observe o derrame, de 8 UH. Entre as causas, qual combina com essa densidade?",
    "opcoes": [
-    "Transudato",
-    "Hemopericárdio agudo",
-    "Pus obrigatório",
-    "Calcificação"
+    "Hipotireoidismo",
+    "Ruptura do VE",
+    "Dissecção",
+    "Pericardite purulenta",
+    "Metástase com sangue"
    ],
    "correta": 0,
-   "explicacao": "Densidade de água.",
+   "explicacao": "**0 a 20 UH**: líquido **simples**: coração, rim, **hipotireoidismo**, vírus. **Sangue**: acima de **30 a 45**. **Pus**: cerca de 20 com **realce**. **Quilo**: baixo. Densidade não é definitiva.",
    "ref": "Webb & Higgins — Doenças do pericárdio",
    "img": {
     "src": "img/tc_derrame_pericardico.jpg",
@@ -71,63 +76,68 @@
    }
   },
   {
-   "enunciado": "Derrame pericárdico com densidade alta (30-50 UH ou mais) sugere:",
+   "enunciado": "Dor súbita e derrame pericárdico de 52 UH. Que estrutura rever na mesma TC?",
    "opcoes": [
-    "Hemopericárdio ou exsudato",
-    "Transudato",
-    "Quilopericárdio sempre",
-    "Artefato de pulsação"
+    "Aorta ascendente",
+    "Esôfago",
+    "Tireoide",
+    "Veia ázigos",
+    "Pâncreas"
    ],
    "correta": 0,
-   "explicacao": "Também pus ou neoplasia.",
+   "explicacao": "**Sangue** no pericárdio com dor: **dissecção A**, **ruptura** do VE após infarto, trauma. Sem dor: **câncer**, anticoagulante. **Contraste** no pericárdio: vazamento ativo.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "O tamponamento cardíaco depende principalmente:",
+   "enunciado": "A tem 900 mL de derrame há meses, sem sintomas; B tem 180 mL em uma hora e choque. Por quê?",
    "opcoes": [
-    "Da velocidade de acúmulo do líquido",
-    "Apenas do volume total",
-    "Da densidade do líquido",
-    "Da espessura do pericárdio normal"
+    "O pericárdio não esticou",
+    "O sangue é mais pesado",
+    "B tem coração maior",
+    "A tem pericárdio ausente",
+    "B tem pressão alta"
    ],
    "correta": 0,
-   "explicacao": "Derrame pequeno e rápido pode tamponar.",
+   "explicacao": "O **pericárdio** é rígido no curto prazo: pequena quantidade **rápida** sobe a **pressão**. Lento: estica. **Hipovolemia** pode esconder sinais. Tratar com **drenagem**.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Sinal de tamponamento na TC:",
+   "enunciado": "TC de trauma com derrame: que conjunto sugere tamponamento?",
    "opcoes": [
-    "VCI e veias hepáticas dilatadas com refluxo de contraste e câmaras direitas comprimidas",
-    "VCI colabada",
-    "Pericárdio calcificado isolado",
-    "Coração aumentado sem derrame"
+    "Cava larga, refluxo e VD achatado",
+    "Cava fina e coração cheio",
+    "Aorta larga e VE dilatado",
+    "Átrio esquerdo grande e Kerley",
+    "Fígado pequeno e baço grande"
    ],
    "correta": 0,
-   "explicacao": "Também coração achatado.",
+   "explicacao": "A pressão do líquido passa a das câmaras **direitas**: **achatam** na diástole. **Cava** e veias do fígado **cheias**, edema em volta da veia porta. Confirmar com **clínica e eco**.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "O diagnóstico de tamponamento é essencialmente:",
+   "enunciado": "TC mostra derrame grande com VD achatado. Pressão de 118/76, pulso de 74, sem falta de ar. O que fazer?",
    "opcoes": [
-    "Clínico e ecocardiográfico",
-    "Radiográfico",
-    "Por RM obrigatória",
-    "Por cintilografia"
+    "Eco e avaliação clínica",
+    "Drenagem imediata pela TC",
+    "Alta sem exame",
+    "Cirurgia de urgência",
+    "Diurético"
    ],
    "correta": 0,
-   "explicacao": "TC pode sugerir.",
+   "explicacao": "**Tamponamento** é diagnóstico **clínico** com apoio do **eco**: pulso **paradoxal**, hipotensão, veias cheias. A TC **sugere**. Achatamento pode vir de **hipovolemia** sozinha.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "A radiografia da figura mostra cateter pigtail na topografia cardíaca. Trata-se de:",
+   "enunciado": "Observe o cateter. Drenou 600 mL em minutos e a pressão caiu, com edema no pulmão. O que ocorreu?",
    "opcoes": [
-    "Drenagem pericárdica",
-    "Marca-passo",
-    "Cateter de Swan-Ganz",
-    "Dreno pleural"
+    "Descompressão",
+    "Infecção",
+    "Fratura do cateter",
+    "Reação ao látex",
+    "Embolia pulmonar"
    ],
    "correta": 0,
-   "explicacao": "Pericardiocentese/drenagem.",
+   "explicacao": "A síndrome de **descompressão** pericárdica é rara e grave: drenar **aos poucos** (cerca de **500 mL a 1 L** por vez). Na imagem, ver **posição**, ar e derrame restante.",
    "ref": "Webb & Higgins — Doenças do pericárdio",
    "img": {
     "src": "img/rx_drenagem_pericardica_pigtail.jpg",
@@ -138,15 +148,16 @@
    }
   },
   {
-   "enunciado": "A TC da figura mostra realce acentuado do pericárdio e derrame com cerca de 20 UH, tratado com drenagem. Diagnóstico:",
+   "enunciado": "Observe o pericárdio que realça muito, em paciente com febre alta. Por que antibiótico sozinho não basta?",
    "opcoes": [
-    "Pericardite purulenta",
-    "Cisto pericárdico",
-    "Pericardite constritiva calcificada",
-    "Recesso aórtico superior"
+    "É preciso drenar",
+    "É viral",
+    "É câncer",
+    "É por uremia",
+    "É por radiação"
    ],
    "correta": 0,
-   "explicacao": "Bacteriana.",
+   "explicacao": "A pericardite **purulenta** é rara, mata muito e evolui a **constrição**. Vem de **pneumonia, empiema**, cirurgia. Ar no pericárdio: germe com gás ou **fístula** com esôfago.",
    "ref": "Webb & Higgins — Doenças do pericárdio",
    "img": {
     "src": "img/tc_pericardite_purulenta.jpg",
@@ -157,75 +168,81 @@
    }
   },
   {
-   "enunciado": "Na RM, achados de pericardite aguda incluem:",
+   "enunciado": "Dor que melhora sentado à frente: RM com T2 alto e realce do pericárdio. Meses depois, só o realce persiste. O que mudou?",
    "opcoes": [
-    "Espessamento com edema em T2 e realce tardio do pericárdio",
-    "T1 nativo baixo",
-    "Realce subendocárdico isquêmico",
-    "Gordura intramiocárdica"
+    "O edema sumiu",
+    "A doença sumiu de todo",
+    "Surgiu constrição",
+    "Surgiu câncer",
+    "Houve infarto"
    ],
    "correta": 0,
-   "explicacao": "Miopericardite: realce subepicárdico associado.",
+   "explicacao": "**T2 alto**: fase **aguda**. **Realce** com T2 normal: **subaguda ou crônica**. Orienta a **retirada** dos remédios. **Sem** os dois: resolvido. Suprimir a **gordura** é essencial.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Pericardite tuberculosa tipicamente mostra:",
+   "enunciado": "HIV com derrame pericárdico denso, pericárdio de 6 mm e linfonodos com centro escuro. O que a demora no tratamento causa?",
    "opcoes": [
-    "Espessamento importante, derrame denso e linfonodos com centro necrótico",
-    "Pericárdio normal",
-    "Cisto no ângulo cardiofrênico",
-    "Pneumopericárdio"
+    "Constrição",
+    "Infarto",
+    "Aneurisma",
+    "Hipertrófica",
+    "Prolapso"
    ],
    "correta": 0,
-   "explicacao": "Causa de constrição.",
+   "explicacao": "A pericardite **tuberculosa** progride para **constrição** em parte grande dos casos. **ADA** alta no líquido. **Linfonodos** com necrose separam de **viral**. **Cálcio** aparece depois.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Espessura pericárdica sugestiva de constrição:",
+   "enunciado": "Insuficiência direita: pericárdio de 5 mm em A; 2 mm em B. Qual pode ter constrição?",
    "opcoes": [
-    "4 mm ou mais",
-    "1 mm",
-    "2 mm",
-    "Qualquer espessura visível"
+    "Os dois",
+    "Só A",
+    "Só B",
+    "Nenhum",
+    "Só com cálcio"
    ],
    "correta": 0,
-   "explicacao": "Mas pode ser normal.",
+   "explicacao": "**4 mm** ou mais **sugere**, mas cerca de **18% a 20%** têm espessura **normal**. O diagnóstico é **funcional**: septo, **cava** larga, eco e **cateterismo**.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Proporção aproximada de pericardite constritiva comprovada com espessura pericárdica normal:",
+   "enunciado": "De 50 pacientes com constrição provada na cirurgia, quantos podem ter tido TC com pericárdio de espessura normal?",
    "opcoes": [
-    "Até cerca de 20%",
-    "0%",
-    "80%",
-    "100%"
+    "10",
+    "1",
+    "25",
+    "40",
+    "0"
    ],
    "correta": 0,
-   "explicacao": "Fisiologia define.",
+   "explicacao": "Até cerca de **20%** (50 × 0,20 = **10**). Se a clínica sugere, **não** parar na TC: **RM** em tempo real e **eco**. A cicatriz pode ser fina, mas **rígida**.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Sinal de RM da fisiologia constritiva:",
+   "enunciado": "Cine em tempo real: ao inspirar, o septo vai para a esquerda; ao expirar, volta. Que fato explica?",
    "opcoes": [
-    "Desvio inspiratório do septo para a esquerda (interdependência)",
-    "T2* curto",
-    "Realce subendocárdico difuso",
-    "SAM da mitral"
+    "VE e VD dividem espaço fixo",
+    "O VD tem infarto",
+    "A aorta puxa",
+    "O diafragma empurra",
+    "O átrio contrai"
    ],
    "correta": 0,
-   "explicacao": "Também bounce septal.",
+   "explicacao": "Na **constrição**, o volume total é **fixo**: encher o VD na inspiração **reduz** o VE. Chama-se **interdependência**. Na **restritiva**, não ocorre. O **balanço** rápido no início da diástole também aparece.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "A radiografia da figura mostra calcificação pericárdica maciça. As calcificações predominam sobre:",
+   "enunciado": "Observe o cálcio do pericárdio. Que parte do coração costuma ficar sem cálcio?",
    "opcoes": [
-    "Ventrículo direito, sulcos AV e face diafragmática",
-    "Átrio esquerdo apenas",
-    "Aorta ascendente",
-    "Ápice do VE apenas"
+    "Ponta e parede lateral do VE",
+    "Sulcos atrioventriculares",
+    "Face do diafragma",
+    "Frente do VD",
+    "Átrio direito"
    ],
    "correta": 0,
-   "explicacao": "Mais visíveis na TC e no perfil.",
+   "explicacao": "Predomina no **VD**, **sulcos** e **diafragma**, onde há menos movimento. Cálcio **só** na ponta do VE: **aneurisma**. Avaliar a **constrição** pela função.",
    "ref": "Webb & Higgins — Doenças do pericárdio",
    "img": {
     "src": "img/rx_pericardite_constritiva_calcificada.jpg",
@@ -236,63 +253,68 @@
    }
   },
   {
-   "enunciado": "Ventrículos tubulares, átrios dilatados e pericárdio calcificado sugerem:",
+   "enunciado": "TC: ventrículos em forma de tubo, átrios grandes, cálcio no pericárdio, cava de 32 mm e ascite. Que doença do fígado é diagnosticada por erro?",
    "opcoes": [
-    "Pericardite constritiva",
-    "Cardiomiopatia dilatada",
-    "CMH",
-    "Derrame agudo"
+    "Cirrose",
+    "Hepatite A",
+    "Abscesso",
+    "Cisto",
+    "Esteatose"
    ],
    "correta": 0,
-   "explicacao": "Restrição ao enchimento.",
+   "explicacao": "A **constrição** congestiona o fígado: **ascite** e realce em mosaico. Pista: **veias do pescoço** cheias e **cava** larga; na cirrose, a cava é normal. É causa **curável**.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Diferencial principal da pericardite constritiva:",
+   "enunciado": "Insuficiência direita com ejeção normal. Que conjunto aponta para restritiva e não constritiva?",
    "opcoes": [
-    "Cardiomiopatia restritiva",
-    "Cardiomiopatia dilatada",
-    "Estenose aórtica",
-    "CIV"
+    "Miocárdio com realce e septo estável",
+    "Pericárdio de 6 mm e balanço",
+    "Cálcio em volta do coração",
+    "Septo que se move com a respiração",
+    "Melhora após retirar o pericárdio"
    ],
    "correta": 0,
-   "explicacao": "Restritiva: pericárdio normal, miocárdio com realce.",
+   "explicacao": "**Restritiva**: **amiloidose**, sarcoidose, ferro: parede doente, pericárdio **fino**. **BNP** mais alto. **Constritiva**: pericárdio e **interdependência**. Só a segunda se cura com **cirurgia**.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Constrição transitória (inflamatória) caracteriza-se por:",
+   "enunciado": "Constrição há 6 semanas, com realce forte do pericárdio e proteína C alta. Operar já?",
    "opcoes": [
-    "Realce pericárdico intenso e possível resposta a anti-inflamatórios",
-    "Calcificação maciça",
-    "Pericárdio normal sem realce",
-    "Necessidade sempre de pericardiectomia"
+    "Não; anti-inflamatório",
+    "Sim; é irreversível",
+    "Sim; o realce indica cálcio",
+    "Não; dar antibiótico",
+    "Não; só transplante"
    ],
    "correta": 0,
-   "explicacao": "Inflamação ativa.",
+   "explicacao": "A forma **transitória** é **inflamação**: pode **regredir** em **3 a 6 meses**. **Cálcio** e realce **ausente** indicam cicatriz: **pericardiectomia**. A RM separa.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Causas comuns de pericardite constritiva em países desenvolvidos incluem:",
+   "enunciado": "Constrição em homem de 58 anos. Que antecedente é mais provável em país rico, e que antecedente em país com muita infecção?",
    "opcoes": [
-    "Pós-cirurgia cardíaca, pós-radioterapia e idiopática",
-    "Apenas tuberculose",
-    "Apenas trauma",
-    "Cisto pericárdico"
+    "Cirurgia do coração; tuberculose",
+    "Tuberculose; cirurgia do coração",
+    "Vírus; radiação",
+    "Trauma; lúpus",
+    "Uremia; câncer"
    ],
    "correta": 0,
-   "explicacao": "TB em países endêmicos.",
+   "explicacao": "Também **radiação** (linfoma, mama), **idiopática** ou viral. No **Brasil**, as duas existem. Após radiação, o **miocárdio** pode estar doente junto e a cirurgia dá **pior** resultado.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "A TC da figura mostra lesão cística de paredes finas, ~20 UH, junto ao pericárdio. Diagnóstico mais provável:",
+   "enunciado": "Observe a lesão de parede fina. Que achado novo faria duvidar do diagnóstico?",
    "opcoes": [
-    "Cisto pericárdico",
-    "Linfoma",
-    "Timoma",
-    "Lipoma"
+    "Parede com nódulo que realça",
+    "Mudança de forma com a respiração",
+    "Contato com o coração",
+    "Densidade de 18 UH",
+    "Tamanho de 5 cm"
    ],
    "correta": 0,
-   "explicacao": "Sem realce.",
+   "explicacao": "O **cisto pericárdico** não realça. Densidade um pouco alta: **proteína**. **Timo** cístico, **teratoma** e metástase necrótica têm parte **sólida**. RM com **difusão** ajuda.",
    "ref": "Webb & Higgins — Doenças do pericárdio",
    "img": {
     "src": "img/tc_cisto_pericardico_lobulado.jpg",
@@ -303,219 +325,237 @@
    }
   },
   {
-   "enunciado": "Localização mais comum do cisto pericárdico:",
+   "enunciado": "Cisto de 4 cm no ângulo cardiofrênico direito, casual, em mulher de 40 anos. Qual a conduta?",
    "opcoes": [
-    "Ângulo cardiofrênico direito",
-    "Janela aortopulmonar",
-    "Mediastino posterior",
-    "Ápice pulmonar"
+    "Nenhuma ou controle",
+    "Cirurgia",
+    "Punção",
+    "Biópsia",
+    "Antibiótico"
    ],
    "correta": 0,
-   "explicacao": "Menos à esquerda.",
+   "explicacao": "Cerca de **70%** ficam à **direita** e **20%** à esquerda. Sem sintomas: **observar**. Aspirar ou operar se **comprime**, sangra ou há dúvida. Raro em outros locais do mediastino.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Diferença entre cisto e divertículo pericárdico:",
+   "enunciado": "Lesão cística junto ao coração: 5 cm deitado, 3 cm de bruços. O que é?",
    "opcoes": [
-    "O divertículo comunica-se com a cavidade pericárdica",
-    "O cisto sempre realça",
-    "O divertículo é maligno",
-    "Não há diferença"
-   ],
-   "correta": 0,
-   "explicacao": "Pode mudar de tamanho.",
-   "ref": "Webb & Higgins — Doenças do pericárdio"
-  },
-  {
-   "enunciado": "Na RM, o cisto pericárdico simples é:",
-   "opcoes": [
-    "Hipointenso em T1 e muito hiperintenso em T2",
-    "Hiperintenso em T1 e hipointenso em T2",
-    "Realçante",
-    "Com sinal de gordura"
-   ],
-   "correta": 0,
-   "explicacao": "Conteúdo proteico pode elevar T1.",
-   "ref": "Webb & Higgins — Doenças do pericárdio"
-  },
-  {
-   "enunciado": "Ausência congênita do pericárdio é mais comumente:",
-   "opcoes": [
-    "Parcial à esquerda",
-    "Total",
-    "Parcial à direita",
-    "Diafragmática"
-   ],
-   "correta": 0,
-   "explicacao": "Coração desviado para a esquerda.",
-   "ref": "Webb & Higgins — Doenças do pericárdio"
-  },
-  {
-   "enunciado": "Sinal radiográfico da ausência do pericárdio:",
-   "opcoes": [
-    "Pulmão interposto entre a aorta e a artéria pulmonar",
-    "Coração em moringa",
-    "Calcificação",
-    "Dupla densidade"
-   ],
-   "correta": 0,
-   "explicacao": "Também entre diafragma e coração.",
-   "ref": "Webb & Higgins — Doenças do pericárdio"
-  },
-  {
-   "enunciado": "Risco na ausência parcial do pericárdio:",
-   "opcoes": [
-    "Herniação/estrangulamento do apêndice atrial ou do ventrículo",
-    "Calcificação",
-    "Tamponamento",
-    "Endocardite"
-   ],
-   "correta": 0,
-   "explicacao": "Defeito parcial.",
-   "ref": "Webb & Higgins — Doenças do pericárdio"
-  },
-  {
-   "enunciado": "Tumor pericárdico mais comum:",
-   "opcoes": [
-    "Metástase",
-    "Mesotelioma pericárdico",
+    "Divertículo",
+    "Cisto fechado simples",
     "Lipoma",
+    "Linfonodo",
     "Teratoma"
    ],
    "correta": 0,
-   "explicacao": "Pulmão, mama, linfoma, melanoma.",
+   "explicacao": "O **divertículo** **comunica-se** com a cavidade: **muda** de tamanho com posição e derrame. O **cisto** é fechado. A conduta é semelhante: observar.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Derrame pericárdico hemorrágico com espessamento nodular e realce irregular sugere:",
+   "enunciado": "RM: lesão junto ao pericárdio com T1 alto, T2 alto, sem queda na supressão de gordura e sem realce. O que é?",
    "opcoes": [
-    "Doença neoplásica (metástase)",
-    "Transudato",
-    "Cisto pericárdico",
-    "Recesso normal"
+    "Cisto com proteína",
+    "Lipoma com cápsula",
+    "Cisto simples",
+    "Sarcoma",
+    "Trombo novo"
    ],
    "correta": 0,
-   "explicacao": "Investigação de neoplasia.",
+   "explicacao": "Cisto **simples**: T1 **baixo** e T2 muito **alto**. **Proteína** ou **sangue** sobem o T1. **Gordura**: apaga na **supressão**. A **subtração** confirma falta de realce.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Pneumopericárdio diferencia-se do pneumomediastino porque:",
+   "enunciado": "Homem de 30 anos: coração à esquerda, dor em pontadas ao deitar do lado esquerdo. Que parte do pericárdio costuma faltar?",
    "opcoes": [
-    "Não ultrapassa a origem dos grandes vasos",
-    "Sobe até o pescoço",
-    "Delineia o timo",
-    "Não muda com a posição"
+    "A esquerda",
+    "A direita",
+    "A inferior",
+    "Todo ele",
+    "A anterior"
    ],
    "correta": 0,
-   "explicacao": "Pneumomediastino se estende acima.",
+   "explicacao": "A ausência **esquerda** é cerca de **70%** dos casos; **total** é rara. A **completa** à esquerda é benigna. **CIA**, canal e bicúspide em cerca de **um terço**.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Hematoma loculado após cirurgia cardíaca pode causar:",
+   "enunciado": "TC: pulmão entre a aorta e o tronco pulmonar. Por que isso não ocorre no normal?",
    "opcoes": [
-    "Tamponamento regional com derrame pequeno",
-    "Sempre derrame em moringa",
-    "Constrição imediata obrigatória",
-    "Nenhuma alteração hemodinâmica"
+    "O pericárdio impede",
+    "O timo preenche",
+    "O esôfago passa ali",
+    "A traqueia impede",
+    "A ázigos cruza"
    ],
    "correta": 0,
-   "explicacao": "Bem visto na TC.",
+   "explicacao": "O **pericárdio** e seu recesso ocupam a **janela**. Na **ausência**, o pulmão entra ali e **entre** o coração e o diafragma. A TC pode não mostrar o defeito em si.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Síndrome de Dressler (pós-infarto) manifesta-se com:",
+   "enunciado": "Defeito de 4 cm no pericárdio esquerdo com aurícula para fora e marca no contorno do VE. O que oferecer?",
    "opcoes": [
-    "Derrame pericárdico e pleural semanas após a lesão",
-    "Calcificação aguda do pericárdio",
-    "Cisto pericárdico",
-    "Ausência do pericárdio"
+    "Cirurgia",
+    "Observar",
+    "Corticoide",
+    "Drenagem",
+    "Anticoagular só"
    ],
    "correta": 0,
-   "explicacao": "Síndrome pós-lesão cardíaca.",
+   "explicacao": "Defeitos **parciais** podem **estrangular** aurícula ou VE, com isquemia e morte súbita. Fechar, **alargar** ou retirar. A ausência **total** não precisa. Ver **coronária** comprimida.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Melhor método para detectar calcificação pericárdica:",
+   "enunciado": "Mulher com câncer de mama e derrame pericárdico de 38 UH com nódulos. Que proporção explica apostar em metástase, e não em tumor primário?",
    "opcoes": [
-    "TC",
-    "RM",
-    "Ecocardiograma",
-    "PET"
+    "Metástase é muito mais comum",
+    "Primário é duas vezes mais comum",
+    "São iguais",
+    "Só há primário na mulher",
+    "Nenhum afeta o pericárdio"
    ],
    "correta": 0,
-   "explicacao": "Também planejamento da pericardiectomia.",
+   "explicacao": "**Pulmão, mama, linfoma, melanoma**. Chegam por **linfa** ou contato. Primários: **mesotelioma** do pericárdio, sarcoma. **Citologia** e biópsia; **janela** se repetir.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Melhor método para avaliar a fisiologia constritiva e inflamação ativa do pericárdio:",
+   "enunciado": "Derrame com sangue após 5 anos de radiação por câncer de mama. Que achados apontam para tumor e não efeito da radiação?",
    "opcoes": [
-    "RM (cine em tempo real, realce tardio)",
-    "Radiografia",
-    "TC sem contraste",
-    "Cintilografia óssea"
+    "Nódulos com realce",
+    "Espessura lisa de 3 mm",
+    "Cálcio fino",
+    "Líquido com 8 UH",
+    "Fibrose no pulmão ao lado"
    ],
    "correta": 0,
-   "explicacao": "Funcional e tecidual.",
+   "explicacao": "**Nódulos, massa** e linfonodos: **tumor**. **Liso**: radiação, vírus, uremia. Citologia dá positivo em cerca de **metade** a três quartos. **PET** ajuda, mas inflamação também capta.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Graduação do derrame pericárdico grande ao ecocardiograma (espessura diastólica):",
+   "enunciado": "Radiografia: ar em volta do coração que para na raiz da aorta e muda ao deitar de lado. Onde está?",
    "opcoes": [
-    "Mais de 20 mm",
-    "Mais de 2 mm",
-    "Mais de 5 mm",
-    "Mais de 50 mm"
+    "Pericárdio",
+    "Mediastino",
+    "Pleura",
+    "Pulmão",
+    "Esôfago"
    ],
    "correta": 0,
-   "explicacao": "Pequeno <10, moderado 10-20.",
+   "explicacao": "O ar no **pericárdio** segue seus **limites**: até os **grandes vasos**, e **move-se**. **Mediastino**: sobe ao pescoço, fixo. **Tensão**: coração **pequeno** e choque: aspirar.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "No RHAPSODY, a recorrência de pericardite na fase randomizada ocorreu com rilonacept em:",
+   "enunciado": "Quinto dia após cirurgia cardíaca: pressão baixa. O eco não vê derrame na frente. O que pedir?",
    "opcoes": [
-    "7% versus 74% com placebo",
-    "50% versus 50%",
-    "30% versus 35%",
-    "Nenhum paciente em ambos"
+    "TC ou eco pelo esôfago",
+    "Radiografia em 1 semana",
+    "D-dímero",
+    "Cintilografia",
+    "US do abdome"
    ],
    "correta": 0,
-   "explicacao": "Klein 2021.",
+   "explicacao": "**Coágulo** preso **atrás** pode comprimir **uma** câmara (átrio): tamponamento **regional**, sem sinais clássicos. TC mostra massa de **50 a 70 UH**. Reabrir.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "O rilonacept atua inibindo:",
+   "enunciado": "Quatro semanas após infarto: febre, dor ao respirar, derrame pericárdico e pleural. As culturas são negativas. O que é, e o que difere da pericardite dos primeiros dias?",
    "opcoes": [
-    "Interleucina-1 (α e β)",
-    "TNF-alfa",
-    "IL-6",
-    "Complemento"
+    "Imune; a precoce é contato",
+    "Infecção; a precoce é viral",
+    "Embolia; a precoce é trombo",
+    "Ruptura; a precoce é edema",
+    "Câncer; a precoce é radiação"
    ],
    "correta": 0,
-   "explicacao": "Armadilha de IL-1.",
+   "explicacao": "A síndrome de **Dressler** ocorre em **semanas**. Também após **cirurgia** e trauma. Tratar com **anti-inflamatório** e **colchicina**. A precoce (**1 a 3 dias**) acompanha infarto **transmural**.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "As diretrizes ESC 2025 sobre pericardite:",
+   "enunciado": "Antes de retirar o pericárdio, por que o cirurgião quer TC e não só RM?",
    "opcoes": [
-    "São conjuntas com miocardite e enfatizam imagem multimodal",
-    "Excluem a RM",
-    "Recomendam biópsia sempre",
-    "Tratam só de tamponamento"
+    "Mapa do cálcio e das pontes",
+    "Medida do fluxo",
+    "Medida do T1",
+    "Menos custo",
+    "Melhor vista do septo"
    ],
    "correta": 0,
-   "explicacao": "Schulz-Menger 2025.",
+   "explicacao": "A **TC** mostra **cálcio**, sua entrada no **miocárdio**, coronárias, distância ao **esterno**. A **RM** pode **não** ver cálcio, mas mostra **inflamação** e movimento.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   },
   {
-   "enunciado": "Para orientar pericardiocentese, o exame mais usado é:",
+   "enunciado": "Constrição provável em mulher de 40 anos. Que duas perguntas a RM responde e a TC não?",
    "opcoes": [
-    "Ecocardiograma",
-    "RM",
-    "PET/CT",
-    "Radiografia em perfil"
+    "Há inflamação? O septo oscila?",
+    "Há cálcio no pericárdio? Há osso?",
+    "Há placa? Há stent?",
+    "Há ar? Há gordura?",
+    "Há nódulo? Há enfisema?"
    ],
    "correta": 0,
-   "explicacao": "Guia em tempo real.",
+   "explicacao": "**Realce tardio e T2** mostram **inflamação** (tratar com remédio). **Cine em tempo real** mostra o **septo** na respiração. A TC vence no **cálcio**.",
+   "ref": "Webb & Higgins — Doenças do pericárdio"
+  },
+  {
+   "enunciado": "Eco em diástole: 14 mm de líquido em A; 24 em B. Qual a gradação?",
+   "opcoes": [
+    "A moderado; B grande",
+    "A pequeno; B moderado",
+    "Os dois grandes",
+    "A pequeno; B grande",
+    "A grande; B moderado"
+   ],
+   "correta": 0,
+   "explicacao": "**Menos de 10 mm**: pequeno. **10 a 20**: moderado. **Acima de 20**: grande. O tamanho **não** define tamponamento. Na TC deitado, o líquido fica mais **atrás**.",
+   "ref": "Webb & Higgins — Doenças do pericárdio"
+  },
+  {
+   "enunciado": "RHAPSODY: 2 de 30 recidivaram com rilonacept e 23 de 31 com placebo. Quantos tratar para evitar uma recidiva?",
+   "opcoes": [
+    "Cerca de 1,5",
+    "Cerca de 7",
+    "Cerca de 15",
+    "Cerca de 30",
+    "Cerca de 0,7"
+   ],
+   "correta": 0,
+   "explicacao": "74% - 7% = **67 pontos**: 1 ÷ 0,67 = **1,5**. Efeito muito grande em pericardite **recorrente** (Klein, 2021). Eram pessoas que já tinham **respondido** ao remédio.",
+   "ref": "Webb & Higgins — Doenças do pericárdio"
+  },
+  {
+   "enunciado": "Pericardite pela quarta vez, com proteína C alta, apesar de colchicina e anti-inflamatório. Que via bloquear, e que achado da RM apoia?",
+   "opcoes": [
+    "Interleucina-1; realce",
+    "TNF; cálcio",
+    "CD20; derrame com sangue",
+    "VEGF; cisto",
+    "Interleucina-5; gordura"
+   ],
+   "correta": 0,
+   "explicacao": "**Rilonacept** (IL-1 alfa e beta) e **anacinra**. Funciona no perfil **inflamatório**. Evita **corticoide**, que aumenta recidiva. **Sem** inflamação, o benefício é incerto.",
+   "ref": "Webb & Higgins — Doenças do pericárdio"
+  },
+  {
+   "enunciado": "Pericardite com eco normal e dúvida no diagnóstico. O que a diretriz ESC de 2025 reforça?",
+   "opcoes": [
+    "RM na avaliação",
+    "Biópsia em todos",
+    "Só o ECG",
+    "Radiografia diária",
+    "Cateterismo em todos"
+   ],
+   "correta": 0,
+   "explicacao": "A imagem **multimodal** (**eco** e **RM**) está no centro, em guia **conjunta** com miocardite (Schulz-Menger, 2025). Eco normal **não** exclui pericardite.",
+   "ref": "Webb & Higgins — Doenças do pericárdio"
+  },
+  {
+   "enunciado": "Tamponamento em paciente instável, com derrame na frente e atrás. Que guia usar, e quando preferir a TC?",
+   "opcoes": [
+    "Eco; se loculado",
+    "TC; sempre",
+    "RM; se há febre",
+    "Fluoroscopia; nunca",
+    "Nenhum; às cegas"
+   ],
+   "correta": 0,
+   "explicacao": "O **eco** é rápido, no **leito**: escolhe a via (**subxifoide** ou apical). A **TC** ajuda no **loculado** e **posterior**. **Dissecção A**: cirurgia, não punção de rotina.",
    "ref": "Webb & Higgins — Doenças do pericárdio"
   }
  ],
