@@ -4,15 +4,36 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Meios de contraste e farmacorradiologia.\n- Davenport MS, Perazella MA, Yee J, et al. Use of Intravenous Iodinated Contrast Media in Patients with Kidney Disease: Consensus Statements from the American College of Radiology and the National Kidney Foundation. Radiology. 2020;294(3):660-668. doi:10.1148/radiol.2019192094\n- Weinreb JC, Rodby RA, Yee J, et al. Use of Intravenous Gadolinium-based Contrast Media in Patients with Kidney Disease: Consensus Statements from the American College of Radiology and the National Kidney Foundation. Radiology. 2021;298(1):28-35. doi:10.1148/radiol.2020202903\n",
  "questoes": [
   {
-   "enunciado": "Videofluoroscopia (imagem): contraste na árvore brônquica durante a deglutição. Qual contraste é mais perigoso se aspirado?",
+   "enunciado": "Observe a videofluoroscopia com contraste na árvore brônquica. Se o material fosse iodado iônico hiperosmolar, o maior temor seria:",
    "opcoes": [
-    "Iodado iônico hiperosmolar",
+    "Edema pulmonar químico",
+    "Granulomas no pulmão",
+    "Pneumotórax tardio",
+    "Embolia pulmonar gordurosa",
+    "Reação ao iodo na pele"
+   ],
+   "correta": 0,
+   "explicacao": "O **hiperosmolar** puxa água para o alvéolo: **edema** grave, às vezes fatal. **Não iônico** de baixa osmolaridade e pequena quantidade de **bário** são mais bem tolerados.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
+   "img": {
+    "src": "img/rf_aspiracao_contraste_hidrossoluvel.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Intradeglutitive_Aspiration_bei_verminderter_Larynx_Beweglichkeit_68M_-_RF_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Videofluoroscopia da deglutição: aspiração durante a deglutição por mobilidade r"
+   }
+  },
+  {
+   "enunciado": "Observe a videofluoroscopia com aspiração. Neste mesmo paciente, suspeita-se de fístula entre traqueia e esôfago. O contraste preferido é:",
+   "opcoes": [
     "Não iônico isosmolar",
-    "Bário em pequena quantidade",
-    "Água"
+    "Iônico hiperosmolar puro",
+    "Bário de alta densidade",
+    "Gadolínio sem diluir",
+    "Pó efervescente com água"
    ],
    "correta": 0,
-   "explicacao": "Edema pulmonar químico.",
+   "explicacao": "**Isosmolar** (iodixanol) é o que menos agride o pulmão. Dar **pequenos goles**, em perfil. Bário diluído é alternativa. O **iônico** é proibido nesse cenário.",
    "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
    "img": {
     "src": "img/rf_aspiracao_contraste_hidrossoluvel.jpg",
@@ -23,15 +44,16 @@
    }
   },
   {
-   "enunciado": "Paciente com alto risco de aspiração e suspeita de fístula traqueoesofágica: contraste preferido:",
+   "enunciado": "Observe a videofluoroscopia. Restou uma pequena quantidade de bário nas bases, sem falta de ar. A conduta é:",
    "opcoes": [
-    "Iodado não iônico isosmolar",
-    "Diatrizoato hiperosmolar",
-    "Bário espesso em grande volume",
-    "Ar"
+    "Fisioterapia e observar",
+    "Lavado broncoalveolar já",
+    "Antibiótico por 14 dias",
+    "Corticoide em dose alta",
+    "Intubação preventiva"
    ],
    "correta": 0,
-   "explicacao": "Bem tolerado.",
+   "explicacao": "O bário é **inerte** e sai com a tosse. Grande volume ou pulmão ruim: risco de **pneumonite** e insuficiência. Registrar a aspiração e ajustar a **dieta**.",
    "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
    "img": {
     "src": "img/rf_aspiracao_contraste_hidrossoluvel.jpg",
@@ -42,34 +64,16 @@
    }
   },
   {
-   "enunciado": "Aspiração de pequena quantidade de bário:",
+   "enunciado": "Observe o esofagograma com esferas de gelatina paradas. Se o bário líquido passou sem dificuldade, as esferas servem para:",
    "opcoes": [
-    "Geralmente bem tolerada",
-    "Sempre fatal",
-    "Causa edema pulmonar químico",
-    "Contraindica fisioterapia"
+    "Revelar estenose discreta",
+    "Tratar o refluxo ácido",
+    "Medir o esvaziamento gástrico",
+    "Evitar a aspiração de líquido",
+    "Revestir melhor a mucosa"
    ],
    "correta": 0,
-   "explicacao": "Inerte.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
-   "img": {
-    "src": "img/rf_aspiracao_contraste_hidrossoluvel.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Intradeglutitive_Aspiration_bei_verminderter_Larynx_Beweglichkeit_68M_-_RF_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Videofluoroscopia da deglutição: aspiração durante a deglutição por mobilidade r"
-   }
-  },
-  {
-   "enunciado": "Esofagograma (imagem): esferas de gelatina com bário retidas numa estenose. Finalidade:",
-   "opcoes": [
-    "Avaliar disfagia a sólidos com bolo padronizado",
-    "Tratar a estenose",
-    "Detectar perfuração",
-    "Medir pH"
-   ],
-   "correta": 0,
-   "explicacao": "Bolo sólido.",
+   "explicacao": "**Bolo sólido** de tamanho conhecido para no **anel** ou estenose que o líquido não mostra e **reproduz** o sintoma. **Anel de Schatzki** < 13 mm costuma causar disfagia.",
    "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
    "img": {
     "src": "img/rf_esferas_gelatina_bario_estenose.jpg",
@@ -80,498 +84,534 @@
    }
   },
   {
-   "enunciado": "Contraste de escolha para avaliação de mucosa (duplo contraste) sem suspeita de perfuração:",
+   "enunciado": "Observe o esofagograma. Outro paciente tem dor ao engolir e suspeita de esofagite, sem risco de perfuração. O contraste ideal é:",
    "opcoes": [
-    "Bário",
-    "Diatrizoato",
-    "Gadolínio",
+    "Bário de alta densidade",
+    "Iodado não iônico diluído",
+    "Iodado iônico concentrado",
+    "Água com gás, sem bário",
+    "Gadolínio por via oral"
+   ],
+   "correta": 0,
+   "explicacao": "O **bário denso** com gás **reveste** a mucosa e mostra úlceras e **placas**. O **hidrossolúvel** adere mal: só para perfuração. Fase em **pé**, posterior esquerda.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
+   "img": {
+    "src": "img/rf_esferas_gelatina_bario_estenose.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Bariumgelatinekugel_an_Stenose.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Esofagograma: esferas de gelatina com bário (aqui partidas) usadas como bolo sól"
+   }
+  },
+  {
+   "enunciado": "Observe o esofagograma. Após dilatação, o paciente tem dor no peito. O hidrossolúvel não mostrou vazamento. O próximo passo é:",
+   "opcoes": [
+    "Completar com bário",
+    "Encerrar e dar dieta",
+    "Repetir igual em 7 dias",
+    "Fazer enema opaco",
+    "Dar contraste efervescente"
+   ],
+   "correta": 0,
+   "explicacao": "O hidrossolúvel perde parte dos **vazamentos** pequenos; o **bário** é mais denso e os mostra. **TC** com contraste oral é alternativa. Gás no **mediastino** reforça.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
+   "img": {
+    "src": "img/rf_esferas_gelatina_bario_estenose.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Bariumgelatinekugel_an_Stenose.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Esofagograma: esferas de gelatina com bário (aqui partidas) usadas como bolo sól"
+   }
+  },
+  {
+   "enunciado": "Observe a radiografia do antebraço após injeção por bomba. Qual medida, antes da injeção, mais ajuda a evitar o problema?",
+   "opcoes": [
+    "Testar a veia com soro",
+    "Usar contraste gelado",
+    "Puncionar o dorso da mão",
+    "Aumentar a vazão inicial",
+    "Garrotear durante a injeção"
+   ],
+   "correta": 0,
+   "explicacao": "**Extravasamento**. Reduzem o risco: cateter no **antebraço** ou cotovelo, teste com **soro**, observar o início. Idoso, criança e quem não se comunica têm mais risco.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
+   "img": {
+    "src": "img/rx_extravasamento_contraste_antebraco.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Kontrastmittelparavasat_am_Unterarm_38M_-_CR_pa_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia: extravasamento de contraste no antebraço (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe a radiografia do extravasamento. Uma hora depois, o que obriga a chamar o cirurgião?",
+   "opcoes": [
+    "Formigamento e dor crescente",
+    "Inchaço que diminui",
+    "Vermelhidão leve e estável",
+    "Dor leve à palpação",
+    "Contraste visível na radiografia"
+   ],
+   "correta": 0,
+   "explicacao": "**Síndrome compartimental**: dor que **piora**, parestesia, perfusão ruim, bolhas. O **volume** sozinho não decide. Tratamento: **fasciotomia**.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
+   "img": {
+    "src": "img/rx_extravasamento_contraste_antebraco.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Kontrastmittelparavasat_am_Unterarm_38M_-_CR_pa_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia: extravasamento de contraste no antebraço (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe a radiografia do extravasamento. O paciente tem inchaço leve, boa perfusão e movimento. A conduta é:",
+   "opcoes": [
+    "Elevar, comprimir e orientar",
+    "Drenar com agulha grossa",
+    "Injetar corticoide no local",
+    "Fazer fasciotomia preventiva",
+    "Dar anti-histamínico e soro"
+   ],
+   "correta": 0,
+   "explicacao": "**Elevação** e compressas (fria ou morna), observação e **orientação** de retorno. Aspirar ou injetar antídoto não tem benefício provado. Registrar volume.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
+   "img": {
+    "src": "img/rx_extravasamento_contraste_antebraco.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Kontrastmittelparavasat_am_Unterarm_38M_-_CR_pa_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Radiografia: extravasamento de contraste no antebraço (descrição da fonte)."
+   }
+  },
+  {
+   "enunciado": "Observe a TC com contraste e sangue mal misturados na jugular. Para afastar trombose com segurança, basta:",
+   "opcoes": [
+    "Ver a fase tardia ou US",
+    "Pedir D-dímero de rotina",
+    "Repetir com mais contraste",
+    "Iniciar anticoagulante",
+    "Fazer flebografia já"
+   ],
+   "correta": 0,
+   "explicacao": "**Refluxo** e mistura na fase **arterial**: borda mal definida, some na **tardia**. **Trombo**: persiste, dilata a veia. **US com Doppler** resolve sem radiação.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
+   "img": {
+    "src": "img/tc_refluxo_contraste_jugular.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Backwash_von_Kontrastmittel_in_V_jugularis_bei_Gabe_vom_linken_Arm_63M_-_CT_KM_arteriell_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC em fase arterial: refluxo (backwash) de contraste para a veia jugular após in"
+   }
+  },
+  {
+   "enunciado": "Observe a TC com artefato de mistura. Na angio-TC de tórax de gestante, a falha central pouco nítida em todos os ramos vem de:",
+   "opcoes": [
+    "Sangue sem contraste da cava",
+    "Êmbolo agudo em sela",
+    "Trombo crônico recanalizado",
+    "Tumor da artéria pulmonar",
+    "Ar injetado pelo cateter"
+   ],
+   "correta": 0,
+   "explicacao": "Inspiração **funda** puxa sangue **sem contraste** da cava inferior: **interrupção transitória**. Repetir com respiração **suave** e mais contraste. Êmbolo: borda **nítida**.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
+   "img": {
+    "src": "img/tc_refluxo_contraste_jugular.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Backwash_von_Kontrastmittel_in_V_jugularis_bei_Gabe_vom_linken_Arm_63M_-_CT_KM_arteriell_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC em fase arterial: refluxo (backwash) de contraste para a veia jugular após in"
+   }
+  },
+  {
+   "enunciado": "Observe a TC com vesícula densa. O dado da história que confirma excreção vicariante é:",
+   "opcoes": [
+    "Contraste venoso há 1 dia",
+    "Jejum de 20 dias",
+    "Dor à direita com febre",
+    "Uso de ceftriaxona ontem",
+    "Cirurgia na papila"
+   ],
+   "correta": 0,
+   "explicacao": "Pequena parte do iodo sai pela **bile**. Diferenciais: **lama**, sangue, leite de cálcio, **ceftriaxona**. A TC **sem contraste** anterior ajuda. Não é doença.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
+   "img": {
+    "src": "img/tc_excrecao_vicariante_vesicula.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Ektope_Kontrastmittelausscheidung_ueber_die_Gallenblase_81W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC (à esquerda axial sem contraste, arterial e portal; à direita coronal portal)"
+   }
+  },
+  {
+   "enunciado": "Observe a TC com contraste na vesícula. Quando o achado é intenso, vale conferir:",
+   "opcoes": [
+    "A creatinina",
+    "A bilirrubina",
+    "O INR",
+    "A amilase",
+    "O cálcio"
+   ],
+   "correta": 0,
+   "explicacao": "A saída pela bile aumenta com **função renal** baixa ou obstrução **urinária**. Também ocorre com rim normal e dose alta. Ver **nefrograma** persistente.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
+   "img": {
+    "src": "img/tc_excrecao_vicariante_vesicula.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Ektope_Kontrastmittelausscheidung_ueber_die_Gallenblase_81W_-_CT_-_001.jpg",
+    "credito": "Hellerhoff · Wikimedia Commons",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "TC (à esquerda axial sem contraste, arterial e portal; à direita coronal portal)"
+   }
+  },
+  {
+   "enunciado": "Paciente com dor súbita e abdome rígido. O colega pede trânsito com bário. O motivo para recusar é:",
+   "opcoes": [
+    "Risco de bário no peritônio",
+    "Alergia ao sulfato de bário",
+    "Dose alta para o paciente",
+    "Baixa densidade do bário",
+    "Interação com analgésicos"
+   ],
+   "correta": 0,
+   "explicacao": "**Suspeita de perfuração** contraindica bário. Usar **TC** ou **hidrossolúvel**. Outra contraindicação: **obstrução do cólon**. Bário no **mediastino** é menos grave.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "Bário vazou para o peritônio durante enema. A gravidade é maior que a do vazamento só de fezes porque o bário:",
+   "opcoes": [
+    "Soma-se às bactérias",
+    "É absorvido e causa arritmia",
+    "Dissolve a serosa em horas",
+    "Bloqueia os rins",
+    "Causa alergia tardia"
+   ],
+   "correta": 0,
+   "explicacao": "A mistura **fezes e bário** aumenta a **mortalidade**; o bário fica preso e gera **granulomas** e **aderências**. Cirurgia com lavagem, volume e antibiótico.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "Aderências sem sinais de isquemia. O contraste hidrossolúvel está no cólon 10 horas depois. A conduta é:",
+   "opcoes": [
+    "Iniciar dieta",
+    "Operar ainda hoje",
+    "Repetir a dose",
+    "Manter sonda 7 dias",
+    "Pedir colonoscopia"
+   ],
+   "correta": 0,
+   "explicacao": "Chegar ao **cólon em até 24 h** prevê resolução **sem cirurgia**. Se não chega: operar provável. Nunca usar para adiar cirurgia se há **isquemia**.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "Lactente com vômitos recebeu contraste iônico concentrado e ficou letárgico. O mecanismo é:",
+   "opcoes": [
+    "Água puxada para a alça",
+    "Bloqueio da tireoide",
+    "Alergia mediada por IgE",
+    "Absorção maciça de sódio",
+    "Hemólise pelo iodo"
+   ],
+   "correta": 0,
+   "explicacao": "**Hiperosmolar** (cerca de 1.900 mOsm) tira **volume** do sangue: **choque** em bebês e idosos. Usar **não iônico** diluído. No **íleo meconial**, repor soro.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "Qual pedido combina com contraste oral neutro?",
+   "opcoes": [
+    "Enterografia por TC no Crohn",
+    "Vazamento de anastomose",
+    "Fístula para a pele",
+    "Abscesso entre alças",
+    "Perfuração do esôfago"
+   ],
+   "correta": 0,
+   "explicacao": "**Neutro** mostra **realce** da parede e sangramento. **Positivo** é para **vazamento**, fístula e abscesso entre alças. Na angio-TC, água ou nada.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "TC trifásica por hematoquezia. O paciente tinha tomado contraste oral positivo. A consequência é:",
+   "opcoes": [
+    "Exame falso-negativo",
+    "Mais dose de radiação",
+    "Fase portal sem fígado",
+    "Falso-positivo de tumor",
+    "Reação alérgica maior"
+   ],
+   "correta": 0,
+   "explicacao": "Luz **densa** esconde o **extravasamento**. Se já tomou: considerar **cintilografia** ou angiografia. **Dupla energia** ajuda pouco com iodo dos dois lados.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "Quatro pacientes farão TC com contraste. Quem tem maior risco de reação alérgica?",
+   "opcoes": [
+    "Urticária em TC anterior",
+    "Asma leve controlada",
+    "Alergia a camarão",
+    "Alergia à penicilina",
+    "Rinite sazonal"
+   ],
+   "correta": 0,
+   "explicacao": "**Reação prévia** ao mesmo tipo de contraste: risco cerca de **5 vezes** maior. **Trocar** o agente ajuda, com ou sem corticoide. Asma e **atopia**: aumento menor.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "Dois minutos após contraste: placas, chiado e pressão de 70 x 40. A primeira droga e via são:",
+   "opcoes": [
+    "Adrenalina no músculo",
+    "Anti-histamínico na veia",
+    "Corticoide na veia",
+    "Salbutamol inalado",
+    "Atropina na veia"
+   ],
+   "correta": 0,
+   "explicacao": "**0,3 a 0,5 mg** (1:1.000) na **coxa**, repetir em 5 a 15 min. Oxigênio, **volume** e pernas elevadas. **Corticoide** age tarde. Observar recaída.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "Logo após a injeção: palidez, suor, pressão de 80 x 50 e pulso de 44. O tratamento inicial é:",
+   "opcoes": [
+    "Pernas elevadas e soro",
+    "Adrenalina no músculo",
+    "Corticoide e anti-histamínico",
+    "Salbutamol inalado",
+    "Betabloqueador na veia"
+   ],
+   "correta": 0,
+   "explicacao": "**Vasovagal**: pressão baixa com pulso **lento**. **Atropina** 0,6 a 1 mg se persiste. **Anafilaxia**: pulso **rápido**, urticária, chiado.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "Paciente com alergia leve prévia fez TC. Quanto tempo observar para pegar a maioria das reações imediatas?",
+   "opcoes": [
+    "20 a 30 minutos",
+    "2 minutos",
+    "6 horas",
+    "24 horas",
+    "3 dias"
+   ],
+   "correta": 0,
+   "explicacao": "A maioria aparece em até **20 min**; as graves, quase sempre nos primeiros **5**. Reação **tardia** (1 h a 7 dias): pele, em geral leve.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "Quem deve receber hidratação venosa antes do contraste, segundo o consenso ACR-NKF de 2020?",
+   "opcoes": [
+    "TFG de 24, sem diálise",
+    "TFG de 52, diabético",
+    "TFG de 80, idoso",
+    "Diálise há 4 anos, sem urina",
+    "TFG de 48, hipertenso"
+   ],
+   "correta": 0,
+   "explicacao": "Indicada com **TFG < 30** sem diálise ou **lesão renal aguda**. De **30 a 44**: caso a caso. **≥ 45**: não. Soro **isotônico**; bicarbonato não é melhor.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "Diabético com TFG de 55 usa metformina e fará TC com contraste venoso. A orientação é:",
+   "opcoes": [
+    "Manter o remédio",
+    "Parar 48 h antes",
+    "Parar e não voltar",
+    "Trocar por insulina",
+    "Cancelar o contraste"
+   ],
+   "correta": 0,
+   "explicacao": "Suspender só com **TFG < 30** ou **lesão renal aguda**, por 48 h **após**, e retomar com função estável. O risco é **acidose lática**, não lesão renal.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "Paciente em hemodiálise às segundas, quartas e sextas fará TC com contraste na terça. A diálise deve ser:",
+   "opcoes": [
+    "Mantida como está",
+    "Feita logo após a TC",
+    "Antecipada 2 horas",
+    "Dobrada na quarta",
+    "Feita durante a TC"
+   ],
+   "correta": 0,
+   "explicacao": "Não há diálise **extra** de rotina. Atenção a **volume** se há insuficiência cardíaca. Paciente que ainda **urina**: ponderar a função que resta.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "Câncer papilífero de tireoide operado; terapia com iodo-131 marcada para 2 semanas. A TC do pescoço com iodo:",
+   "opcoes": [
+    "Pode atrapalhar a terapia",
+    "Melhora a captação",
+    "Não interfere em nada",
+    "É proibida para sempre",
+    "Substitui a terapia"
+   ],
+   "correta": 0,
+   "explicacao": "A carga de **iodo** reduz a captação por **4 a 8 semanas**. Combinar a data. Em **bócio** autônomo, pode dar **tireotoxicose**. Se a TC é essencial, faz-se e adia.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "Paciente com TFG de 12 teve pele dura nas pernas após RM. Qual agente foi usado, mais provavelmente?",
+   "opcoes": [
+    "Gadodiamida",
+    "Gadobutrol",
+    "Gadoterato",
+    "Gadoteridol",
+    "Gadobenato"
+   ],
+   "correta": 0,
+   "explicacao": "**Gadodiamida** é **linear** do **grupo I**, com maior risco de **fibrose nefrogênica**. **Grupo II** (macrocíclicos e gadobenato): risco quase nulo.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "Paciente com TFG de 18 precisa de RM do fígado com gadolínio do grupo II. A atitude correta é:",
+   "opcoes": [
+    "Fazer o exame",
+    "Negar o gadolínio",
+    "Diálise antes",
+    "Dobrar a dose",
+    "Trocar por TC sempre"
+   ],
+   "correta": 0,
+   "explicacao": "O dano de **não fazer** o exame indicado pode superar o risco (Weinreb, 2021), mesmo em **diálise**. Dose **padrão** única. Consentimento conforme a rotina.",
+   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
+  },
+  {
+   "enunciado": "T1 sem contraste com núcleo denteado claro em paciente com 12 RMs prévias. O agente mais associado é:",
+   "opcoes": [
+    "Linear",
+    "Macrocíclico",
+    "Manganês oral",
+    "Óxido de ferro",
     "Microbolhas"
    ],
    "correta": 0,
-   "explicacao": "Revestimento.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
-   "img": {
-    "src": "img/rf_esferas_gelatina_bario_estenose.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Bariumgelatinekugel_an_Stenose.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Esofagograma: esferas de gelatina com bário (aqui partidas) usadas como bolo sól"
-   }
-  },
-  {
-   "enunciado": "Suspeita de perfuração esofágica: sequência recomendada:",
-   "opcoes": [
-    "Hidrossolúvel primeiro; se negativo, bário",
-    "Bário primeiro",
-    "Só TC sem contraste",
-    "Endoscopia sempre"
-   ],
-   "correta": 0,
-   "explicacao": "Sensibilidade.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
-   "img": {
-    "src": "img/rf_esferas_gelatina_bario_estenose.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Bariumgelatinekugel_an_Stenose.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Esofagograma: esferas de gelatina com bário (aqui partidas) usadas como bolo sól"
-   }
-  },
-  {
-   "enunciado": "Radiografia (imagem): contraste nas partes moles do antebraço após injeção. Diagnóstico:",
-   "opcoes": [
-    "Extravasamento de contraste",
-    "Calcinose",
-    "Gás",
-    "Corpo estranho"
-   ],
-   "correta": 0,
-   "explicacao": "Injetor.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
-   "img": {
-    "src": "img/rx_extravasamento_contraste_antebraco.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Kontrastmittelparavasat_am_Unterarm_38M_-_CR_pa_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia: extravasamento de contraste no antebraço (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Sinal de alarme no extravasamento de contraste:",
-   "opcoes": [
-    "Síndrome compartimental (dor progressiva, parestesia)",
-    "Edema leve",
-    "Desconforto local",
-    "Calor"
-   ],
-   "correta": 0,
-   "explicacao": "Cirurgia.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
-   "img": {
-    "src": "img/rx_extravasamento_contraste_antebraco.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Kontrastmittelparavasat_am_Unterarm_38M_-_CR_pa_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia: extravasamento de contraste no antebraço (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "Conduta habitual no extravasamento pequeno:",
-   "opcoes": [
-    "Elevação do membro e compressas",
-    "Fasciotomia",
-    "Hialuronidase obrigatória",
-    "Amputação"
-   ],
-   "correta": 0,
-   "explicacao": "Conservador.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
-   "img": {
-    "src": "img/rx_extravasamento_contraste_antebraco.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Kontrastmittelparavasat_am_Unterarm_38M_-_CR_pa_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "Radiografia: extravasamento de contraste no antebraço (descrição da fonte)."
-   }
-  },
-  {
-   "enunciado": "TC (imagem): contraste e sangue não misturados na veia jugular após injeção pelo braço esquerdo. Interpretação:",
-   "opcoes": [
-    "Artefato de fluxo, não trombose",
-    "Trombose jugular",
-    "Fístula arteriovenosa",
-    "Tumor"
-   ],
-   "correta": 0,
-   "explicacao": "Backwash.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
-   "img": {
-    "src": "img/tc_refluxo_contraste_jugular.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Backwash_von_Kontrastmittel_in_V_jugularis_bei_Gabe_vom_linken_Arm_63M_-_CT_KM_arteriell_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC em fase arterial: refluxo (backwash) de contraste para a veia jugular após in"
-   }
-  },
-  {
-   "enunciado": "Mistura de sangue não opacificado da cava inferior pode simular:",
-   "opcoes": [
-    "Trombo na artéria pulmonar",
-    "Pneumotórax",
-    "Dissecção",
-    "Derrame"
-   ],
-   "correta": 0,
-   "explicacao": "Angio-TC.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
-   "img": {
-    "src": "img/tc_refluxo_contraste_jugular.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Backwash_von_Kontrastmittel_in_V_jugularis_bei_Gabe_vom_linken_Arm_63M_-_CT_KM_arteriell_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC em fase arterial: refluxo (backwash) de contraste para a veia jugular após in"
-   }
-  },
-  {
-   "enunciado": "TC (imagem): vesícula densa dias após contraste venoso, com cálculos envoltos. Diagnóstico:",
-   "opcoes": [
-    "Excreção vicariante de contraste",
-    "Hemobilia",
-    "Colecistite enfisematosa",
-    "Bile cálcica obrigatória"
-   ],
-   "correta": 0,
-   "explicacao": "Via biliar.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
-   "img": {
-    "src": "img/tc_excrecao_vicariante_vesicula.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Ektope_Kontrastmittelausscheidung_ueber_die_Gallenblase_81W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC (à esquerda axial sem contraste, arterial e portal; à direita coronal portal)"
-   }
-  },
-  {
-   "enunciado": "Excreção vicariante é mais comum quando:",
-   "opcoes": [
-    "A função renal está reduzida",
-    "O paciente é jovem",
-    "Usa gadolínio",
-    "Faz US"
-   ],
-   "correta": 0,
-   "explicacao": "Rota alternativa.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia",
-   "img": {
-    "src": "img/tc_excrecao_vicariante_vesicula.jpg",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Ektope_Kontrastmittelausscheidung_ueber_die_Gallenblase_81W_-_CT_-_001.jpg",
-    "credito": "Hellerhoff · Wikimedia Commons",
-    "licenca": "CC BY-SA 4.0",
-    "alt": "TC (à esquerda axial sem contraste, arterial e portal; à direita coronal portal)"
-   }
-  },
-  {
-   "enunciado": "Contraindicação absoluta do bário:",
-   "opcoes": [
-    "Suspeita de perfuração para peritônio",
-    "Disfagia",
-    "Refluxo",
-    "Hérnia hiatal"
-   ],
-   "correta": 0,
-   "explicacao": "Peritonite.",
+   "explicacao": "O **linear** solta mais gadolínio, que se deposita no **denteado** e globo pálido. Sem dano clínico **provado**. Usar **macrocíclico** e só quando indicado.",
    "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
   },
   {
-   "enunciado": "Peritonite por bário:",
-   "opcoes": [
-    "Peritonite química grave com aderências e granulomas",
-    "Benigna e autolimitada",
-    "Sem consequência",
-    "Só em crianças"
-   ],
-   "correta": 0,
-   "explicacao": "Grave.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Contraste hidrossolúvel na obstrução do delgado por aderências:",
-   "opcoes": [
-    "Chegada ao cólon em 24 h prediz resolução sem cirurgia",
-    "É contraindicado",
-    "Causa obstrução",
-    "Só diagnóstico"
-   ],
-   "correta": 0,
-   "explicacao": "Terapêutico.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Desvantagem do contraste hiperosmolar oral em crianças e idosos:",
-   "opcoes": [
-    "Desidratação por atrair líquido ao lúmen",
-    "Hipercalcemia",
-    "Peritonite",
-    "Alergia certa"
-   ],
-   "correta": 0,
-   "explicacao": "Osmose.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Contraste oral neutro é preferido em:",
-   "opcoes": [
-    "Entero-TC e angio-TC",
-    "Pesquisa de fístula",
-    "Coleção",
-    "Vazamento anastomótico"
-   ],
-   "correta": 0,
-   "explicacao": "Realce mucoso.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Na angio-TC para sangramento gastrointestinal, contraste oral positivo:",
-   "opcoes": [
-    "Deve ser evitado: mascara o extravasamento",
-    "É obrigatório",
-    "Melhora a sensibilidade",
-    "Indiferente"
-   ],
-   "correta": 0,
-   "explicacao": "Sangramento.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Fator de risco principal para reação alérgica a contraste iodado:",
-   "opcoes": [
-    "Reação prévia ao contraste",
-    "Alergia a frutos do mar",
-    "Asma controlada sempre",
-    "Sexo masculino"
-   ],
-   "correta": 0,
-   "explicacao": "Histórico.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Tratamento de primeira linha da anafilaxia ao contraste:",
-   "opcoes": [
-    "Adrenalina intramuscular",
-    "Anti-histamínico oral",
-    "Corticoide isolado",
-    "Atropina"
-   ],
-   "correta": 0,
-   "explicacao": "Emergência.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Hipotensão com bradicardia após contraste:",
-   "opcoes": [
-    "Reação vasovagal: elevar pernas, volume e atropina",
-    "Anafilaxia: adrenalina",
-    "Ignorar",
-    "Diálise"
-   ],
-   "correta": 0,
-   "explicacao": "Vasovagal.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Maioria das reações alérgicas ao contraste ocorre em:",
-   "opcoes": [
-    "Até 20 minutos",
-    "24 horas",
-    "1 semana",
-    "1 mês"
-   ],
-   "correta": 0,
-   "explicacao": "Observação.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Profilaxia com hidratação venosa (ACR-NKF) está indicada com TFG:",
-   "opcoes": [
-    "< 30 mL/min/1,73 m² (sem diálise) ou LRA",
-    "< 90",
-    "< 60 sempre",
-    "Qualquer TFG"
-   ],
-   "correta": 0,
-   "explicacao": "Consenso 2020.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Metformina antes de contraste iodado deve ser suspensa:",
-   "opcoes": [
-    "Apenas com LRA ou TFG < 30",
-    "Sempre",
-    "Nunca",
-    "Se TFG < 90"
-   ],
-   "correta": 0,
-   "explicacao": "ACR.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Paciente em hemodiálise recebe contraste iodado:",
-   "opcoes": [
-    "Não precisa de diálise extra programada",
-    "Diálise imediata obrigatória",
-    "Contraindicado",
-    "Profilaxia com bicarbonato"
-   ],
-   "correta": 0,
-   "explicacao": "Consenso.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Iodo e tireoide:",
-   "opcoes": [
-    "Pode precipitar tireotoxicose e atrapalhar o iodo radioativo",
-    "Trata hipertireoidismo",
-    "Sem efeito",
-    "Causa hipotireoidismo sempre"
-   ],
-   "correta": 0,
-   "explicacao": "Carga de iodo.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Fibrose sistêmica nefrogênica associa-se a:",
-   "opcoes": [
-    "Gadolínio linear grupo I em renal grave",
-    "Gadolínio macrocíclico em renal normal",
-    "Iodo",
-    "Bário"
-   ],
-   "correta": 0,
-   "explicacao": "Grupo I.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Agentes de gadolínio do grupo II em paciente com TFG < 30:",
-   "opcoes": [
-    "Risco de FSN extremamente baixo; não negar exame indicado",
-    "Contraindicados",
-    "Exigem diálise antes",
-    "Exigem biópsia"
-   ],
-   "correta": 0,
-   "explicacao": "Weinreb 2021.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Depósito de gadolínio no cérebro ocorre mais com:",
-   "opcoes": [
-    "Agentes lineares",
-    "Macrocíclicos",
-    "Microbolhas",
-    "Iodo"
-   ],
-   "correta": 0,
-   "explicacao": "Estabilidade.",
-   "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
-  },
-  {
-   "enunciado": "Agente hepatoespecífico com fase hepatobiliar em 20 minutos:",
+   "enunciado": "RM aos 20 minutos: fígado claro, nódulo escuro e colédoco com contraste. Que agente permite isso?",
    "opcoes": [
     "Gadoxetato",
+    "Gadobutrol",
     "Gadoterato",
-    "Iohexol",
-    "Hexafluoreto de enxofre"
+    "Gadoteridol",
+    "Gadopentetato"
    ],
    "correta": 0,
-   "explicacao": "Fígado.",
+   "explicacao": "Cerca de **50%** do **gadoxetato** entra no hepatócito e sai na **bile**. Com **bilirrubina** alta, o fígado capta pouco. **Gadobenato**: fase em 1 a 2 h.",
    "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
   },
   {
-   "enunciado": "Contraste de US (microbolhas):",
+   "enunciado": "TFG de 9 e lesão no fígado. Por que as microbolhas são boa opção?",
    "opcoes": [
-    "Puramente intravascular e seguro na insuficiência renal",
-    "Nefrotóxico",
-    "Excretado pela bile",
-    "Contém iodo"
+    "Não saem pelos rins",
+    "Entram no hepatócito",
+    "São iodo em baixa dose",
+    "Não precisam de veia",
+    "Duram 6 horas no sangue"
    ],
    "correta": 0,
-   "explicacao": "CEUS.",
+   "explicacao": "O gás sai pelo **pulmão**; a casca, pelo **fígado**. Ficam só no **vaso**. Reação grave é muito rara. Limite: gás intestinal, obeso e fígado muito **gorduroso**.",
    "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
   },
   {
-   "enunciado": "Glucagon é contraindicado em:",
+   "enunciado": "RM do intestino. O paciente tem feocromocitoma. Qual droga para parar a peristalse deve ser evitada?",
    "opcoes": [
-    "Feocromocitoma e insulinoma",
-    "Glaucoma",
-    "Hipertensão leve",
-    "Gestação"
+    "Glucagon",
+    "Escopolamina",
+    "Água com manitol",
+    "Hortelã oral",
+    "Nenhuma delas"
    ],
    "correta": 0,
-   "explicacao": "Crise.",
+   "explicacao": "O **glucagon** libera **catecolaminas**: crise hipertensiva. No **insulinoma**, causa **hipoglicemia**. Alternativa: **escopolamina**, se não há glaucoma ou arritmia.",
    "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
   },
   {
-   "enunciado": "Butilescopolamina é contraindicada em:",
+   "enunciado": "Homem de 70 anos com glaucoma de ângulo fechado fará seriografia. Para relaxar o estômago, usar:",
    "opcoes": [
-    "Glaucoma de ângulo fechado e taquiarritmias",
-    "Feocromocitoma",
-    "Insulinoma",
-    "Hipoglicemia"
+    "Glucagon",
+    "Escopolamina",
+    "Atropina",
+    "Neostigmina",
+    "Metoclopramida"
    ],
    "correta": 0,
-   "explicacao": "Anticolinérgico.",
+   "explicacao": "A **escopolamina** é anticolinérgica: piora **glaucoma** agudo, **retenção** urinária e taquiarritmia. O **glucagon** dura pouco e custa mais.",
    "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
   },
   {
-   "enunciado": "Metoclopramida no trânsito intestinal:",
+   "enunciado": "Trânsito do delgado: aos 40 minutos o bário segue no estômago. O remédio para acelerar é:",
    "opcoes": [
-    "Acelera esvaziamento e trânsito",
-    "Causa hipotonia",
-    "Distende o estômago",
-    "Reduz bolhas"
+    "Metoclopramida",
+    "Escopolamina",
+    "Glucagon",
+    "Loperamida",
+    "Morfina"
    ],
    "correta": 0,
-   "explicacao": "Procinético.",
+   "explicacao": "É **procinético**: acelera esvaziamento e trânsito. Virar para o lado **direito** ajuda. Não usar se há **obstrução** mecânica ou Parkinson.",
    "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
   },
   {
-   "enunciado": "Agentes efervescentes no exame baritado:",
+   "enunciado": "Paciente arrotou várias vezes após o pó efervescente. O defeito esperado na seriografia é:",
    "opcoes": [
-    "Distendem o estômago com gás",
-    "Reduzem bolhas",
-    "Relaxam o duodeno",
-    "Aceleram o trânsito"
+    "Pregas não abertas",
+    "Bário mais denso",
+    "Aspiração de gás",
+    "Refluxo para o jejuno",
+    "Excesso de contraste"
    ],
    "correta": 0,
-   "explicacao": "Duplo contraste.",
+   "explicacao": "O **CO₂** distende e separa as paredes. Sem gás, **pregas** e paredes encostadas imitam ou escondem lesões. Dar **nova dose** e pedir para não arrotar.",
    "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
   },
   {
-   "enunciado": "Alergia a frutos do mar:",
+   "enunciado": "Paciente diz ser \"alérgico a iodo\" por urticária com camarão. Para a TC com contraste, deve-se:",
    "opcoes": [
-    "Não é contraindicação específica ao contraste iodado",
-    "Contraindica iodo",
-    "Exige gadolínio",
-    "Exige pré-medicação obrigatória"
+    "Fazer sem preparo",
+    "Cancelar o exame",
+    "Dar corticoide por 3 dias",
+    "Usar gadolínio na TC",
+    "Fazer teste de pele"
    ],
    "correta": 0,
-   "explicacao": "Mito.",
+   "explicacao": "A alergia é à **tropomiosina** do camarão, não ao **iodo**. Risco igual ao de qualquer **atópico**. O que importa: reação **anterior** a contraste.",
    "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
   },
   {
-   "enunciado": "Bário em obstrução colônica completa:",
+   "enunciado": "Idoso com distensão e suspeita de tumor obstrutivo do sigmoide. O bário por boca é errado porque:",
    "opcoes": [
-    "Risco de impactação (baritoma) proximal",
-    "Seguro",
-    "Terapêutico",
-    "Recomendado"
+    "Endurece antes da obstrução",
+    "Passa rápido demais",
+    "É absorvido pelo cólon",
+    "Dilata o delgado",
+    "Mancha o tumor"
    ],
    "correta": 0,
-   "explicacao": "Impactação.",
+   "explicacao": "O cólon retira **água** e o bário vira **pedra** (baritoma). Usar **TC**. Por **via retal**, o hidrossolúvel mostra o nível. No **delgado**, o bário não endurece.",
    "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
   },
   {
-   "enunciado": "Contraste iônico hiperosmolar intravenoso:",
+   "enunciado": "Hoje a TC usa contraste não iônico de baixa osmolaridade. O ganho principal sobre o iônico antigo foi:",
    "opcoes": [
-    "Abandonado pelo maior risco de reações",
-    "Padrão atual",
-    "Isosmolar",
-    "Para RM"
+    "Menos reações",
+    "Mais iodo por mL",
+    "Saída só pela bile",
+    "Zero nefrotoxicidade",
+    "Menor radiação"
    ],
    "correta": 0,
-   "explicacao": "Histórico.",
+   "explicacao": "Reações caíram cerca de **4 a 5 vezes**. O iônico ainda serve por via **oral** ou retal. **Isosmolar** não mostrou grande vantagem renal por via venosa.",
    "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
   },
   {
-   "enunciado": "Amamentação após gadolínio:",
+   "enunciado": "Lactante fez RM com gadolínio e pergunta sobre o leite. A orientação do ACR é:",
    "opcoes": [
-    "Não é necessário suspender",
-    "Suspender 48 h obrigatoriamente",
-    "Suspender 1 semana",
-    "Contraindicado"
+    "Pode amamentar",
+    "Parar por 7 dias",
+    "Descartar por 48 h",
+    "Desmamar",
+    "Ferver o leite"
    ],
    "correta": 0,
-   "explicacao": "Mínima excreção.",
+   "explicacao": "Menos de **0,04%** passa ao leite, e o bebê absorve cerca de **1%** disso. O mesmo vale para o **iodado**. Se a mãe preferir, 12 a 24 h sem amamentar.",
    "ref": "Gore & Levine — Meios de contraste e farmacorradiologia"
   }
  ],
