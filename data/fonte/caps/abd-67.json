@@ -4,27 +4,29 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — RM dos órgãos parenquimatosos.\n- Weinreb JC, Rodby RA, Yee J, et al. Use of intravenous gadolinium-based contrast media in patients with kidney disease: consensus statements from the American College of Radiology and the National Kidney Foundation. Radiology. 2021;298(1):28-35. doi:10.1148/radiol.2020202903\n- Starekova J, Hernando D, Pickhardt PJ, Reeder SB. Quantification of liver fat content with CT and MRI: state of the art. Radiology. 2021;301(2):250-262. doi:10.1148/radiol.2021204288\n- Chernyak V, Fowler KJ, Kamaya A, et al. Liver Imaging Reporting and Data System (LI-RADS) version 2018: imaging of hepatocellular carcinoma in at-risk patients. Radiology. 2018;289(3):816-830. doi:10.1148/radiol.2018181494\n",
  "questoes": [
   {
-   "enunciado": "Sequência rápida, pouco sensível a movimento, para anatomia e líquidos:",
+   "enunciado": "Paciente dispneico precisa de RM do abdome para dilatação biliar. Qual sequência é menos afetada pela respiração?",
    "opcoes": [
-    "T2 single-shot (HASTE/SSFSE)",
-    "T1 pós-contraste",
-    "Difusão",
-    "Angio-RM"
+    "T2 single-shot",
+    "T2 com trem de eco longo e triggering",
+    "T1 3D em apneia de 20 segundos",
+    "Difusão com vários valores de b",
+    "T1 em fase e fora de fase em apneia"
    ],
    "correta": 0,
-   "explicacao": "SSFSE.",
+   "explicacao": "O **single-shot (HASTE, SSFSE)** adquire cada corte em **menos de um segundo**. Mostra bem **líquidos**, mas tem menor contraste entre fígado e lesões sólidas por **borramento**.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "RM (imagem) de hemangioma: sinal em T2:",
+   "enunciado": "Observe a RM de hemangioma. Qual outra lesão hepática sólida pode ter sinal em T2 semelhante e enganar?",
    "opcoes": [
-    "Muito hiperintenso (semelhante a líquido)",
-    "Hipointenso",
-    "Isointenso ao músculo",
-    "Sem sinal"
+    "Metástase de neuroendócrino",
+    "Hiperplasia nodular focal",
+    "Nódulo regenerativo",
+    "Linfoma hepático",
+    "Carcinoma hepatocelular pequeno"
    ],
    "correta": 0,
-   "explicacao": "Hemangioma.",
+   "explicacao": "**Metástases neuroendócrinas**, císticas ou mucinosas podem ser **muito claras em T2**. O **realce nodular periférico descontínuo**, com preenchimento centrípeto, define o **hemangioma**.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos",
    "img": {
     "src": "img/abd_hemangioma_rm.jpg",
@@ -35,39 +37,42 @@
    }
   },
   {
-   "enunciado": "Utilidade do T2 com TE longo:",
+   "enunciado": "Lesão hepática clara em T2 com TE de 80 ms. Repetiu-se com TE de 180 ms e ela continuou muito clara. O que isso favorece?",
    "opcoes": [
-    "Hemangioma mantém o sinal; lesões sólidas perdem",
-    "Mostra ferro",
-    "Mostra gordura",
-    "Mostra cálcio"
+    "Hemangioma ou cisto",
+    "Metástase colorretal",
+    "Carcinoma hepatocelular",
+    "Adenoma hepático",
+    "Linfoma hepático"
    ],
    "correta": 0,
-   "explicacao": "TE longo.",
+   "explicacao": "Com **TE longo**, lesões **sólidas perdem sinal**, enquanto **cisto e hemangioma** o mantêm pelo **T2 longo**. O contraste separa os dois: o cisto não realça.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Queda de sinal fora de fase indica:",
+   "enunciado": "Nódulo hepático tem sinal igual ao fígado em fase e cai fora de fase. Em que tipo de voxel isso acontece?",
    "opcoes": [
-    "Gordura intracelular",
-    "Ferro",
-    "Calcificação",
-    "Hemorragia"
+    "Voxel com água e gordura juntas",
+    "Voxel só com gordura",
+    "Voxel só com água",
+    "Voxel com cálcio e ferro",
+    "Voxel com sangue recente"
    ],
    "correta": 0,
-   "explicacao": "Chemical shift.",
+   "explicacao": "A **queda fora de fase** exige **água e gordura no mesmo voxel**, com sinais que se subtraem: gordura **intracelular** (esteatose, adenoma, hepatocelular). Gordura pura não cai.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "RM (imagem) T1 Dixon de massa adrenal com queda acentuada fora de fase. Diagnóstico mais provável:",
+   "enunciado": "Observe a RM Dixon com massa adrenal que cai fora de fase. Que tumor maligno pode ter o mesmo comportamento e exige correlação com a história?",
    "opcoes": [
-    "Adenoma rico em lipídios",
-    "Feocromocitoma",
-    "Metástase",
-    "Mielolipoma"
+    "Metástase de rim, células claras",
+    "Metástase de melanoma",
+    "Linfoma da suprarrenal",
+    "Metástase de adenocarcinoma de cólon",
+    "Neuroblastoma"
    ],
    "correta": 0,
-   "explicacao": "Adenoma.",
+   "explicacao": "**Queda difusa** indica **adenoma rico em lipídios**. **Metástases de células claras do rim e hepatocelular** podem ter gordura intracelular; **feocromocitoma e carcinoma**, às vezes, em focos.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos",
    "img": {
     "src": "img/rm_adenoma_adrenal_ipop.jpg",
@@ -78,171 +83,185 @@
    }
   },
   {
-   "enunciado": "Índice de intensidade de sinal adrenal sugestivo de adenoma:",
+   "enunciado": "Nódulo adrenal: sinal de 400 em fase e de 300 fora de fase. Qual o índice de queda e o que indica?",
    "opcoes": [
-    "Queda > 16,5%",
-    "Queda < 1%",
-    "Aumento de 50%",
-    "Qualquer valor"
+    "25%; sugere adenoma",
+    "25%; sugere metástase",
+    "75%; sugere adenoma",
+    "10%; indeterminado",
+    "33%; sugere feocromocitoma"
    ],
    "correta": 0,
-   "explicacao": "SII.",
+   "explicacao": "Índice = (400 - 300) / 400 = **25%**, acima do limite de **16,5%**, a favor de **adenoma**. Se houver ferro, o baço usado como referência pode enganar.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Artefato de tinta nanquim:",
+   "enunciado": "Lesão renal gordurosa tem linha preta no contato com o rim nas imagens fora de fase. O que essa linha prova?",
    "opcoes": [
-    "Borda preta nas interfaces água-gordura fora de fase",
-    "Artefato de movimento",
-    "Aliasing",
-    "Suscetibilidade"
+    "Interface entre gordura e água",
+    "Cápsula fibrosa do tumor",
+    "Calcificação da borda da lesão",
+    "Hemossiderina ao redor do tumor",
+    "Fluxo rápido em vaso da borda"
    ],
    "correta": 0,
-   "explicacao": "Nanquim.",
+   "explicacao": "O **artefato de tinta nanquim** surge no **limite entre gordura e água**. No rim, sugere **angiomiolipoma**. Não é cápsula, e some nas imagens em fase.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Gordura macroscópica (mielolipoma) é mais bem vista com:",
+   "enunciado": "Massa adrenal com sinal alto em T1 e pouca queda fora de fase no centro. Que sequência confirma mielolipoma?",
    "opcoes": [
-    "Saturação de gordura",
-    "Fora de fase apenas",
-    "Difusão",
-    "Gadoxetato"
+    "T1 com saturação de gordura",
+    "T2 com TE muito longo",
+    "Difusão com b de 800",
+    "T2* com vários ecos",
+    "T1 após gadolínio na fase tardia"
    ],
    "correta": 0,
-   "explicacao": "Macroscópica.",
+   "explicacao": "**Gordura macroscópica** perde sinal na **saturação de gordura**. Fora de fase, o voxel só de gordura **não cai**, exceto na borda. Sangue em T1 continua claro com a saturação.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Queda de sinal na imagem com TE mais longo (geralmente em fase):",
+   "enunciado": "Fígado mais escuro nas imagens em fase (TE 4,6 ms) do que nas fora de fase (TE 2,3 ms), a 1,5 T. O que há no fígado?",
    "opcoes": [
     "Ferro",
     "Gordura",
-    "Água",
-    "Proteína"
+    "Cobre",
+    "Glicogênio",
+    "Água livre"
    ],
    "correta": 0,
-   "explicacao": "Suscetibilidade.",
+   "explicacao": "O **TE mais longo** (em fase) sofre mais **T2***: a **queda em fase** indica **ferro**. A queda **fora de fase** indica gordura. Os dois juntos podem se anular e exigem método quantitativo.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Hemocromatose hereditária: órgãos escuros na RM:",
+   "enunciado": "RM mostra fígado e pâncreas escuros em T2* e baço com sinal normal. Que padrão é esse e por que o baço é poupado?",
    "opcoes": [
-    "Fígado e pâncreas, baço poupado",
-    "Baço e medula, pâncreas poupado",
-    "Rins",
-    "Adrenais"
+    "Parenquimatoso; o ferro vem da absorção intestinal",
+    "Parenquimatoso; o ferro vem de transfusões",
+    "Reticuloendotelial; o ferro vem de transfusões",
+    "Reticuloendotelial; o ferro vem da hemólise renal",
+    "Misto; o ferro vem da dieta e do fígado"
    ],
    "correta": 0,
-   "explicacao": "Hereditária.",
+   "explicacao": "Na **hemocromatose hereditária**, o excesso **absorvido** se deposita em **hepatócitos, pâncreas e coração**, não nos macrófagos do **baço**. Nas transfusões, ocorre o inverso.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Hemossiderose transfusional:",
+   "enunciado": "Paciente com talassemia, muitas transfusões: fígado, baço e medula óssea escuros. O que significaria se o pâncreas também ficasse escuro?",
    "opcoes": [
-    "Fígado, baço e medula escuros",
-    "Só pâncreas",
-    "Só rins",
-    "Poupa o fígado"
+    "Capacidade dos macrófagos excedida",
+    "Hemocromatose hereditária associada",
+    "Pancreatite aguda recente",
+    "Esteatose do pâncreas",
+    "Erro da sequência gradiente-eco"
    ],
    "correta": 0,
-   "explicacao": "Transfusional.",
+   "explicacao": "A **hemossiderose** começa no **sistema reticuloendotelial** (baço, medula, células de Kupffer). Quando ele **satura**, o ferro vai aos **parênquimas**, com risco cardíaco e endócrino.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Quantificação do ferro hepático na RM:",
+   "enunciado": "Paciente em quelação precisa saber quanto ferro resta no fígado, sem biópsia. Qual medida usar?",
    "opcoes": [
-    "R2* (multi-eco) ou R2",
-    "Difusão",
-    "PDFF",
-    "Elastografia"
+    "R2* em gradiente-eco com vários ecos",
+    "ADC em difusão com vários valores de b",
+    "T1 após gadoxetato aos 20 minutos",
+    "Rigidez por elastografia por RM",
+    "Sinal em T2 single-shot"
    ],
    "correta": 0,
-   "explicacao": "R2*.",
+   "explicacao": "**R2*** (ou R2) tem relação quase linear com a **concentração de ferro**. A estimativa pede vários ecos com o **primeiro bem curto**. A quantidade guia a dose do quelante.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "PDFF mede:",
+   "enunciado": "Laudo informa \"PDFF de 18%\". Como o clínico deve entender o número?",
    "opcoes": [
-    "Fração de gordura hepática",
-    "Ferro",
-    "Fibrose",
-    "Perfusão"
+    "18% dos prótons móveis são de gordura",
+    "18% dos hepatócitos têm fibrose",
+    "18% do peso do fígado é de ferro",
+    "18% do volume do fígado é de tumor",
+    "18% de queda fora de fase no fígado"
    ],
    "correta": 0,
-   "explicacao": "PDFF.",
+   "explicacao": "**PDFF** é a **proporção de prótons da gordura** em relação à soma de **água e gordura**, com correção de T2* e T1. Não é porcentagem de hepatócitos na histologia, que costuma ser maior.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Limiar de PDFF que indica esteatose:",
+   "enunciado": "Dois voluntários têm PDFF hepática de 3% e de 9%. Como classificar?",
    "opcoes": [
-    "Acima de ~5%",
-    "Acima de 50%",
-    "Acima de 0,1%",
-    "Acima de 30% apenas"
+    "Normal e esteatose",
+    "Esteatose e esteatose",
+    "Normal e normal",
+    "Esteatose e cirrose",
+    "Normal e hemocromatose"
    ],
    "correta": 0,
-   "explicacao": "Esteatose.",
+   "explicacao": "O limite usado é de **cerca de 5%** (alguns estudos usam 5,5 a 6,4%). A **PDFF** é também usada para seguir **resposta ao tratamento**. Não avalia fibrose.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Método mais acurado e preciso para gordura hepática (Radiology 2021):",
+   "enunciado": "Ensaio clínico precisa detectar queda pequena de gordura hepática. Por que usar RM com PDFF, e não US nem TC (Starekova, 2021)?",
    "opcoes": [
-    "RM com codificação por desvio químico (PDFF)",
-    "US em escala de cinza",
-    "TC com contraste",
-    "Radiografia"
+    "É mais acurada e precisa",
+    "É mais barata e disponível",
+    "É a única que não usa radiação",
+    "É a única que mede fibrose",
+    "É a única que detecta esteatose"
    ],
    "correta": 0,
-   "explicacao": "Starekova 2021.",
+   "explicacao": "A **PDFF** é o método **mais acurado e preciso**, superior à US e à TC, e serve a **diagnóstico e seguimento**. A US também não irradia, e a TC detecta gordura **incidental**.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Difusão restrita: padrão de sinal:",
+   "enunciado": "Lesão hepática brilha em b de 800 e tem ADC de 0,8, com fígado de 1,2. O que isso traduz no tecido?",
    "opcoes": [
-    "Alto em b alto e ADC baixo",
-    "Baixo em b alto e ADC alto",
-    "Alto em ambos",
-    "Sem sinal"
+    "Movimento da água reduzido",
+    "Movimento da água aumentado",
+    "Excesso de gordura intracelular",
+    "Excesso de fluxo capilar",
+    "Presença de sangue antigo"
    ],
    "correta": 0,
-   "explicacao": "DWI.",
+   "explicacao": "**Sinal alto em b alto com ADC baixo** é **restrição verdadeira**: alta **celularidade**, pus ou edema citotóxico. ADC alto com brilho seria efeito T2.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Efeito T2 shine-through:",
+   "enunciado": "Cisto hepático aparece claro em b de 800, e o ADC é de 2,6. Qual a explicação?",
    "opcoes": [
-    "Brilho em b alto com ADC normal ou alto",
-    "ADC baixo verdadeiro",
-    "Artefato de ferro",
-    "Gordura"
+    "Efeito do T2 longo do líquido",
+    "Restrição por celularidade alta",
+    "Restrição por conteúdo de pus",
+    "Gordura não suprimida no cisto",
+    "Falha de registro entre imagens"
    ],
    "correta": 0,
-   "explicacao": "Shine-through.",
+   "explicacao": "O **T2 shine-through** é brilho residual do **T2 longo**; o **ADC alto** mostra **difusão livre**. Por isso nunca se lê o b alto sem o mapa. Abscesso teria ADC baixo.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Órgãos que restringem a difusão fisiologicamente:",
+   "enunciado": "Difusão mostra o baço muito claro em b alto, com ADC baixo, em paciente sadio. O que fazer?",
    "opcoes": [
-    "Baço e linfonodos",
-    "Fígado e vesícula",
-    "Cistos",
-    "Gordura"
+    "Nada; é aspecto normal do órgão",
+    "Investigar linfoma com PET-CT",
+    "Investigar infarto com angio-TC",
+    "Biopsiar para afastar sarcoidose",
+    "Repetir com contraste hepatobiliar"
    ],
    "correta": 0,
-   "explicacao": "Fisiológico.",
+   "explicacao": "**Baço e linfonodos normais** têm alta **celularidade** e **restrição fisiológica**. Ovários, endométrio e testículos também. O baço serve de referência visual no exame.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Imagens com b baixo servem como:",
+   "enunciado": "Metástase de 5 mm junto a um vaso não foi vista no T2, mas aparece na difusão com b de 50. Por quê?",
    "opcoes": [
-    "'Black blood' para detectar lesões pequenas",
-    "Medida de ferro",
-    "Fase hepatobiliar",
-    "Angiografia"
+    "O sangue dos vasos fica escuro",
+    "O sangue dos vasos fica claro",
+    "O ADC é calculado nesse valor",
+    "A gordura fica mais evidente",
+    "O movimento respiratório some"
    ],
    "correta": 0,
-   "explicacao": "b baixo.",
+   "explicacao": "Um **b baixo** já apaga o sinal do **sangue em movimento** (**black blood**), e lesões pequenas se destacam dos **vasos**. O b alto informa **celularidade**.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
@@ -266,51 +285,55 @@
    }
   },
   {
-   "enunciado": "Aplicação da difusão em câncer:",
+   "enunciado": "Paciente com câncer de ovário será avaliada para cirurgia. Em que a difusão ajuda mais que a TC?",
    "opcoes": [
-    "Detectar metástases hepáticas e implantes peritoneais",
-    "Medir gordura",
-    "Medir ferro",
-    "Ver cálculos"
+    "Implantes pequenos no peritônio",
+    "Calcificação dos implantes",
+    "Trombose da veia porta",
+    "Gás livre na cavidade",
+    "Metástases pulmonares"
    ],
    "correta": 0,
-   "explicacao": "DWI.",
+   "explicacao": "Implantes **pequenos** em mesentério e serosa se destacam contra a gordura e a ascite **suprimidas**. A difusão também é a melhor sequência para **metástases hepáticas pequenas**.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Gadoxetato é captado pelos hepatócitos através de:",
+   "enunciado": "Paciente com bilirrubina de 12 mg/dL faz RM com gadoxetato, e o fígado quase não realça aos 20 minutos. Por quê?",
    "opcoes": [
-    "Transportadores OATP",
-    "Canais de sódio",
-    "Células de Kupffer",
-    "Difusão passiva só"
+    "O transporte por OATP está prejudicado",
+    "O contraste foi filtrado só pelos rins",
+    "O contraste se ligou à albumina",
+    "A dose é maior que a do contraste comum",
+    "O fígado está sobrecarregado de gordura"
    ],
    "correta": 0,
-   "explicacao": "OATP.",
+   "explicacao": "O gadoxetato entra no hepatócito por **OATP** (o mesmo da **bilirrubina**) e sai por **MRP2**. **Colestase e cirrose** reduzem a captação e a sensibilidade da fase hepatobiliar.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Tempo da fase hepatobiliar do gadoxetato:",
+   "enunciado": "Serviço troca o gadobenato pelo gadoxetato. O que muda no tempo da fase hepatobiliar?",
    "opcoes": [
-    "~20 minutos",
-    "20 segundos",
-    "2 horas",
-    "24 horas"
+    "Cai de 1 a 2 horas para 20 minutos",
+    "Sobe de 20 minutos para 2 horas",
+    "Cai de 20 minutos para 3 minutos",
+    "Fica igual, em cerca de 5 minutos",
+    "Fica igual, em cerca de 60 minutos"
    ],
    "correta": 0,
-   "explicacao": "HBP.",
+   "explicacao": "O **gadoxetato** tem cerca de **50%** de excreção biliar, com fase aos **20 min**. O **gadobenato** tem **3 a 5%**, com fase em **1 a 2 h**, mas dá fase arterial mais intensa.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "RM (imagem) hepatobiliar: HNF e adenoma. Comportamento da HNF:",
+   "enunciado": "Observe a RM na fase hepatobiliar com duas lesões. Por que a hiperplasia nodular focal retém o contraste e o adenoma, em geral, não?",
    "opcoes": [
-    "Iso ou hiperintensa",
-    "Hipointensa sempre",
-    "Sem sinal",
-    "Igual ao líquido"
+    "Mantém transportadores e ductos anormais",
+    "Mantém mais vasos de paredes finas",
+    "Mantém gordura dentro das células",
+    "Mantém fibrose que retém contraste",
+    "Mantém sangue parado em lagos"
    ],
    "correta": 0,
-   "explicacao": "HNF.",
+   "explicacao": "A **hiperplasia nodular focal** expressa **OATP** e tem ductos sem saída normal: fica **iso ou hiperintensa**. O **adenoma** é em geral **hipointenso**, mas o inflamatório ou com mutação da beta-catenina pode captar.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos",
    "img": {
     "src": "img/abd_hnf_adenoma_rm.jpg",
@@ -321,75 +344,81 @@
    }
   },
   {
-   "enunciado": "Metástase na fase hepatobiliar:",
+   "enunciado": "Na fase hepatobiliar, lesão de 6 mm é escura, sem brilho em T2 ou difusão, em paciente com câncer de cólon. Outro candidato frequente além de metástase?",
    "opcoes": [
-    "Hipointensa",
-    "Hiperintensa",
-    "Isointensa sempre",
-    "Invisível"
+    "Cisto simples pequeno",
+    "Hiperplasia nodular focal",
+    "Área poupada de gordura",
+    "Fístula arterioportal",
+    "Hiperplasia nodular regenerativa"
    ],
    "correta": 0,
-   "explicacao": "Sem hepatócitos.",
+   "explicacao": "Tudo **sem hepatócitos funcionantes** é **hipointenso**: **metástase, cisto, hemangioma**. T2 e difusão ajudam: **cisto** seria claro em T2. A hiperplasia nodular focal capta contraste.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Com gadoxetato, o washout do LI-RADS deve ser avaliado na fase:",
+   "enunciado": "Nódulo de cirrótico com gadoxetato: realce arterial, igual ao fígado aos 60 s e escuro aos 3 minutos. Pode-se marcar washout no LI-RADS?",
    "opcoes": [
-    "Portal",
-    "Transição",
-    "Hepatobiliar",
-    "Arterial"
+    "Não; vale só na fase portal",
+    "Sim; vale na fase de transição",
+    "Sim; vale na fase hepatobiliar",
+    "Não; vale só na fase arterial",
+    "Sim; vale em qualquer fase"
    ],
    "correta": 0,
-   "explicacao": "LI-RADS.",
+   "explicacao": "Após 2 a 3 min, o **fígado capta gadoxetato** e a lesão parece escura por contraste com ele. Por isso o **washout** só vale na **portal**. A hipointensidade posterior é achado **auxiliar**.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Fase hepatobiliar também é útil para:",
+   "enunciado": "Após colecistectomia, há coleção sub-hepática. Como o gadoxetato responde se o vazamento está ativo?",
    "opcoes": [
-    "Vazamento biliar e anatomia biliar funcional",
-    "Ver ferro",
-    "Medir gordura",
-    "Ver cálcio"
+    "Contraste aparece na coleção aos 20 min",
+    "Contraste realça a parede da coleção",
+    "Contraste escurece a coleção em T1",
+    "Contraste chega à coleção na fase arterial",
+    "Contraste some da bile aos 20 min"
    ],
    "correta": 0,
-   "explicacao": "Bile.",
+   "explicacao": "A **excreção biliar** permite **colangiografia funcional em T1**: contraste **na coleção** prova o **vazamento** e mostra o local. A CPRM em T2 só mostra líquido.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Problema frequente da fase arterial com gadoxetato:",
+   "enunciado": "Fase arterial com gadoxetato ficou tremida, e as fases seguintes estão nítidas. Qual a causa e como reduzir?",
    "opcoes": [
-    "Artefato de movimento transitório (dispneia)",
-    "Hemorragia",
-    "Excesso de realce",
-    "Ausência de fase portal"
+    "Dispneia transitória; injeção lenta",
+    "Dispneia transitória; injeção mais rápida",
+    "Falha do gradiente; repetir na semana",
+    "Alergia grave; adrenalina",
+    "Refluxo na cava; elevar o braço"
    ],
    "correta": 0,
-   "explicacao": "Dispneia.",
+   "explicacao": "O gadoxetato causa **dispneia transitória** em parte dos pacientes, justamente na **fase arterial**. **Injeção lenta (1 mL/s)**, dose correta e **várias fases arteriais** em uma apneia ajudam.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Pâncreas normal no T1 com saturação de gordura:",
+   "enunciado": "Pâncreas aparece escuro em T1 com saturação de gordura, difusamente. O que isso indica?",
    "opcoes": [
-    "Brilhante",
-    "Escuro",
-    "Igual ao líquido",
-    "Igual ao baço em T2"
+    "Pancreatite crônica ou fibrose",
+    "Aspecto normal nessa sequência",
+    "Excesso de proteína nas células",
+    "Hemorragia pancreática recente",
+    "Lipomatose com enzimas normais"
    ],
    "correta": 0,
-   "explicacao": "T1.",
+   "explicacao": "O **pâncreas normal** é o órgão **mais claro** nessa sequência, pelas **proteínas acinares**. A perda sugere **pancreatite crônica**, e um foco escuro em pâncreas claro, **tumor**.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "RM (imagem) T2: IPMN de ramo lateral. Sequência ideal para comunicação com o ducto:",
+   "enunciado": "Observe a RM em T2 com neoplasia papilar mucinosa intraductal de ramo lateral. Qual achado na CPRM a separa de um cisto seroso?",
    "opcoes": [
-    "CPRM",
-    "T1 sem contraste",
-    "Difusão isolada",
-    "Angio-RM"
+    "Comunicação com o ducto principal",
+    "Cicatriz central calcificada",
+    "Septos finos em favo de mel",
+    "Conteúdo claro em T2",
+    "Contorno lobulado do cisto"
    ],
    "correta": 0,
-   "explicacao": "CPRM.",
+   "explicacao": "A **comunicação com o ducto** é a chave da **neoplasia intraductal**. O **cistoadenoma seroso** não se comunica e tem microcistos com **cicatriz central**. Pseudocisto pode comunicar-se, com história de pancreatite.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos",
    "img": {
     "src": "img/abd_ipmn_ramo_lateral_rm.jpg",
@@ -400,15 +429,16 @@
    }
   },
   {
-   "enunciado": "RM (imagem) na fibrose cística: achado pancreático:",
+   "enunciado": "Observe a RM do pâncreas em paciente com fibrose cística. Que consequência clínica acompanha a substituição vista?",
    "opcoes": [
-    "Substituição lipomatosa",
-    "Calcificação esplênica",
-    "Pâncreas divisum",
-    "Cistos renais"
+    "Insuficiência exócrina",
+    "Hiperinsulinismo com hipoglicemia",
+    "Obstrução do duodeno",
+    "Hipertensão portal segmentar",
+    "Pseudocisto infectado"
    ],
    "correta": 0,
-   "explicacao": "FC.",
+   "explicacao": "A **lipomatose** substitui o tecido **acinar** e se acompanha de **esteatorreia**; as ilhotas resistem mais, e o diabetes surge depois. Perde sinal com **saturação de gordura**.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos",
    "img": {
     "src": "img/rm_lipomatose_pancreas_fc.jpg",
@@ -419,111 +449,120 @@
    }
   },
   {
-   "enunciado": "Carcinoma papilar renal na RM:",
+   "enunciado": "Massa renal de 3 cm, homogênea, escura em T2, com realce discreto e lento. Que subtipo é provável e qual benigno pode imitar?",
    "opcoes": [
-    "Hipointenso em T2, realce discreto",
-    "Muito brilhante em T2 e realce intenso",
-    "Gordura macroscópica",
-    "Queda fora de fase sempre"
+    "Papilar; angiomiolipoma sem gordura",
+    "Células claras; oncocitoma",
+    "Cromófobo; cisto simples",
+    "Papilar; cisto hemorrágico com septos",
+    "Células claras; pielonefrite focal"
    ],
    "correta": 0,
-   "explicacao": "Papilar.",
+   "explicacao": "O **papilar** é **escuro em T2** e **hipovascular**. O **angiomiolipoma pobre em gordura** também é escuro em T2, mas realça **mais cedo e mais intensamente**. O de células claras é claro em T2.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Lesão renal com T1 alto: como avaliar realce:",
+   "enunciado": "Lesão renal é clara em T1 antes do contraste. Por que medir o sinal depois do gadolínio não basta?",
    "opcoes": [
-    "Subtração",
-    "Fora de fase",
-    "Difusão",
-    "T2"
+    "O brilho prévio esconde o realce",
+    "O brilho prévio impede o contraste",
+    "O gadolínio escurece a lesão em T1",
+    "O gadolínio se fixa ao sangue antigo",
+    "O sinal da RM é igual em UH"
    ],
    "correta": 0,
-   "explicacao": "Subtração.",
+   "explicacao": "Com **T1 alto** (sangue, proteína), o olho não separa o realce. A **subtração** (pós menos pré) mostra só o **ganho**. Exige boa **sobreposição** entre as apneias.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Medicamento que reduz o peristaltismo na RM:",
+   "enunciado": "Entero-RM em paciente com glaucoma de ângulo fechado. Qual fármaco usar para parar as alças?",
    "opcoes": [
-    "Butilescopolamina ou glucagon",
-    "Furosemida",
-    "Metformina",
-    "Adrenalina"
+    "Glucagon",
+    "Butilescopolamina",
+    "Metoclopramida",
+    "Neostigmina",
+    "Eritromicina"
    ],
    "correta": 0,
-   "explicacao": "Antiperistáltico.",
+   "explicacao": "**Butilescopolamina e glucagon** reduzem a peristalse. A primeira é **anticolinérgica**, evitada em **glaucoma de ângulo fechado**, retenção urinária e taquiarritmia. As demais aumentam a motilidade.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Paciente que não segura a respiração: alternativa:",
+   "enunciado": "Paciente respira de forma regular, mas não faz apneia. Como obter T2 e CPRM 3D de boa qualidade?",
    "opcoes": [
-    "Sincronização respiratória (navegador)",
-    "Aumentar TE",
-    "Desligar a bobina",
-    "Usar só difusão"
+    "Aquisição guiada por navegador",
+    "Aquisição com apneia mais longa",
+    "Aquisição em dose dupla de contraste",
+    "Aquisição sem supressão de gordura",
+    "Aquisição com campo de visão menor"
    ],
    "correta": 0,
-   "explicacao": "Navegador.",
+   "explicacao": "O **navegador** (ou cinta) acompanha o **diafragma** e adquire só na expiração. Funciona com respiração **regular**. Na irregular, **single-shot** e T1 com amostragem **radial** são melhores.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Desvantagem do 3 T no abdome com ascite:",
+   "enunciado": "Paciente com ascite volumosa fará RM do fígado, e há aparelhos de 1,5 T e 3 T. Qual escolher e por quê?",
    "opcoes": [
-    "Artefatos de onda estacionária e suscetibilidade",
-    "Menor sinal",
-    "Sem difusão",
-    "Sem contraste"
+    "1,5 T; menos áreas escuras por onda estacionária",
+    "3 T; menos áreas escuras por onda estacionária",
+    "3 T; menos artefato de suscetibilidade",
+    "1,5 T; maior relação sinal-ruído",
+    "3 T; menor deposição de energia"
    ],
    "correta": 0,
-   "explicacao": "3 T.",
+   "explicacao": "Em **3 T**, o comprimento de onda no corpo é curto, e a **ascite** acentua **interferência**, com manchas escuras. **Suscetibilidade e deposição de energia** também crescem.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Agentes de gadolínio associados à FSN:",
+   "enunciado": "Paciente em hemodiálise recebeu, há muitos anos, dose alta de gadodiamida e tem pele endurecida. Por que esse agente é mais ligado ao quadro?",
    "opcoes": [
-    "Lineares do grupo I em insuficiência renal grave",
-    "Grupo II macrocíclicos",
-    "Iodados",
-    "Microbolhas"
+    "É linear e solta mais gadolínio",
+    "É macrocíclico e solta mais gadolínio",
+    "É linear e fica preso à albumina",
+    "É macrocíclico e sai pela bile",
+    "É linear e é captado por hepatócitos"
    ],
    "correta": 0,
-   "explicacao": "FSN.",
+   "explicacao": "Os **lineares do grupo I** são menos estáveis: o **gadolínio livre** se deposita na pele, com **fibrose sistêmica nefrogênica**. Os **macrocíclicos** (grupo II) são muito mais estáveis.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "ACR/NKF 2021 sobre grupo II em TFG < 30:",
+   "enunciado": "Paciente com TFG de 20 precisa de RM com contraste para avaliar tumor hepático. O que o consenso ACR/NKF (2021) orienta com agente do grupo II?",
    "opcoes": [
-    "Risco de FSN muito baixo; não negar exame indicado",
-    "Contraindicação absoluta",
-    "Exige diálise imediata",
-    "Dobrar a dose"
+    "Fazer; o risco é muito baixo",
+    "Negar; o risco é proibitivo",
+    "Fazer; iniciar diálise logo após",
+    "Adiar; até a TFG passar de 30",
+    "Trocar; por TC com iodo sempre"
    ],
    "correta": 0,
-   "explicacao": "Weinreb 2021.",
+   "explicacao": "O risco com **grupo II** é **muito baixo** (nenhum caso em quase 5 mil administrações com TFG menor que 30). **Negar o exame** pode ser pior, e **não se inicia diálise** por isso (Weinreb, 2021).",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "RM em gestantes:",
+   "enunciado": "Gestante de 20 semanas com suspeita de apendicite e US inconclusiva. Qual exame e qual cuidado?",
    "opcoes": [
-    "Sem contraste pode ser feita quando indicada; evitar gadolínio",
-    "Contraindicada",
-    "Só no 3º trimestre",
-    "Sempre com gadolínio"
+    "RM sem gadolínio",
+    "RM com gadolínio em meia dose",
+    "TC com contraste oral e venoso",
+    "RM adiada para o terceiro trimestre",
+    "Radiografia de abdome seriada"
    ],
    "correta": 0,
-   "explicacao": "Gestação.",
+   "explicacao": "A **RM sem contraste** é segura em **qualquer trimestre** quando indicada. O **gadolínio** cruza a placenta e fica no líquido amniótico: deve ser **evitado**, salvo benefício claro.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   },
   {
-   "enunciado": "Protocolo abreviado de RM é usado em:",
+   "enunciado": "Paciente obeso com cirrose e US sempre limitada. Que alternativa de vigilância usa poucas sequências, em cerca de 10 a 15 minutos?",
    "opcoes": [
-    "Vigilância de CHC",
-    "Trauma grave",
-    "Cálculo ureteral",
-    "Fratura"
+    "RM abreviada",
+    "RM completa com cinco fases",
+    "TC trifásica a cada seis meses",
+    "PET-CT com FDG anual",
+    "Cintilografia com coloide"
    ],
    "correta": 0,
-   "explicacao": "AMRI.",
+   "explicacao": "A **RM abreviada** usa, por exemplo, **difusão, T2 e fase hepatobiliar** ou uma dinâmica curta, para **vigilância** de hepatocelular quando a US é inadequada. Achado positivo leva ao exame completo.",
    "ref": "Gore & Levine — RM dos órgãos parenquimatosos"
   }
  ],

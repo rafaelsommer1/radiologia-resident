@@ -4,15 +4,16 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Cólon: diagnóstico diferencial.\n- Peery AF, Shaukat A, Strate LL. AGA Clinical Practice Update on Medical Management of Colonic Diverticulitis: Expert Review. Gastroenterology. 2021;160(3):906-911.e1. doi:10.1053/j.gastro.2020.09.059\n- Spada C, Hassan C, Bellini D, et al. Imaging alternatives to colonoscopy: CT colonography and colon capsule. ESGE and ESGAR Guideline — Update 2020. Eur Radiol. 2021;31(5):2967-2982. doi:10.1007/s00330-020-07413-4\n",
  "questoes": [
   {
-   "enunciado": "TC coronal (imagem): espessamento acentuado do cólon com contraste entre pregas edemaciadas. Sinal e diagnóstico:",
+   "enunciado": "Observe a TC coronal com cólon muito espesso e contraste preso entre as pregas. Em paciente que usou clindamicina, o que confirma a hipótese?",
    "opcoes": [
-    "Acordeão; colite pseudomembranosa",
-    "Alvo; isquemia",
-    "Maçã mordida; carcinoma",
-    "Tubo de chumbo; retocolite"
+    "Pesquisa de toxina nas fezes",
+    "Dosagem de calprotectina fecal",
+    "Angiotomografia das mesentéricas",
+    "Biópsia profunda da submucosa",
+    "Sorologia para Entamoeba"
    ],
    "correta": 0,
-   "explicacao": "Pregas edemaciadas com contraste oral preso.",
+   "explicacao": "O **sinal do acordeão** é contraste entre **pregas edemaciadas**, sugestivo de colite por **Clostridioides difficile**, mas não exclusivo. O diagnóstico vem da **toxina ou do teste molecular** nas fezes. Também ocorre em isquemia e portal hipertensivo.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_colite_pseudomembranosa_cor.jpg",
@@ -23,15 +24,16 @@
    }
   },
   {
-   "enunciado": "Colite com espessamento parietal mais acentuado (frequentemente >10 mm):",
+   "enunciado": "Observe a TC com o sinal do acordeão. Entre as colites, em qual a parede costuma ser mais espessa, muitas vezes acima de 10 mm?",
    "opcoes": [
     "Clostridioides difficile",
-    "Isquêmica",
-    "Retocolite",
-    "Actínica"
+    "Retocolite ulcerativa",
+    "Campylobacter jejuni",
+    "Colite microscópica",
+    "Salmonella não tifoide"
    ],
    "correta": 0,
-   "explicacao": "Pseudomembranosa.",
+   "explicacao": "A **pseudomembranosa** tem o **maior espessamento médio** entre as colites, com pouca gordura densa em relação à parede. A **retocolite** costuma ficar abaixo de 10 mm, e a **microscópica** tem TC normal.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_colite_pseudomembranosa_cor.jpg",
@@ -42,15 +44,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): colite pseudomembranosa. Distribuição típica:",
+   "enunciado": "Observe a TC com saliências polipoides no cólon por colite pseudomembranosa. Se apenas o reto e o sigmoide estivessem normais, o diagnóstico seria afastado?",
    "opcoes": [
-    "Pancolite (pode ser segmentar)",
-    "Só íleo terminal",
-    "Só reto",
-    "Só ceco"
+    "Não; o acometimento pode ser segmentar",
+    "Sim; o reto está sempre envolvido",
+    "Sim; a pancolite é obrigatória",
+    "Sim; o cólon direito é sempre poupado",
+    "Não; o delgado é o sítio principal"
    ],
    "correta": 0,
-   "explicacao": "Geralmente pancolite.",
+   "explicacao": "A **pancolite** é o mais comum, mas a doença pode ser **segmentar**, até só no **cólon direito**. Reto normal não exclui, e a sigmoidoscopia isolada pode falhar.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_colite_cdiff_pseudopolipos.jpg",
@@ -61,15 +64,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): colite isquêmica. Áreas mais vulneráveis:",
+   "enunciado": "Observe a TC com cólon transverso espesso por isquemia. Por que o ângulo esplênico é uma das áreas mais vulneráveis?",
    "opcoes": [
-    "Ângulo esplênico e junção retossigmoide",
-    "Ceco e apêndice",
-    "Reto inferior",
-    "Íleo terminal"
+    "Fica entre dois territórios arteriais",
+    "Recebe apenas ramos das ilíacas",
+    "Tem a maior carga de bactérias",
+    "Tem a drenagem venosa mais longa",
+    "Fica fixo pelo ligamento falciforme"
    ],
    "correta": 0,
-   "explicacao": "Zonas de transição vascular (Griffiths e Sudeck).",
+   "explicacao": "O ângulo esplênico (**Griffiths**) separa mesentérica **superior e inferior**; a junção **retossigmoide (Sudeck)**, a inferior e as ilíacas. Na baixa perfusão, são as primeiras a sofrer.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_colite_isquemica.jpg",
@@ -80,15 +84,16 @@
    }
   },
   {
-   "enunciado": "Sinal de isquemia transmural do cólon:",
+   "enunciado": "Observe a TC de colite isquêmica. Que combinação de achados indicaria necrose transmural e cirurgia?",
    "opcoes": [
-    "Pneumatose com gás portal",
-    "Halo de gordura",
-    "Divertículos",
-    "Pólipos"
+    "Parede fina sem realce e gás portal",
+    "Parede espessa com estratificação",
+    "Gordura pericólica densa e líquido fino",
+    "Segmento longo com transição abrupta",
+    "Mucosa com realce intenso e edema"
    ],
    "correta": 0,
-   "explicacao": "Gravidade.",
+   "explicacao": "**Ausência de realce, parede fina, pneumatose e gás portal** apontam **infarto transmural**. A parede **espessa com estratificação** é o padrão da forma reversível, a maioria.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_colite_isquemica.jpg",
@@ -99,39 +104,42 @@
    }
   },
   {
-   "enunciado": "Ceco espessado e edemaciado em paciente neutropênico em quimioterapia:",
+   "enunciado": "Paciente com leucemia e 150 neutrófilos tem dor na fossa ilíaca direita. A TC mostra ceco com parede de 14 mm e hipodensa. Por que evitar colonoscopia?",
    "opcoes": [
-    "Colite neutropênica (tiflite)",
-    "Retocolite",
-    "Diverticulite",
-    "Apendagite"
+    "Há alto risco de perfuração e sepse",
+    "Há necessidade de preparo por sete dias",
+    "Há risco de disseminar a leucemia",
+    "Há obstrução completa no ceco",
+    "Há risco de reação ao sedativo"
    ],
    "correta": 0,
-   "explicacao": "Tiflite.",
+   "explicacao": "A **tiflite (colite neutropênica)** tem mucosa frágil e **neutropenia**, com risco de **perfuração e bacteremia**. O diagnóstico é por **TC e clínica**, e o tratamento, antibiótico e suporte.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   },
   {
-   "enunciado": "Colite do ceco com íleo terminal e válvula ileocecal deformada (cone cecal):",
+   "enunciado": "Ceco retraído em cone, válvula ileocecal aberta e íleo terminal alargado em paciente com calcificações pulmonares apicais. O que favorece tuberculose, e não amebíase?",
    "opcoes": [
-    "Tuberculose",
-    "Isquêmica",
-    "Pseudomembranosa",
-    "Retocolite"
+    "Íleo terminal acometido",
+    "Ceco em forma de cone",
+    "Úlceras na mucosa do ceco",
+    "Resposta ao metronidazol",
+    "Abscesso no fígado"
    ],
    "correta": 0,
-   "explicacao": "TB e amebíase acometem ceco.",
+   "explicacao": "O **cone cecal** ocorre nas duas. A **tuberculose** envolve **íleo e válvula**; a **amebíase** costuma **poupar o íleo**, dá abscesso hepático e responde ao metronidazol.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   },
   {
-   "enunciado": "Radiografia (imagem): cólon sem haustrações, liso e tubular. Diagnóstico:",
+   "enunciado": "Observe a radiografia com descendente tubular, sem haustrações. Após 15 anos com essa doença, qual a principal razão para manter vigilância?",
    "opcoes": [
-    "Retocolite crônica (tubo de chumbo)",
-    "Crohn agudo",
-    "Ogilvie",
-    "Volvo"
+    "Risco de carcinoma colorretal",
+    "Risco de volvo do sigmoide",
+    "Risco de diverticulite grave",
+    "Risco de linfoma do delgado",
+    "Risco de fístula perianal"
    ],
    "correta": 0,
-   "explicacao": "Perda das haustrações.",
+   "explicacao": "O **tubo de chumbo** indica **retocolite crônica**. O risco de **câncer** cresce com **duração, extensão e colangite esclerosante**; a vigilância começa cerca de 8 anos após o início.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_rcu_tubo_chumbo.jpg",
@@ -142,15 +150,16 @@
    }
   },
   {
-   "enunciado": "Radiografia (imagem): cólon transverso muito dilatado em paciente grave com colite. Conduta de imagem:",
+   "enunciado": "Observe a radiografia com o transverso muito dilatado em paciente grave com colite. Que exame é o mais seguro para procurar complicações?",
    "opcoes": [
-    "Evitar enema (megacólon tóxico)",
-    "Enema baritado",
-    "Colonografia",
-    "Defecografia"
+    "TC com contraste venoso",
+    "Enema com bário",
+    "Enema hidrossolúvel",
+    "Colonoscopia completa",
+    "Colonografia por TC"
    ],
    "correta": 0,
-   "explicacao": "Risco de perfuração.",
+   "explicacao": "No **megacólon tóxico**, a parede é frágil: **enema, colonoscopia e insuflação** podem **perfurar**. A **TC** mostra perfuração, abscesso e a extensão da colite.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_megacolon_toxico.jpg",
@@ -161,51 +170,55 @@
    }
   },
   {
-   "enunciado": "Retocolite ulcerativa caracteriza-se por:",
+   "enunciado": "Colite contínua do reto ao ângulo esplênico, com transição nítida para mucosa normal. Que achado seria compatível com o mesmo diagnóstico?",
    "opcoes": [
-    "Acometimento contínuo desde o reto",
-    "Lesões salteadas",
-    "Fístulas perianais",
-    "Reto poupado"
+    "Íleo terminal inflamado, válvula aberta",
+    "Fístula entre sigmoide e bexiga",
+    "Úlceras profundas com áreas poupadas",
+    "Estenose curta do jejuno",
+    "Fístula perianal com dois trajetos"
    ],
    "correta": 0,
-   "explicacao": "Contínua.",
+   "explicacao": "A **retocolite** é **contínua a partir do reto**. A **ileíte de refluxo**, com válvula **aberta**, ocorre na pancolite. Fístulas, áreas poupadas e estenose do delgado são de **Crohn**.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   },
   {
-   "enunciado": "Achado que favorece Crohn sobre retocolite:",
+   "enunciado": "Jovem com colite tem fístula transesfincteriana e segmentos normais entre as áreas doentes. Por que isso muda a cirurgia possível?",
    "opcoes": [
-    "Lesões salteadas e doença perianal",
-    "Acometimento contínuo",
-    "Mucosa granular difusa",
-    "Ileíte de refluxo"
+    "É Crohn; bolsa ileal costuma ser evitada",
+    "É Crohn; a colectomia total é curativa",
+    "É retocolite; bolsa ileal é a regra",
+    "É retocolite; a cirurgia é proibida",
+    "É amebíase; a colectomia é urgente"
    ],
    "correta": 0,
-   "explicacao": "Crohn.",
+   "explicacao": "**Lesões salteadas e doença perianal** indicam **Crohn**, que pode acometer a **bolsa ileal** e recidivar. Na **retocolite**, a proctocolectomia é curativa para o cólon.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   },
   {
-   "enunciado": "Espaço pré-sacral alargado associa-se classicamente a:",
+   "enunciado": "RM de paciente com colite de 20 anos mostra reto estreito e muita gordura atrás dele. O que explica o espaço pré-sacral alargado?",
    "opcoes": [
-    "Retocolite ulcerativa crônica",
-    "Apendagite",
-    "Lipoma",
-    "Volvo do ceco"
+    "Proliferação de gordura perirretal crônica",
+    "Abscesso pré-sacral em organização",
+    "Recidiva de carcinoma mucinoso",
+    "Hematoma antigo do mesorreto",
+    "Edema agudo do mesorreto"
    ],
    "correta": 0,
-   "explicacao": "Proctite crônica.",
+   "explicacao": "Na **retocolite crônica**, o reto se **retrai** e a **gordura perirretal prolifera**. Também ocorre em Crohn, radioterapia e **lipomatose pélvica**. Tecido sólido ou coleção muda a hipótese.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   },
   {
-   "enunciado": "Enema (imagem): carcinoma do retossigmoide. Aspecto típico do carcinoma anular:",
+   "enunciado": "Observe o enema com lesão retossigmoide. Que característica das bordas separa o carcinoma anular de um espasmo?",
    "opcoes": [
-    "Maçã mordida com ombros",
-    "Estenose longa e lisa",
-    "Pregas em acordeão",
-    "Bico de pássaro"
+    "Ombros abruptos e fixos",
+    "Afilamento gradual e liso",
+    "Mucosa com pregas preservadas",
+    "Mudança durante a insuflação",
+    "Extensão maior que 10 cm"
    ],
    "correta": 0,
-   "explicacao": "Anular.",
+   "explicacao": "O **carcinoma anular** tem **ombros abruptos, mucosa destruída e luz fixa**. O **espasmo** muda com glucagon e tempo. Diverticulite tem segmento longo, com pregas preservadas.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_ccr_enema.jpg",
@@ -216,15 +229,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): diverticulite. Achado que favorece diverticulite sobre carcinoma:",
+   "enunciado": "Observe a TC com espessamento na transição descendente-sigmoide e gordura densa. Qual achado, se presente, obrigaria a colonoscopia por suspeita de tumor?",
    "opcoes": [
-    "Segmento longo com edema da gordura e vasos ingurgitados",
-    "Segmento curto com ombros",
-    "Linfonodos pericólicos",
-    "Massa excêntrica"
+    "Linfonodos pericólicos aumentados",
+    "Vasos do mesentério ingurgitados",
+    "Segmento com mais de 10 cm",
+    "Líquido na raiz do mesossigmoide",
+    "Divertículos no segmento"
    ],
    "correta": 0,
-   "explicacao": "Diverticulite × carcinoma.",
+   "explicacao": "**Linfonodos, segmento curto e ombros** favorecem **carcinoma**. **Segmento longo, gordura desproporcional, vasos ingurgitados e líquido na raiz** favorecem **diverticulite**.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_diverticulite.jpg",
@@ -235,15 +249,16 @@
    }
   },
   {
-   "enunciado": "Segundo a AGA, após diverticulite a colonoscopia:",
+   "enunciado": "Observe a TC com diverticulite. Paciente de 60 anos, episódio não complicado, colonoscopia normal há um ano. Pela AGA (2021), como decidir sobre nova colonoscopia?",
    "opcoes": [
-    "Deve ser individualizada (história, última colonoscopia, gravidade)",
-    "Nunca é indicada",
-    "É obrigatória em 7 dias",
-    "Substitui a TC no diagnóstico"
+    "Caso a caso; aqui pode ser dispensada",
+    "Sempre, durante a internação",
+    "Sempre, em 48 horas da alta",
+    "Nunca, em qualquer circunstância",
+    "Só se houver mais de três episódios"
    ],
    "correta": 0,
-   "explicacao": "Peery 2021.",
+   "explicacao": "A AGA pede **individualizar** por **histórico, última colonoscopia e gravidade**. Com exame **recente e normal** e doença leve, o ganho é pequeno. Quando indicada, espera-se **6 a 8 semanas**.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_diverticulite.jpg",
@@ -254,15 +269,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): diverticulite com perfuração coberta. Achado:",
+   "enunciado": "Observe a TC coronal com sigmoide espessado e bolhas de gás ao lado. Paciente estável, sem gás à distância. Como classificar?",
    "opcoes": [
-    "Bolhas de gás extraluminal junto ao cólon",
-    "Pneumobilia",
-    "Gás portal",
-    "Pneumatose"
+    "Perfuração coberta",
+    "Perfuração livre",
+    "Pneumatose cistoide",
+    "Divertículos normais",
+    "Fístula colovesical"
    ],
    "correta": 0,
-   "explicacao": "Perfuração coberta.",
+   "explicacao": "**Bolhas junto ao cólon**, fora de divertículo, são **perfuração contida**. **Gás à distância** (sob o diafragma, retroperitônio) indica forma mais grave. O estado clínico guia a cirurgia.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_divert_perfurada.jpg",
@@ -273,27 +289,29 @@
    }
   },
   {
-   "enunciado": "Gás na bexiga em paciente com diverticulite sugere:",
+   "enunciado": "Homem com diverticulite e infecção urinária de repetição tem gás na bexiga. Que pergunta fazer antes de concluir fístula?",
    "opcoes": [
-    "Fístula colovesical",
-    "Cistite enfisematosa obrigatoriamente",
-    "Artefato",
-    "Volvo"
+    "Se houve sondagem recente",
+    "Se houve febre na véspera",
+    "Se usa anticoagulante",
+    "Se já teve cálculo renal",
+    "Se faz dieta pobre em fibras"
    ],
    "correta": 0,
-   "explicacao": "Complicação.",
+   "explicacao": "**Gás na bexiga** sugere **fístula colovesical**, mas a **sondagem** é a causa mais comum. Parede vesical espessa junto ao sigmoide e **pneumatúria** reforçam. Cistite enfisematosa é outra causa.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   },
   {
-   "enunciado": "Enema (imagem): múltiplos pólipos no cólon. Síndrome com centenas a milhares de adenomas:",
+   "enunciado": "Observe o enema com múltiplos pólipos. Qual achado na TC após a cirurgia desse paciente representa a principal causa benigna de morte da síndrome?",
    "opcoes": [
-    "Polipose adenomatosa familiar",
-    "Peutz-Jeghers",
-    "Cowden",
-    "Cronkhite-Canada"
+    "Massa mesentérica infiltrativa",
+    "Pólipos do fundo gástrico",
+    "Osteoma da mandíbula",
+    "Cistos epidermoides da pele",
+    "Lesões pigmentadas da retina"
    ],
    "correta": 0,
-   "explicacao": "PAF.",
+   "explicacao": "O **desmoide mesentérico** não dá metástase, mas obstrui alças e ureteres. É, com o câncer **periampular**, causa importante de morte na **polipose familiar** após a colectomia.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_polipose_enema.jpg",
@@ -324,15 +342,16 @@
    }
   },
   {
-   "enunciado": "Lesão submucosa mais comum do cólon:",
+   "enunciado": "Observe a TC com lesão no ascendente. Se a densidade medida fosse de 20 UH, e não de gordura, qual lesão benigna de conteúdo líquido entraria no diferencial?",
    "opcoes": [
+    "Linfangioma",
     "Lipoma",
-    "GIST",
-    "Carcinoide",
-    "Leiomioma"
+    "Leiomioma",
+    "Schwannoma",
+    "Adenoma viloso"
    ],
    "correta": 0,
-   "explicacao": "Gordura.",
+   "explicacao": "**Linfangioma** e cisto de duplicação têm **líquido** e não realçam. O **lipoma**, o mais comum dos submucosos, tem **gordura**. Leiomioma e schwannoma são sólidos com realce.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/tc_lipoma_colon_axial.jpg",
@@ -363,27 +382,29 @@
    }
   },
   {
-   "enunciado": "Adenoma viloso:",
+   "enunciado": "Paciente com diarreia mucosa volumosa e potássio de 2,3 tem massa retal macia, de superfície rendilhada, com 7 cm. Qual o risco dessa lesão além do distúrbio eletrolítico?",
    "opcoes": [
-    "Grande, mole, aspecto rendilhado; pode causar hipocalemia",
-    "Pequeno, duro, liso",
-    "Sempre benigno",
-    "Hamartoma"
+    "Conter carcinoma invasivo",
+    "Sofrer torção do pedículo",
+    "Romper com peritonite",
+    "Transformar-se em linfoma",
+    "Metastatizar antes de invadir"
    ],
    "correta": 0,
-   "explicacao": "Secreção.",
+   "explicacao": "O **adenoma viloso** gigante **secreta** líquido, sódio e potássio (**McKittrick-Wheelock**). Lesões grandes e vilosas têm alta chance de **carcinoma**. O bário entre as frondes dá o aspecto rendilhado.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   },
   {
-   "enunciado": "Pela ESGE/ESGAR, encaminhar para polipectomia pólipos na colonografia a partir de:",
+   "enunciado": "Observe a colonografia por TC com lesão no reto. Em outro paciente, o único achado é um pólipo de 4 mm. Pela ESGE/ESGAR (2020), qual a conduta?",
    "opcoes": [
-    "6 mm",
-    "3 mm",
-    "10 mm",
-    "20 mm"
+    "Não encaminhar para polipectomia",
+    "Encaminhar para polipectomia em 30 dias",
+    "Repetir a colonografia em três meses",
+    "Fazer RM pélvica com contraste",
+    "Fazer ecoendoscopia com punção"
    ],
    "correta": 0,
-   "explicacao": "Spada 2021.",
+   "explicacao": "O limite para **polipectomia** é **6 mm ou mais**. Pólipos menores têm chance mínima de câncer, e a colonografia é pouco precisa nessa faixa. O rastreio segue o intervalo normal.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_colonografia_tc.jpg",
@@ -394,15 +415,16 @@
    }
   },
   {
-   "enunciado": "Exame radiológico de escolha para neoplasia colorretal (ESGE/ESGAR):",
+   "enunciado": "Observe a colonografia por TC. Paciente com perda de peso e colonoscopia incompleta por estenose. Qual exame a ESGE/ESGAR recomenda em seguida, e em que prazo?",
    "opcoes": [
-    "Colonografia por TC",
-    "Enema baritado",
-    "Radiografia simples",
-    "US"
+    "Colonografia por TC, até o dia seguinte",
+    "Enema baritado, até o dia seguinte",
+    "Colonografia por RM, em duas semanas",
+    "Nova colonoscopia, em três meses",
+    "PET-CT, em duas semanas"
    ],
    "correta": 0,
-   "explicacao": "Não recomendam enema.",
+   "explicacao": "A **colonografia** é feita **no mesmo dia ou no seguinte**, e o **enema baritado** não é mais recomendado. Obstrução completa contraindica a insuflação, e então a TC comum é a opção.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_colonografia_tc.jpg",
@@ -413,15 +435,16 @@
    }
   },
   {
-   "enunciado": "Colonografia por TC é contraindicada em:",
+   "enunciado": "Observe a colonografia por TC. Qual destes pacientes não deve fazer o exame agora?",
    "opcoes": [
-    "Inflamação aguda do cólon",
-    "Colonoscopia incompleta",
-    "Rastreamento",
-    "Paciente anticoagulado"
+    "Paciente com diverticulite aguda",
+    "Paciente com diverticulose e constipação",
+    "Paciente em uso de anticoagulante",
+    "Paciente com cólon longo e redundante",
+    "Paciente com doença pulmonar crônica"
    ],
    "correta": 0,
-   "explicacao": "ESGE/ESGAR.",
+   "explicacao": "**Inflamação aguda** do cólon contraindica pela **insuflação**. **Anticoagulante**, cólon longo e doença pulmonar são justamente situações em que a colonografia substitui bem a colonoscopia.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_colonografia_tc.jpg",
@@ -452,15 +475,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): sinal do redemoinho no mesossigmoide. Significa:",
+   "enunciado": "Observe a TC com redemoinho no mesossigmoide. O paciente foi descomprimido por endoscopia. Segundo a ASGE (2020), por que operar na mesma internação?",
    "opcoes": [
-    "Torção do mesentério (volvo)",
-    "Diverticulite",
-    "Apendagite",
-    "Linfoma"
+    "A recorrência é alta",
+    "A isquemia é inevitável",
+    "A endoscopia causa estenose",
+    "O volvo indica carcinoma",
+    "O ceco costuma torcer depois"
    ],
    "correta": 0,
-   "explicacao": "Whirlpool.",
+   "explicacao": "O **volvo do sigmoide** recidiva com frequência se o **sigmoide redundante** permanece. Descompressão resolve a urgência, e a **sigmoidectomia** na mesma internação previne.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/tc_volvo_sigmoide_redemoinho.jpg",
@@ -471,39 +495,42 @@
    }
   },
   {
-   "enunciado": "Ceco dilatado no quadrante superior esquerdo com delgado dilatado:",
+   "enunciado": "Alça dilatada com haustrações no quadrante superior esquerdo e delgado cheio de gás. Por que a colonoscopia não é a primeira escolha para tratar?",
    "opcoes": [
-    "Volvo do ceco",
-    "Volvo do sigmoide",
-    "Ogilvie",
-    "Megacólon tóxico"
+    "A descompressão falha com frequência",
+    "A alça é inacessível após o reto",
+    "A torção é apenas do delgado",
+    "A alça está fixa ao retroperitônio",
+    "A mucosa é normal nesse volvo"
    ],
    "correta": 0,
-   "explicacao": "Ceco móvel.",
+   "explicacao": "No **volvo do ceco**, a descompressão endoscópica **falha** e pode perfurar; a escolha é **hemicolectomia direita**. No **volvo do sigmoide** sem isquemia, a endoscopia é a primeira etapa.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   },
   {
-   "enunciado": "Dilatação do ceco e cólon direito sem ponto de transição em pós-operatório:",
+   "enunciado": "Paciente no quinto dia após artroplastia: ceco de 10 cm, transição gradual no ângulo esplênico, sem massa nem redemoinho. Por que o calibre muda nesse ponto?",
    "opcoes": [
-    "Pseudo-obstrução (Ogilvie)",
-    "Volvo",
-    "Carcinoma",
-    "Diverticulite"
+    "Muda ali a inervação parassimpática",
+    "Há sempre aderência naquele nível",
+    "Há sempre isquemia naquele nível",
+    "O ligamento comprime a luz do cólon",
+    "A válvula de Houston fecha a luz"
    ],
    "correta": 0,
-   "explicacao": "Funcional.",
+   "explicacao": "Em **Ogilvie**, o cólon proximal dilata e o distal, de inervação **sacral**, fica menor, com transição **gradual** no **ângulo esplênico**. A TC precisa afastar tumor nesse ponto.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   },
   {
-   "enunciado": "Causa mais comum de obstrução do cólon no adulto:",
+   "enunciado": "Observe a TC com obstrução do cólon. Fora o carcinoma, quais são as duas causas seguintes no adulto?",
    "opcoes": [
-    "Carcinoma",
-    "Volvo",
-    "Diverticulite",
-    "Hérnia"
+    "Volvo e diverticulite",
+    "Aderência e hérnia",
+    "Íleo biliar e bezoar",
+    "Crohn e tuberculose",
+    "Intussuscepção e lipoma"
    ],
    "correta": 0,
-   "explicacao": "Neoplasia.",
+   "explicacao": "No **cólon**, a ordem é **carcinoma, volvo e diverticulite**. **Aderências e hérnias** predominam no **delgado**. A TC mostra o ponto e a causa na maioria.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_ccr_obstrucao.jpg",
@@ -514,39 +541,42 @@
    }
   },
   {
-   "enunciado": "Úlceras aftoides no cólon:",
+   "enunciado": "Duplo contraste do cólon com pontos de bário cercados por halo claro, sobre mucosa normal. Quais doenças entram na lista?",
    "opcoes": [
-    "Crohn (também Yersinia, amebíase, viroses)",
-    "Retocolite exclusiva",
-    "Isquemia",
-    "Lipoma"
+    "Crohn, amebíase e yersiniose",
+    "Retocolite, isquemia e radiação",
+    "Diverticulose, lipoma e pólipo",
+    "Linfoma, melanoma e Kaposi",
+    "Endometriose, cuffite e prolapso"
    ],
    "correta": 0,
-   "explicacao": "Aftoides.",
+   "explicacao": "As **úlceras aftoides** surgem em mucosa **normal**: **Crohn**, *Yersinia*, **amebíase**, viroses e Behçet. Na **retocolite**, a mucosa em volta é difusamente granular.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   },
   {
-   "enunciado": "Mucosa granular difusa no duplo contraste:",
+   "enunciado": "Duplo contraste mostra mucosa finamente pontilhada e contínua do reto ao descendente. Qual alteração tecidual explica esse aspecto?",
    "opcoes": [
-    "Retocolite ulcerativa",
-    "Crohn",
-    "Lipoma",
-    "Endometriose"
+    "Edema e hiperemia, antes das úlceras",
+    "Úlceras profundas em botão de camisa",
+    "Pólipos regenerados após úlceras",
+    "Depósito de linfócitos na submucosa",
+    "Gordura acumulada na submucosa"
    ],
    "correta": 0,
-   "explicacao": "Granular.",
+   "explicacao": "A **mucosa granular** é o achado inicial da **retocolite**, por **edema, hiperemia e muco anormal**. Depois vêm úlceras superficiais, **botão de camisa** e, por fim, pseudopólipos.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   },
   {
-   "enunciado": "TC (imagem): lesão ovalada de gordura com anel hiperdenso junto ao sigmoide:",
+   "enunciado": "Observe a TC com lesão de gordura e anel denso junto ao sigmoide. O paciente recebeu diagnóstico clínico de diverticulite. O que muda?",
    "opcoes": [
-    "Apendagite epiploica",
-    "Infarto omental",
-    "Lipoma",
-    "Diverticulite"
+    "Suspende-se o antibiótico",
+    "Indica-se drenagem percutânea",
+    "Indica-se colonoscopia imediata",
+    "Amplia-se o antibiótico",
+    "Indica-se cirurgia eletiva"
    ],
    "correta": 0,
-   "explicacao": "Autolimitada.",
+   "explicacao": "A **apendagite epiploica** é torção ou trombose de apêndice gorduroso, **sem infecção**. O tratamento é **analgesia**, com melhora em cerca de uma semana.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_apendagite_epiploica_tc.jpg",
@@ -557,15 +587,16 @@
    }
   },
   {
-   "enunciado": "Infarto omental difere da apendagite por:",
+   "enunciado": "Observe a TC com apendagite. Homem obeso tem dor à direita e massa de gordura densa de 8 cm, sem anel, à frente do cólon. Por que esse lado é o mais afetado?",
    "opcoes": [
-    "Ser maior, sem anel, mais no QID",
-    "Ter anel hiperdenso",
-    "Ser intraluminal",
-    "Calcificar sempre"
+    "O omento direito é mais longo e móvel",
+    "O omento direito tem mais artérias",
+    "O ceco comprime os vasos ilíacos",
+    "O apêndice inflama o omento antes",
+    "O fígado comprime a gordura do omento"
    ],
    "correta": 0,
-   "explicacao": "Omento.",
+   "explicacao": "O **infarto omental** predomina à **direita**, onde o omento é mais **longo, móvel** e tem circulação mais precária. Tem mais de 5 cm e não tem anel. O tratamento é clínico.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/abd_apendagite_epiploica_tc.jpg",
@@ -576,15 +607,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): coprostase maciça. Risco associado:",
+   "enunciado": "Observe a TC sagital com coprostase maciça. Qual mecanismo leva da impactação à perfuração?",
    "opcoes": [
-    "Colite estercoral/perfuração",
-    "Volvo do ceco",
-    "Linfoma",
-    "Apendagite"
+    "Pressão das fezes com isquemia da parede",
+    "Invasão bacteriana a partir do sangue",
+    "Torção do mesorreto pelo peso das fezes",
+    "Espasmo do esfíncter anal interno",
+    "Trombose da veia mesentérica superior"
    ],
    "correta": 0,
-   "explicacao": "Estercoral.",
+   "explicacao": "A massa de fezes eleva a **pressão na parede** acima da capilar, com **isquemia, úlcera** e perfuração, sobretudo no **sigmoide e retossigmoide**. Desimpactar cedo previne.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/tc_coprostase_macica_sagital.jpg",
@@ -595,39 +627,42 @@
    }
   },
   {
-   "enunciado": "Endometriose do retossigmoide:",
+   "enunciado": "Mulher de 35 anos com massa na parede externa do retossigmoide, com pregas convergentes e mucosa normal no enema. O que dá essa aparência de pregas?",
    "opcoes": [
-    "Massa na parede externa com mucosa preservada",
-    "Úlceras aftoides",
-    "Pólipos múltiplos",
-    "Pancolite"
+    "Fibrose que retrai a parede",
+    "Úlceras lineares da mucosa",
+    "Edema por obstrução linfática",
+    "Varizes na submucosa do reto",
+    "Gás retido na parede"
    ],
    "correta": 0,
-   "explicacao": "Serosa.",
+   "explicacao": "A **endometriose** na **serosa e muscular** causa **fibrose e retração**, com mucosa preservada e pregas convergentes. **Implantes metastáticos** no fundo de saco têm o mesmo aspecto: a clínica decide.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   },
   {
-   "enunciado": "Estenose em retocolite de longa data:",
+   "enunciado": "Paciente com retocolite há 18 anos tem estenose lisa de 4 cm no sigmoide. Por que não aceitar como benigna pelo aspecto?",
    "opcoes": [
-    "Exige biópsia (risco de carcinoma)",
-    "É sempre benigna",
-    "Indica Crohn",
-    "Indica isquemia"
+    "O câncer na retocolite pode ser liso e plano",
+    "O câncer na retocolite só ocorre no reto",
+    "A estenose benigna não ocorre na doença",
+    "A estenose lisa indica sempre linfoma",
+    "A estenose lisa indica sempre Crohn"
    ],
    "correta": 0,
-   "explicacao": "Displasia.",
+   "explicacao": "O **carcinoma na colite** costuma ser **infiltrativo**, com bordas lisas. Toda **estenose em doença longa** precisa de **biópsia**. Hipertrofia da muscular da mucosa é a causa benigna.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   },
   {
-   "enunciado": "Linfoma do cólon acomete preferencialmente:",
+   "enunciado": "Observe a TC e o PET-CT com o íleo terminal espesso e captação intensa. Além do ceco, onde pesquisar doença antes de chamar de linfoma primário do intestino?",
    "opcoes": [
-    "Ceco e íleo terminal",
-    "Reto",
-    "Sigmoide",
-    "Transverso"
+    "Tórax, baço e linfonodos à distância",
+    "Encéfalo, órbitas e seios da face",
+    "Suprarrenais, rins e bexiga",
+    "Tireoide, mamas e parótidas",
+    "Ossos longos e articulações"
    ],
    "correta": 0,
-   "explicacao": "Tecido linfoide.",
+   "explicacao": "O linfoma **primário** requer doença restrita ao intestino e linfonodos vizinhos, **sem baço, fígado ou linfonodos à distância**. O **ceco e o íleo terminal** são os sítios preferidos.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial",
    "img": {
     "src": "img/tc_pet_linfoma_ileo_terminal.jpg",
@@ -638,27 +673,29 @@
    }
   },
   {
-   "enunciado": "Halo de gordura submucosa no cólon:",
+   "enunciado": "TC de paciente assintomático e obeso mostra gordura na submucosa do cólon direito. Como evitar o erro de interpretação?",
    "opcoes": [
-    "Inflamação crônica, mas também obesidade e quimioterapia",
-    "Sempre Crohn",
-    "Isquemia aguda",
-    "Linfoma"
+    "Não concluir doença inflamatória só por isso",
+    "Indicar colonoscopia com urgência",
+    "Chamar de colite ativa e tratar",
+    "Indicar entero-RM para afastar Crohn",
+    "Chamar de lipoma difuso do cólon"
    ],
    "correta": 0,
-   "explicacao": "Inespecífico.",
+   "explicacao": "O **halo de gordura** ocorre em inflamação **crônica**, mas também em **obesidade** e após **quimioterapia**. Sem espessamento, história ou perda de haustrações, é inespecífico.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   },
   {
-   "enunciado": "Ceco com risco de perfuração na obstrução com válvula competente quando acima de:",
+   "enunciado": "Tumor obstrutivo do sigmoide, sem gás no delgado e com ceco de 12 cm. Por que esse caso é mais urgente que outro com o delgado também dilatado?",
    "opcoes": [
-    "Cerca de 9 a 12 cm",
-    "4 cm",
-    "6 cm",
-    "20 cm"
+    "A válvula competente cria alça fechada",
+    "A válvula aberta aumenta a pressão",
+    "O tumor é mais invasivo nesse caso",
+    "O ceco pequeno perfura mais cedo",
+    "O delgado vazio indica isquemia"
    ],
    "correta": 0,
-   "explicacao": "Lei de Laplace.",
+   "explicacao": "Com **válvula competente**, o cólon não descomprime no íleo: é **alça fechada**, e o **ceco** pode perfurar acima de cerca de **9 a 12 cm**. O refluxo ao delgado alivia a pressão.",
    "ref": "Gore & Levine — Cólon: diagnóstico diferencial"
   }
  ],
