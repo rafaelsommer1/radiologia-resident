@@ -23,6 +23,15 @@ Revisão da residência capítulo por capítulo, em seis áreas, cada uma com um
   - `data/fonte/questoes_img.json`: questões com imagem (o capítulo de cada uma está em `scripts/livros.py`);
   - `data/fonte/caps/<área>-<capítulo>.json`: conteúdo escrito para os outros livros.
 - Índices dos livros em `scripts/livros.py`.
+- `scripts/finaliza.py` gera `data/indice.json` (índice leve das questões, usado para sortear) e atualiza a versão do `app.js` e do CSS no `index.html`. O `build.py` já chama; se mudar só o `app.js` ou o CSS, rode-o sozinho.
+- CSS: `scripts/estilo-tailwind.css` compilado com Tailwind 4 e DaisyUI 5 em `css/app.css`.
+
+## Simulado e questões aleatórias
+
+- **Simulado CBR**: prova teórica e teórico-prática do título (60 questões, mínimo de 60%), avaliação anual de R1, R2 e R3 (50, 75 e 100 questões, sem voltar) ou uma prova oficial inteira. Formatos conforme as normativas do CBR de 2026; ficam em `MODELOS`, no `app.js`.
+- **Questões aleatórias**: o residente escolhe quantidade, áreas e filtros, com gabarito a cada questão ou só no final.
+- A prova em andamento fica no aparelho (`localStorage`). Na entrega, as questões respondidas entram no histórico e no FSRS; as em branco contam só na nota.
+- Cada resultado é uma linha de `rev_respostas` com `qid` `sim.<início>` e o resumo em `ult`. Não precisa de tabela nova.
 - Imagens em `img/`.
 - Login por e-mail (link ou código, sem senha) pelo Supabase, o mesmo projeto do Neurorradio.
 - Cada residente vê o próprio desempenho; o preceptor vê a aba **Residentes** com todos: capítulos concluídos e acerto por área.
