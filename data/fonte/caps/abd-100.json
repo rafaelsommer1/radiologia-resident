@@ -4,75 +4,81 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Transplante de pâncreas.\n- Caserta MP, Perez RL, Brown DM, Adler CR, et al. Pancreas transplantation: anatomy, imaging, and complications. Radiographics. 2025;45(9):e240180. doi:10.1148/rg.240180\n- Srinivas Rao S, Pandey A, Mroueh N, et al. Comprehensive review of imaging in pancreas transplantation: a primer for radiologists. Abdom Radiol (NY). 2024;49(7):2428-2448. doi:10.1007/s00261-024-04383-9\n- Wasnik AP, Aslam AA, Millet JD, Pandya A, et al. Multimodality imaging of pancreas-kidney transplants. Clin Imaging. 2021;69:185-195. doi:10.1016/j.clinimag.2020.07.028\n- Morelli L, Guadagni S, Gianardi D, et al. Gray-scale, Doppler and contrast-enhanced ultrasound in pancreatic allograft surveillance: a systematic literature review. Transplant Rev (Orlando). 2019;33(3):166-172. doi:10.1016/j.trre.2019.03.001\n- Swensson J, Nagaraju S, O'Brien D, et al. Contrast-enhanced ultrasound of the transplant pancreas in the post-operative setting. Clin Transplant. 2019;33(12):e13733. doi:10.1111/ctr.13733\n- Bassaganyas C, Ventura-Aguiar P, Sapena V, et al. Role of elastography and dynamic contrast-enhanced ultrasound in the evaluation of pancreas transplantation rejection. Eur Radiol. 2025;35(12):7915-7926. doi:10.1007/s00330-025-11772-1\n- Jalalzadeh M, Kim K, Mondal Z, et al. Outcomes of severity-stratified antithrombotic management of imaging-detected thrombosis after simultaneous pancreas-kidney transplantation. Cureus. 2026;18(10):e118197. doi:10.7759/cureus.118197\n",
  "questoes": [
   {
-   "enunciado": "Modalidade mais comum de transplante de pâncreas:",
+   "enunciado": "Diabético tipo 1 em diálise, 38 anos. Que modalidade trata as duas doenças com um doador só, e por que é a mais feita?",
    "opcoes": [
-    "Simultâneo pâncreas-rim (SPK)",
-    "Pâncreas isolado (PTA)",
-    "Pâncreas após rim (PAK)",
-    "Ilhotas"
+    "Pâncreas e rim juntos; falta rim também",
+    "Pâncreas isolado; o rim se recupera",
+    "Ilhotas; dispensam cirurgia",
+    "Rim isolado; cura o diabetes",
+    "Pâncreas após rim; menos rejeição"
    ],
    "correta": 0,
-   "explicacao": "Nefropatia diabética.",
+   "explicacao": "O transplante **simultâneo** é a modalidade mais comum e com melhor sobrevida do pâncreas. A **creatinina** ajuda a vigiar rejeição, em geral nos dois órgãos.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Indicação principal do transplante de pâncreas:",
+   "enunciado": "Entre os candidatos a transplante de pâncreas, a doença de base mais comum é:",
    "opcoes": [
     "Diabetes tipo 1",
-    "Pancreatite crônica",
-    "Adenocarcinoma de pâncreas",
-    "Fibrose cística"
-   ],
-   "correta": 0,
-   "explicacao": "Restaurar insulina.",
-   "ref": "Gore & Levine — Transplante de pâncreas"
-  },
-  {
-   "enunciado": "PTA (pâncreas isolado) é indicado para:",
-   "opcoes": [
-    "Diabéticos com função renal preservada e hipoglicemias graves",
-    "Doença renal terminal",
+    "Câncer do pâncreas",
     "Pancreatite aguda",
-    "Tumor neuroendócrino"
+    "Fibrose cística",
+    "Insulinoma"
    ],
    "correta": 0,
-   "explicacao": "PTA.",
+   "explicacao": "O objetivo é repor **insulina** em quem não a produz. **Tipo 2** selecionado, com baixo IMC, também entra. **Câncer** não é indicação. Em pancreatite **crônica** operada, há autotransplante de **ilhotas**.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Transplante de ilhotas: local de infusão:",
+   "enunciado": "Diabética tipo 1 com hipoglicemias graves sem aviso e creatinina de 0,8. Qual transplante cabe, e qual a desvantagem no controle?",
    "opcoes": [
-    "Veia porta",
-    "Artéria hepática",
-    "Veia cava",
-    "Baço"
+    "Pâncreas isolado; falta creatinina como alerta",
+    "Pâncreas e rim; rejeição dupla",
+    "Rim isolado; não trata",
+    "Pâncreas após rim; dois doadores",
+    "Nenhum; rim normal contraindica"
    ],
    "correta": 0,
-   "explicacao": "Intraportal.",
+   "explicacao": "O **pâncreas isolado** serve a função renal **preservada**. Sem rim do mesmo doador, a rejeição é mais **silenciosa** e a perda é maior. Imunossupressor pode lesar o rim nativo.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Complicações próprias do transplante de ilhotas:",
+   "enunciado": "Ilhotas serão infundidas por via percutânea no fígado. Durante a infusão, que medida se acompanha para evitar trombose?",
    "opcoes": [
-    "Sangramento no trajeto e trombose portal",
-    "Fístula duodenal",
-    "Trombose da artéria em Y",
-    "Cistite"
+    "Pressão portal",
+    "Pressão arterial pulmonar",
+    "Pressão do ducto biliar",
+    "Pressão do átrio esquerdo",
+    "Pressão intracraniana"
    ],
    "correta": 0,
-   "explicacao": "Ilhotas.",
+   "explicacao": "As **ilhotas** entram na **veia porta** e se alojam nos sinusoides. Subida da **pressão portal** interrompe a infusão. Usa-se **heparina**. Depois, podem surgir focos de **esteatose** em volta delas.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Ilustração (imagem): enxerto pancreático na pelve. O enxerto inclui:",
+   "enunciado": "Doze horas após infusão de ilhotas: dor, hemoglobina em queda e líquido denso ao redor do fígado. A causa é:",
    "opcoes": [
-    "Pâncreas inteiro com segmento de duodeno do doador",
-    "Apenas a cauda do pâncreas",
-    "Pâncreas sem duodeno",
-    "Ilhotas isoladas"
+    "Sangramento do trajeto",
+    "Rejeição",
+    "Pancreatite",
+    "Fístula do duodeno",
+    "Trombose da artéria do enxerto"
    ],
    "correta": 0,
-   "explicacao": "Duodeno com papila.",
+   "explicacao": "As complicações próprias são **sangramento** do trajeto e **trombose portal**. O trajeto deve ser **fechado** com molas ou esponja. Não há duodeno nem ducto no enxerto de ilhotas.",
+   "ref": "Gore & Levine — Transplante de pâncreas"
+  },
+  {
+   "enunciado": "Observe o esquema do enxerto na pelve. A TC de um receptor mostra alça curta com fundo cego colada ao pâncreas, com líquido. O que é?",
+   "opcoes": [
+    "Duodeno do doador",
+    "Abscesso",
+    "Apêndice",
+    "Bexiga",
+    "Hérnia"
+   ],
+   "correta": 0,
+   "explicacao": "O enxerto vem com um trecho do **duodeno**, que traz a papila. Sem contraste oral, imita **coleção**. Suas pontas são grampeadas e podem ter **vazamento** ou úlcera.",
    "ref": "Gore & Levine — Transplante de pâncreas",
    "img": {
     "src": "img/esq_transplante_pancreas.jpg",
@@ -83,39 +89,42 @@
    }
   },
   {
-   "enunciado": "Localização habitual do enxerto pancreático:",
+   "enunciado": "US de receptor de pâncreas e rim. Onde colocar o transdutor primeiro para achar o pâncreas?",
    "opcoes": [
-    "Fossa ilíaca direita, intraperitoneal",
-    "Loja pancreática nativa",
-    "Retroperitônio esquerdo alto",
-    "Mediastino"
+    "Fossa ilíaca direita",
+    "Fossa ilíaca esquerda",
+    "Epigástrio",
+    "Loja renal direita",
+    "Hipocôndrio esquerdo"
    ],
    "correta": 0,
-   "explicacao": "FID.",
+   "explicacao": "O **pâncreas** fica em geral na fossa ilíaca **direita**, dentro do peritônio, e o **rim**, na **esquerda**. O pâncreas **nativo** segue no lugar. **Gás** de alças atrapalha: procurar pelos vasos.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Enxerto arterial em Y une:",
+   "enunciado": "Angio-TC de enxerto: duas artérias levam sangue ao pâncreas e se unem em um tronco preso à ilíaca do receptor. O tronco em Y veio de:",
    "opcoes": [
-    "Artérias mesentérica superior e esplênica do enxerto",
-    "Artérias renais",
-    "Artérias gástricas",
-    "Artérias hepáticas"
+    "Bifurcação ilíaca do doador",
+    "Safena do receptor",
+    "Aorta do doador com celíaco",
+    "Prótese sintética",
+    "Artéria renal do doador"
    ],
    "correta": 0,
-   "explicacao": "Bifurcação ilíaca do doador.",
+   "explicacao": "O **Y** une a **mesentérica superior** (cabeça) e a **esplênica** (corpo e cauda) do enxerto. Trombose de **um** ramo pode infartar só parte do pâncreas.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Esquema (imagem): pâncreas-rim com drenagem venosa portal. Na drenagem portal, a veia do enxerto é anastomosada:",
+   "enunciado": "Observe o esquema com drenagem portal. Onde o Doppler deve procurar a anastomose venosa nesse caso?",
    "opcoes": [
-    "Na veia mesentérica superior do receptor",
-    "Na veia ilíaca",
-    "Na veia renal",
-    "Na cava supra-hepática"
+    "Veia mesentérica superior",
+    "Veia ilíaca externa",
+    "Veia renal",
+    "Veia femoral",
+    "Veia ázigo"
    ],
    "correta": 0,
-   "explicacao": "Mais fisiológica.",
+   "explicacao": "Na drenagem **portal**, a insulina passa primeiro pelo **fígado**, como no normal. O enxerto fica mais **alto**. Trombo pode avançar para a **porta** do receptor.",
    "ref": "Gore & Levine — Transplante de pâncreas",
    "img": {
     "src": "img/esq_transplante_pancreas_rim_portal.jpg",
@@ -126,135 +135,146 @@
    }
   },
   {
-   "enunciado": "Drenagem venosa mais usada no transplante de pâncreas:",
+   "enunciado": "Receptor com glicemia normal e insulina alta no sangue. O enxerto drena na veia ilíaca. O que explica a insulina alta?",
    "opcoes": [
-    "Sistêmica (veia ilíaca ou cava)",
-    "Portal",
-    "Esplênica",
-    "Ázigos"
+    "A insulina não passa antes pelo fígado",
+    "O enxerto está em rejeição",
+    "Há insulinoma",
+    "O rim não elimina",
+    "Há trombose parcial"
    ],
    "correta": 0,
-   "explicacao": "Sistêmica.",
+   "explicacao": "A drenagem **sistêmica** (ilíaca ou cava) é a **mais usada**. Evita a primeira passagem no **fígado** e eleva a insulina no sangue. Não há diferença clara de sobrevida do enxerto.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Drenagem exócrina padrão atual:",
+   "enunciado": "Relatório de transplante de pâncreas recente não diz como o suco pancreático é drenado. A opção mais provável hoje é:",
    "opcoes": [
-    "Entérica",
-    "Vesical",
-    "Externa por dreno",
-    "Gástrica sempre"
+    "Para uma alça de intestino",
+    "Para a bexiga",
+    "Para o estômago",
+    "Para a pele",
+    "Ducto fechado com cola"
    ],
    "correta": 0,
-   "explicacao": "Entérica.",
+   "explicacao": "A drenagem **entérica** é o padrão atual: menos problemas **urinários** e metabólicos. Alça do jejuno ou íleo se liga ao **duodeno** do doador. **Vazamento** contamina o peritônio.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Vantagem da drenagem vesical:",
+   "enunciado": "Enxerto com drenagem na bexiga. A amilase da urina cai pela metade em 3 dias. O que isso levanta?",
    "opcoes": [
-    "Medir a amilase urinária",
-    "Menos cistite",
-    "Menos acidose",
-    "Menos hematúria"
+    "Rejeição",
+    "Infecção urinária",
+    "Hiperglicemia por dieta",
+    "Pedra no rim",
+    "Cura da cistite"
    ],
    "correta": 0,
-   "explicacao": "Monitorização.",
+   "explicacao": "Na drenagem **vesical**, a **amilase urinária** é um marcador precoce de **rejeição** ou outra disfunção. Confirmar por **biópsia**. Esse é o principal ganho dessa técnica.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Complicações da drenagem vesical:",
+   "enunciado": "Receptor com drenagem vesical tem acidose metabólica, desidratação e hematúria. A causa da acidose é:",
    "opcoes": [
-    "Cistite, hematúria, acidose metabólica e pancreatite de refluxo",
-    "Trombose portal",
-    "Hérnia interna exclusiva",
-    "Colangite"
+    "Perda de bicarbonato na urina",
+    "Cetose diabética",
+    "Lactato por isquemia",
+    "Falta de insulina",
+    "Excesso de cloro na dieta"
    ],
    "correta": 0,
-   "explicacao": "Muitas vezes convertida.",
+   "explicacao": "O suco pancreático é rico em **bicarbonato** e sai pela **urina**. Também causa **cistite** química e **pancreatite** de refluxo. Muitos precisam de **conversão** para drenagem entérica.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Primeiro exame de imagem para o enxerto pancreático:",
+   "enunciado": "Glicemia sobe de repente no 2º dia de enxerto. Que exame fazer primeiro, já?",
    "opcoes": [
-    "Ultrassom com Doppler",
-    "Angiografia",
-    "PET",
+    "US com Doppler",
+    "PET-CT",
+    "RM com secretina",
+    "Trânsito",
     "Cintilografia"
    ],
    "correta": 0,
-   "explicacao": "Primeira linha.",
+   "explicacao": "Alta **súbita** da glicose sugere **trombose**. O **Doppler** é rápido e à beira do leito. Se o gás impedir: US com **contraste**, angio-TC ou RM.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Na TC do enxerto pancreático, o contraste oral serve para:",
+   "enunciado": "TC de febre 10 dias após transplante de pâncreas. Que preparo evita confundir o duodeno do doador com abscesso?",
    "opcoes": [
-    "Separar enxerto e duodeno do doador das alças",
-    "Avaliar a artéria",
-    "Medir a amilase",
-    "Ver o rim"
+    "Contraste oral com tempo para descer",
+    "Jejum de 24 horas",
+    "Bexiga vazia",
+    "Contraste retal só",
+    "Decúbito ventral"
    ],
    "correta": 0,
-   "explicacao": "Caserta 2025.",
+   "explicacao": "O contraste **oral** enche alças e, muitas vezes, o **duodeno** do doador, e mostra **vazamento**. Gás no duodeno do enxerto é normal. Coleção não enche e tem **parede** própria.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "IR arterial no enxerto pancreático:",
+   "enunciado": "Enxerto pancreático: índice de resistência arterial de 0,85, glicemia normal. O colega sugere rejeição. A resposta é:",
    "opcoes": [
-    "Pouco específico; não diagnostica rejeição",
-    "Diagnóstico de rejeição",
-    "Sempre > 0,9",
-    "Sempre zero"
+    "O índice não separa as causas",
+    "O índice confirma rejeição",
+    "O índice confirma trombose",
+    "O valor é baixo",
+    "O índice só vale no rim"
    ],
    "correta": 0,
-   "explicacao": "Sem cápsula.",
+   "explicacao": "O pâncreas não tem **cápsula** firme: a pressão interna sobe pouco e o índice é **pouco específico**. Ver se há fluxo **venoso** e realce. **Biópsia** define.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Causa mais comum de perda precoce não imunológica do enxerto pancreático:",
+   "enunciado": "Perda do enxerto pancreático na primeira semana, sem rejeição. Qual a causa mais comum, e por que o pâncreas é mais sujeito que o rim?",
    "opcoes": [
-    "Trombose vascular",
-    "Rejeição crônica",
-    "PTLD",
-    "Fístula urinária"
+    "Trombose; tem fluxo lento",
+    "Infecção; tem duodeno",
+    "Fístula; tem suco",
+    "Sangramento; tem artéria dupla",
+    "Linfoma; tem linfócitos"
    ],
    "correta": 0,
-   "explicacao": "Trombose.",
+   "explicacao": "A **trombose** é a principal causa precoce **não imune**. O baço foi retirado: a veia esplênica fica com **pouco fluxo** e coto. Edema da reperfusão piora.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Trombose mais frequente no enxerto pancreático:",
+   "enunciado": "TC de rotina após transplante: pequeno trombo no coto da veia esplênica do enxerto. Glicemia normal. A conduta usual é:",
    "opcoes": [
-    "Venosa",
-    "Arterial",
-    "Portal do receptor",
-    "Renal"
+    "Anticoagular e controlar",
+    "Retirar o enxerto",
+    "Embolizar a artéria",
+    "Ignorar",
+    "Biópsia"
    ],
    "correta": 0,
-   "explicacao": "Venosa.",
+   "explicacao": "A trombose **venosa** é a mais frequente. **Parcial** no coto é comum e responde a **anticoagulação**. **Completa** pode exigir trombectomia. Graduar a extensão ajuda a decidir.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Doppler na trombose venosa do enxerto:",
+   "enunciado": "Doppler do enxerto pancreático: artéria com pico curto e diástole invertida; nenhuma veia com fluxo. A conclusão é:",
    "opcoes": [
-    "Sem fluxo venoso e reversão do fluxo diastólico arterial",
-    "Fluxo venoso aumentado",
-    "IR baixo",
-    "Normal"
+    "Trombose venosa",
+    "Rejeição leve",
+    "Fístula arteriovenosa",
+    "Estenose arterial",
+    "Exame normal"
    ],
    "correta": 0,
-   "explicacao": "Vai e vem.",
+   "explicacao": "Sem saída, o sangue **volta** na diástole: onda em **vai e vem**. **Fístula** daria resistência **baixa** e veia arterializada. **Estenose** arterial, onda **tardus-parvus**. É urgência.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "TC (imagem): falha de enchimento venosa. No enxerto pancreático, trombose venosa causa:",
+   "enunciado": "Observe a TC com falha de enchimento em veia. Se fosse a veia do enxerto pancreático, como estaria o órgão em relação à trombose arterial?",
    "opcoes": [
-    "Enxerto aumentado, edemaciado e com realce reduzido",
-    "Enxerto atrófico calcificado",
-    "Gás portal",
-    "Nenhuma alteração"
+    "Inchado, e não murcho",
+    "Murcho, e não inchado",
+    "Igual ao normal",
+    "Calcificado",
+    "Com gordura"
    ],
    "correta": 0,
-   "explicacao": "Trombose venosa.",
+   "explicacao": "Na trombose **venosa**, o enxerto fica **aumentado**, com edema e realce ruim. Na **arterial**, não realça e tende a não inchar. Ambas podem evoluir para **necrose** com gás.",
    "ref": "Gore & Levine — Transplante de pâncreas",
    "img": {
     "src": "img/abd_trombose_porta.jpg",
@@ -265,63 +285,68 @@
    }
   },
   {
-   "enunciado": "Trombose arterial do enxerto:",
+   "enunciado": "US com microbolhas: nenhum realce no enxerto pancreático 24 horas após a cirurgia. A conduta é:",
    "opcoes": [
-    "Ausência de fluxo arterial e enxerto sem realce",
-    "Hiper-realce",
-    "Fluxo diastólico reverso apenas",
-    "Cisto"
+    "Reoperar já",
+    "Repetir em 1 semana",
+    "Pulso de corticoide",
+    "Drenar coleção",
+    "Dieta zero e observar"
    ],
    "correta": 0,
-   "explicacao": "Pancreatectomia.",
+   "explicacao": "Falta de realce indica **trombose arterial** ou completa. **Trombectomia** só cedo; senão, **retirar** o enxerto para evitar sepse. Corticoide trataria **rejeição**, que mantém fluxo.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Jalalzadeh 2026: trombose venosa após SPK em:",
+   "enunciado": "Em grande série de pâncreas e rim publicada em 2026, trombose venosa do enxerto foi achada em cerca de 1 em cada 5. Por que isso não significa perda de 1 em 5 enxertos?",
    "opcoes": [
-    "22,8% dos receptores",
-    "1%",
-    "50%",
-    "80%"
+    "Muitas são parciais",
+    "Todas são falsas",
+    "Todas somem sem tratar",
+    "O rim compensa",
+    "O diabetes não volta"
    ],
    "correta": 0,
-   "explicacao": "Estratificada.",
+   "explicacao": "Na série (**Jalalzadeh**, 2026), **22,8%** tiveram trombose. A **graduação** separa trombo pequeno no coto, tratado com **anticoagulação**, de oclusão com perda. O laudo deve dizer **extensão**.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Fístula arteriovenosa no enxerto pancreático geralmente ocorre:",
+   "enunciado": "Dez dias após biópsia do enxerto: sopro e área de cores misturadas no Doppler, com veia pulsátil. A hipótese é:",
    "opcoes": [
-    "Após biópsia",
-    "Por rejeição",
-    "Congênita",
-    "Por pancreatite"
+    "Fístula arteriovenosa",
+    "Trombose venosa",
+    "Rejeição",
+    "Abscesso",
+    "Pseudocisto"
    ],
    "correta": 0,
-   "explicacao": "Iatrogênica.",
+   "explicacao": "A **fístula** após **biópsia** tem artéria de **baixa** resistência e veia com pulso. Pequenas fecham sozinhas. **Pseudoaneurisma** tem vai e vem no colo. Sintomas: **embolizar**.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "CEUS normal no pós-operatório imediato (Swensson 2019):",
+   "enunciado": "US com microbolhas no 1º dia do enxerto: realce rápido, uniforme e que some em 90 segundos. O laudo é:",
    "opcoes": [
-    "Realce rápido e uniforme, lavagem até ~90 s",
-    "Ausência de realce",
-    "Realce só periférico",
-    "Realce tardio > 5 min"
+    "Perfusão normal",
+    "Trombose arterial",
+    "Trombose venosa",
+    "Rejeição grave",
+    "Pancreatite necrosante"
    ],
    "correta": 0,
-   "explicacao": "Normal.",
+   "explicacao": "O enxerto normal realça **depressa** e por igual, com saída em cerca de **90 s** (**Swensson**, 2019). Área **sem** realce: infarto. Realce **atrasado** e que não sai: problema **venoso**.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "TC (imagem): pancreatite intersticial edematosa em pâncreas nativo. No enxerto, pancreatite precoce é ligada a:",
+   "enunciado": "Observe a TC de pancreatite. No enxerto, amilase alta no 2º dia, com edema leve e fluxo normal. A causa provável é:",
    "opcoes": [
     "Isquemia e reperfusão",
     "Álcool",
-    "Cálculos biliares",
-    "Hipertrigliceridemia"
+    "Cálculo biliar",
+    "Triglicérides altos",
+    "Tumor"
    ],
    "correta": 0,
-   "explicacao": "Pancreatite do enxerto.",
+   "explicacao": "A pancreatite **precoce** do enxerto é comum e em geral **leve**, por **isquemia** e reperfusão. Tardia: refluxo na drenagem **vesical**, infecção ou rejeição. Sempre afastar **trombose**.",
    "ref": "Gore & Levine — Transplante de pâncreas",
    "img": {
     "src": "img/abd_pa_aguda.jpg",
@@ -332,39 +357,42 @@
    }
   },
   {
-   "enunciado": "Diagnóstico de rejeição do enxerto pancreático:",
+   "enunciado": "Quarto mês: lipase alta no receptor de pâncreas. Doppler normal; RM com leve edema. Para decidir o tratamento, é preciso:",
    "opcoes": [
-    "Biópsia; imagem inespecífica",
-    "Doppler com IR alto",
-    "TC sem contraste",
-    "Amilase sérica isolada"
+    "Biópsia guiada",
+    "Repetir a RM",
+    "PET-CT",
+    "Arteriografia",
+    "Dosar CA 19-9"
    ],
    "correta": 0,
-   "explicacao": "Biópsia.",
+   "explicacao": "Edema, aumento e realce desigual ocorrem na **rejeição**, pancreatite e infecção. A **biópsia** percutânea é segura com US ou TC. Tratar às cegas arrisca **infecção**.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Bassaganyas 2025: após 90 dias, rejeição do pâncreas transplantado se associa a:",
+   "enunciado": "Estudo de 2025 comparou enxertos pancreáticos com e sem rejeição após 90 dias, com elastografia e US dinâmica com contraste. Que padrão se ligou à rejeição?",
    "opcoes": [
-    "Maior rigidez e menor perfusão",
-    "Menor rigidez",
-    "Maior perfusão",
-    "Nenhuma alteração"
+    "Mais rígido e menos perfundido",
+    "Mais mole e mais perfundido",
+    "Mais rígido e mais perfundido",
+    "Mais mole e menos perfundido",
+    "Sem diferença"
    ],
    "correta": 0,
-   "explicacao": "Elastografia e DCE-US.",
+   "explicacao": "**Bassaganyas** (2025) achou maior **rigidez** e menor **perfusão**. Antes de 90 dias, o edema confunde. São métodos promissores para **escolher** quem vai à biópsia, sem substituí-la.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "TC (imagem): coleção peripancreática encapsulada. Coleções após transplante de pâncreas incluem:",
+   "enunciado": "Observe a TC da coleção com cápsula. Em receptor de pâncreas e rim, coleção com creatinina 10 vezes a do sangue é:",
    "opcoes": [
-    "Hematoma, abscesso, pseudocisto, linfocele e urinoma",
-    "Apenas ascite",
-    "Apenas biloma",
-    "Apenas seroma"
+    "Urinoma",
+    "Linfocele",
+    "Pseudocisto",
+    "Hematoma",
+    "Abscesso"
    ],
    "correta": 0,
-   "explicacao": "Coleções.",
+   "explicacao": "O líquido define: **creatinina** alta, urinoma; **amilase** alta, pseudocisto ou fístula; **linfócitos**, linfocele; pus, abscesso. **Hematoma** é denso na TC. Punção guiada resolve.",
    "ref": "Gore & Levine — Transplante de pâncreas",
    "img": {
     "src": "img/abd_pseudocisto.jpg",
@@ -375,63 +403,68 @@
    }
   },
   {
-   "enunciado": "Coleção com gás, parede espessa e realce perto do enxerto sugere:",
+   "enunciado": "Febre no 12º dia. TC: coleção de 5 cm junto ao enxerto, com bolhas e parede que realça. Antes de drenar, o que excluir?",
    "opcoes": [
-    "Infecção/abscesso",
-    "Linfocele simples",
-    "Seroma",
-    "Normal"
+    "Vazamento do duodeno do doador",
+    "Rejeição",
+    "Recidiva do diabetes",
+    "Linfoma",
+    "Pancreatite leve"
    ],
    "correta": 0,
-   "explicacao": "Abscesso.",
+   "explicacao": "**Gás** e parede indicam **abscesso**. Na drenagem **entérica**, a causa pode ser **deiscência** do duodeno: contraste oral extravasa e a **cirurgia** é urgente. Também ver **pseudoaneurisma**.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Fístula da anastomose na drenagem vesical se demonstra por:",
+   "enunciado": "Receptor com drenagem vesical tem dor no baixo ventre ao urinar e ascite. Que exame mostra o vazamento?",
    "opcoes": [
-    "Cistografia ou TC com contraste na bexiga",
-    "Doppler",
-    "Colangiografia",
-    "Cintilografia óssea"
+    "Cisto-TC",
+    "Trânsito",
+    "US simples",
+    "Cintilografia óssea",
+    "RM sem contraste"
    ],
    "correta": 0,
-   "explicacao": "Extravasamento.",
+   "explicacao": "Encher a **bexiga** com contraste, com pressão adequada, mostra **extravasamento** na linha do duodeno. TC venosa com bexiga pouco cheia perde a lesão. Sonda por semanas trata o **pequeno**.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Obstrução intestinal após transplante de pâncreas pode ser causada por:",
+   "enunciado": "Vômitos 3 meses após transplante com drenagem entérica. TC: alças passam por trás do enxerto e param de repente, com mesentério torcido. O diagnóstico é:",
    "opcoes": [
-    "Aderências, hérnia interna ou volvo em torno do enxerto",
-    "Atresia",
-    "Íleo meconial",
-    "Má rotação congênita"
+    "Hérnia interna",
+    "Íleo paralítico",
+    "Rejeição",
+    "Linfoma",
+    "Gastroparesia"
    ],
    "correta": 0,
-   "explicacao": "Intestino.",
+   "explicacao": "O enxerto dentro do **peritônio** cria um espaço por onde alças passam. **Brida** é outra causa. **Gastroparesia** diabética é comum, mas não tem ponto de transição. Cirurgia de urgência.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Hemorragia digestiva após transplante de pâncreas com drenagem entérica pode vir de:",
+   "enunciado": "Sangue nas fezes 1 ano após transplante com drenagem entérica. Endoscopia e colonoscopia normais. Onde procurar?",
    "opcoes": [
-    "Anastomose duodenoentérica ou úlcera do duodeno do doador",
-    "Varizes esofágicas sempre",
-    "Divertículo de Meckel",
-    "Hemorroidas"
+    "Duodeno do doador",
+    "Bexiga",
+    "Papila nativa",
+    "Baço",
+    "Pâncreas nativo"
    ],
    "correta": 0,
-   "explicacao": "Duodeno.",
+   "explicacao": "O **duodeno** do doador pode ter **úlcera**, infecção por citomegalovírus ou sangrar na **anastomose**. O endoscópio comum não chega. **Angio-TC**; buscar fístula entre **artéria** e alça.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "TC (imagem): rim transplantado antigo calcificado na fossa ilíaca. No SPK, o rim costuma ficar:",
+   "enunciado": "Observe a TC com rim antigo calcificado na fossa ilíaca. Em receptor simultâneo de pâncreas e rim, uma massa na fossa ilíaca esquerda deve ser, antes de tudo:",
    "opcoes": [
-    "Na fossa ilíaca esquerda",
-    "Na loja renal nativa",
-    "No mediastino",
-    "Na pelve direita junto ao pâncreas sempre"
+    "O rim transplantado",
+    "O pâncreas transplantado",
+    "Um linfoma",
+    "Um abscesso",
+    "Um hematoma"
    ],
    "correta": 0,
-   "explicacao": "Esquerda.",
+   "explicacao": "O **rim** costuma ir à **esquerda**, e o **pâncreas**, à direita. Rim antigo que falhou fica **pequeno** e **calcificado** e pode ser deixado. Conhecer a cirurgia evita erro.",
    "ref": "Gore & Levine — Transplante de pâncreas",
    "img": {
     "src": "img/tc_rim_transplantado_calcificado.jpg",
@@ -442,51 +475,55 @@
    }
   },
   {
-   "enunciado": "No SPK, a creatinina ajuda porque:",
+   "enunciado": "Receptor simultâneo com creatinina em alta e glicemia normal. Por que pensar em rejeição do pâncreas também?",
    "opcoes": [
-    "A rejeição costuma ser concordante nos dois órgãos",
-    "Mede a função pancreática",
-    "Exclui trombose",
-    "Mede a amilase"
+    "Os dois vêm do mesmo doador",
+    "O pâncreas produz creatinina",
+    "O rim faz insulina",
+    "A glicemia sobe antes",
+    "A imunossupressão é diferente"
    ],
    "correta": 0,
-   "explicacao": "Concordante.",
+   "explicacao": "A rejeição costuma ser **concordante**. A **glicemia** só sobe quando já se perdeu muita ilhota: é sinal **tardio**. Biopsiar o **rim**, mais acessível, muitas vezes basta.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Complicações do rim transplantado no SPK:",
+   "enunciado": "Receptor simultâneo, 6º dia: creatinina sobe, rim com pelve dilatada e coleção entre rim e bexiga. O primeiro passo é:",
    "opcoes": [
-    "Hidronefrose, coleções, estenose/trombose vascular, NTA e rejeição",
-    "Pancreatite",
-    "Colangite",
-    "Hérnia hiatal"
+    "Aliviar a pelve",
+    "Pulso de corticoide",
+    "Biópsia do pâncreas",
+    "Diálise só",
+    "Retirar o rim"
    ],
    "correta": 0,
-   "explicacao": "Renal.",
+   "explicacao": "**Hidronefrose** com coleção: obstrução por **linfocele**, urinoma ou estenose do ureter. Descomprimir e definir. Necrose **tubular** e rejeição não dilatam. Doppler para vasos.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "PTLD no transplante de pâncreas:",
+   "enunciado": "Enxerto pancreático aumentado de forma difusa 5 meses após transplante, com linfonodos e DNA do Epstein-Barr alto. Tratar como rejeição seria perigoso porque:",
    "opcoes": [
-    "Ligada ao EBV; pode acometer o enxerto e simular rejeição",
-    "Ligada ao HPV",
-    "Nunca acomete o enxerto",
-    "Só no SNC"
+    "Mais imunossupressão piora o linfoma",
+    "O corticoide causa trombose",
+    "O enxerto perde insulina",
+    "A biópsia fica impossível",
+    "O vírus fica resistente"
    ],
    "correta": 0,
-   "explicacao": "PTLD.",
+   "explicacao": "A **PTLD** pode simular **rejeição** ou pancreatite. O tratamento é **oposto**: **reduzir** a imunossupressão, com rituximabe. Só a **biópsia** separa.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "TC/PET (imagem): espessamento de alça com captação de FDG em transplantado. Hipótese a considerar:",
+   "enunciado": "Observe a TC e o PET da alça espessa em transplantado. Depois de biópsia que confirma linfócitos B ligados ao Epstein-Barr, o primeiro passo é:",
    "opcoes": [
-    "PTLD",
-    "Rejeição do enxerto",
-    "Pancreatite",
-    "Trombose arterial"
+    "Reduzir a imunossupressão",
+    "Aumentar o tacrolimo",
+    "Radioterapia de corpo inteiro",
+    "Retirar o enxerto",
+    "Antiviral isolado"
    ],
    "correta": 0,
-   "explicacao": "PTLD intestinal.",
+   "explicacao": "A **doença linfoproliferativa** pode atingir alça, linfonodos e o enxerto. Reduzir **imunossupressão** e dar **rituximabe**; quimioterapia se não responder. PET avalia a resposta.",
    "ref": "Gore & Levine — Transplante de pâncreas",
    "img": {
     "src": "img/tc_pet_linfoma_ileo_terminal.jpg",
@@ -497,39 +534,42 @@
    }
   },
   {
-   "enunciado": "RM com ferumoxitol no transplante de pâncreas (Caserta 2025):",
+   "enunciado": "Receptor de pâncreas e rim com filtração de 18 e dúvida sobre trombose venosa. Que contraste permite angio-RM sem gadolínio e com imagens repetidas?",
    "opcoes": [
-    "Vantajosa para os vasos pelo tempo intravascular prolongado",
-    "Avalia a amilase",
-    "Substitui a biópsia",
-    "Contraindicada sempre"
+    "Ferumoxitol",
+    "Gadoxetato",
+    "Bário",
+    "Manganês oral",
+    "Iodo diluído"
    ],
    "correta": 0,
-   "explicacao": "Ferumoxitol.",
+   "explicacao": "O **ferumoxitol** é partícula de **ferro** que fica **horas** no sangue: permite várias aquisições em veias e artérias (**Caserta**, 2025). Uso fora de bula; atenção à **alergia** e às RM seguintes.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Quando a função renal está reduzida no SPK (Wasnik 2021), prefere-se:",
+   "enunciado": "Receptor com creatinina de 3,5 e suspeita de coleção. Entre exames sem contraste, qual é preferível?",
    "opcoes": [
-    "RM sem contraste à TC sem contraste",
-    "TC com contraste sempre",
-    "Angiografia diagnóstica",
-    "Nenhum exame"
+    "RM",
+    "TC",
+    "Radiografia",
+    "PET-CT",
+    "Trânsito"
    ],
    "correta": 0,
-   "explicacao": "RM.",
+   "explicacao": "Sem contraste, a **RM** separa melhor enxerto, **líquido**, sangue e **ducto** que a TC (**Wasnik**, 2021). TC sem contraste mostra gás e sangue recente. Doppler segue como primeira etapa.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   },
   {
-   "enunciado": "Achado esperado no pós-operatório imediato do enxerto pancreático:",
+   "enunciado": "TC no 3º dia, em receptor bem, com glicemia normal: faixa fina de líquido em volta do enxerto e leve edema da gordura. O laudo deve dizer:",
    "opcoes": [
-    "Pequeno líquido peripancreático e edema discreto",
-    "Gás no enxerto",
-    "Ausência de fluxo",
-    "Calcificações"
+    "Alterações pós-operatórias esperadas",
+    "Pancreatite grave",
+    "Abscesso",
+    "Fístula",
+    "Rejeição"
    ],
    "correta": 0,
-   "explicacao": "Esperado.",
+   "explicacao": "**Pequeno** líquido e edema discreto são esperados. Preocupam: coleção que **cresce**, **gás** fora de alça, falta de realce e **trombo**. Comparar com exame de **base**.",
    "ref": "Gore & Levine — Transplante de pâncreas"
   }
  ],
