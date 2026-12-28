@@ -16,39 +16,42 @@
  ],
  "questoes": [
   {
-   "enunciado": "Lactente de 5 semanas com vômitos não biliosos em jato. Exame de escolha:",
+   "enunciado": "Lactente de 5 semanas vomita leite em jato e mama logo depois, com fome. Que alteração do sangue é típica se demorar?",
    "opcoes": [
-    "US do piloro",
-    "Seriografia",
-    "TC",
-    "Enema opaco"
+    "Alcalose com cloro baixo",
+    "Acidose com cloro alto",
+    "Sódio alto isolado",
+    "Potássio alto",
+    "Glicose alta"
    ],
    "correta": 0,
-   "explicacao": "ACR 2020.",
+   "explicacao": "A perda de **ácido clorídrico** dá **alcalose metabólica hipoclorêmica**, com potássio baixo. A **US** é o exame de escolha (ACR, 2020). Corrige-se antes de **operar**: não é cirurgia de urgência.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Espessura do músculo pilórico que define EHP:",
+   "enunciado": "Piloro medido no corte oblíquo da parede: 4 mm; no corte certo, 2,4 mm. Qual a leitura?",
    "opcoes": [
-    "≥ 3 mm",
-    "≥ 1 mm",
-    "≥ 8 mm",
-    "≥ 15 mm"
+    "Normal; o oblíquo aumenta a medida",
+    "Estenose; vale a maior",
+    "Estenose; a média é 3,2 mm",
+    "Normal; o corte é 5 mm",
+    "Indefinido; pedir TC"
    ],
    "correta": 0,
-   "explicacao": "Uma parede.",
+   "explicacao": "O **músculo** é medido de **uma parede**, em corte **longitudinal ou axial** verdadeiro: **3 mm ou mais** é anormal. Corte **tangencial** e **contração** aumentam. Observar por **5 a 10 minutos**.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Comprimento do canal pilórico na EHP:",
+   "enunciado": "Lactente de 3 semanas: músculo de 3,1 mm e canal de 18 mm que não abre. O estômago está cheio. Qual a conclusão?",
    "opcoes": [
-    "≥ 15-17 mm",
-    "≥ 5 mm",
-    "≥ 30 mm",
-    "≥ 3 mm"
+    "Estenose do piloro",
+    "Pilorospasmo",
+    "Normal",
+    "Refluxo",
+    "Má rotação"
    ],
    "correta": 0,
-   "explicacao": "Com canal que não se abre.",
+   "explicacao": "**Canal de 15 a 17 mm ou mais**, músculo de **3 mm ou mais** e **falta de abertura** definem. Em recém-nascido pequeno, o músculo pode ser um pouco **mais fino**. O comprimento e o **movimento** pesam.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
@@ -72,15 +75,16 @@
    }
   },
   {
-   "enunciado": "Mesmo exame sem marcação (imagem). Achado funcional que confirma a EHP:",
+   "enunciado": "Observe a US do epigástrio do lactente. O estômago está muito cheio, e o piloro, empurrado para trás. O que fazer para medir bem?",
    "opcoes": [
-    "Ausência de passagem do conteúdo pelo canal",
-    "Peristaltismo duodenal",
-    "Esvaziamento rápido",
-    "Ar no duodeno"
+    "Virar o bebê de lado",
+    "Dar mais leite",
+    "Usar transdutor de 2 MHz",
+    "Fazer TC",
+    "Medir o duodeno"
    ],
    "correta": 0,
-   "explicacao": "Canal não abre.",
+   "explicacao": "O estômago **distendido** empurra o piloro para **trás**. **Oblíqua direita** com pequena oferta de líquido leva conteúdo ao antro. A **falta de passagem** confirma a estenose.",
    "ref": "Rumack — Trato gastrointestinal pediátrico",
    "img": {
     "src": "img/us_estenose_piloro2.jpg",
@@ -111,99 +115,107 @@
    }
   },
   {
-   "enunciado": "Espessamento pilórico transitório com abertura intermitente:",
+   "enunciado": "Músculo de 3,2 mm que, após 8 minutos, abre e deixa passar o leite, com canal de 11 mm. Conduta?",
    "opcoes": [
-    "Pilorospasmo",
-    "EHP",
-    "Atresia",
-    "Volvo"
+    "Reavaliar em dias",
+    "Cirurgia no mesmo dia",
+    "TC",
+    "Endoscopia",
+    "Enema"
    ],
    "correta": 0,
-   "explicacao": "Reavaliar.",
+   "explicacao": "No **pilorospasmo**, a medida **varia** e o canal **abre**. Na **estenose**, é **fixa**. Se os vômitos seguem, repetir em **dias**, pois pode haver estenose **inicial**.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Sinal do colo uterino na EHP:",
+   "enunciado": "O piloro espesso empurra o antro cheio de líquido, e a mucosa dobrada avança para dentro dele. Quais os nomes dos dois sinais?",
    "opcoes": [
-    "Músculo pilórico espesso indentando o antro no corte longitudinal",
-    "Duodeno em saca-rolhas",
-    "Dupla bolha",
-    "Alvo no flanco"
+    "Colo uterino e mamilo",
+    "Alvo e pseudorrim",
+    "Redemoinho e dupla bolha",
+    "Olho de boi e duplo halo",
+    "Vela e onda"
    ],
    "correta": 0,
-   "explicacao": "Também mamilo antral.",
+   "explicacao": "O **músculo** que marca o antro é o sinal do **colo uterino**; a **mucosa** saliente é o do **mamilo**. No axial, aparece o **alvo**. **Alvo e pseudorrim** também ocorrem na **invaginação**.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Recém-nascido com vômito bilioso:",
+   "enunciado": "Recém-nascido de 2 dias, antes bem, passa a vomitar verde. A radiografia é normal. O que fazer?",
    "opcoes": [
-    "Emergência: excluir má rotação com volvo",
-    "Refluxo fisiológico",
-    "EHP",
-    "Observar"
-   ],
-   "correta": 0,
-   "explicacao": "Seriografia urgente.",
-   "ref": "Rumack — Trato gastrointestinal pediátrico"
-  },
-  {
-   "enunciado": "Exame de referência para má rotação:",
-   "opcoes": [
-    "Seriografia (posição da junção duodenojejunal)",
+    "Seriografia agora",
+    "Observar 24 horas",
+    "Trocar o leite",
     "US do piloro",
-    "Enema opaco",
-    "TC"
+    "Antiácido"
    ],
    "correta": 0,
-   "explicacao": "ACR 2020.",
+   "explicacao": "**Vômito bilioso** é **má rotação com volvo** até prova em contrário. A radiografia **normal não exclui**. O atraso pode levar à perda de **todo o delgado**.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Sinal ultrassonográfico do volvo do intestino médio:",
+   "enunciado": "Na seriografia, a junção duodenojejunal está à direita da coluna e abaixo do bulbo. Onde deveria estar?",
    "opcoes": [
-    "Redemoinho (whirlpool) da VMS em torno da AMS",
-    "Alvo no flanco direito",
-    "Músculo pilórico de 4 mm",
-    "Gás portal"
+    "À esquerda, na altura do bulbo",
+    "À direita, acima do bulbo",
+    "Na linha média, na pelve",
+    "À esquerda, na pelve",
+    "Atrás do fígado"
    ],
    "correta": 0,
-   "explicacao": "Doppler colorido.",
+   "explicacao": "O **ângulo de Treitz** normal fica à **esquerda do pedículo** e na **altura do bulbo**. Fora disso: **má rotação**. Estômago cheio e **sonda** podem deslocá-lo. O **saca-rolha** indica volvo.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Relação normal dos vasos mesentéricos:",
+   "enunciado": "Doppler: a veia mesentérica gira no sentido horário em torno da artéria, com alças de parede grossa. O que fazer?",
    "opcoes": [
-    "VMS à direita da AMS",
-    "VMS à esquerda da AMS",
-    "VMS posterior à aorta",
-    "AMS à direita da VMS"
+    "Cirurgia de urgência",
+    "Enema com ar",
+    "Repetir em 12 horas",
+    "Colonoscopia",
+    "Antibiótico e alta"
    ],
    "correta": 0,
-   "explicacao": "Inversão sugere má rotação.",
+   "explicacao": "O **redemoinho** horário é sinal específico de **volvo do intestino médio**. Não se atrasa com outros exames. Na cirurgia de **Ladd**, desfaz-se a torção e cortam-se as **bandas**.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Normalidade que reduz a probabilidade de má rotação ao US:",
+   "enunciado": "Corte axial: a veia mesentérica superior está à esquerda da artéria, em criança com dor recorrente. O que isso vale?",
    "opcoes": [
-    "Terceira porção do duodeno entre a aorta e a AMS",
-    "Estômago cheio",
-    "Piloro de 2 mm",
-    "Apêndice visível"
+    "Sugere má rotação",
+    "Confirma volvo",
+    "É sempre normal",
+    "Exclui má rotação",
+    "Indica trombose"
    ],
    "correta": 0,
-   "explicacao": "Retromesentérica.",
+   "explicacao": "A **veia** fica à **direita** da **artéria**. A **inversão** sugere má rotação, mas há **falsos** nos dois sentidos. Confirma-se com **seriografia** ou posição do **duodeno**.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Radiografia de recém-nascido (imagem) com estômago e bulbo distendidos e sem gás distal:",
+   "enunciado": "A US mostra o duodeno passando entre a aorta e a artéria mesentérica superior. O que isso informa?",
    "opcoes": [
-    "Atresia duodenal (dupla bolha)",
-    "EHP",
-    "Íleo meconial",
-    "Volvo de sigmoide"
+    "Má rotação fica improvável",
+    "Há síndrome da artéria mesentérica",
+    "Há duplicação",
+    "Há pâncreas anular",
+    "Há volvo"
    ],
    "correta": 0,
-   "explicacao": "Associada a Down.",
+   "explicacao": "A **terceira porção retromesentérica** apoia **rotação normal**. Não é prova absoluta: usa-se com a posição dos **vasos** e do **ceco**. **Gás** pode impedir a visão.",
+   "ref": "Rumack — Trato gastrointestinal pediátrico"
+  },
+  {
+   "enunciado": "Observe a radiografia do recém-nascido com estômago e bulbo cheios de ar e sem gás distal. O vômito será bilioso?",
+   "opcoes": [
+    "Sim; a falha fica abaixo da papila",
+    "Não; a falha fica antes do estômago",
+    "Não; o fígado não produz bile",
+    "Sim; por refluxo do cólon",
+    "Não; o bebê não vomita"
+   ],
+   "correta": 0,
+   "explicacao": "Na **atresia duodenal**, a obstrução é **pós-ampolar** em cerca de **80%**. É falha de **recanalização**. **Não** precisa de contraste: a radiografia basta.",
    "ref": "Rumack — Trato gastrointestinal pediátrico",
    "img": {
     "src": "img/rx_atresia_duodenal_rn.jpg",
@@ -214,15 +226,16 @@
    }
   },
   {
-   "enunciado": "Dupla bolha (imagem). Síndrome associada mais conhecida:",
+   "enunciado": "Observe a dupla bolha. Antes de operar, que exame muda o risco anestésico?",
    "opcoes": [
-    "Trissomia 21",
-    "Turner",
-    "Marfan",
-    "Beckwith-Wiedemann"
+    "Ecocardiograma",
+    "US do quadril",
+    "Radiografia da mão",
+    "Cintilografia",
+    "US da tireoide"
    ],
    "correta": 0,
-   "explicacao": "Também pâncreas anular.",
+   "explicacao": "Cerca de **30%** têm **trissomia 21**, com **cardiopatia** frequente. A cirurgia pode esperar a estabilização, desde que **volvo** esteja afastado. **Gás distal** levanta essa dúvida.",
    "ref": "Rumack — Trato gastrointestinal pediátrico",
    "img": {
     "src": "img/rx_dupla_bolha2.jpg",
@@ -233,15 +246,16 @@
    }
   },
   {
-   "enunciado": "Faixa etária típica da intussuscepção idiopática:",
+   "enunciado": "Lactente de 9 meses com choro em crises e letargia entre elas. Onde a US costuma achar a massa?",
    "opcoes": [
-    "3 meses a 3 anos",
-    "Recém-nascido",
-    "Adolescência",
-    "Adulto"
+    "Lado direito do abdome",
+    "Lado esquerdo da pelve",
+    "Epigástrio",
+    "Flanco esquerdo",
+    "Região umbilical apenas"
    ],
    "correta": 0,
-   "explicacao": "Ileocólica.",
+   "explicacao": "A **invaginação ileocólica** ocorre entre **3 meses e 3 anos**, em geral por **tecido linfoide** após vírus. A cabeça fica no **hipocôndrio direito**. A tríade completa é **minoria**; a **letargia** engana.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
@@ -265,87 +279,94 @@
    }
   },
   {
-   "enunciado": "Diâmetro típico da intussuscepção ileocólica:",
+   "enunciado": "Alvo de 3,2 cm no lado direito, com gordura e linfonodos no centro. Que medida afasta a forma do delgado?",
    "opcoes": [
-    "Cerca de 3 cm (> 2,5 cm)",
-    "< 1 cm",
-    "> 8 cm",
-    "2 mm"
+    "Diâmetro maior que 2,5 cm",
+    "Diâmetro menor que 1,5 cm",
+    "Parede de 2 mm",
+    "Comprimento de 2 cm",
+    "Ausência de gordura"
    ],
    "correta": 0,
-   "explicacao": "Delgado-delgado < 2,5 cm.",
+   "explicacao": "A **ileocólica** mede cerca de **3 cm** e tem **gordura e linfonodos** dentro. A do **delgado** é **menor que 2,5 cm**, sem gordura, central e some. O tratamento é diferente.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Intussuscepção delgado-delgado pequena, periumbilical:",
+   "enunciado": "Alvo de 1,4 cm junto ao umbigo, sem obstrução, em criança que faz US por outro motivo. O que fazer?",
    "opcoes": [
-    "Frequentemente transitória, sem tratamento",
-    "Sempre cirúrgica",
-    "Indica linfoma",
-    "Exige enema"
+    "Rever em minutos",
+    "Enema de imediato",
+    "Cirurgia",
+    "TC",
+    "Internar por três dias"
    ],
    "correta": 0,
-   "explicacao": "Reavaliar.",
+   "explicacao": "A do **delgado**, **curta (menor que 3,5 cm)** e sem dor, é **transitória**. **Persistente, longa** ou com obstrução pede busca de **causa**: Meckel, púrpura, pólipo.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Achado que reduz a chance de redução por enema:",
+   "enunciado": "Invaginação com líquido preso entre as camadas e sem cor na parede interna. A criança está estável. O que muda?",
    "opcoes": [
-    "Líquido aprisionado e ausência de fluxo",
-    "Linfonodos dentro da alça",
-    "Diâmetro 3 cm",
-    "Localização subepática"
+    "O enema pode falhar mais",
+    "O enema é proibido",
+    "Nada",
+    "Basta observar",
+    "A cirurgia é proibida"
    ],
    "correta": 0,
-   "explicacao": "Sofrimento.",
+   "explicacao": "**Líquido preso, falta de fluxo**, obstrução e **mais de 48 horas** reduzem o sucesso e elevam o risco. O enema **ainda pode** ser tentado sem **peritonite**, com cirurgião presente.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Contraindicação à redução por enema:",
+   "enunciado": "Lactente com invaginação, abdome rígido e ar sob o diafragma. O que fazer?",
    "opcoes": [
-    "Peritonite ou pneumoperitônio",
-    "Idade de 1 ano",
-    "Diâmetro 3 cm",
-    "Vômitos"
+    "Cirurgia",
+    "Enema com ar",
+    "Enema com soro",
+    "Enema com bário",
+    "Observar"
    ],
    "correta": 0,
-   "explicacao": "Cirurgia.",
+   "explicacao": "**Perfuração, peritonite e choque** não corrigido contraindicam o enema. Antes de qualquer enema: **hidratar**, acesso venoso e **cirurgião** ciente. Bário na cavidade agrava.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Taxa de recorrência após redução da intussuscepção:",
+   "enunciado": "Invaginação reduzida por enema; a dor volta após 20 horas, com novo alvo. O que fazer?",
    "opcoes": [
-    "Cerca de 10%",
-    "50%",
-    "0%",
-    "90%"
+    "Novo enema",
+    "Cirurgia obrigatória",
+    "Alta",
+    "Antibiótico",
+    "Corticoide"
    ],
    "correta": 0,
-   "explicacao": "Maioria nas primeiras 24-72 h.",
+   "explicacao": "A **recorrência** ocorre em cerca de **10%**, sobretudo em **48 a 72 horas**, e responde a **novo enema**. **Várias** recorrências ou idade maior exigem buscar **causa**.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Criança de 8 anos com intussuscepção. Procurar:",
+   "enunciado": "Menino de 8 anos com invaginação ileocólica e alça de parede muito espessa e escura. O que é mais provável?",
    "opcoes": [
-    "Causa líder (Meckel, linfoma, pólipo)",
-    "Nada; idiopática",
-    "Apendicite",
-    "EHP"
+    "Linfoma de Burkitt",
+    "Tecido linfoide após vírus",
+    "Divertículo do cólon",
+    "Lipoma",
+    "Verme"
    ],
    "correta": 0,
-   "explicacao": "Idade > 5 anos.",
+   "explicacao": "Após **5 anos**, procura-se **causa**: **Meckel** (mais comum), **linfoma**, pólipo, duplicação. Parede **escura, espessa** e sem camadas favorece **linfoma**. Muitas vezes, vai à cirurgia.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Intussuscepções do delgado com hematomas de parede e púrpura:",
+   "enunciado": "Menino com púrpura nas pernas, dor articular e no abdome. A US mostra alvo no íleo. Por que o enema não ajuda?",
    "opcoes": [
-    "Henoch-Schönlein",
-    "Fibrose cística",
-    "Hirschsprung",
-    "Doença celíaca"
+    "A lesão fica longe do cólon",
+    "O enema causa púrpura",
+    "A alça já está morta",
+    "A criança tem alergia",
+    "A dor é do rim"
    ],
    "correta": 0,
-   "explicacao": "Hematoma submucoso.",
+   "explicacao": "Na **púrpura de Henoch-Schönlein** (vasculite por IgA), o **hematoma** da parede causa invaginação **ileoileal**. O contraste **não chega** com força. Muitas **resolvem**. Examinar **rins** e escroto.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
@@ -369,15 +390,16 @@
    }
   },
   {
-   "enunciado": "Linfonodos mesentéricos de 9 mm (imagem) com apêndice normal:",
+   "enunciado": "Observe os linfonodos mesentéricos de 9 mm na criança com dor à direita. O que precisa ser visto antes de aceitar adenite?",
    "opcoes": [
-    "Adenite mesentérica",
-    "Apendicite perfurada",
-    "Linfoma de Burkitt certo",
-    "Intussuscepção"
+    "Apêndice normal",
+    "Baço normal",
+    "Rim normal",
+    "Vesícula cheia",
+    "Bexiga vazia"
    ],
    "correta": 0,
-   "explicacao": "Diagnóstico de exclusão.",
+   "explicacao": "A **adenite mesentérica** é diagnóstico de **exclusão**. Linfonodos de **5 a 10 mm** no eixo curto são comuns em crianças **sadias**. **Íleo** espesso sugere **ileíte** infecciosa.",
    "ref": "Rumack — Trato gastrointestinal pediátrico",
    "img": {
     "src": "img/abd_adenite_mesenterica_us.jpg",
@@ -388,87 +410,94 @@
    }
   },
   {
-   "enunciado": "Primeiro exame de imagem para apendicite na criança:",
+   "enunciado": "Menina de 9 anos com suspeita de apendicite; a US não mostra o apêndice, e a dor continua. Quais os próximos passos sensatos?",
    "opcoes": [
-    "US",
-    "TC com contraste",
-    "RM",
+    "Nova US, RM ou TC de baixa dose",
+    "Alta sem retorno",
+    "Cirurgia sem imagem em todos",
+    "Colonoscopia",
     "Radiografia"
    ],
    "correta": 0,
-   "explicacao": "WSES/ACR.",
+   "explicacao": "A **US** é a **primeira** (WSES, 2020). Se **inconclusiva**: **reexame**, **RM** ou TC de **baixa dose**, conforme escore. Sinais **secundários** (gordura clara, líquido) elevam a suspeita.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Por que a perfuração apendicular é mais comum em crianças pequenas?",
+   "enunciado": "Criança de 2 anos com febre e diarreia há três dias; a US mostra coleção com foco claro dentro. O que atrasou o diagnóstico?",
    "opcoes": [
-    "Diagnóstico tardio",
-    "Apêndice mais largo",
-    "Mais gordura",
-    "Não há omento"
+    "Quadro parecido com gastroenterite",
+    "Apêndice ausente nessa idade",
+    "US proibida antes de 5 anos",
+    "Falta de dor em todos",
+    "Leucócitos sempre normais"
    ],
    "correta": 0,
-   "explicacao": "Clínica atípica.",
+   "explicacao": "Antes de **3 a 5 anos**, a **perfuração** passa de **70%**. O **apendicolito** solto na coleção mantém a infecção. **Diarreia** vem da irritação do reto.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Sinal de ECN que o US mostra antes da radiografia:",
+   "enunciado": "Prematuro com distensão; radiografia sem pneumatose. A US mostra alça fina de 0,9 mm, sem fluxo. O que isso indica?",
    "opcoes": [
-    "Alterações de parede e perfusão (espessamento/adelgaçamento, fluxo ausente)",
-    "Dupla bolha",
-    "Alvo",
-    "Mamilo antral"
+    "Necrose da alça",
+    "Fase inicial leve",
+    "Alça normal",
+    "Estenose antiga",
+    "Volvo reduzido"
    ],
    "correta": 0,
-   "explicacao": "Prematuro.",
+   "explicacao": "Na **enterocolite**, a parede primeiro **engrossa** e tem **mais fluxo**; depois **afina** (menor que 1 mm) e **perde** fluxo. A US vê antes da radiografia. **Líquido com ecos** sugere perfuração.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Focos ecogênicos móveis na veia porta em prematuro:",
+   "enunciado": "Pontos claros correm na veia porta e no fígado do prematuro; o Doppler tem espículas. A radiografia não mostra gás. O que concluir?",
    "opcoes": [
-    "Gás portal (ECN)",
+    "Gás portal, que a US vê antes",
+    "Artefato sem valor",
     "Cálculos",
-    "Trombo",
-    "Calcificação"
+    "Trombose",
+    "Calcificação do fígado"
    ],
    "correta": 0,
-   "explicacao": "Gravidade.",
+   "explicacao": "O **gás portal** vai à **periferia** do fígado; o **biliar** fica **central**. A US é mais sensível que a radiografia. Na **enterocolite**, indica doença maior. **Cateter umbilical** também introduz gás.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Focos ecogênicos na parede da alça na ECN:",
+   "enunciado": "Pontos claros na parte de baixo da parede da alça, que não mudam ao virar o prematuro. O que são?",
    "opcoes": [
-    "Pneumatose intestinal",
-    "Calcificação",
-    "Corpo estranho",
-    "Mucosa normal"
+    "Gás na parede",
+    "Gás livre na luz",
+    "Fezes",
+    "Alimento",
+    "Cálcio"
    ],
    "correta": 0,
-   "explicacao": "Gás intramural.",
+   "explicacao": "A **pneumatose** fica **na parede** e **não se move**; aparece **em toda a volta**. O gás da **luz** sobe com a posição. É sinal de **enterocolite** estabelecida (Bell II).",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Cisto abdominal com parede em dupla camada (mucosa ecogênica e muscular hipoecoica):",
+   "enunciado": "Cisto junto ao íleo com parede de duas camadas. A criança teve sangramento. O que pode haver na mucosa?",
    "opcoes": [
-    "Cisto de duplicação entérica",
-    "Cisto mesentérico linfático",
-    "Cisto ovariano",
-    "Pseudocisto"
+    "Tecido gástrico",
+    "Tecido hepático",
+    "Tecido renal",
+    "Tecido pulmonar",
+    "Tecido ósseo"
    ],
    "correta": 0,
-   "explicacao": "Assinatura intestinal.",
+   "explicacao": "O **cisto de duplicação** tem **assinatura intestinal** e pode conter **mucosa gástrica**, que sangra e perfura. A **cintilografia** com pertecnetato pode captar. Pode ser cabeça de **invaginação**.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Sangramento retal indolor em criança de 2 anos, cintilografia com pertecnetato positiva:",
+   "enunciado": "Menino de 2 anos com sangue vivo nas fezes, sem dor. A cintilografia mostra foco à direita junto com o estômago. O que o foco capta?",
    "opcoes": [
-    "Divertículo de Meckel",
-    "Pólipo juvenil",
-    "Intussuscepção",
-    "Hemorroida"
+    "Mucosa gástrica",
+    "Sangue solto",
+    "Apêndice inflamado",
+    "Linfonodo",
+    "Rim"
    ],
    "correta": 0,
-   "explicacao": "Mucosa gástrica ectópica.",
+   "explicacao": "O **Meckel** que sangra tem **mucosa gástrica ectópica**, que capta **pertecnetato**. Regra dos **2**: 2% das pessoas, 2 pés da válvula, até 2 anos. **Ureter** também pode captar.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
@@ -492,51 +521,55 @@
    }
   },
   {
-   "enunciado": "No ânus imperfurado, a distância bolsa retal-períneo ao US orienta:",
+   "enunciado": "Recém-nascido sem ânus: bolsa do reto a 9 mm do períneo. Qual a tendência e a conduta?",
    "opcoes": [
-    "Se a anomalia é baixa ou alta (cirurgia)",
-    "O sexo",
-    "O peso",
-    "A idade gestacional"
+    "Lesão baixa; correção direta",
+    "Lesão alta; colostomia",
+    "Lesão alta; correção direta",
+    "Lesão baixa; sem cirurgia",
+    "Não pode ser estimada"
    ],
    "correta": 0,
-   "explicacao": "Curta = baixa.",
+   "explicacao": "Distância **curta (até cerca de 15 mm)** sugere lesão **baixa**. **Longa** ou com **fístula** urinária: **colostomia** primeiro. **Choro** e pressão mudam a medida. Aguardar **24 horas** para o ar descer.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Associação a investigar no ânus imperfurado:",
+   "enunciado": "Recém-nascido com ânus imperfurado. Quais exames de rotina procuram as anomalias mais ligadas?",
    "opcoes": [
-    "VACTERL (vertebral, cardíaca, renal, membros)",
-    "Turner",
-    "Síndrome de Down obrigatória",
-    "Marfan"
+    "US renal e da coluna",
+    "TC do crânio e do tórax",
+    "Endoscopia e colonoscopia",
+    "Cintilografia óssea",
+    "US da tireoide e do quadril"
    ],
    "correta": 0,
-   "explicacao": "US renal e da coluna.",
+   "explicacao": "Metade tem outras anomalias (**VACTERL**). **Medula presa** ocorre em cerca de **um quarto**, até nas formas **baixas**. **Refluxo** e rim único são comuns.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Doença do prematuro com distensão e sangue nas fezes na 2ª-3ª semana:",
+   "enunciado": "Prematuro de 28 semanas, com 18 dias, alimentado com fórmula, tem distensão e sangue. Se sobreviver, que complicação tardia causa obstrução?",
    "opcoes": [
-    "Enterocolite necrosante",
-    "EHP",
-    "Intussuscepção",
-    "Apendicite"
+    "Estreitamento do cólon",
+    "Pólipo",
+    "Divertículo",
+    "Megacólon tóxico",
+    "Hérnia inguinal"
    ],
    "correta": 0,
-   "explicacao": "Radiografia + US.",
+   "explicacao": "Na **enterocolite**, a **estenose** surge em **semanas a meses**, em até **um terço**, mais no **cólon esquerdo**. O **enema** com contraste mostra. O **leite materno** protege.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   },
   {
-   "enunciado": "Massa intraluminal gástrica com sombra acústica intensa em criança com tricotilomania:",
+   "enunciado": "Menina com falhas no cabelo; massa no epigástrio. US: arco claro com sombra densa que cobre tudo. Que exame mostra melhor a extensão?",
    "opcoes": [
-    "Tricobezoar",
-    "Duplicação",
-    "Linfoma",
-    "Hematoma"
+    "TC",
+    "US com Doppler",
+    "Radiografia do tórax",
+    "Cintilografia",
+    "Enema"
    ],
    "correta": 0,
-   "explicacao": "Bezoar.",
+   "explicacao": "O **tricobezoar** tem **ar** entre os fios: faixa clara com **sombra**. A **TC** mostra massa **manchada** no estômago e a cauda no delgado (**Rapunzel**). O tratamento é retirada e apoio psicológico.",
    "ref": "Rumack — Trato gastrointestinal pediátrico"
   }
  ],

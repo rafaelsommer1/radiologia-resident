@@ -21,39 +21,42 @@
  ],
  "questoes": [
   {
-   "enunciado": "Método de US do quadril baseado em ângulos no plano coronal padrão:",
+   "enunciado": "Dois métodos de US do quadril: um mede ângulos em corte fixo; outro move o quadril durante o exame. Quais são, na ordem?",
    "opcoes": [
-    "Graf",
-    "Harcke",
-    "Morin",
-    "Kocher"
+    "Graf; Harcke",
+    "Harcke; Graf",
+    "Terjesen; Graf",
+    "Graf; Tönnis",
+    "Ortolani; Barlow"
    ],
    "correta": 0,
-   "explicacao": "Harcke é dinâmico.",
+   "explicacao": "**Graf**: **morfologia** em corte **coronal** padronizado, com ângulos **alfa e beta**. **Harcke**: **estabilidade** com manobra. **Morin/Terjesen**: **cobertura**. Muitos serviços combinam.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "O ângulo α de Graf mede:",
+   "enunciado": "Alfa pequeno e beta grande no quadril do lactente. O que cada um mostra?",
    "opcoes": [
-    "O teto ósseo (profundidade do acetábulo ósseo)",
-    "O teto cartilaginoso",
-    "A cobertura da cabeça",
-    "O colo femoral"
+    "Teto ósseo raso; cartilagem deslocada",
+    "Teto ósseo fundo; cartilagem normal",
+    "Cabeça grande; colo curto",
+    "Fêmur torto; ílio reto",
+    "Músculo fraco; cápsula larga"
    ],
    "correta": 0,
-   "explicacao": "β = teto cartilaginoso.",
+   "explicacao": "**Alfa** mede o **teto ósseo**: quanto **menor**, mais **raso**. **Beta** mede o **teto cartilaginoso**: quanto **maior**, mais a cabeça o **empurra**. O alfa decide o tipo na maioria.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Quadril maduro (tipo I de Graf):",
+   "enunciado": "Lactente de 5 semanas: alfa de 64 e beta de 58 graus. Qual o tipo e a conduta?",
    "opcoes": [
-    "α ≥ 60°",
-    "α 50-59°",
-    "α 43-49°",
-    "α < 43°"
+    "Ib; sem tratamento",
+    "IIa; aguardar",
+    "IIb; suspensório",
+    "IIc; tratar já",
+    "III; tração"
    ],
    "correta": 0,
-   "explicacao": "Ia β ≤ 55°, Ib β > 55°.",
+   "explicacao": "**Alfa de 60 ou mais** é **tipo I**, maduro. **Beta até 55: Ia; acima: Ib**. Os dois são **normais** e dispensam controle na maioria dos protocolos.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
@@ -77,87 +80,94 @@
    }
   },
   {
-   "enunciado": "Lactente de 6 semanas com α = 55°:",
+   "enunciado": "Lactente de 6 semanas, quadril estável e alfa de 55 graus. O que fazer?",
    "opcoes": [
-    "Tipo IIa (imaturidade fisiológica): acompanhar",
-    "Tipo IIb: cirurgia",
-    "Tipo IV",
-    "Normal sem seguimento"
+    "Repetir até 12 semanas",
+    "Suspensório por seis meses",
+    "Cirurgia",
+    "Gesso",
+    "Radiografia já"
    ],
    "correta": 0,
-   "explicacao": "< 12 semanas.",
+   "explicacao": "**Alfa de 50 a 59** antes de **12 semanas** é **IIa**: imaturidade **fisiológica**. **IIa+** amadurece no ritmo; **IIa−** (menos de 55 com 6 semanas) fica atrás e pode ser tratado.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Lactente de 14 semanas com α = 55°:",
+   "enunciado": "O mesmo alfa de 55 graus persiste às 14 semanas. O que mudou?",
    "opcoes": [
-    "Tipo IIb (atraso de ossificação): tratar",
-    "Tipo IIa",
-    "Tipo I",
-    "Tipo III"
+    "Passou a IIb; tratar",
+    "Continua IIa; aguardar",
+    "Passou a I; alta",
+    "Passou a III; operar",
+    "Nada mudou"
    ],
    "correta": 0,
-   "explicacao": "Após 12 semanas.",
+   "explicacao": "A mesma medida tem **outro peso** pela **idade**: após **12 semanas**, é **atraso de ossificação** (**IIb**). O **suspensório de Pavlik** é o tratamento. O teto deveria ter **60 graus**.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "α = 46° com β = 70°:",
+   "enunciado": "Alfa de 46 e beta de 70 graus em lactente de 5 semanas. Por que tratar logo, apesar da idade?",
    "opcoes": [
-    "Tipo IIc (faixa crítica)",
-    "Tipo D",
-    "Tipo III",
-    "Tipo Ia"
+    "O quadril está na faixa crítica",
+    "O quadril é maduro",
+    "O quadril está fraturado",
+    "O fêmur é curto",
+    "A cartilagem é normal"
    ],
    "correta": 0,
-   "explicacao": "β < 77°.",
+   "explicacao": "**Alfa de 43 a 49** com **beta menor que 77** é **IIc**: ainda centrado, mas pode **deslocar-se**. Não se espera. Se **instável** na manobra, o risco é maior.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "α = 46° com β = 80°:",
+   "enunciado": "Alfa de 46 nos dois lados; beta de 70 à direita e 80 à esquerda. Que lado já está descentrando?",
    "opcoes": [
-    "Tipo D (descentrado)",
-    "Tipo IIc",
-    "Tipo Ib",
-    "Tipo IIa"
+    "Esquerdo",
+    "Direito",
+    "Os dois",
+    "Nenhum",
+    "Não dá para saber"
    ],
    "correta": 0,
-   "explicacao": "β > 77°.",
+   "explicacao": "Com o **mesmo alfa** (43 a 49), o **beta** separa: **menor que 77** = **IIc**; **maior que 77** = **D**, primeiro estágio **descentrado**. O teto cartilaginoso é empurrado.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "α < 43° com o teto cartilaginoso deslocado para cima:",
+   "enunciado": "Dois quadris com alfa de 38 graus. No A, a cartilagem do teto aponta para cima; no B, foi empurrada para baixo, entre a cabeça e o ílio. Qual o tipo do B?",
    "opcoes": [
-    "Tipo III",
-    "Tipo IV",
-    "Tipo IIc",
-    "Tipo Ia"
+    "IV",
+    "III",
+    "D",
+    "IIc",
+    "IIb"
    ],
    "correta": 0,
-   "explicacao": "IV: deslocado para baixo.",
+   "explicacao": "**Alfa menor que 43**: **III** (cartilagem para **cima**) ou **IV** (para **baixo**, presa). No **IV**, ela **bloqueia** a redução. Os dois são luxados e exigem tratamento imediato.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Referências obrigatórias do plano padrão de Graf:",
+   "enunciado": "Corte do quadril com o ílio curvado e o lábio não visto; alfa calculado de 52. O que fazer?",
    "opcoes": [
-    "Borda inferior do ílio, linha do ílio reta e lábio",
-    "Trocânter, patela e fêmur",
-    "Cartilagem trirradiada e sínfise",
-    "Sacro e cóccix"
+    "Refazer o corte",
+    "Tratar como IIb",
+    "Laudar normal",
+    "Somar 5 graus",
+    "Usar só o beta"
    ],
    "correta": 0,
-   "explicacao": "Sem os três, não medir.",
+   "explicacao": "São exigidos: **borda inferior do ílio**, **ílio reto** e **lábio**. Sem os três, a medida **não vale**. Corte inclinado muda o alfa e gera **falso** diagnóstico.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Corte coronal com linhas (imagem): os ângulos marcados são:",
+   "enunciado": "Observe o corte coronal com os ângulos marcados. A linha de base usada pelos dois ângulos passa por onde?",
    "opcoes": [
-    "α (teto ósseo) e β (teto cartilaginoso)",
-    "Índice acetabular e Shenton",
-    "Ângulos de Wiberg",
-    "Ângulo de Cobb"
+    "Pelo ílio",
+    "Pelo colo do fêmur",
+    "Pelo ísquio",
+    "Pelo púbis",
+    "Pela cabeça do fêmur"
    ],
    "correta": 0,
-   "explicacao": "Método de Graf.",
+   "explicacao": "A **linha de base** segue o **ílio** reto. A do **teto ósseo** forma o **alfa**; a do **lábio**, o **beta**. A **cabeça** do fêmur não entra na medida de Graf.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas",
    "img": {
     "src": "img/us_quadril_angulos_alfa_beta.jpg",
@@ -188,15 +198,16 @@
    }
   },
   {
-   "enunciado": "Medida d/D × 100 (imagem) representa:",
+   "enunciado": "Observe a medida da cobertura no quadril. Cabeça de 16 mm de diâmetro, com 6 mm dentro do acetábulo. Qual o valor e a leitura?",
    "opcoes": [
-    "Cobertura da cabeça femoral (normal ≥ 50%)",
-    "Ângulo α",
-    "Índice acetabular",
-    "Espessura da cápsula"
+    "38%; baixa",
+    "62%; normal",
+    "38%; normal",
+    "27%; baixa",
+    "60%; baixa"
    ],
    "correta": 0,
-   "explicacao": "Morin/Terjesen.",
+   "explicacao": "6 ÷ 16 = **37,5%**. O normal é **50% ou mais**; **menor que 40%** é anormal. Varia com a posição. Complementa o **alfa**.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas",
    "img": {
     "src": "img/us_quadril_cobertura_cabeca.jpg",
@@ -207,99 +218,107 @@
    }
   },
   {
-   "enunciado": "Método de Harcke avalia principalmente:",
+   "enunciado": "Quadril com alfa de 61 graus que sai do lugar quando se aduz e empurra para trás. Que método acharia o problema?",
    "opcoes": [
-    "Estabilidade com manobras de estresse",
-    "Somente ângulos",
-    "Ossificação",
-    "Derrame"
+    "Harcke",
+    "Graf",
+    "Terjesen",
+    "Radiografia",
+    "Medida do beta"
    ],
    "correta": 0,
-   "explicacao": "Dinâmico.",
+   "explicacao": "O exame **dinâmico** reproduz **Barlow** e mostra **frouxidão**, mesmo com **forma** normal. **Cabeça que se move até 4 a 6 mm** nas primeiras semanas pode ser **fisiológica**.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Por que evitar US de rastreamento seletivo antes de 4-6 semanas?",
+   "enunciado": "US do quadril no quinto dia mostra pequena frouxidão em menina sem fator de risco. O que é mais provável em seis semanas?",
    "opcoes": [
-    "Frouxidão fisiológica gera falso-positivos",
-    "A cabeça já está ossificada",
-    "Radiação",
-    "Não há janela acústica"
+    "Normalização",
+    "Luxação",
+    "Necrose",
+    "Artrite",
+    "Fratura"
    ],
    "correta": 0,
-   "explicacao": "Hormônios maternos.",
+   "explicacao": "A **relaxina** e os hormônios da mãe deixam o quadril **frouxo**. Exame **antes de 4 a 6 semanas** gera **falsos positivos** e tratamento sem necessidade. Quadril **luxado** ao exame não espera.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "A partir de que idade a radiografia substitui o US na DDQ?",
+   "enunciado": "Lactente de 7 meses com pregas assimétricas. Que exame pedir e por quê?",
    "opcoes": [
-    "4-6 meses (ossificação da cabeça)",
-    "2 semanas",
-    "2 anos",
-    "10 anos"
+    "Radiografia; o núcleo já ossificou",
+    "US; o núcleo é cartilagem",
+    "RM; exige sedação",
+    "TC; mostra ângulos",
+    "Cintilografia; mostra fluxo"
    ],
    "correta": 0,
-   "explicacao": "Janela acústica bloqueada.",
+   "explicacao": "Aos **4 a 6 meses**, o **núcleo da cabeça** ossifica e faz **sombra**. A **radiografia** mostra **índice acetabular**, **Shenton** e quadrantes. O núcleo **atrasado** também é sinal.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Diretriz S2k alemã: idade do rastreamento universal:",
+   "enunciado": "Pela diretriz alemã, qual menina deve fazer US já na primeira semana?",
    "opcoes": [
-    "4-5 semanas (máximo 8)",
-    "6 meses",
-    "1 ano",
-    "No primeiro dia sempre"
+    "Pélvica ao nascer",
+    "Sem fator de risco",
+    "Com peso de 3,2 kg",
+    "Com icterícia",
+    "Com sopro inocente"
    ],
    "correta": 0,
-   "explicacao": "E 1ª semana se risco.",
+   "explicacao": "Todos fazem com **4 a 5 semanas** (até a **oitava**). Com **risco** (**pélvico, história familiar**, exame alterado), faz-se também na **primeira semana**. Em muitos países, o rastreio é **seletivo**.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Fator de risco maior para DDQ:",
+   "enunciado": "Qual recém-nascido tem o maior risco de displasia do quadril?",
    "opcoes": [
-    "Apresentação pélvica",
-    "Sexo masculino",
-    "Prematuridade isolada",
-    "Parto cesáreo eletivo cefálico"
+    "Menina, pélvica, com irmã afetada",
+    "Menino, cefálico, segundo filho",
+    "Menina, cefálica, prematura",
+    "Menino, cefálico, com icterícia",
+    "Menina, cefálica, terceira filha"
    ],
    "correta": 0,
-   "explicacao": "E história familiar, sexo feminino.",
+   "explicacao": "**Pélvico, sexo feminino, história familiar** e **primeiro filho** somam. **Torcicolo** e **pé metatarso aduto** associam-se. **Cueiro** com pernas esticadas aumenta o risco; prematuridade, não.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Manobra que reduz o quadril luxado:",
+   "enunciado": "Quadril que está fora e volta com um ressalto ao abrir a coxa. Outro está no lugar e sai ao ser empurrado. Quais as manobras?",
    "opcoes": [
-    "Ortolani",
-    "Barlow",
-    "Thomas",
-    "Trendelenburg"
+    "Ortolani; Barlow",
+    "Barlow; Ortolani",
+    "Galeazzi; Ortolani",
+    "Thomas; Barlow",
+    "Allis; Thomas"
    ],
    "correta": 0,
-   "explicacao": "Barlow luxa o instável.",
+   "explicacao": "**Ortolani reduz** o luxado; **Barlow luxa** o instável. **Galeazzi** compara os joelhos. Após **3 meses**, a **limitação da abdução** é o sinal mais útil.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Tratamento típico de DDQ no lactente pequeno:",
+   "enunciado": "Menina de 7 semanas usa suspensório de Pavlik. Após 3 semanas, o quadril segue luxado na US. O que fazer?",
    "opcoes": [
-    "Suspensório de Pavlik",
-    "Gesso em extensão",
-    "Cirurgia imediata",
-    "Tração"
+    "Suspender e rever o plano",
+    "Manter por seis meses",
+    "Apertar mais as tiras",
+    "Dar alta",
+    "Trocar por fraldas duplas"
    ],
    "correta": 0,
-   "explicacao": "Flexão e abdução.",
+   "explicacao": "O **Pavlik** mantém **flexão e abdução**, com sucesso de cerca de **90%**. Insistir com quadril **luxado** lesa o teto (**doença de Pavlik**). Abdução **excessiva** causa **necrose**.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Radiografia (imagem) com linhas marcadas. A quebra da linha de Shenton indica:",
+   "enunciado": "Observe a radiografia da pelve com as linhas. Em lactente com fêmur rodado, por que a quebra do arco pode enganar?",
    "opcoes": [
-    "Subluxação/luxação",
-    "Normalidade",
-    "Perthes",
-    "Fratura do colo"
+    "A posição altera a linha",
+    "O osso cresceu demais",
+    "O núcleo ficou grande",
+    "O sacro aparece",
+    "A bexiga cobre"
    ],
    "correta": 0,
-   "explicacao": "Arco contínuo normal.",
+   "explicacao": "O arco de **Shenton** liga o colo do fêmur ao ramo do púbis. **Rotação** e abdução o quebram. A pelve deve estar **simétrica**, com fêmures em posição neutra.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas",
    "img": {
     "src": "img/rx_ddq_linhas.jpg",
@@ -310,15 +329,16 @@
    }
   },
   {
-   "enunciado": "Na radiografia normal, o núcleo da cabeça femoral fica no quadrante:",
+   "enunciado": "Núcleo da cabeça no quadrante de cima e de fora. Índice acetabular de 38 graus aos 10 meses. Qual a leitura?",
    "opcoes": [
-    "Inferomedial (Hilgenreiner × Perkin)",
-    "Superolateral",
-    "Superomedial",
-    "Inferolateral"
+    "Luxado, com teto raso",
+    "Normal",
+    "Subluxado, com teto normal",
+    "Coxa vara",
+    "Perthes"
    ],
    "correta": 0,
-   "explicacao": "Luxado: superolateral.",
+   "explicacao": "Normal: **inferomedial**. **Superolateral**: **luxado**. O índice acetabular é cerca de **30** ao nascer e menor que **25** com **1 ano**. As linhas são **Hilgenreiner** e **Perkin**.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
@@ -342,27 +362,29 @@
    }
   },
   {
-   "enunciado": "Critério de derrame do quadril ao US:",
+   "enunciado": "Criança que manca: distância entre cápsula e colo de 7 mm à esquerda e 4 mm à direita. Há derrame?",
    "opcoes": [
-    "Distância cápsula-colo > 5 mm ou > 2 mm de diferença",
-    "> 1 mm",
-    "> 15 mm apenas",
-    "Qualquer líquido"
+    "Sim; pelos dois critérios",
+    "Não; está no limite normal",
+    "Sim; só pela diferença",
+    "Não; a diferença deveria ser 5 mm",
+    "Sim; só após contraste"
    ],
    "correta": 0,
-   "explicacao": "Recesso anterior.",
+   "explicacao": "**Mais de 5 mm** ou **mais de 2 mm** de diferença. Mede-se com a perna **estendida**, no plano do **colo**. A cápsula fica **convexa**.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Derrame na sinovite transitória (imagem). Faixa etária típica:",
+   "enunciado": "Observe o derrame do quadril. Menino de 5 anos, sem febre, que anda mancando após resfriado. Qual a evolução?",
    "opcoes": [
-    "3-10 anos",
-    "Recém-nascido",
-    "Adolescente obeso",
-    "Adulto"
+    "Melhora em uma a duas semanas",
+    "Destruição da cartilagem",
+    "Necrose certa",
+    "Evolui para artrite reumatoide",
+    "Exige cirurgia"
    ],
    "correta": 0,
-   "explicacao": "Pós-viral.",
+   "explicacao": "A **sinovite transitória** é a causa **mais comum** de quadril doloroso entre **3 e 10 anos**. Trata-se com **repouso** e anti-inflamatório. Se durar mais, pensar em **Perthes**.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas",
    "img": {
     "src": "img/us_quadril_derrame_sinovite.jpg",
@@ -373,39 +395,42 @@
    }
   },
   {
-   "enunciado": "O US distingue com segurança artrite séptica de sinovite transitória?",
+   "enunciado": "Derrame com ecos no quadril de criança febril. O laudo pode dizer que é pus?",
    "opcoes": [
-    "Não; punção guiada é diagnóstica",
-    "Sim, pelo volume",
-    "Sim, pela ecogenicidade",
-    "Sim, pelo Doppler sempre"
+    "Não; é preciso puncionar",
+    "Sim; ecos provam infecção",
+    "Sim; se houver fluxo",
+    "Não; ecos provam sangue",
+    "Sim; se for maior que 5 mm"
    ],
    "correta": 0,
-   "explicacao": "Critérios de Kocher orientam.",
+   "explicacao": "**Aspecto e volume** não separam **artrite séptica** de **sinovite**. A **punção** define e alivia. O atraso destrói a **cartilagem** e o suprimento da cabeça.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Critérios de Kocher para artrite séptica do quadril incluem:",
+   "enunciado": "Criança com febre de 39, não apoia o pé, VHS de 55 e leucócitos de 15 mil. Quantos critérios de Kocher e qual a probabilidade?",
    "opcoes": [
-    "Febre, recusa de apoio, VHS e leucócitos elevados",
-    "Idade < 1 ano apenas",
-    "Derrame bilateral",
-    "Dor noturna"
+    "Quatro; mais de 90%",
+    "Dois; cerca de 40%",
+    "Três; cerca de 50%",
+    "Um; cerca de 3%",
+    "Quatro; cerca de 40%"
    ],
    "correta": 0,
-   "explicacao": "Probabilidade.",
+   "explicacao": "**Febre acima de 38,5, recusa de apoio, VHS acima de 40 e leucócitos acima de 12 mil**. Zero: menos de 1%; um: 3%; dois: 40%; três: 93%; **quatro: 99%**. **PCR acima de 20** ajuda.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Junção cabeça-colo normal (imagem) no corte anterior:",
+   "enunciado": "Observe o corte anterior do quadril. No normal, a passagem entre cabeça e colo é marcada por qual estrutura?",
    "opcoes": [
-    "Contorno contínuo sem degrau",
-    "Degrau",
-    "Fragmentação",
-    "Derrame volumoso"
+    "Fise, sem degrau",
+    "Fise, com degrau de 5 mm",
+    "Fratura",
+    "Núcleo do trocanter",
+    "Lábio"
    ],
    "correta": 0,
-   "explicacao": "Comparar com epifisiólise.",
+   "explicacao": "A **fise** é um pequeno **intervalo**, e as superfícies ficam **alinhadas**. **Degrau** sugere **epifisiólise**. Comparar os **dois lados** no mesmo plano.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas",
    "img": {
     "src": "img/us_quadril_colo_normal.jpg",
@@ -416,15 +441,16 @@
    }
   },
   {
-   "enunciado": "Degrau na junção cabeça-colo (imagem) em adolescente obeso:",
+   "enunciado": "Observe o degrau entre a cabeça e o colo em adolescente obeso. Que orientação dar enquanto se confirma?",
    "opcoes": [
-    "Epifisiólise (escorregamento epifisário)",
-    "Perthes",
-    "DDQ",
-    "Sinovite transitória"
+    "Não apoiar a perna",
+    "Fazer fisioterapia",
+    "Alongar o quadril",
+    "Caminhar mais",
+    "Manipular o quadril"
    ],
    "correta": 0,
-   "explicacao": "Confirmar com radiografia (rã).",
+   "explicacao": "O apoio pode **aumentar** o deslizamento e causar **necrose**. **Radiografia** de frente e **em rã**. **Fixação** com parafuso no local. **Dor no joelho** pode ser a única queixa.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas",
    "img": {
     "src": "img/us_quadril_epifisiolise.jpg",
@@ -435,27 +461,29 @@
    }
   },
   {
-   "enunciado": "Linha de Klein que não intersecta a epífise:",
+   "enunciado": "Radiografia de frente: linha na borda superior do colo passa por fora da cabeça à esquerda e a corta à direita. Qual o lado doente e que incidência confirma?",
    "opcoes": [
-    "Epifisiólise",
-    "Perthes",
-    "DDQ",
-    "Normal"
+    "Esquerdo; em rã",
+    "Direito; em rã",
+    "Esquerdo; oblíqua do sacro",
+    "Direito; perfil do joelho",
+    "Os dois; axial do ombro"
    ],
    "correta": 0,
-   "explicacao": "Radiografia AP.",
+   "explicacao": "A **linha de Klein** normal **corta** parte da epífise. A cabeça desliza para **trás e medial**, melhor vista **em rã**. **Bilateral** em **20 a 40%**. Antes de 10 anos, ver **hormônios**.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Achatamento da cabeça femoral (imagem) em menino de 6 anos:",
+   "enunciado": "Observe o achatamento da cabeça do fêmur. Em menino de 6 anos com claudicação, que fator melhora o prognóstico?",
    "opcoes": [
-    "Doença de Legg-Calvé-Perthes",
-    "Epifisiólise",
-    "Sinovite",
-    "DDQ"
+    "Início cedo na infância",
+    "Sexo feminino",
+    "Lesão de toda a cabeça",
+    "Subluxação lateral",
+    "Obesidade"
    ],
    "correta": 0,
-   "explicacao": "Osteonecrose idiopática.",
+   "explicacao": "**Perthes** é necrose **idiopática** entre **4 e 8 anos**. **Menores de 6 anos** e **pilar lateral** preservado evoluem melhor. **Dos dois lados e simétrico**: pensar em **displasia** ou hipotireoidismo.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas",
    "img": {
     "src": "img/us_quadril_perthes.jpg",
@@ -466,87 +494,94 @@
    }
   },
   {
-   "enunciado": "Exame que detecta a fase inicial do Perthes:",
+   "enunciado": "Menino de 5 anos manca há três semanas; radiografia normal. Suspeita de Perthes. Que RM é mais sensível no início?",
    "opcoes": [
-    "RM",
-    "US",
-    "Radiografia simples",
-    "Cintilografia com gálio"
+    "Com contraste dinâmico",
+    "Só em T1 sem contraste",
+    "Só do joelho",
+    "Com sequência de cartilagem apenas",
+    "Espectroscopia"
    ],
    "correta": 0,
-   "explicacao": "Radiografia normal no início.",
+   "explicacao": "A **falta de perfusão** com **contraste** aparece antes da mudança de sinal. A **radiografia** demora **semanas**. A **linha subcondral** (crescente) é sinal posterior.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Sinal precoce de osteomielite aguda ao US:",
+   "enunciado": "Criança febril com dor na tíbia há 4 dias; radiografia normal. A US mostra faixa escura entre o osso e o periósteo. O que fazer?",
    "opcoes": [
-    "Elevação periosteal/abscesso subperiosteal",
-    "Esclerose óssea",
-    "Sequestro",
-    "Reação periosteal calcificada"
+    "Drenar e dar antibiótico",
+    "Repetir a radiografia em 14 dias",
+    "Imobilizar",
+    "Anti-inflamatório",
+    "Biópsia de pele"
    ],
    "correta": 0,
-   "explicacao": "Radiografia após 10-14 dias.",
+   "explicacao": "O **abscesso subperiosteal** aparece porque o **periósteo** da criança é **frouxo**. A radiografia só muda após **10 a 14 dias**. **RM** mostra a medula. O germe mais comum é **estafilococo**.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Aumento fusiforme do esternocleidomastoideo em lactente de 3 semanas:",
+   "enunciado": "Lactente com torcicolo e músculo do pescoço em fuso. O que examinar no resto do corpo?",
    "opcoes": [
-    "Fibromatose do colo (torcicolo congênito)",
-    "Linfoma",
-    "Cisto branquial",
-    "Higroma"
+    "Quadris",
+    "Rins",
+    "Tireoide",
+    "Baço",
+    "Mãos"
    ],
    "correta": 0,
-   "explicacao": "Benigno.",
+   "explicacao": "A **fibromatose do colo** e a **displasia do quadril** têm origem comum em **pouco espaço** no útero. A **fisioterapia** resolve cerca de **90%**. **Assimetria da face** pode surgir.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Corpo estranho de madeira em partes moles:",
+   "enunciado": "Criança pisou em cerca; radiografia normal, e o ponto ainda drena após 10 dias. A US mostra linha clara com halo escuro. O que o halo representa?",
    "opcoes": [
-    "Visível ao US como foco ecogênico com halo hipoecoico",
-    "Sempre visível na radiografia",
-    "Invisível ao US",
-    "Só na TC"
+    "Inflamação em volta",
+    "Sangue arterial",
+    "Osso",
+    "Gás apenas",
+    "Tendão normal"
    ],
    "correta": 0,
-   "explicacao": "Radiotransparente.",
+   "explicacao": "**Madeira** não aparece na **radiografia**. A US mostra foco **claro**, com **sombra** variável e **halo** de tecido inflamatório. Vidro aparece na maioria das radiografias. Guia a **retirada**.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Hemangioma infantil proliferativo ao Doppler:",
+   "enunciado": "Massa no braço de lactente de 4 meses, com mais de cinco vasos por cm² e baixa resistência. Se crescesse em criança de 6 anos, o que mudaria?",
    "opcoes": [
-    "Massa sólida com alta densidade vascular",
-    "Cisto avascular",
-    "Canais com flebólitos",
-    "Calcificação"
+    "Pensar em sarcoma e biopsiar",
+    "Nada; seria hemangioma",
+    "Dar propranolol",
+    "Observar por um ano",
+    "Escleroterapia"
    ],
    "correta": 0,
-   "explicacao": "Fase proliferativa.",
+   "explicacao": "O **hemangioma infantil** surge nas **primeiras semanas** e não em maiores. Massa **sólida vascular** fora dessa idade exige **RM e biópsia**: **rabdomiossarcoma, sarcoma infantil**.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "Malformação venosa de partes moles:",
+   "enunciado": "Massa azul na coxa, que cresce quando a perna fica para baixo; canais compressíveis e um ponto com sombra. Dor súbita local. O que ocorreu?",
    "opcoes": [
-    "Canais compressíveis com flebólitos",
-    "Massa sólida hipervascular",
-    "Cistos septados avasculares",
-    "Calcificação em casca"
+    "Trombose dentro da lesão",
+    "Ruptura do músculo",
+    "Infecção",
+    "Malignização",
+    "Fístula"
    ],
    "correta": 0,
-   "explicacao": "Baixo fluxo.",
+   "explicacao": "Na **malformação venosa**, o fluxo **lento** forma trombos, que viram **flebólitos**. **D-dímero** pode estar alto. **Meia elástica**, anticoagulante de baixo peso e **escleroterapia** tratam.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   },
   {
-   "enunciado": "US de controle no suspensório de Pavlik:",
+   "enunciado": "US de controle do quadril com suspensório de Pavlik. Por que não retirar para examinar?",
    "opcoes": [
-    "Pode ser feito sem retirar o suspensório",
-    "Exige retirada por 24 h",
-    "Contraindicado",
-    "Só com sedação"
+    "Quer-se ver a posição em uso",
+    "O aparelho melhora a imagem",
+    "A retirada é proibida por lei",
+    "O bebê sente frio",
+    "A sonda exige abdução"
    ],
    "correta": 0,
-   "explicacao": "Confirma redução.",
+   "explicacao": "O exame confirma que a cabeça está **centrada** com o aparelho. Corte **transversal em flexão** ajuda. No início, controle **a cada 1 a 2 semanas**; manobra de estresse só no fim.",
    "ref": "Rumack — Quadril pediátrico e aplicações musculoesqueléticas"
   }
  ],
