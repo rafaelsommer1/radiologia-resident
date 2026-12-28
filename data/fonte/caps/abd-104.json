@@ -36,15 +36,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "TC coronal (imagem): nódulo circular de 1,5 cm entre o baço, a cauda do pâncreas e o rim esquerdo, com densidade igual à do baço. Diagnóstico:",
+   "enunciado": "Observe a TC coronal com o nódulo de 1,5 cm entre baço, cauda do pâncreas e rim. Para o laudo encerrar o caso, o nódulo deve:",
    "opcoes": [
-    "Baço acessório",
-    "Linfonodo metastático",
-    "Tumor adrenal",
-    "Feocromocitoma"
+    "Realçar como o baço",
+    "Realçar como a aorta",
+    "Não realçar",
+    "Ter gordura",
+    "Ter cálcio"
    ],
    "correta": 0,
-   "explicacao": "Achado incidental.",
+   "explicacao": "O **baço acessório** tem densidade e realce **iguais** aos do baço em todas as fases. Realce de **aorta**: aneurisma. **Gordura**: mielolipoma de adrenal. Não precisa de controle.",
    "ref": "Gore & Levine — Anomalias e variantes do baço",
    "img": {
     "src": "img/tc_baco_acessorio_coronal.jpg",
@@ -55,63 +56,68 @@
    }
   },
   {
-   "enunciado": "Localização mais frequente do baço acessório:",
+   "enunciado": "TC de rotina: nódulo de 1 cm com realce de baço, dentro da cauda do pâncreas. Esse é o segundo local mais comum. Qual é o primeiro?",
    "opcoes": [
-    "Hilo esplênico",
+    "Hilo do baço",
+    "Mesentério",
+    "Omento maior",
     "Pelve",
-    "Fígado",
-    "Mediastino"
+    "Parede do estômago"
    ],
    "correta": 0,
-   "explicacao": "Segunda: cauda do pâncreas.",
+   "explicacao": "Cerca de **3 em 4** ficam no **hilo**. Na **cauda** do pâncreas, o esplênulo imita tumor **neuroendócrino**. Seguem ligamento gastroesplênico, omento, mesentério e, raro, escroto.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Prevalência aproximada de baço acessório:",
+   "enunciado": "Em 100 pessoas submetidas a TC, quantas devem ter baço acessório?",
    "opcoes": [
-    "10–30%",
-    "< 1%",
-    "50–70%",
-    "90%"
+    "10 a 30",
+    "Menos de 1",
+    "2 a 4",
+    "50 a 60",
+    "Mais de 80"
    ],
    "correta": 0,
-   "explicacao": "Autópsia/TC.",
+   "explicacao": "É **comum**: 10 a 30%. Por isso, em nódulo junto ao baço, a variante vem **antes** de tumor, desde que o realce seja igual. Em geral é **único** e mede menos de 2 cm.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Critério principal para diagnosticar baço acessório na TC:",
+   "enunciado": "Nódulo de 18 mm na cauda do pâncreas. Na fase portal, tem a densidade do baço. Por que isso não basta para fechar baço acessório?",
    "opcoes": [
-    "Comportamento idêntico ao baço em todas as fases",
-    "Calcificação central",
-    "Realce periférico em anel",
-    "Tamanho > 5 cm"
+    "Outros nódulos igualam nessa fase",
+    "O baço acessório não realça na portal",
+    "A fase portal apaga nódulos",
+    "A cauda não tem baço acessório",
+    "O tamanho exclui"
    ],
    "correta": 0,
-   "explicacao": "Inclusive realce heterogêneo arterial.",
+   "explicacao": "É preciso igualdade em **todas** as fases. O padrão em **zebra** na arterial é muito sugestivo. Tumor **neuroendócrino** pode coincidir em uma fase. **RM** com difusão ajuda.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Paciente operado de esplenectomia por PTI volta a ter plaquetopenia. Causa a pesquisar:",
+   "enunciado": "Púrpura trombocitopênica: após esplenectomia, plaquetas de 300 mil; dois anos depois, 15 mil. A TC deve procurar:",
    "opcoes": [
-    "Baço acessório hipertrofiado",
-    "Esplenose obrigatoriamente maligna",
-    "Metástase",
-    "Hiperesplenismo hepático"
+    "Nódulo com realce de baço",
+    "Aneurisma da esplênica",
+    "Linfonodos no hilo hepático",
+    "Abscesso",
+    "Cálculo"
    ],
    "correta": 0,
-   "explicacao": "Tecido esplênico residual funcionante.",
+   "explicacao": "Tecido **esplênico** deixado cresce e volta a destruir plaquetas. O esfregaço **sem** Howell-Jolly reforça. **Cintilografia** com hemácias desnaturadas localiza para nova cirurgia.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Ausência de corpúsculos de Howell-Jolly após esplenectomia sugere:",
+   "enunciado": "Paciente sem baço há 5 anos. O esfregaço mostra muitos corpúsculos de Howell-Jolly. Sobre a busca de baço acessório, isso indica:",
    "opcoes": [
-    "Tecido esplênico residual funcionante",
-    "Asplenia completa",
-    "Anemia ferropriva",
-    "Leucemia"
+    "Pouca chance de tecido ativo",
+    "Grande chance de tecido ativo",
+    "Esplenose extensa",
+    "Recidiva de linfoma",
+    "Erro do laboratório"
    ],
    "correta": 0,
-   "explicacao": "Howell-Jolly aparece sem baço funcionante.",
+   "explicacao": "O baço **retira** restos nucleares das hemácias. **Presença** de Howell-Jolly indica falta de função; **ausência** após esplenectomia sugere tecido **residual**.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
@@ -135,87 +141,94 @@
    }
   },
   {
-   "enunciado": "Principal lesão simulada pelo baço acessório intrapancreático:",
+   "enunciado": "Nódulo hipervascular de 14 mm na cauda do pâncreas, em homem sem sintomas. Operá-lo sem outros exames pode ser erro. Qual variante excluir antes?",
    "opcoes": [
-    "Tumor neuroendócrino hipervascular",
-    "Cisto simples",
-    "Lipoma",
+    "Baço acessório",
+    "Pâncreas divisum",
+    "Lobo de Riedel",
+    "Pâncreas anular",
+    "Artéria tortuosa do cólon"
+   ],
+   "correta": 0,
+   "explicacao": "O esplênulo **intrapancreático** já levou a pancreatectomias desnecessárias por suspeita de **neuroendócrino**. **Cintilografia** com hemácias ou RM comparando com o baço evita.",
+   "ref": "Gore & Levine — Anomalias e variantes do baço"
+  },
+  {
+   "enunciado": "Dúvida entre baço acessório e tumor na cauda do pâncreas. Por que preferir hemácias desnaturadas ao coloide de enxofre?",
+   "opcoes": [
+    "O fígado capta menos",
+    "O pâncreas capta mais",
+    "O tumor capta as duas",
+    "A dose é maior",
+    "O exame dispensa preparo"
+   ],
+   "correta": 0,
+   "explicacao": "As **hemácias** danificadas vão quase só ao **baço**. O **coloide** vai também ao **fígado**, que esconde lesões vizinhas. **SPECT-CT** melhora lesões menores que 2 cm.",
+   "ref": "Gore & Levine — Anomalias e variantes do baço"
+  },
+  {
+   "enunciado": "Nódulo na cauda do pâncreas capta DOTATATE. O tumor board quer operar. Que ressalva fazer?",
+   "opcoes": [
+    "O baço normal também capta",
+    "O pâncreas nunca capta",
+    "O exame só vê osso",
+    "A captação exclui tumor",
+    "O cisto também capta"
+   ],
+   "correta": 0,
+   "explicacao": "O **baço** tem muitos receptores de **somatostatina**: esplênulo dá **falso-positivo**. Comparar com o baço na RM e, na dúvida, **cintilografia** com hemácias. O **uncinado** também capta.",
+   "ref": "Gore & Levine — Anomalias e variantes do baço"
+  },
+  {
+   "enunciado": "RM com óxido de ferro: o nódulo da cauda do pâncreas perde sinal em T2* tanto quanto o baço. O que captou o ferro?",
+   "opcoes": [
+    "Macrófagos",
+    "Hepatócitos",
+    "Células das ilhotas",
+    "Ácinos",
+    "Plaquetas"
+   ],
+   "correta": 0,
+   "explicacao": "O sistema **reticuloendotelial** retém o ferro. Tumor **neuroendócrino** não perde sinal assim. O contraste é pouco disponível: usa-se hoje **ferumoxitol**, fora de bula.",
+   "ref": "Gore & Levine — Anomalias e variantes do baço"
+  },
+  {
+   "enunciado": "US com microbolhas de nódulo na cauda do pâncreas: aos 4 minutos, ele segue claro, como o baço. Isso favorece:",
+   "opcoes": [
+    "Baço acessório",
+    "Tumor neuroendócrino",
+    "Adenocarcinoma",
+    "Metástase renal",
     "Pseudocisto"
    ],
    "correta": 0,
-   "explicacao": "Também metástase de carcinoma renal.",
+   "explicacao": "O tecido **esplênico** retém microbolhas por minutos. Tumor **neuroendócrino** brilha cedo e **lava** antes do baço. **Adenocarcinoma** realça pouco.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Exame funcional de alta especificidade para confirmar tecido esplênico:",
+   "enunciado": "Nódulos com realce de baço espalhados no omento e na pelve. A história pode definir o tipo. Que dado aponta para esplenose, e não baços acessórios?",
    "opcoes": [
-    "Cintilografia com hemácias marcadas desnaturadas pelo calor",
-    "Cintilografia óssea",
-    "PET-FDG",
-    "Cintilografia com MIBG"
+    "Trauma do baço no passado",
+    "Parto recente",
+    "Anemia desde criança",
+    "Cardiopatia congênita",
+    "Uso de anticoncepcional"
    ],
    "correta": 0,
-   "explicacao": "Também coloide de enxofre.",
+   "explicacao": "**Esplenose**: adquirida, muitos nódulos, sem **hilo**, irrigados por vasos locais. **Baço acessório**: congênito, 1 a 6, com ramo da **esplênica**. **Poliesplenia** traz cardiopatia.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Armadilha do PET com ⁶⁸Ga-DOTATATE no baço acessório intrapancreático:",
+   "enunciado": "Observe a TC arterial após esplenectomia. Se surgisse dúvida com recidiva de tumor, qual exame evitaria a biópsia?",
    "opcoes": [
-    "O baço também capta análogo de somatostatina",
-    "O baço não capta nada",
-    "Só capta FDG",
-    "Sempre negativo"
+    "Cintilografia com hemácias",
+    "PET com FDG",
+    "TC sem contraste",
+    "US simples",
+    "Cintilografia óssea"
    ],
    "correta": 0,
-   "explicacao": "Falso positivo para TNE.",
-   "ref": "Gore & Levine — Anomalias e variantes do baço"
-  },
-  {
-   "enunciado": "RM com óxido de ferro superparamagnético no baço acessório:",
-   "opcoes": [
-    "Queda de sinal semelhante à do baço",
-    "Realce em anel",
-    "Sinal alto em T1",
-    "Sem alteração"
-   ],
-   "correta": 0,
-   "explicacao": "Captação pelo sistema reticuloendotelial.",
-   "ref": "Gore & Levine — Anomalias e variantes do baço"
-  },
-  {
-   "enunciado": "No CEUS, o baço acessório intrapancreático mostra:",
-   "opcoes": [
-    "Realce prolongado como o baço, sem washout precoce",
-    "Washout precoce intenso",
-    "Ausência de realce",
-    "Realce só periférico"
-   ],
-   "correta": 0,
-   "explicacao": "Yankov 2022.",
-   "ref": "Gore & Levine — Anomalias e variantes do baço"
-  },
-  {
-   "enunciado": "Esplenose difere do baço acessório por ser:",
-   "opcoes": [
-    "Adquirida, múltipla, sem hilo vascular, após trauma/esplenectomia",
-    "Congênita e única no hilo",
-    "Sempre intrapancreática",
-    "Maligna"
-   ],
-   "correta": 0,
-   "explicacao": "Autotransplante.",
-   "ref": "Gore & Levine — Anomalias e variantes do baço"
-  },
-  {
-   "enunciado": "TC arterial (imagem): nódulos de tecido esplênico após esplenectomia. Diagnóstico:",
-   "opcoes": [
-    "Esplenose/baços regenerados",
-    "Carcinomatose peritoneal",
-    "Linfoma",
-    "Endometriose"
-   ],
-   "correta": 0,
-   "explicacao": "Confirmar com cintilografia se dúvida.",
+   "explicacao": "Os nódulos são tecido **esplênico** regenerado. Hemácias **desnaturadas** confirmam. **FDG** pode mostrar captação leve e não separa. A biópsia traz risco de **sangrar**.",
    "ref": "Gore & Levine — Anomalias e variantes do baço",
    "img": {
     "src": "img/tc_esplenose_regeneracao.jpg",
@@ -226,147 +239,159 @@
    }
   },
   {
-   "enunciado": "Nódulos pleurais à esquerda em paciente com antigo trauma toracoabdominal com lesão esplênica e diafragmática:",
+   "enunciado": "Nódulos na pleura esquerda, estáveis há anos. O paciente capotou um carro na juventude e perdeu o baço. A biópsia por agulha deve ser:",
    "opcoes": [
-    "Esplenose torácica",
-    "Mesotelioma obrigatoriamente",
-    "Tuberculose",
-    "Placas de asbesto"
+    "Evitada",
+    "Feita já",
+    "Feita só no maior",
+    "Feita por cirurgia aberta",
+    "Repetida em 6 meses"
    ],
    "correta": 0,
-   "explicacao": "Evitar biópsia.",
+   "explicacao": "É **esplenose torácica**: o baço e o **diafragma** se romperam juntos. **Cintilografia** confirma. Costuma não dar sintomas; às vezes há **hemoptise**. Não se trata.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Tríade sugestiva de esplenose intra-hepática (Toh 2020):",
+   "enunciado": "Nódulo hepático hipervascular na superfície, em homem sem cirrose, operado do baço há 25 anos. Segundo Toh (2020), o que completa a suspeita de esplenose hepática?",
    "opcoes": [
-    "Trauma/esplenectomia prévia, sem risco de hepatocarcinoma e imagem típica",
-    "Cirrose, AFP alta e washout",
-    "Febre, leucocitose e gás",
-    "Hepatite B, nódulo > 5 cm e trombose portal"
+    "Imagem típica e baixo risco de CHC",
+    "Alfafetoproteína acima de 400",
+    "Hepatite B crônica com atividade",
+    "Lavagem na fase tardia do exame",
+    "Dor e febre"
    ],
    "correta": 0,
-   "explicacao": "Diagnóstico não invasivo.",
+   "explicacao": "A tríade: **trauma** ou esplenectomia, **ausência** de fatores para **hepatocarcinoma** e imagem típica. O nódulo é **subcapsular**, realça na arterial e pode lavar. **Cintilografia** evita cirurgia.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Esplenose pode simular, EXCETO:",
+   "enunciado": "Qual destas lesões NÃO entra no diferencial de esplenose, por diferença de realce?",
    "opcoes": [
-    "Cisto renal simples",
-    "Carcinomatose peritoneal",
+    "Cisto simples",
+    "Metástase peritoneal",
     "Endometriose",
-    "Metástases"
+    "Linfoma",
+    "Mesotelioma"
    ],
    "correta": 0,
-   "explicacao": "Nódulos sólidos.",
+   "explicacao": "A **esplenose** é **sólida** e realça. Imita metástase, linfoma, **endometriose**, mesotelioma e, no fígado, adenoma ou CHC. **Cisto** não realça.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Baço errante resulta de:",
+   "enunciado": "Baço palpado na fossa ilíaca em um exame e no flanco em outro. Quais estruturas são frouxas ou ausentes?",
    "opcoes": [
-    "Frouxidão ou ausência dos ligamentos suspensores",
-    "Fusão anormal com o fígado",
-    "Infecção",
-    "Trauma esplênico"
+    "Ligamentos do baço",
+    "Vasos esplênicos",
+    "Fáscia de Gerota",
+    "Músculos retos",
+    "Ligamento falciforme"
    ],
    "correta": 0,
-   "explicacao": "Pedículo longo.",
+   "explicacao": "Faltam ou são longos o **gastroesplênico**, o **esplenorrenal** e o **frenocólico**. O pedículo fica **longo** e pode **torcer**. Surge em crianças e em mulheres de 20 a 40 anos.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Complicação principal do baço errante:",
+   "enunciado": "Baço na pelve, sem realce, com cápsula que brilha em anel. O paciente tem dor há 2 dias. O diagnóstico é:",
    "opcoes": [
-    "Torção do pedículo com infarto",
-    "Ruptura espontânea obrigatória",
-    "Malignização",
-    "Calcificação"
+    "Torção com infarto",
+    "Hematoma subcapsular",
+    "Linfoma",
+    "Abscesso",
+    "Cisto"
    ],
    "correta": 0,
-   "explicacao": "Caruso 2023.",
+   "explicacao": "Na **torção**, primeiro fecha a **veia** (baço incha) e depois a **artéria**. O **anel** é a cápsula nutrida por colaterais. Necrose: **esplenectomia**. Pancreatite da cauda pode acompanhar.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Sinal tomográfico da torção do baço errante:",
+   "enunciado": "Massa pélvica dolorosa em mulher. Na TC, qual achado confirma que é o baço torcido?",
    "opcoes": [
-    "Redemoinho do pedículo vascular",
-    "Sinal do pente",
-    "Sinal do duplo ducto",
-    "Sinal da bolha dupla"
+    "Pedículo em espiral",
+    "Ovário aumentado",
+    "Líquido no Douglas",
+    "Massa com gordura",
+    "Cálcio em dente"
    ],
    "correta": 0,
-   "explicacao": "Baço sem realce.",
+   "explicacao": "O **redemoinho** é gordura e vasos girando no pedículo. Somam: **loja** vazia, massa com forma de baço e falta de **realce**. **Teratoma** torcido teria gordura e dente.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Loja esplênica vazia e massa com forma de baço na pelve em mulher jovem com dor:",
+   "enunciado": "US de urgência: loja do baço vazia e massa sólida na pelve com entalhe. Que dado do Doppler muda a pressa?",
    "opcoes": [
-    "Baço errante (possível torção)",
-    "Torção ovariana sempre",
-    "Rim pélvico",
-    "Mioma pediculado"
+    "Falta de fluxo na massa",
+    "Fluxo na ilíaca",
+    "Fluxo na renal",
+    "Resistência na uterina",
+    "Fluxo na porta"
    ],
    "correta": 0,
-   "explicacao": "Doppler sem fluxo na torção.",
+   "explicacao": "Sem **fluxo**: torção com **infarto**, cirurgia já. Com fluxo e sem dor: baço **errante**, fixação programada. O **entalhe** e a forma identificam o baço.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Torção crônica do baço errante pode causar:",
+   "enunciado": "Baço errante com dor que vai e volta há anos. Agora há sangramento por varizes só no fundo gástrico. O mecanismo é:",
    "opcoes": [
-    "Varizes gástricas por hipertensão portal segmentar",
-    "Hepatocarcinoma",
-    "Colelitíase",
-    "Hidronefrose bilateral"
+    "Veia esplênica obstruída",
+    "Cirrose",
+    "Trombose da porta",
+    "Úlcera",
+    "Insuficiência cardíaca"
    ],
    "correta": 0,
-   "explicacao": "Também pancreatite.",
+   "explicacao": "A torção **crônica** fecha a **veia esplênica**, e o sangue sai pelas **gástricas curtas**. É hipertensão portal **segmentar**. O baço incha e pode dar plaquetas baixas.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Tratamento do baço errante viável e sintomático:",
+   "enunciado": "Menina de 9 anos com baço errante, com realce normal e dores repetidas. O tratamento preferido é:",
    "opcoes": [
-    "Esplenopexia",
-    "Esplenectomia sempre",
-    "Embolização total",
-    "Antibiótico"
+    "Fixar o baço",
+    "Retirar o baço",
+    "Embolizar o baço",
+    "Observar sempre",
+    "Drenar"
    ],
    "correta": 0,
-   "explicacao": "Infartado: esplenectomia.",
+   "explicacao": "A **esplenopexia** mantém a **função** imune, importante na criança. **Esplenectomia** fica para infarto ou baço muito grande. Observar traz risco alto de **torção**.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Isomerismo direito corresponde a:",
+   "enunciado": "Recém-nascido com cardiopatia: os dois pulmões têm três lobos, e o fígado cruza a linha média. O que se espera do baço?",
    "opcoes": [
-    "Asplenia",
-    "Poliesplenia",
-    "Situs inversus",
-    "Situs solitus"
+    "Ausente",
+    "Vários e pequenos",
+    "Grande e único",
+    "À direita, normal",
+    "Na pelve"
    ],
    "correta": 0,
-   "explicacao": "Pulmões trilobados bilaterais.",
+   "explicacao": "Dois lados **direitos**: isomerismo **direito**, com **asplenia**. Dois lados **esquerdos** (bilobados): **poliesplenia**. A aorta e a cava do **mesmo** lado também sugerem asplenia.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Achado marcante da poliesplenia:",
+   "enunciado": "Durante cateterismo pela virilha, o cateter entra no átrio pela cava superior. TC: muitos baços pequenos. O caminho do cateter foi:",
    "opcoes": [
-    "Interrupção da VCI infra-hepática com continuação ázigos/hemiázigos",
-    "Pulmões trilobados bilaterais",
-    "Ausência de baço",
-    "Aorta e VCI do mesmo lado sempre"
+    "Veia ázigo",
+    "Veia porta",
+    "Ducto torácico",
+    "Veia renal",
+    "Seio coronário"
    ],
    "correta": 0,
-   "explicacao": "Isomerismo esquerdo.",
+   "explicacao": "Na **poliesplenia**, a cava é **interrompida** acima das renais. O sangue segue pela **ázigo** ou hemiázigo. Muda ablação, filtro de cava e **circulação extracorpórea**.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "TC (imagem): ázigos muito dilatada ao lado da aorta em paciente com situs inversus. Diagnóstico:",
+   "enunciado": "Observe a TC com a ázigo muito dilatada ao lado da aorta. Se a radiografia de tórax for lida sem esse dado, qual erro pode ocorrer?",
    "opcoes": [
-    "Continuação ázigos da VCI",
-    "Linfonodo paratraqueal",
-    "Aneurisma aórtico",
-    "Duplicação esofágica"
+    "Laudar massa paratraqueal",
+    "Laudar pneumotórax",
+    "Laudar derrame",
+    "Laudar fratura",
+    "Laudar enfisema"
    ],
    "correta": 0,
-   "explicacao": "Pode simular massa paratraqueal.",
+   "explicacao": "O arco da **ázigo** largo imita **linfonodo** ou massa. Buscar a **ausência** da cava no fígado. Outras causas de ázigo larga: obstrução da **cava** e insuficiência cardíaca.",
    "ref": "Gore & Levine — Anomalias e variantes do baço",
    "img": {
     "src": "img/tc_continuacao_azigos_situs.jpg",
@@ -377,99 +402,107 @@
    }
   },
   {
-   "enunciado": "Asplenia aumenta o risco de:",
+   "enunciado": "Asplenia congênita com cardiopatia corrigida. Aos 4 anos, a criança tem febre alta. O que os pais devem fazer?",
    "opcoes": [
-    "Sepse por germes encapsulados",
-    "Trombose portal",
-    "Hepatocarcinoma",
-    "Litíase renal"
+    "Antibiótico já e hospital",
+    "Antitérmico e esperar 24 h",
+    "Só hemograma no dia seguinte",
+    "Vacinar no mesmo dia",
+    "Dieta e repouso"
    ],
    "correta": 0,
-   "explicacao": "Pneumococo, meningococo, Haemophilus.",
+   "explicacao": "Sem baço, o **pneumococo** mata em **horas**. Usa-se antibiótico **preventivo**, vacinas para encapsulados e tratamento **imediato** da febre. Hemófilo e meningococo também.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Na asplenia, as cardiopatias costumam ser:",
+   "enunciado": "Isomerismo com cianose no primeiro dia, drenagem anômala das veias pulmonares e ventrículo único. O tipo provável e o motivo do prognóstico são:",
    "opcoes": [
-    "Graves e cianóticas",
-    "Ausentes",
-    "Sempre leves",
-    "Só valvares"
+    "Direito; cardiopatia grave",
+    "Esquerdo; cardiopatia leve",
+    "Direito; má rotação",
+    "Esquerdo; atresia biliar",
+    "Situs inversus; bronquiectasias"
    ],
    "correta": 0,
-   "explicacao": "Pior prognóstico que a poliesplenia.",
+   "explicacao": "A **asplenia** traz cardiopatia **complexa** e cianótica: mortalidade alta no 1º ano. Na **poliesplenia**, são mais leves, com **bloqueio** cardíaco e cava interrompida.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Pâncreas curto (agenesia dorsal) associa-se a:",
+   "enunciado": "TC de adulta: pâncreas só com cabeça, vários baços e porta à frente do duodeno. Que risco a última variante traz em cirurgia biliar?",
    "opcoes": [
-    "Poliesplenia",
-    "Asplenia",
-    "Baço errante",
-    "Esplenose"
+    "Lesão da porta",
+    "Fístula do reto",
+    "Torção do baço",
+    "Isquemia do rim",
+    "Lesão do ureter"
    ],
    "correta": 0,
-   "explicacao": "Também má rotação.",
+   "explicacao": "A porta **pré-duodenal** pode ser confundida com **ducto**. Faz parte da **poliesplenia**, com pâncreas **curto**, má rotação e cava interrompida. Descrever cada item no laudo.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Anomalia intestinal frequente na heterotaxia:",
+   "enunciado": "Heterotaxia em lactente sem vômitos. Muitos centros pedem trânsito mesmo assim. O que buscam?",
    "opcoes": [
-    "Má rotação",
-    "Doença de Hirschsprung",
-    "Atresia anal",
-    "Divertículo de Meckel"
+    "Junção duodenojejunal baixa",
+    "Refluxo gastroesofágico grave",
+    "Estenose hipertrófica do piloro",
+    "Hérnia hiatal",
+    "Megacólon"
    ],
    "correta": 0,
-   "explicacao": "Avaliar junção duodenojejunal.",
+   "explicacao": "A **má rotação** é muito frequente nas heterotaxias e pode dar **volvo**. Discute-se rastrear ou esperar sintomas. Vômito **bilioso** sempre obriga a investigar já.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Poliesplenia pode ser diagnosticada no adulto porque:",
+   "enunciado": "Por que a poliesplenia aparece em TC de adulto sem sintomas, e a asplenia quase nunca?",
    "opcoes": [
-    "As cardiopatias associadas são menos graves",
-    "Nunca tem cardiopatia",
-    "É sempre assintomática na infância por definição",
-    "Só aparece após trauma"
+    "O coração é menos afetado",
+    "O baço protege o pulmão",
+    "Ela surge só no adulto",
+    "A asplenia é invisível na TC",
+    "Ela regride com a idade"
    ],
    "correta": 0,
-   "explicacao": "Achado incidental.",
+   "explicacao": "Na **poliesplenia**, até 10% ou mais têm coração **normal**. Na **asplenia**, a maioria morre cedo sem cirurgia. O achado casual pede checar **cava**, porta e intestino.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Situs inversus totalis difere da heterotaxia porque:",
+   "enunciado": "Coração, fígado, baço e estômago todos em espelho, cada um com forma normal. A chance de cardiopatia é:",
    "opcoes": [
-    "É imagem em espelho completa e harmônica",
-    "Tem sempre asplenia",
-    "Tem sempre poliesplenia",
-    "Não inverte o coração"
+    "Pouco maior que na população",
+    "Acima de 90% dos casos",
+    "Igual à da asplenia congênita",
+    "Zero",
+    "Cerca de 50%"
    ],
    "correta": 0,
-   "explicacao": "Associação com Kartagener.",
+   "explicacao": "O **situs inversus** total é **harmônico**: cardiopatia em 3 a 5%. Na **heterotaxia**, há mistura e cardiopatia em **50 a 100%**. Um quarto tem **Kartagener**.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Fenda esplênica normal no trauma diferencia-se de laceração por:",
+   "enunciado": "Trauma: falha linear na borda superior do baço, sem líquido em volta. Repetir a TC em 48 horas mostra a mesma imagem. Isso confirma:",
    "opcoes": [
-    "Bordas lisas e ausência de hemoperitônio",
-    "Bordas irregulares",
-    "Líquido perisplênico",
-    "Extravasamento de contraste"
+    "Fenda",
+    "Laceração",
+    "Infarto",
+    "Pseudoaneurisma",
+    "Abscesso"
    ],
    "correta": 0,
-   "explicacao": "Variação comum.",
+   "explicacao": "A **fenda** não muda. **Laceração** evolui em dias e quase sempre tem **sangue**. Bordas lisas e **arredondadas**, com gordura, favorecem a variante, mais comum na borda **superior**.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "US (imagem) sugeriu hematoma subcapsular esplênico; a TC mostrou outra causa. Qual?",
+   "enunciado": "Observe a imagem: a US sugeriu hematoma do baço, e a TC mostrou o lobo esquerdo do fígado. Em quem essa variante é mais comum?",
    "opcoes": [
-    "Lobo esquerdo hepático muito alongado",
-    "Baço acessório",
-    "Esplenose",
-    "Linfoma"
+    "Mulheres",
+    "Homens idosos",
+    "Recém-nascidos",
+    "Cirróticos",
+    "Atletas"
    ],
    "correta": 0,
-   "explicacao": "Fígado em castor.",
+   "explicacao": "O lobo **em castor** passa à frente e ao lado do baço. Na US, o fígado é um pouco mais **escuro** que o baço. Mostrar **continuidade** e vasos portais evita internação.",
    "ref": "Gore & Levine — Anomalias e variantes do baço",
    "img": {
     "src": "img/us_tc_lobo_esquerdo_simula_baco.jpg",
@@ -480,75 +513,81 @@
    }
   },
   {
-   "enunciado": "Lóbulo esplênico medial proeminente pode simular:",
+   "enunciado": "TC axial: \"massa\" de 3 cm entre baço, rim e adrenal esquerda. Qual recurso mostra que é um lóbulo do baço?",
    "opcoes": [
-    "Massa renal, adrenal ou pancreática",
-    "Cisto hepático",
-    "Apendicite",
-    "Hérnia inguinal"
+    "Reconstrução coronal",
+    "Contraste oral",
+    "Janela óssea",
+    "Fase excretora",
+    "Expiração"
    ],
    "correta": 0,
-   "explicacao": "Reconstruções multiplanares.",
+   "explicacao": "O lóbulo **medial** do baço se projeta à frente do polo do rim. A reconstrução mostra **continuidade**; o realce é igual. Vaso tortuoso e **divertículo gástrico** também imitam adrenal.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Fusão esplenogonadal simula:",
+   "enunciado": "Menino com massa no escroto esquerdo, sólida e separada do testículo, com realce igual ao do baço. Qual exame pode evitar a orquiectomia?",
    "opcoes": [
-    "Tumor testicular",
-    "Hérnia de hiato",
-    "Cisto renal",
-    "Adenomegalia cervical"
+    "Cintilografia com hemácias",
+    "Cintilografia óssea",
+    "Urografia",
+    "TC de tórax",
+    "Alfafetoproteína isolada"
    ],
    "correta": 0,
-   "explicacao": "Geralmente gônada esquerda.",
+   "explicacao": "A **fusão esplenogonadal** é quase sempre à **esquerda**. Na forma **contínua**, um cordão liga ao baço e pode haver defeito de **membros**. Imita tumor de testículo.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Baço pequeno, denso e calcificado em adulto jovem negro com anemia:",
+   "enunciado": "Jovem com crises de dor óssea. TC: baço de 3 cm, todo denso. As vértebras têm achatamento central em degrau. O diagnóstico é:",
    "opcoes": [
-    "Autoesplenectomia da anemia falciforme",
-    "Poliesplenia",
-    "Baço errante",
-    "Baço acessório"
+    "Anemia falciforme",
+    "Talassemia",
+    "Esferocitose",
+    "Gaucher",
+    "Mielofibrose"
    ],
    "correta": 0,
-   "explicacao": "Infartos repetidos.",
+   "explicacao": "**Autoesplenectomia** por infartos e vértebras em **H** são da **falciforme**. **Gaucher** também dá vértebra em H, mas o baço é **enorme**. Densidade alta: cálcio e ferro.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Ligamento que contém os vasos esplênicos e a cauda pancreática:",
+   "enunciado": "Esplenectomia: ao cortar o ligamento atrás do baço, a cauda do pâncreas foi lesada. O ligamento é o:",
    "opcoes": [
     "Esplenorrenal",
     "Gastroesplênico",
     "Frenocólico",
-    "Falciforme"
+    "Falciforme",
+    "Gastrocólico"
    ],
    "correta": 0,
-   "explicacao": "Gastroesplênico: gástricos curtos.",
+   "explicacao": "O **esplenorrenal** leva os vasos **esplênicos** e a **cauda** do pâncreas. O **gastroesplênico** fica à frente, com as **gástricas curtas**. Fístula: amilase alta no dreno.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Realce heterogêneo zebrado do baço na fase arterial:",
+   "enunciado": "TC arterial: baço e nódulo da cauda do pâncreas têm o mesmo desenho em faixas. O que isso permite concluir?",
    "opcoes": [
-    "É normal e também aparece no baço acessório",
-    "Indica infarto",
-    "Indica linfoma",
-    "Indica laceração"
+    "O nódulo é baço",
+    "O nódulo é neuroendócrino",
+    "Os dois têm infarto",
+    "Os dois têm linfoma",
+    "A fase está errada"
    ],
    "correta": 0,
-   "explicacao": "Homogeneíza na fase portal.",
+   "explicacao": "As **faixas** vêm das polpas vermelha e branca. Vistas no **nódulo**, são quase uma assinatura. Em esplênulo **< 1 cm**, o padrão pode não aparecer: comparar outras fases.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   },
   {
-   "enunciado": "Lesão hipervascular na cauda pancreática com realce diferente do baço e crescimento em exame seriado:",
+   "enunciado": "Nódulo da cauda do pâncreas realça mais que o baço na fase arterial, menos na portal, e foi de 9 para 14 mm em 1 ano. A conduta é:",
    "opcoes": [
-    "Tumor neuroendócrino até prova em contrário",
-    "Baço acessório",
-    "Esplenose",
-    "Fenda"
+    "Ecoendoscopia com biópsia",
+    "Encerrar como esplênulo",
+    "TC em 3 anos",
+    "Antibiótico",
+    "Esplenectomia"
    ],
    "correta": 0,
-   "explicacao": "Indica investigação/ressecção.",
+   "explicacao": "Realce **diferente** e **crescimento** falam contra esplênulo: provável tumor **neuroendócrino**. PET com DOTATATE e biópsia definem **grau**. Até 2 cm sem sintomas, pode-se discutir vigiar.",
    "ref": "Gore & Levine — Anomalias e variantes do baço"
   }
  ],
