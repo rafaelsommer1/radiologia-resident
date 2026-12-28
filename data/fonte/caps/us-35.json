@@ -16,27 +16,29 @@
  ],
  "questoes": [
   {
-   "enunciado": "Número de centros de ossificação de cada vértebra fetal no corte axial:",
+   "enunciado": "No corte axial da coluna fetal, há três pontos brancos por vértebra, os dois de trás convergindo. Que estruturas são os dois de trás?",
    "opcoes": [
-    "Três (corpo e dois arcos neurais)",
-    "Um",
-    "Dois",
-    "Cinco"
+    "Arcos neurais",
+    "Costelas",
+    "Processos transversos",
+    "Discos",
+    "Pedículos do sacro"
    ],
    "correta": 0,
-   "explicacao": "Triângulo.",
+   "explicacao": "São **três centros**: um do **corpo** e **dois dos arcos**. Normalmente os posteriores **convergem**. Se **divergem** (U ou V), há **espinha bífida**. A **pele** deve ser vista por trás.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Sinal axial da espinha bífida:",
+   "enunciado": "Corte axial lombar mostra os pontos de trás abertos em V. Antes de laudar defeito, que artefato excluir?",
    "opcoes": [
-    "Arcos posteriores divergentes (forma de U/V)",
-    "Arcos convergentes",
-    "Corpo vertebral ausente",
-    "Costelas curtas"
+    "Corte oblíquo da vértebra",
+    "Reforço atrás da bexiga",
+    "Sombra do fêmur",
+    "Espelho do diafragma",
+    "Reverberação da placenta"
    ],
    "correta": 0,
-   "explicacao": "Divergência.",
+   "explicacao": "A **divergência** dos arcos é o sinal axial. **Inclinação** ou alargamento lombar **normal** podem imitar. **Falha na pele, saco** e sinais na **cabeça** confirmam.",
    "ref": "Rumack — Coluna fetal"
   },
   {
@@ -60,27 +62,29 @@
    }
   },
   {
-   "enunciado": "Estrutura cuja integridade no corte sagital distingue defeito aberto de fechado:",
+   "enunciado": "Falha dos arcos lombares com pele e gordura intactas por cima. O que se espera no crânio desse feto?",
    "opcoes": [
-    "Pele sobre a coluna",
-    "Aorta",
-    "Rim",
-    "Placenta"
+    "Aspecto normal",
+    "Sinal do limão",
+    "Cerebelo em banana",
+    "Cisterna apagada",
+    "Hidrocefalia grave"
    ],
    "correta": 0,
-   "explicacao": "Pele.",
+   "explicacao": "A **pele** separa defeito **aberto** de **fechado**. No fechado, não há perda de **líquor**: sem **Chiari II**, e **alfafetoproteína normal**. **Lipomielomeningocele** é um exemplo.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Esquema (imagem) de saco com LCR e elementos neurais saindo pelo defeito posterior:",
+   "enunciado": "Observe o esquema do defeito da coluna. Se, no US fetal, o saco contivesse linhas claras saindo do canal, o que elas representariam?",
    "opcoes": [
-    "Mielomeningocele",
-    "Meningocele",
-    "Lipoma do filo",
-    "Teratoma sacrococcígeo"
+    "Raízes e placa neural",
+    "Vasos epidurais",
+    "Septos de linfangioma",
+    "Fibras musculares",
+    "Bandas amnióticas"
    ],
    "correta": 0,
-   "explicacao": "Tecido neural.",
+   "explicacao": "Na **mielomeningocele**, saem **meninges, líquor e tecido neural**. Só líquor é **meningocele**. **Nível do defeito**, tamanho do ventrículo e **movimento das pernas** entram no laudo.",
    "ref": "Rumack — Coluna fetal",
    "img": {
     "src": "img/esq_mielomeningocele.jpg",
@@ -91,39 +95,42 @@
    }
   },
   {
-   "enunciado": "Defeito aberto com placa neural plana, sem saco:",
+   "enunciado": "Defeito lombar aberto, sem bolsa, com tecido neural rente à pele. Qual o risco no diagnóstico por US?",
    "opcoes": [
-    "Mielosquise",
-    "Meningocele",
-    "Seio dérmico",
-    "Diastematomielia"
+    "Passar despercebido",
+    "Ser confundido com teratoma",
+    "Ser confundido com rim",
+    "Não alterar o crânio",
+    "Não elevar a alfafetoproteína"
    ],
    "correta": 0,
-   "explicacao": "Mielosquise.",
+   "explicacao": "A **mielosquise** é plana: a **coluna** pode parecer normal. O **crânio** (limão, banana) e a **falha da pele** dão o diagnóstico. A alfafetoproteína é **alta**.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Meningocele difere da mielomeningocele por:",
+   "enunciado": "Bolsa lombar só com líquido, sem filamentos, coberta por pele. Como fica o prognóstico em relação à mielomeningocele?",
    "opcoes": [
-    "Não conter tecido neural",
-    "Ter pele íntegra sempre",
-    "Associar-se sempre a Chiari II",
-    "Ser intracraniana"
+    "Melhor, sem paralisia",
+    "Pior, com paralisia",
+    "Igual, com hidrocefalia",
+    "Pior, por infecção",
+    "Igual, com pé torto"
    ],
    "correta": 0,
-   "explicacao": "Só meninges e LCR.",
+   "explicacao": "A **meningocele** não contém **tecido neural**. Em geral sem **Chiari II**. Ainda assim, procurar **medula presa** ou lipoma na RM após o parto.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Espinha bífida fechada (coberta por pele) tipicamente:",
+   "enunciado": "Recém-nascido com tufo de pelos e massa macia na região lombar; US pré-natal e alfafetoproteína normais. Que exame fazer nas primeiras semanas?",
    "opcoes": [
-    "Não tem Chiari II e a AFP é normal",
-    "Tem sinal do limão",
-    "Eleva muito a AFP",
-    "É sempre letal"
+    "US da coluna",
+    "Radiografia do tórax",
+    "Punção lombar",
+    "TC do crânio",
+    "Nenhum"
    ],
    "correta": 0,
-   "explicacao": "Disrafismo oculto.",
+   "explicacao": "A forma **fechada** não altera o **crânio** nem a **alfafetoproteína**. A US mostra **cone baixo, lipoma e pouco movimento** da medula até cerca de **3 a 4 meses**. RM confirma.",
    "ref": "Rumack — Coluna fetal"
   },
   {
@@ -187,99 +194,107 @@
    }
   },
   {
-   "enunciado": "Sinal do limão:",
+   "enunciado": "Às 20 semanas, o crânio fetal tem recorte frontal. A coluna e a cisterna magna são normais. Como interpretar?",
    "opcoes": [
-    "Recorte dos ossos frontais, típico antes de ~24 semanas",
-    "Cerebelo curvado",
-    "Cisterna magna aumentada",
-    "Calota ausente"
+    "Pode ser variante normal",
+    "Há espinha bífida certa",
+    "Há trissomia 18 certa",
+    "Há craniossinostose",
+    "Há hidranencefalia"
    ],
    "correta": 0,
-   "explicacao": "Frontal.",
+   "explicacao": "O **limão** ocorre em cerca de **1%** dos fetos normais. Sem **cisterna apagada** ou **banana**, a chance de espinha bífida é muito baixa. O recorte é dos ossos **frontais**.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Achado de primeiro trimestre sugestivo de espinha bífida aberta:",
+   "enunciado": "Às 12 semanas, no perfil, a faixa sem ecos do quarto ventrículo sumiu e o tronco está espesso. O que isso prevê?",
    "opcoes": [
-    "Translucência intracraniana ausente ou reduzida",
-    "TN aumentada isolada",
-    "Osso nasal presente",
-    "Bexiga aumentada"
+    "Espinha bífida aberta",
+    "Trissomia 21",
+    "Fenda palatina",
+    "Holoprosencefalia",
+    "Onfalocele"
    ],
    "correta": 0,
-   "explicacao": "IT.",
+   "explicacao": "A **translucência intracraniana** (quarto ventrículo) **some** quando o cérebro desce pelo vazamento de líquor. É visível no **mesmo plano** da translucência nucal. Confirma-se às **16 a 20 semanas**.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Marcador laboratorial de defeito aberto do tubo neural:",
+   "enunciado": "Alfafetoproteína materna alta e US inconclusiva por obesidade. No líquido amniótico, que enzima confirma defeito aberto?",
    "opcoes": [
-    "AFP elevada e acetilcolinesterase no líquido amniótico",
-    "PAPP-A elevado",
-    "Estriol elevado",
-    "hCG baixo"
+    "Acetilcolinesterase",
+    "Amilase",
+    "Fosfatase alcalina",
+    "Lipase",
+    "Creatinoquinase"
    ],
    "correta": 0,
-   "explicacao": "AFP.",
+   "explicacao": "A **acetilcolinesterase** vem do **tecido neural** exposto e é mais específica que a **alfafetoproteína**, que também sobe com **sangue fetal** e defeitos da **parede**. Hoje, US e RM reduziram seu uso.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Localização mais comum da mielomeningocele:",
+   "enunciado": "Alfafetoproteína alta e sinal da banana. Em que parte da coluna concentrar a busca?",
    "opcoes": [
     "Lombossacra",
     "Cervical",
     "Torácica alta",
-    "Occipital"
+    "Torácica baixa",
+    "Cóccix"
    ],
    "correta": 0,
-   "explicacao": "Lombossacra.",
+   "explicacao": "A **lombossacra** concentra a maioria. O **nível mais alto** do defeito ósseo prevê a **função motora**. Avaliar também **pés, joelhos e quadris**.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Prevenção primária dos defeitos do tubo neural:",
+   "enunciado": "Mulher com filho anterior com mielomeningocele quer engravidar. Qual a dose e o início do ácido fólico?",
    "opcoes": [
-    "Ácido fólico periconcepcional",
-    "Vitamina A",
-    "Ferro",
-    "Cálcio"
+    "4 mg; ao menos um mês antes",
+    "0,4 mg; após o teste positivo",
+    "4 mg; a partir de 12 semanas",
+    "0,1 mg; durante toda a vida",
+    "0,4 mg; só no terceiro trimestre"
    ],
    "correta": 0,
-   "explicacao": "Folato.",
+   "explicacao": "**0,4 mg** é para risco habitual; **4 mg** para **filho anterior afetado** ou alto risco. O tubo neural fecha com **28 dias**: iniciar **antes** da concepção. Reduz a recorrência em cerca de **70%**.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Achado de membros comum na mielomeningocele:",
+   "enunciado": "Feto com mielomeningocele em L4 tem os dois pés virados para dentro. O que causa a deformidade?",
    "opcoes": [
-    "Pé torto",
-    "Polidactilia",
-    "Encurtamento rizomélico",
-    "Sindactilia"
+    "Desequilíbrio dos músculos",
+    "Falta de líquido amniótico",
+    "Banda amniótica",
+    "Fratura no útero",
+    "Doença do colágeno"
    ],
    "correta": 0,
-   "explicacao": "Déficit motor.",
+   "explicacao": "O **pé torto** vem do déficit **neuromuscular**. Também ocorre isolado: na presença dele, sempre se examina a **coluna**. Quadril deslocado também é comum.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Fator que piora o prognóstico motor da mielomeningocele:",
+   "enunciado": "Dois fetos com mielomeningocele: A, até S1; B, até T12. Qual andará com mais chance e por quê?",
    "opcoes": [
-    "Lesão mais alta",
-    "Lesão sacral",
-    "Ausência de ventriculomegalia",
-    "Pele íntegra"
+    "A; a lesão é mais baixa",
+    "B; a lesão é mais alta",
+    "A; tem menos hidrocefalia sempre",
+    "B; o quadril fica livre",
+    "Os dois iguais"
    ],
    "correta": 0,
-   "explicacao": "Nível.",
+   "explicacao": "O **nível** define a força: **S1** preserva quadril e joelho; **torácica** deixa paralisia. **Extensão do joelho (L3 a L4)** é decisiva para andar. Hidrocefalia também é maior nas altas.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Ilustração (imagem) de cirurgia fetal por histerotomia. No MOMS, a correção pré-natal antes de 26 semanas:",
+   "enunciado": "Observe a ilustração da cirurgia fetal. No MOMS, em 100 fetos operados antes do parto, quantos a menos precisaram de derivação (40% contra 82%)?",
    "opcoes": [
-    "Reduziu a necessidade de derivação e melhorou a função motora",
-    "Aumentou a necessidade de derivação",
-    "Não alterou a herniação",
-    "Eliminou a prematuridade"
+    "42",
+    "82",
+    "40",
+    "22",
+    "12"
    ],
    "correta": 0,
-   "explicacao": "MOMS.",
+   "explicacao": "82 − 40 = **42 a menos em 100**. A cirurgia antes de **26 semanas** reduziu também a **herniação do cerebelo** e melhorou a **marcha**. Precisa de **centro especializado**.",
    "ref": "Rumack — Coluna fetal",
    "img": {
     "src": "img/esq_cirurgia_fetal_histerotomia.jpg",
@@ -290,99 +305,107 @@
    }
   },
   {
-   "enunciado": "Riscos da cirurgia fetal aberta da mielomeningocele:",
+   "enunciado": "Gestante fez cirurgia fetal aberta. O que muda nas próximas gestações?",
    "opcoes": [
-    "Prematuridade e deiscência da cicatriz uterina",
-    "Macrossomia",
-    "Pós-datismo",
-    "Polidrâmnio"
+    "Cesárea antes do trabalho de parto",
+    "Parto normal sem restrição",
+    "Proibição de engravidar em definitivo",
+    "Cerclagem de rotina",
+    "Interrupção às 24 semanas"
    ],
    "correta": 0,
-   "explicacao": "Riscos.",
+   "explicacao": "A **histerotomia** é na parte alta do útero: risco de **ruptura**. Indica-se **cesárea** nessa e nas próximas. A **fetoscopia** tenta reduzir esse risco. **Prematuridade** é o outro custo.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Critério de inclusão típico do MOMS:",
+   "enunciado": "Qual destes fetos se enquadra nos critérios do MOMS?",
    "opcoes": [
-    "Lesão entre T1 e S1 com Chiari II, 19-25+6 semanas",
-    "Lesão cervical",
-    "Gestação gemelar",
-    "Cifose grave"
+    "23 semanas, lesão L3, Chiari II",
+    "28 semanas, lesão L3, Chiari II",
+    "23 semanas, lesão L3, crânio normal",
+    "23 semanas, lesão L3, trissomia 18",
+    "20 semanas, meningocele fechada"
    ],
    "correta": 0,
-   "explicacao": "Critérios.",
+   "explicacao": "Critérios: lesão de **T1 a S1**, **Chiari II**, **19 a 25 semanas e 6 dias**, cariótipo **normal**. Excluem **gemelar, anomalia não relacionada**, colo curto, obesidade grave e cifose acentuada.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "No seguimento MOMS2 (5-10 anos), as crianças operadas intraútero:",
+   "enunciado": "Seguimento de 5 a 10 anos do MOMS (Houtrow, 2021): andar na comunidade ocorreu em 51,3% e 23,1%. Que grupo teve o maior valor e o que isso mostra?",
    "opcoes": [
-    "Mantiveram melhor função física e deambulação",
-    "Perderam o benefício motor",
-    "Tiveram pior autocuidado",
-    "Não diferiram"
+    "Operados no útero; o ganho persiste",
+    "Operados após o parto; o ganho some",
+    "Operados no útero; o ganho some",
+    "Operados após o parto; menos riscos",
+    "Iguais, se corrigidos por idade"
    ],
    "correta": 0,
-   "explicacao": "Houtrow 2021.",
+   "explicacao": "O benefício **motor** se manteve na **idade escolar**, com mais **autonomia** no autocuidado. Não é cura: **bexiga e intestino** ainda precisam de cuidado.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Vértebra em cunha por ausência de um centro de ossificação lateral:",
+   "enunciado": "Coluna fetal com curva lateral aguda e vértebra triangular. Que falha do desenvolvimento a causou?",
    "opcoes": [
-    "Hemivértebra",
-    "Vértebra em borboleta",
-    "Diastematomielia",
-    "Espinha bífida oculta"
+    "Um centro lateral não surgiu",
+    "Os arcos neurais não fecharam",
+    "O disco não se formou",
+    "A notocorda dividiu em duas",
+    "A costela se fundiu ao arco"
    ],
    "correta": 0,
-   "explicacao": "Hemivértebra.",
+   "explicacao": "A **hemivértebra** resulta da falta de **um dos dois centros de cartilagem**. Dá **escoliose congênita**. **Vértebra em borboleta** é falha **central**. Procurar outras anomalias.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Hemivértebra associa-se a:",
+   "enunciado": "Feto com hemivértebra. Que outros órgãos devem ser examinados com cuidado?",
    "opcoes": [
-    "VACTERL e escoliose",
-    "Trissomia 21 sempre",
-    "Anencefalia",
-    "Gastrosquise"
+    "Coração, rins, estômago e membros",
+    "Tireoide, timo e olhos",
+    "Baço, vesícula e pele",
+    "Cérebro, dentes e ouvidos",
+    "Placenta, útero e colo"
    ],
    "correta": 0,
-   "explicacao": "Associações.",
+   "explicacao": "O **VACTERL**: **V**értebra, **A**nus, **C**oração, **T**raqueia e **E**sôfago, **R**im, **L**imbs (membros). **Estômago não visto** com muito líquido sugere **atresia de esôfago**.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Espícula ecogênica dividindo o canal espinhal:",
+   "enunciado": "Ponto branco no meio do canal lombar fetal, com pele íntegra. Que consequência a lesão traz ao crescer?",
    "opcoes": [
-    "Diastematomielia",
-    "Lipoma",
-    "Mielocistocele",
-    "Hemivértebra"
+    "Medula presa",
+    "Ruptura da dura",
+    "Tumor maligno",
+    "Meningite",
+    "Hidrocefalia aguda"
    ],
    "correta": 0,
-   "explicacao": "Split cord.",
+   "explicacao": "A **diastematomielia** tem **espícula** óssea ou fibrosa que divide a medula em **duas**. Com pele íntegra, o prognóstico é bom, mas a **medula presa** causa déficit. Costuma ter **pelos** na pele.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Disostose espondilocostal (Jarcho-Levin):",
+   "enunciado": "Feto com muitas vértebras malformadas, costelas fundidas em leque e tórax curto. Qual a principal causa de morte?",
    "opcoes": [
-    "Múltiplas anomalias vertebrais e costais com tórax curto",
-    "Teratoma sacral",
-    "Regressão caudal",
-    "Mielosquise"
+    "Insuficiência respiratória",
+    "Hidrocefalia",
+    "Insuficiência renal",
+    "Cardiopatia",
+    "Hemorragia"
    ],
    "correta": 0,
-   "explicacao": "Caranguejo.",
+   "explicacao": "A **disostose espondilocostal** (Jarcho-Levin) dá tórax em **caranguejo** e pulmão pequeno. Crânio e membros são **normais**, o que a separa de displasias. É recessiva em geral.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Radiografia (imagem) com ausência das vértebras lombossacras, pelve hipoplásica e pernas em 'rã'. Fator materno associado:",
+   "enunciado": "Observe a radiografia com falta das vértebras lombossacras. Em US do primeiro trimestre da próxima gestação, o que reduz mais o risco?",
    "opcoes": [
-    "Diabetes pré-gestacional",
-    "Tabagismo",
-    "Hipotireoidismo",
-    "Idade jovem"
+    "Controle da glicose antes de engravidar",
+    "Ácido fólico só após 12 semanas",
+    "Repouso no primeiro trimestre",
+    "Aspirina a partir de 12 semanas",
+    "Antibiótico preventivo"
    ],
    "correta": 0,
-   "explicacao": "Regressão caudal.",
+   "explicacao": "A **regressão caudal** é muito mais comum em **diabetes pré-gestacional** (cerca de 200 vezes). Pernas em **rã**. A **glicada** perto do normal **antes** de engravidar é a prevenção.",
    "ref": "Rumack — Coluna fetal",
    "img": {
     "src": "img/rx_regressao_caudal.jpg",
@@ -393,51 +416,55 @@
    }
   },
   {
-   "enunciado": "Fusão dos membros inferiores com agenesia renal bilateral e artéria umbilical única:",
+   "enunciado": "Feto sem líquido, sem rins e com um só membro inferior. O cordão tem dois vasos. O que o distingue de regressão caudal?",
    "opcoes": [
-    "Sirenomelia",
-    "Regressão caudal leve",
-    "Prune belly",
-    "Meckel-Gruber"
+    "Vaso único de origem alta na aorta",
+    "Mãe diabética em todos os casos",
+    "Dois membros separados",
+    "Rins normais",
+    "Líquido abundante"
    ],
    "correta": 0,
-   "explicacao": "Sirenomelia.",
+   "explicacao": "Na **sirenomelia**, a artéria **vitelina** persistente **desvia** o sangue da parte de baixo. Há **agenesia renal** e é **letal**. Na **regressão caudal**, há **dois** membros e em geral dois vasos no cordão.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Tumor congênito mais comum do recém-nascido:",
+   "enunciado": "Massa grande na ponta da coluna de recém-nascido. Qual o tumor mais comum dessa idade?",
    "opcoes": [
     "Teratoma sacrococcígeo",
     "Neuroblastoma",
-    "Nefroma mesoblástico",
-    "Hemangioma hepático"
+    "Tumor de Wilms",
+    "Rabdomiossarcoma",
+    "Hepatoblastoma"
    ],
    "correta": 0,
-   "explicacao": "TSC.",
+   "explicacao": "O **teratoma sacrococcígeo** é o tumor **congênito mais comum**. A maioria é **benigna** ao nascer; o risco de **malignidade** cresce após **2 meses**: retirar cedo, **com o cóccix**.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Predominância de sexo no teratoma sacrococcígeo:",
+   "enunciado": "Dois recém-nascidos têm massa sacrococcígea, um menino e uma menina. Que dado de frequência é correto?",
    "opcoes": [
-    "Feminino",
-    "Masculino",
-    "Igual",
-    "Só masculino"
+    "É 3 a 4 vezes mais comum em meninas",
+    "É 3 a 4 vezes mais comum em meninos",
+    "É igual nos dois sexos",
+    "Só ocorre em meninas",
+    "Só ocorre em meninos"
    ],
    "correta": 0,
-   "explicacao": "3-4:1.",
+   "explicacao": "O predomínio é **feminino (3 a 4:1)**. O seguimento é por **alfafetoproteína** (que normalmente é alta ao nascer e cai até 8 a 9 meses) e exame retal.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Radiografia de recém-nascido (imagem) com grande massa caudal à pelve: tipo de Altman predominantemente externo:",
+   "enunciado": "Observe a radiografia da pelve do recém-nascido com grande massa externa. Que parte escondida o US deve procurar para mudar o tipo de Altman?",
    "opcoes": [
-    "Tipo I",
-    "Tipo III",
-    "Tipo IV",
-    "Tipo V"
+    "Extensão dentro da pelve",
+    "Calcificação da massa",
+    "Fraturas do sacro",
+    "Gás no reto",
+    "Desvio da bexiga para cima apenas"
    ],
    "correta": 0,
-   "explicacao": "Altman.",
+   "explicacao": "**I**: quase todo **externo**; **II**: externo com parte pélvica; **III**: mais **interno**, até o abdome; **IV**: só **pré-sacral**. O tipo define a **via cirúrgica**.",
    "ref": "Rumack — Coluna fetal",
    "img": {
     "src": "img/rx_teratoma_sacrococcigeo_rn.jpg",
@@ -448,51 +475,55 @@
    }
   },
   {
-   "enunciado": "Altman tipo IV:",
-   "opcoes": [
-    "Inteiramente pré-sacral, sem componente externo",
-    "Predominantemente externo",
-    "Externo com componente pélvico",
-    "Abdominal com grande componente externo"
-   ],
-   "correta": 0,
-   "explicacao": "Interno.",
-   "ref": "Rumack — Coluna fetal"
-  },
-  {
-   "enunciado": "Tipo de Altman com maior risco de malignidade (diagnóstico tardio):",
+   "enunciado": "Criança de 2 anos com constipação e massa na frente do sacro, sem alteração externa. Qual o tipo de Altman?",
    "opcoes": [
     "IV",
     "I",
     "II",
-    "Todos iguais"
+    "III",
+    "Não se aplica"
    ],
    "correta": 0,
-   "explicacao": "Interno.",
+   "explicacao": "O tipo **IV** é **só pré-sacral**: não se vê ao nascer. O diagnóstico é **tardio**. **Currarino** e **meningocele anterior** são diferenciais: RM antes de biópsia.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Como diferenciar teratoma sacrococcígeo de mielomeningocele?",
+   "enunciado": "Por que o teratoma de Altman IV é encontrado maligno com mais frequência que o I?",
    "opcoes": [
-    "Teratoma é caudal ao sacro com coluna íntegra e sem Chiari II",
-    "Teratoma tem sinal do limão",
-    "Mielomeningocele é sólida e hipervascular",
-    "Não há diferença"
+    "É achado mais tarde",
+    "É sempre de outro tipo de célula",
+    "Tem mais gordura",
+    "Ocorre só em meninos",
+    "Tem mais cálcio"
    ],
    "correta": 0,
-   "explicacao": "Posição e crânio.",
+   "explicacao": "A chance de **malignidade** (tumor do saco vitelino) cresce com a **idade**. O **I** é retirado logo. A massa **interna** só é notada por **constipação** ou obstrução urinária.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "US neonatal (imagem) de teratoma coccígeo avaliando a distância ao cone medular. Complicação fetal grave do componente sólido hipervascular:",
+   "enunciado": "Massa cística na região sacral do feto. A coluna é íntegra e o cerebelo é normal. O que é mais provável?",
    "opcoes": [
-    "Insuficiência cardíaca de alto débito e hidropisia",
-    "Hipoplasia renal",
-    "Anemia materna",
-    "Oligoâmnio isolado"
+    "Teratoma cístico",
+    "Mielomeningocele",
+    "Mielosquise",
+    "Regressão caudal",
+    "Hemivértebra"
    ],
    "correta": 0,
-   "explicacao": "Shunt AV.",
+   "explicacao": "**Coluna íntegra e crânio normal** afastam **espinha bífida aberta**. O **teratoma** sai da ponta do **cóccix**, para **baixo** e para a frente, e pode ter **sólidos e cálcio**. RM mostra a parte interna.",
+   "ref": "Rumack — Coluna fetal"
+  },
+  {
+   "enunciado": "Observe a US da região sacral. Em feto com tumor sólido e muito vascular nesse local, que medidas repetir toda semana?",
+   "opcoes": [
+    "Débito do coração e sinais de edema",
+    "Diâmetro da cabeça e fêmur",
+    "Prega nucal e osso nasal",
+    "Comprimento do colo e dos rins",
+    "Volume da vesícula e do baço"
+   ],
+   "correta": 0,
+   "explicacao": "O tumor **desvia sangue** e causa **alto débito**: **coração grande, placenta grossa, hidropisia**. Também **anemia** por sangramento interno. Tumores **císticos** têm bom prognóstico.",
    "ref": "Rumack — Coluna fetal",
    "img": {
     "src": "img/us_teratoma_sacrococcigeo_rn.jpg",
@@ -503,51 +534,55 @@
    }
   },
   {
-   "enunciado": "Valor de TFR associado a mau prognóstico antes de 24 semanas:",
+   "enunciado": "Teratoma de 90 mL em feto de 650 g às 22 semanas. A razão entre volume do tumor e peso fetal indica o quê?",
    "opcoes": [
-    "> 0,12",
-    "> 0,01",
-    "> 1,0",
-    "< 0,05"
+    "0,14; mau prognóstico",
+    "0,14; bom prognóstico",
+    "0,07; bom prognóstico",
+    "7,2; mau prognóstico",
+    "0,014; bom prognóstico"
    ],
    "correta": 0,
-   "explicacao": "Metanálise 2023.",
+   "explicacao": "90 ÷ 650 = **0,14**. **Acima de 0,12 antes de 24 semanas** associa-se a **hidropisia e morte**. **Parte sólida** grande e vascular pesa junto. Indica centro com terapia fetal.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Síndrome materna associada a hidropisia fetal por teratoma:",
+   "enunciado": "Gestante de feto com teratoma e edema passa a ter inchaço, pressão alta e anemia por diluição. O que é?",
    "opcoes": [
-    "Síndrome do espelho (Ballantyne)",
-    "HELLP sempre",
-    "Síndrome de Sheehan",
-    "Síndrome de Asherman"
+    "Síndrome do espelho",
+    "Síndrome HELLP isolada",
+    "Síndrome nefrótica",
+    "Embolia amniótica",
+    "Insuficiência cardíaca por valva"
    ],
    "correta": 0,
-   "explicacao": "Mirror.",
+   "explicacao": "Na síndrome do **espelho (Ballantyne)**, a mãe **repete** o edema do feto **hidrópico**. Imita **pré-eclâmpsia**, mas com **hemodiluição**. Resolve com o tratamento do feto ou o **parto**.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Tríade de Currarino:",
+   "enunciado": "Menino constipado desde o nascimento tem sacro em forma de foice. Que massa procurar na RM?",
    "opcoes": [
-    "Malformação anorretal, sacro em cimitarra e massa pré-sacral",
-    "Onfalocele, macroglossia, organomegalia",
-    "Encefalocele, rins policísticos, polidactilia",
-    "Cifose, escoliose, membros curtos"
+    "Pré-sacral",
+    "Suprarrenal",
+    "Mediastinal",
+    "Hepática",
+    "Orbitária"
    ],
    "correta": 0,
-   "explicacao": "Currarino.",
+   "explicacao": "**Currarino**: **estenose anorretal, sacro em cimitarra e massa pré-sacral** (meningocele anterior ou teratoma). Gene **MNX1**, dominante. Punção pelo reto pode causar **meningite**.",
    "ref": "Rumack — Coluna fetal"
   },
   {
-   "enunciado": "Posição normal do cone medular ao nascimento:",
+   "enunciado": "US da coluna de recém-nascido a termo: a ponta da medula está em L4 e não se move. O que significa?",
    "opcoes": [
-    "L1-L2",
-    "L5-S1",
-    "T8",
-    "S3"
+    "Medula presa",
+    "Posição normal",
+    "Medula de prematuro",
+    "Siringe",
+    "Atrofia"
    ],
    "correta": 0,
-   "explicacao": "Cone.",
+   "explicacao": "O **cone** normal está em **L1 a L2**, no máximo **L3**. **Mais baixo e fixo** sugere **medula presa**: procurar **lipoma, filo grosso** (mais de 2 mm). RM planeja.",
    "ref": "Rumack — Coluna fetal"
   }
  ],
