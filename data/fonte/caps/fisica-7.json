@@ -1,0 +1,464 @@
+{
+ "visao": "#### De onde vem o sinal\nO próton do hidrogênio se comporta como um pequeno ímã. No campo principal (**B0**), há um discreto excesso de prótons alinhados a favor do campo, da ordem de poucos por milhão, e é esse excesso que gera a **magnetização longitudinal (Mz)**. Os prótons precessam na **frequência de Larmor**:\n\n> f = 42,58 MHz/T × B0. Em 1,5 T, 63,9 MHz; em 3 T, 127,7 MHz.\n\nUm pulso de radiofrequência (RF) na mesma frequência transfere energia e inclina a magnetização. A componente **transversal (Mxy)** gira e induz corrente na bobina. A bobina só detecta magnetização transversal com coerência de fase.\n\nDobrar o campo praticamente dobra a relação sinal-ruído, mas também **alonga o T1**, aumenta artefatos de suscetibilidade, dobra a separação entre água e gordura e **quadruplica** a energia de RF depositada.\n\n#### T1, T2 e T2∗\n- **T1 (longitudinal, spin-rede):** tempo para Mz recuperar 63%. Curto na gordura, no gadolínio, na metemoglobina e em proteína concentrada; longo no líquor.\n- **T2 (transversal, spin-spin):** tempo para Mxy cair a 37% por interação entre spins. Longo em líquidos; curto em tendões e fibrose. Sempre menor ou igual ao T1.\n- **T2∗:** soma o T2 aos defeitos fixos do campo. Sempre menor que o T2. É o que decai no gradiente-eco.\n\n| Tecido (1,5 T, valores aproximados) | T1 (ms) | T2 (ms) |\n| --- | --- | --- |\n| Gordura | 250 | 80 |\n| Fígado | 490 | 40 |\n| Substância branca | 790 | 90 |\n| Substância cinzenta | 920 | 100 |\n| Líquor | 4000 | 2000 |\n\n@img fis_t1_t2_ti.jpg | Recuperação de T1, decaimento de T2 e inversão-recuperação. A escolha de TR, TE e TI define qual diferença aparece na imagem. | SpacedRad | esquema próprio\n\n#### TR, TE e ponderação (spin-eco)\n| Ponderação | TR | TE |\n| --- | --- | --- |\n| T1 | curto (< 500 a 700 ms) | curto (< 25 ms) |\n| T2 | longo (> 2000 ms) | longo (> 80 ms) |\n| Densidade de prótons | longo | curto |\n\nO **TR** controla o peso de T1: TR longo o reduz. O **TE** controla o peso de T2: TE curto o reduz. TR curto com TE longo não é usado, porque resta pouco sinal e os contrastes se opõem.\n\n#### Spin-eco e gradiente-eco\nNo **spin-eco**, o pulso de 180° refaz a coerência perdida por defeitos fixos do campo, e o sinal reflete o **T2∗*. No **turbo ou fast spin-eco**, vários ecos por TR reduzem o tempo pelo fator turbo. Em troca, há borramento com trens longos, gordura brilhante em T2 e menor sensibilidade a hemossiderina.\n\n@img fis_spin_eco.jpg | Diagrama de uma sequência spin-eco: seleção de corte, codificação de fase, leitura e eco no tempo TE. | SpacedRad | esquema próprio\n\nNo **gradiente-eco (GRE)** não há pulso de 180°. O eco vem da inversão do gradiente, e a imagem depende de **T2∗**. Ângulo menor que 90° permite TR muito curto. É rápido e sensível a sangue, cálcio, ar e metal. Aplicações: angio-TOF, estudos dinâmicos 3D, SWI e cardíaco.\n\n**Fase e oposição de fase.** Água e gordura diferem em 3,5 ppm (cerca de 220 Hz em 1,5 T e 440 Hz em 3 T). Em GRE, elas alternam alinhamento e oposição. Em 1,5 T, a oposição ocorre em 2,3 ms e a fase em 4,6 ms; em 3 T, em 1,15 e 2,3 ms. Voxel que contém **as duas** perde sinal em oposição: esteatose, adenoma adrenal rico em lipídios. Gordura macroscópica pura **não** cai; só apresenta contorno escuro na interface.\n\n@img fis_fase_oposicao.jpg | Sinal em função do TE em 1,5 T. A queda em oposição é máxima quando água e gordura têm sinais iguais no voxel. | SpacedRad | esquema próprio\n\n#### Suprimir a gordura\n| Método | Princípio | Pontos fortes | Limitações |\n| --- | --- | --- | --- |\n| Saturação espectral | pulso na frequência da gordura | compatível com gadolínio | falha com campo não homogêneo e metal |\n| **STIR** | TI = 0,69 × T1 da gordura (150 a 180 ms em 1,5 T) | robusto, bom com metal | menos sinal; **não usar após gadolínio**, pois tecido realçado pode ser anulado |\n| Dixon | separa água e gordura pela fase | homogêneo, quantifica gordura | troca água-gordura em áreas de erro de fase |\n| Excitação da água | pulsos binomiais | rápido em 3D | sensível ao campo |\n\n**FLAIR** segue o mesmo princípio de inversão, com TI longo (2000 a 2500 ms em 1,5 T) para anular o líquor.\n\n#### Do sinal à imagem: gradientes e espaço k\n1. **Seleção de corte:** gradiente durante o pulso de RF. Corte mais fino pede gradiente mais forte ou banda mais estreita.\n2. **Codificação de fase:** um passo por TR.\n3. **Codificação de frequência:** durante a leitura.\n\nOs dados preenchem o **espaço k**. O **centro** contém contraste e sinal; a **periferia**, bordas e detalhe. Cada ponto do espaço k contribui para **toda** a imagem. O TE efetivo do turbo spin-eco é o do eco que ocupa o centro, e na angio-RM com contraste o centro deve coincidir com o pico arterial.\n\n@img fis_espaco_k.jpg | Só o centro do espaço k gera imagem borrada com contraste; só a periferia gera contornos. | Novaksean (imagem original); artefato ou filtro simulado pela SpacedRad | CC BY-SA 4.0 | Normal axial T2-weighted MR image of the brain.jpg\n\n> Tempo de exame (2D spin-eco) = TR × passos de fase × número de excitações ÷ fator turbo ÷ fator de aceleração.\n\n#### Sinal, resolução e tempo\nA relação sinal-ruído (SNR) é proporcional ao **volume do voxel** e à raiz do tempo de amostragem.\n- Dobrar as excitações (NEX): SNR sobe 41%, e o tempo dobra.\n- Cortar a espessura pela metade: SNR cai pela metade. Para recuperar, seriam necessárias 4 vezes mais excitações.\n- Aumentar a **banda de recepção**: menos deslocamento químico e menos distorção, com queda da SNR.\n- **Imagem paralela** com fator R: tempo cai R vezes, e a SNR cai por √R e pelo fator geométrico da bobina.\n\n#### Difusão\nDois gradientes intensos cercam o pulso de 180°. Água que se move livremente perde sinal. O **valor b** resume força e duração dos gradientes. O **mapa de ADC** elimina o efeito T2: restrição verdadeira tem **sinal alto em b alto e baixo no ADC**. Sinal alto nos dois mapas é efeito T2 (T2 shine-through). A leitura eco-planar (EPI) é rápida, porém sensível a distorção perto do ar.\n\n#### Gadolínio\nO gadolínio encurta T1 e T2 dos prótons próximos. Em dose usual, domina o encurtamento de **T1** (realce). Em alta concentração, domina o de T2∗ e o sinal cai, princípio da **perfusão DSC**. O risco de fibrose nefrogênica sistêmica está concentrado nos agentes do **grupo I** em insuficiência renal grave; nos do **grupo II**, é muito baixo.\n\n#### Artefatos\n@img fis_artefatos_rm.jpg | Dobra (A), fantasmas na direção de fase (B), pico de ruído com padrão em espinha (C) e truncamento (D), em simulação. | Novaksean (imagem original); artefato ou filtro simulado pela SpacedRad | CC BY-SA 4.0 | Normal axial T2-weighted MR image of the brain.jpg\n\n| Artefato | Direção | Causa | Correção |\n| --- | --- | --- | --- |\n| Dobra (aliasing) | fase | corpo maior que o campo de visão | sobreamostragem, campo maior, saturação |\n| Movimento e fluxo | fase | mudança entre passos de fase | apneia, sincronização, trocar fase e frequência |\n| Desvio químico | frequência | água e gordura em frequências diferentes | aumentar a banda |\n| Truncamento (Gibbs) | fase, mais comum | poucos passos | aumentar a matriz |\n| Suscetibilidade | todas | metal, ar, sangue | spin-eco, TE curto, banda larga, menor B0, MAVRIC ou SEMAC |\n| Pico (herringbone) | toda a imagem | ponto anômalo no espaço k | repetir; verificar a sala |\n| Zíper | linha perpendicular à frequência | RF externa | fechar a porta, revisar a blindagem |\n| Ângulo mágico | não se aplica | tendão a 55° de B0 com TE curto | TE longo, reposicionar |\n\n@img rm_art_metal.jpg | Artefato de suscetibilidade por parafusos na coluna lombar: perda de sinal e distorção em torno do metal. | Erasmus LJ et al. | CC BY 4.0 | MRI with metal artifacts.jpg\n\n#### Segurança\n- **Campo estático:** atrai objetos e está **sempre ligado**. O maior risco de projétil fica onde o campo muda mais rápido, na entrada do magneto.\n- **Gradientes:** ruído e estímulo nervoso periférico. Proteção auditiva obrigatória.\n- **RF:** aquecimento, medido pela **SAR**, que cresce com o quadrado de B0 e do ângulo. Limite usual de 2 W/kg para o corpo no modo normal. Evitar alças de cabo e contato pele com pele, principal causa de queimaduras.\n- **Zonas I a IV:** da área pública à sala do magneto. A linha de **5 gauss (0,5 mT)** delimita o acesso de portadores de dispositivos ativos.\n- **Quench:** liberação do hélio, que se expande cerca de 700 vezes e desloca oxigênio. Reservado a alguém preso ao magneto com risco de vida.\n- **Dispositivos:** seguro, **condicional** (só nas condições do fabricante) ou inseguro. Em parada cardíaca, **retirar o paciente** da sala antes da reanimação avançada.\n\n#### Sinal dos tecidos: por que cada um é claro ou escuro\n| Conteúdo | T1 | T2 | Razão física |\n| --- | --- | --- | --- |\n| Água livre, líquor | escuro | claro | T1 e T2 muito longos |\n| Gordura | claro | claro no turbo spin-eco | T1 curto |\n| Melanina, proteína, metemoglobina | claro | variável | encurtamento de T1 |\n| Osso cortical, ar, fibrose densa | escuro | escuro | poucos prótons móveis ou T2 muito curto |\n| Hemossiderina, desoxi-hemoglobina | escuro ou isointenso | escuro | suscetibilidade |\n| Fluxo arterial rápido no spin-eco | escuro | escuro | o sangue sai do corte antes do pulso de 180° |\n\nAssim, \"claro em T1\" tem lista curta: gordura, gadolínio, metemoglobina, proteína concentrada, melanina, manganês e fluxo de entrada no gradiente-eco. A supressão de gordura separa o primeiro item dos demais.\n\n#### Fluxo e angiografia sem contraste\n- **TOF (tempo de voo):** pulsos repetidos saturam o tecido parado. O sangue que **entra** no corte ainda não foi saturado e brilha. Fluxo lento, turbulento ou contido no plano perde sinal, o que **superestima estenoses**. Metemoglobina subaguda também brilha e pode simular fluxo.\n- **Contraste de fase:** gradientes bipolares produzem fase proporcional à velocidade. Permite medir velocidade e fluxo. O parâmetro **VENC** deve ficar pouco acima da velocidade máxima esperada: baixo demais, há aliasing; alto demais, há ruído.\n- **Estado de equilíbrio (SSFP):** contraste depende da razão T2/T1. Sangue e líquidos ficam claros. É base da cine cardíaca.\n\n#### Suscetibilidade: SWI\nCombina magnitude e fase de GRE 3D. Veias, hemossiderina, cálcio e ferro ficam escuros. O mapa de **fase** separa cálcio (diamagnético) de produtos do sangue (paramagnéticos), com sinais opostos. A polaridade varia entre fabricantes: use a foice ou uma veia como referência.\n\n#### Bobinas e campo\nO magneto supercondutor mantém o campo com fio de nióbio-titânio imerso em hélio a cerca de 4 K. As bobinas de **gradiente** codificam a posição e geram o ruído. As de **RF** transmitem e recebem. Bobina de superfície próxima ao órgão aumenta a SNR, porque capta menos ruído do resto do corpo; o arranjo de vários elementos permite a imagem paralela. Em 3 T, o comprimento de onda da RF no corpo fica próximo de 26 cm, o que gera **sombras dielétricas** no abdome, sobretudo com ascite. A transmissão paralela reduz o efeito.\n\n#### Espectroscopia em uma linha por pico\nEm prótons, a 1,5 T ou 3 T: **NAA** em 2,0 ppm (neurônio), **creatina** em 3,0 (referência), **colina** em 3,2 (membrana), **lactato** em 1,3 (dupleto, invertido com TE de 144 ms) e **mioinositol** em 3,5 (glia, visível em TE curto). A posição em ppm não muda com o campo; a separação em hertz, sim.\n\n#### Quando a imagem não convence\nTrês perguntas resolvem a maioria das dúvidas na estação de trabalho: o achado aparece em **outro plano**? Muda ao **trocar a direção de fase**? Persiste em **outra ponderação**? Lesão verdadeira costuma responder sim, não e sim. Sinal alto isolado em FLAIR nas cisternas, por exemplo, pode ser só fluxo de líquor, e desaparece em T2 convencional ou em sequência 3D.\n\n#### Pérolas\n- Fantasma e dobra ocorrem na fase; desvio químico, na frequência.\n- STIR nunca após gadolínio.\n- Sinal alto em difusão exige conferir o ADC.\n- 180° corrige defeito fixo do campo, não a difusão nem o T2.\n- Trocar fase por frequência move o artefato, não o elimina.",
+ "novidades": "#### Manual de segurança do ACR 2024\nO comitê de segurança reuniu em um **documento único e estruturado** as recomendações antes dispersas em várias publicações. O texto traz conteúdo novo, explica as razões de cada orientação, aponta lacunas de pesquisa e trata de temas atuais, como a **operação remota** de equipamentos (Pedrosa, Radiology 2025).\n#### Gadolínio do grupo II em doença renal grave\nMetanálise com 4.931 administrações em pacientes com doença renal crônica estágio 4 ou 5 não encontrou **nenhum** caso de fibrose nefrogênica sistêmica, com limite superior do intervalo de confiança de 0,07%. O dado sustenta não negar exame indicado por esse receio (Weinreb, Radiology 2021).\n#### Aprendizado profundo para acelerar\nEm revisão de RM de coluna, a reconstrução por aprendizado profundo reduziu o tempo de aquisição em 21% a 77% (mediana de 50%), com qualidade em geral mantida. A certeza da evidência foi considerada muito baixa (Adalier, 2026).\n#### Baixo campo de volta\nEquipamentos modernos de 0,55 T oferecem menos artefato por metal, menor SAR e abertura maior. A perda de SNR é compensada em parte por reconstrução avançada (Khodarahmi, 2023). Aparelhos portáteis de campo muito baixo estão em avaliação no AVC à beira do leito (Borkar, 2026).",
+ "referencias": "- Livro-base: Colégio Brasileiro de Radiologia e Associação Brasileira de Física Médica. Bases Físicas e Tecnológicas em Diagnóstico por Imagem: Física Médica para Residentes. 2022, capítulo 7.\n- Pedrosa I, Altman DA, Dillman JR, et al. American College of Radiology Manual on MR Safety: 2024 Update and Revisions. Radiology 2025. doi:10.1148/radiol.241405\n- ACR Committee on MR Safety:, Greenberg TD, Hoff MN, et al. ACR guidance document on MR safe practices: Updates and critical information 2019. J Magn Reson Imaging 2020. doi:10.1002/jmri.26880\n- Weinreb JC, Rodby RA, Yee J, et al. Use of Intravenous Gadolinium-based Contrast Media in Patients with Kidney Disease: Consensus Statements from the American College of Radiology and the National Kidney Foundation. Radiology 2021. doi:10.1148/radiol.2020202903\n- Adalier E, Barlas N, Sodre I, et al. Deep learning reconstruction for accelerated spine MRI: a systematic review and exploratory meta-analysis. Eur J Radiol 2026. doi:10.1016/j.ejrad.2026.113379\n- Khodarahmi I, Keerthivasan MB, Brinkmann IM, et al. Modern Low-Field MRI of the Musculoskeletal System: Practice Considerations, Opportunities, and Challenges. Invest Radiol 2023. doi:10.1097/RLI.0000000000000912\n- Borkar RR, Jeggari SDR, Kandel K, et al. Low-Field and Portable MRI for Acute Ischemic Stroke: A Systematic Review. Brain Sci 2026. doi:10.3390/brainsci16080788\n- Erasmus LJ, Hurter D, Naude M, et al. A short overview of MRI artefacts. SA J Radiol 2004;8(2). doi:10.4102/sajr.v8i2.127",
+ "figuras": [],
+ "links": [
+  {
+   "titulo": "Manual de segurança em RM, ACR 2024",
+   "url": "https://doi.org/10.1148/radiol.241405",
+   "nota": "Radiology"
+  },
+  {
+   "titulo": "Gadolínio e doença renal",
+   "url": "https://doi.org/10.1148/radiol.2020202903",
+   "nota": "Radiology"
+  },
+  {
+   "titulo": "Artefatos em RM, com imagens",
+   "url": "https://doi.org/10.4102/sajr.v8i2.127",
+   "nota": "SA J Radiol"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "O gráfico mostra a recuperação de Mz após pulso de 180° em 1,5 T. Para anular o tecido W, o TI deve ser próximo de:",
+   "opcoes": [
+    "170 ms",
+    "250 ms",
+    "660 ms",
+    "2.800 ms",
+    "500 ms"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_inversao.jpg",
+    "fonte": "",
+    "credito": "SpacedRad",
+    "licenca": "esquema próprio",
+    "alt": "Curvas de recuperação de Mz de três tecidos após pulso de inversão"
+   },
+   "explicacao": "O tecido é anulado quando sua curva cruza zero. W cruza em cerca de 170 ms, igual a 0,69 × 250 ms, o que corresponde à gordura (STIR). O valor de 250 ms é o próprio T1. 660 e 2.800 ms anulariam Y e Z.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "No mesmo gráfico, uma sequência com TI de 2.800 ms, TR muito longo e TE longo destina-se a:",
+   "opcoes": [
+    "Destacar lesões junto aos ventrículos",
+    "Suprimir gordura em torno de prótese metálica",
+    "Avaliar realce precoce em mama",
+    "Distinguir adenoma adrenal de metástase",
+    "Medir o T2∗ do fígado"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_inversao.jpg",
+    "fonte": "",
+    "credito": "SpacedRad",
+    "licenca": "esquema próprio",
+    "alt": "Curvas de recuperação de Mz de três tecidos após pulso de inversão"
+   },
+   "explicacao": "O TI que anula o tecido de T1 mais longo (Z, com comportamento de líquor) define a FLAIR. Na prática, usa-se TI um pouco menor quando o TR não permite a recuperação completa.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "As imagens A e B foram reconstruídas com partes diferentes do espaço k da mesma aquisição. Pode-se afirmar que:",
+   "opcoes": [
+    "A usa a região central e B, a periférica",
+    "A usa a periferia e B, o centro",
+    "A usa só linhas de fase e B, só de frequência",
+    "A tem matriz maior que B",
+    "A foi adquirida com TE maior que B"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_espaco_k.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Normal_axial_T2-weighted_MR_image_of_the_brain.jpg",
+    "credito": "Novaksean (imagem original); artefato ou filtro simulado pela SpacedRad",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Duas reconstruções de corte axial do encéfalo, A borrada e com contraste, B só com contornos"
+   },
+   "explicacao": "Baixas frequências espaciais ficam no centro e carregam contraste; altas, na periferia, carregam bordas. Por isso o eco do centro define o TE efetivo no turbo spin-eco.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "O artefato na imagem simulada abaixo reduz-se de modo mais direto com:",
+   "opcoes": [
+    "Imobilização e aquisição mais rápida",
+    "Aumento da banda de recepção",
+    "Supressão de gordura",
+    "Aumento da matriz na direção de frequência",
+    "Redução do campo de visão"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_rm_fantasma.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Normal_axial_T2-weighted_MR_image_of_the_brain.jpg",
+    "credito": "Novaksean (imagem original); artefato ou filtro simulado pela SpacedRad",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Corte axial de encéfalo com contornos repetidos fora da cabeça"
+   },
+   "explicacao": "Réplicas do contorno ao longo de um eixo são fantasmas de movimento na direção de fase. A banda atua no desvio químico. Campo menor acrescentaria dobra. Trocar fase e frequência só desloca as réplicas.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "O padrão desta imagem simulada resulta de:",
+   "opcoes": [
+    "Um ponto de amplitude anormal no espaço k",
+    "Movimento periódico na direção de fase",
+    "Campo de visão menor que a cabeça",
+    "Metal em prótese dentária",
+    "Número pequeno de passos de fase"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_rm_spike.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Normal_axial_T2-weighted_MR_image_of_the_brain.jpg",
+    "credito": "Novaksean (imagem original); artefato ou filtro simulado pela SpacedRad",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Corte axial de encéfalo com listras oblíquas finas em toda a imagem"
+   },
+   "explicacao": "Cada ponto do espaço k corresponde a uma onda que atravessa toda a imagem. Uma descarga elétrica durante a leitura cria um pico e gera listras regulares. Causas: baixa umidade, mau contato, falha de gradiente. Truncamento gera linhas apenas ao lado de bordas nítidas.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "Para corrigir a alteração desta imagem simulada mantendo o tamanho do pixel, a melhor opção é:",
+   "opcoes": [
+    "Sobreamostragem de fase",
+    "Redução do campo de visão",
+    "Aumento da banda de recepção",
+    "Aumento do TE",
+    "Maior fator de aceleração"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_rm_aliasing.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Normal_axial_T2-weighted_MR_image_of_the_brain.jpg",
+    "credito": "Novaksean (imagem original); artefato ou filtro simulado pela SpacedRad",
+    "licenca": "CC BY-SA 4.0",
+    "alt": "Corte axial de encéfalo com sobreposição de partes da cabeça nas bordas superior e inferior"
+   },
+   "explicacao": "Partes fora do campo aparecem do lado oposto. A sobreamostragem adquire campo maior e descarta o excedente, com mais tempo. Aumentar a aceleração reduz a amostragem e pode piorar a dobra.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "RM axial do abdome em sequência com gordura clara: linha escura na margem direita do rim e linha clara na margem esquerda, na interface com a gordura. Em relação a esse achado, assinale a correta:",
+   "opcoes": [
+    "Diminui com banda de recepção maior",
+    "Desaparece com mais excitações",
+    "É mais intenso em 0,55 T do que em 3 T",
+    "Indica cápsula renal com hemossiderina",
+    "Ocorre na direção de codificação de fase"
+   ],
+   "correta": 0,
+   "explicacao": "É o desvio químico, causado pela diferença de frequência entre água e gordura, que as desloca na direção de frequência. A banda maior reduz o deslocamento em pixels. A diferença em Hz é proporcional ao campo.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "Coluna com parafusos metálicos. Qual conjunto de ajustes mais reduz o artefato?",
+   "opcoes": [
+    "Turbo spin-eco, banda larga e STIR",
+    "Gradiente-eco, banda estreita e saturação espectral",
+    "Campo de 3 T, TE longo e voxel grande",
+    "EPI, TE curto e saturação espectral",
+    "SWI, banda larga e Dixon"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/rm_art_metal.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:MRI_with_metal_artifacts.jpg",
+    "credito": "Erasmus LJ et al.",
+    "licenca": "CC BY 4.0",
+    "alt": "RM sagital de coluna lombar com áreas de perda de sinal apontadas por setas pretas"
+   },
+   "explicacao": "Os pulsos de 180° refazem a coerência, a banda larga reduz a distorção, e a STIR não depende da frequência local. GRE, EPI e SWI acentuam a perda de sinal, e a saturação espectral falha perto do metal.",
+   "ref": "Erasmus 2004 (doi:10.4102/sajr.v8i2.127)"
+  },
+  {
+   "enunciado": "Spin-eco com TR de 500 ms, 256 passos de fase e 2 excitações. O tempo de aquisição passa a ser, com turbo spin-eco de fator 8 e TR de 4.000 ms, mantendo o restante:",
+   "opcoes": [
+    "Igual",
+    "8 vezes menor",
+    "8 vezes maior",
+    "2 vezes menor",
+    "4 vezes maior"
+   ],
+   "correta": 0,
+   "explicacao": "No primeiro: 0,5 × 256 × 2 = 256 s. No segundo: 4 × 256 × 2 ÷ 8 = 256 s. O fator turbo é o que viabiliza TR longo em T2 no mesmo tempo.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "Reduzir a espessura de corte de 4 para 2 mm, mantendo a SNR apenas com aumento de excitações, exige:",
+   "opcoes": [
+    "4 vezes mais excitações",
+    "2 vezes mais excitações",
+    "1,4 vez mais excitações",
+    "8 vezes mais excitações",
+    "Nenhuma mudança"
+   ],
+   "correta": 0,
+   "explicacao": "A SNR cai pela metade com metade do volume. Como cresce com a raiz do número de excitações, são necessárias 4 vezes mais, com 4 vezes o tempo.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "Nódulo adrenal com queda de sinal em oposição de fase. Já um mielolipoma volumoso, com gordura pura, não mostra queda central. Por quê?",
+   "opcoes": [
+    "A queda exige água e gordura no mesmo voxel",
+    "A gordura do mielolipoma tem T1 longo",
+    "O mielolipoma contém hemossiderina",
+    "A oposição de fase só funciona em 3 T",
+    "O TE de oposição anula a gordura pela inversão"
+   ],
+   "correta": 0,
+   "explicacao": "Com um único componente não há o que cancelar. No mielolipoma, vê-se o contorno escuro na interface e a perda de sinal na supressão espectral de gordura.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "Em 3 T, o serviço usou os TE de 2,3 e 4,6 ms copiados do protocolo de 1,5 T. O problema é que:",
+   "opcoes": [
+    "Os dois ecos ficam em fase, sem oposição",
+    "Os dois ecos ficam em oposição, com sinal nulo",
+    "O T2∗ do fígado aumenta em 3 T",
+    "A SAR excede o limite nos dois ecos",
+    "O primeiro eco anula a água"
+   ],
+   "correta": 0,
+   "explicacao": "Em 3 T, a diferença dobra para cerca de 440 Hz, com oposição em 1,15 ms e fase em 2,3 ms, e novamente fase em 4,6 ms. Sem eco em oposição, não há queda para medir.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "Lesão com sinal alto em b = 1000 e ADC também alto. A interpretação é:",
+   "opcoes": [
+    "Efeito T2 na difusão",
+    "Restrição verdadeira à difusão",
+    "Hemorragia aguda",
+    "Artefato de eco-planar",
+    "Realce por gadolínio"
+   ],
+   "correta": 0,
+   "explicacao": "O sinal em b alto combina T2 e difusão. O ADC separa os dois: alto indica água que se move livremente, com T2 longo. A restrição mostraria ADC baixo.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "Por que não usar STIR para demonstrar realce por gadolínio?",
+   "opcoes": [
+    "O tecido realçado pode ser anulado",
+    "O gadolínio prolonga o T1 do tecido e anula o líquor",
+    "O pulso de 180° remove o gadolínio dos vasos",
+    "O gadolínio aumenta o T1 da gordura",
+    "A STIR não permite cortes sagitais"
+   ],
+   "correta": 0,
+   "explicacao": "A STIR anula por T1, não por ser gordura. O gadolínio encurta o T1 da lesão e pode levá-la ao mesmo ponto nulo. Usa-se saturação espectral ou Dixon.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "Na perfusão DSC do encéfalo, a passagem do gadolínio **reduz** o sinal. O mecanismo é:",
+   "opcoes": [
+    "Suscetibilidade, com T2∗ mais curto",
+    "Alongamento do T1 no sangue",
+    "Restrição da difusão pelo contraste",
+    "Desvio químico entre contraste e água",
+    "Saturação do sangue pelo pulso de 90°"
+   ],
+   "correta": 0,
+   "explicacao": "O bolo concentrado nos capilares distorce o campo local. O efeito aparece em GRE ou EPI ponderadas em T2∗. Na perfusão DCE, em T1, o mesmo agente aumenta o sinal.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "Supraespinal com sinal intermediário a 1 cm da inserção, em densidade de prótons (TE de 20 ms), e normal em T2 com TE de 90 ms. O fenômeno depende de:",
+   "opcoes": [
+    "Orientação das fibras a cerca de 55° de B0",
+    "Inserção do tendão paralela a B0",
+    "Fluxo lento no interior do tendão",
+    "Homogeneidade do campo na bobina de ombro",
+    "Diferença de frequência entre colágeno e gordura"
+   ],
+   "correta": 0,
+   "explicacao": "No ângulo mágico, a interação dipolar entre prótons do colágeno se anula e o T2 aumenta um pouco. Aparece só com TE curto. Tendinopatia tende a persistir ou ser visível no TE longo.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "Ao passar um protocolo de 1,5 T para 3 T sem ajustes, a SAR tende a:",
+   "opcoes": [
+    "Quadruplicar",
+    "Dobrar",
+    "Permanecer igual",
+    "Cair pela metade",
+    "Aumentar 41%"
+   ],
+   "correta": 0,
+   "explicacao": "A energia de RF cresce com o quadrado de B0 e do ângulo. Reduzir o ângulo de refocalização, aumentar o TR e usar imagem paralela compensa.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "Paciente em parada cardíaca durante RM. A sequência correta é:",
+   "opcoes": [
+    "Iniciar compressões e retirar o paciente para fora da zona IV",
+    "Acionar o quench e desfibrilar na sala",
+    "Levar desfibrilador e cilindro de oxigênio até o magneto",
+    "Desligar os gradientes, pois isso elimina o campo",
+    "Aguardar o fim da sequência em curso"
+   ],
+   "correta": 0,
+   "explicacao": "O campo continua ligado mesmo sem sequência. A equipe com material ferromagnético transforma o socorro em acidente. O quench demora mais de um minuto e traz risco de asfixia; reserva-se a pessoa presa ao magneto.",
+   "ref": "ACR 2020 (doi:10.1002/jmri.26880)"
+  },
+  {
+   "enunciado": "Paciente com TFG de 18 mL/min precisa de RM com contraste para estadiamento hepático. A melhor conduta, segundo as evidências atuais, é:",
+   "opcoes": [
+    "Usar agente do grupo II, na dose padrão",
+    "Contraindicar qualquer gadolínio",
+    "Usar agente linear do grupo I em meia dose",
+    "Fazer diálise antes de decidir a indicação",
+    "Trocar por TC sem contraste"
+   ],
+   "correta": 0,
+   "explicacao": "Com agentes do grupo II, nenhum caso foi observado em 4.931 administrações nessa população. Iniciar diálise só por isso não é indicado; em quem já faz, convém coordenar o horário.",
+   "ref": "Weinreb 2021 (doi:10.1148/radiol.2020202903)"
+  },
+  {
+   "enunciado": "O pulso de 180° do spin-eco recupera a coerência perdida por:",
+   "opcoes": [
+    "Defeito fixo do campo",
+    "Difusão da água",
+    "Interação spin-spin",
+    "Recuperação longitudinal",
+    "Fluxo turbulento"
+   ],
+   "correta": 0,
+   "explicacao": "Só defeitos constantes no tempo são revertidos. Difusão, interação entre spins e turbulência são aleatórias; daí o T2 ser a perda que permanece no spin-eco, e o T2∗ no GRE.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "Pele da panturrilha com queimadura após RM de pelve em 3 T, sem objetos metálicos. As panturrilhas estavam encostadas. O mecanismo é:",
+   "opcoes": [
+    "Corrente induzida por RF no corpo",
+    "Atração do campo estático sobre a pele",
+    "Estímulo nervoso dos gradientes",
+    "Resfriamento pelo hélio",
+    "Energia ionizante acumulada"
+   ],
+   "correta": 0,
+   "explicacao": "Contato pele com pele fecha um circuito condutor, com aquecimento no ponto de contato. Previne-se com acolchoamento entre as partes e cabos sem alças. RM não usa radiação ionizante.",
+   "ref": "ACR 2020 (doi:10.1002/jmri.26880)"
+  },
+  {
+   "enunciado": "Qual a principal vantagem física de um equipamento moderno de 0,55 T em paciente com prótese?",
+   "opcoes": [
+    "Menor distorção por suscetibilidade e menor SAR",
+    "Maior SNR que a de 3 T",
+    "Maior separação espectral entre água e gordura",
+    "T1 mais longo dos tecidos",
+    "Ausência de risco de projétil"
+   ],
+   "correta": 0,
+   "explicacao": "Suscetibilidade e SAR caem com o campo. SNR e separação entre água e gordura também diminuem, o que exige sequências ajustadas para suprimir gordura. O magneto ainda atrai objetos.",
+   "ref": "Khodarahmi 2023 (doi:10.1097/RLI.0000000000000912)"
+  },
+  {
+   "enunciado": "Na angio-RM com contraste, o centro do espaço k foi adquirido antes da chegada do bolo. O resultado é:",
+   "opcoes": [
+    "Artérias com pouco sinal e bordas realçadas",
+    "Artérias com sinal uniforme e sem ruído",
+    "Contaminação venosa intensa",
+    "Dobra na direção de frequência",
+    "Supressão completa da gordura"
+   ],
+   "correta": 0,
+   "explicacao": "O contraste global depende do centro. Se o gadolínio só está presente na periferia, realçam-se as bordas. Adquirir o centro tarde demais, ao contrário, causa contaminação venosa.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  },
+  {
+   "enunciado": "Linha escura fina no centro da medula cervical, paralela às bordas, em T2 sagital com 128 passos de fase, desaparece com 256 passos. Trata-se de:",
+   "opcoes": [
+    "Artefato de truncamento",
+    "Siringomielia",
+    "Pulsação do líquor",
+    "Zíper por radiofrequência externa",
+    "Volume parcial do disco"
+   ],
+   "correta": 0,
+   "explicacao": "Poucos passos de fase não representam bem a transição brusca entre líquor e medula. A mudança com a matriz é o dado que separa o artefato da siringomielia.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 7"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Frequência de Larmor do hidrogênio",
+   "resposta": "42,58 MHz por tesla."
+  },
+  {
+   "enunciado": "Definição de T1",
+   "resposta": "Tempo para recuperar 63% da magnetização longitudinal."
+  },
+  {
+   "enunciado": "Definição de T2",
+   "resposta": "Tempo para a magnetização transversal cair a 37%."
+  },
+  {
+   "enunciado": "Diferença entre T2 e T2∗",
+   "resposta": "T2∗ inclui a heterogeneidade do campo e é sempre menor."
+  },
+  {
+   "enunciado": "TR e TE em T1",
+   "resposta": "Ambos curtos."
+  },
+  {
+   "enunciado": "TR e TE em T2",
+   "resposta": "Ambos longos."
+  },
+  {
+   "enunciado": "TI para anular um tecido",
+   "resposta": "0,69 × T1."
+  },
+  {
+   "enunciado": "O que contém o centro do espaço k?",
+   "resposta": "Contraste e a maior parte do sinal."
+  },
+  {
+   "enunciado": "O que contém a periferia do espaço k?",
+   "resposta": "Bordas e detalhe."
+  },
+  {
+   "enunciado": "Direção dos fantasmas de movimento",
+   "resposta": "Fase."
+  },
+  {
+   "enunciado": "Direção do desvio químico",
+   "resposta": "Frequência."
+  },
+  {
+   "enunciado": "Oposição de fase em 1,5 T e 3 T",
+   "resposta": "Cerca de 2,3 ms e 1,15 ms."
+  },
+  {
+   "enunciado": "Restrição verdadeira à difusão",
+   "resposta": "Sinal alto em b alto e ADC baixo."
+  },
+  {
+   "enunciado": "Dobrar NEX muda a SNR em",
+   "resposta": "+41%, com o dobro do tempo."
+  },
+  {
+   "enunciado": "Relação da SAR com o campo",
+   "resposta": "Proporcional ao quadrado de B0."
+  },
+  {
+   "enunciado": "Ângulo mágico",
+   "resposta": "Cerca de 55°, visível em TE curto."
+  },
+  {
+   "enunciado": "Linha de 5 gauss equivale a",
+   "resposta": "0,5 mT."
+  },
+  {
+   "enunciado": "Quando acionar o quench?",
+   "resposta": "Pessoa presa ao magneto com risco de vida."
+  },
+  {
+   "enunciado": "Risco de FNS com agentes do grupo II em TFG < 30",
+   "resposta": "Muito baixo: nenhum caso em 4.931 administrações."
+  }
+ ]
+}

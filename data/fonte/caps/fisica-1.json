@@ -1,0 +1,393 @@
+{
+ "visao": "#### Por que começar pelo feixe\nQuase toda decisão técnica em radiografia, fluoroscopia, mamografia e tomografia é uma escolha sobre três coisas: **quantos fótons** saem do tubo, **com que energia** saem e **quantos deles carregam informação** ao chegar ao detector. Este capítulo percorre o caminho do elétron ao detector e termina com as consequências práticas de mexer em cada botão da mesa de comando.\n\n#### Radiação, energia e ionização\n- A radiação eletromagnética se propaga em fótons cuja energia é proporcional à frequência e inversamente proporcional ao comprimento de onda.\n- É **ionizante** quando a energia basta para arrancar um elétron orbital. Raios X e raios gama são ionizantes; radiofrequência, micro-ondas e luz visível não são.\n- Raios X e raios gama têm a mesma natureza. O que muda é a **origem**: os raios X nascem na eletrosfera ou na frenagem de elétrons; os gama, no núcleo.\n- O **elétron-volt (eV)** é a energia ganha por um elétron acelerado por 1 V (1,6 × 10⁻¹⁹ J). Um tubo operado a 80 kV acelera elétrons até 80 keV, e nenhum fóton do feixe passa de 80 keV.\n- Atenção à notação: **kV** é a tensão aplicada ao tubo; **keV** é a energia de um fóton ou de um elétron.\n\n#### Como o tubo produz raios X\nO filamento do **catodo** (negativo) é aquecido e libera elétrons por emissão termoiônica. A alta tensão os acelera, no vácuo, contra o **anodo** (positivo). No alvo, cerca de **99% da energia vira calor** e só 1% vira raios X. Essa proporção explica o tungstênio (alto ponto de fusão, 3.422 °C, e Z = 74), o anodo giratório, o óleo ao redor da ampola e as curvas de carga térmica do fabricante.\n\nDois processos formam o espectro:\n- **Radiação de frenagem (bremsstrahlung):** o elétron é desviado e desacelerado pelo campo do núcleo e perde qualquer fração da sua energia. O resultado é um espectro **contínuo**, de zero até o valor do kV. É a maior parte do feixe em radiologia geral.\n- **Radiação característica:** o elétron incidente arranca um elétron da camada K; outro, de camada mais externa, ocupa a vaga e a diferença de energia sai como fóton de valor **fixo, próprio do material do alvo**. No tungstênio, as linhas K ficam em torno de 58 a 59 keV e 67 a 69 keV, mas só aparecem quando o kV **supera a energia de ligação da camada K, 69,5 keV**.\n\nA energia média do feixe fica entre um terço e metade da energia máxima: um feixe de 100 kV tem energia média entre cerca de 35 e 50 keV, conforme a filtração.\n\n@img fis_espectro_fatores.jpg | Espectros de um tubo de tungstênio calculados por modelo físico. Aumentar o kV eleva a quantidade e a energia; aumentar o mAs só multiplica a quantidade; filtrar retira sobretudo os fótons de baixa energia. | SpacedRad | esquema próprio\n\n#### Quantidade e qualidade do feixe\n| Fator | Quantidade | Energia média | Contraste do objeto |\n| --- | --- | --- | --- |\n| ↑ kV | ↑ (aproximadamente com kV²) | ↑ | ↓ |\n| ↑ mAs | ↑ (proporcional) | não muda | não muda |\n| ↑ filtração | ↓ | ↑ | ↓ |\n| ↑ Z do alvo | ↑ | ↑ | ↓ |\n| Gerador de alta frequência (menor ondulação) | ↑ | ↑ | ↓ |\n| ↑ distância | ↓ (inverso do quadrado) | não muda | não muda |\n\n- **Regra dos 15%:** entre 60 e 100 kV, subir o kV em 15% permite reduzir o mAs à metade mantendo o sinal no detector. O ganho maior que o previsto pelo kV² vem da melhor penetração no paciente. A pele recebe menos dose e o contraste cai.\n- **Camada semirredutora (CSR):** espessura de material que reduz a intensidade à metade. É a medida prática da **qualidade** do feixe. Para feixe monoenergético, CSR = 0,693/μ. No feixe real, a segunda CSR é **maior** que a primeira, porque o feixe endurece ao atravessar o material.\n- **Endurecimento:** os fótons de baixa energia são removidos primeiro, e a energia média do que sobra sobe. É o objetivo do filtro de alumínio ou cobre na saída do tubo e, no paciente, a causa das faixas escuras entre as rochas temporais na TC.\n\n#### Foco, anodo e geometria\n- **Foco linear:** a face inclinada do anodo (cerca de 7° a 20°) faz a faixa bombardeada ser larga, o que distribui calor, enquanto sua projeção em direção ao paciente é pequena, o que preserva a nitidez. Quanto menor o ângulo, menor o foco efetivo e maior o efeito anódico.\n- **Foco fino ou grosso:** o fino (cerca de 0,6 mm em radiografia; 0,1 mm na ampliação em mamografia) dá detalhe, mas suporta pouco mA. O grosso (1 a 2 mm) aceita mA alto e tempos curtos, úteis quando o paciente não para.\n- **Efeito anódico (heel):** os fótons que saem rente à face do anodo atravessam mais material do alvo. O feixe é **mais intenso do lado do catodo**. Na prática, a parte mais espessa fica sob o catodo: base do tórax, quadril na radiografia do fêmur e parede torácica na mamografia. O efeito aumenta com ângulo de anodo pequeno, campo grande e distância foco-detector curta.\n\n@img fis_foco_heel.jpg | À esquerda, a inclinação do anodo permite foco real grande e foco efetivo pequeno. À direita, o feixe é menos intenso no lado do anodo porque ali percorre mais metal. | SpacedRad | esquema próprio\n\n- **Ampliação:** M = distância foco-detector ÷ distância foco-objeto.\n- **Penumbra (borramento geométrico):** foco × (M − 1). Diminui com foco menor, objeto encostado no detector e distância foco-detector maior. Por isso o tórax é feito a 1,80 m em PA: menos ampliação cardíaca e menos penumbra.\n\n@img fis_penumbra.jpg | A penumbra (vermelho) cresce com o tamanho do foco e com a distância entre objeto e detector. | SpacedRad | esquema próprio\n\n#### Interação dos raios X com o paciente\n- **Efeito fotoelétrico:** o fóton é totalmente **absorvido** por um elétron de camada interna. A probabilidade varia com **Z³/E³** (aproximação). É a base do contraste entre osso, partes moles e agentes de contraste, e também deposita toda a energia no paciente.\n- **Efeito Compton:** o fóton colide com um elétron de camada externa, perde parte da energia e **muda de direção**. Praticamente **não depende de Z**; depende da densidade eletrônica e cai devagar com a energia. É a fonte da radiação espalhada, que tira contraste da imagem e irradia a equipe.\n- **Rayleigh (coerente):** desvio sem perda de energia nem ionização. Contribuição pequena, relevante apenas em baixas energias.\n- **Produção de pares:** exige mais de 1,022 MeV e não ocorre em radiodiagnóstico. Não confundir com a **aniquilação** pósitron-elétron, base do PET, que é o processo inverso.\n\nEm água e partes moles, o fotoelétrico e o Compton se igualam perto de **25 a 30 keV**; no osso, perto de 50 a 55 keV. Isso explica por que a mamografia usa feixes de baixa energia e por que a radiografia de tórax em 120 kV mostra pouco contraste entre osso e pulmão, o que é desejável para ver através das costelas.\n\n@img fis_atenuacao.jpg | À esquerda, a contribuição de cada processo na água. À direita, o salto da borda K do iodo (33,2 keV) e do bário (37,4 keV), que sustenta seu uso como contraste. | SpacedRad | esquema próprio\n\n**Borda K:** quando a energia do fóton passa a energia de ligação da camada K, a absorção fotoelétrica salta. A escolha do kV em estudos com iodo busca colocar boa parte do espectro logo acima de 33,2 keV: por isso a angio-TC em 80 a 100 kV realça mais do que em 120 kV.\n\n#### Atenuação e formação do contraste\nA intensidade transmitida segue **I = I₀·e^(−μx)**, em que μ é o coeficiente de atenuação linear e x a espessura. μ depende da energia, da densidade e do número atômico. Um exemplo do livro-base: em 50 keV, a gordura tem μ ≈ 0,19 cm⁻¹ e o osso ≈ 0,57 cm⁻¹; já em 20 keV, tecido fibroglandular (0,80) e carcinoma (0,85) são quase iguais, razão pela qual a mamografia precisa de energia muito baixa.\n\nA cada CSR de tecido (cerca de 3 cm de partes moles em 50 keV) sobra metade do feixe. Um abdome de 21 cm equivale a sete CSR: passa menos de 1% do feixe. Alguns centímetros a mais no paciente têm custo exponencial em dose.\n\n#### Controle da radiação espalhada\n- **Colimar** é a primeira medida: reduz o volume irradiado, a dose e o espalhamento ao mesmo tempo. É a única que melhora o contraste **reduzindo** a dose.\n- **Grade antidifusora:** lâminas de chumbo alinhadas ao foco. Sua **razão** é a altura das lâminas dividida pela distância entre elas (h/D). Quanto maior a razão, mais espalhamento removido, mais mAs necessário e menor a tolerância a desalinhamento.\n\n| Razão da grade | Fator de aumento do mAs | Espalhada transmitida | Primária transmitida |\n| --- | --- | --- | --- |\n| 5:1 | 2 | ≈ 18% | ≈ 75% |\n| 8:1 | 4 | ≈ 10% | ≈ 70% |\n| 12:1 | 5 | ≈ 5% | ≈ 68% |\n\n- Indicação usual: espessura acima de cerca de 12 cm ou técnica acima de 70 kV. Extremidades e crianças pequenas dispensam grade.\n- No leito, preferem-se grades de razão baixa (6:1), que toleram melhor o desalinhamento. Grade fora da distância focal, inclinada, descentrada ou invertida corta o feixe primário: é o **corte de grade**, visto como perda de sinal em um lado ou nos dois lados da imagem.\n- **Espaço de ar (air gap):** afastar o detector faz parte do espalhamento não alcançá-lo, ao custo de ampliação.\n\n#### Controle automático de exposição (CAE)\nCâmaras colocadas entre o paciente e o detector encerram a exposição quando o sinal desejado é alcançado. O CAE ajusta o **mAs**, não corrige posicionamento: câmara sob o mediastino em vez do pulmão superexpõe o campo; prótese sobre a câmara prolonga a exposição; câmara fora do paciente termina cedo demais.\n\n#### Gerador, potência e carga térmica\nO gerador eleva a tensão da rede (127 a 380 V) para dezenas de milhares de volts e retifica a corrente, para que os elétrons corram apenas do catodo para o anodo. A **ondulação (ripple)** é a variação da tensão durante a exposição: 100% nos monofásicos, cerca de 13% nos trifásicos de seis pulsos, 4% nos de doze pulsos e abaixo de 1% nos de **alta frequência**, hoje o padrão. Menor ondulação significa tensão média mais próxima do pico, com mais fótons e feixe mais penetrante para o mesmo kV e o mesmo mAs. Por isso uma técnica não pode ser copiada de um aparelho antigo para um de alta frequência sem ajuste.\n\n- **Potência** (kW) = kV × mA ÷ 1.000 em gerador de tensão constante. Um gerador de 80 kW fornece 1.000 mA em 80 kV ou 640 mA em 125 kV.\n- O limite de cada disparo depende da combinação de kV, mA, tempo e tamanho do foco. Foco grosso, anodo mais rápido (3.000 a 10.000 rotações por minuto) e ângulo que permita faixa focal maior elevam esse limite.\n- O pré-aquecimento (warm-up) no início do dia evita choque térmico e trincas no anodo. O equipamento bloqueia o disparo quando os sensores indicam calor acima do seguro.\n- A carcaça de chumbo contém a **radiação de fuga**, e o óleo isola e retira calor.\n\n#### Da técnica ao resultado: como raciocinar diante de uma imagem ruim\n| Achado | Causas prováveis | Correção |\n| --- | --- | --- |\n| Granulado em toda a imagem | Poucos fótons no detector: mAs baixo, paciente espesso, câmara do CAE descoberta | Elevar mAs ou kV, rever a câmara |\n| Imagem cinza, sem contraste | Espalhamento: campo aberto, sem grade, kV alto | Colimar, usar grade, rever o kV |\n| Bordas borradas em uma direção | Movimento | Encurtar o tempo com mA maior ou kV mais alto |\n| Bordas borradas em todas as direções | Foco grosso, objeto afastado do detector | Foco fino, aproximar o detector |\n| Perda de sinal em um lado | Corte de grade ou, mais raramente, efeito anódico mal posicionado | Centrar e alinhar o feixe |\n\nA decisão entre elevar mAs ou kV tem custo diferente. Mais **mAs** reduz o ruído sem alterar o contraste, com aumento proporcional da dose. Mais **kV** reduz o ruído com menor acréscimo de dose na pele, mas tira contraste. Em detector digital, parte do contraste perdido é recuperada no processamento, e por isso técnicas de kV um pouco mais alto costumam ser vantajosas em regiões espessas.\n\n#### Pérolas\n- mAs muda a quantidade; kV muda quantidade e qualidade; filtração troca quantidade por qualidade.\n- Linha K do tungstênio não aparece em exame feito a 65 kV.\n- Fotoelétrico dá contraste e dose; Compton dá névoa e expõe a equipe.\n- Lado espesso do paciente, lado do catodo.\n- Dobrar a distância reduz a intensidade a um quarto; colimar é a medida que melhora imagem e dose juntas.",
+ "novidades": "#### Radiografia de campo escuro (dark-field)\nAlém da atenuação, é possível formar imagem com o espalhamento de pequeno ângulo gerado pelas interfaces ar-tecido dos alvéolos, com auxílio de grades de interferometria. O pulmão normal aparece com sinal alto, e a destruição alveolar reduz esse sinal. Na primeira experiência em pacientes com deficiência de alfa-1-antitripsina (quatro casos), o método mostrou a extensão e as diferenças regionais do enfisema, com dose bem menor que a da TC. Continua em pesquisa (Zimmermann, Eur Radiol Exp 2022; Hatabu, Radiology 2022).\n#### Grade virtual: correção de espalhamento por software\nEm radiografias de tórax no leito sem grade física, a correção por software melhorou a qualidade percebida pelos radiologistas. Razões simuladas até 13:1 foram consideradas aconselháveis; em 17:1 e 20:1 houve prejuízo na representação de costelas e coluna (Gossye, Invest Radiol 2022). Na pelve, o recurso superou a imagem sem grade e abriu espaço para reduzir dose, mas a grade física manteve notas melhores com a mesma carga do tubo (Gossye, J Appl Clin Med Phys 2024). O software reduz o efeito visual do espalhamento, mas não recupera a relação sinal-ruído perdida.\n#### Blindagem de contato no paciente\nO consenso europeu de 2022 acompanhou entidades americanas e britânicas ao desaconselhar o uso rotineiro de protetores plumbíferos sobre o paciente na maioria dos exames: com detectores digitais e CAE, o ganho é pequeno e o protetor dentro do campo pode elevar a dose ou esconder anatomia (Hiles, 2022). No Brasil, a RDC 611/2022 ainda trata do tema de forma própria; ver o capítulo de Proteção radiológica.",
+ "referencias": "- Livro-base: Colégio Brasileiro de Radiologia e Associação Brasileira de Física Médica. Bases Físicas e Tecnológicas em Diagnóstico por Imagem: Física Médica para Residentes. 2022, capítulo 1.\n- Zimmermann GS, Fingerle AA, Renger B, et al. Dark-field chest x-ray imaging: first experience in patients with alpha1-antitrypsin deficiency. Eur Radiol Exp 2022. doi:10.1186/s41747-022-00263-3\n- Hatabu H, Madore B. Dark-field chest radiography in the detection of emphysema. Radiology 2022. doi:10.1148/radiol.212910\n- Gossye T, Buytaert D, Smeets PV, et al. Evaluation of Virtual Grid processed clinical chest radiographs. Invest Radiol 2022;57:585-591. doi:10.1097/RLI.0000000000000876\n- Gossye T, Buytaert D, Smeets PV, et al. Evaluation of Virtual Grid processed clinical pelvic radiographs. J Appl Clin Med Phys 2024;25:e14353. doi:10.1002/acm2.14353\n- Hiles P, Gilligan P, Damilakis J, et al. European consensus on patient contact shielding. Phys Med 2022;96:198-203. doi:10.1016/j.ejmp.2021.12.006\n- Curvas e espectros das figuras: calculados com os pacotes abertos SpekPy (espectros) e xraydb (coeficientes de atenuação).",
+ "figuras": [],
+ "links": [
+  {
+   "titulo": "Zimmermann 2022: campo escuro",
+   "url": "https://doi.org/10.1186/s41747-022-00263-3",
+   "nota": "Acesso aberto"
+  },
+  {
+   "titulo": "Gossye 2022: grade virtual no tórax",
+   "url": "https://doi.org/10.1097/RLI.0000000000000876",
+   "nota": "Investigative Radiology"
+  },
+  {
+   "titulo": "Hiles 2022: blindagem de contato",
+   "url": "https://doi.org/10.1016/j.ejmp.2021.12.006",
+   "nota": "Consenso europeu"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "Os dois feixes da figura saíram do mesmo tubo. O que foi alterado do feixe 1 para o feixe 2?",
+   "opcoes": [
+    "A filtração aumentou, com o mesmo kV e o mesmo mAs",
+    "O kV foi reduzido, com o mesmo mAs e a mesma filtração",
+    "O mAs foi reduzido à metade, com o mesmo kV e a mesma filtração",
+    "O alvo de tungstênio foi trocado por um de molibdênio",
+    "O kV aumentou, com redução compensatória do mAs"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_espectros.jpg",
+    "fonte": "",
+    "credito": "SpacedRad",
+    "licenca": "esquema próprio",
+    "alt": "Gráfico de fluência por energia com dois espectros de raios X"
+   },
+   "explicacao": "A energia máxima é igual nos dois (mesmo kV) e as linhas características estão no mesmo lugar (mesmo alvo). A curva perdeu principalmente os fótons de baixa energia e a média se deslocou para a direita, assinatura da filtração. Reduzir só o mAs diminuiria toda a curva na mesma proporção.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Os espectros dos tubos 1 e 2 foram obtidos com alvo de tungstênio. Por que os picos aparecem apenas no tubo 2?",
+   "opcoes": [
+    "O tubo 1 opera abaixo da energia de ligação da camada K do alvo",
+    "O tubo 1 tem filtração maior, que absorve seletivamente as linhas K",
+    "O mAs do tubo 1 é insuficiente para produzir radiação característica",
+    "O tubo 1 tem anodo fixo, que não emite radiação característica",
+    "Os picos do tubo 2 vêm do espalhamento Compton no filtro de alumínio"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_linhas_k.jpg",
+    "fonte": "",
+    "credito": "SpacedRad",
+    "licenca": "esquema próprio",
+    "alt": "Dois espectros de raios X, um terminando em 65 keV e outro em 110 keV, este com picos estreitos"
+   },
+   "explicacao": "Para gerar as linhas K do tungstênio é preciso arrancar um elétron da camada K, cuja energia de ligação é 69,5 keV. Em 65 kV nenhum elétron incidente tem essa energia, seja qual for o mAs. Filtro e tipo de anodo não eliminam seletivamente essas linhas.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Uma radiografia de joelho com 60 kV e 20 mAs ficou com sinal adequado, mas o paciente se move. Pela regra dos 15%, qual técnica mantém sinal semelhante no detector com metade do tempo?",
+   "opcoes": [
+    "69 kV e 10 mAs",
+    "75 kV e 20 mAs",
+    "60 kV e 10 mAs",
+    "69 kV e 40 mAs",
+    "51 kV e 40 mAs"
+   ],
+   "correta": 0,
+   "explicacao": "Subir o kV em 15% (60 para 69) permite dividir o mAs por dois; com o mesmo mA, o tempo cai à metade. 60 kV e 10 mAs subexpõe. 51 kV e 40 mAs também manteria o sinal, mas dobraria o tempo.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Mantidos todos os demais parâmetros, o kV passa de 70 para 80. O aumento aproximado da intensidade do feixe na saída do tubo é de:",
+   "opcoes": [
+    "31%",
+    "14%",
+    "50%",
+    "7%",
+    "100%"
+   ],
+   "correta": 0,
+   "explicacao": "A intensidade varia aproximadamente com o quadrado do kV: (80/70)² = 1,31. O valor de 14% seria a variação linear. No detector, atrás do paciente, o aumento é ainda maior, porque o feixe também penetra mais.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Um feixe tem primeira CSR de 3 mm de alumínio. Após atravessar 3 mm, mede-se a espessura adicional que reduz a intensidade novamente à metade. O valor esperado é:",
+   "opcoes": [
+    "Maior que 3 mm, porque o feixe ficou mais duro",
+    "Igual a 3 mm, porque a CSR depende só do material",
+    "Menor que 3 mm, porque restam menos fótons",
+    "Igual a 1,5 mm, porque a atenuação é exponencial"
+   ],
+   "correta": 0,
+   "explicacao": "O feixe diagnóstico é polienergético. Os primeiros milímetros removem mais fótons de baixa energia, a energia média sobe e a segunda CSR é maior que a primeira. Seriam iguais apenas em feixe monoenergético. A razão entre as duas (homogeneidade) mede o quanto o feixe é polienergético.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Na figura, que mostra a água, a curva 2 corresponde ao processo que:",
+   "opcoes": [
+    "Predomina no radiodiagnóstico e quase não depende de Z",
+    "Varia com o cubo de Z e responde pelo contraste ósseo",
+    "Exige fótons acima de 1,022 MeV para ocorrer",
+    "Desvia o fóton sem transferir energia ao meio",
+    "Absorve integralmente o fóton em um elétron da camada K"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_interacoes.jpg",
+    "fonte": "",
+    "credito": "SpacedRad",
+    "licenca": "esquema próprio",
+    "alt": "Três curvas de coeficiente de atenuação da água em função da energia"
+   },
+   "explicacao": "A curva 2, quase plana e dominante acima de cerca de 28 keV, é o Compton. A curva 1, que cai abruptamente com a energia, é o fotoelétrico (alternativas sobre Z³ e absorção total). A curva 3 é o espalhamento coerente, sem perda de energia. A produção de pares não aparece nessa faixa.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "O material X da figura será usado como contraste em uma angiotomografia. Que ajuste explora melhor a característica mostrada, para o mesmo paciente magro?",
+   "opcoes": [
+    "Reduzir para 80 a 100 kV, com ajuste do mAs",
+    "Elevar de 120 para 140 kV, mantendo o mAs",
+    "Acrescentar filtro de cobre e manter 120 kV",
+    "Dobrar o mAs, mantendo 120 kV",
+    "Reduzir o tempo de rotação, mantendo 120 kV"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_borda_k.jpg",
+    "fonte": "",
+    "credito": "SpacedRad",
+    "licenca": "esquema próprio",
+    "alt": "Curvas de atenuação da água e de um material X com salto próximo de 33 keV"
+   },
+   "explicacao": "O salto em 33,2 keV identifica o iodo. Reduzir o kV aproxima a energia média do feixe da borda K e aumenta a atenuação do iodo, com mais realce ou menos volume de contraste. Elevar o kV ou filtrar afasta o feixe da borda. O mAs altera o ruído, não a atenuação do iodo.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Na radiografia AP do fêmur, como posicionar o tubo para obter imagem mais homogênea com um único disparo?",
+   "opcoes": [
+    "Catodo voltado para o quadril",
+    "Anodo voltado para o quadril",
+    "Catodo voltado para a face medial da coxa",
+    "Eixo do tubo perpendicular ao fêmur, com foco fino",
+    "Anodo voltado para o quadril, com distância foco-detector maior"
+   ],
+   "correta": 0,
+   "explicacao": "Pelo efeito anódico, a intensidade é maior no lado do catodo, que deve ficar sobre a região mais espessa. Com o anodo no quadril, a parte espessa receberia menos radiação. Aumentar a distância atenua o efeito, em vez de aproveitá-lo.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Um serviço troca o tubo por outro com ângulo de anodo de 7°, antes de 15°, mantendo o mesmo foco real. Qual a consequência?",
+   "opcoes": [
+    "Foco efetivo menor e efeito anódico mais acentuado",
+    "Foco efetivo maior e efeito anódico menos acentuado",
+    "Foco efetivo menor e campo útil maior na mesma distância",
+    "Mesmo foco efetivo e maior produção de radiação característica",
+    "Foco efetivo maior e melhor dissipação de calor"
+   ],
+   "correta": 0,
+   "explicacao": "O foco efetivo é a projeção do foco real: quanto menor o ângulo, menor a projeção. Em contrapartida, os fótons do lado do anodo atravessam mais material, o efeito heel aumenta e o campo útil diminui na mesma distância.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Foco de 1,0 mm, distância foco-detector de 100 cm e objeto a 20 cm do detector. A penumbra e a ampliação são, aproximadamente:",
+   "opcoes": [
+    "0,25 mm e 1,25",
+    "0,20 mm e 1,20",
+    "0,25 mm e 0,80",
+    "1,25 mm e 1,25",
+    "0,80 mm e 5,00"
+   ],
+   "correta": 0,
+   "explicacao": "A distância foco-objeto é 80 cm, então M = 100/80 = 1,25. Penumbra = foco × (M − 1) = 0,25 mm. Quem usa 20/100 obtém 0,20, erro comum.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Mulher de 60 anos em que se deseja avaliar o índice cardiotorácico. A radiografia PA a 1,80 m é preferida à AP no leito a 1,00 m porque:",
+   "opcoes": [
+    "A maior distância e a proximidade do coração ao detector reduzem a ampliação",
+    "A maior distância aumenta a energia média do feixe que chega ao paciente",
+    "O feixe PA dispensa grade, o que reduz a ampliação cardíaca",
+    "A incidência AP usa foco fino, que amplia as estruturas anteriores",
+    "A distância de 1,80 m elimina a radiação espalhada"
+   ],
+   "correta": 0,
+   "explicacao": "M = distância foco-detector ÷ distância foco-objeto. No PA, o coração (anterior) fica junto do detector e o foco está longe: M se aproxima de 1. A distância não altera a energia do feixe nem elimina o espalhamento, e o foco não muda a ampliação.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Radiografia de tórax no leito com grade focada 12:1. A imagem mostra perda progressiva de sinal em direção a um lado, sem alteração clínica que a explique. Qual a causa mais provável?",
+   "opcoes": [
+    "Corte de grade por angulação ou descentralização do feixe",
+    "Efeito anódico, por catodo voltado para o lado mais claro",
+    "Interferência entre a frequência da grade e a do detector",
+    "Falha de um módulo de leitura do detector",
+    "Subexposição por kV baixo"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_cutoff.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_%28PA%29_chest_radiograph_%28X-ray%29.jpg",
+    "credito": "Mikael Häggström (imagem original); simulação da SpacedRad",
+    "licenca": "CC0",
+    "alt": "Radiografia de tórax em que um dos lados está progressivamente mais claro"
+   },
+   "explicacao": "Grades de razão alta toleram pouco o desalinhamento. Com o feixe inclinado ou descentrado, as lâminas absorvem o feixe primário de forma assimétrica. O efeito anódico deixaria mais exposto (mais escuro) o lado do catodo. O moiré gera padrão de linhas; falha de módulo tem limites retos; kV baixo afeta todo o campo.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Para radiografar a coluna lombar, a grade 5:1 foi trocada por 12:1 e o CAE está ligado. Segundo os fatores de Bucky típicos (2 e 5), o que ocorre com a dose de entrada na pele?",
+   "opcoes": [
+    "Aumenta cerca de 2,5 vezes",
+    "Aumenta cerca de 5 vezes",
+    "Não se altera, pois o CAE compensa",
+    "Diminui, porque há menos espalhamento",
+    "Aumenta cerca de 10 vezes"
+   ],
+   "correta": 0,
+   "explicacao": "O CAE mantém constante o sinal no detector, e para isso eleva o mAs. A relação entre os fatores é 5/2 = 2,5. O valor 5 compara com ausência de grade. O contraste melhora, mas a dose sobe.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Qual medida melhora o contraste da radiografia e, ao mesmo tempo, reduz a dose efetiva do paciente?",
+   "opcoes": [
+    "Colimar o campo à região de interesse",
+    "Usar grade de razão mais alta",
+    "Reduzir o kV e compensar com mAs",
+    "Aumentar o espaço de ar entre paciente e detector",
+    "Trocar o foco grosso pelo fino"
+   ],
+   "correta": 0,
+   "explicacao": "A colimação reduz o volume irradiado, portanto a dose e o espalhamento. Grade e kV menor melhoram o contraste, mas aumentam a dose. O espaço de ar reduz o espalhamento com ampliação e, em geral, mais exposição. O foco afeta a nitidez, não o contraste.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Paciente com prótese total de quadril metálica posicionada exatamente sobre a câmara ativa do CAE. O resultado esperado na radiografia da pelve é:",
+   "opcoes": [
+    "Exposição prolongada, com dose maior que a necessária",
+    "Interrupção precoce, com imagem ruidosa",
+    "Exposição normal, pois o CAE desconsidera metal",
+    "Redução automática do kV e do mA",
+    "Alteração apenas do contraste, sem mudança da dose"
+   ],
+   "correta": 0,
+   "explicacao": "O metal impede a chegada de fótons à câmara, que mantém o feixe ligado até atingir o sinal programado ou o tempo de segurança. A interrupção precoce ocorre quando a câmara fica descoberta. Convém escolher outra câmara ou técnica manual.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Quantas camadas semirredutoras são necessárias para reduzir a intensidade de um feixe monoenergético a menos de 1% do valor inicial?",
+   "opcoes": [
+    "7",
+    "5",
+    "10",
+    "2",
+    "100"
+   ],
+   "correta": 0,
+   "explicacao": "Após n CSR restam (1/2)ⁿ. Com 6 CSR restam 1,56%; com 7, 0,78%. É a mesma conta que explica por que um abdome de cerca de 21 cm (sete CSR de 3 cm em 50 keV) transmite menos de 1% do feixe.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Em 60 keV, a diferença de atenuação entre músculo e gordura decorre principalmente de:",
+   "opcoes": [
+    "Diferença de densidade, pois o Compton predomina",
+    "Diferença de Z, pois o fotoelétrico predomina",
+    "Diferença de espalhamento coerente entre os tecidos",
+    "Produção de pares, mais frequente no músculo",
+    "Borda K do cálcio presente no músculo"
+   ],
+   "correta": 0,
+   "explicacao": "Nessa energia, em partes moles, a interação dominante é o Compton, quase independente de Z e proporcional à densidade (número de elétrons por volume). O fotoelétrico comanda o contraste entre partes moles apenas em energias baixas, como na mamografia. A borda K do cálcio fica em 4 keV.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "A 1 m do foco, a taxa de kerma no ar é 80 µGy/s. O receptor é movido para 2 m, com a mesma técnica. Para manter a exposição do receptor, o mAs deve ser multiplicado por:",
+   "opcoes": [
+    "4",
+    "2",
+    "1,4",
+    "8",
+    "0,25"
+   ],
+   "correta": 0,
+   "explicacao": "Pela lei do inverso do quadrado, dobrar a distância reduz a intensidade a um quarto (20 µGy/s), e o mAs precisa quadruplicar. O fator 2 supõe relação linear.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 1"
+  },
+  {
+   "enunciado": "Um colega afirma que a grade virtual por software torna desnecessária a grade física em qualquer exame. Com base nos estudos em tórax e pelve, a resposta correta é:",
+   "opcoes": [
+    "O software supera a ausência de grade, mas perde da física na pelve",
+    "O software foi equivalente à grade física em todas as regiões estudadas",
+    "Quanto maior a razão simulada, melhor a imagem, sem limite prático",
+    "O software piorou as imagens de tórax feitas no leito sem grade",
+    "O software dispensa a colimação, pois recupera o sinal-ruído perdido"
+   ],
+   "correta": 0,
+   "explicacao": "No tórax de UTI, razões simuladas até 13:1 foram úteis, mas 17:1 e 20:1 prejudicaram costelas e coluna. Na pelve, a correção superou a imagem sem grade, e a grade física permaneceu superior com a mesma carga. O software não recupera a relação sinal-ruído.",
+   "ref": "Gossye 2022 (doi:10.1097/RLI.0000000000000876) e 2024 (doi:10.1002/acm2.14353)"
+  },
+  {
+   "enunciado": "Na radiografia de campo escuro, a região pulmonar com enfisema aparece com sinal reduzido porque:",
+   "opcoes": [
+    "Há menos interfaces ar-tecido para produzir espalhamento de pequeno ângulo",
+    "A maior quantidade de ar atenua mais os raios X",
+    "O efeito fotoelétrico diminui na presença de ar",
+    "O enfisema endurece o feixe e satura o detector",
+    "As grades de interferometria bloqueiam o feixe primário no enfisema"
+   ],
+   "correta": 0,
+   "explicacao": "O contraste do método vem do espalhamento de ângulo muito pequeno nas interfaces alveolares. Com a destruição dos septos, há menos interfaces e o sinal cai, mesmo quando a radiografia convencional muda pouco. Não se trata de atenuação nem de fotoelétrico.",
+   "ref": "Zimmermann 2022 (doi:10.1186/s41747-022-00263-3)"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Qual a diferença entre kV e keV?",
+   "resposta": "kV é a tensão aplicada ao tubo; keV é a energia de um fóton ou elétron. O keV máximo do feixe é numericamente igual ao kV."
+  },
+  {
+   "enunciado": "Que fração da energia dos elétrons vira raios X no anodo?",
+   "resposta": "Cerca de 1%; os outros 99% viram calor."
+  },
+  {
+   "enunciado": "Por que o espectro de frenagem é contínuo?",
+   "resposta": "Porque o elétron pode perder qualquer fração da sua energia ao ser desviado pelo núcleo."
+  },
+  {
+   "enunciado": "Condição para surgirem as linhas K do tungstênio",
+   "resposta": "kV acima de 69,5, a energia de ligação da camada K."
+  },
+  {
+   "enunciado": "Efeito do mAs no espectro",
+   "resposta": "Multiplica a quantidade de fótons sem mudar a energia média nem a máxima."
+  },
+  {
+   "enunciado": "Regra dos 15%",
+   "resposta": "Subir o kV em 15% permite reduzir o mAs à metade, com menor contraste e menor dose na pele."
+  },
+  {
+   "enunciado": "O que é a camada semirredutora?",
+   "resposta": "Espessura que reduz a intensidade à metade; mede a qualidade do feixe. CSR = 0,693/μ em feixe monoenergético."
+  },
+  {
+   "enunciado": "Por que a segunda CSR é maior que a primeira?",
+   "resposta": "O feixe polienergético endurece ao atravessar o material."
+  },
+  {
+   "enunciado": "Dependência do efeito fotoelétrico com Z e E",
+   "resposta": "Aproximadamente Z³/E³."
+  },
+  {
+   "enunciado": "De que depende o efeito Compton?",
+   "resposta": "Da densidade eletrônica do meio; quase não depende de Z e cai lentamente com a energia."
+  },
+  {
+   "enunciado": "Energia em que fotoelétrico e Compton se igualam na água",
+   "resposta": "Entre 25 e 30 keV."
+  },
+  {
+   "enunciado": "Borda K do iodo e do bário",
+   "resposta": "33,2 keV e 37,4 keV."
+  },
+  {
+   "enunciado": "Lado mais intenso do feixe no efeito anódico",
+   "resposta": "O lado do catodo, que deve ficar sobre a parte mais espessa."
+  },
+  {
+   "enunciado": "Três formas de reduzir a penumbra",
+   "resposta": "Foco menor, objeto próximo do detector e maior distância foco-detector."
+  },
+  {
+   "enunciado": "Fórmula da ampliação geométrica",
+   "resposta": "Distância foco-detector dividida pela distância foco-objeto."
+  },
+  {
+   "enunciado": "O que é a razão da grade?",
+   "resposta": "Altura das lâminas dividida pela distância entre elas (h/D)."
+  },
+  {
+   "enunciado": "Quando usar grade?",
+   "resposta": "Espessura acima de cerca de 12 cm ou técnica acima de 70 kV."
+  },
+  {
+   "enunciado": "O que o CAE controla?",
+   "resposta": "O término da exposição (mAs), para atingir sinal predefinido no detector."
+  }
+ ]
+}

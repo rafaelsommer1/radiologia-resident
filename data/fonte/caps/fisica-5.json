@@ -1,0 +1,404 @@
+{
+ "visao": "#### O que a TC mede\nA tomografia computadorizada (TC) calcula, para cada voxel, o **coeficiente de atenuação linear (µ)** a partir de centenas de projeções em ângulos diferentes. O resultado é convertido em **unidades Hounsfield (HU)**:\n\n> HU = 1000 × (µ do tecido − µ da água) ÷ µ da água\n\nPor definição, a água vale 0 e o ar, −1000 HU em qualquer aparelho e kV. Os demais tecidos **variam com o espectro**: iodo e osso atenuam muito mais a 80 kV do que a 140 kV, porque o efeito fotoelétrico domina em Z alto.\n\n| Tecido | HU aproximado |\n| --- | --- |\n| Pulmão | −950 a −600 |\n| Gordura | −100 a −80 |\n| Água | 0 |\n| Substância branca / cinzenta | 20 a 30 / 30 a 40 |\n| Músculo | 10 a 40 |\n| Fígado | 50 a 70 |\n| Sangue | 50 a 60 |\n| Osso cortical | acima de 1000 |\n\n#### Janela\nA escala vai de −1000 a mais de 3000 HU, mas o olho distingue poucas dezenas de cinzas. O **nível (centro)** define o HU mostrado em cinza médio, e a **largura** define a faixa exibida. Os limites são centro ± metade da largura. Janela estreita (80/40 no encéfalo) aumenta contraste e ruído aparentes; janela larga (1500/−600 no pulmão) reúne estruturas muito diferentes. Mudar a janela não altera os dados.\n\n@img fis_janelas_tc.jpg | A mesma escala Hounsfield em janelas diferentes: cada uma mostra uma faixa e satura o resto em preto ou branco. | SpacedRad | esquema próprio\n\n#### Componentes\n- **Tubo e gerador** no gantry, com 70 a 140 kV e rotação de até 0,25 a 0,3 s.\n- **Anéis deslizantes (slip rings):** transmitem energia e dados sem cabos enrolados, o que tornou possível a rotação contínua e, portanto, a **aquisição helicoidal**.\n- **Filtro bow-tie:** mais espesso na periferia. Compensa a menor espessura do paciente nas bordas, reduz a dose superficial e uniformiza o sinal. Só funciona bem com o paciente **no isocentro**.\n- **Colimador:** define a largura do feixe no eixo z.\n- **Detectores cintiladores** em múltiplas fileiras. A colimação e a combinação das fileiras definem a **menor** espessura que poderá ser reconstruída.\n\n#### Reconstrução\n**Retroprojeção filtrada (FBP).** O logaritmo da transmissão fornece a soma dos µ em cada linha. Espalhar essas somas de volta gera imagem borrada (1/r); por isso cada perfil é antes **filtrado**. O filtro (kernel) define o equilíbrio:\n- **duro (osso, pulmão):** mais resolução e mais ruído;\n- **mole (partes moles):** menos ruído e menos resolução.\n\n@img fis_retroprojecao.jpg | Com poucas projeções surgem estrias; sem filtro, a imagem fica borrada. Muitas projeções filtradas recuperam o objeto. | SpacedRad | esquema próprio\n\n**Reconstrução iterativa.** Parte de uma estimativa, simula as projeções, compara com as medidas e corrige, em ciclos. Modela o ruído e, nas versões completas, a geometria do sistema. Reduz ruído e estrias, mas o ruído fica com textura diferente, e a resolução de baixo contraste **não melhora na mesma proporção** do ruído. Imagem mais lisa não significa lesão hipovascular mais visível.\n\n**Aprendizado profundo (DLR).** Redes treinadas com pares de baixa e alta qualidade reduzem o ruído preservando melhor a textura. O limite é o mesmo: informação que não foi medida não pode ser recuperada.\n\n#### Ruído e dose\nO ruído quântico obedece à estatística de Poisson. O desvio-padrão em uma região homogênea varia com **1/√(mAs × espessura)**:\n- dividir o ruído por 2 exige **4 vezes** mais dose;\n- reduzir o corte de 5 para 1,25 mm **dobra** o ruído, com a mesma dose;\n- reduzir a dose em 50% aumenta o ruído em cerca de 41%.\n\n@img fis_ruido_tc.jpg | Mesma lesão de baixo contraste em doses, espessuras e filtros diferentes. O ruído, e não o tamanho do pixel, limita a detecção. | SpacedRad | esquema próprio\n\nDaí a prática: adquirir fino, para reformatar, e **ler partes moles em cortes mais espessos** ou com filtro mole.\n\n#### Pitch\n**Pitch = deslocamento da mesa por rotação ÷ largura total do feixe.** Pitch 1 significa hélices encostadas; maior que 1, espaços entre elas; menor que 1, sobreposição. Pitch maior reduz tempo e movimento. Com mA fixo, reduz a dose na proporção inversa. Atenção: nos aparelhos que trabalham com **mAs efetivo (mAs ÷ pitch)**, o sistema aumenta o mA quando o pitch sobe e a dose permanece igual.\n\n@img fis_pitch.jpg | Pitch menor que 1 sobrepõe as hélices; maior que 1 deixa intervalos preenchidos por interpolação. | SpacedRad | esquema próprio\n\n#### Grandezas de dose\n- **CTDIw** = ⅓ do valor no centro + ⅔ do valor na periferia do simulador de PMMA (16 cm para cabeça, 32 cm para corpo).\n- **CTDIvol** = CTDIw ÷ pitch, em mGy. Descreve a **saída do aparelho** em um simulador, não a dose do paciente.\n- **DLP** = CTDIvol × comprimento irradiado, em mGy·cm.\n- **SSDE** corrige o CTDIvol pelo diâmetro do paciente. Em criança ou adulto magro, a dose real é **maior** que o CTDIvol de 32 cm indica.\n- **Dose efetiva** ≈ DLP × fator da região (cerca de 0,002 para crânio, 0,014 para tórax e 0,015 mSv/mGy·cm para abdome em adultos). É uma estimativa populacional.\n\n#### Reduzir dose sem perder o diagnóstico\n1. Justificar o exame e cada **fase**. Eliminar uma fase desnecessária costuma ser a maior redução possível.\n2. Limitar o comprimento.\n3. **Centralizar** no isocentro. O desvio vertical prejudica o bow-tie, distorce a modulação e altera dose e ruído.\n4. Usar **modulação automática de corrente**, no plano xy e no eixo z.\n5. **Reduzir o kV** quando houver iodo e o paciente for magro. A dose cai aproximadamente com o quadrado do kV, e o iodo realça mais, por se aproximar da borda K (33,2 keV).\n6. Usar reconstrução iterativa ou por aprendizado profundo para permitir a redução, sem ultrapassar o limite de baixo contraste.\n\n#### Artefatos\n@img fis_artefatos_tc.jpg | Simulações: anel (A), metal (B), endurecimento entre estruturas densas (C), movimento (D), amostragem angular insuficiente (E) e falta de fótons (F). | SpacedRad | esquema próprio\n\n| Artefato | Mecanismo | Correção |\n| --- | --- | --- |\n| Anel | detector descalibrado em sistema de 3ª geração | recalibrar ou trocar o detector |\n| Escurecimento central (cupping) e faixas entre rochas | endurecimento do feixe | filtro, correção por software, kV maior, dupla energia |\n| Estrias por metal | falta de fótons, endurecimento, espalhamento e borda | kV maior, cortes finos, redução de artefato metálico |\n| Estrias horizontais nos ombros | falta de fótons | braços elevados, modulação de corrente, mais dose local |\n| Duplo contorno e estrias | movimento | rotação rápida, pitch alto, apneia, sincronização cardíaca |\n| Estrias finas radiais | poucas projeções | mais projeções, rotação mais lenta |\n| Truncamento | corpo fora do campo de medida | centralizar, campo estendido |\n\n**Volume parcial.** O voxel mostra a média dos tecidos que contém. Um nódulo de 3 mm em corte de 5 mm parece menos denso; o polo renal ao lado de um cisto pode simular realce. A solução é o corte fino, **não** a mudança de janela.\n\n#### Dupla energia e contagem de fótons\nDois espectros permitem separar materiais, porque o efeito fotoelétrico e o Compton variam de modo diferente com energia e Z. Formas de obter: duas fontes, troca rápida de kV, detector em duas camadas ou filtro dividido. Aplicações:\n- **mapa de iodo** e imagem **virtual sem contraste**;\n- **monoenergéticas virtuais:** 40 a 55 keV realçam iodo; 100 a 140 keV reduzem endurecimento e artefato metálico;\n- caracterização de **ácido úrico** em cálculos e tofos;\n- mapa de edema medular ósseo.\n\nNa **TC com contagem de fótons**, o semicondutor (telureto de cádmio ou silício) converte cada fóton diretamente em pulso elétrico, cuja altura indica a energia. Não há cintilador nem septos refletores entre pixels.\n\n@img fis_pcct.jpg | No detector convencional, a luz é somada e a energia se perde. Na contagem de fótons, cada evento é registrado e classificado por limiares. | SpacedRad | esquema próprio\n\nConsequências: eliminação prática do ruído eletrônico, pixels menores com melhor resolução, peso maior para fótons de baixa energia (mais contraste do iodo) e informação espectral em todos os exames. Limitações: empilhamento de pulsos em fluxo alto, compartilhamento de carga entre pixels, custo e volume de dados.\n\n#### Resolução espacial e temporal\n**No plano**, a resolução depende do tamanho do foco e do detector, do filtro, do campo de reconstrução e do número de projeções. O pixel é igual ao campo dividido pela matriz: 350 mm em matriz 512 dão 0,68 mm. Reconstruir a orelha interna com campo de 100 mm reduz o pixel para 0,2 mm, mas o ganho real termina no limite do detector.\n\n**No eixo z**, importa a menor espessura da fileira. Com voxels **isotrópicos** (mesma medida nas três direções), os planos coronal e sagital têm qualidade igual à do axial. Reconstruir com sobreposição de 30% a 50% suaviza degraus nas reformatações.\n\n**Temporal.** A imagem precisa de pouco mais de meia rotação. Com 0,28 s por volta, a resolução temporal fica perto de 140 ms com uma fonte e de 70 ms com duas. A sincronização cardíaca pode ser:\n- **prospectiva:** o feixe liga só em uma fase do ciclo, com dose menor; exige ritmo regular e frequência baixa;\n- **retrospectiva:** aquisição contínua com pitch baixo (0,2 a 0,4) e seleção posterior da fase, com dose maior; reserva-se para função ventricular, valvas ou arritmia.\n\n#### Como cada parâmetro muda a imagem e a dose\n| Mudança | Ruído | Resolução | Dose |\n| --- | --- | --- | --- |\n| Dobrar o mAs | cai cerca de 30% | igual | dobra |\n| Reduzir de 120 para 100 kV, com mesmo mAs | sobe | igual | cai cerca de 30% a 35% |\n| Aumentar o pitch, com mA fixo | sobe na maioria dos aparelhos | cai um pouco em z | cai |\n| Corte mais fino na reconstrução | sobe | melhora em z | igual |\n| Filtro duro | sobe | melhora no plano | igual |\n| Campo de reconstrução menor | muda pouco | melhora até o limite do detector | igual |\n| Comprimento maior | igual | igual | DLP aumenta; CTDIvol não muda |\n\nA tabela separa o que se decide **antes** da aquisição (kV, mAs, pitch, colimação, comprimento), que altera a dose, do que se decide **depois** (espessura, filtro, campo, janela), que não altera.\n\n#### Pós-processamento\n- **MPR:** novos planos a partir do volume, sem perda de HU.\n- **MIP:** mostra o voxel mais denso do trajeto. Bom para vasos e nódulos pequenos; perde a profundidade, esconde trombo e placa não calcificada e **superestima estenose** ao lado de cálcio.\n- **MinIP:** mostra o menos denso. Útil em vias aéreas e aprisionamento aéreo.\n- **Renderização de volume:** boa para comunicação cirúrgica, inadequada para medir.\n\nToda conclusão tirada de MIP ou renderização deve ser confirmada nos cortes de origem.\n\n#### Interpretar um valor de HU com segurança\n1. Medir em corte fino, longe das bordas, com região de interesse adequada.\n2. Verificar o desvio-padrão. Diferença menor que ele não sustenta conclusão.\n3. Confirmar que as fases comparadas têm o mesmo kV. Uma fase em 100 kV e outra em 120 kV não são diretamente comparáveis.\n4. Lembrar o **pseudorrealce**: cisto pequeno cercado por rim muito realçado pode subir cerca de 10 HU por correção imperfeita do endurecimento.\n5. Em imagem virtual sem contraste, aceitar pequena diferença em relação à verdadeira, sobretudo em gordura e cálcio.\n\n#### Aquisição em duas fontes e pitch alto\nAparelhos com duas fontes intercalam duas hélices e aceitam pitch de até cerca de 3,2, sem lacunas. O tórax é coberto em menos de 1 segundo, o que permite exames pediátricos sem sedação e reduz artefatos de respiração. O preço é o campo menor da segunda fonte e menos corrente disponível, o que limita o uso em obesos.\n\n**Fluxo de fótons e obesidade.** Em pacientes grandes, priorizar kV de 120 a 140, rotação mais lenta e cortes de leitura mais espessos. Aumentar só o mA pode atingir o limite do tubo sem corrigir as estrias.\n\n#### Pérolas\n- Filtro duro melhora o detalhe ósseo e piora a lesão hepática.\n- CTDIvol não é dose do paciente; use SSDE para comparar tamanhos.\n- Anel aponta defeito de detector; faixa entre rochas aponta física do feixe.\n- Baixo kV com iodo: mais contraste e menos dose, se o paciente permitir.\n- Imagem lisa pode esconder lesão de baixo contraste.",
+ "novidades": "#### TC com contagem de fótons: do princípio à rotina\nRevisões recentes descrevem ganho de resolução, menos ruído eletrônico e dados espectrais em toda aquisição (Schwartz, Radiology 2025; Greffier, 2025). Há também proposta de **terminologia padronizada** para resultados quantitativos e espectrais, útil para que laudos e estudos falem a mesma língua (Leng, 2024).\n#### Aprendizado profundo tem limite no baixo contraste\nEm metanálise de TC de abdome, a DLR reduziu o ruído em 22% a 57% em relação à iterativa, com redução de dose de 35% a 78%. Porém, a detecção de **lesões hepáticas pequenas** exigiu CTDIvol maior, de 13,6 a 34,9 mGy (Shehata, 2023). A mensagem prática é não estender a redução agressiva de dose ao estudo de metástases hepáticas.\n#### Projeção de cânceres atribuíveis à TC\nModelo americano com 93 milhões de TCs realizadas em 2023 projetou cerca de **103 mil cânceres futuros**, o que, mantidas as práticas, equivaleria a até 5% dos novos diagnósticos anuais (Smith-Bindman, JAMA Intern Med 2025). É uma projeção baseada em modelo de risco, não uma contagem de casos; o risco individual é pequeno, e o dado reforça justificativa e otimização.",
+ "referencias": "- Livro-base: Colégio Brasileiro de Radiologia e Associação Brasileira de Física Médica. Bases Físicas e Tecnológicas em Diagnóstico por Imagem: Física Médica para Residentes. 2022, capítulo 5.\n- Schwartz FR, Sodickson AD, Pickhardt PJ, et al. Photon-Counting CT: Technology, Current and Potential Future Clinical Applications, and Overview of Approved Systems and Those in Various Stages of Research and Development. Radiology 2025. doi:10.1148/radiol.240662\n- Greffier J, Viry A, Robert A, et al. Photon-counting CT systems: A technical review of current clinical possibilities. Diagn Interv Imaging 2025. doi:10.1016/j.diii.2024.09.002\n- Leng S, Toia GV, Hoodeshenas S, et al. Standardizing technical parameters and terms for abdominopelvic photon-counting CT: laying the groundwork for innovation and evidence sharing. Abdom Radiol (NY) 2024. doi:10.1007/s00261-024-04342-4\n- Koetzier LR, Mastrodicasa D, Szczykutowicz TP, et al. Deep Learning Image Reconstruction for CT: Technical Principles and Clinical Prospects. Radiology 2023. doi:10.1148/radiol.221257\n- Shehata MA, Saad AM, Kamel S, et al. Deep-learning CT reconstruction in clinical scans of the abdomen: a systematic review and meta-analysis. Abdom Radiol (NY) 2023. doi:10.1007/s00261-023-03966-2\n- Smith-Bindman R, Chu PW, Azman Firdaus H, et al. Projected Lifetime Cancer Risks From Current Computed Tomography Imaging. JAMA Intern Med 2025. doi:10.1001/jamainternmed.2025.0505",
+ "figuras": [],
+ "links": [
+  {
+   "titulo": "Contagem de fótons (Radiology 2025)",
+   "url": "https://doi.org/10.1148/radiol.240662",
+   "nota": "revisão"
+  },
+  {
+   "titulo": "Reconstrução por aprendizado profundo",
+   "url": "https://doi.org/10.1148/radiol.221257",
+   "nota": "revisão"
+  },
+  {
+   "titulo": "Risco projetado da TC (2025)",
+   "url": "https://doi.org/10.1001/jamainternmed.2025.0505",
+   "nota": "JAMA Intern Med"
+  }
+ ],
+ "questoes": [
+  {
+   "enunciado": "A alteração desta imagem simulada, em tomógrafo de terceira geração, repete-se na mesma posição em pacientes diferentes. A causa é:",
+   "opcoes": [
+    "Elemento detector com resposta descalibrada",
+    "Endurecimento do feixe no centro do objeto",
+    "Número insuficiente de projeções",
+    "Movimento do objeto durante a rotação",
+    "Objeto maior que o campo de medida"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_tc_anel.jpg",
+    "fonte": "",
+    "credito": "SpacedRad",
+    "licenca": "esquema próprio",
+    "alt": "Corte axial simulado de abdome com alteração em torno do centro da imagem"
+   },
+   "explicacao": "Em 3ª geração, tubo e detectores giram juntos. Um detector com erro mede sempre a mesma distância ao centro, o que gera um anel. Endurecimento produz escurecimento gradual, e amostragem insuficiente gera estrias radiais. A conduta é calibrar o aparelho.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "O padrão observado na fossa posterior desta simulação decorre principalmente de:",
+   "opcoes": [
+    "Endurecimento do feixe",
+    "Descalibração de um detector central",
+    "Movimento rotacional da cabeça",
+    "Volume parcial entre líquor e osso",
+    "Uso de filtro de reconstrução mole"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_tc_rochas.jpg",
+    "fonte": "",
+    "credito": "SpacedRad",
+    "licenca": "esquema próprio",
+    "alt": "Corte axial simulado de crânio com faixa entre duas estruturas densas"
+   },
+   "explicacao": "Entre as porções petrosas, o feixe perde fótons de baixa energia e fica mais penetrante. O algoritmo supõe feixe monoenergético e atribui µ menor ao trajeto, o que gera faixa hipodensa. Volume parcial contribui na base do crânio, mas não produz faixa que une as duas densidades.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "O perfil de HU do simulador homogêneo de água está abaixo. Ele indica:",
+   "opcoes": [
+    "Correção insuficiente do endurecimento do feixe",
+    "Ruído quântico elevado no centro",
+    "Deslocamento do objeto para fora do isocentro",
+    "Janela estreita demais na exibição",
+    "Falha de um único detector"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_cupping.jpg",
+    "fonte": "",
+    "credito": "SpacedRad",
+    "licenca": "esquema próprio",
+    "alt": "Perfil de HU ao longo do diâmetro de um objeto homogêneo, com valores menores no centro"
+   },
+   "explicacao": "Raios centrais atravessam mais água, endurecem mais e geram µ aparente menor: é o \"cupping\". Ruído causaria flutuação, sem desvio sistemático. A janela não altera os valores medidos.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "As estrias desta imagem simulada, predominantes em uma direção, aparecem em paciente com braços ao lado do corpo. A medida mais eficaz é:",
+   "opcoes": [
+    "Elevar os braços e modular a corrente",
+    "Usar filtro duro na reconstrução das imagens",
+    "Reduzir o kV para 80",
+    "Aumentar o pitch",
+    "Recalibrar os detectores"
+   ],
+   "correta": 0,
+   "img": {
+    "src": "img/fis_q_tc_estrias.jpg",
+    "fonte": "",
+    "credito": "SpacedRad",
+    "licenca": "esquema próprio",
+    "alt": "Corte axial simulado com estrias paralelas ao longo do maior diâmetro"
+   },
+   "explicacao": "Trata-se de falta de fótons nas projeções de maior espessura. Tirar os braços reduz a atenuação lateral, e a modulação entrega mais corrente nesses ângulos. Filtro duro, kV baixo e pitch alto (com mA fixo) agravam o problema.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "O ruído de uma imagem com corte de 5 mm é 10 HU. Mantidos kV, mAs e filtro, em cortes de 1,25 mm ele será, aproximadamente:",
+   "opcoes": [
+    "20 HU",
+    "40 HU",
+    "14 HU",
+    "10 HU",
+    "5 HU"
+   ],
+   "correta": 0,
+   "explicacao": "O número de fótons por voxel cai 4 vezes, e o ruído varia com o inverso da raiz: √4 = 2. Fica em 20 HU. Por isso se adquire fino para reformatar e se lê parênquima em cortes mais espessos.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "Aparelho que mantém constante o mAs efetivo. O técnico aumenta o pitch de 0,8 para 1,2. O CTDIvol:",
+   "opcoes": [
+    "Permanece praticamente igual",
+    "Cai um terço",
+    "Aumenta 50%",
+    "Cai pela metade",
+    "Aumenta 2,25 vezes"
+   ],
+   "correta": 0,
+   "explicacao": "mAs efetivo = mAs ÷ pitch. Para mantê-lo, o sistema eleva o mA na mesma proporção do pitch. A queda de um terço só ocorreria com mA fixo. Conferir o CTDIvol no console evita o engano.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "Criança de 15 kg fez TC de abdome. O console mostra CTDIvol de 4 mGy, referido ao simulador de 32 cm. A dose absorvida média no abdome da criança é:",
+   "opcoes": [
+    "Maior que 4 mGy",
+    "Exatamente 4 mGy",
+    "Menor que 4 mGy",
+    "Igual ao DLP dividido por 32",
+    "Impossível de estimar por tamanho"
+   ],
+   "correta": 0,
+   "explicacao": "Um corpo menor que o simulador atenua menos e recebe dose média maior para a mesma saída. A SSDE aplica fator de correção pelo diâmetro, que pode ultrapassar 2 em crianças pequenas quando a referência é de 32 cm.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "Angio-TC de paciente magro passou de 120 para 80 kV. O realce do iodo aumentou porque:",
+   "opcoes": [
+    "O feixe ficou mais próximo da borda K do iodo",
+    "O ruído diminuiu com a redução do kV",
+    "A concentração de iodo no vaso aumentou",
+    "O efeito Compton passou a predominar no iodo",
+    "O HU da água aumentou em 80 kV"
+   ],
+   "correta": 0,
+   "explicacao": "O efeito fotoelétrico no iodo cresce à medida que a energia se aproxima, por cima, de 33,2 keV. O ruído na verdade aumenta com kV menor, compensado com mAs. A água permanece em 0 HU por definição.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "Paciente posicionado 6 cm abaixo do isocentro. A consequência esperada é:",
+   "opcoes": [
+    "Dose e ruído mal distribuídos pelo filtro bow-tie",
+    "Redução de dose em toda a superfície do corpo",
+    "Artefato em anel no centro do corpo",
+    "Mudança do pitch calculado pelo aparelho",
+    "Aumento do HU da água em toda a imagem"
+   ],
+   "correta": 0,
+   "explicacao": "O filtro bow-tie supõe a parte espessa do corpo no centro. O desvio expõe demais uma superfície e subexpõe outra região, além de alterar a ampliação do escanograma, que orienta a modulação de corrente.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "Cisto renal de 6 mm mede 28 HU em corte de 5 mm e 6 HU em corte de 1 mm. A diferença se explica por:",
+   "opcoes": [
+    "Inclusão de parênquima no voxel espesso",
+    "Pseudorrealce por endurecimento do feixe",
+    "Ruído maior no corte fino",
+    "Diferença de janela entre as séries",
+    "Realce verdadeiro do cisto no corte espesso"
+   ],
+   "correta": 0,
+   "explicacao": "O voxel de 5 mm mistura cisto e parênquima, e a média sobe. O pseudorrealce existe, mas não muda com a espessura desse modo. Ruído maior alarga a dispersão, sem mudar a média.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "Comparada à retroprojeção filtrada com mesma dose, a reconstrução iterativa forte reduziu o ruído em 50%, mas metástases sutis não ficaram mais visíveis. A explicação é:",
+   "opcoes": [
+    "Reduzir ruído não recupera informação não medida",
+    "A iterativa aumenta o HU da metástase até igualar o do fígado",
+    "A iterativa funciona só para estruturas ósseas",
+    "O ruído de Poisson não afeta lesões de baixo contraste",
+    "A espessura do corte dobra automaticamente na iterativa"
+   ],
+   "correta": 0,
+   "explicacao": "Desvio-padrão menor vem acompanhado de mudança na textura e de resolução dependente do contraste. A detectabilidade não melhora na mesma medida. Vale também para aprendizado profundo.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5; Koetzier 2023 (doi:10.1148/radiol.221257)"
+  },
+  {
+   "enunciado": "CTDI medido em simulador de corpo: centro 6 mGy e periferia 12 mGy. Com pitch de 1,25, o CTDIvol é:",
+   "opcoes": [
+    "8 mGy",
+    "10 mGy",
+    "12,5 mGy",
+    "7,2 mGy",
+    "9 mGy"
+   ],
+   "correta": 0,
+   "explicacao": "CTDIw = ⅓ × 6 + ⅔ × 12 = 10 mGy. CTDIvol = 10 ÷ 1,25 = 8 mGy. O valor de 12,5 resulta de multiplicar pelo pitch, erro comum.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), caps. 5 e 10"
+  },
+  {
+   "enunciado": "TC de tórax e abdome com CTDIvol de 8 mGy e comprimento de 60 cm, com fases portal e tardia iguais. O DLP total é:",
+   "opcoes": [
+    "960 mGy·cm",
+    "480 mGy·cm",
+    "240 mGy·cm",
+    "16 mGy·cm",
+    "1.920 mGy·cm"
+   ],
+   "correta": 0,
+   "explicacao": "Cada fase: 8 × 60 = 480 mGy·cm. Duas fases: 960. O CTDIvol descreve cada fase, mas o DLP soma, o que mostra o peso de fases desnecessárias.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "Cálculo ureteral com HU semelhante ao de estruvita na TC convencional. A dupla energia permite identificar ácido úrico porque:",
+   "opcoes": [
+    "Sua razão de atenuação entre kV baixo e alto é próxima de 1",
+    "Ele tem atenuação muito maior em kV baixo que em alto",
+    "Ele apresenta borda K entre 80 e 140 keV",
+    "Ele emite radiação característica detectável",
+    "Ele não atenua fótons acima de 100 keV"
+   ],
+   "correta": 0,
+   "explicacao": "O ácido úrico é formado por elementos leves (C, H, N, O), com pouca dependência fotoelétrica. Cálculos com cálcio atenuam bem mais em kV baixo, com razão maior.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "Angio-TC com oferta de contraste reduzida e realce insatisfatório, em aparelho de dupla energia. A reconstrução que mais ajuda é:",
+   "opcoes": [
+    "Monoenergética virtual de 45 keV",
+    "Monoenergética virtual de 130 keV",
+    "Virtual sem contraste",
+    "Imagem de 120 kV com filtro duro",
+    "Projeção de intensidade mínima"
+   ],
+   "correta": 0,
+   "explicacao": "Perto da borda K do iodo (33,2 keV), o realce cresce. A imagem de 130 keV reduz artefato metálico, mas também o iodo. A virtual sem contraste subtrai justamente o que se quer ver.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "Qual característica do detector de contagem de fótons explica a quase ausência de ruído eletrônico na imagem?",
+   "opcoes": [
+    "Pulsos abaixo do limiar de energia não contam",
+    "A luz do cintilador é somada por tempo mais longo",
+    "Os septos refletores isolam os pixels",
+    "O paciente recebe fluxo de fótons maior",
+    "O empilhamento de pulsos cancela o ruído"
+   ],
+   "correta": 0,
+   "explicacao": "O ruído eletrônico tem amplitude baixa, e o limiar o exclui. Não há cintilador nem septos, o que permite pixels menores. O empilhamento de pulsos é limitação, não vantagem.",
+   "ref": "Schwartz 2025 (doi:10.1148/radiol.240662)"
+  },
+  {
+   "enunciado": "Para o encéfalo, um exame é exibido com largura 80 e centro 40. Um hematoma de 70 HU e um coágulo calcificado de 130 HU aparecerão:",
+   "opcoes": [
+    "Hematoma em cinza-claro e calcificação em branco saturado",
+    "Ambos em branco, sem diferença entre si",
+    "Ambos em cinza médio",
+    "Hematoma preto e calcificação branca",
+    "Hematoma em branco saturado e calcificação em cinza-claro"
+   ],
+   "correta": 0,
+   "explicacao": "A janela mostra de 0 a 80 HU. O valor 70 fica perto do topo, ainda cinza-claro; 130 está fora da faixa e satura. Alargar a janela permite separar hematoma de calcificação ou contraste.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "A aquisição helicoidal só se tornou possível com:",
+   "opcoes": [
+    "Anéis deslizantes no gantry",
+    "Reconstrução iterativa em tempo real",
+    "Detectores de múltiplas fileiras",
+    "Tubos com duas energias",
+    "Filtros bow-tie"
+   ],
+   "correta": 0,
+   "explicacao": "Os anéis deslizantes eliminaram cabos que precisavam ser desenrolados a cada volta. Houve TC helicoidal com fileira única, antes do multidetector.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "Prótese de quadril bilateral na TC de pelve. Qual conjunto de medidas mais reduz o artefato?",
+   "opcoes": [
+    "kV alto, imagem de 130 keV e algoritmo de metal",
+    "kV mais baixo, filtro duro e cortes finos",
+    "Pitch maior, mA menor e janela estreita",
+    "Monoenergética de 40 keV e cortes espessos",
+    "Anéis recalibrados e filtro mole isolado"
+   ],
+   "correta": 0,
+   "explicacao": "O artefato soma falta de fótons e endurecimento, ambos menores com energia alta. Os algoritmos substituem os dados corrompidos, mas podem criar falsas lucências ao redor da prótese; convém comparar com a série original.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  },
+  {
+   "enunciado": "Serviço adotou reconstrução por aprendizado profundo e pretende cortar 70% da dose em todos os protocolos. Segundo a metanálise de TC de abdome, a restrição mais importante é:",
+   "opcoes": [
+    "Lesões hepáticas pequenas ainda exigem mais dose",
+    "A TC de tórax perde a escala Hounsfield",
+    "O ruído aumenta em relação à reconstrução iterativa",
+    "Os cálculos renais deixam de ser visíveis",
+    "A técnica só funciona com contagem de fótons"
+   ],
+   "correta": 0,
+   "explicacao": "A redução de ruído foi consistente, mas os estudos que preservaram a detecção de lesões hepáticas pequenas usaram CTDIvol de 13,6 a 34,9 mGy. A dose deve ser definida pela tarefa clínica.",
+   "ref": "Shehata 2023 (doi:10.1007/s00261-023-03966-2)"
+  },
+  {
+   "enunciado": "Paciente de 70 kg fez TC de abdome com DLP de 500 mGy·cm. Usando fator de 0,015 mSv/mGy·cm, a dose efetiva estimada e sua interpretação correta são:",
+   "opcoes": [
+    "7,5 mSv; estimativa para comparar exames, não risco individual",
+    "7,5 mSv; dose medida no fígado do paciente",
+    "33 mSv; dose na pele no isocentro",
+    "0,75 mSv; dose equivalente à de uma radiografia de tórax",
+    "75 mSv; limite anual do paciente"
+   ],
+   "correta": 0,
+   "explicacao": "500 × 0,015 = 7,5 mSv. O fator vem de modelos de referência e não considera idade, sexo ou tamanho. Não há limite de dose para pacientes.",
+   "ref": "Bases Físicas e Tecnológicas (CBR), cap. 5"
+  }
+ ],
+ "flash": [
+  {
+   "enunciado": "Fórmula do HU",
+   "resposta": "1000 × (µ − µágua) ÷ µágua."
+  },
+  {
+   "enunciado": "HU que não mudam com o kV",
+   "resposta": "Água (0) e ar (−1000)."
+  },
+  {
+   "enunciado": "Limites da janela",
+   "resposta": "Centro ± metade da largura."
+  },
+  {
+   "enunciado": "Função dos anéis deslizantes",
+   "resposta": "Rotação contínua do gantry, base da TC helicoidal."
+  },
+  {
+   "enunciado": "Função do filtro bow-tie",
+   "resposta": "Compensar a menor espessura da periferia, com menos dose superficial."
+  },
+  {
+   "enunciado": "Efeito do filtro duro",
+   "resposta": "Mais resolução e mais ruído."
+  },
+  {
+   "enunciado": "Relação entre ruído e dose",
+   "resposta": "Ruído proporcional a 1/√dose."
+  },
+  {
+   "enunciado": "Definição de pitch",
+   "resposta": "Deslocamento da mesa por rotação ÷ largura total do feixe."
+  },
+  {
+   "enunciado": "CTDIw",
+   "resposta": "⅓ do centro + ⅔ da periferia."
+  },
+  {
+   "enunciado": "CTDIvol",
+   "resposta": "CTDIw ÷ pitch."
+  },
+  {
+   "enunciado": "DLP",
+   "resposta": "CTDIvol × comprimento irradiado."
+  },
+  {
+   "enunciado": "Para que serve a SSDE?",
+   "resposta": "Corrigir o CTDIvol pelo tamanho do paciente."
+  },
+  {
+   "enunciado": "Causa do artefato em anel",
+   "resposta": "Detector descalibrado em TC de 3ª geração."
+  },
+  {
+   "enunciado": "Causa do cupping",
+   "resposta": "Endurecimento do feixe."
+  },
+  {
+   "enunciado": "Como reduzir volume parcial?",
+   "resposta": "Cortes mais finos."
+  },
+  {
+   "enunciado": "Borda K do iodo",
+   "resposta": "33,2 keV."
+  },
+  {
+   "enunciado": "Monoenergética para realçar iodo",
+   "resposta": "40 a 55 keV."
+  },
+  {
+   "enunciado": "Monoenergética para reduzir metal",
+   "resposta": "100 a 140 keV ou mais."
+  },
+  {
+   "enunciado": "Vantagens da contagem de fótons",
+   "resposta": "Sem ruído eletrônico relevante, pixels menores e informação espectral."
+  }
+ ]
+}

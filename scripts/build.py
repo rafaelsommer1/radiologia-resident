@@ -11,7 +11,7 @@ Fontes:
 """
 import json, os, sys, glob, random
 sys.path.insert(0, os.path.dirname(__file__))
-from livros import RUMACK, HELMS, GORE, WEBB, MAPA_Q
+from livros import RUMACK, HELMS, GORE, WEBB, FISICA, MAPA_Q
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEURO = sys.argv[1] if len(sys.argv) > 1 else os.path.join(RAIZ, '..', 'rafaelsommer1', 'neurorradio')
@@ -164,6 +164,7 @@ areas = [
     area_de('abd', 'Abdome', GORE['livro'], GORE['edicao'], GORE['nota'], GORE['partes']),
     area_de('msk', 'MSK', HELMS['livro'], HELMS['edicao'], HELMS['nota'], HELMS['partes']),
     area_de('us', 'US', RUMACK['livro'], RUMACK['edicao'], RUMACK['nota'], RUMACK['partes']),
+    area_de('fisica', 'Física', FISICA['livro'], FISICA['edicao'], FISICA['nota'], FISICA['partes']),
 ]
 with open(os.path.join(RAIZ, 'data', 'areas.json'), 'w', encoding='utf-8') as f:
     json.dump(areas, f, ensure_ascii=False, separators=(',', ':'))
