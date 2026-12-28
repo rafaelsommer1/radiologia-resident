@@ -26,15 +26,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Adolescente com sangramento retal e mãe operada por 'câncer de intestino aos 38 anos'. O enema opaco mostra o padrão da imagem. Diagnóstico mais provável:",
+   "enunciado": "Adolescente com sangramento retal, mãe operada de câncer de cólon aos 38 anos. Observe o enema. Que tratamento o padrão da imagem costuma indicar?",
    "opcoes": [
-    "Polipose adenomatosa familiar",
-    "Pólipo juvenil isolado",
-    "Retocolite ulcerativa com pseudopólipos",
-    "Hiperplasia linfoide nodular"
+    "Colectomia profilática",
+    "Polipectomia de todos os pólipos",
+    "Mesalazina por via retal",
+    "Vigilância a cada cinco anos",
+    "Antibiótico por duas semanas"
    ],
    "correta": 0,
-   "explicacao": "Incontáveis pólipos tapetando o cólon com história familiar: PAF.",
+   "explicacao": "**Incontáveis pólipos** e mãe com câncer precoce indicam **polipose adenomatosa familiar**. O número torna a polipectomia inviável, e o risco de câncer sem **colectomia** é próximo de 100%.",
    "ref": "Gore & Levine — Síndromes polipoides",
    "img": {
     "src": "img/abd_polipose_enema.jpg",
@@ -85,15 +86,16 @@
    }
   },
   {
-   "enunciado": "O enema opaco mostra múltiplos pólipos, a maioria pediculados, em paciente com pigmentação labial. Que complicação aguda essa síndrome causa tipicamente no delgado?",
+   "enunciado": "Observe o enema com vários pólipos pediculados em paciente com pigmentação labial. Que quadro agudo no delgado motiva a retirada dos pólipos grandes?",
    "opcoes": [
     "Intussuscepção",
-    "Volvo do ceco",
-    "Perfuração diverticular",
-    "Isquemia mesentérica oclusiva"
+    "Perfuração livre",
+    "Volvo do intestino médio",
+    "Isquemia arterial",
+    "Íleo por cálculo"
    ],
    "correta": 0,
-   "explicacao": "Peutz-Jeghers: pólipos hamartomatosos do delgado servem de cabeça de invaginação.",
+   "explicacao": "Os **hamartomas** de **Peutz-Jeghers** servem de **cabeça de invaginação**, com obstrução em jovens. A **enteroscopia com balão** retira os grandes de forma preventiva.",
    "ref": "Gore & Levine — Síndromes polipoides",
    "img": {
     "src": "img/rx_enema_polipos_flexura.jpg",
@@ -104,15 +106,16 @@
    }
   },
   {
-   "enunciado": "Lesão óssea do seio frontal na radiografia (contorno). Em paciente com polipose colônica, ela compõe qual síndrome?",
+   "enunciado": "Observe a radiografia do crânio com lesão óssea do seio frontal. Em jovem com polipose do cólon, por que ela é útil antes mesmo dos sintomas?",
    "opcoes": [
-    "Síndrome de Gardner",
-    "Síndrome de Turcot",
-    "Síndrome de Cowden",
-    "Síndrome de Cronkhite-Canada"
+    "O osteoma pode preceder a polipose",
+    "O osteoma indica câncer já invasivo",
+    "O osteoma prova herança recessiva",
+    "O osteoma exclui mutação no APC",
+    "O osteoma regride com a colectomia"
    ],
    "correta": 0,
-   "explicacao": "Osteomas, dentes supranumerários, cistos epidermoides e desmoides definem a variante de Gardner.",
+   "explicacao": "**Osteomas**, dentes supranumerários, cistos epidermoides e desmoides formam a variante de **Gardner** da PAF (**APC**). Podem surgir **antes dos pólipos** e motivar a investigação.",
    "ref": "Gore & Levine — Síndromes polipoides",
    "img": {
     "src": "img/tc_osteoma_seio_frontal.jpg",
@@ -123,423 +126,458 @@
    }
   },
   {
-   "enunciado": "Gene e herança da polipose adenomatosa familiar:",
+   "enunciado": "Jovem de 17 anos com 800 adenomas e pais com colonoscopia normal. Como conciliar com a herança dominante do APC?",
    "opcoes": [
-    "APC, autossômica dominante",
-    "MUTYH, autossômica recessiva",
-    "STK11, autossômica dominante",
-    "SMAD4, autossômica recessiva"
+    "É mutação nova, vista em até um terço",
+    "É herança recessiva, com pais portadores",
+    "É herança ligada ao X, com mãe portadora",
+    "É doença adquirida por inflamação",
+    "É erro, pois um dos pais teria pólipos"
    ],
    "correta": 0,
-   "explicacao": "Cerca de um quarto a um terço são mutações novas.",
+   "explicacao": "Cerca de **um quarto a um terço** dos casos de **PAF** são **mutações novas**. Os filhos terão risco de 50%. **MUTYH** é recessiva, mas costuma dar menos pólipos.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Sem colectomia, o risco de câncer colorretal na PAF clássica é:",
+   "enunciado": "Paciente de 20 anos com PAF clássica pergunta sobre adiar a cirurgia até os 45. O que o radiologista sabe sobre o risco?",
    "opcoes": [
-    "Praticamente 100%, em média por volta dos 40 anos",
-    "Cerca de 5%",
-    "Igual ao da população geral",
-    "Apenas após os 80 anos"
+    "O câncer surge em média aos 40 anos",
+    "O câncer surge em média aos 70 anos",
+    "O câncer ocorre em metade dos casos",
+    "O câncer ocorre só se houver sangramento",
+    "O câncer é raro sem história familiar"
    ],
    "correta": 0,
-   "explicacao": "Daí a colectomia profilática.",
+   "explicacao": "Sem colectomia, o câncer é **praticamente certo**, em média por volta dos **40 anos**. A cirurgia é feita em geral no fim da **adolescência ou início da vida adulta**.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Após a colectomia, a principal causa de morte por câncer na PAF é:",
+   "enunciado": "Paciente com PAF colectomizado há 15 anos tem icterícia e dilatação das vias biliares até a ampola. O que é mais provável, e como se previne?",
    "opcoes": [
-    "Adenocarcinoma duodenal/periampular",
-    "Carcinoma de tireoide",
+    "Câncer periampular; endoscopia lateral",
+    "Câncer periampular; colonoscopia anual",
+    "Desmoide da parede; TC anual",
+    "Colangite esclerosante; CPRM anual",
+    "Cálculo no colédoco; colecistectomia"
+   ],
+   "correta": 0,
+   "explicacao": "O **adenocarcinoma duodenal ou periampular** é a principal causa de morte por câncer **após a colectomia**. A vigilância usa **duodenoscópio de visão lateral** e o escore de **Spigelman**.",
+   "ref": "Gore & Levine — Síndromes polipoides"
+  },
+  {
+   "enunciado": "Gastroscopia em PAF mostra dezenas de pólipos de 3 mm no corpo e no fundo. O que são e qual a ressalva?",
+   "opcoes": [
+    "Glândulas fúndicas; podem ter displasia",
+    "Glândulas fúndicas; nunca têm displasia",
+    "Hiperplásicos; indicam H. pylori ativo",
+    "Hamartomas; indicam mutação STK11",
+    "Neuroendócrinos; indicam gastrite atrófica"
+   ],
+   "correta": 0,
+   "explicacao": "Os **pólipos de glândulas fúndicas** são os mais comuns no estômago da PAF, de **baixo risco**, embora possam ter **displasia**. No **antro**, os adenomas são os que preocupam.",
+   "ref": "Gore & Levine — Síndromes polipoides"
+  },
+  {
+   "enunciado": "Criança com polipose adenomatosa tem massa do vermis com hidrocefalia. Em outro caso, adulto com Lynch tem tumor cerebral. Quais tumores se esperam?",
+   "opcoes": [
+    "Meduloblastoma e glioblastoma",
+    "Glioblastoma e meduloblastoma",
+    "Ependimoma e meningioma",
+    "Astrocitoma pilocítico e linfoma",
+    "Gangliocitoma e hemangioblastoma"
+   ],
+   "correta": 0,
+   "explicacao": "Na **Turcot**, a forma **APC** se liga a **meduloblastoma**; a de **genes de reparo**, a **glioblastoma**. O gangliocitoma displásico é de **Cowden**, e o hemangioblastoma, de VHL.",
+   "ref": "Gore & Levine — Síndromes polipoides"
+  },
+  {
+   "enunciado": "Mulher de 24 anos com PAF tem nódulo tireoidiano sólido. Se maligno, qual histologia é característica?",
+   "opcoes": [
+    "Papilífero cribriforme-morular",
+    "Folicular minimamente invasivo",
+    "Medular com amiloide",
+    "Anaplásico de células gigantes",
+    "Células de Hürthle"
+   ],
+   "correta": 0,
+   "explicacao": "A variante **cribriforme-morular** do **papilífero** é típica da **PAF** em **mulheres jovens**. O **folicular** aponta para **Cowden** e o **medular** para **NEM 2**.",
+   "ref": "Gore & Levine — Síndromes polipoides"
+  },
+  {
+   "enunciado": "Lactente filho de pai com PAF tem massa hepática e alfafetoproteína muito alta. Qual o tumor?",
+   "opcoes": [
     "Hepatoblastoma",
-    "Meduloblastoma"
-   ],
-   "correta": 0,
-   "explicacao": "Vigilância com endoscopia de visão lateral e estadiamento de Spigelman.",
-   "ref": "Gore & Levine — Síndromes polipoides"
-  },
-  {
-   "enunciado": "Pólipos gástricos mais frequentes na PAF:",
-   "opcoes": [
-    "Pólipos de glândulas fúndicas",
-    "Pólipos hiperplásicos inflamatórios",
-    "Hamartomas de Peutz-Jeghers",
-    "GIST"
-   ],
-   "correta": 0,
-   "explicacao": "São múltiplos e de baixo risco, embora possam ter displasia.",
-   "ref": "Gore & Levine — Síndromes polipoides"
-  },
-  {
-   "enunciado": "Síndrome de Turcot (forma APC) associa polipose a:",
-   "opcoes": [
-    "Meduloblastoma",
-    "Glioblastoma sempre",
-    "Meningioma",
-    "Schwannoma vestibular"
-   ],
-   "correta": 0,
-   "explicacao": "A forma ligada a genes de reparo associa-se ao glioblastoma.",
-   "ref": "Gore & Levine — Síndromes polipoides"
-  },
-  {
-   "enunciado": "Carcinoma de tireoide associado à PAF:",
-   "opcoes": [
-    "Papilífero, variante cribriforme-morular, em mulheres jovens",
-    "Medular",
-    "Anaplásico",
-    "Folicular oncocítico"
-   ],
-   "correta": 0,
-   "explicacao": "O folicular associa-se a Cowden.",
-   "ref": "Gore & Levine — Síndromes polipoides"
-  },
-  {
-   "enunciado": "Tumor hepático da infância associado à PAF:",
-   "opcoes": [
-    "Hepatoblastoma",
-    "Hemangioendotelioma",
+    "Hemangioendotelioma infantil",
     "Hamartoma mesenquimal",
-    "Carcinoma fibrolamelar"
+    "Carcinoma fibrolamelar",
+    "Sarcoma embrionário"
    ],
    "correta": 0,
-   "explicacao": "Filhos de portadores podem ser rastreados.",
+   "explicacao": "O **hepatoblastoma** é mais frequente em portadores de **APC**, nos primeiros anos. Hemangioma e hamartoma mesenquimal não elevam a **alfafetoproteína** de forma marcada para a idade.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Achado oftalmológico associado à PAF:",
+   "enunciado": "Exame de fundo de olho de filho assintomático de paciente com PAF mostra várias lesões pigmentadas planas nos dois olhos. O que representam?",
    "opcoes": [
-    "Hipertrofia congênita do epitélio pigmentar da retina",
-    "Catarata congênita",
-    "Coloboma",
-    "Retinoblastoma"
+    "Hipertrofia do epitélio pigmentar",
+    "Melanomas da coroide nos dois olhos",
+    "Hamartomas da íris de Lisch",
+    "Hemangioblastomas da retina",
+    "Drusas do nervo óptico"
    ],
    "correta": 0,
-   "explicacao": "Marcador clínico da síndrome.",
+   "explicacao": "A **hipertrofia congênita do epitélio pigmentar**, **múltipla e bilateral**, é marcador de **PAF** e precede os pólipos. Nódulos de Lisch são de NF1; hemangioblastoma, de VHL.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "PAF atenuada caracteriza-se por:",
+   "enunciado": "Homem de 52 anos com 40 adenomas, quase todos no cólon direito, e mutação no APC. Como difere da forma clássica?",
    "opcoes": [
-    "10-100 adenomas, predomínio proximal, câncer mais tardio",
-    "Milhares de adenomas na infância",
-    "Pólipos hamartomatosos",
-    "Ausência de risco de câncer"
+    "Menos pólipos e câncer mais tardio",
+    "Mais pólipos e câncer mais precoce",
+    "Mesmos pólipos, sem risco de câncer",
+    "Menos pólipos, com câncer só no reto",
+    "Mais pólipos, poupando o cólon direito"
    ],
    "correta": 0,
-   "explicacao": "Mutações em extremidades do gene APC.",
+   "explicacao": "A **PAF atenuada** tem **10 a 100 adenomas**, predomínio **proximal** e câncer mais tardio. As mutações ficam nas **extremidades do APC**. Sigmoidoscopia isolada deixa de ver as lesões.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Polipose com herança autossômica recessiva e irmãos afetados sem história em pais:",
+   "enunciado": "Dois irmãos têm cerca de 50 adenomas aos 45 anos, e os pais têm colonoscopias normais aos 75. Qual gene testar primeiro?",
    "opcoes": [
-    "Polipose associada ao MUTYH",
-    "PAF clássica",
-    "Peutz-Jeghers",
-    "Polipose juvenil"
+    "MUTYH",
+    "APC",
+    "STK11",
+    "SMAD4",
+    "MLH1"
    ],
    "correta": 0,
-   "explicacao": "Mutações bialélicas no MUTYH.",
+   "explicacao": "O padrão **recessivo** (irmãos afetados, pais normais) indica **MUTYH** com mutação **bialélica**. O APC é dominante, STK11 dá Peutz-Jeghers, SMAD4, polipose juvenil, e MLH1, Lynch.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "A síndrome de Lynch:",
+   "enunciado": "Mulher de 41 anos com câncer do cólon direito, três adenomas e mãe com câncer de endométrio aos 48. Por que a ausência de polipose não afasta herança?",
    "opcoes": [
-    "É a causa hereditária mais comum de câncer colorretal e não é polipose",
-    "Cursa com milhares de pólipos",
-    "É causada por mutação do APC",
-    "Não aumenta risco de câncer de endométrio"
+    "A síndrome de Lynch tem poucos pólipos",
+    "A PAF clássica tem poucos pólipos",
+    "A polipose juvenil surge após os 60",
+    "O Peutz-Jeghers só tem pólipos gástricos",
+    "O MUTYH só tem câncer, sem pólipos"
    ],
    "correta": 0,
-   "explicacao": "Genes de reparo: MLH1, MSH2, MSH6, PMS2, EPCAM.",
+   "explicacao": "**Lynch** é a causa **hereditária mais comum** de câncer colorretal e **não é polipose**. Os genes são de **reparo** (MLH1, MSH2, MSH6, PMS2, além de EPCAM), com câncer precoce e **proximal**.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Câncer extracolônico mais associado à síndrome de Lynch:",
+   "enunciado": "Mulher de 46 anos com Lynch faz TC de vigilância do cólon. Qual órgão pélvico merece mais atenção pelo risco de câncer?",
    "opcoes": [
     "Endométrio",
-    "Tireoide",
-    "Meduloblastoma",
-    "Testículo"
+    "Colo uterino",
+    "Bexiga distal",
+    "Vulva e vagina",
+    "Tuba uterina isolada"
    ],
    "correta": 0,
-   "explicacao": "Também ovário, estômago, delgado, urotelial alto e vias biliares.",
+   "explicacao": "O **câncer de endométrio** é o **extracolônico mais associado** a Lynch, com risco que se aproxima do colorretal nas mulheres. Também há risco em **ovário, estômago, delgado e trato urinário alto**.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Gene da síndrome de Peutz-Jeghers:",
+   "enunciado": "Paciente com máculas nos lábios e mucosa oral e hamartomas com ramificação de músculo liso. Qual mutação confirma a síndrome?",
    "opcoes": [
-    "STK11 (LKB1)",
-    "APC",
+    "STK11",
     "PTEN",
-    "BMPR1A"
+    "BMPR1A",
+    "APC",
+    "MSH2"
    ],
    "correta": 0,
-   "explicacao": "Autossômica dominante.",
+   "explicacao": "**STK11 (LKB1)** causa **Peutz-Jeghers**, dominante; o pólipo tem **músculo liso arborizado**. **PTEN** é Cowden e **BMPR1A**, polipose juvenil, ambos hamartomatosos.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Localização predominante dos pólipos na síndrome de Peutz-Jeghers:",
+   "enunciado": "Em Peutz-Jeghers, em qual segmento a vigilância por enterografia tem maior rendimento, e qual segmento costuma ser poupado?",
    "opcoes": [
-    "Delgado (jejuno)",
-    "Esôfago",
-    "Reto exclusivamente",
-    "Vesícula biliar"
+    "Jejuno; esôfago",
+    "Íleo terminal; estômago",
+    "Reto; delgado",
+    "Esôfago; jejuno",
+    "Ceco; duodeno"
    ],
    "correta": 0,
-   "explicacao": "O esôfago é poupado.",
+   "explicacao": "Os hamartomas predominam no **delgado**, sobretudo **jejuno**, e também ocorrem no estômago e cólon. O **esôfago é poupado**. Os grandes invaginam e devem ser retirados.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Tumor ovariano associado à síndrome de Peutz-Jeghers:",
+   "enunciado": "Mulher com Peutz-Jeghers tem corrimento aquoso abundante e colo uterino com cistos profundos infiltrativos na RM. Qual o diagnóstico a temer?",
    "opcoes": [
-    "Tumor dos cordões sexuais com túbulos anulares",
-    "Teratoma imaturo",
-    "Disgerminoma",
-    "Tumor de Brenner"
+    "Adenocarcinoma de desvio mínimo",
+    "Cistos de Naboth sem significado",
+    "Carcinoma epidermoide do colo",
+    "Leiomioma cervical degenerado",
+    "Endometriose profunda do colo"
    ],
    "correta": 0,
-   "explicacao": "Também adenocarcinoma de desvio mínimo do colo.",
+   "explicacao": "O **adenocarcinoma de desvio mínimo** do colo se associa a **Peutz-Jeghers**, com **cistos no estroma profundo** e corrimento aquoso. No ovário, há o tumor dos **cordões sexuais com túbulos anulares**.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Tumor testicular associado à síndrome de Peutz-Jeghers, que pode causar ginecomastia:",
+   "enunciado": "Menino com Peutz-Jeghers tem ginecomastia. A US mostra focos calcificados nos dois testículos. O que explica as mamas?",
    "opcoes": [
-    "Tumor de células de Sertoli de grandes células calcificante",
-    "Seminoma clássico",
-    "Coriocarcinoma",
-    "Teratoma maduro"
+    "Tumor de Sertoli com aromatase",
+    "Seminoma com gonadotrofina",
+    "Tumor de Leydig com prolactina",
+    "Teratoma com tecido mamário",
+    "Microlitíase sem tumor associado"
    ],
    "correta": 0,
-   "explicacao": "Microcalcificações à US.",
+   "explicacao": "O **tumor de células de Sertoli de grandes células calcificante** expressa **aromatase**, que converte andrógenos em **estrógenos**. É bilateral e multifocal com frequência.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Exame preferido para a vigilância do delgado em adolescente com Peutz-Jeghers:",
+   "enunciado": "Adolescente com Peutz-Jeghers fará vigilância do delgado a cada dois ou três anos. Por que a entero-RM é preferida à entero-TC?",
    "opcoes": [
-    "Enterografia por RM ou cápsula endoscópica",
-    "Trânsito intestinal a cada 6 meses",
-    "TC com contraste a cada ano",
-    "Enema opaco"
+    "Evita radiação em exames repetidos",
+    "Permite retirar pólipos no exame",
+    "Detecta melhor pólipos de 3 mm",
+    "Dispensa contraste oral e venoso",
+    "É mais rápida e mais barata"
    ],
    "correta": 0,
-   "explicacao": "Sem radiação ionizante em exames repetidos.",
+   "explicacao": "A repetição ao longo da vida pesa contra a **radiação**. **Entero-RM ou cápsula** são as opções; a cápsula vê melhor os pólipos pequenos. A retirada é por **enteroscopia**.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Pólipo mais comum na criança, que causa sangramento retal indolor e pode autoamputar:",
+   "enunciado": "Menino de 4 anos tem sangramento vivo indolor e um pólipo pediculado único do reto. O que dizer aos pais?",
    "opcoes": [
-    "Pólipo juvenil isolado",
-    "Adenoma tubular",
-    "Pólipo de Peutz-Jeghers",
-    "Pólipo hiperplásico"
+    "É pólipo juvenil isolado, sem síndrome",
+    "É polipose juvenil, com risco de câncer",
+    "É PAF, com necessidade de colectomia",
+    "É Peutz-Jeghers, com vigilância anual",
+    "É linfoma, com necessidade de quimioterapia"
    ],
    "correta": 0,
-   "explicacao": "Isolado não define síndrome.",
+   "explicacao": "O **pólipo juvenil isolado** é o mais comum na infância e pode se **autoamputar**. Não aumenta o risco de câncer. **Cinco ou mais** pólipos ou história familiar mudam a leitura.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Critério para síndrome de polipose juvenil:",
+   "enunciado": "Qual paciente preenche critério de polipose juvenil?",
    "opcoes": [
-    "≥ 5 pólipos juvenis no cólon",
-    "1 pólipo juvenil no reto",
-    "Pigmentação labial",
-    "Mutação APC"
+    "Um pólipo juvenil e pai com a síndrome",
+    "Três pólipos juvenis no cólon apenas",
+    "Quatro adenomas no cólon esquerdo",
+    "Um pólipo juvenil sem história familiar",
+    "Dois pólipos hiperplásicos no reto"
    ],
    "correta": 0,
-   "explicacao": "Ou pólipos juvenis em outros segmentos, ou qualquer número com história familiar.",
+   "explicacao": "Os critérios são **cinco ou mais** pólipos juvenis no cólon, pólipos juvenis em **outros segmentos**, ou **qualquer número com história familiar**. \"Juvenil\" é a histologia, não a idade.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Paciente com polipose juvenil e mutação SMAD4 deve ser rastreado também para:",
+   "enunciado": "Jovem com polipose juvenil tem epistaxes e baqueteamento digital. Que gene une os quadros e que exame fazer?",
    "opcoes": [
-    "Telangiectasia hemorrágica hereditária (MAV pulmonares, hepáticas, cerebrais)",
-    "Feocromocitoma",
-    "Doença renal policística",
-    "Neurofibromas"
+    "SMAD4; TC de tórax",
+    "SMAD4; colangiografia",
+    "BMPR1A; TC de tórax",
+    "PTEN; RM de mamas",
+    "STK11; US de testículos"
    ],
    "correta": 0,
-   "explicacao": "Síndrome combinada SMAD4.",
+   "explicacao": "**SMAD4** causa a combinação com **telangiectasia hemorrágica hereditária**. **Malformações arteriovenosas pulmonares** dão hipóxia, baqueteamento e embolia. Também se investigam fígado e cérebro.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Lesão cerebelar com aspecto estriado ('tigroide') em T2 sugere:",
+   "enunciado": "Mulher com macrocefalia tem lesão cerebelar estriada em T2, sem realce. Que rastreamento a síndrome associada exige?",
    "opcoes": [
-    "Doença de Lhermitte-Duclos (Cowden)",
-    "Meduloblastoma (Turcot)",
-    "Hemangioblastoma (VHL)",
-    "Astrocitoma pilocítico"
+    "Mama, tireoide e endométrio",
+    "Rim, pâncreas e retina",
+    "Meninge, nervo óptico e pele",
+    "Paratireoide, hipófise e pâncreas",
+    "Colo uterino, testículo e delgado"
    ],
    "correta": 0,
-   "explicacao": "Gangliocitoma displásico do cerebelo.",
+   "explicacao": "O **aspecto tigroide** é da **doença de Lhermitte-Duclos**, ligada a **Cowden (PTEN)**, com risco de câncer de **mama, tireoide, endométrio e rim**. VHL envolve rim, pâncreas e retina.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Achado esofágico associado à síndrome de Cowden:",
+   "enunciado": "Esofagografia mostra inúmeros nódulos de 2 a 3 mm em esôfago de paciente com pápulas faciais e pólipos no cólon. Qual a lesão esofágica?",
    "opcoes": [
-    "Acantose glicogênica difusa",
-    "Esôfago de Barrett",
-    "Divertículo de Zenker",
-    "Varizes"
+    "Acantose glicogênica",
+    "Candidíase esofágica",
+    "Papilomatose escamosa",
+    "Esofagite de refluxo",
+    "Leucoplasia do esôfago"
    ],
    "correta": 0,
-   "explicacao": "Pequenos nódulos esbranquiçados difusos.",
+   "explicacao": "A **acantose glicogênica difusa** com pólipos do cólon sugere fortemente **Cowden**. As **pápulas faciais** são triquilemomas. Candidíase dá placas lineares e odinofagia.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Cânceres de maior risco na síndrome de Cowden:",
+   "enunciado": "Mulher de 35 anos com mutação do PTEN. Qual programa de imagem corresponde aos seus maiores riscos?",
    "opcoes": [
-    "Mama, tireoide folicular, endométrio e rim",
-    "Pâncreas e estômago",
-    "Cólon apenas",
-    "Pulmão e bexiga"
+    "RM de mamas e US de tireoide",
+    "TC de tórax e PET-CT anual",
+    "RM de pâncreas e colangiorressonância",
+    "TC de crânio e radiografia de ossos",
+    "RM de coluna e US de testículos"
    ],
    "correta": 0,
-   "explicacao": "Síndrome tumoral do hamartoma PTEN.",
+   "explicacao": "A **síndrome tumoral do hamartoma PTEN** eleva o risco de câncer de **mama, tireoide (folicular), endométrio e rim**. O risco colorretal também sobe. Pâncreas aponta para Peutz-Jeghers.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Critério OMS 2019 de síndrome de polipose serrilhada:",
+   "enunciado": "Colonoscopia mostra seis lesões serrilhadas proximais ao reto: todas de 5 mm ou mais, duas delas com 12 mm. Preenche critério de polipose serrilhada da OMS (2019)?",
    "opcoes": [
-    "≥ 5 lesões serrilhadas proximais ao reto, todas ≥ 5 mm e 2 ≥ 10 mm",
-    "≥ 100 adenomas",
-    "1 adenoma séssil serrilhado",
-    "Pólipos hamartomatosos no delgado"
+    "Sim, pelo critério de número e tamanho",
+    "Sim, por ter mais de 20 lesões",
+    "Não, pois faltam 20 lesões no total",
+    "Não, pois as lesões deveriam ser retais",
+    "Não, pois exige mutação genética"
    ],
    "correta": 0,
-   "explicacao": "Ou > 20 lesões serrilhadas pelo cólon, 5 proximais ao reto.",
+   "explicacao": "O critério 1 pede **cinco ou mais** lesões **proximais ao reto**, todas com **5 mm ou mais** e **duas com 10 mm ou mais**. O critério 2 pede **mais de 20**, com cinco proximais.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Síndrome não hereditária de idosos com pólipos difusos, diarreia, alopecia, onicodistrofia e hiperpigmentação:",
+   "enunciado": "Idoso com diarreia, perda de cabelo, unhas distróficas e pólipos difusos no estômago e cólon. Por que não se deve rastrear os filhos?",
    "opcoes": [
-    "Cronkhite-Canada",
-    "Peutz-Jeghers",
-    "Cowden",
-    "PAF"
+    "A síndrome não é hereditária",
+    "A síndrome é ligada ao X",
+    "A síndrome só passa às mulheres",
+    "A síndrome é recessiva e rara",
+    "A síndrome só surge com HIV"
    ],
    "correta": 0,
-   "explicacao": "O esôfago é poupado.",
+   "explicacao": "**Cronkhite-Canada** é **adquirida**, com **alopecia, onicodistrofia, hiperpigmentação e enteropatia perdedora de proteína**. O tratamento é corticoide e nutrição, com mortalidade alta.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Na síndrome de Cronkhite-Canada, os pólipos:",
+   "enunciado": "Paciente com Cronkhite-Canada tratado com corticoide repete exames. O que se pode esperar dos pólipos?",
    "opcoes": [
-    "Estão no estômago, delgado e cólon, poupando o esôfago",
-    "São adenomas com herança dominante",
-    "Restringem-se ao reto",
-    "São sempre malignos"
+    "Podem regredir com o tratamento",
+    "Tornam-se adenomas em todos os casos",
+    "Passam a acometer o esôfago",
+    "Calcificam e permanecem estáveis",
+    "Só desaparecem após colectomia"
    ],
    "correta": 0,
-   "explicacao": "Podem regredir com tratamento.",
+   "explicacao": "Os pólipos de **estômago, delgado e cólon** podem **regredir** com tratamento. O **esôfago é poupado**. Mesmo assim, há risco de câncer, e a vigilância continua.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Pseudopólipos filiformes em segmento de cólon com mucosa cicatricial sugerem:",
+   "enunciado": "Enema mostra projeções finas e alongadas, algumas ramificadas, em cólon sem haustrações. Que história anterior explica?",
    "opcoes": [
-    "Pseudopolipose pós-inflamatória da doença inflamatória intestinal",
-    "PAF",
-    "Polipose juvenil",
-    "Linfoma do manto"
+    "Colite grave já cicatrizada",
+    "Polipose familiar não tratada",
+    "Uso crônico de laxantes irritantes",
+    "Diverticulite de repetição",
+    "Radioterapia pélvica recente"
    ],
    "correta": 0,
-   "explicacao": "Simulador de polipose.",
+   "explicacao": "A **pseudopolipose filiforme** é mucosa **regenerada** após úlceras da **doença inflamatória**. Não é neoplásica. A perda de haustrações confirma dano crônico. Na PAF, a mucosa entre os pólipos é normal.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Múltiplos nódulos pequenos (1-3 mm), uniformes, no íleo terminal de adolescente:",
+   "enunciado": "Adulto com infecções respiratórias de repetição e giardíase tem nódulos uniformes de 2 mm em todo o delgado. O que investigar?",
    "opcoes": [
-    "Hiperplasia linfoide nodular",
-    "PAF",
-    "Peutz-Jeghers",
-    "Metástases"
+    "Imunodeficiência comum variável",
+    "Mutação no gene APC",
+    "Linfoma do manto disseminado",
+    "Deficiência de lactase",
+    "Doença de Whipple"
    ],
    "correta": 0,
-   "explicacao": "Associação com imunodeficiência comum variável quando extensa.",
+   "explicacao": "A **hiperplasia linfoide nodular** é normal no **íleo terminal de jovens**. Quando **difusa em adulto**, associa-se a **imunodeficiência comum variável** e giardíase. No manto, os nódulos variam de tamanho.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Lesões 'polipoides' com densidade de gás na parede do cólon:",
+   "enunciado": "Colonoscopia vê lesões arredondadas que \"estouram\" ao toque; a TC mostra bolhas na parede do cólon. Por que a TC evita a biópsia?",
    "opcoes": [
-    "Pneumatose cistoide intestinal",
-    "Lipomatose",
-    "Polipose juvenil",
-    "Pólipos hiperplásicos"
+    "Mostra gás, e não tecido sólido",
+    "Mostra gordura, e não tecido sólido",
+    "Mostra realce, típico de adenoma",
+    "Mostra cálcio, típico de flebólito",
+    "Mostra líquido, típico de linfangioma"
    ],
    "correta": 0,
-   "explicacao": "Simulador de polipose.",
+   "explicacao": "A **pneumatose cistoide** imita polipose, mas o conteúdo é **gás**. É em geral benigna e pode romper com **pneumoperitônio** sem peritonite. O contexto clínico afasta isquemia.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Na TC de paciente com PAF, tumores desmoides são mais comuns em:",
+   "enunciado": "Paciente com PAF, dois anos após colectomia, tem massa mesentérica sólida mal delimitada com hidronefrose. Qual a hipótese?",
    "opcoes": [
-    "Mesentério e parede abdominal",
-    "Fígado",
+    "Desmoide mesentérico",
+    "Recidiva do adenocarcinoma",
+    "Linfoma mesentérico difuso",
+    "Lipossarcoma mesentérico",
+    "Abscesso pós-operatório"
+   ],
+   "correta": 0,
+   "explicacao": "O **desmoide** surge no **mesentério e na parede abdominal**, muitas vezes **após cirurgia**, e prende ureteres e alças. Não dá metástase, mas é causa importante de morte na PAF.",
+   "ref": "Gore & Levine — Síndromes polipoides"
+  },
+  {
+   "enunciado": "Paciente de 38 anos com pigmentação labial e mutação do STK11. Que órgão abdominal merece vigilância por RM ou ecoendoscopia?",
+   "opcoes": [
+    "Pâncreas",
     "Baço",
+    "Suprarrenal",
+    "Fígado",
     "Rim"
    ],
    "correta": 0,
-   "explicacao": "Frequentemente após cirurgia abdominal.",
+   "explicacao": "**Peutz-Jeghers** tem risco muito aumentado de **câncer de pâncreas**, e o rastreamento com **RM ou ecoendoscopia** é considerado. Também há risco em mama, cólon, estômago e gônadas.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Câncer de pâncreas tem risco muito aumentado em:",
+   "enunciado": "TC de homem de 36 anos mostra massa do ceco com linfonodos, sem outros pólipos. O que acrescentar à impressão além do estadiamento?",
    "opcoes": [
-    "Peutz-Jeghers",
-    "Polipose juvenil BMPR1A",
-    "Hiperplasia linfoide nodular",
-    "Pólipo juvenil isolado"
+    "Sugerir avaliação de câncer hereditário",
+    "Sugerir pesquisa de HPV no tumor",
+    "Afastar herança, pela falta de pólipos",
+    "Sugerir repetir a TC em seis meses",
+    "Afastar herança, pela localização"
    ],
    "correta": 0,
-   "explicacao": "Rastreamento por RM/ecoendoscopia é considerado.",
+   "explicacao": "**Câncer colorretal precoce**, sobretudo **proximal**, sugere **Lynch** mesmo sem polipose. A pesquisa de **reparo do DNA** no tumor orienta também o uso de imunoterapia e o rastreio da família.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Em paciente jovem com câncer colorretal e poucos pólipos, o radiologista deve:",
+   "enunciado": "Enema de paciente com PAF: entre pólipos de 4 mm, há um segmento de 5 cm com luz irregular e bordas em ombro. O que isso significa?",
    "opcoes": [
-    "Sugerir avaliação genética (Lynch ou polipose)",
-    "Considerar câncer esporádico sem comentários",
-    "Indicar colonografia anual",
-    "Ignorar a idade"
+    "Carcinoma já instalado",
+    "Espasmo entre os pólipos",
+    "Desmoide comprimindo o cólon",
+    "Pólipos confluentes sem invasão",
+    "Diverticulite associada"
    ],
    "correta": 0,
-   "explicacao": "Câncer precoce é sinal de alerta hereditário.",
+   "explicacao": "**Lesão dominante ou estenose em maçã mordida** em polipose indica **carcinoma**. Espasmo muda durante o exame, e compressão extrínseca preserva a mucosa. Muda a cirurgia e exige estadiamento.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Sinal no enema opaco que, em paciente com polipose, sugere carcinoma:",
+   "enunciado": "Menino com macrocefalia, lipomas e máculas na glande tem pólipos no cólon. Com qual síndrome do adulto essa condição compartilha o gene?",
    "opcoes": [
-    "Lesão dominante maior ou estenose em 'maçã mordida'",
-    "Pólipos uniformes pequenos",
-    "Haustrações preservadas",
-    "Mucosa lisa"
-   ],
-   "correta": 0,
-   "explicacao": "Lesão dominante merece biópsia.",
-   "ref": "Gore & Levine — Síndromes polipoides"
-  },
-  {
-   "enunciado": "Síndrome que associa macrocefalia, lipomas, hemangiomas, pigmentação peniana e pólipos intestinais em criança:",
-   "opcoes": [
-    "Bannayan-Riley-Ruvalcaba",
-    "Peutz-Jeghers",
+    "Cowden",
     "Gardner",
+    "Peutz-Jeghers",
+    "Lynch",
     "Turcot"
    ],
    "correta": 0,
-   "explicacao": "Faz parte da síndrome tumoral do hamartoma PTEN.",
+   "explicacao": "**Bannayan-Riley-Ruvalcaba** e **Cowden** resultam de mutações no **PTEN** e formam a síndrome tumoral do hamartoma PTEN. As máculas de **Peutz-Jeghers** são labiais, por STK11.",
    "ref": "Gore & Levine — Síndromes polipoides"
   },
   {
-   "enunciado": "Pólipos gastrointestinais variados com ganglioneuromas e lipomas, triquilemomas faciais e papilomas orais:",
+   "enunciado": "Mulher com papilomas orais, triquilemomas na face e pólipos de tipos variados (hamartomas, ganglioneuromas, lipomas). Que diagnóstico a mistura histológica favorece?",
    "opcoes": [
     "Síndrome de Cowden",
-    "PAF",
-    "Síndrome de Lynch",
-    "MAP"
+    "Polipose juvenil",
+    "Peutz-Jeghers",
+    "Polipose familiar",
+    "Cronkhite-Canada"
    ],
    "correta": 0,
-   "explicacao": "PTEN.",
+   "explicacao": "A **variedade histológica** dos pólipos é típica de **Cowden** (PTEN), com **triquilemomas e papilomas** orais. As outras síndromes têm um tipo predominante de pólipo.",
    "ref": "Gore & Levine — Síndromes polipoides"
   }
  ],
