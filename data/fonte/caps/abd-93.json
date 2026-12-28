@@ -21,15 +21,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "TC (imagem): realce periférico nodular na fase arterial com preenchimento progressivo. Diagnóstico:",
+   "enunciado": "Observe a TC com realce em nódulos na borda que avança. Qual achado, em lesão parecida, afastaria hemangioma?",
    "opcoes": [
-    "Hemangioma",
-    "CHC",
-    "Metástase hipovascular",
-    "Abscesso"
+    "Anel contínuo que lava na fase tardia",
+    "Preenchimento incompleto no centro",
+    "Realce igual ao da aorta",
+    "Lesão de 8 cm",
+    "Várias lesões"
    ],
    "correta": 0,
-   "explicacao": "Preenchimento centrípeto.",
+   "explicacao": "O **hemangioma** tem nódulos **descontínuos** na borda, iguais à **aorta**, e enche para o centro. Os grandes têm **cicatriz** que não enche. Anel **contínuo** com lavagem sugere **metástase**.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_hemangioma_tc.jpg",
@@ -40,15 +41,16 @@
    }
   },
   {
-   "enunciado": "RM (imagem): lesão hiperintensa em T2 com realce em borda e preenchimento na fase tardia. Diagnóstico:",
+   "enunciado": "Observe a RM: lesão muito clara em T2, com realce em borda e enchimento tardio. Na fase hepatobiliar com gadoxetato, ela ficaria:",
    "opcoes": [
-    "Hemangioma",
-    "Adenoma",
-    "Colangiocarcinoma",
-    "Fibrolamelar"
+    "Escura, e isso não indica câncer",
+    "Clara como o fígado",
+    "Clara no centro, com anel",
+    "Invisível",
+    "Igual à bile"
    ],
    "correta": 0,
-   "explicacao": "T2 muito alto.",
+   "explicacao": "O hemangioma não tem **hepatócitos**. Com gadoxetato, o fígado capta cedo e a lesão parece **lavar** (pseudolavagem). Vale **T2** muito alto e nódulos na borda na fase **portal**.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_hemangioma_rm.jpg",
@@ -59,15 +61,16 @@
    }
   },
   {
-   "enunciado": "RM com gadoxetato (imagem): duas lesões hipervasculares; uma capta na fase hepatobiliar e a outra não. A que capta é:",
+   "enunciado": "Observe a RM com gadoxetato. Duas lesões realçam na fase arterial; só uma capta aos 20 minutos. O que a outra pode ser em mulher que usa anticoncepcional?",
    "opcoes": [
-    "Hiperplasia nodular focal",
     "Adenoma",
-    "Metástase",
-    "CHC"
+    "Cisto",
+    "Hemangioma já cheio",
+    "Gordura focal",
+    "Hidatidose"
    ],
    "correta": 0,
-   "explicacao": "Hepatócitos funcionantes.",
+   "explicacao": "A **hiperplasia nodular focal** retém contraste. O **adenoma** em geral não. Medir, suspender **hormônio** e definir o subtipo. **> 5 cm**, homem ou beta-catenina: **ressecção**.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_hnf_adenoma_rm.jpg",
@@ -78,15 +81,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): hiper-realce arterial com isoatenuação na fase portal em mulher jovem. Diagnóstico mais provável:",
+   "enunciado": "Observe a TC de mulher jovem: realce arterial intenso, igual ao fígado na fase portal. Se confirmada hiperplasia nodular focal de 6 cm sem sintomas, a conduta é:",
    "opcoes": [
-    "Hiperplasia nodular focal",
-    "CHC",
-    "Metástase de cólon",
-    "Abscesso"
+    "Nenhum tratamento",
+    "Ressecção, por ter mais de 5 cm",
+    "Embolização",
+    "Suspender anticoncepcional é obrigatório",
+    "Biópsia anual"
    ],
    "correta": 0,
-   "explicacao": "Cicatriz central com realce tardio.",
+   "explicacao": "A **hiperplasia nodular focal** não vira câncer e quase nunca **sangra**, em qualquer tamanho. A regra dos **5 cm** é do **adenoma**. Pílula não precisa ser suspensa. Confirmar por RM **hepatobiliar**.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_hnf_tc.jpg",
@@ -117,15 +121,16 @@
    }
   },
   {
-   "enunciado": "US e TC (imagem): múltiplas lesões ecogênicas e hipodensas em paciente com câncer retal. Diagnóstico:",
+   "enunciado": "Observe a US e a TC de paciente com câncer retal e várias lesões. Que aspecto na US é típico de metástase e sugere lesão ativa?",
    "opcoes": [
-    "Metástases",
-    "Hemangiomas múltiplos",
-    "Esteatose multifocal",
-    "Microabscessos"
+    "Halo escuro em volta",
+    "Reforço posterior",
+    "Bordas lisas sem halo",
+    "Cauda de cometa",
+    "Sombra limpa"
    ],
    "correta": 0,
-   "explicacao": "Metástases de cólon costumam ser ecogênicas.",
+   "explicacao": "Metástases **colorretais** costumam ser **claras** na US, como hemangiomas. O **halo** escuro (alvo) é sinal de malignidade: fígado comprimido e tumor em crescimento. Hemangioma não tem halo.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_meta_ecogenica.jpg",
@@ -136,15 +141,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): lesão hipodensa única e periférica no lobo direito em jovem febril de área endêmica. Diagnóstico:",
+   "enunciado": "Observe a TC de jovem febril de área endêmica com lesão única. Qual exame de sangue define a causa, e a punção mostraria o quê?",
    "opcoes": [
-    "Abscesso amebiano",
-    "Hemangioma",
-    "HNF",
-    "Adenoma"
+    "Sorologia; líquido achocolatado",
+    "Hemocultura; pus fétido",
+    "Alfafetoproteína; sangue",
+    "CA 19-9; muco",
+    "Eosinófilos; vesículas"
    ],
    "correta": 0,
-   "explicacao": "Responde a metronidazol.",
+   "explicacao": "A **sorologia** para ameba é sensível fora do intestino. O líquido é marrom, sem **neutrófilos** nem bactérias. **Metronidazol**, seguido de amebicida **luminal**. A maioria não precisa drenar.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_abscesso_amebiano.jpg",
@@ -155,15 +161,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): abscesso hepático com bolha de gás. Agente classicamente associado em diabéticos:",
+   "enunciado": "Observe a TC de abscesso com gás. Diabético asiático sem doença biliar. Que queixa nova exige avaliação urgente?",
    "opcoes": [
-    "Klebsiella pneumoniae",
-    "Entamoeba histolytica",
-    "Echinococcus granulosus",
-    "Candida"
+    "Visão turva",
+    "Prurido",
+    "Azia",
+    "Tosse seca",
+    "Cãibra"
    ],
    "correta": 0,
-   "explicacao": "Abscesso piogênico.",
+   "explicacao": "**Klebsiella** hipervirulenta pode ir ao **olho** (endoftalmite), ao cérebro e ao pulmão. O abscesso costuma ser **único**, de aspecto sólido. Buscar também **câncer de cólon** oculto.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_abscesso_hepatico_klebsiella.jpg",
@@ -174,15 +181,16 @@
    }
   },
   {
-   "enunciado": "US (imagem): alteração de ecogenicidade junto à fossa da vesícula. Interpretação:",
+   "enunciado": "Observe a US da área perto da vesícula. Se o fígado todo fosse claro e só essa área fosse escura, ela seria:",
    "opcoes": [
-    "Esteatose focal ou área poupada",
-    "Metástase",
+    "Área poupada",
+    "Metástase isolada",
     "Abscesso",
-    "Hemangioma"
+    "Hemangioma",
+    "Infarto"
    ],
    "correta": 0,
-   "explicacao": "Localização típica, sem efeito de massa.",
+   "explicacao": "Na esteatose **difusa**, a área junto à **vesícula** é poupada, pois recebe menos sangue do intestino. No fígado normal, o mesmo local pode ter gordura **focal**. Sem **efeito de massa**.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_esteatose_focal.jpg",
@@ -193,15 +201,16 @@
    }
   },
   {
-   "enunciado": "US (imagem): lesão anecoica de paredes finas com reforço posterior. Diagnóstico:",
+   "enunciado": "Observe a US do cisto hepático. Qual achado levaria a pedir RM em vez de encerrar o caso?",
    "opcoes": [
-    "Cisto simples",
-    "Abscesso",
-    "Metástase cística",
-    "Hidatidose CE3"
+    "Septo grosso com vaso",
+    "Reforço posterior",
+    "Diâmetro de 6 cm",
+    "Parede invisível",
+    "Conteúdo sem ecos"
    ],
    "correta": 0,
-   "explicacao": "Muito comum.",
+   "explicacao": "O cisto **simples** é anecoico, de parede fina, com reforço, e não precisa de controle em **qualquer** tamanho. **Septo** grosso, nódulo ou vaso: neoplasia cística **mucinosa** ou hidatidose.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_cisto_hepatico_us.jpg",
@@ -212,15 +221,16 @@
    }
   },
   {
-   "enunciado": "US (imagem): cisto hepático com conteúdo heterogêneo e septações em paciente de área rural. Pensar em:",
+   "enunciado": "Observe a US do cisto em paciente de área rural. Antes de puncionar, por que dosar sorologia e dar albendazol?",
    "opcoes": [
-    "Cisto hidático",
-    "Cisto simples",
-    "Hemangioma",
-    "HNF"
+    "Vazamento pode causar anafilaxia",
+    "O cisto endurece",
+    "A punção é sempre estéril",
+    "O álcool perde efeito",
+    "Para reduzir a dor"
    ],
    "correta": 0,
-   "explicacao": "Echinococcus granulosus.",
+   "explicacao": "O líquido do cisto **hidático** provoca **anafilaxia** e espalha a doença. A técnica **PAIR** (punção, aspiração, injeção, reaspiração) serve aos tipos **CE1 e CE3a**, sob **albendazol**. Excluir ligação com **ductos**.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_hidatide_us.jpg",
@@ -231,15 +241,16 @@
    }
   },
   {
-   "enunciado": "TC (imagem): lesão heterogênea mal definida com calcificações, sem realce significativo, simulando tumor. Diagnóstico:",
+   "enunciado": "Observe a TC da lesão calcificada e mal definida, que quase não realça. A RM mostra muitas vesículas minúsculas. Por que se comporta como câncer?",
    "opcoes": [
-    "Equinococose alveolar",
-    "Hemangioma",
-    "HNF",
-    "Esteatose focal"
+    "Infiltra e se espalha",
+    "Produz alfafetoproteína",
+    "Tem células malignas",
+    "Realça e lava",
+    "Forma cápsula"
    ],
    "correta": 0,
-   "explicacao": "E. multilocularis.",
+   "explicacao": "A equinococose **alveolar** (E. multilocularis) cresce por **infiltração**, invade vasos e ductos e dá lesões no pulmão e cérebro. **Vesículas** em T2 são a pista. Tratar: ressecção e **albendazol**.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial",
    "img": {
     "src": "img/abd_equinococose_alveolar.jpg",
@@ -250,339 +261,367 @@
    }
   },
   {
-   "enunciado": "Lesão maligna mais comum do fígado em países ocidentais:",
+   "enunciado": "Paciente sem cirrose, com múltiplas lesões hepáticas novas e sem tumor conhecido. O primeiro passo do raciocínio é:",
    "opcoes": [
-    "Metástase",
-    "CHC",
-    "Colangiocarcinoma",
-    "Hemangioendotelioma"
+    "Buscar tumor primário fora do fígado",
+    "Tratar como CHC pelo LI-RADS",
+    "Repetir em 1 ano",
+    "Drenar as lesões",
+    "Transplante"
    ],
    "correta": 0,
-   "explicacao": "Primários GI, pulmão, mama.",
+   "explicacao": "**Metástases** são o câncer mais comum do fígado sem cirrose. **LI-RADS** não se aplica. TC de tórax, abdome e pelve, mama e **cólon** conforme idade; **biópsia** define a origem.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Metástases hepáticas tipicamente hipervasculares:",
+   "enunciado": "Seguimento de carcinoma de células renais operado. A TC só portal foi normal. Seis meses depois, há lesões grandes. O que o protocolo deveria ter incluído?",
    "opcoes": [
-    "Neuroendócrino, renal, tireoide, melanoma",
-    "Cólon, estômago, pâncreas",
-    "Pulmão escamoso sempre",
-    "Próstata"
+    "Fase arterial",
+    "Contraste retal",
+    "Fase sem contraste apenas",
+    "Decúbito ventral",
+    "Reconstrução óssea"
    ],
    "correta": 0,
-   "explicacao": "Melhor vistas na fase arterial.",
+   "explicacao": "Metástases **hipervasculares** (rim, **neuroendócrino**, melanoma, tireoide) igualam o fígado na portal. A fase **arterial** as mostra. Vale também para o **pâncreas**, destino típico do rim.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Metástases hepáticas calcificadas sugerem primário:",
+   "enunciado": "Lesões hepáticas com cálcio em mulher com ascite e massas anexiais. As lesões ficam na superfície do fígado e o recortam. O primário provável é:",
    "opcoes": [
-    "Adenocarcinoma mucinoso (cólon, estômago) ou ovário",
-    "Melanoma",
-    "Carcinoma renal",
-    "Linfoma"
+    "Ovário",
+    "Rim",
+    "Pulmão",
+    "Tireoide",
+    "Melanoma"
    ],
    "correta": 0,
-   "explicacao": "Mucina.",
+   "explicacao": "O **ovário** seroso dá implantes na **cápsula**, com cálcio. Metástases **mucinosas** de cólon e estômago calcificam **dentro** do fígado. A distinção muda o estágio: **III** ou **IV**.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Critérios maiores do LI-RADS:",
+   "enunciado": "Cirrótico: nódulo de 22 mm com realce arterial não periférico e cápsula. Sem lavagem e sem exame anterior. Categoria:",
    "opcoes": [
-    "Realce arterial não em anel, lavagem não periférica, cápsula e crescimento",
-    "Realce em anel e restrição em alvo",
-    "T2 muito alto",
-    "Cicatriz central"
+    "LR-5",
+    "LR-4",
+    "LR-3",
+    "LR-M",
+    "LR-2"
    ],
    "correta": 0,
-   "explicacao": "LR-5 dispensa biópsia.",
+   "explicacao": "Em nódulo **≥ 20 mm** com realce arterial, basta **um** critério maior a mais (**cápsula**, lavagem ou crescimento) para **LR-5**. De 10 a 19 mm, a cápsula **sozinha** daria LR-4.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Achados que levam a LR-M:",
+   "enunciado": "Nódulo em cirrótico com realce em anel e centro que realça tarde. O residente quer somar lavagem na borda para dar LR-5. O correto é:",
    "opcoes": [
-    "Realce em anel, lavagem periférica, realce tardio progressivo",
-    "Lavagem não periférica",
-    "Cápsula",
-    "Realce arterial homogêneo"
+    "LR-M; já é alvo",
+    "LR-5; lavagem basta",
+    "LR-4; falta tamanho",
+    "LR-3; falta cápsula",
+    "LR-TIV; há anel"
    ],
    "correta": 0,
-   "explicacao": "Colangiocarcinoma, CHC atípico.",
+   "explicacao": "Achados em **alvo** (anel arterial, lavagem **periférica**, centro tardio, alvo na difusão) levam a **LR-M**. O lavado do CHC é **não periférico**. Próximo passo: **biópsia**.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "LR-TIV significa:",
+   "enunciado": "Cirrótico: trombo que realça na porta, sem massa visível no fígado. Pelo LI-RADS, a categoria é:",
    "opcoes": [
-    "Tumor em veia",
-    "Tratado com sucesso",
-    "Tumor indeterminado",
-    "Totalmente benigno"
+    "LR-TIV",
+    "LR-NC",
+    "LR-3",
+    "LR-1",
+    "Trombo brando"
    ],
    "correta": 0,
-   "explicacao": "Trombo tumoral realça.",
+   "explicacao": "**Tumor em veia** é **LR-TIV** mesmo sem ver massa: muitas vezes é CHC **infiltrativo**. Dizer a causa provável. Procurar na **difusão** e fase hepatobiliar. Trombo **brando** não realça.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Lavagem (washout) na fase portal sugere:",
+   "enunciado": "Nódulo de 25 mm em cirrótico: sem realce arterial, mas lava na fase portal e tem cápsula. Pelo LI-RADS, a categoria é:",
    "opcoes": [
-    "CHC",
-    "Hemangioma",
-    "HNF",
-    "Cisto"
+    "LR-4",
+    "LR-5",
+    "LR-3",
+    "LR-M",
+    "LR-2"
    ],
    "correta": 0,
-   "explicacao": "Junto com cápsula.",
+   "explicacao": "Sem **realce arterial**, o máximo é **LR-4**. Com 20 mm ou mais e **um** ou mais critérios, é LR-4. A **lavagem** sozinha não basta: nódulo **displásico** e regenerativo podem lavar.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Adenoma hepatocelular associa-se a:",
+   "enunciado": "Homem de 28 anos com massa hepática e uso de anabolizantes. É adenoma de 4 cm. Por que a cirurgia é indicada mesmo abaixo de 5 cm?",
    "opcoes": [
-    "Anticoncepcional oral e anabolizantes",
-    "Hepatite B",
-    "Álcool",
-    "Tabagismo"
+    "Homens têm mais malignização",
+    "Homens têm mais dor",
+    "Homens não toleram RM",
+    "O anabolizante impede biópsia",
+    "Todo adenoma é operado"
    ],
    "correta": 0,
-   "explicacao": "Também glicogenoses.",
+   "explicacao": "No **homem**, o risco de **malignizar** é maior: ressecar em qualquer tamanho. Na **mulher**, suspender hormônio e operar se **≥ 5 cm** ou **beta-catenina**. **Glicogenose** também predispõe.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Subtipo de adenoma com maior risco de malignização:",
+   "enunciado": "Biópsia de adenoma de 3 cm em mulher: mutação do éxon 3 da beta-catenina. A conduta é:",
    "opcoes": [
-    "β-catenina ativado",
-    "HNF1α-inativado",
+    "Ressecção",
+    "Observar por 5 anos",
+    "Só suspender a pílula",
+    "Embolizar por dor",
+    "Nada"
+   ],
+   "correta": 0,
+   "explicacao": "A **beta-catenina** (éxon 3) tem o maior risco de **CHC**: ressecar em qualquer tamanho. **HNF1A** tem risco mínimo. **Inflamatório** sangra mais. Os éxons 7 e 8 têm risco baixo.",
+   "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
+  },
+  {
+   "enunciado": "RM: várias lesões que perdem sinal de forma homogênea fora de fase, com realce arterial discreto. Paciente com diabetes de início precoce na família. O subtipo é:",
+   "opcoes": [
+    "HNF1A inativado",
     "Inflamatório",
-    "Todos iguais"
-   ],
-   "correta": 0,
-   "explicacao": "Seguimento mais estreito.",
-   "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
-  },
-  {
-   "enunciado": "Adenoma com queda de sinal difusa na fase fora de fase:",
-   "opcoes": [
-    "HNF1α-inativado",
-    "Inflamatório",
-    "β-catenina",
+    "Beta-catenina",
+    "Sonic hedgehog",
     "Não classificado"
    ],
    "correta": 0,
-   "explicacao": "Gordura intracelular.",
+   "explicacao": "O **HNF1A** acumula **gordura** difusa. A mutação germinativa liga-se ao **MODY3** e à **adenomatose**. É o de menor risco. Também fica bem **escuro** na fase hepatobiliar.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Sinal do atol (borda hiperintensa em T2) sugere adenoma:",
+   "enunciado": "RM de mulher obesa: lesão clara em T2, mais na borda, com realce arterial forte que persiste. Qual complicação é a mais típica desse subtipo?",
    "opcoes": [
-    "Inflamatório",
-    "HNF1α",
-    "β-catenina",
-    "Não classificado"
+    "Sangramento",
+    "Cirrose",
+    "Colangite",
+    "Calcificação",
+    "Metástase óssea"
    ],
    "correta": 0,
-   "explicacao": "Realce persistente.",
+   "explicacao": "O sinal do **atol** e T2 alto indicam adenoma **inflamatório**, ligado a **obesidade** e álcool. Tem sinusoides dilatados e **sangra** mais. Pode ter beta-catenina junto: risco de malignizar.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Meta-análise 2023: iso/hiperintensidade na fase hepatobiliar ocorre em quantos adenomas β-catenina?",
+   "enunciado": "Lesão hepatocelular que capta na fase hepatobiliar em mulher sem cirrose. Por que não laudar hiperplasia nodular focal só por isso?",
    "opcoes": [
-    "Cerca de 59%",
-    "0%",
-    "100%",
-    "5%"
+    "Adenoma com beta-catenina pode captar",
+    "Hemangioma sempre capta",
+    "Metástase sempre capta",
+    "O gadoxetato não entra na hiperplasia",
+    "A fase é só vascular"
    ],
    "correta": 0,
-   "explicacao": "Limita a especificidade.",
+   "explicacao": "Em metanálise de **2023**, cerca de **59%** dos adenomas com **beta-catenina** ficaram iguais ou claros na fase hepatobiliar. Exigir o conjunto: **cicatriz** clara em T2, sem cápsula, sem gordura.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Cicatriz central hipointensa em T2 e calcificada em jovem sem cirrose:",
+   "enunciado": "Jovem com massa hepática lobulada e cicatriz com cálcio, escura em T2. Alfafetoproteína normal. A fase hepatobiliar da lesão será, em geral:",
    "opcoes": [
-    "Carcinoma fibrolamelar",
-    "HNF",
-    "Hemangioma gigante",
-    "Adenoma"
+    "Escura",
+    "Clara em anel",
+    "Igual ao fígado",
+    "Clara e homogênea",
+    "Clara só na cicatriz"
    ],
    "correta": 0,
-   "explicacao": "HNF: T2 hiperintensa.",
+   "explicacao": "O **carcinoma fibrolamelar** não retém o contraste. **Linfonodos** são comuns (cerca de metade). A **hiperplasia nodular focal** capta e tem cicatriz **clara** em T2. Fusão **DNAJB1-PRKACA** confirma.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Cicatriz central hiperintensa em T2 com realce tardio:",
+   "enunciado": "RM com contraste extracelular: lesão igual ao fígado, exceto por faixa central clara em T2 que realça aos 5 minutos. A faixa é feita de:",
    "opcoes": [
-    "HNF",
-    "Fibrolamelar",
-    "Colangiocarcinoma",
-    "Abscesso"
+    "Vasos em tecido frouxo",
+    "Fibra densa com cálcio",
+    "Gordura",
+    "Sangue antigo",
+    "Necrose"
    ],
    "correta": 0,
-   "explicacao": "Clássico.",
+   "explicacao": "Na **hiperplasia nodular focal**, a cicatriz é **vascular** e mixoide: clara em T2 e tardia. Com **gadoxetato**, não realça tarde. No **fibrolamelar**, é fibra densa, escura.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Realce periférico com preenchimento tardio, retração capsular e dilatação biliar periférica:",
+   "enunciado": "Mulher sem cirrose com massa que realça na borda, enche devagar e puxa a cápsula; há nódulos ao redor. A melhor chance de cura e um exame molecular útil são:",
    "opcoes": [
-    "Colangiocarcinoma intra-hepático",
-    "Hemangioma",
-    "HNF",
-    "Adenoma"
+    "Ressecção; FGFR2 e IDH1",
+    "Transplante; EGFR",
+    "TIPS; BRCA",
+    "Ablação; KIT",
+    "Embolização; HER2 obrigatório"
    ],
    "correta": 0,
-   "explicacao": "Estroma fibroso.",
+   "explicacao": "O **colangiocarcinoma** intra-hepático tem estroma **fibroso**. A **ressecção** é a única cura habitual. Fusões de **FGFR2** e mutação de **IDH1** têm alvo terapêutico. **Satélites** pioram o prognóstico.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Lesões em cacho que tendem a coalescer, com parede realçante:",
+   "enunciado": "Febre e dor. TC: vários focos pequenos juntos, que parecem se fundir em uma cavidade, com faixa de realce em volta. O residente pensou em metástase. O que na clínica e na imagem o corrige?",
    "opcoes": [
-    "Abscesso piogênico",
-    "Cisto simples",
-    "Hemangioma",
-    "HNF"
+    "Febre e agrupamento",
+    "Lavagem tardia",
+    "Cálcio central",
+    "Cápsula puxada",
+    "Cicatriz em T2"
    ],
    "correta": 0,
-   "explicacao": "Sinal do agrupamento.",
+   "explicacao": "O sinal do **agrupamento** é típico de abscesso **piogênico** em formação. Alvo **duplo** e realce **arterial** ao redor ajudam. Antibiótico e **dreno**; buscar foco **biliar** ou do cólon.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Membrana descolada flutuando no cisto (sinal do lírio d'água):",
+   "enunciado": "Cisto hepático com faixa ondulada solta em seu interior, em criador de ovelhas. Pela OMS, é:",
    "opcoes": [
-    "Cisto hidático",
-    "Cisto simples",
-    "Abscesso amebiano",
-    "Neoplasia cística mucinosa"
+    "CE3a, em transição",
+    "CE1, ativo",
+    "CE5, inativo",
+    "CE4, inativo",
+    "CL, sem definição"
    ],
    "correta": 0,
-   "explicacao": "Classificação da OMS.",
+   "explicacao": "O **lírio d'água** é a membrana **solta**: **CE3a**. **CE1**: simples com parede dupla. **CE2**: vesículas filhas. **CE4 e CE5**: sólido ou calcificado, **inativos**, que só se observam.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Cisto septado em mulher de meia-idade com septos originados da parede:",
+   "enunciado": "Mulher de 48 anos com cisto hepático septado de 9 cm. Septos nascem da parede sem recuo externo; há nódulo que realça. O tratamento é:",
    "opcoes": [
-    "Neoplasia cística mucinosa",
-    "Cisto simples",
-    "Hamartoma biliar",
-    "Hidatidose CE1"
+    "Ressecção completa",
+    "Aspirar e injetar álcool",
+    "Destelhar",
+    "Albendazol",
+    "Observar"
    ],
    "correta": 0,
-   "explicacao": "Nódulos murais = alerta.",
+   "explicacao": "A **neoplasia cística mucinosa** tem estroma **ovariano** e quase só ocorre em **mulheres**. Aspirar ou destelhar **recidiva**. **Nódulo** sugere carcinoma. Cisto com septo por sangue tem **recuo** externo.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Inúmeras lesões císticas < 1,5 cm em céu estrelado:",
+   "enunciado": "US com fígado heterogêneo e caudas de cometa; a RM mostra inúmeros cistos menores que 1,5 cm. O paciente vai operar um câncer. Por que descrever isso?",
    "opcoes": [
-    "Hamartomas biliares (von Meyenburg)",
-    "Metástases",
-    "Abscessos",
-    "Doença de Caroli"
+    "Imitam metástases na cirurgia",
+    "São lesões pré-malignas comuns",
+    "Contraindicam cirurgia",
+    "Indicam Caroli",
+    "Precisam de drenagem"
    ],
    "correta": 0,
-   "explicacao": "Benignas.",
+   "explicacao": "Os **hamartomas biliares** aparecem na superfície como pontos **brancos** e confundem. São **benignos**. Não se ligam aos ductos. **Caroli** se liga e tem ponto central.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Área de realce arterial cuneiforme periférica que desaparece na fase portal:",
+   "enunciado": "Cirrótico: área em cunha de 12 mm na borda, clara só na fase arterial, sem achado em T2, difusão ou fase hepatobiliar. A conduta é:",
    "opcoes": [
-    "Shunt arterioportal (pseudolesão)",
-    "CHC",
-    "Metástase",
-    "HNF"
+    "Nenhum tratamento",
+    "Quimioembolização seletiva",
+    "Biópsia",
+    "Laudar LR-5",
+    "Quimioembolização"
    ],
    "correta": 0,
-   "explicacao": "Sem tradução em T2.",
+   "explicacao": "O **shunt arterioportal** é **periférico**, em cunha e some na portal. Sem tradução nas outras sequências, é LR-1 ou LR-2. Se for **nodular**, é LR-3: repetir em 3 a 6 meses.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Fibrose confluente na cirrose caracteriza-se por:",
+   "enunciado": "Cirrose alcoólica: faixa que vai do hilo à cápsula no segmento IV, puxa a borda e realça tarde. Como separá-la de colangiocarcinoma?",
    "opcoes": [
-    "Lesão cuneiforme com retração capsular e realce tardio",
-    "Massa esférica com lavagem",
-    "Cicatriz central em mulher jovem",
-    "Cisto"
+    "Cunha com perda de volume",
+    "Realce arterial em anel",
+    "Nódulos satélites",
+    "Ductos dilatados ao redor",
+    "Linfonodos no hilo"
    ],
    "correta": 0,
-   "explicacao": "Segmentos IV, V e VIII.",
+   "explicacao": "A **fibrose confluente** fica nos segmentos **IV, V e VIII**, em cunha, com **retração**. É **estável**. Colangiocarcinoma forma **massa**, com ductos dilatados e satélites. Difusão ajuda pouco.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Fígado difusamente hiperatenuante na TC sem contraste:",
+   "enunciado": "TC sem contraste com fígado de 88 UH. Que sequência de RM separa ferro de iodo da amiodarona?",
    "opcoes": [
-    "Hemocromatose ou amiodarona",
-    "Esteatose",
-    "Hepatite aguda",
-    "Congestão"
+    "T2* ou em fase e fora de fase",
+    "Difusão",
+    "T1 com contraste",
+    "Colangio-RM",
+    "Espectroscopia do fósforo"
    ],
    "correta": 0,
-   "explicacao": "Ferro ou iodo.",
+   "explicacao": "O **ferro** derruba o sinal em **T2*** e em fase. O **iodo** quase não muda a RM. História decide muito: **arritmia** e pulmão denso ou **transfusões**. Tipo de TC: **dupla energia** ajuda.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Hemocromatose primária × hemossiderose transfusional na RM:",
+   "enunciado": "RM: fígado e pâncreas escuros, com baço normal. Coração com queda de sinal. O tratamento de base é:",
    "opcoes": [
-    "Primária poupa o baço; transfusional acomete baço e medula",
-    "Ambas poupam o fígado",
-    "Primária acomete só o baço",
-    "Não há diferença"
+    "Sangrias",
+    "Quelante por transfusão",
+    "Corticoide",
+    "Suspender amiodarona",
+    "Vitamina C"
    ],
    "correta": 0,
-   "explicacao": "Queda de sinal em fase.",
+   "explicacao": "Fígado, **pâncreas** e coração com baço **poupado**: hemocromatose **primária**, tratada com **sangria**. Na **transfusional**, baço e medula escurecem, e se usa **quelante**.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Padrão em mosaico com refluxo de contraste para VCI e veias hepáticas:",
+   "enunciado": "TC de dor no hipocôndrio direito: fígado em mosaico, veias hepáticas largas e com contraste que veio do coração. O próximo exame é:",
    "opcoes": [
-    "Congestão hepática",
-    "Esteatose",
-    "Hemocromatose",
-    "Metástases"
+    "Ecocardiograma",
+    "Biópsia hepática",
+    "Colangio-RM",
+    "Arteriografia hepática",
+    "Venografia hepática"
    ],
    "correta": 0,
-   "explicacao": "Insuficiência cardíaca direita.",
+   "explicacao": "Fígado **congesto**: refluxo de contraste na cava, veias hepáticas **largas** e derrame. No **Budd-Chiari**, elas estão **finas** ou fechadas. Injeção rápida também causa leve refluxo.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Hipertrofia do caudado com veias hepáticas não opacificadas:",
+   "enunciado": "Mulher com ascite e dor. TC: caudado grande e brilhante; não se veem veias hepáticas. Que exame inicial confirma, e que doença do sangue pesquisar?",
    "opcoes": [
-    "Budd-Chiari",
-    "Congestão cardíaca",
-    "Esteatose",
-    "Hepatite"
+    "Doppler; mieloproliferativa",
+    "PET; linfoma",
+    "Biópsia; talassemia",
+    "US de vesícula; esferocitose",
+    "Ecocardiograma; hemofilia"
    ],
    "correta": 0,
-   "explicacao": "Caudado drena direto na VCI.",
+   "explicacao": "**Budd-Chiari**: Doppler mostra veias sem fluxo ou **invertido** e colaterais. Pesquisar **JAK2** e trombofilias. Anticoagular; **balão**, **TIPS** ou transplante em etapas.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Localização típica de esteatose focal/área poupada:",
+   "enunciado": "Paciente com câncer de pulmão. Lesão nova de 1,5 cm junto ao falciforme, hipodensa na portal. Que exame resolve sem biópsia?",
    "opcoes": [
-    "Junto à fossa da vesícula e ao ligamento falciforme",
-    "Cúpula hepática",
-    "Segmento VII posterior",
-    "Lobo caudado sempre"
+    "RM em fase e fora de fase",
+    "US simples",
+    "TC sem contraste isolada",
+    "Cintilografia com coloide",
+    "Radiografia"
    ],
    "correta": 0,
-   "explicacao": "Drenagem venosa aberrante.",
+   "explicacao": "O **local** é típico de gordura ou **perfusão**, mas é **nova**. Queda **fora de fase**, sem difusão restrita, confirma gordura. Quimioterapia causa **esteatose** focal, que imita progressão.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Hemangioma de enchimento rápido (flash-filling):",
+   "enunciado": "Nódulo de 9 mm brilha por inteiro na fase arterial. Que comportamento nas fases seguintes separa hemangioma de metástase neuroendócrina?",
    "opcoes": [
-    "Realce arterial homogêneo que acompanha o pool sanguíneo",
-    "Lavagem precoce",
-    "Cápsula",
-    "Restrição intensa"
+    "Segue igual à aorta",
+    "Fica mais escuro que o fígado",
+    "Some na fase tardia",
+    "Realça só na borda",
+    "Perde sinal fora de fase"
    ],
    "correta": 0,
-   "explicacao": "Lesões pequenas.",
+   "explicacao": "O hemangioma de enchimento **rápido** acompanha o **sangue** em todas as fases e é muito claro em **T2**. A metástase **hipervascular** lava ou iguala. Pode haver **shunt** ao redor.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   },
   {
-   "enunciado": "Método mais sensível para pequenas metástases antes de ressecção:",
+   "enunciado": "Candidato a ressecção de duas metástases colorretais vistas na TC. A RM com gadoxetato e difusão acha uma terceira, de 6 mm. Isso é:",
    "opcoes": [
-    "RM com difusão e gadoxetato",
-    "US convencional",
-    "Radiografia",
-    "Cintilografia"
+    "Comum, e muda o plano",
+    "Raro, e deve ser ignorado",
+    "Erro da RM",
+    "Sinal de cirrose",
+    "Contraindicação absoluta"
    ],
    "correta": 0,
-   "explicacao": "Muda conduta em ~1/5.",
+   "explicacao": "A **RM** com difusão e fase hepatobiliar detecta mais lesões **< 10 mm** e altera a conduta em cerca de **1 em 5**. Fazer **antes** da quimioterapia: depois, lesões somem sem estar curadas.",
    "ref": "Gore & Levine — Fígado: diagnóstico diferencial"
   }
  ],

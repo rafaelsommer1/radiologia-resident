@@ -31,15 +31,16 @@
  ],
  "questoes": [
   {
-   "enunciado": "Idoso assintomático; a radiografia mostra gás sob o hemidiafragma direito com haustrações visíveis. Conduta correta:",
+   "enunciado": "Observe a radiografia de idoso sem sintomas, com gás abaixo do diafragma direito. Que detalhe afasta perfuração?",
    "opcoes": [
-    "Reconhecer interposição do cólon (sinal de Chilaiditi), não pneumoperitônio",
-    "Laparotomia de urgência",
-    "Drenagem percutânea",
-    "Endoscopia digestiva alta"
+    "Pregas do cólon dentro do gás",
+    "Gás em forma de crescente liso",
+    "Gás que muda com o decúbito",
+    "Diafragma visto dos dois lados",
+    "Contorno fino e contínuo"
    ],
    "correta": 0,
-   "explicacao": "Haustrações e posição fixa indicam alça colônica interposta.",
+   "explicacao": "Na interposição do **cólon** (sinal de **Chilaiditi**), há **haustrações** e o gás não muda com o decúbito. **Pneumoperitônio** forma crescente liso e móvel. Na dúvida com dor, fazer **TC**.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado",
    "img": {
     "src": "img/rx_chilaiditi.jpg",
@@ -70,15 +71,16 @@
    }
   },
   {
-   "enunciado": "Mulher com 'massa' palpável no flanco direito; a TC mostra prolongamento em língua do fígado, com parênquima normal. Diagnóstico:",
+   "enunciado": "Observe a reconstrução do fígado. Mulher com massa palpável no flanco direito e exames normais. Que risco prático essa variante traz?",
    "opcoes": [
-    "Lobo de Riedel",
-    "Hepatocarcinoma exofítico",
-    "Rim ectópico",
-    "Hematoma subcapsular"
+    "Lesão em biópsia do rim direito",
+    "Evolução para cirrose",
+    "Transformação em câncer",
+    "Trombose portal",
+    "Obstrução do duodeno"
    ],
    "correta": 0,
-   "explicacao": "Variante de forma, mais comum em mulheres.",
+   "explicacao": "O lobo de **Riedel** é uma **língua** de fígado normal que desce do lado direito, mais comum em **mulheres**. Imita **hepatomegalia** e pode ficar no trajeto de punções ou portais de cirurgia.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado",
    "img": {
     "src": "img/tc_lobo_riedel.jpg",
@@ -89,15 +91,16 @@
    }
   },
   {
-   "enunciado": "Área focal junto à fossa da vesícula na US, sem efeito de massa. Explicação mais provável:",
+   "enunciado": "Observe a US da área junto à vesícula. Por que a gordura do fígado se distribui de forma diferente nesse local?",
    "opcoes": [
-    "Esteatose focal ou área poupada por terceiro influxo venoso (veias císticas)",
-    "Metástase",
-    "Abscesso",
-    "Hemangioma"
+    "Recebe veias próprias",
+    "Tem mais ductos biliares",
+    "Fica longe das artérias",
+    "Sofre atrito com a vesícula",
+    "Tem cápsula mais fina"
    ],
    "correta": 0,
-   "explicacao": "Local típico de pseudolesão por drenagem venosa aberrante.",
+   "explicacao": "O **terceiro influxo** (veias **císticas**, pilóricas, de Sappey) traz sangue sem insulina e gordura do intestino. O local acumula ou **poupa** gordura. Sem efeito de massa; vasos passam **retos**.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado",
    "img": {
     "src": "img/abd_esteatose_focal.jpg",
@@ -128,423 +131,458 @@
    }
   },
   {
-   "enunciado": "O segmento que drena diretamente para a VCI e hipertrofia na síndrome de Budd-Chiari é o:",
+   "enunciado": "TC de paciente com ascite: um segmento muito grande e com bom realce comprime a cava, enquanto o resto é manchado. Que segmento é, e qual doença?",
    "opcoes": [
-    "Segmento I (caudado)",
-    "Segmento IV",
-    "Segmento VI",
-    "Segmento VIII"
+    "I; Budd-Chiari",
+    "IV; cirrose biliar",
+    "II; hemocromatose",
+    "VII; congestão cardíaca",
+    "III; esquistossomose"
    ],
    "correta": 0,
-   "explicacao": "Pequenas veias caudadas drenam direto na cava.",
+   "explicacao": "O **caudado** (I) drena por veias próprias na **cava**. Na obstrução das veias hepáticas, ele é **poupado** e cresce. Na **congestão** cardíaca, as veias hepáticas estão **largas**, não fechadas.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "A veia hepática direita separa:",
+   "enunciado": "Cirurgia vai retirar os segmentos VI e VII. Qual veia deve ser preservada por ficar no limite do corte?",
    "opcoes": [
-    "Setor anterior (V, VIII) do posterior (VI, VII)",
-    "Lobo direito do esquerdo",
-    "Segmento IV dos II-III",
-    "Caudado do restante"
+    "Hepática direita",
+    "Hepática média",
+    "Hepática esquerda",
+    "Porta esquerda",
+    "Paraumbilical"
    ],
    "correta": 0,
-   "explicacao": "Planos verticais definidos pelas veias hepáticas.",
+   "explicacao": "A veia hepática **direita** separa o setor **posterior** (VI, VII) do **anterior** (V, VIII). A **média** separa o fígado direito do esquerdo, limite da hepatectomia **direita**.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "O plano horizontal que separa os segmentos superiores dos inferiores no Couinaud é definido pelas:",
+   "enunciado": "Lesão ao nível da entrada do ramo portal direito, entre a veia hepática direita e a média. O laudo deve dizer:",
    "opcoes": [
-    "Veias porta direita e esquerda",
-    "Veias hepáticas",
-    "Artérias hepáticas",
-    "Ductos biliares"
+    "Entre os segmentos V e VIII",
+    "Entre os segmentos VI e VII",
+    "Entre os segmentos II e III",
+    "Só no segmento I",
+    "Entre os segmentos IVa e II"
    ],
    "correta": 0,
-   "explicacao": "O plano portal.",
+   "explicacao": "O plano dos ramos da **porta** separa os segmentos **superiores** (II, IVa, VII, VIII) dos **inferiores** (III, IVb, V, VI). Lesão no plano deve ser descrita como nos **dois** segmentos.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Estrutura que pode simular linfonodo próximo à cabeça do pâncreas:",
+   "enunciado": "TC em estadiamento de câncer gástrico: nódulo de 2 cm entre a porta e a cava, com o mesmo realce do fígado. Antes de chamar de linfonodo, o que verificar?",
    "opcoes": [
-    "Processo papilar do lobo caudado",
-    "Lobo de Riedel",
-    "Lobo quadrado",
-    "Ligamento venoso"
+    "Continuidade com o caudado",
+    "Captação no PET obrigatória",
+    "Presença de cálcio",
+    "Relação com o rim",
+    "Nível de CA 19-9"
    ],
    "correta": 0,
-   "explicacao": "Projeção medial do caudado.",
+   "explicacao": "O **processo papilar** do caudado desce até perto da cabeça do **pâncreas** e parece solto no corte axial. Os cortes **coronais** mostram a ligação. Realce **igual** ao fígado em todas as fases.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Lobo esquerdo alongado envolvendo o baço pode simular na US:",
+   "enunciado": "US em trauma: faixa em volta do polo superior do baço, menos clara que ele, com pequenos vasos que se movem com a respiração. O que é?",
    "opcoes": [
-    "Hematoma subcapsular esplênico",
-    "Baço acessório",
-    "Cisto pancreático",
-    "Abscesso renal"
+    "Lobo esquerdo do fígado",
+    "Hematoma subcapsular",
+    "Derrame pleural",
+    "Abscesso",
+    "Infarto"
    ],
    "correta": 0,
-   "explicacao": "Continuidade com o fígado esclarece.",
+   "explicacao": "O lobo esquerdo em **cauda de castor** pode envolver o baço. **Vasos** no Doppler e deslize respiratório o separam do **hematoma**, que não tem fluxo e **achata** o baço.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Achados que acompanham a agenesia do lobo hepático direito:",
+   "enunciado": "TC de paciente sem cirurgias: não há veia hepática direita nem porta direita. O caudado é grande, e o cólon ocupa a loja. Qual achado separa agenesia de atrofia por cirrose?",
    "opcoes": [
-    "Hipertrofia compensatória do esquerdo/caudado, vesícula anômala e interposição colônica",
-    "Esplenomegalia e ascite",
-    "Calcificações hepáticas difusas",
-    "Ausência do pâncreas"
+    "Ausência dos vasos direitos",
+    "Caudado grande",
+    "Cólon interposto",
+    "Vesícula fora do lugar",
+    "Baço normal"
    ],
    "correta": 0,
-   "explicacao": "Diferenciar de atrofia por cirrose ou cirurgia.",
+   "explicacao": "Na **agenesia** do lobo direito faltam **veia hepática**, **porta** e ductos daquele lado. Na **atrofia** adquirida, eles existem, finos. O caudado **grande** ocorre nas duas. Vesícula **retro-hepática** é pista.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Invaginações (slips) diafragmáticas no fígado simulam:",
+   "enunciado": "TC de tosse crônica: três nódulos escuros na borda superior do fígado, em fila, que na reconstrução coronal são faixas. A causa é:",
    "opcoes": [
-    "Nódulos periféricos hipoatenuantes",
-    "Esteatose difusa",
-    "Trombose portal",
-    "Dilatação biliar"
+    "Pregas do diafragma",
+    "Metástases da cápsula",
+    "Microabscessos",
+    "Hemangiomas",
+    "Infartos"
    ],
    "correta": 0,
-   "explicacao": "Reformatações coronais mostram continuidade com o diafragma.",
+   "explicacao": "**Feixes** do diafragma dobram o fígado e, no corte **axial**, parecem nódulos. A reconstrução mostra **faixas** contínuas com o músculo. Também existem **sulcos** acessórios.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Fatores predisponentes ao sinal de Chilaiditi:",
+   "enunciado": "Cirrótico tem o sinal de Chilaiditi. Que cuidado isso traz para uma biópsia do fígado direito guiada só por palpação?",
    "opcoes": [
-    "Fígado pequeno (cirrose), cólon redundante, ligamentos frouxos",
-    "Hepatomegalia",
-    "Ascite volumosa",
-    "Esplenectomia"
+    "Risco de furar o cólon",
+    "Risco de lesar o baço",
+    "Risco de embolia",
+    "Risco de lesar o pâncreas",
+    "Nenhum risco extra"
    ],
    "correta": 0,
-   "explicacao": "Também idade avançada e elevação diafragmática.",
+   "explicacao": "Fígado **pequeno**, cólon longo e ligamentos frouxos favorecem a interposição. O **cólon** fica no trajeto de biópsia, dreno e ablação. Se houver **dor** e obstrução: **síndrome** de Chilaiditi.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Situs inversus totalis com bronquiectasias e sinusite crônica:",
+   "enunciado": "Homem infértil com otites desde criança. A radiografia mostra coração à direita e bolha gástrica à direita. A TC de tórax deve buscar:",
    "opcoes": [
-    "Síndrome de Kartagener",
-    "Síndrome de Ivemark",
-    "Poliesplenia",
-    "Síndrome de Turner"
+    "Bronquiectasias",
+    "Enfisema apical",
+    "Nódulos calcificados",
+    "Linfonodos em casca de ovo",
+    "Derrame pericárdico"
    ],
    "correta": 0,
-   "explicacao": "Discinesia ciliar primária.",
+   "explicacao": "**Kartagener**: **situs inversus**, **bronquiectasias** e sinusite por **discinesia ciliar**. Só cerca de metade dos pacientes com discinesia tem situs inversus. A infertilidade vem do flagelo **imóvel**.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Ausência de baço, pulmões trilobados bilaterais e cardiopatia grave:",
+   "enunciado": "Recém-nascido cianótico. US: fígado simétrico, sem baço; aorta e cava do mesmo lado da coluna. Que medida se toma além da cardíaca?",
    "opcoes": [
-    "Isomerismo direito (asplenia)",
-    "Isomerismo esquerdo (poliesplenia)",
-    "Situs inversus totalis",
-    "Situs solitus"
+    "Vacinas e antibiótico",
+    "Transplante de medula óssea",
+    "Retirada da vesícula",
+    "Biópsia hepática",
+    "Restrição de proteína"
    ],
    "correta": 0,
-   "explicacao": "Risco de sepse por germes encapsulados.",
+   "explicacao": "É **isomerismo direito** (asplenia): dois lados **direitos**, pulmões **trilobados** e cardiopatia grave. A falta do baço expõe a **encapsulados**. Pesquisar também **má rotação**.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Múltiplos baços, interrupção da VCI com continuação ázigo e pâncreas curto:",
+   "enunciado": "TC de adulto: cinco pequenos baços à direita, sem cava no fígado e veia ázigo larga. O que isso muda para um cateter pela veia femoral até o coração?",
    "opcoes": [
-    "Isomerismo esquerdo (poliesplenia)",
-    "Isomerismo direito",
-    "Kartagener",
-    "Situs solitus"
+    "Terá de passar pela ázigo",
+    "Entrará na aorta",
+    "Não muda nada",
+    "Entrará na porta",
+    "Passará pelo ducto torácico"
    ],
    "correta": 0,
-   "explicacao": "Associa-se a atresia biliar.",
+   "explicacao": "No **isomerismo esquerdo** (poliesplenia), a cava é **interrompida** e o sangue segue pela **ázigo** à cava superior. O pâncreas pode ser **curto** e há má rotação. As veias hepáticas vão ao **átrio**.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Associação da poliesplenia relevante para o hepatologista pediátrico:",
+   "enunciado": "Lactente de 5 semanas com fezes claras. US: vários baços pequenos e porta à frente do duodeno. Qual doença do fígado procurar?",
    "opcoes": [
     "Atresia de vias biliares",
     "Hepatoblastoma",
-    "Doença de Wilson",
-    "Hemocromatose"
+    "Cisto de colédoco tipo I",
+    "Hemangioma infantil",
+    "Fibrose hepática congênita"
    ],
    "correta": 0,
-   "explicacao": "Forma sindrômica da atresia biliar.",
+   "explicacao": "A **atresia biliar sindrômica** vem com **poliesplenia**, porta **pré-duodenal**, cava interrompida e má rotação. Buscar **cordão triangular** e vesícula pequena. A cirurgia de **Kasai** rende mais antes de 60 dias.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Na heterotaxia, o fígado tipicamente é:",
+   "enunciado": "Heterotaxia com vômitos biliosos. O fígado está na linha média. Que exame é o mais importante agora?",
    "opcoes": [
-    "Simétrico, na linha média",
-    "Sempre à direita normal",
-    "Ausente",
-    "Intratorácico"
-   ],
-   "correta": 0,
-   "explicacao": "Também há má rotação intestinal.",
-   "ref": "Gore & Levine — Anomalias e variantes do fígado"
-  },
-  {
-   "enunciado": "Artéria hepática direita substituída origina-se mais comumente da:",
-   "opcoes": [
-    "Artéria mesentérica superior",
-    "Artéria gástrica esquerda",
-    "Artéria esplênica",
-    "Aorta torácica"
-   ],
-   "correta": 0,
-   "explicacao": "Corre posterior à veia porta e à cabeça do pâncreas.",
-   "ref": "Gore & Levine — Anomalias e variantes do fígado"
-  },
-  {
-   "enunciado": "Importância cirúrgica da artéria hepática direita substituída da AMS:",
-   "opcoes": [
-    "Risco de lesão na duodenopancreatectomia",
-    "Contraindica colecistectomia",
-    "Causa hipertensão portal",
-    "Impede o TIPS"
-   ],
-   "correta": 0,
-   "explicacao": "Também relevante no transplante.",
-   "ref": "Gore & Levine — Anomalias e variantes do fígado"
-  },
-  {
-   "enunciado": "Artéria hepática esquerda substituída nasce geralmente da:",
-   "opcoes": [
-    "Artéria gástrica esquerda, correndo na fissura do ligamento venoso",
-    "Artéria mesentérica superior",
-    "Artéria renal",
-    "Artéria gastroduodenal"
-   ],
-   "correta": 0,
-   "explicacao": "Relevante em gastrectomias e quimioembolização.",
-   "ref": "Gore & Levine — Anomalias e variantes do fígado"
-  },
-  {
-   "enunciado": "Prevalência aproximada de ausência da artéria hepática comum no tronco celíaco (metanálise):",
-   "opcoes": [
-    "Cerca de 3%",
-    "Cerca de 30%",
-    "Cerca de 60%",
-    "Menos de 0,01%"
-   ],
-   "correta": 0,
-   "explicacao": "Geralmente substituída a partir da AMS.",
-   "ref": "Gore & Levine — Anomalias e variantes do fígado"
-  },
-  {
-   "enunciado": "Exame de escolha para mapear variantes arteriais hepáticas no pré-operatório:",
-   "opcoes": [
-    "Angio-TC com reconstruções",
-    "Radiografia simples",
-    "US em modo B sem Doppler",
-    "Cintilografia hepatobiliar"
-   ],
-   "correta": 0,
-   "explicacao": "Classificações de Michels e Hiatt.",
-   "ref": "Gore & Levine — Anomalias e variantes do fígado"
-  },
-  {
-   "enunciado": "Variante da veia porta em que o ramo posterior direito é o primeiro ramo do tronco:",
-   "opcoes": [
-    "Tipo Z (variante do ramo posterior direito)",
-    "Trifurcação",
-    "Bifurcação convencional",
-    "Ausência da veia porta"
-   ],
-   "correta": 0,
-   "explicacao": "Relevante no transplante intervivos e na embolização portal.",
-   "ref": "Gore & Levine — Anomalias e variantes do fígado"
-  },
-  {
-   "enunciado": "Trifurcação portal significa:",
-   "opcoes": [
-    "Esquerda, anterior direita e posterior direita nascendo juntas",
-    "Três veias hepáticas",
-    "Duplicação da veia porta",
-    "Veia porta pré-duodenal"
-   ],
-   "correta": 0,
-   "explicacao": "Uma das variantes mais comuns.",
-   "ref": "Gore & Levine — Anomalias e variantes do fígado"
-  },
-  {
-   "enunciado": "Veia hepática inferior direita acessória drena:",
-   "opcoes": [
-    "O segmento VI diretamente para a VCI",
-    "O caudado para a veia porta",
-    "O segmento IV para a veia esquerda",
-    "O baço"
-   ],
-   "correta": 0,
-   "explicacao": "Importante no planejamento cirúrgico e na Budd-Chiari.",
-   "ref": "Gore & Levine — Anomalias e variantes do fígado"
-  },
-  {
-   "enunciado": "Na maioria das pessoas, as veias hepáticas média e esquerda:",
-   "opcoes": [
-    "Formam tronco comum antes da VCI",
-    "Drenam na veia porta",
-    "São ausentes",
-    "Drenam na veia ázigo"
-   ],
-   "correta": 0,
-   "explicacao": "Anatomia importante nas ressecções.",
-   "ref": "Gore & Levine — Anomalias e variantes do fígado"
-  },
-  {
-   "enunciado": "Shunt portossistêmico congênito extra-hepático término-lateral, sem fluxo portal intra-hepático:",
-   "opcoes": [
-    "Abernethy tipo I",
-    "Abernethy tipo II",
-    "Ducto venoso patente",
-    "TIPS"
-   ],
-   "correta": 0,
-   "explicacao": "Ausência congênita da veia porta; mais em meninas.",
-   "ref": "Gore & Levine — Anomalias e variantes do fígado"
-  },
-  {
-   "enunciado": "Complicações dos shunts portossistêmicos congênitos:",
-   "opcoes": [
-    "Nódulos hepáticos, encefalopatia, síndrome hepatopulmonar e hipertensão portopulmonar",
-    "Cirrose biliar primária",
-    "Colelitíase de colesterol apenas",
-    "Pancreatite crônica"
-   ],
-   "correta": 0,
-   "explicacao": "Também hipoglicemia e hiperandrogenismo.",
-   "ref": "Gore & Levine — Anomalias e variantes do fígado"
-  },
-  {
-   "enunciado": "Nódulos hepáticos associados aos shunts portossistêmicos congênitos:",
-   "opcoes": [
-    "Hiperplasia nodular focal, adenomas e carcinoma hepatocelular",
-    "Hemangiomas cavernosos apenas",
-    "Cistos hidáticos",
-    "Metástases"
-   ],
-   "correta": 0,
-   "explicacao": "Por alteração do fluxo portal.",
-   "ref": "Gore & Levine — Anomalias e variantes do fígado"
-  },
-  {
-   "enunciado": "Shunt portossistêmico intra-hepático pequeno no recém-nascido:",
-   "opcoes": [
-    "Pode fechar espontaneamente nos primeiros 1-2 anos",
-    "Exige transplante imediato",
-    "Sempre causa hipertensão pulmonar",
-    "É sinal de cirrose"
-   ],
-   "correta": 0,
-   "explicacao": "Seguimento com Doppler.",
-   "ref": "Gore & Levine — Anomalias e variantes do fígado"
-  },
-  {
-   "enunciado": "Antes de fechar um shunt portossistêmico congênito, realiza-se:",
-   "opcoes": [
-    "Teste de oclusão com medida da pressão portal",
-    "Biópsia renal",
+    "Trânsito do intestino alto",
     "Cintilografia óssea",
-    "Ecocardiograma fetal"
+    "Urografia",
+    "Biópsia hepática",
+    "Colonoscopia"
    ],
    "correta": 0,
-   "explicacao": "Evita hipertensão portal após o fechamento.",
+   "explicacao": "Na heterotaxia, o fígado costuma ser **simétrico** e central, e a **má rotação** é frequente. Vômito **bilioso** levanta **volvo**: trânsito ou US dos vasos mesentéricos com urgência.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Pseudolesão na face posterior do segmento IV é explicada por:",
+   "enunciado": "Angio-TC: a artéria do fígado direito sai da mesentérica superior. Em cortes axiais, onde achar esse vaso junto ao hilo?",
    "opcoes": [
-    "Veia gástrica direita aberrante (pilórica) com terceiro influxo",
-    "Artéria hepática média",
-    "Ducto biliar acessório",
-    "Veia umbilical patente"
+    "Atrás da veia porta",
+    "À frente do colédoco",
+    "Na fissura do ligamento venoso",
+    "À frente do antro",
+    "Dentro do ligamento redondo"
    ],
    "correta": 0,
-   "explicacao": "Gordura focal ou área poupada.",
+   "explicacao": "A **hepática direita substituta** sobe **atrás** da cabeça do pâncreas e da **porta**. A normal cruza entre a porta e o **ducto** hepático. A **esquerda** substituta fica na fissura do ligamento venoso.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Pseudolesão ao redor do ligamento falciforme relaciona-se a:",
+   "enunciado": "Tumor da cabeça do pâncreas toca a hepática direita substituta. Por que isso pesa na decisão de ressecar?",
    "opcoes": [
-    "Veias paraumbilicais de Sappey",
-    "Veia gástrica esquerda",
-    "Veia ázigo",
-    "Veia renal"
+    "Pode exigir reconstrução arterial",
+    "Torna o tumor sempre metastático",
+    "Impede quimioterapia",
+    "Obriga a retirar o baço",
+    "Não tem importância"
    ],
    "correta": 0,
-   "explicacao": "Terceiro influxo.",
+   "explicacao": "A artéria corre no **campo** da cirurgia. Se invadida, liga-se ou **reconstrói-se**, com risco para o fígado e a **anastomose biliar**, que depende dela. O laudo deve citar a **variante**.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Exame que confirma gordura focal hepática:",
+   "enunciado": "Quimioembolização de tumor no segmento II. O cateter na hepática própria não mostra a artéria do segmento lateral. Qual vaso cateterizar?",
    "opcoes": [
-    "RM com chemical shift (fase e fora de fase)",
-    "TC sem contraste apenas com janela óssea",
-    "Cintilografia com gálio",
-    "Radiografia"
+    "Gástrica esquerda",
+    "Esplênica",
+    "Mesentérica inferior",
+    "Renal esquerda",
+    "Frênica direita"
    ],
    "correta": 0,
-   "explicacao": "Queda de sinal fora de fase.",
+   "explicacao": "A **hepática esquerda substituta** nasce da **gástrica esquerda**. Injetar ali droga ou esferas exige cateter **distal**, para não atingir o **estômago**.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Característica que diferencia esteatose focal de tumor:",
+   "enunciado": "Angiografia: o tronco celíaco dá só gástrica esquerda e esplênica. O achado ocorre em cerca de 3% das pessoas. De onde costuma vir a hepática comum?",
    "opcoes": [
-    "Forma geográfica, sem efeito de massa, com vasos atravessando",
-    "Cápsula realçante",
-    "Washout",
-    "Calcificação central"
+    "Mesentérica superior",
+    "Mesentérica inferior",
+    "Renal direita",
+    "Gástrica esquerda",
+    "Lombar"
    ],
    "correta": 0,
-   "explicacao": "Vasos não são desviados.",
+   "explicacao": "A hepática **comum** ausente no tronco celíaco nasce em geral da **mesentérica superior** (tronco hepatomesentérico). Todo o fígado depende dela na **duodenopancreatectomia**.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Realce intenso do segmento IV na fase arterial em paciente com obstrução da VCS:",
+   "enunciado": "Doador vivo de fígado. Que exame mapeia artérias, porta, veias hepáticas e volume de uma vez?",
    "opcoes": [
-    "Hot quadrate sign por colaterais",
-    "Hepatocarcinoma",
-    "Hemangioma",
-    "Esteatose"
+    "TC multifásica com reconstruções",
+    "Arteriografia",
+    "US com Doppler",
+    "Cintilografia",
+    "Radiografia com contraste"
    ],
    "correta": 0,
-   "explicacao": "Veia torácica interna → paraumbilicais.",
+   "explicacao": "A **angio-TC** substituiu a arteriografia no preparo. **Michels** e **Hiatt** classificam as artérias. Para os **ductos**, somar **colangio-RM**.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Múltiplas pequenas lesões císticas hepáticas < 1,5 cm, aspecto de céu estrelado na colangio-RM:",
+   "enunciado": "Embolização portal direita planejada. No tronco da porta, o primeiro ramo vai só ao setor posterior direito; depois, a porta se divide. O erro a evitar é:",
    "opcoes": [
-    "Complexos de von Meyenburg (hamartomas biliares)",
+    "Deixar o ramo posterior aberto",
+    "Embolizar a artéria",
+    "Puncionar o baço",
+    "Embolizar duas vezes o anterior",
+    "Usar pouco contraste"
+   ],
+   "correta": 0,
+   "explicacao": "Na variante **Z**, o ramo **posterior** direito sai antes, do tronco. Embolizar só o que parece \"porta direita\" trata apenas o **anterior**, e a hipertrofia falha. Importa também no doador **vivo**.",
+   "ref": "Gore & Levine — Anomalias e variantes do fígado"
+  },
+  {
+   "enunciado": "Trifurcação da porta em doador de lobo direito. Qual é a consequência para o enxerto?",
+   "opcoes": [
+    "Duas bocas portais",
+    "Nenhuma veia porta para ligar",
+    "Uma artéria a mais",
+    "Falta de ducto",
+    "Excesso de volume"
+   ],
+   "correta": 0,
+   "explicacao": "Na **trifurcação**, esquerda, **anterior** direita e **posterior** direita nascem juntas. Não há tronco direito, e o corte deixa **dois** óstios. Os **ductos** também variam com frequência junto.",
+   "ref": "Gore & Levine — Anomalias e variantes do fígado"
+  },
+  {
+   "enunciado": "US antes de hepatectomia: veia de 7 mm sai do segmento VI e entra na cava, 4 cm abaixo das veias hepáticas. Se ela existir, o que se torna possível?",
+   "opcoes": [
+    "Sacrificar a hepática direita",
+    "Retirar o caudado sem risco",
+    "Dispensar a porta",
+    "Ligar a cava",
+    "Evitar anestesia"
+   ],
+   "correta": 0,
+   "explicacao": "A **hepática inferior direita** acessória drena o **VI** e pode manter o segmento vivo se a veia hepática **direita** for retirada. No doador vivo, veia **> 5 mm** costuma ser reimplantada.",
+   "ref": "Gore & Levine — Anomalias e variantes do fígado"
+  },
+  {
+   "enunciado": "Hepatectomia esquerda. O cirurgião liga o tronco comum na cava sem ver a divisão. Quais veias podem ser perdidas juntas?",
+   "opcoes": [
+    "Média e esquerda",
+    "Direita e média",
+    "Direita e acessória",
+    "Esquerda e paraumbilical",
+    "Caudadas"
+   ],
+   "correta": 0,
+   "explicacao": "A **média** e a **esquerda** formam tronco **comum** na maioria das pessoas. Fechar o tronco na hora errada congestiona os segmentos **IV, V e VIII**. A distância até a divisão deve ir no laudo.",
+   "ref": "Gore & Levine — Anomalias e variantes do fígado"
+  },
+  {
+   "enunciado": "Menina de 6 anos com amônia alta. A TC mostra a mesentérica superior e a esplênica indo direto à cava, sem porta no fígado. Tipo e tratamento definitivo:",
+   "opcoes": [
+    "Abernethy I; transplante",
+    "Abernethy II; transplante",
+    "Abernethy I; fechar o shunt",
+    "Abernethy II; TIPS",
+    "Cavernoma; anticoagular"
+   ],
+   "correta": 0,
+   "explicacao": "No tipo **I**, falta porta intra-hepática: fechar o shunt bloquearia a saída do sangue do **intestino**. No **II**, há algum fluxo portal, e o shunt pode ser **fechado**. Teste de **oclusão** pode mostrar porta escondida.",
+   "ref": "Gore & Levine — Anomalias e variantes do fígado"
+  },
+  {
+   "enunciado": "Jovem com dispneia, saturação baixa em pé e nódulos no fígado. As sorologias são negativas. Doppler: porta comunica com a cava. O que explica os pulmões?",
+   "opcoes": [
+    "Shunt que evita o fígado",
+    "Embolia de tumor do fígado",
+    "Asma",
+    "Tuberculose",
+    "Edema cardíaco"
+   ],
+   "correta": 0,
+   "explicacao": "O **shunt congênito** desvia do fígado as substâncias do intestino: síndrome **hepatopulmonar**, hipertensão **portopulmonar** e **encefalopatia**. Fechar o shunt pode reverter parte do quadro.",
+   "ref": "Gore & Levine — Anomalias e variantes do fígado"
+  },
+  {
+   "enunciado": "Adolescente com shunt portossistêmico congênito tem nódulo hepático que cresceu de 2 para 5 cm em 1 ano, com alfafetoproteína em alta. A conduta é:",
+   "opcoes": [
+    "Biópsia",
+    "Observar, pois são sempre benignos",
+    "Drenar",
+    "Fechar o shunt e dar alta",
+    "Corticoide"
+   ],
+   "correta": 0,
+   "explicacao": "A falta de sangue **portal** e o excesso arterial geram **hiperplasia nodular**, adenoma e, às vezes, **hepatocarcinoma** ou hepatoblastoma. **Crescimento** e marcador alto pedem histologia.",
+   "ref": "Gore & Levine — Anomalias e variantes do fígado"
+  },
+  {
+   "enunciado": "Recém-nascido com US que mostra comunicação de 3 mm entre porta esquerda e veia hepática. Amônia normal. A conduta é:",
+   "opcoes": [
+    "Doppler seriado",
+    "Embolizar já no berçário",
+    "Transplante",
+    "Biópsia hepática",
+    "Anticoagulação"
+   ],
+   "correta": 0,
+   "explicacao": "O shunt **intra-hepático** pequeno costuma **fechar sozinho** até **1 a 2 anos**. Persistência, shunt grande ou complicação indicam **fechamento**. A triagem de **galactose** alta pode ser a pista.",
+   "ref": "Gore & Levine — Anomalias e variantes do fígado"
+  },
+  {
+   "enunciado": "No teste de oclusão de shunt congênito, a pressão portal sobe de 8 para 36 mmHg. O que isso indica?",
+   "opcoes": [
+    "Fechar em etapas",
+    "Fechar de uma só vez",
+    "Não há porta; transplante já",
+    "O shunt é inofensivo",
+    "Erro do cateter"
+   ],
+   "correta": 0,
+   "explicacao": "Porta **pouco desenvolvida** não aceita todo o fluxo de imediato: risco de **trombose** e isquemia intestinal. O fechamento em **dois tempos** deixa a porta crescer. Corte usual: cerca de **25 a 32 mmHg**.",
+   "ref": "Gore & Levine — Anomalias e variantes do fígado"
+  },
+  {
+   "enunciado": "TC: área escura de 2 cm atrás do segmento IV, à frente da porta, sem efeito de massa. A paciente faz quimioterapia. O vaso que explica é:",
+   "opcoes": [
+    "Veia gástrica direita aberrante",
+    "Veia mesentérica inferior",
+    "Artéria cística",
+    "Veia esplênica",
+    "Veia renal esquerda"
+   ],
+   "correta": 0,
+   "explicacao": "A veia **gástrica direita** (pilórica) aberrante irriga a face **posterior** do **IV**. Pode dar gordura focal ou área **poupada**. Na dúvida com metástase: **RM** com fases e difusão.",
+   "ref": "Gore & Levine — Anomalias e variantes do fígado"
+  },
+  {
+   "enunciado": "TC portal: área escura de 1,5 cm no segmento IV, colada ao ligamento falciforme, igual há 3 anos. Que veias explicam?",
+   "opcoes": [
+    "Veias de Sappey",
+    "Veias gástricas curtas",
+    "Veias caudadas",
+    "Veias lombares",
+    "Veias císticas"
+   ],
+   "correta": 0,
+   "explicacao": "As **paraumbilicais** (Sappey) trazem sangue da parede para esse ponto: perfusão menor ou **gordura** focal. **Estabilidade**, forma em cunha e local típico bastam. Metástase cresce.",
+   "ref": "Gore & Levine — Anomalias e variantes do fígado"
+  },
+  {
+   "enunciado": "Área clara na US perto do falciforme. Qual resultado da RM encerra a investigação?",
+   "opcoes": [
+    "Perda de sinal só fora de fase",
+    "Perda de sinal só em fase",
+    "Restrição à difusão",
+    "Realce em anel",
+    "Sinal alto em T2 e T1"
+   ],
+   "correta": 0,
+   "explicacao": "A **gordura** misturada à água perde sinal **fora de fase**. Sem realce próprio nem **difusão** restrita, é gordura focal. Perda **em fase** indica **ferro**. CHC e adenoma também têm gordura: ver massa.",
+   "ref": "Gore & Levine — Anomalias e variantes do fígado"
+  },
+  {
+   "enunciado": "Paciente com câncer de mama e área hipodensa no segmento IVb. Que achado favorece gordura e não metástase?",
+   "opcoes": [
+    "Vasos passam sem desvio",
+    "Borda redonda e realce em anel",
+    "Crescimento em 2 meses",
+    "Sinal alto na difusão",
+    "Retração da cápsula"
+   ],
+   "correta": 0,
+   "explicacao": "A gordura focal tem forma **geográfica**, sem **efeito de massa**, e os vasos a **atravessam** retos. Linfoma infiltrativo também poupa vasos: se há dúvida, **RM** em fase e fora de fase.",
+   "ref": "Gore & Levine — Anomalias e variantes do fígado"
+  },
+  {
+   "enunciado": "TC com contraste pela veia do braço: o segmento IV brilha muito já na fase arterial, e há muitos vasos na parede do tórax. O problema está em:",
+   "opcoes": [
+    "Veia cava superior",
+    "Veia cava inferior",
+    "Veia porta",
+    "Artéria hepática",
+    "Veias hepáticas"
+   ],
+   "correta": 0,
+   "explicacao": "O **quadrado quente** surge quando a **cava superior** está fechada: o contraste desce pela torácica interna e pelas **paraumbilicais** até o IV. Procurar **tumor** no mediastino ou trombose por cateter.",
+   "ref": "Gore & Levine — Anomalias e variantes do fígado"
+  },
+  {
+   "enunciado": "Colangio-RM de paciente com câncer de cólon: dezenas de pontos claros de até 1 cm espalhados, sem realce e sem ligação com os ductos. O laudo deve dizer:",
+   "opcoes": [
+    "Hamartomas biliares",
+    "Metástases císticas",
     "Doença de Caroli",
-    "Metástases",
-    "Abscessos piogênicos"
+    "Microabscessos",
+    "Colangite esclerosante"
    ],
    "correta": 0,
-   "explicacao": "Não comunicam com as vias biliares.",
+   "explicacao": "Os complexos de **von Meyenburg** são **< 1,5 cm**, irregulares e estáveis. **Caroli** se liga aos ductos. **Metástase** e abscesso **realçam** e restringem na difusão. Na US, dão ecos e cauda de cometa.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Lesão cística unilocular subcapsular no segmento IV, hiperintensa em T1:",
+   "enunciado": "RM: lesão de 3 cm, junto à cápsula do segmento IV, clara em T1 e T2, sem realce interno. A biópsia mostra epitélio ciliado. Por que pode ser operada?",
    "opcoes": [
-    "Cisto do intestino anterior ciliado",
-    "Cisto hidático",
-    "Hemangioma",
-    "Biloma"
+    "Risco pequeno de carcinoma",
+    "Risco de cirrose",
+    "Risco de hidatidose",
+    "Risco de hemobilia",
+    "Risco de trombose"
    ],
    "correta": 0,
-   "explicacao": "Conteúdo mucinoso.",
+   "explicacao": "O **cisto ciliado** do intestino anterior tem **mucina**, que clareia T1, e fica no **IV** subcapsular. Há relatos de **carcinoma** espinocelular, sobretudo nos **> 4 a 5 cm**.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   },
   {
-   "enunciado": "Na interpretação da heterotaxia, a recomendação atual é:",
+   "enunciado": "Heterotaxia: baços múltiplos, porém com pulmões trilobados dos dois lados. Como descrever no laudo?",
    "opcoes": [
-    "Descrever cada sistema separadamente (análise segmentar)",
-    "Inferir todo o arranjo pelo baço",
-    "Inferir tudo pelo situs cardíaco",
-    "Descrever só o coração"
+    "Listar cada órgão, sem forçar um rótulo",
+    "Laudar como poliesplenia clássica",
+    "Laudar como asplenia clássica",
+    "Laudar como situs inversus",
+    "Laudar como normal"
    ],
    "correta": 0,
-   "explicacao": "Padrões desarmônicos ocorrem, sobretudo no abdome.",
+   "explicacao": "Há padrões **mistos**. A **análise segmentar** descreve átrios, brônquios, baço, fígado, intestino e veias em separado. O rótulo único pode esconder o que muda a **cirurgia**.",
    "ref": "Gore & Levine — Anomalias e variantes do fígado"
   }
  ],

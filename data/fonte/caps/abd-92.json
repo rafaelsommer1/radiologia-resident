@@ -4,39 +4,42 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Transplante hepático.\n- Brookmeyer CE, Bhatt S, Fishman EK, Sheth S. Multimodality imaging after liver transplant: top 10 important complications. Radiographics. 2022;42(3):702-721. doi:10.1148/rg.210108\n- Buros C, Dave AA, Furlan A. Immediate and late complications after liver transplantation. Radiol Clin North Am. 2023;61(5):785-795. doi:10.1016/j.rcl.2023.04.002\n- Songtanin B, Brittan K, Sanchez S, Le M. Diagnostic performance of contrast-enhanced ultrasound in diagnosing hepatic artery occlusion after liver transplantation: a systematic review and meta-analysis. Clin Transplant. 2023;37(11):e15070. doi:10.1111/ctr.15070\n- Chau SS, Beutler BD, Grant EG, Tchelepi H. Ultrasound innovations in abdominal radiology: multiparametric imaging in liver transplantation. Abdom Radiol (NY). 2025;50(2):679-692. doi:10.1007/s00261-024-04518-y\n- Como G, Montaldo L, Baccarani U, et al. Contrast-enhanced ultrasound applications in liver transplant imaging. Abdom Radiol (NY). 2021;46(1):84-95. doi:10.1007/s00261-020-02402-z\n- Franke D, Daugherty RJ, Ključevšek D, Ntoulia A, et al. Contrast-enhanced ultrasound of transplant organs - liver and kidney - in children. Pediatr Radiol. 2021;51(12):2284-2302. doi:10.1007/s00247-020-04867-y\n- Lazzarotto-da-Silva G, Santos LM, Lucena IRS, Rabolini BB, et al. Celiac trunk stenosis by median arcuate ligament in orthotopic liver transplantation: a potential hidden foe to the biliary tree. HPB (Oxford). 2024;26(1):137-144. doi:10.1016/j.hpb.2023.09.007\n- Navin PJ, Olson MC, Knudsen JM, Venkatesh SK. Elastography in the evaluation of liver allograft. Abdom Radiol (NY). 2021;46(1):96-110. doi:10.1007/s00261-019-02400-w\n- Henson JB, Muir AJ. Evaluation of an abnormal liver panel after liver transplantation. Clin Liver Dis. 2023;27(1):103-115. doi:10.1016/j.cld.2022.08.006\n",
  "questoes": [
   {
-   "enunciado": "Primeiro exame de imagem no pós-operatório do transplante hepático:",
+   "enunciado": "Seis horas após transplante de fígado, paciente na UTI. O que o primeiro Doppler precisa responder antes de tudo?",
    "opcoes": [
-    "Ultrassom com Doppler",
-    "TC sem contraste",
-    "RM",
-    "Angiografia"
+    "Se a artéria está aberta",
+    "Se há esteatose no enxerto",
+    "Se o baço diminuiu",
+    "Se há cálculo",
+    "Se há rejeição"
    ],
    "correta": 0,
-   "explicacao": "Doppler à beira do leito.",
+   "explicacao": "O **Doppler** à beira do leito é feito nas primeiras **24 horas** e repetido. A **artéria** é a prioridade, pois a trombose precoce ameaça o enxerto. Depois: porta, veias, cava, ductos e coleções.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Quatro reconstruções de todo transplante hepático:",
+   "enunciado": "Laudo de enxerto hepático normal cita artéria, porta e veias hepáticas/cava. Qual conexão falta avaliar?",
    "opcoes": [
-    "Arterial, portal, venosa hepática/cava e biliar",
-    "Arterial, portal, esplênica e biliar",
-    "Portal, renal, cava e biliar",
-    "Arterial, mesentérica, cava e pancreática"
+    "Biliar",
+    "Linfática",
+    "Esplênica",
+    "Renal",
+    "Pancreática"
    ],
    "correta": 0,
-   "explicacao": "Quatro anastomoses.",
+   "explicacao": "São **quatro** reconstruções: **artéria**, **porta**, saída **venosa** e **ducto**. A biliar é a que mais complica com o tempo, e a US é pouco sensível a ela: usar **colangio-RM**.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Critérios de Milão para carcinoma hepatocelular:",
+   "enunciado": "Cirróticos com CHC, sem invasão nem metástase. Quem está dentro dos critérios de Milão?",
    "opcoes": [
-    "Nódulo único ≤ 5 cm ou até 3 nódulos ≤ 3 cm, sem invasão vascular nem doença extra-hepática",
-    "Nódulo único ≤ 10 cm",
-    "Até 5 nódulos de qualquer tamanho",
-    "Qualquer CHC sem metástase"
+    "Três nódulos: 2,8, 2,5 e 1,5 cm",
+    "Um nódulo de 5,8 cm",
+    "Dois nódulos: 3,5 e 2 cm",
+    "Quatro nódulos de 1 cm",
+    "Três nódulos: 3,2, 1 e 1 cm"
    ],
    "correta": 0,
-   "explicacao": "Seleção clássica.",
+   "explicacao": "**Milão**: um nódulo **≤ 5 cm** ou até **três**, cada um **≤ 3 cm**. Fora disso, **downstaging** pode trazer de volta. Medir o tumor **viável** após tratamento.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
@@ -60,27 +63,29 @@
    }
   },
   {
-   "enunciado": "Variante arterial relevante para o transplante:",
+   "enunciado": "TC do doador: a artéria do lobo direito vem da mesentérica superior. O que acontece se a equipe de retirada não souber?",
    "opcoes": [
-    "Artéria hepática direita substituta originada da mesentérica superior",
-    "Artéria renal acessória",
-    "Artéria vertebral",
-    "Artéria gonadal"
+    "O lobo pode ficar sem artéria",
+    "A porta do enxerto trombosa sempre",
+    "A porta trombosa",
+    "O ducto duplica",
+    "Nada muda"
    ],
    "correta": 0,
-   "explicacao": "Mapear antes.",
+   "explicacao": "A **hepática direita substituta** precisa ser colhida com a **mesentérica superior** e reconstruída. Cada artéria extra soma anastomose e risco de **trombose**. A **esquerda** vem da gástrica.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Achado pré-transplante associado a mais complicações biliares (Lazzarotto-da-Silva 2024):",
+   "enunciado": "TC antes do transplante: tronco celíaco em gancho, estreitado por cima. Em estudo de 2024, esse achado se associou a mais:",
    "opcoes": [
-    "Compressão do tronco celíaco pelo ligamento arqueado mediano",
-    "Baço acessório",
-    "Cisto renal",
-    "Vesícula em porcelana"
+    "Complicações biliares",
+    "Rejeição celular",
+    "Recidiva viral",
+    "Infecção urinária",
+    "Trombose da cava"
    ],
    "correta": 0,
-   "explicacao": "35,3% vs 17,8%.",
+   "explicacao": "O **ligamento arqueado** reduz o fluxo na artéria hepática, de que os **ductos** dependem. No estudo, complicações biliares em **35,3%** contra **17,8%**. Pode-se **seccionar** o ligamento na cirurgia.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
@@ -104,27 +109,29 @@
    }
   },
   {
-   "enunciado": "Enxerto para criança no transplante split ou doador vivo:",
+   "enunciado": "Pai doará parte do fígado para bebê de 8 kg. Quais segmentos, e onde fica o corte?",
    "opcoes": [
-    "Segmento lateral esquerdo (II e III)",
-    "Lobo direito inteiro",
-    "Segmento VI",
-    "Lobo caudado"
+    "II e III, à esquerda",
+    "V a VIII, à direita",
+    "IV, junto à vesícula",
+    "I, junto à cava",
+    "VI e VII, atrás"
    ],
    "correta": 0,
-   "explicacao": "II e III.",
+   "explicacao": "O setor **lateral esquerdo** tem pedículo próprio e tamanho certo para a criança. Para **adulto**, usa-se o lobo **direito**. Enxerto deve ter peso de **0,8%** ou mais do receptor.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Ilustração (imagem): transplante split do lobo esquerdo. Complicação típica da superfície de corte:",
+   "enunciado": "Observe o esquema do fígado dividido. No 6º dia, há coleção junto ao corte, com 5 UH. Qual é a origem mais provável?",
    "opcoes": [
-    "Fístula biliar e coleções",
-    "Trombose de cava sempre",
-    "Pancreatite",
-    "Hérnia"
+    "Ductos abertos no corte",
+    "Artéria esplênica lesada",
+    "Rejeição",
+    "Intestino perfurado",
+    "Linfoma"
    ],
    "correta": 0,
-   "explicacao": "Superfície de corte.",
+   "explicacao": "A superfície de **corte** tem ductos e vasos cortados: **fístula biliar** e hematoma são mais comuns que no fígado inteiro. **Cintilografia** ou RM hepatobiliar confirma. Drenar se houver sintomas.",
    "ref": "Gore & Levine — Transplante hepático",
    "img": {
     "src": "img/esq_transplante_hepatico_split.jpg",
@@ -135,99 +142,107 @@
    }
   },
   {
-   "enunciado": "Técnica piggyback:",
+   "enunciado": "Doppler de enxerto: duas cavas lado a lado perto do fígado, uma delas em fundo cego. O paciente está bem. Isso indica:",
    "opcoes": [
-    "Preserva a cava do receptor e liga as veias hepáticas do enxerto a ela",
-    "Substitui a cava do receptor",
-    "Anastomose portocava",
-    "Anastomose esplenorrenal"
+    "Técnica de piggyback",
+    "Duplicação congênita",
+    "Trombose da cava",
+    "Fístula",
+    "Aneurisma"
    ],
    "correta": 0,
-   "explicacao": "Piggyback.",
+   "explicacao": "No **piggyback**, a cava do **receptor** fica, e a do **enxerto** se liga a ela pelas veias hepáticas. A ponta de baixo do enxerto é um **coto**. Trombo pequeno ali pode ser visto sem gravidade.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Indicação de hepaticojejunostomia em Y de Roux no transplante:",
+   "enunciado": "Transplantado por colangite esclerosante. A CPRE não acha o ducto na papila. O que explica?",
    "opcoes": [
-    "Colangite esclerosante primária, criança ou desproporção de calibre",
-    "Hepatite C",
-    "Doença alcoólica",
-    "Sempre"
+    "Há hepaticojejunostomia",
+    "O ducto trombosou",
+    "O enxerto não faz bile",
+    "Houve rejeição",
+    "A papila foi retirada"
    ],
    "correta": 0,
-   "explicacao": "Coledococoledocostomia é a regra.",
+   "explicacao": "Na **colangite esclerosante**, o ducto doente do receptor não é usado: faz-se **Y de Roux**. Também em **criança** e calibres diferentes. Acesso por via **percutânea** ou enteroscopia.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Doppler arterial normal do enxerto:",
+   "enunciado": "Doppler intra-hepático do enxerto: índice de resistência 0,68 e aceleração em 50 ms. O laudo é:",
    "opcoes": [
-    "IR de cerca de 0,5 a 0,8 e tempo de aceleração < 80 ms",
-    "IR < 0,3",
-    "Fluxo ausente na diástole sempre",
-    "Tempo de aceleração > 150 ms"
+    "Normal",
+    "Estenose a montante",
+    "Trombose",
+    "Fístula arteriovenosa",
+    "Rejeição"
    ],
    "correta": 0,
-   "explicacao": "Baixa resistência.",
+   "explicacao": "Normal: **0,5 a 0,8**, com aceleração **< 80 ms**. **< 0,5** e **lenta**: estenose ou colaterais. **Alto** no início: edema. Nenhum valor diagnostica **rejeição**.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "IR arterial elevado nos primeiros dias após transplante:",
+   "enunciado": "Primeiro dia após transplante: índice de resistência 0,92, com fluxo presente em todo o fígado. A conduta é:",
    "opcoes": [
-    "Pode ser transitório (edema, vasoespasmo)",
-    "Indica sempre trombose",
-    "Indica rejeição certa",
-    "Indica estenose portal"
+    "Repetir o Doppler em 24 horas",
+    "Arteriografia imediata",
+    "Novo transplante",
+    "Biópsia imediata",
+    "Trombólise"
    ],
    "correta": 0,
-   "explicacao": "Normaliza.",
+   "explicacao": "Índice **alto** precoce é comum: **edema**, vasoespasmo, isquemia fria longa, doador idoso. Cai em dias. Preocupa se a **diástole** some e o fluxo **desaparece** em exames seguidos.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Achado esperado no pós-operatório imediato:",
+   "enunciado": "TC no 4º dia de enxerto: faixas escuras ao longo dos ramos portais e fina lâmina de líquido. Enzimas em queda. Interpretação:",
    "opcoes": [
-    "Edema periportal e pequeno líquido peri-hepático",
-    "Gás portal",
-    "Ausência de fluxo arterial",
-    "Calcificação hepática"
+    "Esperado",
+    "Rejeição",
+    "Colangite",
+    "Trombose portal",
+    "Linfoma"
    ],
    "correta": 0,
-   "explicacao": "Esperado.",
+   "explicacao": "O edema **periportal** vem dos **linfáticos** cortados e some em semanas. **Líquido** pequeno à direita também é esperado. Coleção que **cresce**, com febre ou gás é que preocupa.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Complicação vascular mais comum e mais grave do transplante hepático:",
+   "enunciado": "Quinto dia após transplante: enzimas sobem muito, e o Doppler não mostra artéria. O próximo passo é:",
    "opcoes": [
-    "Trombose da artéria hepática",
-    "Trombose da veia porta",
-    "Estenose da cava",
-    "Fístula arteriovenosa"
+    "Angio-TC urgente",
+    "Doppler em 3 dias",
+    "Biópsia",
+    "Colangio-RM",
+    "Corticoide em pulso"
    ],
    "correta": 0,
-   "explicacao": "TAH.",
+   "explicacao": "A **trombose da artéria hepática** é a complicação vascular mais grave. Confirmar por **angio-TC** ou US com contraste e **revascularizar** cedo. Sem isso, novo **transplante** em muitos casos.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Por que a TAH precoce é tão grave?",
+   "enunciado": "Trombose arterial em fígado nativo costuma ser tolerada. No enxerto recente, os ductos necrosam. O que falta ao enxerto?",
    "opcoes": [
-    "Os ductos biliares do enxerto dependem só da artéria hepática",
-    "A artéria irriga o baço",
-    "Causa pancreatite",
-    "Causa trombose renal"
+    "Colaterais",
+    "Veia porta aberta",
+    "Bile",
+    "Linfócitos",
+    "Cápsula"
    ],
    "correta": 0,
-   "explicacao": "Necrose biliar.",
+   "explicacao": "Na cirurgia, cortam-se as **colaterais** do ligamento hepatoduodenal e da cápsula. Os **ductos** ficam só com a artéria **hepática**. Meses depois surgem colaterais, e a trombose **tardia** é mais silenciosa.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "TC (imagem): área periférica cuneiforme hipoatenuante no fígado. No enxerto, sugere:",
+   "enunciado": "Observe a TC com área em cunha sem realce no fígado. Em enxerto, qual vaso checar primeiro?",
    "opcoes": [
-    "Infarto, como na trombose da artéria hepática",
-    "Rejeição aguda",
-    "Hemangioma",
-    "Edema periportal"
+    "Artéria hepática",
+    "Veia mesentérica inferior",
+    "Veia esplênica",
+    "Artéria gástrica esquerda",
+    "Veia renal"
    ],
    "correta": 0,
-   "explicacao": "Infarto.",
+   "explicacao": "**Infarto** hepático é raro no fígado nativo pelo fluxo **duplo**. No enxerto, sugere **trombose arterial**. Pode **infectar** ou virar biloma. Gás nele não prova abscesso.",
    "ref": "Gore & Levine — Transplante hepático",
    "img": {
     "src": "img/abd_infarto_hepatico.jpg",
@@ -238,87 +253,94 @@
    }
   },
   {
-   "enunciado": "Doppler intra-hepático com IR < 0,5 e tempo de aceleração > 80 ms:",
+   "enunciado": "Dois meses após transplante: índice 0,42 e aceleração de 120 ms nos dois lobos. Onde medir a seguir?",
    "opcoes": [
-    "Tardus parvus: estenose a montante ou TAH com colaterais",
-    "Normal",
-    "Rejeição",
-    "Trombose portal"
+    "Na anastomose arterial",
+    "Na veia porta",
+    "Na veia esplênica",
+    "No ducto",
+    "Na aorta torácica"
    ],
    "correta": 0,
-   "explicacao": "Tardus parvus.",
+   "explicacao": "Onda **tardus-parvus** nos dois lobos indica problema **antes** do hilo: estenose na **anastomose** ou trombose com **colaterais**. Buscar jato **> 200 cm/s**; confirmar por angio-TC.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Velocidade de pico na anastomose arterial sugestiva de estenose:",
+   "enunciado": "Na anastomose da artéria hepática, a velocidade é de 280 cm/s com turbulência; dentro do fígado, a onda é lenta. O tratamento usual é:",
    "opcoes": [
-    "Acima de cerca de 200 cm/s com turbulência",
-    "Abaixo de 20 cm/s",
-    "Exatamente 50 cm/s",
-    "Ausente"
+    "Balão ou stent",
+    "Embolização",
+    "Heparina isolada",
+    "Esplenectomia",
+    "Observar"
    ],
    "correta": 0,
-   "explicacao": "Estenose focal.",
+   "explicacao": "**> 200 cm/s** com turbulência e **tardus-parvus** distal firmam a suspeita. **Angioplastia** trata a maioria e previne trombose e lesão **biliar**. Nos primeiros dias, preferir **cirurgia**.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Songtanin 2023 (metanálise): desempenho do CEUS para oclusão da artéria hepática:",
+   "enunciado": "Doppler sem fluxo arterial em enxerto, em paciente que não pode ir à TC. A US com microbolhas mostra artéria cheia. Pela metanálise de 2023, a chance de erro é:",
    "opcoes": [
-    "Sensibilidade ~97% e especificidade ~99%",
-    "Sensibilidade 50%",
-    "Especificidade 60%",
-    "Inferior ao Doppler"
+    "Baixa: acurácia alta",
+    "Alta: sensibilidade de 60%",
+    "Alta: especificidade de 50%",
+    "Indefinida, por falta de estudos",
+    "Média: acurácia de 75%"
    ],
    "correta": 0,
-   "explicacao": "AUC 0,959.",
+   "explicacao": "Na metanálise (**Songtanin**, 2023), a US com contraste teve sensibilidade de **97%** e especificidade de **99%** para oclusão. Evita angiografia quando o Doppler falha por fluxo **lento** ou espasmo.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "TAH tardia pode passar despercebida porque:",
+   "enunciado": "Um ano após transplante: Doppler com fluxo arterial fraco e lento dentro do fígado. O residente laudou artéria aberta. A angio-TC mostra oclusão. O que ele viu?",
    "opcoes": [
-    "Colaterais geram fluxo intra-hepático tardus parvus",
-    "A artéria se regenera",
-    "O Doppler é sempre normal",
-    "Não há sintomas nunca"
+    "Colaterais",
+    "Veia porta",
+    "Artefato",
+    "Ducto dilatado",
+    "Veia hepática"
    ],
    "correta": 0,
-   "explicacao": "Colaterais.",
+   "explicacao": "Na trombose **tardia**, **colaterais** mantêm fluxo **tardus-parvus**. Ter sinal arterial no fígado **não** prova artéria aberta: seguir o **tronco** até a anastomose. Pista clínica: estenoses biliares e abscessos.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Síndrome do roubo da artéria esplênica:",
+   "enunciado": "Enxerto com enzimas altas e artéria hepática fina, mas aberta. A arteriografia mostra esplênica muito calibrosa e enchimento lento do fígado. O tratamento é:",
    "opcoes": [
-    "Fluxo preferencial para artéria esplênica calibrosa com hipoperfusão do enxerto",
-    "Trombose da veia esplênica",
-    "Esplenomegalia isolada",
-    "Baço acessório"
+    "Embolizar a esplênica",
+    "Dilatar a artéria hepática",
+    "Retirar o enxerto",
+    "Embolizar a porta",
+    "Anticoagular"
    ],
    "correta": 0,
-   "explicacao": "Roubo esplênico.",
+   "explicacao": "No **roubo da esplênica**, o sangue vai ao baço **grande**, em parte por excesso de fluxo **portal**. Embolização **proximal** da esplênica redistribui. Excluir **estenose** antes.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Pseudoaneurisma intra-hepático no enxerto geralmente é:",
+   "enunciado": "Dois pseudoaneurismas em enxertos: um dentro do lobo direito; outro na anastomose, com coleção infectada. Qual a causa provável de cada um?",
    "opcoes": [
-    "Após biópsia ou drenagem",
-    "Congênito",
-    "Por rejeição",
-    "Por hepatite"
+    "Biópsia; infecção",
+    "Infecção; biópsia",
+    "Rejeição; trauma",
+    "Congênito; biópsia",
+    "Tumor; rejeição"
    ],
    "correta": 0,
-   "explicacao": "Iatrogênico.",
+   "explicacao": "O **intra-hepático** segue **biópsia** ou dreno: embolizar. O da **anastomose** costuma ser **micótico**, com risco de ruptura fatal: tratamento urgente com **stent** ou cirurgia.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "TC (imagem): grande falha de enchimento na veia porta. No transplante, fatores de risco incluem:",
+   "enunciado": "Observe a TC com falha de enchimento na porta. Antes de listar o paciente para transplante, por que descrever até onde o trombo vai?",
    "opcoes": [
-    "Trombose portal prévia, veia fina, grandes shunts e enxerto pediátrico",
-    "Esteatose do doador apenas",
-    "Uso de tacrolimo",
-    "Hepatite C"
+    "Define como reconstruir a porta",
+    "Define o tipo de ducto",
+    "Define a dose de corticoide",
+    "Define o tamanho do baço",
+    "Contraindica sempre"
    ],
    "correta": 0,
-   "explicacao": "Trombose portal.",
+   "explicacao": "Trombo só na **porta** pode ser retirado; se vai à **mesentérica superior**, exige enxerto ou técnica especial. Trombo com **realce** arterial é **tumor** e muda tudo. Descrever **shunts** também.",
    "ref": "Gore & Levine — Transplante hepático",
    "img": {
     "src": "img/abd_trombose_porta.jpg",
@@ -329,15 +351,16 @@
    }
   },
   {
-   "enunciado": "Doppler (imagem): medida das velocidades da veia porta. Critério de estenose portal anastomótica:",
+   "enunciado": "Observe o Doppler da porta. Em enxerto, a velocidade é de 40 cm/s antes da anastomose e de 160 cm/s nela. O que isso sugere?",
    "opcoes": [
-    "Velocidade focal cerca de 3 a 4 vezes maior que antes da anastomose",
-    "Velocidade igual em todo o trajeto",
-    "Fluxo hepatopetal",
-    "IR alto"
+    "Estenose da anastomose",
+    "Exame normal",
+    "Trombose",
+    "Fístula arterioportal",
+    "Hipertensão pulmonar"
    ],
    "correta": 0,
-   "explicacao": "Razão de velocidades.",
+   "explicacao": "Razão de **3 a 4 vezes** sugere **estenose** portal. Diferença de **calibre** entre doador e receptor também acelera: valorizar com **ascite**, varizes ou baço que cresce. Trata-se com **balão** ou stent.",
    "ref": "Gore & Levine — Transplante hepático",
    "img": {
     "src": "img/abd_doppler_porta.jpg",
@@ -348,63 +371,68 @@
    }
   },
   {
-   "enunciado": "Estenose de veias hepáticas e cava é mais comum:",
+   "enunciado": "Criança com enxerto de doador vivo tem ascite nova. O Doppler mostra veia hepática sem ondas, com jato na ligação com a cava. O diagnóstico é:",
    "opcoes": [
-    "No piggyback, no doador vivo e na criança",
-    "No enxerto inteiro convencional",
-    "Em idosos",
-    "Nunca"
+    "Obstrução da saída venosa",
+    "Trombose arterial",
+    "Rejeição",
+    "Fístula biliar",
+    "Insuficiência tricúspide"
    ],
    "correta": 0,
-   "explicacao": "Brookmeyer.",
+   "explicacao": "A estenose da **saída venosa** é mais comum em enxerto **parcial**, criança e **piggyback**. Onda **plana**, congestão e ascite. **Venografia** com pressão confirma; **balão** ou stent trata.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Complicações mais frequentes a longo prazo no transplante hepático:",
+   "enunciado": "Entre os transplantados que chegam ao 2º ano, qual grupo de complicações mais leva a exames e procedimentos?",
    "opcoes": [
     "Biliares",
-    "Pancreáticas",
-    "Renais",
-    "Esplênicas"
+    "Arteriais",
+    "Portais",
+    "Linfoma",
+    "Renais"
    ],
    "correta": 0,
-   "explicacao": "Biliares.",
+   "explicacao": "Problemas **biliares** ocorrem em 10 a 30%: **estenose**, fístula, cálculos e moldes. A **fístula** é precoce; a **estenose**, tardia. Sempre checar a **artéria** quando surgem.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Melhor exame não invasivo para estenoses, cálculos e moldes biliares no transplante:",
+   "enunciado": "Transplantado com bilirrubina alta. A US é normal. Por que ainda pedir colangio-RM?",
    "opcoes": [
-    "Colangiorressonância",
+    "O ducto pode não dilatar",
+    "A US causa falso-positivo",
+    "A RM trata a estenose",
+    "A US não vê vasos",
+    "A RM substitui a biópsia"
+   ],
+   "correta": 0,
+   "explicacao": "No enxerto, **denervado** e fibroso, a **dilatação** pode ser mínima. A US perde muitas **estenoses**. A **colangio-RM** tem alta sensibilidade e evita a CPRE só diagnóstica.",
+   "ref": "Gore & Levine — Transplante hepático"
+  },
+  {
+   "enunciado": "Dor ao retirar o dreno em T do enxerto e coleção sub-hepática. Que exame prova bile ativa?",
+   "opcoes": [
+    "RM hepatobiliar",
+    "US simples",
+    "TC sem contraste",
     "Radiografia",
-    "Doppler",
-    "Cintilografia óssea"
+    "Doppler da porta"
    ],
    "correta": 0,
-   "explicacao": "CPRM.",
+   "explicacao": "A saída do contraste **hepatobiliar** para a coleção prova **fístula** e mostra o local. A **HIDA** também serve. **Precoce** na anastomose ou no trajeto do T; se não anastomótica, ver a **artéria**.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Fístula biliar no transplante pode ser confirmada por:",
+   "enunciado": "Observe a colangiografia com várias estenoses. Em transplantado por colangite esclerosante, há 3 anos, a artéria está aberta. Qual diagnóstico entra na lista?",
    "opcoes": [
-    "Cintilografia hepatobiliar ou RM com contraste hepatobiliar",
-    "Radiografia simples",
-    "Doppler",
-    "PET"
+    "Recidiva da colangite",
+    "Ascaridíase dos ductos",
+    "Cisto de colédoco",
+    "Pancreatite aguda",
+    "Doença de Caroli"
    ],
    "correta": 0,
-   "explicacao": "Extravasamento.",
-   "ref": "Gore & Levine — Transplante hepático"
-  },
-  {
-   "enunciado": "Colangiografia (imagem): estenoses multifocais em contas. No enxerto, estenoses múltiplas hilares sugerem:",
-   "opcoes": [
-    "Estenose isquêmica (não anastomótica) ou recidiva de colangite esclerosante",
-    "Estenose anastomótica simples",
-    "Coledocolitíase",
-    "Normal"
-   ],
-   "correta": 0,
-   "explicacao": "Isquemia.",
+   "explicacao": "Estenoses **múltiplas**: **isquemia**, recidiva da **esclerosante** (cerca de 20%), rejeição ductopênica e infecção. Recidiva exige excluir **trombose arterial** e aparece após **90 dias**.",
    "ref": "Gore & Levine — Transplante hepático",
    "img": {
     "src": "img/abd_cep_colangio.jpg",
@@ -415,39 +443,42 @@
    }
   },
   {
-   "enunciado": "Síndrome do molde biliar:",
+   "enunciado": "Enxerto com isquemia prévia: RM sem contraste mostra material claro em T1 que molda os ductos. O que é, e qual a causa?",
    "opcoes": [
-    "Epitélio isquêmico necrótico que forma moldes na luz e obstrui",
-    "Cálculo único",
-    "Fístula",
-    "Pancreatite"
+    "Molde; necrose do epitélio",
+    "Tumor; linfoma",
+    "Verme; áscaris",
+    "Gás; papilotomia",
+    "Contraste; RM anterior"
    ],
    "correta": 0,
-   "explicacao": "Cast.",
+   "explicacao": "Na síndrome do **molde**, o epitélio **isquêmico** se solta e se mistura à bile. É **claro em T1** e segue o ducto. Obstrui e infecta. Retirada por **CPRE** ou via percutânea; pode levar a novo transplante.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Estenose anastomótica biliar:",
+   "enunciado": "Colangio-RM de enxerto: estreitamento único de 5 mm onde os ductos foram unidos, com dilatação acima. Prognóstico com CPRE:",
    "opcoes": [
-    "Curta e focal na anastomose; tratada por CPRE",
-    "Múltipla e intra-hepática",
-    "Sempre maligna",
-    "Sempre cirúrgica"
+    "Bom, com balão e próteses",
+    "Ruim, exige transplante",
+    "Ruim, exige lobectomia",
+    "Bom, sem tratar",
+    "Indefinido"
    ],
    "correta": 0,
-   "explicacao": "Anastomótica.",
+   "explicacao": "A estenose **anastomótica** é **curta** e única. Responde a **balão** e próteses em várias sessões na maioria. A **não anastomótica** é múltipla e responde mal.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "TC (imagem): microabscessos hepáticos. No transplante, abscessos e bilomas infectados são mais associados a:",
+   "enunciado": "Observe a TC com vários focos pequenos no fígado. No enxerto, drenar o maior abscesso não resolveu. O que faltou investigar?",
    "opcoes": [
-    "Trombose da artéria hepática",
-    "Estenose portal",
-    "Rejeição aguda leve",
-    "Edema periportal"
+    "Artéria hepática",
+    "Veia renal",
+    "Cálcio sérico",
+    "Válvula mitral",
+    "Função tireoidiana"
    ],
    "correta": 0,
-   "explicacao": "Necrose biliar.",
+   "explicacao": "Bilomas **infectados** e abscessos repetidos sugerem **trombose arterial** com necrose de ductos. Sem corrigir a **isquemia**, voltam. Checar também **estenose** biliar.",
    "ref": "Gore & Levine — Transplante hepático",
    "img": {
     "src": "img/abd_microabscessos_colangite.jpg",
@@ -458,51 +489,55 @@
    }
   },
   {
-   "enunciado": "Diagnóstico de rejeição do enxerto:",
+   "enunciado": "Enzimas altas no 10º dia de enxerto. Doppler, TC e colangio-RM são normais. O próximo exame é:",
    "opcoes": [
-    "Biópsia; a imagem é inespecífica e exclui outras causas",
-    "TC com contraste",
-    "Doppler patognomônico",
-    "Elastografia isolada"
+    "Biópsia hepática",
+    "Repetir a TC",
+    "PET-CT",
+    "Arteriografia",
+    "Cintilografia óssea"
    ],
    "correta": 0,
-   "explicacao": "Biópsia.",
+   "explicacao": "A **rejeição** não tem imagem própria. O papel da imagem é excluir causa **vascular** e **biliar**. A biópsia mostra infiltrado portal, lesão de **ductos** e endotelite.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "PTLD está ligada a:",
+   "enunciado": "Transplantado de 4 anos de idade, sem contato prévio com o vírus Epstein-Barr, recebeu fígado de doador positivo. Qual doença tem risco maior?",
    "opcoes": [
-    "Vírus Epstein-Barr e imunossupressão",
-    "Hepatite B",
-    "Álcool",
-    "Esteatose"
+    "Doença linfoproliferativa",
+    "Hepatoblastoma",
+    "Colangiocarcinoma",
+    "Sarcoma ósseo",
+    "Tumor de Wilms"
    ],
    "correta": 0,
-   "explicacao": "EBV.",
+   "explicacao": "A **PTLD** nasce de linfócitos B infectados por **Epstein-Barr** sem controle, pela imunossupressão. Receptor **negativo** e doador **positivo** é o maior risco. Primeiro passo: **reduzir** a imunossupressão.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Apresentação hepática típica da PTLD:",
+   "enunciado": "Oito meses após transplante: massa no hilo que envolve artéria e ductos sem fechá-los, com pouco realce. Biópsia mostra linfócitos B. Trata-se de:",
    "opcoes": [
-    "Massa de tecido mole no hilo envolvendo vasos e ductos",
-    "Calcificação difusa",
-    "Cisto simples",
-    "Esteatose focal"
+    "Linfoma pós-transplante",
+    "Recidiva de hepatocarcinoma",
+    "Biloma",
+    "Hematoma",
+    "Cicatriz"
    ],
    "correta": 0,
-   "explicacao": "Hilo.",
+   "explicacao": "A massa **hilar** que **envolve** vasos é a forma típica no fígado. Também pode dar nódulos, linfonodos e alça espessa. **PET-CT** avalia a extensão. Tratar: menos imunossupressão e **rituximabe**.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "TC/PET (imagem): espessamento circunferencial de alça com captação de FDG. Em transplantado no primeiro ano, considerar:",
+   "enunciado": "Observe a TC e o PET com alça espessa e captação. Em transplantado há 6 meses, a alça está larga, sem obstrução. A luz se alarga porque:",
    "opcoes": [
-    "Doença linfoproliferativa pós-transplante",
-    "Rejeição",
-    "Apendicite",
-    "Diverticulite"
+    "O tumor destrói os nervos",
+    "O tumor estreita muito a luz",
+    "Há brida",
+    "Há volvo",
+    "Há isquemia"
    ],
    "correta": 0,
-   "explicacao": "PTLD intestinal.",
+   "explicacao": "O **linfoma** substitui a muscular e os plexos: a alça **dilata** (aspecto aneurismático). No transplantado, pensar em **PTLD**. Risco de **perfuração** ao tratar. Adenocarcinoma obstrui.",
    "ref": "Gore & Levine — Transplante hepático",
    "img": {
     "src": "img/tc_pet_linfoma_ileo_terminal.jpg",
@@ -513,39 +548,42 @@
    }
   },
   {
-   "enunciado": "Elastografia logo após o transplante:",
+   "enunciado": "Elastografia 10 dias após transplante: 18 kPa. O médico pergunta se já há cirrose. A resposta é:",
    "opcoes": [
-    "Pode superestimar a rigidez por edema, inflamação ou rejeição",
-    "É o melhor exame para TAH",
-    "Substitui a biópsia",
-    "É sempre normal"
+    "Não; edema eleva o valor",
+    "Sim; é cirrose precoce",
+    "Sim; biópsia dispensável",
+    "Não; o valor é baixo",
+    "Não; o método mede gordura"
    ],
    "correta": 0,
-   "explicacao": "Navin 2021.",
+   "explicacao": "**Edema**, inflamação, congestão e **rejeição** aumentam a rigidez. Um valor de **base** após meses serve ao controle. **Queda** ou alta seguida importa mais que um número isolado.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "Recidiva de CHC após transplante ocorre em:",
+   "enunciado": "Transplantado por CHC há 14 meses, com alfafetoproteína em alta. A TC do abdome é normal. O que pedir a seguir?",
    "opcoes": [
-    "Enxerto, pulmões, ossos e adrenais",
-    "Apenas no baço",
-    "Apenas no cérebro",
-    "Nunca"
+    "TC de tórax",
+    "Colonoscopia",
+    "Cintilografia renal",
+    "Ecocardiograma",
+    "RM do joelho"
    ],
    "correta": 0,
-   "explicacao": "Seguimento.",
+   "explicacao": "A recidiva surge sobretudo nos **2 primeiros anos**: **pulmão**, enxerto, **ossos** e adrenais. Somar RM do fígado e **cintilografia** óssea ou PET conforme suspeita. Risco maior com invasão **microvascular**.",
    "ref": "Gore & Levine — Transplante hepático"
   },
   {
-   "enunciado": "CEUS (imagem): CHC. Uso do CEUS no transplante inclui:",
+   "enunciado": "Observe a US com contraste de um CHC. No transplantado com insuficiência renal, que outra dúvida ela resolve à beira do leito?",
    "opcoes": [
-    "Perfusão, vasos, CHC e vias biliares",
-    "Apenas pulmão",
-    "Apenas osso",
-    "Nenhum"
+    "Se a artéria está aberta",
+    "Se há rejeição celular",
+    "Qual é o genótipo viral",
+    "Qual é o grau de gordura",
+    "Qual é a pressão da cava"
    ],
    "correta": 0,
-   "explicacao": "Como 2021.",
+   "explicacao": "As **microbolhas** não são filtradas pelo **rim**. Mostram artéria, porta, **infarto**, fístula (na via biliar) e caracterizam nódulos. Não diagnosticam **rejeição**.",
    "ref": "Gore & Levine — Transplante hepático",
    "img": {
     "src": "img/us_ceus_chc.jpg",
