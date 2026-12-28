@@ -4,183 +4,198 @@
  "referencias": "- Gore RM, Levine MS. Textbook of Gastrointestinal Radiology, 4ª ed. — Enteróclise por TC.\n- Maglinte DDT, Sandrasegaran K, Lappas JC, Chiorean M. CT enteroclysis. Radiology. 2007;245(3):661-671. doi:10.1148/radiol.2453060798\n- Schmidt S, Felley C, Meuwly JY, et al. CT enteroclysis: technique and clinical applications. Eur Radiol. 2006;16(3):648-660. doi:10.1007/s00330-005-0005-4\n- Maglinte DDT, Bender GN, Heitkamp DE, et al. Multidetector-row helical CT enteroclysis. Radiol Clin North Am. 2003;41(2):249-262. doi:10.1016/s0033-8389(02)00115-x\n- Kermarrec E, Barbary C, Corby S, et al. [CT enteroclysis: a pictorial essay]. J Radiol. 2007;88(2):235-250. doi:10.1016/s0221-0363(07)89810-6\n- Kohli MD, Maglinte DDT. CT enteroclysis in incomplete small bowel obstruction. Abdom Imaging. 2009;34(3):321-327. doi:10.1007/s00261-008-9426-2\n- Kohli MD, Maglinte DDT. CT enteroclysis in small bowel Crohn's disease. Eur J Radiol. 2009;69(3):398-403. doi:10.1016/j.ejrad.2008.11.022\n- Kerr JM. Small bowel imaging: CT enteroclysis or barium enteroclysis? Critically appraised topic. Abdom Imaging. 2008;33(1):31-33. doi:10.1007/s00261-007-9303-4\n- Maglinte DDT. Fluoroscopic and CT enteroclysis: evidence-based clinical update. Radiol Clin North Am. 2013;51(1):149-176. doi:10.1016/j.rcl.2012.09.009\n- Pennazio M, Rondonotti E, Despott EJ, et al. Small-bowel capsule endoscopy and device-assisted enteroscopy: ESGE Guideline — Update 2022. Endoscopy. 2023;55(1):58-95. doi:10.1055/a-1973-3796\n- Dane B, Dillman JR, Fidler J, et al. SAR consensus recommendations for defining small bowel Crohn disease strictures at CT and MR enterography. Radiology. 2025;316(1):e243123. doi:10.1148/radiol.243123\n- Bettenworth D, Baker ME, Fletcher JG, et al. A global consensus on the definitions, diagnosis and management of fibrostenosing small bowel Crohn's disease in clinical practice. Nat Rev Gastroenterol Hepatol. 2024;21(8):572-584. doi:10.1038/s41575-024-00935-y\n- Lu C, Rosentreter R, Parker CE, et al. International expert guidance for defining and monitoring small bowel strictures in Crohn's disease on intestinal ultrasound: a consensus statement. Lancet Gastroenterol Hepatol. 2024;9(12):1101-1110. doi:10.1016/S2468-1253(24)00265-6\n",
  "questoes": [
   {
-   "enunciado": "A enteróclise por TC combina:",
+   "enunciado": "Por que a enteróclise por TC é chamada de técnica híbrida (Maglinte, 2007)?",
    "opcoes": [
-    "Intubação e infusão do delgado com a TC",
-    "Cápsula com TC",
-    "Enema opaco com RM",
-    "Trânsito oral com US"
+    "Une infusão por sonda e imagem seccional",
+    "Une ingestão oral e imagem por cápsula",
+    "Une bário denso e imagem por ultrassom",
+    "Une RM com cine e fluoroscopia pulsada",
+    "Une PET e TC com contraste retal"
    ],
    "correta": 0,
-   "explicacao": "Técnica híbrida (Maglinte 2007).",
+   "explicacao": "Ela soma a **intubação e infusão** da enteróclise fluoroscópica à **TC do abdome**. Assim, reúne distensão ativa e visão da parede e do mesentério, que cada método isolado não oferece.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Volume típico de contraste enteral na enteróclise por TC:",
+   "enunciado": "Para a enteróclise por TC, qual volume enteral é o habitual e que efeito busca?",
    "opcoes": [
-    "Cerca de 2 litros",
-    "200 mL",
-    "500 mL",
-    "5 litros"
+    "Cerca de 2 L, para distensão ativa",
+    "Cerca de 200 mL, para marcar a luz",
+    "Cerca de 500 mL, para lavar a mucosa",
+    "Cerca de 5 L, para atingir o reto",
+    "Cerca de 50 mL, para testar vazamento"
    ],
    "correta": 0,
-   "explicacao": "Schmidt 2006.",
+   "explicacao": "O volume é de cerca de **2 litros** (Schmidt, 2006), infundido por sonda, o que **desafia a distensibilidade** da parede e expõe estenoses discretas e tumores pequenos.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Posição da ponta da sonda na enteróclise:",
+   "enunciado": "Antes de ligar a bomba na enteróclise por TC, a sonda aparece na segunda porção do duodeno. O que fazer?",
    "opcoes": [
-    "Além do ângulo de Treitz",
-    "No antro gástrico",
-    "No esôfago distal",
-    "No ceco"
+    "Avançar além do ângulo de Treitz",
+    "Iniciar a infusão em ritmo lento",
+    "Recuar a ponta para o antro gástrico",
+    "Trocar a infusão por contraste oral",
+    "Insuflar o balão nessa posição"
    ],
    "correta": 0,
-   "explicacao": "Reduz refluxo e aspiração.",
+   "explicacao": "A ponta deve estar **além do Treitz** para evitar **refluxo**, vômito e aspiração e para distender o jejuno. Balão inflado no duodeno, junto à papila, é desconfortável e arriscado.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Variante com contraste enteral positivo é feita:",
+   "enunciado": "Na variante de enteróclise por TC com contraste enteral positivo, por que se dispensa o contraste venoso?",
    "opcoes": [
-    "Sem contraste venoso",
-    "Sempre com fase arterial",
-    "Com gadolínio",
-    "Sem sonda"
+    "A luz densa encobre o realce da parede",
+    "A luz densa já mostra o realce da parede",
+    "O iodo venoso dilui o contraste enteral",
+    "O iodo venoso causa espasmo do delgado",
+    "A dose total de iodo passaria do limite"
    ],
    "correta": 0,
-   "explicacao": "Positivo enteral sem venoso; neutro enteral com venoso.",
+   "explicacao": "Com a luz **densa**, o **realce mural** não é percebido, e o iodo venoso nada acrescenta. A variante positiva serve à luz e aos trajetos; para a parede, usa-se **neutro com venoso** (Maglinte, 2007).",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Variante com contraste enteral neutro é combinada com:",
+   "enunciado": "Suspeita de tumor do jejuno em paciente com anemia. Qual combinação de contrastes na enteróclise por TC é a melhor?",
    "opcoes": [
-    "Contraste venoso",
-    "Bário de alta densidade",
-    "Ar retal",
-    "Nada"
+    "Enteral neutro e venoso",
+    "Enteral positivo e venoso",
+    "Enteral positivo sem venoso",
+    "Enteral neutro sem venoso",
+    "Sem enteral e com venoso"
    ],
    "correta": 0,
-   "explicacao": "Para ver o realce da parede.",
+   "explicacao": "**Neutro enteral com venoso** deixa ver nódulo que **realça** contra luz escura. O positivo esconderia lesão pequena, e sem venoso perde-se o realce. Sem enteral, falta a distensão.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "A variante positiva sem venoso é mais útil para:",
+   "enunciado": "Paciente com suspeita de fístula entre alças e obstrução de baixo grau. Por que se pode preferir a variante com contraste enteral positivo?",
    "opcoes": [
-    "Obstrução e fístulas",
-    "Realce mucoso do Crohn",
-    "Sangramento ativo",
-    "Tumores hipervasculares"
+    "O contraste denso marca luz e trajetos",
+    "O contraste denso realça a parede doente",
+    "O contraste denso reduz a dose de radiação",
+    "O contraste denso dispensa a sonda jejunal",
+    "O contraste denso mostra úlceras aftoides"
    ],
    "correta": 0,
-   "explicacao": "Mostra luz, transição e fístulas.",
+   "explicacao": "O contraste **positivo** desenha a **transição de calibre** e preenche **fístulas**. Perde-se a análise do realce mural. As duas variantes exigem sonda.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Segundo Maglinte (2007), a enteróclise por TC é superior a outras técnicas radiológicas, exceto para:",
+   "enunciado": "Maglinte (2007) considera a enteróclise por TC superior a outros exames radiológicos, com uma exceção. Em qual suspeita o duplo contraste baritado ainda leva vantagem?",
    "opcoes": [
-    "Úlceras aftoides iniciais do Crohn",
-    "Fístulas",
-    "Abscessos",
-    "Tumores"
+    "Crohn inicial, só com aftas",
+    "Crohn avançado, com abscesso",
+    "Tumor exofítico do jejuno",
+    "Obstrução por brida única",
+    "Metástase no mesentério"
    ],
    "correta": 0,
-   "explicacao": "Duplo contraste baritado é melhor para aftas.",
+   "explicacao": "As **úlceras aftoides** iniciais são superficiais e aparecem melhor no **duplo contraste baritado**. Nas outras situações, a informação da parede e do mesentério favorece a TC.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Relação da enteróclise por TC com a cápsula endoscópica:",
+   "enunciado": "Paciente com sangramento obscuro fez enteróclise por TC normal. Qual a relação do exame com a cápsula nessa situação?",
    "opcoes": [
-    "Complementares",
-    "A TC substitui a cápsula",
-    "A cápsula substitui a TC em tudo",
-    "Contraindicam-se mutuamente"
+    "Complementar; a cápsula vê a mucosa plana",
+    "Equivalente; a cápsula repete a informação",
+    "Excludente; a cápsula fica contraindicada",
+    "Inferior; a cápsula vê a gordura mesentérica",
+    "Sequencial; a cápsula só serve após cirurgia"
    ],
    "correta": 0,
-   "explicacao": "Maglinte 2007.",
+   "explicacao": "São **complementares** (Maglinte, 2007): a TC mostra **parede, tumores e estenoses**, e a cápsula mostra **angiectasias e erosões** planas. A TC sem estenose também torna a cápsula mais segura.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Melhor indicação atual da enteróclise por TC:",
+   "enunciado": "Entre estes pacientes, quem mais se beneficia da enteróclise por TC hoje?",
    "opcoes": [
-    "Obstrução intermitente de baixo grau em paciente com cirurgia prévia",
-    "Apendicite",
-    "Pancreatite",
-    "Perfuração livre"
+    "Operado com suboclusões repetidas",
+    "Jovem com Crohn em controle anual",
+    "Idoso com peritonite e gás livre",
+    "Criança com invaginação ileocólica",
+    "Adulto com diarreia há três dias"
    ],
    "correta": 0,
-   "explicacao": "Maglinte 2003.",
+   "explicacao": "A melhor indicação é a **obstrução intermitente de baixo grau** com **cirurgia prévia** (Maglinte, 2003), em que a distensão revela bridas discretas. Controle de Crohn cabe à RM ou ultrassom, e peritonite é urgência.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Na obstrução de baixo grau, a enteróclise por TC em relação à TC convencional:",
+   "enunciado": "TC convencional foi inconclusiva em suboclusão leve. O que a enteróclise por TC acrescenta, segundo Schmidt (2006)?",
    "opcoes": [
-    "Analisa melhor a causa e o grau",
-    "É inferior",
-    "É igual",
-    "Não tem indicação"
+    "Causa e grau com mais facilidade",
+    "Pressão dentro da luz da alça",
+    "Biópsia do ponto de transição",
+    "Fluxo da artéria mesentérica",
+    "Redução da dose de radiação"
    ],
    "correta": 0,
-   "explicacao": "Schmidt 2006.",
+   "explicacao": "A distensão ativa expõe a **causa e o grau** de obstruções **leves**, que na TC convencional ficam sem ponto de transição. A dose não diminui, ela soma a fluoroscopia.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Pela revisão de Schmidt (2006), a enteróclise por TC tornou-se método de escolha para:",
+   "enunciado": "Paciente com anemia e cápsula com abaulamento no jejuno. Pela revisão de Schmidt (2006), para que grupo de lesões a enteróclise por TC se tornou método de escolha?",
    "opcoes": [
     "Tumores do delgado",
-    "Apendicite",
-    "Cálculos biliares",
-    "Pancreatite crônica"
+    "Angiectasias do jejuno",
+    "Distúrbios de motilidade",
+    "Úlceras aftoides ileais",
+    "Atrofia das vilosidades"
    ],
    "correta": 0,
-   "explicacao": "Localização e caracterização.",
+   "explicacao": "Para **localizar e caracterizar tumores**, a distensão com realce venoso é muito eficaz. Angiectasias, aftas e distúrbios de motilidade são limitações da técnica.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Limitação da enteróclise por TC segundo Schmidt (2006):",
+   "enunciado": "Enteróclise por TC normal em paciente que continua com melena. Qual lesão segue provável, segundo as limitações descritas por Schmidt (2006)?",
    "opcoes": [
-    "Malformações arteriovenosas e lesões mucosas superficiais",
-    "Fístulas",
-    "Abscessos",
-    "Estenoses"
+    "Malformação arteriovenosa",
+    "GIST de 5 cm do jejuno",
+    "Estenose por brida ileal",
+    "Linfoma do íleo distal",
+    "Adenocarcinoma do jejuno"
    ],
    "correta": 0,
-   "explicacao": "Também distúrbios puros de motilidade.",
+   "explicacao": "**Malformações arteriovenosas** e **lesões mucosas superficiais** não são vistas de forma consistente. A **cápsula** é o passo seguinte. Massas e estenoses dificilmente escapariam com boa distensão.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Desvantagem da enteróclise por TC citada por Kermarrec (2007):",
+   "enunciado": "Por que a enteróclise por TC não substituiu a enterografia por TC na rotina, segundo Kermarrec (2007)?",
    "opcoes": [
-    "Dose de radiação maior e desconforto da sonda",
-    "Não mostra a parede",
-    "Não usa contraste",
-    "Sem reconstruções"
+    "Mais radiação e desconforto da sonda",
+    "Menos distensão do jejuno e do íleo",
+    "Ausência de imagem do mesentério",
+    "Impossibilidade de usar iodo venoso",
+    "Menor sensibilidade para tumores"
    ],
    "correta": 0,
-   "explicacao": "Também falso-positivos e leitura longa.",
+   "explicacao": "Pesam **dose maior** (fluoroscopia mais TC), **desconforto**, falso-positivos e **tempo longo de leitura**. A distensão é melhor, e o mesentério é visto igualmente.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Comparada à enterografia por TC, a enteróclise:",
+   "enunciado": "Enterografia por TC mostrou bom íleo, mas jejuno colabado em paciente com suspeita de lesão jejunal. O que muda com a enteróclise?",
    "opcoes": [
-    "Distende melhor o jejuno",
-    "É mais confortável",
-    "Dispensa fluoroscopia",
-    "Tem menos radiação"
+    "Jejuno distendido pela infusão ativa",
+    "Jejuno relaxado pelo jejum maior",
+    "Jejuno opaco pelo bário concentrado",
+    "Jejuno visto com menor radiação",
+    "Jejuno biopsiado durante o exame"
    ],
    "correta": 0,
-   "explicacao": "Distensão ativa.",
+   "explicacao": "O **jejuno** esvazia rápido e distende mal com ingestão oral. A **infusão por sonda** resolve esse ponto, principal vantagem técnica da enteróclise.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Na imagem abaixo (TC), alças proximais dilatadas e distais colapsadas sem massa sugerem:",
+   "enunciado": "Observe a TC com alças proximais dilatadas e distais colapsadas, sem massa na transição. Por que o diagnóstico de brida é feito por exclusão?",
    "opcoes": [
-    "Obstrução por bridas",
-    "Íleo paralítico",
-    "Crohn",
-    "Linfoma"
+    "A brida em geral não é vista na TC",
+    "A brida sempre realça na fase tardia",
+    "A brida só ocorre sem cirurgia prévia",
+    "A brida aparece como massa com gordura",
+    "A brida provoca espessamento da parede"
    ],
    "correta": 0,
-   "explicacao": "Obstrução aderencial.",
+   "explicacao": "A **aderência** costuma ser **fina demais** para aparecer. O diagnóstico vem da **mudança abrupta de calibre sem outra causa**, em geral com cirurgia prévia. Afastar hérnia, tumor e Crohn é parte da leitura.",
    "ref": "Gore & Levine — Enteróclise por TC",
    "img": {
     "src": "img/abd_obstrucao_bridas.jpg",
@@ -191,15 +206,16 @@
    }
   },
   {
-   "enunciado": "Na imagem abaixo, a mudança abrupta de calibre com alças muito dilatadas no andar superior corresponde a:",
+   "enunciado": "Observe a TC com mudança abrupta de calibre e alças muito dilatadas. Qual achado adicional indicaria alça fechada?",
    "opcoes": [
-    "Obstrução do delgado por bridas",
-    "Volvo de sigmoide",
-    "Pseudo-obstrução",
-    "Íleo biliar"
+    "Dois pontos de transição próximos",
+    "Um ponto de transição na pelve",
+    "Fezes no íleo proximal à transição",
+    "Gás no cólon e no reto distal",
+    "Líquido no estômago distendido"
    ],
    "correta": 0,
-   "explicacao": "Bridas.",
+   "explicacao": "**Dois pontos de transição próximos**, alça em C ou U e mesentério convergente indicam **alça fechada**, com risco de estrangulamento. Os demais achados existem na obstrução simples.",
    "ref": "Gore & Levine — Enteróclise por TC",
    "img": {
     "src": "img/tc_bridas_delgado_faminto.jpg",
@@ -210,39 +226,42 @@
    }
   },
   {
-   "enunciado": "Obstrução de alto grau em que se pode considerar enteróclise por TC (Maglinte 2003):",
+   "enunciado": "Obstrução de alto grau em geral contraindica enteróclise. Em qual situação Maglinte (2003) a considera?",
    "opcoes": [
-    "Pós-operatório imediato com conduta conservadora",
-    "Estrangulamento evidente",
-    "Perfuração",
-    "Volvo com isquemia"
+    "Pós-operatório imediato, sem isquemia",
+    "Peritonite, com gás livre na cavidade",
+    "Volvo do delgado, com necrose da alça",
+    "Hérnia encarcerada, com dor intensa",
+    "Instabilidade, com acidose láctica"
    ],
    "correta": 0,
-   "explicacao": "Casos selecionados de tratamento conservador.",
+   "explicacao": "Quando o cirurgião prefere **tratar sem operar**: **pós-operatório imediato**, câncer ou radioterapia prévios, suspeita de fístula interna. Isquemia, perfuração e instabilidade exigem cirurgia.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Análise crítica de Kerr (2008) sobre enteróclise por TC × baritada no Crohn:",
+   "enunciado": "Kerr (2008) revisou a literatura sobre Crohn e enteróclise. Qual conclusão resume o trabalho?",
    "opcoes": [
-    "A TC é boa, mas a baritada ainda pode ser necessária em poucos casos",
-    "A baritada é sempre superior",
-    "A TC não tem papel",
-    "São idênticas"
+    "TC é boa, e a baritada serve a poucos casos",
+    "TC é ruim, e a baritada segue como padrão",
+    "As duas devem ser feitas em todos os casos",
+    "As duas foram superadas pelo trânsito oral",
+    "TC só serve quando a baritada falha antes"
    ],
    "correta": 0,
-   "explicacao": "Kerr 2008.",
+   "explicacao": "A **enteróclise por TC** é um bom exame para diagnosticar Crohn, mas a **baritada** ainda pode ser necessária em **um pequeno grupo**, em que o detalhe mucoso decide.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Na imagem abaixo (enteróclise por RM), os segmentos espessados e com realce entre alças normais indicam:",
+   "enunciado": "Observe a enteróclise por RM com segmentos espessados e realçados entre alças normais. Que sequência complementar avalia a repercussão funcional dos segmentos?",
    "opcoes": [
-    "Crohn com acometimento descontínuo",
-    "Linfoma difuso",
-    "Isquemia",
-    "Celíaca"
+    "Cine com imagens repetidas",
+    "T1 sem contraste em fase",
+    "Colangiografia fortemente em T2",
+    "Espectroscopia do mesentério",
+    "Angiografia por tempo de voo"
    ],
    "correta": 0,
-   "explicacao": "Skip lesions.",
+   "explicacao": "O padrão é de **Crohn** com **lesões salteadas**. O **cine-RM** mostra segmentos com **motilidade reduzida** ou rígidos e separa contração de estenose. A difusão e o T2 avaliam atividade.",
    "ref": "Gore & Levine — Enteróclise por TC",
    "img": {
     "src": "img/abd_crohn_ere.jpg",
@@ -253,27 +272,29 @@
    }
   },
   {
-   "enunciado": "Vantagem da enteróclise por RM sobre a por TC:",
+   "enunciado": "Mulher de 23 anos precisa de distensão ativa do delgado. Por que a enteróclise por RM pode ser melhor que a por TC?",
    "opcoes": [
-    "Sem radiação e com cine para motilidade",
-    "Mais rápida",
-    "Maior resolução espacial",
-    "Sem sonda"
+    "Não irradia e avalia a motilidade",
+    "Não exige sonda e avalia a mucosa",
+    "É mais rápida e tem cortes mais finos",
+    "É mais barata e dispensa contraste",
+    "Mostra aftas e permite biópsias"
    ],
    "correta": 0,
-   "explicacao": "Mantém a distensão ativa sem radiação.",
+   "explicacao": "A RM mantém a **distensão ativa**, acrescenta **cine** e **não usa radiação** nas imagens. Ainda exige sonda. A TC ganha em rapidez e resolução espacial.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Na imagem abaixo (TC), as estruturas saculares contornadas em vermelho nas alças de delgado são:",
+   "enunciado": "Observe a TC com estruturas saculares junto às alças do delgado, sem pregas no interior. Qual complicação deve ser procurada se houver febre e gordura densificada ao redor de uma delas?",
    "opcoes": [
-    "Divertículos do delgado",
-    "Pólipos",
-    "Abscessos",
-    "Linfonodos"
+    "Diverticulite do jejuno",
+    "Apendicite retrocecal",
+    "Paniculite mesentérica",
+    "Infarto do omento",
+    "Colecistite perfurada"
    ],
    "correta": 0,
-   "explicacao": "Divertículos jejunais.",
+   "explicacao": "São **divertículos do delgado**, na borda mesentérica. **Diverticulite jejunal**, sangramento, perfuração e **supercrescimento bacteriano** são as complicações. A falta de pregas os distingue das alças normais.",
    "ref": "Gore & Levine — Enteróclise por TC",
    "img": {
     "src": "img/tc_diverticulos_jejuno.jpg",
@@ -284,15 +305,16 @@
    }
   },
   {
-   "enunciado": "Na imagem abaixo (TC), grandes massas mesentéricas heterogêneas com necrose correspondem a:",
+   "enunciado": "Observe a TC com grandes massas mesentéricas heterogêneas e necróticas. Como o padrão ajuda a separar GIST multifocal de linfoma?",
    "opcoes": [
-    "GIST multifocal",
-    "Linfoma",
-    "Mesenterite esclerosante",
-    "Carcinomatose de ovário"
+    "Linfoma tende a ser homogêneo sem necrose",
+    "Linfoma tende a ter necrose e hemorragia",
+    "Linfoma tende a calcificar sem tratamento",
+    "Linfoma tende a retrair as alças vizinhas",
+    "Linfoma tende a poupar os linfonodos"
    ],
    "correta": 0,
-   "explicacao": "GIST mesentérico multifocal.",
+   "explicacao": "**GIST** grande tem **necrose e hemorragia**. O **linfoma** não tratado costuma ser **homogêneo**, envolve vasos sem obstruí-los e vem com linfonodos. Retração com calcificação é de TNE.",
    "ref": "Gore & Levine — Enteróclise por TC",
    "img": {
     "src": "img/abd_gist_mesenterico_multifocal.jpg",
@@ -303,15 +325,16 @@
    }
   },
   {
-   "enunciado": "Na imagem abaixo (TC), a configuração anelar com gordura mesentérica invaginada é:",
+   "enunciado": "Observe a TC com configuração anelar e gordura no centro, no jejuno. O que a gordura e os vasos no interior da alça representam?",
    "opcoes": [
-    "Intussuscepção do jejuno",
-    "Volvo",
-    "Hérnia interna",
-    "Divertículo de Meckel"
+    "Mesentério levado pela alça invaginada",
+    "Lipoma que ocupa toda a luz da alça",
+    "Gordura submucosa por Crohn crônico",
+    "Omento herniado pela parede rompida",
+    "Quilo retido em linfáticos dilatados"
    ],
    "correta": 0,
-   "explicacao": "Intussuscepção.",
+   "explicacao": "Na **intussuscepção**, o **mesentério** com gordura e vasos entra junto com o intussuscepto, o que gera anéis concêntricos. A compressão desses vasos causa edema e isquemia. Procurar a lesão guia.",
    "ref": "Gore & Levine — Enteróclise por TC",
    "img": {
     "src": "img/tc_invaginacao_jejuno.jpg",
@@ -322,207 +345,224 @@
    }
   },
   {
-   "enunciado": "Intussuscepção com cabeça de invaginação (lesão) no adulto sugere:",
+   "enunciado": "Adulto com cólicas tem invaginação ileal de 9 cm, dilatação a montante e nódulo de 3 cm na ponta. Qual a interpretação e a conduta?",
    "opcoes": [
-    "Causa orgânica (tumor)",
-    "Fenômeno fisiológico",
-    "Celíaca sempre",
-    "Artefato"
+    "Causa orgânica; tratamento cirúrgico",
+    "Transitória; observar sem outro exame",
+    "Transitória; repetir a TC em seis meses",
+    "Causa viral; redução com enema de ar",
+    "Causa funcional; tratar com procinético"
    ],
    "correta": 0,
-   "explicacao": "Diferenciar da transitória.",
+   "explicacao": "**Lesão guia**, segmento **longo** e obstrução indicam **causa orgânica**, muitas vezes tumor, com ressecção. A transitória é curta, sem lesão e sem dilatação. O enema é para a criança.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Por que a distensão ativa é importante?",
+   "enunciado": "Um estreitamento do jejuno não apareceu na TC comum, mas ficou evidente na enteróclise. Qual princípio explica?",
    "opcoes": [
-    "Desfaz pregas e revela estenoses e lesões pequenas",
-    "Reduz dose",
-    "Dispensa contraste venoso",
-    "Acelera o trânsito"
+    "Alça tensa revela pontos que não distendem",
+    "Alça vazia revela pontos que não distendem",
+    "Contraste venoso relaxa a camada muscular",
+    "Jejum prolongado engrossa os segmentos sãos",
+    "Sonda dilata a estenose durante a passagem"
    ],
    "correta": 0,
-   "explicacao": "Maglinte 2003.",
+   "explicacao": "A **distensão ativa** testa a **distensibilidade**: a parede sã abre e a doente não. Também **desfaz pregas** que escondem lesões pequenas (Maglinte, 2003).",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Achado de aderência na enteróclise por TC:",
+   "enunciado": "Na enteróclise por TC, uma alça está fixada à parede anterior, angulada, com mudança de calibre e sem massa. Qual a causa?",
    "opcoes": [
-    "Angulação e mudança abrupta de calibre sem massa",
-    "Massa realçante",
-    "Espessamento difuso",
-    "Pneumatose"
+    "Aderência pós-operatória",
+    "Metástase peritoneal",
+    "Divertículo de Meckel",
+    "Tumor neuroendócrino",
+    "Hérnia obturadora"
    ],
    "correta": 0,
-   "explicacao": "Bridas.",
+   "explicacao": "**Angulação e fixação** com mudança de calibre **sem massa** indicam **brida**. Metástase e TNE têm nódulo, e hérnia obturadora passa pelo forame na pelve.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Lesões que ficam mais visíveis com as alças distendidas:",
+   "enunciado": "Qual tipo de lesão mais ganha em detecção quando as alças estão bem distendidas com contraste neutro?",
    "opcoes": [
-    "Pequenos tumores intraluminais",
-    "Cálculos renais",
-    "Lesões hepáticas",
-    "Linfonodos retroperitoneais"
+    "Pólipo pequeno dentro da luz",
+    "Metástase hepática pequena",
+    "Linfonodo retroperitoneal",
+    "Implante no diafragma",
+    "Trombo na veia mesentérica"
    ],
    "correta": 0,
-   "explicacao": "Pólipos, lipomas, GIST pequenos.",
+   "explicacao": "**Tumores intraluminais pequenos** (pólipos, lipomas, GIST e TNE iniciais) se escondem entre pregas de alças vazias. Achados fora do intestino não dependem da distensão.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Leitura recomendada da enteróclise por TC:",
+   "enunciado": "Como ler uma enteróclise por TC para não perder lesões entre alças sobrepostas (Schmidt, 2006)?",
    "opcoes": [
-    "Modo cine com reconstruções multiplanares",
-    "Apenas axial impresso",
-    "Só reconstrução 3D",
-    "Apenas topograma"
+    "Em cine, com planos multiplanares",
+    "Em axial, com cortes de 10 mm",
+    "Em filme impresso, plano único",
+    "Em 3D de superfície do abdome",
+    "Em MIP espesso no plano sagital"
    ],
    "correta": 0,
-   "explicacao": "Schmidt 2006.",
+   "explicacao": "A leitura em **modo cine** permite **seguir a alça** passo a passo, e os planos coronal e sagital confirmam. Cortes espessos e MIP borram lesões pequenas.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Método mais sensível para lesões mucosas do delgado:",
+   "enunciado": "Paciente com ferropenia tem enteróclise por TC normal e suspeita de erosões difusas do jejuno. Qual exame é o mais sensível para esse tipo de lesão?",
    "opcoes": [
     "Cápsula endoscópica",
-    "Enteróclise por TC",
-    "TC convencional",
-    "Trânsito"
+    "Enterografia por RM",
+    "Angiografia mesentérica",
+    "Cintilografia com hemácias",
+    "Ultrassom com contraste oral"
    ],
    "correta": 0,
-   "explicacao": "A TC explora mal a mucosa endoluminal.",
+   "explicacao": "A **cápsula** vê a **mucosa** diretamente e detecta erosões e angiectasias. TC e RM exploram mal a superfície (Kermarrec, 2007). Se for preciso biópsia, segue-se a enteroscopia.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Por que a sonda deve passar o ângulo de Treitz?",
+   "enunciado": "Durante a infusão, paciente começa a vomitar contraste. Além de interromper, o que verificar primeiro?",
    "opcoes": [
-    "Reduzir refluxo gástrico, vômitos e aspiração",
-    "Diminuir a dose",
-    "Facilitar o contraste venoso",
-    "Distender o cólon"
+    "Se a ponta recuou para antes do Treitz",
+    "Se a ponta avançou até o íleo distal",
+    "Se o contraste neutro foi absorvido",
+    "Se o iodo venoso causou reação leve",
+    "Se a pressão da bomba está muito baixa"
    ],
    "correta": 0,
-   "explicacao": "Posição jejunal.",
+   "explicacao": "Ponta **proximal ao Treitz** favorece **refluxo gástrico, vômito e aspiração**. Vazão excessiva é a outra causa. Reposicionar, inflar o balão e reduzir o fluxo costuma resolver.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Contraste neutro usado na enteróclise por TC:",
+   "enunciado": "Protocolo pede contraste neutro na enteróclise por TC. Qual opção atende e por que se associa iodo venoso?",
    "opcoes": [
-    "Água ou metilcelulose",
-    "Iodo puro",
-    "Bário de alta densidade",
-    "Gadolínio"
+    "Metilcelulose; o iodo realça a parede",
+    "Bário denso; o iodo realça a luz",
+    "Iodo diluído; o iodo realça a gordura",
+    "Ar ambiente; o iodo marca as fístulas",
+    "Bário denso; o iodo reduz o espasmo"
    ],
    "correta": 0,
-   "explicacao": "Neutro com venoso.",
+   "explicacao": "**Água ou metilcelulose** têm baixa densidade e distendem; o **iodo venoso** faz a **parede e os tumores** se destacarem. Bário e iodo na luz são positivos.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Primeiro exame no sangramento do delgado em paciente estável (ESGE 2022):",
+   "enunciado": "Paciente estável com melena, endoscopias normais e sem sinais de estenose. O médico pede enteróclise por TC. Qual sugestão segue a ESGE (2022)?",
    "opcoes": [
-    "Cápsula endoscópica",
-    "Enteróclise por TC",
-    "Trânsito",
-    "Arteriografia"
+    "Fazer cápsula primeiro",
+    "Fazer enteróclise primeiro",
+    "Fazer angiografia primeiro",
+    "Fazer laparotomia primeiro",
+    "Fazer cintilografia primeiro"
    ],
    "correta": 0,
-   "explicacao": "Pennazio 2023.",
+   "explicacao": "A **cápsula** é o primeiro exame no paciente **estável** (Pennazio). A enteróclise ou a enterografia por TC entram se a cápsula for negativa, contraindicada ou se houver suspeita de tumor ou estenose.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Pelo consenso da SAR de 2025, estenose do delgado no Crohn pode ser definida mesmo sem dilatação quando há:",
+   "enunciado": "Estenose ileal em Crohn sem dilatação na TC foi intransponível ao colonoscópio. O que o consenso da SAR (2025) e a enteróclise têm em comum nesse caso?",
    "opcoes": [
-    "Falha de passagem do endoscópio",
-    "Hiper-realce",
-    "Sinal do pente",
-    "Linfonodos"
+    "Reconhecem estenose sem dilatação evidente",
+    "Exigem dilatação de 3 cm para o diagnóstico",
+    "Descartam estenose se não houver dilatação",
+    "Dependem de biópsia com fibrose no segmento",
+    "Consideram a passagem do aparelho irrelevante"
    ],
    "correta": 0,
-   "explicacao": "Dane 2025.",
+   "explicacao": "O consenso aceita a **falha de passagem** como critério, **mesmo sem dilatação** (Dane, 2025). A **distensão ativa** da enteróclise também demonstra estenoses discretas que não dilatam na enterografia.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Limiar de dilatação a montante para estenose pela SAR 2025:",
+   "enunciado": "Dois exames do mesmo paciente com Crohn medem a alça a montante da estenose: 2,2 cm e, um ano depois, 2,6 cm. Pela SAR (2025), o que mudou?",
    "opcoes": [
-    "2,5 cm",
-    "3,5 cm",
-    "1 cm",
-    "5 cm"
+    "Passou a preencher o critério de 2,5 cm",
+    "Já preenchia o critério, que é de 2 cm",
+    "Não preenche o critério, que é de 3 cm",
+    "Não preenche o critério, que é de 3,5 cm",
+    "O critério depende só da espessura"
    ],
    "correta": 0,
-   "explicacao": "Antes 3,0 cm.",
+   "explicacao": "O corte atual é **2,5 cm** (antes, 3,0 cm). Com 2,6 cm, passa a haver **estenose** formal, e a progressão deve ser relatada com as duas medidas.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Consenso internacional de 2024 (Lu et al.) padronizou as definições de estenose no:",
+   "enunciado": "Paciente com estenose de Crohn faz seguimento por ultrassom. O que o consenso internacional de Lu et al. (2024) trouxe?",
    "opcoes": [
-    "Ultrassom intestinal",
-    "Trânsito baritado",
-    "PET-CT",
-    "Enema opaco"
+    "Definição e critério de resposta no ultrassom",
+    "Definição de estenose só na RM com cine",
+    "Troca do ultrassom por cápsula no controle",
+    "Dose de contraste venoso por microbolhas",
+    "Critério de cirurgia baseado na elastografia"
    ],
    "correta": 0,
-   "explicacao": "Antes só para TC e RM.",
+   "explicacao": "O consenso **padronizou definições e resposta** da estenose do delgado no **ultrassom intestinal**, que antes só existiam para TC e RM. Isso permite usar o método em seguimento e ensaios.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Paciente com cirurgia prévia por câncer e obstrução de alto grau tratada de forma conservadora: papel da enteróclise por TC:",
+   "enunciado": "Paciente operado de câncer de cólon tem obstrução em tratamento conservador, e a TC é inconclusiva. Que pergunta a enteróclise por TC pode responder?",
    "opcoes": [
-    "Pode esclarecer a causa (bridas × recidiva)",
-    "Contraindicada sempre",
-    "Sem utilidade",
-    "Substitui a laparotomia em todos"
+    "Se é brida ou recidiva tumoral",
+    "Se há isquemia já irreversível",
+    "Se o tumor tem receptor hormonal",
+    "Se a anastomose tem fibrose tardia",
+    "Se há supercrescimento bacteriano"
    ],
    "correta": 0,
-   "explicacao": "Maglinte 2003.",
+   "explicacao": "A distensão mostra se a transição tem **angulação simples** (brida) ou **massa e nódulos** (recidiva), o que muda o plano (Maglinte, 2003). Isquemia exige cirurgia, não enteróclise.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Em pacientes que fizeram TC e enteróclise baritada, cada exame:",
+   "enunciado": "Historicamente, por que se juntou a TC à enteróclise baritada em um só exame?",
    "opcoes": [
-    "Trouxe informação própria e complementar",
-    "Foi idêntico",
-    "A TC foi sempre inútil",
-    "A baritada foi sempre inútil"
+    "Cada uma trazia informação própria",
+    "As duas davam a mesma informação",
+    "A baritada havia sido proibida",
+    "A TC não mostrava o mesentério",
+    "A baritada não distendia as alças"
    ],
    "correta": 0,
-   "explicacao": "Base da técnica híbrida.",
+   "explicacao": "Em pacientes que fizeram as duas, cada exame deu dado **próprio e complementar** (Maglinte, 2003): a baritada mostrava **luz e distensão**, e a TC, **parede e mesentério**.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Exame de rotina do delgado na maioria dos serviços hoje:",
+   "enunciado": "Serviço monta protocolo para Crohn. Qual o papel atual da enteróclise por TC diante das enterografias?",
    "opcoes": [
-    "Enterografia por TC ou RM",
-    "Enteróclise baritada",
-    "Trânsito com compressão",
-    "Enteróclise por TC"
+    "Exame seletivo, para perguntas específicas",
+    "Exame inicial, para todos os pacientes",
+    "Exame de urgência, para suspeita de abscesso",
+    "Exame de controle, a cada três meses",
+    "Exame abandonado, sem indicação restante"
    ],
    "correta": 0,
-   "explicacao": "A enteróclise ficou seletiva.",
+   "explicacao": "A **enterografia por TC ou RM** e o ultrassom são a **rotina**. A enteróclise ficou para casos em que a **distensão ativa** faz diferença, como suboclusão intermitente e tumor suspeito.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Distúrbio que a enteróclise por TC não avalia bem:",
+   "enunciado": "Paciente com esclerose sistêmica e distensão crônica tem suspeita de pseudo-obstrução. Por que a enteróclise por TC é pouco útil?",
    "opcoes": [
-    "Distúrbio puro de motilidade",
-    "Estenose",
-    "Tumor",
-    "Fístula"
+    "Não avalia bem a motilidade pura",
+    "Não avalia bem as estenoses fixas",
+    "Não avalia bem os tumores murais",
+    "Não distende o jejuno proximal",
+    "Não permite iodo por via venosa"
    ],
    "correta": 0,
-   "explicacao": "Schmidt 2006.",
+   "explicacao": "**Distúrbios puros de motilidade** são limitação da técnica (Schmidt, 2006), que dá imagem estática. **Cine-RM**, manometria e cintilografia informam mais. A TC serve para excluir obstrução mecânica.",
    "ref": "Gore & Levine — Enteróclise por TC"
   },
   {
-   "enunciado": "Exame que permite biópsia e tratamento após achado na enteróclise:",
+   "enunciado": "Enteróclise por TC mostra nódulo jejunal de 1,5 cm que realça. Como obter histologia e marcar o local antes da cirurgia?",
    "opcoes": [
-    "Enteroscopia assistida",
-    "Cápsula",
-    "Cintilografia",
-    "US"
+    "Enteroscopia assistida por balão",
+    "Cápsula endoscópica de controle",
+    "Colonoscopia com ileoscopia",
+    "Punção percutânea guiada por TC",
+    "Cintilografia com análogo marcado"
    ],
    "correta": 0,
-   "explicacao": "Duplo balão, balão único ou espiral.",
+   "explicacao": "A **enteroscopia assistida** alcança o jejuno, faz **biópsia** e **tatuagem** para o cirurgião. A cápsula só mostra imagem, e a punção de lesão mural móvel e pequena é arriscada e pouco eficaz.",
    "ref": "Gore & Levine — Enteróclise por TC"
   }
  ],
