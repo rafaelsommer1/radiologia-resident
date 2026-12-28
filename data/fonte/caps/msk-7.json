@@ -51,7 +51,7 @@
  ],
  "questoes": [
   {
-   "enunciado": "Criança de 2 anos com atraso do crescimento e arqueamento das pernas. Observe a radiografia das mãos e punhos. Qual exame laboratorial costuma estar elevado, em todas as formas da doença com atividade?",
+   "enunciado": "Criança de 2 anos com atraso do crescimento e arqueamento das pernas. Observe a radiografia das mãos e punhos. Qual exame laboratorial costuma estar elevado tanto na forma carencial quanto na hipofosfatêmica da doença?",
    "opcoes": [
     "Fosfatase alcalina",
     "Calcitonina",
@@ -60,7 +60,7 @@
     "Ácido úrico"
    ],
    "correta": 0,
-   "explicacao": "Metáfises **alargadas, em taça e desfiadas**: **raquitismo**. A **fosfatase alcalina** sobe nas formas carencial e hipofosfatêmica. Escorbuto e intoxicação por chumbo dão linhas metafisárias densas.",
+   "explicacao": "Metáfises **alargadas, em taça e desfiadas**: **raquitismo**. A **fosfatase alcalina** sobe nas formas carencial e hipofosfatêmica. Se estiver **baixa**, pensar em **hipofosfatasia**. Escorbuto e intoxicação por chumbo dão linhas metafisárias densas.",
    "img": {
     "src": "img/msk_raquitismo.jpg",
     "fonte": "https://commons.wikimedia.org/wiki/File:RicketsXray.jpg",
@@ -156,16 +156,16 @@
    "explicacao": "A **linha lucente** no espessamento cortical lateral é fratura **atípica incompleta** (ASBMR), com risco de completar. É **bilateral** com frequência; o fármaco deve ser revisto."
   },
   {
-   "enunciado": "TC de abdome por outro motivo em mulher de 68 anos: atenuação trabecular de L1 de 90 UH. Qual condição técnica mais interfere nessa medida?",
+   "enunciado": "TC de abdome por outro motivo em mulher de 68 anos: atenuação trabecular de L1 de 90 UH. Qual condição técnica mais limita o uso do ponto de corte de 110 UH nessa medida?",
    "opcoes": [
-    "Contraste venoso e outra quilovoltagem",
+    "Quilovoltagem diferente de 120 kVp",
     "Uso de contraste oral neutro",
-    "Reconstrução em espessura de 5 mm",
-    "Posição dos braços acima da cabeça",
-    "Medida feita em janela óssea"
+    "Braços acima da cabeça",
+    "Medida feita em janela óssea",
+    "Campo de visão reduzido"
    ],
    "correta": 0,
-   "explicacao": "**L1 ≤ 110 UH** tem especificidade acima de 90% para osteoporose (Pickhardt). O limiar vale para **120 kVp**; kVp baixo e **contraste** aumentam os valores. A ROI deve ficar na esponjosa, sem a cortical."
+   "explicacao": "**L1 ≤ 110 UH** tem especificidade acima de 90% para osteoporose (Pickhardt, 2013). O limiar vale para **120 kVp**; kVp baixo aumenta os valores. O **contraste venoso** soma em média só **11 UH**, sem mudar o desempenho (Pickhardt, 2016). A ROI fica na esponjosa, sem a cortical."
   },
   {
    "enunciado": "Mulher de 40 anos com ciclos regulares faz densitometria: T-score -2,6 e Z-score -2,2 na coluna. O laudo correto é:",
