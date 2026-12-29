@@ -29,8 +29,8 @@
     "É maior no segundo",
     "É maior no primeiro",
     "É igual",
-    "Não existe",
-    "Depende do bário"
+    "É nulo nos dois",
+    "Depende da densidade do bário"
    ],
    "correta": 0,
    "explicacao": "O material **abaixo** das pregas vai ao pulmão. **Penetração** leve pode ser normal. Risco maior ainda se **silenciosa** e com boca mal cuidada.",
@@ -63,7 +63,7 @@
     "Pré-deglutição",
     "Intradeglutição",
     "Esofágica",
-    "Nasal"
+    "Por refluxo nasal"
    ],
    "correta": 0,
    "explicacao": "Após engolir, a **glote** reabre para respirar e o que ficou **cai**. **Tossir** logo após engolir (**supraglótica**) ajuda.",
@@ -80,7 +80,7 @@
    "enunciado": "Observe o exame. Qual achado, ao fim de cada gole, mais avisa que haverá aspiração na respiração seguinte?",
    "opcoes": [
     "Hipofaringe cheia",
-    "Boca vazia",
+    "Resíduo na boca",
     "Epiglote invertida",
     "Palato elevado",
     "Esôfago com contraste"
@@ -101,9 +101,9 @@
    "opcoes": [
     "Dilatar ou cortar o cricofaríngeo",
     "Medializar a prega vocal fraca",
-    "Operar o palato",
-    "Antiácido",
-    "Traqueostomia sempre"
+    "Reforçar o palato mole",
+    "Dobrar o antiácido",
+    "Traqueostomia"
    ],
    "correta": 0,
    "explicacao": "**Resíduo** por saída **estreita**: dilatação, **toxina** ou **miotomia**. Se o problema é força da **faringe**: exercício.",
@@ -121,9 +121,9 @@
    "opcoes": [
     "Antes da deglutição",
     "Durante",
-    "Depois, por resíduo",
-    "Do refluxo",
-    "Nenhum"
+    "Só por resíduo no piriforme",
+    "Do refluxo esofágico",
+    "Depois, por resíduo na valécula"
    ],
    "correta": 0,
    "explicacao": "**Atraso** do reflexo ou **escape** oral. Muitos melhoram em **semanas**. Queixo baixo, líquido **espesso**, estímulo.",
@@ -133,7 +133,7 @@
    "enunciado": "Observe a fluoroscopia e a TC. A laringe sobe pouco após cirurgia do pescoço. Aspirar durante o gole indica falha de:",
    "opcoes": [
     "Fechamento da laringe",
-    "Sucção da língua",
+    "Propulsão da língua",
     "Relaxamento do cárdia",
     "Palato mole",
     "Peristalse"
@@ -173,10 +173,10 @@
    "enunciado": "Por que um teste com copo de água, sem tosse, não libera a dieta após AVC?",
    "opcoes": [
     "Pode haver aspiração silenciosa",
-    "A água não aspira",
+    "A água não penetra na laringe",
     "O teste mede o palato",
-    "A tosse aparece só com sólido",
-    "A água é densa"
+    "A tosse surge só com sólido",
+    "A água estimula o reflexo"
    ],
    "correta": 0,
    "explicacao": "Falta de **sensibilidade** da laringe: sem **tosse**. Cerca de **1 em 3 a 2 em 3** dos que aspiram. **Videofluoroscopia** ou FEES.",
@@ -202,7 +202,7 @@
     "Não há resíduo",
     "O esôfago é normal",
     "A força é normal",
-    "A boca é normal"
+    "A sensibilidade é normal"
    ],
    "correta": 0,
    "explicacao": "O PAS não mede **resíduo**, atraso nem **esfíncter**. Descrever cada **fase** e a consistência testada.",
@@ -214,7 +214,7 @@
     "Tocou as pregas e saiu",
     "Passou das pregas",
     "Não entrou",
-    "Foi para o nariz",
+    "Voltou pelo nariz",
     "Ficou na traqueia"
    ],
    "correta": 0,
@@ -226,8 +226,8 @@
    "opcoes": [
     "Base da língua",
     "Prega vocal",
-    "Mandíbula",
-    "Bochecha",
+    "Musculatura da mastigação",
+    "Musculatura do bucinador",
     "Laringe"
    ],
    "correta": 0,
@@ -264,10 +264,10 @@
    "enunciado": "Observe o segmento faringoesofágico em paciente com refluxo. O gastro pergunta se deve operar o músculo. O dado que pesa é:",
    "opcoes": [
     "Disfagia com resíduo",
-    "Idade",
-    "Só o tamanho na imagem",
-    "Sexo",
-    "Peso"
+    "Pirose noturna",
+    "Idade acima de 70 anos",
+    "O tamanho da barra na imagem",
+    "O grau de esofagite"
    ],
    "correta": 0,
    "explicacao": "**Barra cricofaríngea** é comum. Operar se há **sintoma** e retenção. Tratar o **refluxo** antes: miotomia com refluxo pode levar à aspiração.",
@@ -357,10 +357,10 @@
    "enunciado": "Observe a videofluoroscopia feita com isosmolar. Trocar por diatrizoato, se há aspiração, traria risco de:",
    "opcoes": [
     "Edema do pulmão",
-    "Granuloma",
-    "Trombose",
-    "Hipotireoidismo",
-    "Convulsão"
+    "Granuloma por bário",
+    "Fibrose pulmonar",
+    "Bloqueio da tireoide",
+    "Atelectasia redonda"
    ],
    "correta": 0,
    "explicacao": "**Hiperosmolar**: puxa **líquido** ao alvéolo. Outras opções: **bário** fino em pouca quantidade ou **não iônico**.",
@@ -378,9 +378,9 @@
    "opcoes": [
     "Fisioterapia e vigiar",
     "Broncoscopia já",
-    "Corticoide",
-    "Antibiótico",
-    "Internar na UTI"
+    "Corticoide sistêmico",
+    "Antibiótico por 14 dias",
+    "Lavado broncoalveolar"
    ],
    "correta": 0,
    "explicacao": "**Inerte**: a tosse e os **cílios** limpam em dias. Traços podem ficar. **Grande** volume: broncoscopia. Interromper o exame.",
@@ -417,9 +417,9 @@
    "opcoes": [
     "Pregas vocais e vestibulares",
     "Palato e língua",
-    "Traqueia e tireoide",
-    "Hioide, mandíbula e dentes",
-    "Esôfago e cárdia"
+    "Traqueia e cricoide",
+    "Hioide e mandíbula",
+    "Esôfago e cricofaríngeo"
    ],
    "correta": 0,
    "explicacao": "São **três** níveis: **pregas vocais**, **pregas vestibulares** com aritenoides, **epiglote**. Perder um pode ser compensado com **treino**.",
@@ -429,10 +429,10 @@
    "enunciado": "Voz anasalada e líquido que volta pelo nariz após cirurgia de base do crânio. O nervo lesado mais provável é o:",
    "opcoes": [
     "Vago",
-    "Óptico",
+    "Trigêmeo motor",
     "Facial",
-    "Acústico",
-    "Trigêmeo sensitivo"
+    "Hipoglosso",
+    "Acessório"
    ],
    "correta": 0,
    "explicacao": "O **vago** (plexo faríngeo) eleva o **palato mole**. Sem vedar a **nasofaringe**, há refluxo e perda de pressão do bolo.",
@@ -455,10 +455,10 @@
    "enunciado": "Paciente obeso, ombros altos. O perfil não mostra a traqueia. A solução é:",
    "opcoes": [
     "Abaixar ombros ou leve oblíqua",
-    "Só frontal",
+    "Avaliar só o frontal",
     "Dar mais bário por gole",
     "Trocar por TC",
-    "Encerrar"
+    "Encerrar e laudar limitado"
    ],
    "correta": 0,
    "explicacao": "O **perfil** é a principal incidência. **Traqueia** visível é obrigatória para excluir aspiração. Marcar **limitação** no laudo.",
@@ -520,10 +520,10 @@
    "enunciado": "Sensação de bolo parado na fúrcula. Videofluoroscopia normal da faringe. O exame só termina após ver:",
    "opcoes": [
     "A junção esofagogástrica",
-    "O nariz",
+    "O recesso da nasofaringe",
+    "O ângulo de Treitz",
     "O piloro",
-    "O jejuno proximal",
-    "A tireoide"
+    "A tireoide ao US"
    ],
    "correta": 0,
    "explicacao": "Sintoma **referido**: lesão **distal** sentida no alto em cerca de 1 de 3. Goles **contínuos** e **bolo sólido**. Risco de perder câncer.",
@@ -534,7 +534,7 @@
    "opcoes": [
     "MBSImP",
     "PAS",
-    "DIGEST só",
+    "DIGEST",
     "EAT-10",
     "FOIS"
    ],
@@ -573,7 +573,7 @@
    "opcoes": [
     "Palato mole",
     "Epiglote",
-    "Dentes",
+    "Dentes superiores",
     "Pregas vocais",
     "Hioide"
    ],

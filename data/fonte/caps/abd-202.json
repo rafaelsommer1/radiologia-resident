@@ -83,7 +83,7 @@
     "Chamar câncer de adenoma",
     "Nenhum",
     "Aumentar o realce do cisto",
-    "Ver gordura"
+    "Detectar melhor a gordura microscópica"
    ],
    "correta": 0,
    "explicacao": "O corte de 60% e 40% foi feito para **15 minutos**. Com menos tempo, o **adenoma** ainda não lavou: menos **sensibilidade**. Laudar com o tempo usado.",
@@ -93,10 +93,10 @@
    "enunciado": "Observe a RM com queda de sinal fora de fase. Em paciente com carcinoma renal de células claras, por que esse sinal perde força?",
    "opcoes": [
     "A metástase também tem lipídeo",
-    "O rim perde sinal",
-    "O ferro apaga tudo",
-    "A adrenal é escura sempre",
-    "A fase oposta não vê gordura"
+    "O rim normal perde sinal na mesma fase",
+    "O ferro da metástase simula lipídeo",
+    "A adrenal normal já perde sinal",
+    "A fase oposta não detecta lipídeo microscópico"
    ],
    "correta": 0,
    "explicacao": "Metástase de **células claras** e **CHC** pode ter **lipídeo** na célula. Queda **> 16 a 20%** sugere adenoma. **Feocromocitoma** e carcinoma raramente também caem.",
@@ -188,7 +188,7 @@
     "Supressão com dexametasona",
     "Exame clínico",
     "Potássio com pressão alta",
-    "Nenhum deles"
+    "Dosagem de androgênios"
    ],
    "correta": 0,
    "explicacao": "Com **≤ 10 UH**, a chance de **feocromocitoma** é mínima. O resto segue: **dexametasona 1 mg** em todos; aldosterona se **hipertenso** ou potássio baixo. Já o **washout** não exclui: 29% imitaram adenoma.",
@@ -259,7 +259,7 @@
     "PET com DOTATATE",
     "Nova MIBG",
     "Cintilografia óssea",
-    "US",
+    "TC sem contraste",
     "PET com colina"
    ],
    "correta": 0,
@@ -279,8 +279,8 @@
     "Cerca de metade tem mutação",
     "Todos têm mutação",
     "É exigência da cirurgia",
-    "Muda o contraste",
-    "Evita biópsia"
+    "O resultado dispensa a cirurgia",
+    "O teste substitui as metanefrinas"
    ],
    "correta": 0,
    "explicacao": "**40 a 60%** têm mutação germinativa ou somática. **SDHB**: mais **metástase**. Muda seguimento e **família**. A regra dos **10%** caiu.",
@@ -319,7 +319,7 @@
     "Cortisol noturno",
     "Calcitonina",
     "Alfafetoproteína",
-    "Nada"
+    "Aldosterona e renina"
    ],
    "correta": 0,
    "explicacao": "**Feocromocitoma** também capta **FDG**. Biópsia sem exclusão pode causar **crise** fatal. Puncionar só se **muda** a conduta e nunca para separar adenoma de **carcinoma**.",
@@ -330,7 +330,7 @@
    "opcoes": [
     "Veia renal e cava",
     "Artéria hepática",
-    "Veia esplênica só",
+    "Veia esplênica",
     "Aorta torácica",
     "Veia ázigo"
    ],
@@ -370,8 +370,8 @@
     "1 a 2 semanas",
     "6 meses",
     "1 ano",
-    "Não precisa",
-    "24 horas e cirurgia"
+    "Apenas se surgirem sintomas",
+    "24 horas, já com cirurgia marcada"
    ],
    "correta": 0,
    "explicacao": "A **hemorragia** muda em dias: **clara**, depois mista e **cística**, com **cálcio** na borda em semanas. Não regrediu: **catecolaminas** na urina e RM. Lado **direito**.",
@@ -382,9 +382,9 @@
    "opcoes": [
     "Catecolaminas na urina",
     "Seriografia",
-    "Urografia",
-    "Teste do suor",
-    "Cintilografia do fígado"
+    "Urografia excretora",
+    "Dosagem de cortisol",
+    "Cintilografia hepatobiliar"
    ],
    "correta": 0,
    "explicacao": "**Neuroblastoma**: sólido, com **fluxo** e cálcio. Muitos casos pequenos do neonato **regridem**: pode-se vigiar < 5 cm. **MIBG** e *MYCN* depois.",
@@ -420,10 +420,10 @@
    "enunciado": "TC sem contraste: adrenal oval de 65 UH em paciente anticoagulado. Que fase separa hematoma puro de tumor que sangrou?",
    "opcoes": [
     "Pós-contraste",
-    "Nova sem contraste no dia",
-    "Só coronal",
+    "Nova série sem contraste",
+    "Reformatação coronal",
     "Excretora",
-    "Janela óssea"
+    "Janela óssea na mesma série"
    ],
    "correta": 0,
    "explicacao": "**Hematoma** agudo: **50 a 90 UH**, sem **realce**. Realce no meio sugere **tumor**. RM com **subtração** ajuda. O hematoma **encolhe** e pode virar cisto ou cálcio.",
@@ -433,10 +433,10 @@
    "enunciado": "Cisto adrenal de 5 cm com parede de 4 mm e 18 UH, em mulher com palpitações. Antes de puncionar:",
    "opcoes": [
     "Metanefrinas",
-    "Sorologia só",
-    "Antibiótico",
-    "Nada",
-    "Colonoscopia"
+    "Sorologia para hidatidose apenas",
+    "Antibiótico profilático",
+    "Coagulograma apenas",
+    "Cintilografia óssea"
    ],
    "correta": 0,
    "explicacao": "Cerca de **3%** dos feocromocitomas são **císticos**. Cisto simples: **água**, parede fina. **Pseudocisto**: após sangue. **Hidático** em área rural também não se punciona às cegas.",
@@ -532,9 +532,9 @@
    "opcoes": [
     "Quase não há lipídeo",
     "Há ferro demais",
-    "É cisto",
-    "É gordura pura",
-    "O nódulo se move"
+    "É cisto, sem sinal em T1",
+    "É mielolipoma, com gordura pura",
+    "O nódulo é pequeno para a técnica"
    ],
    "correta": 0,
    "explicacao": "A RM ajuda entre **10 e 30 UH**. Acima disso, o adenoma tem pouco **lipídeo** e não cai: usar **washout**. Acima de 43 UH sem contraste, pensar mais em **maligno**.",
@@ -559,8 +559,8 @@
     "Alfa livre causa crise",
     "Causa hipoglicemia",
     "Baixa o cálcio",
-    "Atrasa o contraste",
-    "Aumenta o tumor"
+    "Prolonga o bloqueio neuromuscular",
+    "Reduz a perfusão do tumor"
    ],
    "correta": 0,
    "explicacao": "Primeiro **bloqueio alfa** (7 a 14 dias), sal e volume; **beta** só **depois**, se há taquicardia. Beta sozinho deixa a **vasoconstrição** sem oposição.",

@@ -23,7 +23,7 @@
     "Decúbito direito, raio vertical",
     "De costas, raio vertical",
     "De bruços",
-    "Só pelve"
+    "Perfil em pé, raio vertical"
    ],
    "correta": 0,
    "explicacao": "O gás sobe e aparece entre o **fígado** e a parede. Manter a posição por **10 min**. Incluir a parede **lateral** direita no filme.",
@@ -34,9 +34,9 @@
    "opcoes": [
     "Bolha do estômago",
     "Gás no ceco",
-    "Gás na porta",
+    "Gás na veia porta",
     "Gás no reto",
-    "Aerobilia"
+    "Gás na via biliar"
    ],
    "correta": 0,
    "explicacao": "Com o lado **esquerdo** para cima, ficam ali **estômago** e flexura esplênica, com gás normal. Com o **direito** para cima, o **fígado** dá fundo uniforme.",
@@ -48,8 +48,8 @@
     "Ceco",
     "Delgado",
     "Transverso",
-    "Todos",
-    "Nenhum"
+    "Delgado e o ceco",
+    "Transverso e o ceco"
    ],
    "correta": 0,
    "explicacao": "Limites: delgado **3**, cólon **6**, ceco **9 cm**. Ceco **> 10 a 12**: risco de **perfuração**, sobretudo se rápido ou por mais de 2 dias.",
@@ -61,7 +61,7 @@
     "TC",
     "Colonoscopia",
     "Enema de bário",
-    "US de tireoide",
+    "Cápsula endoscópica",
     "Radiografia em 7 dias"
    ],
    "correta": 0,
@@ -87,8 +87,8 @@
     "Sinais de isquemia",
     "Presença de gás",
     "Número de níveis",
-    "Lado do fígado",
-    "Tamanho do estômago"
+    "Lado do ceco",
+    "Diâmetro do estômago"
    ],
    "correta": 0,
    "explicacao": "**Obstrução** do delgado. Níveis em **alturas** diferentes e **> 2,5 cm** favorecem mecânica. TC: ponto, **causa**, **alça fechada**, realce.",
@@ -178,8 +178,8 @@
    "opcoes": [
     "Colonoscopia completa",
     "TC",
-    "Hemograma",
-    "US",
+    "RM sem contraste",
+    "US de abdome",
     "Radiografia diária"
    ],
    "correta": 0,
@@ -190,10 +190,10 @@
    "enunciado": "Observe a radiografia de tórax com gás nas cúpulas. Sem cirurgia recente, com dor, a causa mais comum é:",
    "opcoes": [
     "Úlcera perfurada",
-    "Pneumotórax",
-    "Gastrostomia",
-    "Gás na parede",
-    "Gás pela vagina"
+    "Víscera oca após trauma",
+    "Gastrostomia recente",
+    "Pneumatose cística",
+    "Gás pela via genital"
    ],
    "correta": 0,
    "explicacao": "**Víscera oca** rompida: úlcera, **divertículo**, câncer. **TC** acha o local. Gás em dobra de gordura ou **Chilaiditi** imitam. Tratar já.",
@@ -243,10 +243,10 @@
    "enunciado": "Radiografia deitada: linha densa oblíqua à direita da coluna, do umbigo ao fígado, com gás dos dois lados. Isso significa:",
    "opcoes": [
     "Gás livre",
-    "Vaso calcificado",
-    "Prega de pele",
-    "Cateter",
-    "Costela"
+    "Gás na veia porta",
+    "Gás no retroperitônio",
+    "Gás na vesícula",
+    "Gás na parede abdominal"
    ],
    "correta": 0,
    "explicacao": "O **falciforme** só aparece se há **gás livre** em volta. Outros sinais em supino: **Rigler**, **V invertido** (umbilicais), gás de **Morison**.",
@@ -256,9 +256,9 @@
    "enunciado": "Observe a radiografia com cólon entre fígado e diafragma. O dado que evita cirurgia inútil é:",
    "opcoes": [
     "Haustrações no gás",
-    "Dor leve",
+    "Dor leve à palpação",
     "Gás no estômago",
-    "Fígado alto",
+    "Fígado em posição alta",
     "Idade avançada"
    ],
    "correta": 0,
@@ -349,9 +349,9 @@
    "opcoes": [
     "Ducto e complicações por TC ou RM",
     "Função da tireoide e do cálcio",
-    "Só o fígado",
+    "Baço e veia esplênica",
     "Ureteres",
-    "Aorta torácica"
+    "Corpos vertebrais"
    ],
    "correta": 0,
    "explicacao": "**Pancreatite crônica**: cálculos no **ducto**. Buscar **estenose**, pseudocisto, câncer. Diferencial: **artéria esplênica** (trilho sinuoso).",
@@ -362,7 +362,7 @@
    "opcoes": [
     "Falhado, na mucosa",
     "Completo na parede",
-    "Só no ducto",
+    "No infundíbulo",
     "Dentro da bile",
     "Na cápsula do fígado"
    ],
@@ -375,8 +375,8 @@
    "opcoes": [
     "Gordura",
     "Gás de abscesso",
-    "Urina",
-    "Sangue",
+    "Líquido tubário",
+    "Hemorragia recente",
     "Osso poroso"
    ],
    "correta": 0,
@@ -389,8 +389,8 @@
     "Gás livre",
     "Alça de 1 cm",
     "Gás no reto",
-    "Sonda alta",
-    "Rim visível"
+    "Edema da parede",
+    "Alças mais numerosas"
    ],
    "correta": 0,
    "explicacao": "**Enterocolite necrosante**: **pneumatose** e gás **portal** tratam-se com clínica. **Gás livre** ou piora: cirurgia ou dreno. Alça **fixa** preocupa.",
@@ -403,7 +403,7 @@
     "Colangio-RM; cálculo",
     "US; hepatite",
     "Endoscopia; úlcera",
-    "Enema; câncer"
+    "Enema; volvo do sigmoide"
    ],
    "correta": 0,
    "explicacao": "**Gás portal**: **periferia**. Em adulto com dor: **infarto** intestinal, alta mortalidade. **Aerobilia**: centro. Causas benignas existem, sem sintomas.",
@@ -440,9 +440,9 @@
    "opcoes": [
     "Base do pulmão",
     "Bolha do estômago",
-    "Reto",
-    "Ceco",
-    "Flexura esquerda"
+    "Ampola retal",
+    "Fundo do ceco",
+    "Flexura esplênica"
    ],
    "correta": 0,
    "explicacao": "**Pneumonia** da base dá dor no abdome, sobretudo em **criança**. Roteiro: gás, calcificações, órgãos, **ossos**, bases, **tubos**.",
@@ -455,7 +455,7 @@
     "Diâmetro de 18 mm",
     "Plano frontal",
     "Local no terço médio",
-    "Falta de tosse"
+    "Sombra central mais clara"
    ],
    "correta": 0,
    "explicacao": "**Bateria em disco**: duplo **halo** de frente e **degrau** de perfil. Queima em **2 h**: fístula, até na **aorta**. **Mel** no caminho pode ajudar em > 1 ano.",
@@ -530,7 +530,7 @@
    "enunciado": "Radiografia: linha do psoas direito não vista. O plantonista laudou \"abscesso\". O problema é que:",
    "opcoes": [
     "O achado é inespecífico",
-    "O psoas nunca aparece",
+    "O sinal exclui abscesso",
     "O abscesso fica à esquerda",
     "A linha indica gás",
     "Falta contraste"

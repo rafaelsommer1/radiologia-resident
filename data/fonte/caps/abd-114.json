@@ -74,8 +74,8 @@
     "Igual, com gás no abdome",
     "Sem gás no abdome",
     "Com dupla bolha",
-    "Com sonda no estômago",
-    "Com pneumotórax"
+    "Com sonda que chega ao estômago",
+    "Com pneumomediastino"
    ],
    "correta": 0,
    "explicacao": "O tipo **C** é cerca de **85%**. O **D** tem fístula **proximal e distal**: também há gás, e a radiografia não separa. **A** e **B** não têm gás. No **H**, a sonda passa.",
@@ -98,10 +98,10 @@
    "enunciado": "Recém-nascido com atresia de esôfago. Que exame de triagem procura o \"R\" da associação VACTERL?",
    "opcoes": [
     "US dos rins",
-    "Radiografia do rádio",
-    "Ressonância do crânio",
-    "Raspado ósseo",
-    "Cintilografia do fígado"
+    "Ecocardiograma",
+    "US do crânio",
+    "Mielotomografia",
+    "Radiografia dos rádios"
    ],
    "correta": 0,
    "explicacao": "**V**ertebral, **A**norretal, **C**ardíaca, **TE**, **R**enal, membros (**L**). US renal, **ecocardiograma**, radiografia da coluna e US da medula. Três ou mais itens definem.",
@@ -111,10 +111,10 @@
    "enunciado": "Observe a radiografia com dupla bolha e sem gás distal. Por que não é preciso contraste antes da cirurgia?",
    "opcoes": [
     "O ar já mostra a obstrução",
-    "O contraste nunca passa",
-    "O bebê não pode engolir",
+    "O contraste iodado é proibido no neonato",
+    "O contraste atravessa a atresia",
     "A causa é sempre volvo",
-    "O cólon está perfurado"
+    "O cólon já está perfurado"
    ],
    "correta": 0,
    "explicacao": "O **ar** é o contraste. Sem gás distal, bolhas dilatadas: **atresia** duodenal. Com gás distal, a dúvida é estenose, membrana, pâncreas anular ou **volvo**, e aí se estuda já.",
@@ -134,7 +134,7 @@
     "Parto imediato",
     "Amniodrenagem de rotina",
     "Cirurgia no feto",
-    "Nada, é achado normal"
+    "Apenas nova US ao termo"
    ],
    "correta": 0,
    "explicacao": "**Atresia duodenal**: cerca de **um terço** com trissomia do **21**. Mostrar que as bolhas se **comunicam** afasta cisto. Pedir **ecocardiograma** fetal. Polidrâmnio por falta de absorção.",
@@ -144,8 +144,8 @@
    "enunciado": "Recém-nascido de 5 dias com vômito verde, dupla bolha discreta e algum gás distal. A equipe quer agendar para amanhã. Por que discordar?",
    "opcoes": [
     "Pode ser volvo",
-    "Pode ser refluxo",
-    "Pode ser alergia",
+    "Pode ser estenose do piloro",
+    "Pode ser íleo meconial",
     "O bário precisa de preparo",
     "O gás distal afasta urgência"
    ],
@@ -270,8 +270,8 @@
     "Esperado após Ladd",
     "Novo volvo",
     "Hérnia interna",
-    "Colectomia prévia",
-    "Erro da cirurgia"
+    "Malrotação recidivada",
+    "Agenesia do cólon direito"
    ],
    "correta": 0,
    "explicacao": "Ladd: destorcer, cortar **bandas**, **alargar** o mesentério e tirar o **apêndice**. O delgado fica à direita e o cólon, à esquerda. O intestino segue **não rodado**.",
@@ -349,7 +349,7 @@
     "Dar laxante",
     "Sedar com propofol",
     "Restringir líquidos",
-    "Dar bário por boca"
+    "Dar bário por sonda"
    ],
    "correta": 0,
    "explicacao": "O contraste **puxa água** para a luz e solta o mecônio, mas pode causar **desidratação** e choque. Perfuração é risco. Sucesso variável; repetir se avançou. Com **complicação**: cirurgia.",
@@ -362,7 +362,7 @@
     "Durante o parto",
     "Horas após o parto",
     "Após o enema",
-    "Na primeira mamada"
+    "Após a primeira mamada"
    ],
    "correta": 0,
    "explicacao": "O mecônio **estéril** no peritônio inflama e **calcifica** em dias. **Pseudocisto**: perfuração contida. Causas: **atresia**, volvo, íleo meconial. Investigar **fibrose cística**.",
@@ -405,10 +405,10 @@
    "enunciado": "Enema com zona de transição típica no sigmoide. Antes da cirurgia, ainda se exige:",
    "opcoes": [
     "Biópsia do reto",
-    "Nova radiografia",
-    "TC",
+    "Radiografia após 24 horas",
+    "RM da pelve",
     "Cintilografia",
-    "Arteriografia"
+    "Cistografia miccional"
    ],
    "correta": 0,
    "explicacao": "Falta de células **ganglionares** e troncos nervosos grossos na biópsia por **sucção**. A zona vista no enema pode **não coincidir** com a real: confirma-se também na cirurgia.",
@@ -466,7 +466,7 @@
     "De Meissner e Auerbach",
     "Celíaco e hipogástrico",
     "Só o de Meissner",
-    "Pudendo e sacral",
+    "Mesentérico superior e inferior",
     "Vagal e frênico"
    ],
    "correta": 0,
@@ -532,8 +532,8 @@
     "Gás livre",
     "Menos pneumatose",
     "Gás no reto",
-    "Alça móvel",
-    "Sonda no jejuno"
+    "Alça que muda de posição",
+    "Sonda no jejuno proximal"
    ],
    "correta": 0,
    "explicacao": "**Pneumoperitônio** é **perfuração**. **Alça fixa** e dilatada por 24 h ou mais e piora clínica são indicações **relativas**. Pneumatose que some pode ser melhora ou **necrose**.",
@@ -545,8 +545,8 @@
     "Perfil com raio horizontal",
     "Frontal em expiração",
     "Oblíqua do tórax",
-    "Frontal com mais dose",
-    "Perfil da coluna"
+    "Frontal com maior dose",
+    "Oblíqua anterior direita"
    ],
    "correta": 0,
    "explicacao": "Com o bebê deitado de costas e raio **horizontal**, o gás sobe e fica à frente do fígado, em triângulos. Na frontal: **bola de futebol**, **Rigler**, **falciforme**. US também vê.",
@@ -583,7 +583,7 @@
    "opcoes": [
     "Anomalia cromossômica",
     "Atresia intestinal",
-    "Mãe jovem",
+    "Polidrâmnio",
     "Alça espessada",
     "Íleo prolongado"
    ],

@@ -22,8 +22,8 @@
     "Recupera mais rápido",
     "Perde fase mais devagar",
     "Muda de frequência",
-    "Deixa de girar",
-    "Fica imóvel"
+    "Aumenta a densidade de prótons",
+    "Alinha-se contra o campo"
    ],
    "correta": 0,
    "explicacao": "O gadolínio **encurta o T1**. Em dose alta, o efeito **T2*** escurece (veia do braço da injeção). TR curto apaga o fundo.",
@@ -47,8 +47,8 @@
    "opcoes": [
     "Cedo demais",
     "Tarde demais",
-    "Sem gadolínio",
-    "Com muita apneia",
+    "Com dose dobrada",
+    "Com apneia longa",
     "Com voxel grande"
    ],
    "correta": 0,
@@ -212,7 +212,7 @@
     "Brilha em T1",
     "Imita gadolínio",
     "Apaga o vaso todo",
-    "Só aparece em T2"
+    "Brilha em T2"
    ],
    "correta": 0,
    "explicacao": "A RM vê a **luz**; o **cálcio** fica **escuro** como o fundo. Importa para planejar **stent**. TC vê o cálcio, mas ele pode **superestimar** a estenose.",
@@ -236,9 +236,9 @@
    "opcoes": [
     "É opcional",
     "É obrigatório",
-    "Vale só para jovens",
+    "É obrigatório só em idosos",
     "Deve ser semanal",
-    "Exige diálise"
+    "Exige diálise após o exame"
    ],
    "correta": 0,
    "explicacao": "O risco de **fibrose nefrogênica** com o **grupo II** é tão baixo que o rastreio é **dispensável** (Weinreb, 2021). **Grupo I** e III: manter cuidado.",
@@ -261,10 +261,10 @@
    "enunciado": "Dor súbita, fibrilação atrial, lactato de 5. O hospital tem TC e RM. A RM não é a primeira porque:",
    "opcoes": [
     "Demora e vê pior a alça",
-    "Não vê artérias",
+    "Exige jejum de 12 horas",
     "Precisa de iodo",
     "É proibida em arritmia",
-    "Só vê veias"
+    "Mostra bem só as veias"
    ],
    "correta": 0,
    "explicacao": "Na urgência: **angio-TC**, rápida, com **ramos** distais, **pneumatose** e gás livre. RM fica para a **crônica** ou alergia grave ao iodo.",
@@ -274,9 +274,9 @@
    "enunciado": "Mulher de 66 anos, fumante, tem medo de comer e perdeu 10 kg. Endoscopia e TC sem tumor. O exame a pedir é:",
    "opcoes": [
     "Angio-TC ou angio-RM",
-    "Cápsula",
+    "Cápsula endoscópica",
     "Colangio-RM com secretina",
-    "Enema",
+    "Trânsito do delgado",
     "PET-CT"
    ],
    "correta": 0,
@@ -288,7 +288,7 @@
    "opcoes": [
     "Origem dos troncos",
     "Ramos do íleo",
-    "Veia mesentérica",
+    "Veia mesentérica inferior",
     "Vasos retos",
     "Artéria marginal"
    ],
@@ -349,7 +349,7 @@
     "Sumiria",
     "Iria para a renal",
     "Teria cálcio",
-    "Não mudaria"
+    "Ficaria igual"
    ],
    "correta": 0,
    "explicacao": "Na **expiração**, aorta e celíaco **sobem** contra o ligamento. Fazer as **duas** fases ou Doppler. Exame só em expiração **superestima**.",
@@ -392,7 +392,7 @@
    "enunciado": "Observe a TC da porta com trombo. Na RM, que sequência separa trombo comum de tumor na veia?",
    "opcoes": [
     "Fase arterial e difusão",
-    "Só T2",
+    "T2 sem supressão",
     "Colangio-RM",
     "T1 fora de fase",
     "TOF"
@@ -415,7 +415,7 @@
     "Minutos",
     "2 anos",
     "10 anos",
-    "1 dia"
+    "1 a 2 dias"
    ],
    "correta": 0,
    "explicacao": "Colaterais surgem em **1 a 3 semanas** e se firmam em meses. Trombose **crônica**. Fígado: centro grande e bordas pequenas. Varizes: **endoscopia**.",
@@ -432,10 +432,10 @@
    "enunciado": "RM: fígado grande, veias finas em teia sem trajeto normal, caudado que realça mais. O passo seguinte é buscar:",
    "opcoes": [
     "Doença mieloproliferativa",
-    "Hepatite A",
-    "Cálculo na via biliar",
-    "Diabetes",
-    "Refluxo"
+    "Hepatite autoimune",
+    "Colangite esclerosante",
+    "Insuficiência tricúspide",
+    "Hemocromatose"
    ],
    "correta": 0,
    "explicacao": "**Budd-Chiari**: ***JAK2***, trombofilia, anticoncepcional, HPN. Colaterais em **teia** são típicas. Nódulos **regenerativos** hipervasculares imitam CHC.",
@@ -446,8 +446,8 @@
    "opcoes": [
     "Descrever sem dar síndrome",
     "Indicar stent",
-    "Indicar nefrectomia",
-    "Pedir biópsia",
+    "Indicar transposição renal",
+    "Pedir venografia já",
     "Anticoagular"
    ],
    "correta": 0,
@@ -500,7 +500,7 @@
     "Com gadolínio linear",
     "Com ferro em bolo",
     "Com gadolínio em dose dupla",
-    "Só após o parto"
+    "Com gadolínio macrocíclico"
    ],
    "correta": 0,
    "explicacao": "**3D fast spin-echo** com ECG, **bSSFP**, **ASL** e **4D flow** (Gumus, 2025). Úteis em **gestante**, criança e doença renal.",
@@ -536,10 +536,10 @@
    "enunciado": "Contraste de fase antes e depois de comer: o fluxo na mesentérica superior quase não muda. Isso sugere:",
    "opcoes": [
     "Isquemia crônica",
-    "Exame normal",
+    "Variação normal",
     "Hipertensão portal",
     "Aneurisma",
-    "Fístula"
+    "Fístula arterioportal"
    ],
    "correta": 0,
    "explicacao": "No normal, o fluxo **dobra** ou mais após a refeição. Falta de **reserva** apoia isquemia **crônica**. Teste funcional, ainda pouco usado.",

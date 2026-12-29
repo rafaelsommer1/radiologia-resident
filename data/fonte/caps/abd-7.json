@@ -7,10 +7,10 @@
    "enunciado": "FDG entra na célula tumoral e fica presa. No fígado normal, ela escapa. A enzima que explica a diferença é:",
    "opcoes": [
     "Glicose-6-fosfatase",
-    "Lipase",
-    "Amilase pancreática",
-    "Catalase",
-    "Lactase"
+    "Hexoquinase 2",
+    "Piruvatoquinase",
+    "Glicogênio sintase",
+    "Lactato desidrogenase"
    ],
    "correta": 0,
    "explicacao": "A **hexoquinase** fosforila e **prende**. O **hepatócito** tem **fosfatase**, que solta. **CHC** bem diferenciado faz igual: **falso-negativo**. Imagem tardia ajuda.",
@@ -35,7 +35,7 @@
     "Falso-negativo por competição",
     "Falso-positivo no cérebro",
     "Mais radiação",
-    "Alergia",
+    "Atenuação mal corrigida",
     "Captação óssea"
    ],
    "correta": 0,
@@ -73,9 +73,9 @@
    "opcoes": [
     "Pode captar menos",
     "Capta mais",
-    "Nenhum",
-    "Some para sempre",
-    "Vira DOTATATE"
+    "Não se altera",
+    "Perde toda a captação",
+    "Capta só após 3 horas"
    ],
    "correta": 0,
    "explicacao": "O **músculo** desvia FDG e baixa a captação do **alvo**. Insulina e corrida dão padrão **difuso**. **Miosite** é diferencial. Repouso por 24 h.",
@@ -98,10 +98,10 @@
    "enunciado": "Estudo com PET em cinco hospitais precisa comparar SUV. O que torna os valores comparáveis, segundo a EANM (2015)?",
    "opcoes": [
     "Mesma padronização e calibração",
-    "Mesmo médico",
-    "Mesma marca de roupa",
-    "Mesma cor de escala",
-    "Mesmo modelo de laudo escrito"
+    "Mesmo observador",
+    "Mesmo horário do exame",
+    "Mesma escala de cores",
+    "Mesmo peso dos pacientes"
    ],
    "correta": 0,
    "explicacao": "A diretriz **EANM 2.0** (Boellaard, 2015) padroniza **preparo**, dose, tempo, aquisição e **reconstrução**, com certificação do aparelho (**EARL**).",
@@ -124,10 +124,10 @@
    "enunciado": "Homem de 140 kg tem SUV do fígado muito alto, sem doença. Que correção evita esse efeito?",
    "opcoes": [
     "SUL",
-    "Contraste",
-    "Mais tempo",
-    "Menos dose",
-    "Jejum maior"
+    "SUV máximo",
+    "SUV de pico",
+    "Volume metabólico",
+    "Tempo de 90 minutos"
    ],
    "correta": 0,
    "explicacao": "O SUV por peso **superestima** no **obeso**, pois a gordura capta pouco. **SUL** usa **massa magra**: base do **PERCIST**. Perda de peso na quimioterapia também muda o SUV.",
@@ -153,7 +153,7 @@
     "Insulina glargina",
     "Sinvastatina",
     "Losartana",
-    "Aspirina"
+    "Levotiroxina"
    ],
    "correta": 0,
    "explicacao": "**Metformina** aumenta muito a captação intestinal. Se o alvo é o abdome, suspender por **mais de 2 dias**, com controle da glicemia. Pode esconder **tumor**.",
@@ -178,8 +178,8 @@
     "Endoscopia com biópsia",
     "Laudar linfoma pelo SUV",
     "Laudar gastrite pelo SUV",
-    "Repetir amanhã",
-    "Ignorar"
+    "Repetir a PET em 1 mês",
+    "Seguir por TC"
    ],
    "correta": 0,
    "explicacao": "**Gastrite** e tumor captam: o **SUV** não separa. **Difusa** e simétrica favorece inflamação. **Focal** com parede grossa: biópsia.",
@@ -198,8 +198,8 @@
     "B",
     "A",
     "Os dois sempre",
-    "Nenhum",
-    "Só se há dor"
+    "Nenhum dos dois",
+    "A, se houver dor"
    ],
    "correta": 0,
    "explicacao": "**Focal**: chance alta de **adenoma** avançado ou câncer. **Segmentar**: inflamação ou fisiológico, com TC. **Difuso**: fisiológico, metformina ou colite.",
@@ -225,7 +225,7 @@
     "Cerca de 1 em 50",
     "Cerca de 1 em 10",
     "Quase certeza",
-    "Nenhuma"
+    "Cerca de 1 em 100"
    ],
    "correta": 0,
    "explicacao": "Cerca de **68%** dos investigados. Justifica **colonoscopia** se o estado geral e o câncer de base permitem. TC normal não afasta adenoma.",
@@ -237,8 +237,8 @@
     "SUV não separa os dois",
     "SUV 4 é sempre maligno",
     "O corte é 2,5",
-    "Falta SUL",
-    "Falta contraste"
+    "Falta usar a massa magra",
+    "Falta corrigir a glicemia"
    ],
    "correta": 0,
    "explicacao": "Há grande **sobreposição** entre benigno e maligno (Treglia). O **padrão** focal vale mais que o número. Colonoscopia.",
@@ -251,7 +251,7 @@
     "PET em 1 ano",
     "TC com contraste oral",
     "CEA",
-    "Observar"
+    "Marcador e nova TC"
    ],
    "correta": 0,
    "explicacao": "Foco **sem explicação** precisa de **colonoscopia**. Apendicite e divertículo podem explicar, se a TC mostra. Se colonoscopia normal: provável fisiológico.",
@@ -317,7 +317,7 @@
     "PET tardio",
     "TC",
     "Esofagograma",
-    "RM do crânio"
+    "RM do tórax"
    ],
    "correta": 0,
    "explicacao": "A PET não vê **camadas**. **Ecoendoscopia** estima **T** e linfonodo com punção. Em T1, a **ressecção endoscópica** diagnostica e trata.",
@@ -330,7 +330,7 @@
     "1 semana",
     "2 dias",
     "1 ano",
-    "Não há como avaliar"
+    "6 meses"
    ],
    "correta": 0,
    "explicacao": "**Esofagite actínica** capta. Difusa e **no campo** sugere inflamação; **focal** intensa, tumor. **Úlcera** também. Biópsia não afasta tumor profundo.",
@@ -356,7 +356,7 @@
     "Falha",
     "Efeito da insulina",
     "Necrose por infecção",
-    "Erro"
+    "Erro de calibração"
    ],
    "correta": 0,
    "explicacao": "A FDG cai em **dias**, antes do tamanho. **Exige** PET **basal**. Se não cai: **resistência**. Depois, a TC mostra queda de densidade (**Choi**).",
@@ -402,7 +402,7 @@
     "Radioterapia externa",
     "Imatinibe",
     "Imunoterapia",
-    "Transplante de medula"
+    "Quimioembolização com doxorrubicina"
    ],
    "correta": 0,
    "explicacao": "Tumor bem diferenciado tem **SSTR2**. **Teranóstico**: quem capta (> fígado, **Krenning** 3 a 4) pode receber **Lutécio**. Baço, adrenal e **uncinado** captam normal.",
@@ -422,7 +422,7 @@
     "As que captam DOTATATE",
     "A menor",
     "A do osso",
-    "Qualquer uma"
+    "A mais próxima da pele"
    ],
    "correta": 0,
    "explicacao": "**FDG** positiva e DOTATATE negativa: área **menos diferenciada**, com Ki-67 maior e pior prognóstico. Tratar só com Lutécio falharia ali. **Dois** traçadores mostram a mistura.",
@@ -485,8 +485,8 @@
    "opcoes": [
     "Achar mais doença",
     "Reduzir a dose",
-    "Medir a glicemia",
-    "Ver o T1",
+    "Medir a glicemia tumoral",
+    "Definir melhor o T1",
     "Evitar biópsia"
    ],
    "correta": 0,
@@ -498,7 +498,7 @@
    "opcoes": [
     "Colite imune; corticoide",
     "Metástase; cirurgia",
-    "Metformina; nada",
+    "Efeito da metformina; suspender",
     "Infecção viral; antiviral",
     "Câncer; colectomia"
    ],
@@ -551,8 +551,8 @@
     "O campo da radioterapia",
     "A indicação de colectomia",
     "A necessidade de biópsia do ânus",
-    "O tipo de anestesia",
-    "Nada"
+    "A escolha por braquiterapia",
+    "O estádio para M1"
    ],
    "correta": 0,
    "explicacao": "O tratamento é **quimiorradiação**. O **inguinal** positivo recebe dose maior. Punção se há dúvida, pois linfonodo **reativo** capta. RM define T e **esfíncter**.",

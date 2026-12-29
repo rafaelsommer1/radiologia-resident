@@ -7,9 +7,9 @@
    "enunciado": "TC com cortes de 0,6 mm e voxel isotrópico. O cirurgião pede imagem no plano do apêndice. O isotropismo permite:",
    "opcoes": [
     "Refazer em qualquer plano",
-    "Menos radiação",
-    "Menos contraste",
-    "Ver a mucosa",
+    "Reduzir a dose de radiação",
+    "Usar menos contraste",
+    "Separar as cinco camadas",
     "Dispensar a fase portal"
    ],
    "correta": 0,
@@ -21,9 +21,9 @@
    "opcoes": [
     "Realce da mucosa",
     "Gordura do mesentério",
-    "Fígado",
-    "Osso",
-    "Bexiga"
+    "Linfonodos do mesentério",
+    "Vasos retos ingurgitados",
+    "Coleção extraluminal"
    ],
    "correta": 0,
    "explicacao": "**Neutro** (água, manitol, PEG) distende e deixa a luz **escura**: mostra **realce** e **sangramento**. **Positivo** apaga a mucosa e atrapalha o **3D**.",
@@ -34,8 +34,8 @@
    "opcoes": [
     "Oral ou retal positivo",
     "Oral neutro",
-    "Nenhum",
-    "Só venoso arterial",
+    "Neutro por via retal",
+    "Venoso em fase arterial",
     "Gadolínio"
    ],
    "correta": 0,
@@ -73,7 +73,7 @@
    "opcoes": [
     "Portal, 70 segundos",
     "Três fases",
-    "Só arterial",
+    "Arterial, 25 segundos",
     "Sem contraste e tardia",
     "Excretora"
    ],
@@ -157,9 +157,9 @@
    "enunciado": "Paciente em uso de corticoide, sem dor e com lactato normal, tem pneumatose intestinal isolada na TC. O achado sugere:",
    "opcoes": [
     "Causa benigna",
-    "Necrose igual",
-    "Perfuração certa",
-    "Volvo",
+    "Necrose transmural",
+    "Perfuração iminente",
+    "Volvo do delgado",
     "Trombose da porta"
    ],
    "correta": 0,
@@ -282,8 +282,8 @@
    "enunciado": "TC: segmento do cólon com parede de 20 mm, realce fraco e igual em toda a espessura. O padrão cinza pede:",
    "opcoes": [
     "Biópsia",
-    "Só antibiótico",
-    "Nada",
+    "Antibiótico por 10 dias",
+    "Corticoide",
     "Anticoagular",
     "TC em 1 ano"
    ],
@@ -297,8 +297,8 @@
     "A",
     "B",
     "Os dois",
-    "Nenhum",
-    "Depende da idade só"
+    "Nenhum, pela espessura",
+    "B, se houver ascite"
    ],
    "correta": 0,
    "explicacao": "**< 5 cm**, **> 2 cm** de espessura, **assimétrico**: tumor. **Longo** e simétrico: inflamação, infecção, isquemia. **Linfoma** é longo e muito grosso.",
@@ -348,9 +348,9 @@
    "opcoes": [
     "Tumor da adrenal esquerda",
     "Cisto do baço",
-    "Nódulo do pâncreas direito",
+    "Pseudocisto da cabeça",
     "Aneurisma da renal",
-    "Linfonodo inguinal"
+    "Linfonodo inguinal alto"
    ],
    "correta": 0,
    "explicacao": "Fica no **fundo**, atrás, perto da cárdia: imita **adrenal**. **Ar** ou contraste dentro resolve; TC de **bruços** ajuda. Congênito, sem tratamento se não há sintoma.",
@@ -393,10 +393,10 @@
    "enunciado": "Dupla energia na fase portal: material denso na luz do cólon. Como saber se é sangue ou comprimido sem nova aquisição?",
    "opcoes": [
     "Imagem sem iodo virtual",
-    "Aumentar o keV",
-    "Janela de pulmão",
+    "Aumentar o keV virtual",
+    "Janela de osso",
     "Reconstrução coronal",
-    "Mais ruído"
+    "Aumentar o ruído do corte"
    ],
    "correta": 0,
    "explicacao": "A **sem contraste virtual** tira o **iodo**: se some, é **extravasamento**; se fica, é **denso** próprio. Reduz dose. Cálcio pequeno pode ser subestimado.",
@@ -420,8 +420,8 @@
    "opcoes": [
     "Converte o raio X direto em sinal",
     "Usa cristal que emite luz",
-    "Não usa radiação",
-    "Só faz cérebro",
+    "Dispensa contraste iodado",
+    "Usa cristal mais espesso",
     "Precisa de duas fontes de raio X"
    ],
    "correta": 0,
@@ -484,10 +484,10 @@
    "enunciado": "Trauma com pressão de 70 mmHg: mucosa do delgado muito clara e difusa, cava achatada, adrenais intensas. O intestino:",
    "opcoes": [
     "Costuma se recuperar",
+    "Está perfurado",
     "Está necrosado",
-    "Tem tumor",
-    "Tem Crohn",
-    "Precisa ser retirado"
+    "Tem colite infecciosa",
+    "Exige ressecção"
    ],
    "correta": 0,
    "explicacao": "**Intestino de choque**: realce **difuso** da mucosa, líquido na luz. **Reverte** com volume. Lesão **real** é focal, com gás ou hematoma no mesentério.",
@@ -500,7 +500,7 @@
     "Nova TC",
     "US em 1 semana",
     "Janela de osso",
-    "PET"
+    "PET-CT"
    ],
    "correta": 0,
    "explicacao": "A alça **sobe** e **desce**: o plano **coronal** mostra ceco, íleo e base do apêndice. Seguir a partir da **válvula**. Aumenta certeza sem nova **dose**.",
@@ -513,7 +513,7 @@
     "Filtro mais fino",
     "Mais fases",
     "Colimação larga",
-    "Tubo mais pesado"
+    "Tensão mais alta no tubo"
    ],
    "correta": 0,
    "explicacao": "A **iterativa** (e a por aprendizado **profundo**) reduz ruído e permite baixar o **mAs**. **Modulação** de corrente ajusta ao corpo. A maior economia é **menos fases**.",
@@ -525,8 +525,8 @@
     "Biópsia do omento",
     "Repetir a TC",
     "Colonoscopia isolada",
-    "Marcador só",
-    "Observar"
+    "CA 125 e CEA",
+    "PET-CT isolado"
    ],
    "correta": 0,
    "explicacao": "**Carcinomatose**: biópsia guiada dá o tipo e a origem provável por **imuno-histoquímica**. Rever **estômago**, apêndice, pâncreas e cólon na TC. Tuberculose imita.",
@@ -549,7 +549,7 @@
    "enunciado": "Mulher com bypass gástrico há 3 anos, dor que vai e volta. TC: vasos do mesentério em espiral, linfonodos cheios. A TC de alças é quase normal. A conduta é:",
    "opcoes": [
     "Laparoscopia",
-    "Alta",
+    "Alta com antiespasmódico",
     "Endoscopia",
     "TC em 6 meses",
     "Colonoscopia"

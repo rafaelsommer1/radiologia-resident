@@ -61,8 +61,8 @@
     "Fluxo abaixo do limite",
     "Dose baixa de radiação",
     "Cateter muito seletivo",
-    "Excesso de contraste",
-    "Peristalse parada"
+    "Contraste em excesso",
+    "Peristalse reduzida"
    ],
    "correta": 0,
    "explicacao": "A angiografia precisa de **0,5 a 1 mL/min**. O sangramento também **para** e volta. Ir **logo** após exame positivo. Guiar pelo território da **TC**.",
@@ -85,7 +85,7 @@
    "enunciado": "Mulher de 42 anos, sangue no papel e no vaso, estável, Oakland de 6. Segundo a ESGE:",
    "opcoes": [
     "Alta e investigação fora",
-    "UTI",
+    "Internar em UTI",
     "Angio-TC já",
     "Colonoscopia em 6 h",
     "Transfusão"
@@ -159,8 +159,8 @@
     "Não exclui a fonte",
     "Fonte excluída",
     "Fonte é venosa certa",
-    "Fonte é o reto",
-    "Exame inválido"
+    "Fonte certa no reto",
+    "Exame sem validade"
    ],
    "correta": 0,
    "explicacao": "O sangramento **vai e volta**. Conferir as três, incluindo ramos **retais** e variantes. Fonte **venosa** não aparece. Repetir se voltar, talvez com **angio-TC** antes.",
@@ -191,9 +191,9 @@
    "opcoes": [
     "Rede de colaterais",
     "Espessura da parede",
-    "Acidez",
-    "Peristalse",
-    "Veia porta"
+    "Acidez da mucosa",
+    "Peristalse da alça",
+    "Drenagem pela porta"
    ],
    "correta": 0,
    "explicacao": "Estômago e duodeno recebem do **celíaco** e da **mesentérica**. No **cólon**, vasos **retos** são terminais. Risco sobe após **cirurgia** gástrica ou radioterapia.",
@@ -257,7 +257,7 @@
     "Fechar o vaso não garante cura",
     "A técnica falha em 1 de 5",
     "Metade precisa de cirurgia",
-    "O exame é inútil",
+    "A recidiva é igual à da cirurgia",
     "A isquemia é de 20%"
    ],
    "correta": 0,
@@ -269,9 +269,9 @@
    "opcoes": [
     "Menos ressangramento por mais isquemia",
     "Menos isquemia por mais ressangramento",
-    "Mais custo por mais radiação",
+    "Menos falha técnica por mais radiação",
     "Mais falha por menos dor",
-    "Nada, são iguais"
+    "Menos custo por mais ressangramento"
    ],
    "correta": 0,
    "explicacao": "**NBCA**: ressangramento **9,3%** x 20,8%; isquemia **9,7%** x 4,0%. A cola não depende da **coagulação**. Exige experiência.",
@@ -335,8 +335,8 @@
     "Embolização",
     "Nova dose de pó",
     "Cirurgia sempre antes",
-    "Observar",
-    "Radioterapia"
+    "Repetir o clipe",
+    "Só inibidor de bomba"
    ],
    "correta": 0,
    "explicacao": "**Embolização** se refratário a **todas** as opções endoscópicas. **Cirurgia** se ela não está disponível ou falha.",
@@ -361,7 +361,7 @@
     "Clipe over-the-scope sozinho",
     "Só adrenalina",
     "Embolização em todos",
-    "Radioterapia",
+    "Ligadura elástica",
     "Cirurgia precoce"
    ],
    "correta": 0,
@@ -375,7 +375,7 @@
     "Fazer em até 6 h sempre",
     "Fazer em 72 h",
     "Trocar por angio-TC",
-    "Não fazer"
+    "Fazer só se ressangrar"
    ],
    "correta": 0,
    "explicacao": "**≤ 6 h** ou ≤ 12 h só se segue **instável** após ressuscitar. Antecipar não melhora desfecho e pode piorar. **Bomba de prótons** antes não deve atrasar.",
@@ -399,7 +399,7 @@
    "opcoes": [
     "Stent na mesentérica",
     "Papaverina",
-    "Só dieta",
+    "Anticoagulação oral",
     "Trombectomia",
     "Embolização"
    ],
@@ -411,9 +411,9 @@
    "enunciado": "Observe a TC da trombose da mesentérica superior. Não há peritonite. O tratamento e a pesquisa são:",
    "opcoes": [
     "Anticoagular; trombofilia e câncer",
-    "Operar; hepatite",
+    "Operar; doença diverticular",
     "Stent; colesterol",
-    "Aspirina; gota",
+    "Trombolisar; doença celíaca",
     "Embolizar; pesquisar vasculite"
    ],
    "correta": 0,
@@ -431,8 +431,8 @@
    "enunciado": "Pancreatite há 1 mês; pseudoaneurisma na esplênica. Mola só antes do saco falhou. O erro foi não:",
    "opcoes": [
     "Fechar também depois dele",
-    "Usar gelatina",
-    "Pôr stent biliar",
+    "Usar só gelatina",
+    "Deixar de pôr stent biliar",
     "Drenar o cisto antes",
     "Esperar 6 semanas"
    ],
@@ -445,7 +445,7 @@
    "opcoes": [
     "Tratar como emergência",
     "Colonoscopia em 1 mês",
-    "Só ferro oral",
+    "Ferro oral e retorno",
     "Endoscopia eletiva",
     "Cápsula"
    ],
@@ -478,9 +478,9 @@
    "opcoes": [
     "Âncoras em T",
     "Balão no esôfago",
-    "Gelatina",
+    "Gelatina no trajeto",
     "Mais ar no cólon",
-    "Stent no piloro"
+    "Glucagon em dobro"
    ],
    "correta": 0,
    "explicacao": "A **gastropexia** prende o estômago à parede, reduz **vazamento** e ajuda se o tubo sai cedo. Fios caem ou são cortados em **1 a 2 semanas**.",
@@ -526,7 +526,7 @@
     "Deitar após comer",
     "Dieta sólida já",
     "Retirar em 3 dias",
-    "Radioterapia sempre antes"
+    "Suspender o antiácido"
    ],
    "correta": 0,
    "explicacao": "Prótese através da **junção** permite **refluxo** e aspiração. Indicações: disfagia **maligna** e **fístula** (recoberta). Migra mais nessa posição.",
@@ -546,7 +546,7 @@
     "Migração",
     "Perfuração",
     "Fístula aórtica",
-    "Alimento no estômago"
+    "Impactação de alimento no antro"
    ],
    "correta": 0,
    "explicacao": "**Oclusão** por tumor ou tecido: **nova prótese** ou ablação. **Migração**: prótese baixa. **Dor** e gás: perfuração. **Impactação** de alimento: endoscopia.",

@@ -35,8 +35,8 @@
     "A toda escura",
     "A de cinco camadas",
     "As duas igualmente",
-    "Nenhuma",
-    "Depende do gás"
+    "Nenhuma, pela espessura igual",
+    "Só a que tiver fluxo"
    ],
    "correta": 0,
    "explicacao": "Padrão normal: **claro-escuro-claro-escuro-claro**. **Perda** da estratificação: **linfoma**, carcinoma, isquemia ou Crohn grave. Extensão **curta** e assimétrica reforça tumor.",
@@ -46,10 +46,10 @@
    "enunciado": "US de controle no Crohn: parede do íleo de 5,5 para 2,8 mm após 3 meses de remédio. Isso indica:",
    "opcoes": [
     "Cicatrização da parede",
-    "Falha",
-    "Estenose",
+    "Falha do tratamento",
+    "Estenose fixa",
     "Fibrose",
-    "Erro de medida"
+    "Atrofia da mucosa"
    ],
    "correta": 0,
    "explicacao": "O corte é **> 3 mm** em íleo e cólon. Voltar a **≤ 3 mm** sugere remissão **transmural**, com melhor evolução. Medir em **dois** planos, sem apertar demais.",
@@ -111,10 +111,10 @@
    "enunciado": "Criança sem dor faz US por outro motivo. O apêndice mede 5 mm e tem foco claro com sombra na luz. O achado exige:",
    "opcoes": [
     "Nada",
-    "Apendicectomia",
-    "Antibiótico",
-    "TC",
-    "Drenagem"
+    "Apendicectomia eletiva",
+    "Antibiótico oral",
+    "TC de baixa dose",
+    "US em 1 semana"
    ],
    "correta": 0,
    "explicacao": "**Apendicolito** é comum em pessoas **sadias**. Só pesa com inflamação: mais **perfuração** e falha do antibiótico. Gás também é claro, mas com sombra **suja**.",
@@ -126,8 +126,8 @@
     "Gordura clara em volta",
     "Linfonodo de 5 mm",
     "Líquido no reto",
-    "Gás no apêndice",
-    "Alça com peristalse"
+    "Gás na luz do apêndice",
+    "Folículos linfoides visíveis"
    ],
    "correta": 0,
    "explicacao": "A **gordura** inflamada fica **clara**, grossa e não comprime. Junto a **hiperemia** e dor no ponto. **Gás** ou fezes na luz favorecem normal.",
@@ -150,10 +150,10 @@
    "enunciado": "US: apêndice com falha na camada clara e área com ecos ao lado, sem fluxo no centro. A coleção mede 4 cm. O tratamento tende a ser:",
    "opcoes": [
     "Dreno e antibiótico",
-    "Só analgésico",
+    "Antibiótico oral em casa",
     "Colonoscopia",
-    "Quimioterapia",
-    "Alta"
+    "Colectomia direita",
+    "US em 1 mês"
    ],
    "correta": 0,
    "explicacao": "**Perfuração** com **abscesso**. > 3 cm e acessível: **dreno**. US com microbolhas separa de **flegmão** (realça). TC se a extensão é incerta.",
@@ -164,9 +164,9 @@
    "opcoes": [
     "Gordura e outros diagnósticos",
     "Apêndice menor",
-    "Falta de gás",
+    "Falta de janela pela bexiga",
     "Excesso de peristalse",
-    "Contraindicação ao gel"
+    "Apêndice sempre retrocecal"
    ],
    "correta": 0,
    "explicacao": "**US primeiro**: criança, **gestante**, adulto jovem magro. No **idoso**, há mais **tumor**, diverticulite e isquemia: **TC**. Sexo e peso mudam a acurácia.",
@@ -243,9 +243,9 @@
    "opcoes": [
     "Mesentério puxado",
     "Pelve renal",
-    "Gás",
-    "Sangue",
-    "Cálculo"
+    "Gás na submucosa",
+    "Sangue na luz",
+    "Apendicolito"
    ],
    "correta": 0,
    "explicacao": "**Pseudorrim** ou \"garfo\": camadas escuras com **gordura** no centro. Transversal: **alvo**. Ver o rim **verdadeiro** evita erro. Tumor de cólon também dá esse aspecto.",
@@ -268,8 +268,8 @@
    "enunciado": "Intussuscepção com líquido entre as camadas, sem fluxo, sem peritonite. A equipe pergunta se pode tentar reduzir. A resposta é:",
    "opcoes": [
     "Sim, com cirurgião avisado",
-    "Não, nunca",
-    "Sim, em casa",
+    "Não, o líquido contraindica",
+    "Sim, sem preparo cirúrgico",
     "Só após 24 horas de soro",
     "Só com bário"
    ],
@@ -281,10 +281,10 @@
    "enunciado": "US por gastroenterite: alvo de 1,2 cm no meio do abdome, sem dor no ponto, que se desfaz na tela. O laudo deve dizer:",
    "opcoes": [
     "Intussuscepção passageira",
-    "Urgência cirúrgica",
+    "Invaginação cirúrgica",
     "Tumor do delgado",
-    "Meckel",
-    "Volvo"
+    "Divertículo de Meckel invertido",
+    "Volvo do intestino médio"
    ],
    "correta": 0,
    "explicacao": "**Delgado-delgado**: < 2,5 cm, curta, com **peristalse**. Não reduzir. No **adulto** repetida: celíaca, tumor. **Longa** ou fixa: investigar.",
@@ -297,7 +297,7 @@
     "Maior pressão",
     "Menor tempo sempre",
     "Dispensar cirurgião",
-    "Tratar tumor"
+    "Reduzir também o volvo"
    ],
    "correta": 0,
    "explicacao": "A **US** guia toda a redução: vê a cabeça recuar e o soro entrar no **íleo**. Sucesso **parecido**. Perfuração com soro é rara. Altura do frasco: cerca de **100 cm**.",
@@ -308,9 +308,9 @@
    "opcoes": [
     "Calprotectina",
     "Elastase",
-    "Sangue por guaiaco só",
+    "Alfa-1-antitripsina normal",
     "Gordura",
-    "pH"
+    "pH fecal"
    ],
    "correta": 0,
    "explicacao": "**Atividade**: parede **> 3 mm**, **hiperemia**, perda de camadas, **gordura** clara. A US acompanha a **calprotectina**. Repetir em 3 meses para ver resposta.",
@@ -334,9 +334,9 @@
    "opcoes": [
     "Estenose",
     "Íleo paralítico",
-    "Alça normal",
+    "Alça em peristalse",
     "Fístula",
-    "Volvo"
+    "Volvo segmentar"
    ],
    "correta": 0,
    "explicacao": "**Estenose**: parede grossa, luz **fina** e dilatação **> 25 a 30 mm** a montante. A US separa mal **fibrose** de inflamação; Doppler e **microbolhas** ajudam. Ver **fístula**.",
@@ -347,9 +347,9 @@
    "opcoes": [
     "Tratar sem dreno",
     "Drenar",
-    "Operar já",
+    "Ressecar em urgência",
     "Biópsia",
-    "Repetir em 1 ano"
+    "Embolizar"
    ],
    "correta": 0,
    "explicacao": "Realce **total** é **flegmão**: antibiótico e controle. **Abscesso**: centro **sem** realce, dreno se > 3 cm. O modo B não separa bem. Evita **TC** repetida.",
@@ -419,9 +419,9 @@
    "opcoes": [
     "Muitas células iguais",
     "Gordura na submucosa",
-    "Sangue",
-    "Cálcio",
-    "Gás"
+    "Hemorragia na parede",
+    "Fibrose densa",
+    "Edema da submucosa"
    ],
    "correta": 0,
    "explicacao": "**Linfoma**: poucas interfaces, muito **hipoecoico**, até parecer líquido: usar **Doppler**. Luz **aneurismática** e linfonodos. **Carcinoma**: curto, estreita, obstrui.",
@@ -433,8 +433,8 @@
     "Colonoscopia",
     "Antibiótico",
     "US em 6 meses",
-    "Dieta",
-    "Enema com ar"
+    "Enterografia em 1 ano",
+    "Corticoide"
    ],
    "correta": 0,
    "explicacao": "**Curto**, **assimétrico**, sem camadas: **câncer** até prova em contrário. Ver linfonodos e **fígado** no mesmo exame. Inflamação é mais **longa** e simétrica.",
@@ -484,9 +484,9 @@
    "opcoes": [
     "Motilidade",
     "Gás livre",
-    "Osso",
+    "Calcificação",
     "Densidade",
-    "Todo o cólon"
+    "Retroperitônio"
    ],
    "correta": 0,
    "explicacao": "**EFSUMB** (2021): peristalse, **esvaziamento** do antro, enchimento e **fluxo** após refeição. Útil na gastroparesia, **pseudo-obstrução** e doença celíaca.",
@@ -510,9 +510,9 @@
    "opcoes": [
     "Pelo períneo",
     "Pelo abdome",
-    "Pelo esôfago",
+    "Pela via transvesical",
     "Pela bexiga cheia",
-    "Não há"
+    "Pela região inguinal"
    ],
    "correta": 0,
    "explicacao": "A via **perineal** é bem tolerada e mostra tumor, **esfíncter** e abscesso. Também serve em criança e no **Crohn**. RM completa o **T** e os linfonodos.",
@@ -535,10 +535,10 @@
    "enunciado": "Paciente com dor na virilha só ao esforço. US em repouso normal. O exame deve ser completado com:",
    "opcoes": [
     "Valsalva e em pé",
-    "Jejum",
-    "Contraste",
+    "Jejum de 6 horas",
+    "Contraste por microbolhas",
     "Bexiga cheia",
-    "Doppler da perna"
+    "Doppler das femorais"
    ],
    "correta": 0,
    "explicacao": "A **hérnia** aparece com aumento da **pressão**. Direta: **medial** aos epigástricos. Ver conteúdo, **redução** e fluxo. **Femoral**: abaixo do ligamento, junto à veia.",
