@@ -52,3 +52,19 @@ end $$;
 
 -- 4) TROQUE pelo e-mail com que você entra no app e rode esta linha:
 -- insert into public.rev_admins (email) values ('seu-email@exemplo.com');
+
+-- 5) Revisão das questões sinalizadas pelos residentes. Rode este bloco uma vez.
+-- Função só de leitura: devolve as sinalizações ativas SEM identificar o residente (sem e-mail nem user_id)
+-- e só responde a quem tem a chave. Aqui fica apenas o hash da chave, que não permite descobri-la.
+create or replace function public.rev_sinalizadas(chave text)
+returns table (questao text, enviada timestamptz, detalhe jsonb)
+language sql stable security definer set search_path = pg_catalog, public as $$
+  select substr(r.qid, 5), r.atualizado,
+         jsonb_build_object('em', r.ult->'em', 'motivo', r.ult->'motivo', 'txt', left(r.ult->>'txt', 600), 'i', r.ult->'i', 'v', r.ult->'v')
+  from public.rev_respostas r
+  where encode(sha256(convert_to(chave, 'UTF8')), 'hex') = '735a96838604718711d5465f06a3a7558a541cee8580554450bd468c08b0f4a9'
+    and r.qid like 'sin.%' and r.ult->>'on' = 'true'
+  order by r.atualizado;
+$$;
+revoke all on function public.rev_sinalizadas(text) from public;
+grant execute on function public.rev_sinalizadas(text) to anon, authenticated;

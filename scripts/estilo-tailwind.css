@@ -220,3 +220,9 @@ select{ width:100%; min-height:2.75rem; padding:0 .75rem; border-radius:var(--ra
 @media (max-width:600px){ nav{ padding-inline:8px; gap:2px } nav button{ padding-inline:7px } }
 /* o DaisyUI tem um componente .stat próprio que empilhava os três cartões */
 main .stat{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; padding:0; border:0 }
+/* questões sinalizadas */
+.sin{ display:grid; justify-items:start; gap:10px; margin-top:14px; max-width:460px }
+.sin label{ width:100% }
+.sin textarea{ width:100%; margin-top:6px; padding:.6rem .75rem; border-radius:var(--radius-field); border:1px solid var(--color-base-300); background:var(--color-base-100); color:inherit; font:inherit }
+.sin select{ margin-top:6px }
+.flash .sin{ margin-inline:auto; text-align:left }

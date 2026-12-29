@@ -36,6 +36,13 @@ Revisão da residência capítulo por capítulo, em seis áreas, cada uma com um
 - Login por e-mail (link ou código, sem senha) pelo Supabase, o mesmo projeto do Neurorradio.
 - Cada residente vê o próprio desempenho; o preceptor vê a aba **Residentes** com todos: capítulos concluídos e acerto por área.
 
+## Questões sinalizadas
+
+- Depois de responder, o residente pode marcar a questão como "estranha / possivelmente errada", com motivo e comentário. As questões oficiais do CBR ficam fora.
+- Cada sinalização é uma linha de `rev_respostas` com `qid` `sin.<id da questão>` e os dados em `ult`. O preceptor vê a lista na aba **Residentes**.
+- O resultado da revisão fica em `data/sinalizacoes.json`: `{"<id>": {"em": "<data e hora ISO>", "r": "corrigida" | "mantida" | "duvida", "nota": "..."}}`. O residente vê o resultado na própria questão e em **Desempenho**.
+- A função `rev_sinalizadas` (bloco 5 do `supabase/schema.sql`) lista as sinalizações sem identificar o residente, só para quem tem a chave de leitura.
+
 ## Configuração (uma vez)
 
 1. **Supabase → SQL Editor**: rode `supabase/schema.sql`. Depois rode a última linha do arquivo com o seu e-mail, para liberar a aba Residentes para você.
