@@ -48,11 +48,12 @@ let meu={},perfil=null,alunos={},alunoAberto=null;
 let rota=lerRota();
 let pratica=null; // {chave, tipo:'q'|'f', fila, pos, resp, certas}
 let rev=null;
+let sinais={},sinTodos=[],sinForm=null,sinVer=null,revisoes={}; // questões sinalizadas
 const ckey=(a,n)=>a+'.'+n;
 const partesId=id=>{const p=String(id).split('.');return {area:p[0],n:+p[1]}};
 // Questões que mudaram de capítulo: o histórico gravado com o id antigo continua valendo.
 const MOVIDAS={'abd.204.cbr-r22t-12':'fisica.1.cbr-r22t-12','abd.204.cbr-r22t-13':'fisica.9.cbr-r22t-13','abd.204.cbr-r22t-14':'fisica.4.cbr-r22t-14','abd.204.cbr-r22t-15':'fisica.9.cbr-r22t-15','abd.204.cbr-r22t-16':'fisica.7.cbr-r22t-16','abd.204.cbr-r24t-28':'fisica.1.cbr-r24t-28','abd.204.cbr-r24t-29':'fisica.1.cbr-r24t-29','abd.204.cbr-r24t-30':'fisica.1.cbr-r24t-30','abd.204.cbr-r24t-31':'fisica.9.cbr-r24t-31'};
-function porQid(rows){const m={},at={};for(const r of rows){if(ehSim(r.qid))continue;const id=MOVIDAS[r.qid]||r.qid;const t=r.atualizado||r.ultima||'';if(m[id]&&at[id]>=t)continue;m[id]=rowParaSRS(r);if(id!==r.qid)m[id].area=partesId(id).area;at[id]=t}return m}
+function porQid(rows){const m={},at={};for(const r of rows){if(ehSim(r.qid)||ehSin(r.qid))continue;const id=MOVIDAS[r.qid]||r.qid;const t=r.atualizado||r.ultima||'';if(m[id]&&at[id]>=t)continue;m[id]=rowParaSRS(r);if(id!==r.qid)m[id].area=partesId(id).area;at[id]=t}return m}
 function lerRota(){const h=decodeURIComponent(location.hash.slice(1)).split('/');const v=h[0]||'areas';
  if(v==='area'&&h[1])return {v,area:h[1]};
  if(v==='cap'&&h[1]==='abd'&&h[2]==='204')return {v:'area',area:'fisica'};
@@ -153,7 +154,7 @@ async function pull(){
   const rs=await tudo(()=>sb.from('rev_respostas').select('*').eq('user_id',uid));
   const enviadas=await enviaPendentes(rs);
   const todas=enviadas.length?rs.filter(x=>!enviadas.some(y=>y.qid===x.qid)).concat(enviadas):rs;
-  meu=porQid(todas);sims=simsDe(todas);
+  meu=porQid(todas);sims=simsDe(todas);sinais=sinaisDe(todas);
   const {data:p}=await sb.from('rev_perfis').select('*').eq('user_id',uid).maybeSingle();perfil=p||null;
   if(!perfil||perfil.nome!==usuario.email){perfil={...(perfil||{}),inicio:(perfil&&perfil.inicio)||hoje(),capitulos:(perfil&&perfil.capitulos)||{}};try{await gravarPerfil()}catch(e){}}
   const {data:adm}=await sb.rpc('rev_is_admin');dono=!!adm;
@@ -165,11 +166,13 @@ async function carregaPainel(){
   const ps=await tudo(()=>sb.from('rev_perfis').select('*'));
   const rs=await tudo(()=>sb.from('rev_respostas').select('qid,user_id,area,tema,acertos,erros,hist,atualizado'));
   const ss=await tudo(()=>sb.from('rev_respostas').select('qid,user_id,ult').like('qid','sim.%'));
+  const sn=await tudo(()=>sb.from('rev_respostas').select('qid,user_id,ult').like('qid','sin.%'));
   const simU={};for(const r of ss)(simU[r.user_id]||(simU[r.user_id]=[])).push(r);
   const porU={};for(const r of rs)(porU[r.user_id]||(porU[r.user_id]=[])).push(r);
   alunos={};
   for(const p of ps){const m=porQid(porU[p.user_id]||[]);const r=resumoDe(m);
    alunos[p.user_id]={nome:p.nome,email:p.email,inicio:p.inicio,atualizado:p.atualizado,capitulos:capsValidos(p.capitulos),resp:m,sims:simsDe(simU[p.user_id]||[]),...r}}
+  sinTodos=sn.filter(x=>x.ult&&x.ult.on).map(x=>({...x.ult,qid:x.qid.slice(4),user:x.user_id}));
   render();
  }catch(e){aviso('Não consegui carregar o painel dos residentes.')}
 }
@@ -189,12 +192,13 @@ function itemHTML(q,r){
   const ri=r&&typeof r.i==='number'?r.i:null;
   (q.opcoes||[]).forEach((o,i)=>{let c='opt';if(ri!==null){if(i===q.correta)c+=' ok';else if(i===ri)c+=' bad'}
    h+=`<button class="${c}" data-q="${esc(q.id)}" data-i="${i}" ${ri!==null?'disabled':''}>${String.fromCharCode(65+i)}) ${esc(o)}</button>`});
-  if(ri!==null)h+=`<div class="exp"><b>${ri===q.correta?'✓ Correto.':ri<0?'Em branco.':'✗ Errado.'}</b> ${md(q.explicacao)}${q.novidade?`<div class="nov"><b>🆕 Atualização da literatura</b>${md(q.novidade)}</div>`:''}${q.ref?`<p class="mut">📖 ${esc(q.ref)}</p>`:''}${q.cbr&&urlSegura(q.cbr.url||'')?`<p class="mut"><a href="${esc(urlSegura(q.cbr.url))}" target="_blank" rel="noopener">Abrir a prova original no site do CBR</a></p>`:''}</div>`;
+  if(ri!==null)h+=`<div class="exp"><b>${ri===q.correta?'✓ Correto.':ri<0?'Em branco.':'✗ Errado.'}</b> ${md(q.explicacao)}${q.novidade?`<div class="nov"><b>🆕 Atualização da literatura</b>${md(q.novidade)}</div>`:''}${q.ref?`<p class="mut">📖 ${esc(q.ref)}</p>`:''}${q.cbr&&urlSegura(q.cbr.url||'')?`<p class="mut"><a href="${esc(urlSegura(q.cbr.url))}" target="_blank" rel="noopener">Abrir a prova original no site do CBR</a></p>`:''}</div>`+(ri>=0&&!r.semSin?sinHTML(q,ri):'');
  }else{
   if(!r||!r.rev)h+=`<div class="row" style="justify-content:center;margin-top:10px"><button class="btn p" data-rev="${esc(q.id)}">Mostrar resposta</button></div>`;
   else{
    h+=`<div class="exp">${md(q.resposta||q.explicacao)}</div>`;
-   if(r.g===undefined)h+=botoesNota(q.id,meu[q.id]||null,[1,2,3,4],'grade');
+   if(!r.semSin)h+=sinHTML(q);
+   if(r.semSin);else if(r.g===undefined)h+=botoesNota(q.id,meu[q.id]||null,[1,2,3,4],'grade');
    else h+=`<p class="mut" style="margin-top:8px">${r.g?'✓ Volta em '+fmtInt((meu[q.id]||{}).int||1)+'.':'✗ Volta amanhã na Revisão.'}</p>`;
   }
  }
@@ -332,7 +336,7 @@ function vDesempenho(){
  h+=`<div class="card"><div class="kicker">Capítulos para reforçar</div>${fr||'<p class="mut">Aparece depois das primeiras respostas erradas.</p>'}</div>`;
  if(sims.length)h+=`<div class="card"><div class="kicker">Simulados</div>${listaSims(sims.slice(0,8),true)}</div>`;
  h+=`<div class="card"><div class="kicker">Ritmo · últimos 14 dias</div>${miniDias(r.dias)}</div>`;
- return h;
+ return h+minhasSin();
 }
 function vPainel(){
  if(!dono)return `<div class="card"><p class="mut">Só o preceptor vê este painel.</p></div>`;
@@ -340,6 +344,7 @@ function vPainel(){
  const h7=addDias(hoje(),-6);const semana=a=>Object.entries(a.dias||{}).filter(([d])=>d>=h7).reduce((s,[,v])=>s+v,0);
  const ta=lista.reduce((s,x)=>s+(x.a||0),0),te=lista.reduce((s,x)=>s+(x.e||0),0);
  let h=`<div class="stat"><div><b>${lista.length}</b><span>residentes</span></div><div><b>${ta+te}</b><span>respostas no total</span></div><div><b>${pct(ta,te)===null?'—':pct(ta,te)+'%'}</b><span>acerto médio</span></div></div>`;
+ h+=painelSin();
  if(!lista.length)return h+`<div class="card"><h2>Nenhum residente ainda</h2><p class="mut">Mande o link desta página para os residentes. Eles entram com o e-mail e aparecem aqui no primeiro acesso.</p></div>`;
  lista.sort((x,y)=>(y.atualizado||'').localeCompare(x.atualizado||''));
  h+=`<div class="card"><div class="kicker">Residentes · toque num nome para ver o detalhe</div><div class="scroll"><table><thead><tr><th>Residente</th><th>Itens</th><th>Acerto</th><th class="hide-sm">7 dias</th>${AREAS.map(a=>`<th class="hide-sm">${esc(a.nome)}<br><span style="font-weight:400">caps · acerto</span></th>`).join('')}<th>Último acesso</th></tr></thead><tbody>`;
@@ -358,6 +363,72 @@ function detalheAluno(a){
  h+=`<div class="kicker" style="margin-top:10px">Capítulos com mais erros</div>${fr||'<p class="mut">Nenhum erro ainda.</p>'}`;
  return h+`<p class="mut">Desde ${fmtData(a.inicio)}</p></div>`;
 }
+// ---------- questões sinalizadas ("estranha / possivelmente errada") ----------
+// Cada sinalização é uma linha de rev_respostas com qid "sin.<id da questão>" e os dados em ult; não muda o schema.
+// O resultado da revisão fica em data/sinalizacoes.json: {"<id>": {em: ISO, r: 'corrigida'|'mantida'|'duvida', nota}}.
+// As questões oficiais do CBR não podem ser sinalizadas.
+const ehSin=id=>String(id).startsWith('sin.');
+const MOTIVOS={gabarito:'O gabarito parece errado',duas:'Há mais de uma alternativa certa',imagem:'A imagem não combina com a questão',enunciado:'O enunciado está confuso ou incompleto',explicacao:'A explicação está errada ou desatualizada',outro:'Outro motivo'};
+const MOTIVOS_F=['explicacao','imagem','enunciado','outro']; // flashcards e casos não têm alternativas
+const RESULT={corrigida:'Corrigida',mantida:'Revisada e mantida',duvida:'Em análise pelo preceptor'};
+const sinaisDe=rows=>Object.fromEntries(rows.filter(r=>ehSin(r.qid)&&r.ult&&r.ult.on).map(r=>[r.qid.slice(4),r.ult]));
+// Revisão que responde a esta sinalização (uma sinalização posterior à revisão abre de novo).
+const revisaoDe=(id,em)=>{const x=revisoes[id];return x&&Date.parse(x.em)>=Date.parse(em)?x:null};
+const nomeItem=q=>q.tipo==='flash'?'Flashcard estranho':'Questão estranha';
+const statusSin=(id,s)=>{const x=revisaoDe(id,s.em);return x?RESULT[x.r]||'Revisada':'Aguardando revisão'};
+function sinHTML(q,escolha){
+ if(q.cbr||!uid)return '';
+ const s=sinais[q.id],x=s&&revisaoDe(q.id,s.em),f=sinForm&&sinForm.id===q.id?sinForm:null,fim=x&&x.r!=='duvida';
+ let h='<div class="sin">';
+ if(f){const ms=q.opcoes?Object.keys(MOTIVOS):MOTIVOS_F;
+  return h+`<label>O que está estranho?<br><select data-sinc="motivo"><option value="">Escolha o motivo</option>${ms.map(k=>`<option value="${k}" ${f.motivo===k?'selected':''}>${MOTIVOS[k]}</option>`).join('')}</select></label>
+  <label>Explique, se puder (opcional)<br><textarea data-sinc="txt" rows="3" maxlength="600" placeholder="Por exemplo: o que você esperava e a fonte">${esc(f.txt)}</textarea></label>
+  <div class="row"><button class="btn p" data-sin="enviar" data-q="${esc(q.id)}" ${f.motivo&&!f.envia?'':'disabled'}>${f.envia?'Enviando…':'Enviar para revisão'}</button><button class="btn" data-sin="cancelar">Cancelar</button></div>
+  <p class="mut">O preceptor vê quem sinalizou. Não inclua dados de pacientes.</p></div>`}
+ if(s)h+=`<p class="mut"><b>⚑ Você sinalizou em ${fmtData(s.data)}.</b> ${esc(statusSin(q.id,s))}${fim?' em '+fmtData(x.em):''}.${fim&&x.nota?' '+esc(x.nota):''}</p>`;
+ if(!s||fim)h+=`<button class="btn" data-sin="abrir" data-q="${esc(q.id)}" data-x="${escolha===undefined?'':escolha}">⚑ ${s?'Sinalizar de novo':nomeItem(q)+' / possivelmente '+(q.tipo==='flash'?'errado':'errada')}</button>`;
+ else h+=`<button class="btn" data-sin="desfazer" data-q="${esc(q.id)}">Desfazer</button>`;
+ return h+'</div>';
+}
+async function gravaSin(id,ult){
+ const {area,n}=partesId(id),ci=CAPI[ckey(area,n)];
+ const {error}=await sb.from('rev_respostas').upsert({user_id:uid,qid:'sin.'+id,area:'sinalizacao',tema:ci?`Cap. ${n} · ${ci.titulo}`:'',acertos:0,erros:0,intervalo:0,ef:2.5,proxima:null,ultima:ult.data,ult,hist:{},atualizado:ult.em});
+ if(error)throw error;
+}
+async function cliqueSin(ac,d){
+ const u=uid,id=d.q;
+ if(ac==='abrir')sinForm={id,motivo:'',txt:'',i:d.x===''?null:+d.x};
+ else if(ac==='cancelar')sinForm=null;
+ else if(ac==='ver'){sinVer=sinVer===id?null:id;if(sinVer&&!itemPorId(id))carregaCapsDe([id]).then(render).catch(()=>aviso('Não consegui carregar a questão.'))}
+ else if(ac==='enviar'||ac==='desfazer'){
+  const f=sinForm,q=itemPorId(id);if(!sb||!u||!q||(ac==='enviar'&&(!f||!f.motivo||f.envia)))return;
+  const base=ac==='enviar'?{motivo:f.motivo,txt:f.txt.trim(),i:f.i}:sinais[id];
+  const ult={...base,on:ac==='enviar',data:hoje(),em:new Date().toISOString(),v:hashQ(q)};
+  if(f){f.envia=true;render()}
+  try{await gravaSin(id,ult);if(uid!==u)return;if(ult.on)sinais[id]=ult;else delete sinais[id];if(sinForm===f)sinForm=null}
+  catch(e){if(f)f.envia=false;aviso('Não consegui enviar. Verifique a conexão e tente de novo.')}
+ }
+ render();
+}
+const tituloCap=id=>{const {area,n}=partesId(id),ci=CAPI[ckey(area,n)],a=AREA[area];return `${a?a.nome:area}${ci?', '+(n>200?'compl.':'cap. '+n)+' · '+ci.titulo:''}`};
+function minhasSin(){
+ const l=Object.entries(sinais).sort((a,b)=>b[1].em.localeCompare(a[1].em)).slice(0,20);if(!l.length)return '';
+ return `<div class="card"><div class="kicker">Questões que você sinalizou</div>${l.map(([id,s])=>{const x=revisaoDe(id,s.em);return `<div class="caprow" style="cursor:default"><span class="t">${esc(tituloCap(id))}<small>${fmtData(s.data)} · ${esc(MOTIVOS[s.motivo]||'')}${x&&x.r!=='duvida'&&x.nota?' · '+esc(x.nota):''}</small></span><span class="st">${esc(statusSin(id,s))}</span></div>`}).join('')}</div>`;
+}
+function painelSin(){
+ const g={};for(const s of sinTodos)(g[s.qid]||(g[s.qid]=[])).push(s);
+ const l=Object.entries(g).map(([id,v])=>{v.sort((a,b)=>b.em.localeCompare(a.em));const x=revisaoDe(id,v[0].em);return {id,v,x,o:x?(x.r==='duvida'?0:2):1}}).sort((a,b)=>a.o-b.o||b.v[0].em.localeCompare(a.v[0].em));
+ if(!l.length)return '';
+ const ab=l.filter(q=>q.o<2).length;
+ let h=`<div class="card"><div class="kicker">Questões sinalizadas · ${ab} em aberto · toque para ver</div>`;
+ for(const {id,v,x,o} of l.slice(0,ab+10)){
+  h+=`<button class="caprow" data-sin="ver" data-q="${esc(id)}"><span class="t">${esc(tituloCap(id))}<small>${esc([...new Set(v.map(s=>MOTIVOS[s.motivo]||''))].join(' · '))}</small></span><span class="st">${v.length>1?v.length+' residentes · ':''}${o===0?'<b>Preciso da sua opinião</b>':esc(statusSin(id,v[0]))}</span></button>`;
+  if(sinVer!==id)continue;
+  const q=itemPorId(id);
+  h+=`<div class="box">${x&&x.nota?`<p><b>Revisão:</b> ${esc(x.nota)}</p>`:''}${v.map(s=>`<p><b>${esc((alunos[s.user]||{}).email||'Residente')}</b> · ${fmtData(s.data)} · ${esc(MOTIVOS[s.motivo]||'')}${typeof s.i==='number'?' · marcou '+String.fromCharCode(65+s.i):''}${s.txt?'<br>'+esc(s.txt):''}</p>`).join('')}</div>${q?itemHTML(q,q.opcoes?{i:q.correta,semSin:1}:{rev:true,semSin:1}).replace('<b>✓ Correto.</b>','<b>Gabarito atual.</b>'):'<p class="mut">Carregando…</p>'}<p class="mut">Id: ${esc(id)}</p>`;
+ }
+ return h+'</div>';
+}
 // ---------- simulado e questões aleatórias ----------
 // O resultado de cada simulado é uma linha de rev_respostas com qid "sim.<início>" e o resumo em ult; não muda o schema.
 // As respostas entram no histórico e no FSRS só na entrega. Questão em branco vale zero na nota e não entra no histórico.
@@ -375,7 +446,7 @@ const guarda=(k,v)=>{try{if(v===null)localStorage.removeItem(k);else localStorag
 const le=(k,p)=>{try{return JSON.parse(localStorage.getItem(k))||p}catch(e){return p}};
 const kRasc=()=>'spacedrad-sim-'+uid,kPend=()=>'spacedrad-simpend-'+uid;
 let opSim={modelo:'teorica',fonte:'cbr',crono:true,oficial:'r22t',n:20,areas:null,cbr:false,img:false,quais:'todas',gab:'ja',...le('spacedrad-simop',{})};
-const hashQ=q=>{let h=5381;for(const c of q.enunciado+'|'+q.opcoes.join('|')+'|'+q.correta)h=(h*33^c.codePointAt(0))>>>0;return h.toString(36)};
+const hashQ=q=>{let h=5381;for(const c of q.enunciado+'|'+(q.opcoes||[]).join('|')+'|'+q.correta)h=(h*33^c.codePointAt(0))>>>0;return h.toString(36)};
 const simsDe=rows=>rows.filter(r=>ehSim(r.qid)&&r.ult&&r.ult.total).map(r=>({...r.ult,id:r.qid})).sort((a,b)=>b.ini-a.ini);
 const provasDe=l=>(l||[]).filter(s=>s.tipo!=='aleatorio');
 const pctSim=s=>Math.round(100*s.certas/s.total);
@@ -567,7 +638,7 @@ function vResultado(s){
   const i=simVer.q,x=s.itens[i],q=itemPorId(x[0]);const {area,n}=partesId(x[0]);const ci=CAPI[ckey(area,n)];
   let h=`<div class="row" style="justify-content:space-between;margin-bottom:10px"><button class="btn" data-sim="ver" data-x="${esc(s.id)}">← Resultado</button><span class="mut">Questão ${i+1} de ${s.itens.length}${AREA[area]?' · '+esc(AREA[area].nome):''}</span></div><div class="card">`;
   if(!q)h+=simVer.falta?'<p>Não consegui carregar esta questão.</p>':'<p class="mut">Carregando…</p>';
-  else if(hashQ(q)!==x[3])h+=`<p class="box">Esta questão foi reescrita depois do simulado (sua resposta na época: ${st(x)==='branco'?'em branco':st(x)}). Abaixo está a versão atual.</p>`+itemHTML(q,{i:q.correta}).replace('<b>✓ Correto.</b>','<b>Gabarito atual.</b>');
+  else if(hashQ(q)!==x[3])h+=`<p class="box">Esta questão foi reescrita depois do simulado (sua resposta na época: ${st(x)==='branco'?'em branco':st(x)}). Abaixo está a versão atual.</p>`+itemHTML(q,{i:q.correta,semSin:1}).replace('<b>✓ Correto.</b>','<b>Gabarito atual.</b>');
   else h+=itemHTML(q,{i:x[1]});
   return h+`<div class="row" style="justify-content:space-between;margin-top:12px"><button class="btn" data-sim="rever" data-x="${i-1}" ${i?'':'disabled'}>← Anterior</button>${ci?`<button class="btn" data-cap="${area}/${n}">Abrir o capítulo</button>`:''}<button class="btn p" data-sim="rever" data-x="${i+1}" ${i+1<s.itens.length?'':'disabled'}>Próxima →</button></div></div><div class="card">${nums}</div>`;
  }
@@ -640,7 +711,8 @@ function ir(r){rota=r;pratica=r.v==='cap'?pratica:null;try{history.replaceState(
 const filtro={b:100,c:100,inv:false};
 function aplicaFiltro(){const i=$('#qimg');if(i)i.style.filter=`brightness(${filtro.b}%) contrast(${filtro.c}%)${filtro.inv?' invert(1)':''}`}
 function resetFiltro(){filtro.b=100;filtro.c=100;filtro.inv=false}
-document.addEventListener('input',e=>{const f=e.target.dataset&&e.target.dataset.f;if(f){filtro[f]=+e.target.value;aplicaFiltro()}});
+document.addEventListener('input',e=>{const f=e.target.dataset&&e.target.dataset.f;if(f){filtro[f]=+e.target.value;aplicaFiltro()}
+ const c=e.target.dataset&&e.target.dataset.sinc;if(c&&sinForm){sinForm[c]=e.target.value;const b=document.querySelector('[data-sin=enviar]');if(b)b.disabled=!sinForm.motivo||!!sinForm.envia}});
 document.addEventListener('change',e=>{const d=e.target.dataset||{};if(e.target.closest('#fSim')){leOpSim();return}if(d.soimg||d.socbr){const c=caps[pratica.chave];pratica=montaPratica(pratica.chave,'q',c,d.soimg?e.target.checked:pratica.soImg,d.socbr?e.target.checked:pratica.soCbr);render()}});
 document.addEventListener('submit',async e=>{
  if(e.target.id==='fCfg'){e.preventDefault();const f=new FormData(e.target);const num=(v,lo,hi,d)=>{v=parseInt(v,10);return isNaN(v)?d:Math.min(hi,Math.max(lo,v))};
@@ -669,6 +741,7 @@ document.addEventListener('click',e=>{
  if(d.zoomsrc){const z=$('#zoom img');z.src=t.src;z.style.filter='';$('#zoom').hidden=false;return}
  if(d.zoom){const i=$('#qimg');if(i){const z=$('#zoom img');z.src=i.src;z.style.filter=i.style.filter;$('#zoom').hidden=false}return}
  if(d.inv){filtro.inv=!filtro.inv;aplicaFiltro();return}
+ if(d.sin!==undefined){cliqueSin(d.sin,d);return}
  if(d.sim!==undefined){cliqueSim(d.sim,d);return}
  if(d.v){if(d.v==='revisao')rev=null;if(d.v==='simulado'){simVer=null;if(alea&&alea.pos>=alea.fila.length)alea=null}if(d.v==='painel'&&dono)carregaPainel();ir({v:d.v});return}
  if(d.area){ir({v:'area',area:d.area});return}
@@ -706,7 +779,7 @@ async function entrar(ev){
   cm.textContent='Verificando…';const {error:er}=await sb.auth.verifyOtp({email,token,type:'email'});
   cm.textContent=er?'Código inválido ou expirado. Peça um novo.':'';if(!er)pularSenha=false};
 }
-async function sair(){await fila;await sb.auth.signOut();usuario=null;uid=null;meu={};perfil=null;dono=false;alunos={};pratica=null;rev=null;sims=[];prova=null;alea=null;simVer=null;rota={v:'areas'};render()}
+async function sair(){await fila;await sb.auth.signOut();usuario=null;uid=null;meu={};perfil=null;dono=false;alunos={};pratica=null;rev=null;sims=[];sinais={};sinTodos=[];sinForm=null;sinVer=null;prova=null;alea=null;simVer=null;rota={v:'areas'};render()}
 function vPortao(){
  if(authFalhou)return `<div class="card"><h2>Não foi possível carregar o login</h2><p class="mut">Verifique a conexão e recarregue a página.</p></div>`;
  if(!authPronto)return `<div class="card"><p class="mut">Carregando…</p></div>`;
@@ -721,6 +794,7 @@ render();
 (async()=>{
  try{AREAS=await getJSON('data/areas.json');AREA=Object.fromEntries(AREAS.map(a=>[a.id,a]));
   for(const a of AREAS)for(const p of a.partes)for(const c of p.caps)CAPI[ckey(a.id,c.n)]={...c,area:a.id,parte:p.id};dadosOk=true}catch(e){offline=true}
+ try{revisoes=await getJSON('data/sinalizacoes.json')}catch(e){}
  if(!(CFG.supabaseUrl&&CFG.supabaseAnonKey)){authFalhou=true;render();return}
  try{
   await new Promise((ok,err)=>{const x=document.createElement('script');x.src='vendor/supabase.js';x.onload=ok;x.onerror=err;document.head.appendChild(x)});
