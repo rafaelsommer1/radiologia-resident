@@ -37,7 +37,7 @@
     "Endométrio",
     "Serosa",
     "Miométrio externo",
-    "Muco"
+    "Cavidade com muco"
    ],
    "correta": 0,
    "explicacao": "A **zona juncional** é miométrio **compacto**, com menos água. Some ou afina em **menopausa**, gravidez e com **hormônio**. Medir na fase tardia da secreção, fora da menstruação.",
@@ -135,7 +135,7 @@
     "2",
     "3",
     "4",
-    "8"
+    "7"
    ],
    "correta": 0,
    "explicacao": "**FIGO**: 0, 1 e 2 submucosos; **3**, intramural que toca o endométrio; **4**, intramural; **5**, subseroso ≥ 50% intramural; **6**, subseroso **< 50% intramural**; 7, pediculado; 8, outros (cervical, parasita).",
@@ -178,10 +178,10 @@
    "enunciado": "Mulher de 63 anos, um episódio de sangramento, endométrio de 3 mm. Três meses depois, sangra de novo. A conduta agora é:",
    "opcoes": [
     "Biópsia do endométrio",
-    "Nada",
-    "Hormônio",
-    "TC",
-    "Histerectomia"
+    "Repetir a US em 1 ano",
+    "Terapia hormonal",
+    "TC de pelve",
+    "Histerectomia imediata"
    ],
    "correta": 0,
    "explicacao": "**≤ 4 mm** torna câncer improvável no **1º** episódio. Se **recorre**, colher material: tipos **não endometrioides** ocorrem em endométrio fino. Sem sangramento: outro corte (**> 11 mm**).",
@@ -232,8 +232,8 @@
     "Muito baixa",
     "Muito alta",
     "De metade",
-    "Impossível de dizer",
-    "Certa"
+    "Indefinida sem contraste",
+    "Certa, pelo tamanho"
    ],
    "correta": 0,
    "explicacao": "Anel **≥ 3 mm** íntegro tem valor **negativo** alto (> 90%). Ruptura com **nódulo** no paramétrio: **IIB**. Edema após **biópsia** imita: esperar 7 a 10 dias.",
@@ -396,9 +396,9 @@
    "opcoes": [
     "Sobe nos dois",
     "Não sobe em nenhum",
-    "Só sobe no estômago",
-    "Só sobe na gravidez",
-    "Só sobe em criança"
+    "Só sobe na metástase gástrica",
+    "Só sobe no tumor de Krukenberg bilateral",
+    "Só sobe em mulher após a menopausa"
    ],
    "correta": 0,
    "explicacao": "**Krukenberg**: CA-125 também **sobe**. Razão **CA-125/CEA** baixa favorece **digestivo**. Bilateral, **sólido**. Ver estômago distendido e pedir **endoscopia**.",
@@ -467,9 +467,9 @@
    "enunciado": "Massa anexial sólida com realce lento. É escura em T2 e na difusão de b alto. O escore O-RADS RM independe da curva de realce porque:",
    "opcoes": [
     "O sólido escuro já é 2",
-    "A curva é errada",
-    "Não há contraste",
-    "A lesão é cisto",
+    "A curva não vale na pós-menopausa",
+    "O contraste é dispensado no O-RADS",
+    "A lesão passa a ser considerada cística",
     "O ADC é alto"
    ],
    "correta": 0,
@@ -546,9 +546,9 @@
    "opcoes": [
     "Poupado da biópsia",
     "Submetido a 12 fragmentos",
-    "Operado",
-    "Irradiado",
-    "Tratado com hormônio"
+    "Submetido a prostatectomia",
+    "Encaminhado à radioterapia",
+    "Tratado com bloqueio hormonal"
    ],
    "correta": 0,
    "explicacao": "No braço da **RM**, 28% não fizeram biópsia. Câncer **significativo**: **38%** contra **26%**; menos câncer indolente. Hoje, **densidade do PSA** alta pode indicar biópsia mesmo assim.",
@@ -591,10 +591,10 @@
    "enunciado": "Observe a TC da coleção na próstata. A coleção mede 3 cm. A via preferida de drenagem é:",
    "opcoes": [
     "Pelo reto ou períneo, com US",
-    "Pela uretra às cegas",
-    "Pelo abdome aberto",
-    "Pelo osso",
-    "Só antibiótico"
+    "Pela uretra, com cistoscópio",
+    "Pelo abdome, com laparotomia",
+    "Pelo forame obturador, com TC",
+    "Nenhuma; só antibiótico"
    ],
    "correta": 0,
    "explicacao": "**> 1 a 2 cm**: drenar guiado, ou por ressecção **transuretral**. *Klebsiella* no diabético. Retenção: sonda **suprapúbica**. PSA sobe sem câncer.",
@@ -613,8 +613,8 @@
     "PET com PSMA",
     "PET com FDG",
     "TC de tórax",
-    "Radiografias",
-    "US"
+    "Radiografias do esqueleto",
+    "US transretal"
    ],
    "correta": 0,
    "explicacao": "**PSMA** supera TC com cintilografia no alto risco (**proPSMA**: 92% contra 65% de acurácia). Metástase óssea **densa**. Falso-positivo: costela, gânglio, **Paget**.",

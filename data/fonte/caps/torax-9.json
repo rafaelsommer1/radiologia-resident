@@ -20,7 +20,7 @@
    "enunciado": "Recém-nascido sem sintomas com lesão do pulmão vista no pré-natal. A radiografia é normal. O que fazer?",
    "opcoes": [
     "Angio-TC nos primeiros meses",
-    "Nada; a lesão sumiu",
+    "Nada; a lesão regrediu",
     "Cirurgia no primeiro dia",
     "Broncoscopia",
     "Cintilografia"
@@ -180,7 +180,7 @@
     "Sequestro intralobar; alto",
     "CPAM; alto",
     "Cisto broncogênico; alto",
-    "Neuroblastoma; nenhum"
+    "Neuroblastoma; baixo"
    ],
    "correta": 0,
    "explicacao": "O **extralobar** tem **pleura própria** e veia **sistêmica**: raramente **infecta**, por não ter contato com o ar. Liga-se à **hérnia diafragmática**. **Neuroblastoma** é diferencial abaixo do diafragma.",
@@ -223,10 +223,10 @@
    "enunciado": "Jovem sem sintomas: imagem ramificada de muco junto ao hilo e segmento distal mais escuro. Como o ar chega além do bloqueio?",
    "opcoes": [
     "Pelos poros entre segmentos",
+    "Pela artéria brônquica",
     "Pelo brônquio atrésico",
-    "Pela pleura",
-    "Pelo esôfago",
-    "Pela artéria"
+    "Pela pleura visceral",
+    "Por fístula esofágica"
    ],
    "correta": 0,
    "explicacao": "Na **atresia brônquica**, o muco acumula (**broncocele**) e o segmento **hiperinsufla** por **ventilação colateral**. Excluir **tumor endobrônquico** e aspergilose alérgica, que não têm o segmento escuro isolado.",
@@ -264,7 +264,7 @@
     "Falta do brônquio",
     "Pulmão com muco",
     "Derrame",
-    "Alças de intestino",
+    "Alças de intestino no tórax",
     "Pulmão hiperinsuflado"
    ],
    "correta": 0,
@@ -387,9 +387,9 @@
    "opcoes": [
     "Em 3 a 5 anos",
     "Todo mês",
-    "Nunca mais",
-    "Em 20 anos",
-    "A cada 3 meses"
+    "A cada mês",
+    "Só se houver sintomas",
+    "Em 20 anos"
    ],
    "correta": 0,
    "explicacao": "A **TC** segue a cada **3 a 5 anos**, conforme o **calibre** dos vasos: lesões pequenas podem **crescer**, sobretudo na **gestação** e puberdade. O saco tratado deve **encolher**.",
@@ -493,8 +493,8 @@
     "Colaterais grossas",
     "Metástases",
     "Placas de cálcio",
-    "Gordura",
-    "Nada"
+    "Lipomas intercostais",
+    "Costelas normais e pleura fina"
    ],
    "correta": 0,
    "explicacao": "Na **ausência proximal da artéria pulmonar**, ramos **brônquicos, intercostais** e outros suprem: **pleura serrilhada** e erosão de costelas. A ausência fica no lado **oposto** ao arco. **Embolização** trata a hemoptise.",
@@ -505,9 +505,9 @@
    "opcoes": [
     "Anéis completos da traqueia",
     "Fístula com o esôfago",
-    "Traqueia dupla",
-    "Pólipo",
-    "Corpo estranho"
+    "Bifurcação dupla da traqueia",
+    "Papiloma da laringe",
+    "Corpo estranho aspirado"
    ],
    "correta": 0,
    "explicacao": "No **sling**, a **pulmonar esquerda** nasce da **direita** e passa **atrás da traqueia**. **Anéis completos** causam estenose longa. É o único anel que marca o esôfago pela **frente**.",

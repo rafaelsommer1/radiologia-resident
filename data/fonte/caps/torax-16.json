@@ -140,8 +140,8 @@
     "Granulomas unidos",
     "Hemorragia",
     "Tumor com halo",
-    "Pus",
-    "Muco"
+    "Pus em alvéolos",
+    "Muco espessado"
    ],
    "correta": 0,
    "explicacao": "O sinal da **galáxia** é a soma de **granulomas** que se juntam no centro. Também em **tuberculose** e silicose. O sinal do **aglomerado** tem micronódulos que **não** se unem.",
@@ -186,8 +186,8 @@
     "Pouca reserva do pulmão",
     "O fungo é invasivo",
     "A massa é maligna",
-    "O sangue não coagula",
-    "A cavidade é contagiosa"
+    "O paciente tem coagulopatia",
+    "A cavidade é contagiosa na abertura"
    ],
    "correta": 0,
    "explicacao": "O **aspergiloma** é causa importante de morte na forma fibrótica. **Embolização** controla o sangramento; antifúngico ajuda pouco. **Hipertensão pulmonar** soma risco.",
@@ -225,7 +225,7 @@
     "PET com glicose",
     "Radiografia",
     "Enzima conversora",
-    "Densitometria",
+    "Broncoscopia visual",
     "Espirometria"
    ],
    "correta": 0,
@@ -317,8 +317,8 @@
     "Surfactante",
     "Pus espesso",
     "Sangue",
-    "Ferro",
-    "Tumor"
+    "Hemossiderina",
+    "Células neoplásicas"
    ],
    "correta": 0,
    "explicacao": "A **silicoproteinose** surge em **meses a 5 anos** de exposição **maciça**. Imagem igual à **proteinose alveolar**. Prognóstico ruim. **Lavagem** do pulmão pode ajudar.",
@@ -354,10 +354,10 @@
    "enunciado": "Mineiro com silicose e dedos frios, com pele endurecida. O que a sílica pode ter favorecido?",
    "opcoes": [
     "Esclerose sistêmica",
-    "Hipotireoidismo",
-    "Gota",
-    "Diabetes",
-    "Psoríase"
+    "Hipotireoidismo primário",
+    "Gota tofácea",
+    "Diabetes tipo 1",
+    "Psoríase cutânea"
    ],
    "correta": 0,
    "explicacao": "A sílica aumenta **tuberculose, câncer de pulmão, DPOC** e doenças **autoimunes**: **esclerose** (Erasmus), artrite reumatoide, lúpus. Também doença **renal**.",
@@ -422,7 +422,7 @@
     "Placa",
     "Mesotelioma",
     "Empiema",
-    "Gordura"
+    "Gordura extrapleural"
    ],
    "correta": 0,
    "explicacao": "O **espessamento difuso** acomete a pleura **visceral**, une os folhetos e **restringe**. A **placa** poupa o seio e não une. **Nódulos**, mais de **1 cm** e pleura do **mediastino**: mesotelioma.",
@@ -445,10 +445,10 @@
    "enunciado": "Homem que trabalhou com telhas: fibrose nas bases, linhas curvas paralelas à pleura e placas. Que exposição mínima costuma ser necessária para a fibrose?",
    "opcoes": [
     "Intensa e prolongada",
-    "Uma única vez",
-    "Morar perto por um mês",
-    "Uma semana",
-    "Nenhuma; é genética"
+    "Única e curta",
+    "Residência próxima por um mês",
+    "De uma semana",
+    "Nenhuma; depende só do gene"
    ],
    "correta": 0,
    "explicacao": "A **asbestose** depende da **dose**; o **mesotelioma** pode surgir com dose **baixa**. TC parecida com **PIU**: as **placas** e faixas ajudam. Sem tratamento específico.",
@@ -458,7 +458,7 @@
    "enunciado": "Observe a radiografia lida como 2/2 s/s. O que mede o número e o que descrevem as letras?",
    "opcoes": [
     "Profusão; forma",
-    "Idade; sexo",
+    "Extensão; gravidade",
     "Lobo; lado",
     "Tempo; dose",
     "Função; sintomas"
@@ -479,9 +479,9 @@
    "opcoes": [
     "Seguir por pelo menos 3 anos",
     "Alta",
-    "Quimioterapia",
+    "Quimioterapia empírica",
     "Retirar a pleura",
-    "Corticoide para sempre"
+    "Corticoide por tempo indefinido"
    ],
    "correta": 0,
    "explicacao": "O **derrame benigno** é a manifestação mais **precoce** (em **10 a 20 anos**) e é de **exclusão**. Pode ser hemorrágico e repetir. **Mesotelioma** pode aparecer depois: vigiar.",
@@ -492,7 +492,7 @@
    "opcoes": [
     "Mais que somados",
     "Apenas somados",
-    "O fumo protege",
+    "O fumo reduz o depósito de fibras",
     "Só o fumo conta",
     "Só o asbesto conta"
    ],

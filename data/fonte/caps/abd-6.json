@@ -34,7 +34,7 @@
    "opcoes": [
     "Antiespasmódico",
     "Diurético",
-    "Mais água",
+    "Contraste oral neutro",
     "Sedação",
     "Bloqueador beta"
    ],
@@ -48,7 +48,7 @@
     "Enteróclise",
     "Defecografia",
     "Colonografia",
-    "Cine simples",
+    "Cine sem contraste",
     "Colangio-RM"
    ],
    "correta": 0,
@@ -73,7 +73,7 @@
    "opcoes": [
     "Parede grossa",
     "Líquido",
-    "Gordura",
+    "Calcificação",
     "Realce",
     "Fístula"
    ],
@@ -101,7 +101,7 @@
     "Fibrose na muscular",
     "Cálcio",
     "Ferro",
-    "Gás"
+    "Gás na submucosa"
    ],
    "correta": 0,
    "explicacao": "Com **fat-sat**, o que brilha é **edema**: atividade. Sem fat-sat, a **gordura** crônica também é clara. Entra no índice **MaRIA** com úlcera, realce e espessura.",
@@ -172,9 +172,9 @@
    "opcoes": [
     "Ajudar pouco",
     "Curar",
-    "Piorar a febre",
+    "Reverter em 3 meses",
     "Abrir em dias",
-    "Substituir a cirurgia sempre"
+    "Dispensar a cirurgia"
    ],
    "correta": 0,
    "explicacao": "**Fibrose**: escura em T2, realce **tardio**. Tratar com **dilatação** (< 5 cm) ou **cirurgia**. Quase sempre há inflamação junto: discutir em equipe.",
@@ -184,8 +184,8 @@
    "enunciado": "Crohn com coleção de 3 cm: borda que realça e centro que brilha na difusão, com ADC baixo. O centro é:",
    "opcoes": [
     "Pus",
-    "Água",
-    "Gordura",
+    "Líquido estéril",
+    "Gordura mesentérica",
     "Sangue velho",
     "Gás"
    ],
@@ -199,7 +199,7 @@
     "Doença pode estar ativa sem sintoma",
     "O sintoma é obrigatório",
     "O biológico altera a imagem",
-    "A calprotectina é inútil",
+    "A calprotectina dispensa confirmação",
     "Todo ano é obrigatório"
    ],
    "correta": 0,
@@ -210,10 +210,10 @@
    "enunciado": "RM do reto com T2 feito só no plano axial do corpo. O tumor é inclinado. O erro pode ser:",
    "opcoes": [
     "Falsear a invasão da gordura",
-    "Não ver o fígado",
+    "Ocultar a artéria ilíaca",
     "Apagar o tumor",
-    "Trocar reto por bexiga",
-    "Perder o ânus"
+    "Simular necrose do tumor",
+    "Simular tipo mucinoso"
    ],
    "correta": 0,
    "explicacao": "O T2 fino (3 mm) deve ser **perpendicular** ao tumor. Corte oblíquo **borra** a muscular e **superestima** T3. Gadolínio não é obrigatório.",
@@ -275,10 +275,10 @@
    "enunciado": "Câncer de reto baixo: linfonodo de 8 mm no obturador esquerdo. Pela ESGAR 2026, ele é:",
    "opcoes": [
     "Suspeito",
-    "Normal",
+    "Normal pelo tamanho",
     "Metástase em M1",
     "Alvo do RECIST",
-    "Ignorado"
+    "Reacional"
    ],
    "correta": 0,
    "explicacao": "**Laterais** (obturador e ilíaco **interno**): **≥ 7 mm** é suspeito. Aumentam recidiva **lateral**. **Reforço** de dose ou retirada. Reestadiar após tratamento.",
@@ -302,9 +302,9 @@
    "opcoes": [
     "Dizer se há doença no paciente",
     "Listar todos com a medida",
-    "Só contar",
+    "Somar os três em N2",
     "Só medir",
-    "Não citar linfonodos"
+    "Omitir os duvidosos"
    ],
    "correta": 0,
    "explicacao": "A categoria **cN** é por **paciente** (positiva ou não), pois a correlação linfonodo a linfonodo é **fraca**. Dar grau de **certeza** e citar **laterais** à parte.",
@@ -327,7 +327,7 @@
    "enunciado": "Paciente em watch-and-wait após câncer de reto. No 8º mês, surge foco claro na difusão de b alto no local da cicatriz. A conduta é:",
    "opcoes": [
     "Endoscopia e biópsia",
-    "Alta",
+    "Manter o intervalo de controle",
     "Quimioterapia",
     "RM em 1 ano",
     "PET e observar"
@@ -354,8 +354,8 @@
    "opcoes": [
     "Metástase a distância",
     "Fístula",
-    "Diverticulite",
-    "Trombose da aorta",
+    "Invasão da próstata",
+    "Trombose da veia porta",
     "Incontinência"
    ],
    "correta": 0,
@@ -408,7 +408,7 @@
     "Colostomia",
     "Seton definitivo",
     "Amputação",
-    "Só corticoide"
+    "Antibiótico por 30 dias"
    ],
    "correta": 0,
    "explicacao": "**Interesfincteriana**: a mais comum (cerca de metade ou mais). **Fistulotomia** com baixo risco. **Transesfincteriana** alta: evitar cortar; usar **seton** ou retalho.",
@@ -447,7 +447,7 @@
     "12 horas",
     "3 horas",
     "9 horas",
-    "Não se usa relógio"
+    "1 hora"
    ],
    "correta": 0,
    "explicacao": "Em **litotomia**: **12 h** é a frente; **6 h**, atrás; **3 h**, a **esquerda** do paciente. **Goodsall**: externo atrás costuma abrir às **6 h**.",
@@ -457,10 +457,10 @@
    "enunciado": "Laudo de fístula anal com base no consenso ESGAR 2020 (Halligan). Que item não pode faltar?",
    "opcoes": [
     "Local do orifício interno",
-    "Volume do reto",
-    "Peso da próstata",
-    "Densidade do osso",
-    "PSA"
+    "Volume do reto cheio",
+    "Volume da próstata",
+    "Densidade do sacro",
+    "Contagem de linfonodos"
    ],
    "correta": 0,
    "explicacao": "O consenso, com **53** afirmações, trata de técnica e **laudo**: tipo, **orifício interno** (relógio e altura), extensões, **abscesso** e estado do **esfíncter**.",
@@ -471,8 +471,8 @@
    "opcoes": [
     "Nível da obstrução",
     "Grau do tumor",
+    "Grau histológico",
     "Metástase no pulmão",
-    "Função do pâncreas",
     "Sangramento"
    ],
    "correta": 0,
@@ -490,9 +490,9 @@
    "enunciado": "Observe a RM pós-contraste do tumor do duodeno. Para o cirurgião, a mesma fase deve responder sobre:",
    "opcoes": [
     "Vasos mesentéricos",
-    "Motilidade",
-    "Bile",
-    "Ureter",
+    "Motilidade da alça",
+    "Função da vesícula",
+    "Obstrução do ureter",
     "Baço acessório"
    ],
    "correta": 0,
@@ -510,10 +510,10 @@
    "enunciado": "Observe a difusão do tumor do duodeno. Alça vizinha vazia também brilha em b alto. Para não errar, comparar com:",
    "opcoes": [
     "T2 e pós-contraste",
-    "Radiografia",
+    "Colangio-RM isolada",
     "T1 sem contraste só",
     "TC de tórax",
-    "PET antigo"
+    "TC sem contraste"
    ],
    "correta": 0,
    "explicacao": "A **difusão** é sensível a tumor, inflamação, **abscesso** e linfonodo, mas mucosa **colabada** brilha. Conferir **ADC** e anatomia.",

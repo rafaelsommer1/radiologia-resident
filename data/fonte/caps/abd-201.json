@@ -42,7 +42,7 @@
     "Acima de 1 cm",
     "Acima de 2 cm",
     "Só acima de 10 cm",
-    "Não sangra"
+    "O tamanho não influencia"
    ],
    "correta": 0,
    "explicacao": "**Gordura** visível (< **-10 UH**) = **angiomiolipoma**. Risco maior: **> 4 cm**, aneurisma **≥ 5 mm**, gravidez, esclerose **tuberosa**. Tratar por **embolização** ou everolimo.",
@@ -192,7 +192,7 @@
     "A",
     "As duas",
     "Nenhuma",
-    "Só com biópsia se sabe"
+    "Impossível separar sem biópsia"
    ],
    "correta": 0,
    "explicacao": "**Papilífero**: hipovascular, homogêneo, **progressivo**, às vezes bilateral. Hemossiderina escurece. **A** sugere angiomiolipoma **pobre** em gordura. Cuidado com realce **< 20 UH**.",
@@ -264,7 +264,7 @@
     "Exclui câncer",
     "Indica angiomiolipoma",
     "Dispensa seguimento",
-    "Prova metástase"
+    "Comprova metástase"
    ],
    "correta": 0,
    "explicacao": "O **ccLS** (1 a 5) estima **células claras**: 4 e 5, provável; **1 e 2**, improvável. Escore alto **cresce** mais rápido. Vale para massa **T1** sólida e sem gordura.",
@@ -340,8 +340,8 @@
    "opcoes": [
     "TC de bruços",
     "TC com contraste oral",
-    "Radiografia",
-    "Esperar 1 mês",
+    "Radiografia em ortostase",
+    "TC de baixa dose em 1 mês",
     "US de rim"
    ],
    "correta": 0,
@@ -366,8 +366,8 @@
    "opcoes": [
     "Provável cálculo",
     "Aneurisma",
-    "Gordura",
-    "Tumor",
+    "Gordura do seio",
+    "Tumor hipervascular",
     "Fluxo turbulento"
    ],
    "correta": 0,
@@ -391,10 +391,10 @@
    "enunciado": "Observe a TC com cálculo coraliforme e cálices cheios de material escuro. O material nos cálices é feito de:",
    "opcoes": [
     "Macrófagos com gordura",
-    "Pus líquido simples",
-    "Urina",
-    "Sangue",
-    "Tumor"
+    "Pus com cristais",
+    "Urina concentrada",
+    "Coágulos",
+    "Células tumorais"
    ],
    "correta": 0,
    "explicacao": "**Xantogranulomatosa**: **pata de urso**, rim sem função, **Proteus**. Imita tumor. Pode fistular para **pele**, psoas e cólon. **Nefrectomia**. Falta gordura **negativa** visível em geral.",
@@ -433,8 +433,8 @@
     "O segundo mata mais",
     "O primeiro mata mais",
     "Os dois são iguais",
-    "O gás é artefato",
-    "Só muda o antibiótico"
+    "O gás é artefato do contraste",
+    "Só muda a escolha do antibiótico"
    ],
    "correta": 0,
    "explicacao": "**Pielite** enfisematosa (coletor): desobstruir. **Pielonefrite** enfisematosa (parênquima): **dreno** e antibiótico; nefrectomia se falha. **Huang** classifica de 1 a 4.",
@@ -444,10 +444,10 @@
    "enunciado": "Observe a TC com área do rim sem realce. A LDH está muito alta. O anel fino que realça na borda do córtex aparece, em geral:",
    "opcoes": [
     "Após horas a dias",
-    "No 1º minuto",
+    "No primeiro minuto",
     "Só após 1 ano",
-    "Antes da dor",
-    "Só sem contraste"
+    "Antes do início da dor",
+    "Só na fase sem contraste"
    ],
    "correta": 0,
    "explicacao": "O **anel cortical** vem das artérias da **cápsula** e surge a partir de cerca de **8 h**. Ausência não exclui infarto **recente**. **Pielonefrite**: estrias, febre, urina alterada.",
@@ -478,7 +478,7 @@
    "opcoes": [
     "Balão sem stent",
     "Stent",
-    "Nefrectomia",
+    "Nefrectomia parcial",
     "Corticoide",
     "Só diurético"
    ],
@@ -491,9 +491,9 @@
    "opcoes": [
     "Antes desse ponto",
     "Depois desse ponto",
-    "Na veia",
-    "No ureter",
-    "Na aorta torácica só"
+    "Na veia renal",
+    "Na junção ureteropélvica",
+    "Na artéria do outro rim"
    ],
    "correta": 0,
    "explicacao": "**Tardus-parvus**: aceleração **> 70 ms**, resistência baixa. Na própria estenose: velocidade **> 180 a 200 cm/s** e razão renal-aorta **> 3,5**. Estenose de **aorta** dá os dois lados.",

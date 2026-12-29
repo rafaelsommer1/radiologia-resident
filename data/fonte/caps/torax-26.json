@@ -65,8 +65,8 @@
     "Não; é colapso",
     "Sim; é derrame",
     "Sim; é empiema",
-    "Não; é normal",
-    "Sim; é hemotórax"
+    "Não; é variante normal",
+    "Sim; é hemotórax traumático"
    ],
    "correta": 0,
    "explicacao": "Desvio para o **mesmo** lado: **atelectasia** (tampão, tumor, tubo mal colocado), **pneumonectomia** ou agenesia. Para o **outro** lado: **derrame**. O **US** confirma antes de qualquer punção."
@@ -126,7 +126,7 @@
     "Dreno grosso obrigatório",
     "Cirurgia imediata",
     "Agulha em todos",
-    "Internar por 10 dias"
+    "Internar com oxigênio por 10 dias"
    ],
    "correta": 0,
    "explicacao": "A decisão vem dos **sintomas** e do **risco**, não só do **tamanho**. Pouco sintomático: **conservador**. Outros: válvula de **Heimlich** ambulatorial, agulha, dreno. Instável: **descomprimir**.",
@@ -137,9 +137,9 @@
    "opcoes": [
     "A borda ficaria reta",
     "A borda subiria mais",
-    "O seio abriria",
-    "O coração sumiria",
-    "Nada"
+    "O seio ficaria livre",
+    "A cúpula sumiria dos dois lados",
+    "Nada; o menisco se mantém"
    ],
    "correta": 0,
    "explicacao": "O **menisco** surge pela pressão negativa. **Hidropneumotórax** tem **nível reto**. **Deitado**, o derrame vira **véu**. **Subpulmonar** eleva o diafragma aparente.",
@@ -229,10 +229,10 @@
    "enunciado": "Observe a coleção em lente. O dreno saiu com pouco líquido por causa de septos. Que opção vem antes da cirurgia?",
    "opcoes": [
     "Fibrinolítico com DNase",
-    "Corticoide",
-    "Diurético",
+    "Corticoide intrapleural",
+    "Diurético em dose alta",
     "Talco",
-    "Lavagem do pulmão"
+    "Lavagem broncoalveolar"
    ],
    "correta": 0,
    "explicacao": "**Alteplase com DNase** pela pleura reduz necessidade de cirurgia (MIST2). O **US** mostra os **septos** melhor que a TC. **Decorticação** se falhar.",
@@ -291,7 +291,7 @@
     "Descomprimir já",
     "Esperar a radiografia",
     "TC",
-    "Diurético",
+    "Diurético venoso",
     "Soro e observar"
    ],
    "correta": 0,
@@ -453,7 +453,7 @@
    "enunciado": "Mulher com massa sólida do ovário, ascite e derrame à direita. A massa é fibroma. O que ocorre após a retirada?",
    "opcoes": [
     "Tudo some",
-    "Nada muda",
+    "O derrame persiste",
     "O derrame aumenta",
     "Surge metástase",
     "É preciso quimioterapia"

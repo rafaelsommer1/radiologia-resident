@@ -34,10 +34,10 @@
    "enunciado": "Observe a US do piloro. O bebê tem 5 semanas e a gasometria mostra pH de 7,55. O que vem antes da cirurgia?",
    "opcoes": [
     "Corrigir sais e volume",
-    "Operar em 1 hora",
-    "Dar leite",
+    "Operar na mesma hora",
+    "Alimentar por sonda",
     "Seriografia",
-    "Endoscopia"
+    "Endoscopia para confirmar"
    ],
    "correta": 0,
    "explicacao": "A estenose é urgência **clínica**, não cirúrgica. A **alcalose** com cloro e potássio baixos aumenta risco de **apneia** na anestesia. Soro com cloreto; operar após corrigir.",
@@ -107,8 +107,8 @@
    "opcoes": [
     "Esvaziar o estômago",
     "Dar mamadeira",
-    "Dar laxante",
-    "Deitar de costas",
+    "Induzir o vômito",
+    "Decúbito dorsal por 1 hora",
     "Repetir em 1 hora"
    ],
    "correta": 0,
@@ -207,7 +207,7 @@
     "Virar hérnia",
     "Causar volvo do ceco",
     "Causar varizes",
-    "Dar icterícia sempre"
+    "Comprimir a veia renal"
    ],
    "correta": 0,
    "explicacao": "A **duplicação gástrica** pode ter mucosa ácida ou **pancreática**: úlcera, sangramento, pancreatite. Fica na **grande curvatura** e em geral não se **comunica**. Ressecar.",
@@ -256,10 +256,10 @@
    "enunciado": "Criança com dor alta, faz força mas não vomita, e a sonda não passa. Por que ela não consegue vomitar?",
    "opcoes": [
     "A cárdia está torcida",
+    "O estômago esvaziou para o duodeno",
     "O piloro está aberto",
-    "O estômago está vazio",
     "O esôfago é curto",
-    "Há paralisia"
+    "O diafragma está paralisado"
    ],
    "correta": 0,
    "explicacao": "A tríade de **Borchardt** é do volvo **gástrico** agudo: a junção com o esôfago está **ocluída**. Radiografia: estômago enorme. Risco de **necrose**.",
@@ -269,9 +269,9 @@
    "enunciado": "Volvo gástrico em menina de 6 anos. A TC mostra o baço na pelve. O que liga os dois achados?",
    "opcoes": [
     "Ligamentos frouxos",
-    "Pancreatite",
-    "Infecção viral",
-    "Trauma",
+    "Mesentério curto",
+    "Mononucleose",
+    "Infarto esplênico prévio",
     "Linfoma"
    ],
    "correta": 0,
@@ -283,9 +283,9 @@
    "opcoes": [
     "Até 24 horas",
     "Até 2 horas",
-    "Uma semana",
-    "Um mês",
-    "Não retirar"
+    "Até 72 horas",
+    "Até 7 dias",
+    "Até 30 dias, se progredir"
    ],
    "correta": 0,
    "explicacao": "**Moeda** no esôfago sem sintoma pode esperar até **24 h**; muitas passam: repetir a imagem **antes**. Saliva escorrendo ou falta de ar: já. Sempre excluir o **halo** de bateria.",
@@ -295,10 +295,10 @@
    "enunciado": "Radiografia de criança: disco com anel interno mais claro na borda. O residente laudou moeda. Qual incidência corrige o erro?",
    "opcoes": [
     "Perfil",
-    "Expiração",
-    "Decúbito",
+    "Frontal em expiração",
+    "Decúbito com raios horizontais",
     "Oblíqua do abdome",
-    "Panorâmica"
+    "Frontal em ortostase"
    ],
    "correta": 0,
    "explicacao": "No **perfil**, a bateria tem **degrau** entre os dois polos. Na frontal, o **halo** exige ampliar a imagem. Trocar bateria por moeda atrasa e pode **matar**.",
@@ -336,7 +336,7 @@
     "Traqueia",
     "Aorta descendente",
     "Coluna",
-    "Medula",
+    "Corpo vertebral",
     "Ducto torácico"
    ],
    "correta": 0,
@@ -348,9 +348,9 @@
    "opcoes": [
     "Endoscopia já",
     "Esperar sair",
-    "Laxante em casa",
+    "Laxante e reavaliação em 48 h",
     "Radiografia em 2 semanas",
-    "TC em 1 mês"
+    "TC para confirmar a posição"
    ],
    "correta": 0,
    "explicacao": "**Vários ímãs** ao alcance da endoscopia: **retirar**, antes que passem. No delgado sem sintoma: radiografias **seriadas**; se param ou há dor, cirurgia. RM **proibida**.",
@@ -374,9 +374,9 @@
    "opcoes": [
     "Cirurgia",
     "Coca-Cola por sonda",
-    "Corticoide",
-    "Quimioterapia",
-    "Litotripsia"
+    "Procinético por 8 semanas",
+    "Antifúngico",
+    "Litotripsia endoscópica"
    ],
    "correta": 0,
    "explicacao": "O **tricobezoar** não se dissolve, e a retirada por endoscopia costuma **falhar**. **Gastrotomia**. **Fitobezoar** pode responder a refrigerante de cola. Apoio **psiquiátrico** evita recidiva.",
@@ -473,8 +473,8 @@
     "Alertar para maus-tratos",
     "Aceitar a história",
     "Pedir só coagulograma",
-    "Laudar tumor",
-    "Marcar retorno"
+    "Atribuir a coagulopatia",
+    "Atribuir a tumor do duodeno"
    ],
    "correta": 0,
    "explicacao": "Queda baixa não explica. Sugerir **inventário ósseo** e busca de lesão em pâncreas, **fígado** e cabeça. Causas aceitas: **guidão**, cinto, distúrbio da **coagulação**, biópsia.",
@@ -500,7 +500,7 @@
     "Cauda do baço",
     "Adrenal",
     "Bexiga",
-    "Reto"
+    "Ureter distal"
    ],
    "correta": 0,
    "explicacao": "A compressão contra a **coluna** lesa o **colo** do pâncreas. O **ducto** decide a conduta: **colangio-RM**. Ver também fratura de **Chance** em L1 a L3.",
@@ -531,9 +531,9 @@
    "opcoes": [
     "Medida sem obstrução",
     "Síndrome confirmada",
-    "Cirurgia indicada",
-    "Trombose",
-    "Aneurisma"
+    "Indicação de gastrojejunostomia",
+    "Trombose da artéria mesentérica",
+    "Aneurisma da aorta"
    ],
    "correta": 0,
    "explicacao": "A **síndrome** exige **sintomas** e estômago e duodeno **dilatados** até o cruzamento. Medidas (**≤ 22 a 25°** e **≤ 8 mm**) ocorrem em **magros** normais.",
@@ -578,8 +578,8 @@
     "Gordura do mesentério",
     "Massa do músculo",
     "Ferro",
-    "Água",
-    "Cálcio"
+    "Água corporal",
+    "Cálcio ósseo"
    ],
    "correta": 0,
    "explicacao": "Ganhar peso reabre o **ângulo**. Se a sonda não passa, nutrição pela **veia**. Falha após semanas: **duodenojejunostomia**. Cuidar de **realimentação** e da causa.",

@@ -33,10 +33,10 @@
    "enunciado": "Bebê com língua grande e um lado do corpo maior. Até que idade a US a cada 3 meses e a alfafetoproteína buscam hepatoblastoma?",
    "opcoes": [
     "Cerca de 4 anos",
-    "3 meses",
-    "12 anos",
-    "18 anos",
-    "Só ao nascer"
+    "Até 1 ano",
+    "Até 6 meses",
+    "Até 12 anos",
+    "Até 18 anos"
    ],
    "correta": 0,
    "explicacao": "**Beckwith-Wiedemann**: fígado até cerca de **4 anos** e **Wilms** até 7 a 8. Outros riscos: **peso muito baixo**, **polipose** (*APC*), trissomia 18.",
@@ -61,8 +61,8 @@
     "Valor possível na idade",
     "Hepatoblastoma certo",
     "Metástase",
-    "Hepatite",
-    "Atresia biliar"
+    "Hepatite neonatal",
+    "Erro de coleta"
    ],
    "correta": 0,
    "explicacao": "Ao nascer, chega a dezenas de **milhares** e cai até cerca de 8 meses a 1 ano. Comparar com **tabela** por idade e **repetir**: queda favorece benigno; subida, tumor.",
@@ -72,9 +72,9 @@
    "enunciado": "Hepatoblastoma ressecável no fígado. A TC de tórax acha três nódulos de 6 mm. Isso muda:",
    "opcoes": [
     "O risco e a quimioterapia",
-    "Nada",
-    "A indicação de vacina",
-    "O nome do tumor",
+    "Nada, pois são pequenos",
+    "A classificação histológica",
+    "A indicação de biópsia pulmonar",
     "O PRETEXT de I para II"
    ],
    "correta": 0,
@@ -124,10 +124,10 @@
    "enunciado": "Hepatoblastoma com três nódulos em setores separados. Após quimioterapia, dois somem na TC. Por que o cirurgião ainda se preocupa com esses locais?",
    "opcoes": [
     "Pode haver célula viva",
-    "São cicatriz sempre",
+    "São sempre cicatriz estéril",
     "Viram hemangioma",
-    "São cistos",
-    "São vasos"
+    "São cistos residuais",
+    "São pseudolesões de perfusão"
    ],
    "correta": 0,
    "explicacao": "**F+** (multifocal): nódulo que **some** pode ter doença. Tende-se a retirar toda a área ou **transplantar**. RM com **gadoxetato** acha focos pequenos.",
@@ -251,7 +251,7 @@
     "Produz TSH",
     "Bloqueia o iodo",
     "Destrói a tireoide",
-    "Imita o hormônio"
+    "Imita o TSH no receptor"
    ],
    "correta": 0,
    "explicacao": "A **deiodinase tipo 3** degrada T4 e T3: hipotireoidismo por **consumo**, com dano ao **cérebro**. Dose **alta** de hormônio até o tumor regredir. Dosar em todo caso **difuso**.",
@@ -274,10 +274,10 @@
    "enunciado": "Hemangiomas hepáticos infantis múltiplos com sintomas. Antes de iniciar propranolol, qual risco orientar à família?",
    "opcoes": [
     "Hipoglicemia em jejum",
-    "Cegueira",
-    "Surdez",
-    "Cálculo renal",
-    "Hipertireoidismo"
+    "Taquicardia em repouso",
+    "Hipertensão arterial",
+    "Hipertireoidismo",
+    "Hiperglicemia"
    ],
    "correta": 0,
    "explicacao": "**Propranolol** é a 1ª linha. Dar **com** alimentação e parar se não come. Também **bradicardia** e broncoespasmo. Não funciona no **congênito**. Sem sintoma: seguir.",
@@ -289,8 +289,8 @@
     "Cinco",
     "Um",
     "Dois",
-    "Vinte",
-    "Cinquenta"
+    "Dez",
+    "Vinte"
    ],
    "correta": 0,
    "explicacao": "**Cinco ou mais** na pele: US do **fígado**. Se há lesões: função da **tireoide** e coração. Um hemangioma só, mesmo grande, não é a mesma indicação.",
@@ -335,8 +335,8 @@
     "Não acelera",
     "Dobra a velocidade",
     "Cura em 1 mês",
-    "Causa câncer",
-    "Só age na menina"
+    "Aumenta o risco de câncer",
+    "Só funciona em meninas"
    ],
    "correta": 0,
    "explicacao": "O **congênito** (GLUT-1 negativo) involui **sozinho**. Tratar as **complicações**: insuficiência cardíaca, plaquetas baixas. Diferente do **infantil**, que responde a propranolol.",
@@ -346,10 +346,10 @@
    "enunciado": "Menino de 15 meses com massa de cistos no fígado, com septos, sem elevação real da alfafetoproteína. Por que retirar, se é benigno?",
    "opcoes": [
     "Pode virar sarcoma",
-    "Sempre rompe",
-    "Dá metástase",
-    "É infeccioso",
-    "Dá hepatite"
+    "Rompe em quase todos os casos",
+    "Dá metástase pulmonar",
+    "Infecta com frequência",
+    "Obstrui a via biliar sempre"
    ],
    "correta": 0,
    "explicacao": "O **hamartoma mesenquimal** é raro virar **sarcoma embrionário** (alteração em 19q13). Cistos sem comunicação com ductos. Alfafetoproteína pode subir **pouco**.",
@@ -362,7 +362,7 @@
     "Hepatoblastoma tardio",
     "Hemangioma gigante",
     "Abscesso por fungo",
-    "Cisto"
+    "Cisto simples infectado"
    ],
    "correta": 0,
    "explicacao": "**Adenomas** surgem na **glicogenose I** e em **shunt** congênito, e no uso de anabolizantes. Podem **sangrar** ou virar **CHC**. RM **anual**; controle da dieta reduz.",
@@ -405,9 +405,9 @@
    "enunciado": "Triagem neonatal com galactose alta, sem defeito de enzima. US: ligação de 3 mm entre porta e veia hepática dentro do fígado. A conduta inicial é:",
    "opcoes": [
     "Seguir; pode fechar só",
-    "Transplante",
+    "Transplante de fígado",
     "Embolizar já",
-    "Cirurgia de Kasai",
+    "Portoenterostomia",
     "Dieta por toda a vida"
    ],
    "correta": 0,
@@ -433,8 +433,8 @@
     "Estreitamento por colaterais",
     "Fístula com o duodeno",
     "Cisto do colédoco",
-    "Fístula",
-    "Verme"
+    "Colangiocarcinoma hilar",
+    "Agenesia do ducto comum"
    ],
    "correta": 0,
    "explicacao": "**Biliopatia portal**: colaterais comprimem o **colédoco**. O sangramento por **varizes** é bem tolerado, pois o fígado funciona. Crescimento e atenção podem ser afetados.",

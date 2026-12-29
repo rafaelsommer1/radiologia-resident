@@ -183,8 +183,8 @@
     "Acalasia",
     "Barrett",
     "Candidíase",
-    "Varizes",
-    "Zenker"
+    "Leiomiossarcoma",
+    "Esclerodermia"
    ],
    "correta": 0,
    "explicacao": "**Leiomiomatose difusa** com **Alport** (***COL4A5/A6***). Também em vulva e traqueia. TC: parede **muito** espessa. Família: triagem.",
@@ -233,10 +233,10 @@
    "enunciado": "Homem sente algo subir à boca ao tossir e o engole de volta. A urgência vem do risco de:",
    "opcoes": [
     "Asfixia",
-    "Embolia",
-    "Sepse",
-    "Volvo",
-    "Hemólise"
+    "Embolia tumoral",
+    "Aspiração crônica",
+    "Perfuração",
+    "Hemorragia maciça"
    ],
    "correta": 0,
    "explicacao": "Pólipo **pediculado** pode cair na **laringe**. Em uma revisão, **7 de 11** não tratados morreram assim (Ferrari, 2021). Não adiar a retirada.",
@@ -280,8 +280,8 @@
    "opcoes": [
     "Nódulo sólido",
     "Centro gorduroso",
-    "Muco",
-    "Linfonodo distante",
+    "Linfonodo cervical",
+    "Muco de superfície",
     "Epitélio"
    ],
    "correta": 0,
@@ -338,10 +338,10 @@
    "enunciado": "Endoscopia: lesão verrucosa de 4 mm no terço distal, com biópsia de epitélio escamoso em dedos. A conduta é:",
    "opcoes": [
     "Retirar e pronto",
-    "Esofagectomia",
-    "Radioterapia",
-    "PET",
-    "Controle mensal"
+    "Mucosectomia ampliada",
+    "Radiofrequência",
+    "PET-CT",
+    "Controle em 3 meses"
    ],
    "correta": 0,
    "explicacao": "**Papiloma**: o mais comum das lesões **mucosas** benignas. Ligado a refluxo e, às vezes, HPV. **Múltiplos**: papilomatose. Grande: excluir **verrucoso**.",
@@ -377,7 +377,7 @@
    "enunciado": "Laudo sugere \"candidíase\" por nódulos redondos de 3 mm em homem de 75 anos sem queixas. O que contraria a hipótese?",
    "opcoes": [
     "Falta de sintoma e forma redonda",
-    "Idade",
+    "Idade avançada",
     "Terço médio",
     "Tamanho pequeno",
     "Número de lesões por segmento"
@@ -405,8 +405,8 @@
     "Mucosa gástrica",
     "Metaplasia por refluxo",
     "Carcinoma",
-    "Tireoide",
-    "Hifas"
+    "Tireoide ectópica",
+    "Glicogênio em excesso"
    ],
    "correta": 0,
    "explicacao": "**Inlet patch**: comum (até **10%**). Pode fazer **ácido**, membrana e estenose altas. No bário: depressão com bordas rasas à **direita**.",
@@ -416,9 +416,9 @@
    "enunciado": "A TC mostra lesão lisa de 2,5 cm no esôfago. Para decidir entre retirar por endoscopia ou cirurgia, falta saber:",
    "opcoes": [
     "A camada de origem",
-    "A idade",
+    "O grau de disfagia",
     "O SUV",
-    "O tipo sanguíneo",
+    "O calibre da luz",
     "A densidade exata"
    ],
    "correta": 0,
@@ -429,10 +429,10 @@
    "enunciado": "Leiomioma de 6 cm com disfagia. O cirurgião propõe enucleação. A vantagem sobre a ressecção é:",
    "opcoes": [
     "Manter o esôfago",
-    "Margem larga",
+    "Dar margem de 5 cm",
     "Tirar linfonodos",
-    "Evitar anestesia",
-    "Tratar refluxo"
+    "Dispensar seguimento",
+    "Tratar o refluxo junto"
    ],
    "correta": 0,
    "explicacao": "**Enucleação** toracoscópica ou robótica: abre o músculo e tira o nódulo **sem** abrir a mucosa. Testar vazamento depois.",
@@ -457,8 +457,8 @@
     "Mostrar forma de massa",
     "Mostrar cálcio",
     "Reduzir ruído",
-    "Mostrar peristalse",
-    "Medir ácido"
+    "Reduzir o artefato respiratório",
+    "Mostrar o plano mucoso"
    ],
    "correta": 0,
    "explicacao": "O esôfago corre no **eixo** do corpo: massa submucosa parece espessamento no axial. **Água** ou gás ajuda.",
@@ -468,7 +468,7 @@
    "enunciado": "Massa submucosa do esôfago com cratera cheia de bário e anemia. O leiomioma fica menos provável porque:",
    "opcoes": [
     "Raramente ulcera",
-    "Nunca cresce",
+    "Cresce rápido",
     "Só ocorre no estômago",
     "É maligno",
     "Sempre calcifica"
@@ -517,7 +517,7 @@
     "30 a 60",
     "90 a 120",
     "150 a 180",
-    "Nenhum"
+    "210 a 240"
    ],
    "correta": 0,
    "explicacao": "**1 a 3%**. **Estômago** 60%, **delgado** 30%, reto 5%. Raro no esôfago, e pior que o gástrico.",
@@ -579,10 +579,10 @@
    "enunciado": "Nódulo de 15 mm da quarta camada, sem sintoma, biópsia sem resultado. O calendário da ESGE para controle é:",
    "opcoes": [
     "3 a 6 meses, depois 1 a 2 anos",
-    "Toda semana",
+    "Mensal por 1 ano",
     "3 meses, depois 5 em 5 anos",
     "Só se crescer",
-    "Nunca"
+    "Anual por 10 anos"
    ],
    "correta": 0,
    "explicacao": "**< 10 mm**: 3 a 6 meses e depois a cada **2 a 3 anos**. **10 a 20 mm**: a cada **1 a 2 anos**. Aumentou: **tecido**.",
@@ -595,7 +595,7 @@
     "B",
     "As duas",
     "Nenhuma",
-    "Só se há hérnia"
+    "B, se forem numerosas"
    ],
    "correta": 0,
    "explicacao": "**A**: ***Candida***: **fluconazol**. **B**: **acantose**. O **eixo** das placas, o **sintoma** e a imunidade separam.",

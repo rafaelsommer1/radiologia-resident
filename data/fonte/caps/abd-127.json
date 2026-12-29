@@ -102,7 +102,7 @@
     "Resposta parcial",
     "Segue estável",
     "Não avaliável",
-    "Resposta mista"
+    "Resposta mista, não classificável"
    ],
    "correta": 0,
    "explicacao": "Pelos alvos, seria **estável** (-10% da basal; +12,5% do nadir). **Lesão nova** inequívoca é **progressão**. Cuidado: foco **blástico** novo pode ser cicatrização (**flare**).",
@@ -180,7 +180,7 @@
     "É estável",
     "Ignora-se o PET",
     "É resposta",
-    "Só vale em 1 ano"
+    "Só conta se confirmado em 1 ano"
    ],
    "correta": 0,
    "explicacao": "**PET basal negativo** com positivo depois: **lesão nova**. Sem PET basal: só vale se a **TC** confirma. Inflamação e fratura também captam: corroborar.",
@@ -370,8 +370,8 @@
     "Não mensurável",
     "Alvo, pelo diâmetro",
     "Alvo, pelo volume",
-    "Ignorado",
-    "Linfonodo"
+    "Ignorado na avaliação",
+    "Linfonodo patológico"
    ],
    "correta": 0,
    "explicacao": "O **trombo** entra como **não-alvo**. O CHC **infiltrativo** de limites ruins também não serve de alvo. Trombo muda **BCLC** para **C**.",
@@ -395,8 +395,8 @@
    "opcoes": [
     "Citologia positiva",
     "Volume > 1 L",
-    "Febre",
-    "Nova TC em 1 semana",
+    "Febre persistente",
+    "Realce peritoneal difuso ausente",
     "Marcador em queda"
    ],
    "correta": 0,
@@ -493,9 +493,9 @@
    "enunciado": "Observe a US com contraste do rim após ablação. Em relação à TC, qual vantagem ela tem nesse seguimento?",
    "opcoes": [
     "Pode ser usada na insuficiência renal",
-    "Mede a filtração de cada rim",
-    "Mede a função do rim",
-    "Não depende do operador",
+    "Mede a filtração glomerular",
+    "Mede a função de cada rim",
+    "Dispensa contraste",
     "Vê também metástase no pulmão"
    ],
    "correta": 0,
@@ -541,7 +541,7 @@
     "Em soma separada",
     "Na soma dos alvos",
     "Ignoradas",
-    "Como cura",
+    "Contam como resposta parcial",
     "Só se passam de 30 mm"
    ],
    "correta": 0,

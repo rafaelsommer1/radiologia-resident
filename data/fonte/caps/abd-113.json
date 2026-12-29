@@ -61,8 +61,8 @@
     "Aspiração de ácido gástrico",
     "Pneumotórax pela sonda",
     "Enfisema lobar",
-    "Sequestro",
-    "Hérnia"
+    "Sequestro pulmonar infectado",
+    "Hérnia diafragmática adquirida"
    ],
    "correta": 0,
    "explicacao": "O gás passa pela **fístula distal**; o suco **ácido** volta pelo mesmo caminho e causa pneumonia química. Manter cabeceira **alta** e aspirar o coto. Não dar **bário**.",
@@ -79,10 +79,10 @@
    "enunciado": "Atresia do esôfago com abdome sem nenhum gás. Por que a correção costuma ser adiada?",
    "opcoes": [
     "Os cotos ficam distantes",
-    "Há infecção",
-    "O estômago é grande demais",
-    "O pulmão não expandiu",
-    "O bebê é prematuro sempre"
+    "Há refluxo ácido grave",
+    "O coto distal está perfurado",
+    "O arco aórtico é à direita",
+    "Há traqueomalácia grave"
    ],
    "correta": 0,
    "explicacao": "Sem **fístula distal** (tipo A), os cotos ficam **longe**. Faz-se **gastrostomia** e mede-se a distância. O estômago é **pequeno**. Ausência de gás também ocorre no tipo **B**.",
@@ -92,9 +92,9 @@
    "enunciado": "Recém-nascido com atresia do esôfago e hemivértebra. Antes da cirurgia, qual exame não pode faltar, pelo risco na anestesia?",
    "opcoes": [
     "Ecocardiograma",
-    "Cintilografia óssea",
-    "RM do joelho",
-    "Enema",
+    "Seriografia contrastada",
+    "RM do crânio",
+    "Enema opaco",
     "US de quadril"
    ],
    "correta": 0,
@@ -131,10 +131,10 @@
    "enunciado": "Recém-nascido vomita leite desde o 1º dia. O piloro está normal na US. Por que a estenose hipertrófica é pouco provável nessa idade?",
    "opcoes": [
     "O músculo engrossa depois",
-    "O músculo já some no parto",
+    "O músculo já regride no parto",
     "Ela só dá vômito bilioso",
     "Ela ocorre após 1 ano",
-    "Ela é sempre visível no feto"
+    "Ela só ocorre em prematuros"
    ],
    "correta": 0,
    "explicacao": "A estenose do **piloro** surge entre **2 e 8 semanas**: é **adquirida**. Critérios: músculo **≥ 3 mm** e canal **≥ 15 mm**. Vômito em jato, **sem bile**. Repetir a US se persistir.",
@@ -146,7 +146,7 @@
     "Falha de recanalização; isquemia",
     "Isquemia; falha de recanalização",
     "Infecção; trauma",
-    "Rotação; infecção",
+    "Defeito de rotação; infecção",
     "As duas por isquemia"
    ],
    "correta": 0,
@@ -179,8 +179,8 @@
     "1 em 3",
     "1 em 100",
     "1 em 1.000",
-    "9 em 10",
-    "Nenhuma"
+    "2 em 3",
+    "1 em 20"
    ],
    "correta": 0,
    "explicacao": "Cerca de **30%** têm **Down**. Somam-se **cardiopatia**, má rotação e pâncreas anular. Na atresia do **jejuno**, essa ligação é rara; pesquisar **fibrose cística** nos casos do íleo.",
@@ -191,9 +191,9 @@
    "opcoes": [
     "Avaliar rotação já",
     "Trocar a fórmula",
-    "Esperar 24 horas",
-    "Enema em 2 dias",
-    "Endoscopia"
+    "Observar por 24 horas",
+    "Enema opaco eletivo",
+    "pHmetria esofágica"
    ],
    "correta": 0,
    "explicacao": "Vômito **bilioso** é **volvo** até prova contrária. **Trânsito** ou **US** na hora. Radiografia **normal** não exclui. Se há instabilidade, vai direto à **cirurgia**.",
@@ -204,9 +204,9 @@
    "opcoes": [
     "Dorsal",
     "Ventral",
-    "Hepático",
-    "Pulmonar",
-    "Cloacal"
+    "Hepático cranial",
+    "Cístico",
+    "Ventral e dorsal"
    ],
    "correta": 0,
    "explicacao": "O **dorsal** forma parte alta da cabeça, colo, **corpo** e **cauda**. O **ventral**, cabeça inferior e **uncinado**. Resultado: diabetes por falta de **ilhotas**.",
@@ -219,7 +219,7 @@
     "Wirsung",
     "Colédoco",
     "Cístico",
-    "Luschka"
+    "Ducto acessório de Luschka"
    ],
    "correta": 0,
    "explicacao": "O **Santorini** é o trecho proximal do ducto **dorsal**, com saída na papila **menor**. No **divisum**, vira a via principal. A papila maior recebe **Wirsung** e colédoco.",
@@ -249,10 +249,10 @@
    "enunciado": "Pâncreas envolve a 2ª porção do duodeno. Na embriologia, a ponta do broto ventral ficou:",
    "opcoes": [
     "Presa ao duodeno",
-    "Dentro do fígado",
-    "No baço",
-    "No umbigo",
-    "No jejuno"
+    "Fundida ao broto dorsal",
+    "No hilo do baço",
+    "À frente do estômago",
+    "Atrás da veia porta"
    ],
    "correta": 0,
    "explicacao": "O broto **ventral** adere à parede e, ao **girar**, forma o anel. Dá **dupla bolha** no bebê ou pancreatite no adulto. Liga-se a **Down**. Não se corta: faz-se **desvio**.",
@@ -262,10 +262,10 @@
    "enunciado": "CPRE em paciente com pâncreas anular. Por que esperar também papila menor dominante, segundo Gromski (2019)?",
    "opcoes": [
     "Divisum em quase metade",
-    "Divisum em 1%",
-    "Divisum em todos",
-    "Divisum só em crianças",
-    "Sem relação"
+    "Divisum em menos de 5%",
+    "Divisum em 1 em 10",
+    "Divisum só no tipo infantil",
+    "Menos divisum que na população"
    ],
    "correta": 0,
    "explicacao": "Entre 46 pacientes com pâncreas **anular**, 21 (**45,7%**) tinham **divisum**, contra 5 a 10% na população. As duas falhas envolvem o broto **ventral**. Olhar a **colangio-RM** antes.",
@@ -302,9 +302,9 @@
    "opcoes": [
     "Má rotação",
     "Normal",
-    "Hérnia",
-    "Volvo do sigmoide",
-    "Atresia"
+    "Duodeno invertido, sem risco",
+    "Compressão pela artéria mesentérica",
+    "Atresia do jejuno"
    ],
    "correta": 0,
    "explicacao": "O normal fica à **esquerda** do pedículo **esquerdo**, na altura do **bulbo**. Alça cheia ou sonda podem empurrar a junção: conferir **lateral** e repetir. Posição alterada: **Ladd**.",
@@ -315,8 +315,8 @@
    "opcoes": [
     "Não",
     "Sim",
-    "Sim, após 1 ano",
-    "Sim, no menino",
+    "Sim, após 1 ano de vida",
+    "Sim, se o ceco não for visto",
     "Sim, com Doppler"
    ],
    "correta": 0,
@@ -348,9 +348,9 @@
    "opcoes": [
     "Cirurgia imediata",
     "Trânsito em 24 horas",
-    "Enema com ar",
-    "Jejum e observar",
-    "Antibiótico"
+    "Redução por enema com ar",
+    "Sonda e reavaliação em 12 h",
+    "Antibiótico e nova US"
    ],
    "correta": 0,
    "explicacao": "O **redemoinho** da veia e do mesentério em volta da **artéria** mesentérica é **volvo**. Horário. Sensível e muito específico. Cada **hora** conta para salvar o intestino.",
@@ -386,9 +386,9 @@
    "enunciado": "Antes de escolher US ou trânsito para suspeita de volvo, o que na radiografia prevê US ruim?",
    "opcoes": [
     "Alças alongadas com gás",
-    "Abdome sem gás",
+    "Ar no reto",
     "Sonda no estômago",
-    "Coluna normal",
+    "Alças pouco distendidas",
     "Bolha gástrica pequena"
    ],
    "correta": 0,
@@ -415,7 +415,7 @@
     "Pólipo juvenil do reto",
     "Hiperplasia nodular linfoide",
     "Fissura anal",
-    "Alergia à proteína do leite"
+    "Colite alérgica"
    ],
    "correta": 0,
    "explicacao": "O exame detecta **mucosa gástrica ectópica**. **Duplicação entérica**, hidronefrose, intussuscepção e lesões hiperêmicas podem captar. Falso-negativo: Meckel **sem** mucosa gástrica.",
@@ -446,8 +446,8 @@
    "opcoes": [
     "Sangramento; inflamação",
     "Inflamação; sangramento",
-    "Obstrução; câncer",
-    "Câncer; sangramento",
+    "Obstrução; carcinoide",
+    "Perfuração; sangramento",
     "As duas iguais"
    ],
    "correta": 0,
@@ -460,8 +460,8 @@
     "Maior",
     "Menor",
     "Igual",
-    "Nula",
-    "Desconhecida"
+    "Quase nula",
+    "Só maior se houver ascite"
    ],
    "correta": 0,
    "explicacao": "Na **onfalocele**, **40 a 60%** têm anomalia (trissomias 13, 18, **Beckwith-Wiedemann**). Curiosamente, a pequena, **sem fígado**, liga-se mais a **cromossomo**. Pedir eco e cariótipo.",
@@ -479,9 +479,9 @@
    "opcoes": [
     "Estado das alças",
     "Cariótipo",
-    "Coração",
+    "Presença de cardiopatia",
     "Tamanho do fígado",
-    "Peso da placenta"
+    "Idade gestacional ao diagnóstico"
    ],
    "correta": 0,
    "explicacao": "A **gastrosquise** não tem **membrana** e raramente tem síndrome. Alças **dilatadas** dentro do abdome sugerem **atresia**. Associa-se a mãe **jovem**. Alfafetoproteína materna alta.",
@@ -491,10 +491,10 @@
    "enunciado": "Menina com um só orifício no períneo. O septo que deveria dividir a cloaca falhou. O que rastrear já por US?",
    "opcoes": [
     "Hidronefrose e hidrocolpo",
-    "Baço acessório",
-    "Cálculo na vesícula",
-    "Cisto de tireoide",
-    "Displasia do quadril"
+    "Poliesplenia",
+    "Estenose do piloro",
+    "Atresia de vias biliares",
+    "Agenesia do pâncreas"
    ],
    "correta": 0,
    "explicacao": "O septo **urorretal** separa seio **urogenital** e reto. **Cloaca** persistente: um só orifício. **Hidrocolpo** comprime ureteres. Avaliar rins, **coluna** e medula ancorada.",

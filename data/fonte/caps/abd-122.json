@@ -23,7 +23,7 @@
     "Doença da mais alta",
     "Doença da mais baixa",
     "Diferença de sexo",
-    "Erro de medida"
+    "Erro de medida acima do aceito"
    ],
    "correta": 0,
    "explicacao": "O comprimento acompanha **altura**, idade, peso e **superfície**. **Sexo** não mudou. Em criança muito alta ou baixa, usar tabela por **altura**.",
@@ -33,10 +33,10 @@
    "enunciado": "Observe a TC com baço em faixas, feita após queda da escada. Antes de chamar de laceração, o que fazer?",
    "opcoes": [
     "Ver a fase portal",
-    "Operar",
-    "Transfundir",
+    "Indicar esplenectomia",
+    "Transfundir por precaução",
     "Arteriografia",
-    "Punção"
+    "Puncionar o baço"
    ],
    "correta": 0,
    "explicacao": "**Faixas** arteriais são normais e mais fortes com **injeção rápida** e na criança. Na **portal**, o baço fica uniforme. Protocolo de trauma infantil: em geral **uma fase portal**.",
@@ -53,9 +53,9 @@
    "enunciado": "Baço em faixas na fase arterial. Em qual situação o padrão fica mais marcado e dura mais?",
    "opcoes": [
     "Baixo débito cardíaco",
-    "Febre",
-    "Jejum",
-    "Exercício",
+    "Hiperfluxo portal",
+    "Febre alta",
+    "Hidratação rápida",
     "Hipertireoidismo"
    ],
    "correta": 0,
@@ -126,9 +126,9 @@
    "opcoes": [
     "Alguma função imune",
     "Produzir plaquetas",
-    "Evitar apendicite",
-    "Produzir insulina",
-    "Evitar anemia"
+    "Evitar litíase biliar",
+    "Compensar o hipotireoidismo",
+    "Evitar anemia ferropriva"
    ],
    "correta": 0,
    "explicacao": "**Esplenose**: implantes após ruptura. Podem dar função **parcial**, mas não protegem de **sepse** de forma segura: manter vacinas. Retirar só se causam sintomas.",
@@ -141,7 +141,7 @@
     "Biópsia a céu aberto",
     "Colonoscopia",
     "US sem Doppler",
-    "Radiografia"
+    "TC sem contraste"
    ],
    "correta": 0,
    "explicacao": "**Esplenose** capta hemácias **desnaturadas** e realça como baço. **Linfoma** capta **FDG** forte. Sem história de **trauma** ou cirurgia, repensar.",
@@ -184,10 +184,10 @@
    "enunciado": "Observe a TC com a ázigo larga. Criança com essa variante fará cirurgia de Glenn. Por que isso preocupa?",
    "opcoes": [
     "Quase todo sangue venoso irá ao pulmão",
-    "O arco da aorta é duplo nesses casos",
-    "Não existe veia cava superior",
-    "A aorta é dupla",
-    "O rim não drena"
+    "O arco aórtico é duplo",
+    "A veia cava superior é ausente",
+    "As artérias pulmonares são ausentes",
+    "O fígado não tem drenagem venosa"
    ],
    "correta": 0,
    "explicacao": "Com cava **interrompida**, o sangue de baixo sobe pela **ázigo** à cava superior: a cirurgia (**Kawashima**) leva quase tudo ao pulmão. Achado de **poliesplenia**.",
@@ -230,10 +230,10 @@
    "enunciado": "Menina de 3 anos sem baço chega com febre de 39 °C e bom aspecto. O que fazer antes dos exames voltarem?",
    "opcoes": [
     "Ceftriaxona",
-    "Antitérmico só",
-    "Sulfa por boca",
-    "Alta com retorno",
-    "Corticoide"
+    "Só antitérmico",
+    "Sulfa por via oral",
+    "Alta com retorno em 48 h",
+    "Corticoide venoso"
    ],
    "correta": 0,
    "explicacao": "**Sepse** por **pneumococo** mata em horas. Colher cultura e **tratar já**. Prevenção: **vacinas** (pneumo, meningo, hemófilo) e **penicilina** diária na infância.",
@@ -245,8 +245,8 @@
     "Dorsal",
     "Ventral",
     "Do cólon direito",
-    "Do reto",
-    "Do úraco"
+    "Do mesorreto",
+    "Do íleo terminal"
    ],
    "correta": 0,
    "explicacao": "O mesogástrio **dorsal** não se funde: faltam **gastroesplênico** e **esplenorrenal**. Liga-se a **prune belly** e volvo **gástrico**. Na mulher adulta, frouxidão pela **gravidez**.",
@@ -282,10 +282,10 @@
    "enunciado": "Baço errante achado por acaso em menino. A mãe pede para só observar. Que dado de Ganarin (2021) ajuda na conversa?",
    "opcoes": [
     "Mais da metade torceu",
-    "1% torceu",
-    "Nenhum torceu",
+    "Menos de 5% torceu",
+    "Nenhum torceu em 5 anos",
     "Todos tinham linfoma",
-    "Todos eram adultos"
+    "Todos os casos eram adultos"
    ],
    "correta": 0,
    "explicacao": "Entre 197 casos pediátricos, **56,3%** tiveram **torção**. Casos publicados superestimam, mas o risco é real: **fixar** de forma programada.",
@@ -297,8 +297,8 @@
     "Fixar por vídeo",
     "Retirar",
     "Fechar sem fixar",
-    "Embolizar",
-    "Drenar"
+    "Embolizar a artéria esplênica",
+    "Drenar a loja esplênica"
    ],
    "correta": 0,
    "explicacao": "**Esplenopexia** (tela ou bolsa no retroperitônio) preserva a **função**. Fechar sem fixar permite nova torção. Retirar só se **não** há vida.",
@@ -324,7 +324,7 @@
     "UTI pelo grau",
     "Cirurgia",
     "Arteriografia",
-    "Casa"
+    "Alta para casa"
    ],
    "correta": 0,
    "explicacao": "A **UTI** é para sinais vitais **anormais após** reanimar. O **grau** não define mais internação. Alta quando come, anda e tem dor **controlada**.",
@@ -361,8 +361,8 @@
    "opcoes": [
     "Primeiros 2 a 3 anos",
     "Só após 20 anos",
-    "Só no 1º dia",
-    "Só na puberdade",
+    "Só no 1º mês",
+    "Só na adolescência",
     "Igual para sempre, sem pico"
    ],
    "correta": 0,
@@ -400,9 +400,9 @@
    "opcoes": [
     "Preso no baço",
     "No peritônio",
-    "No intestino",
-    "No pulmão",
-    "Na urina"
+    "No intestino delgado",
+    "No retroperitônio",
+    "No tórax"
    ],
    "correta": 0,
    "explicacao": "**Sequestro**: queda **≥ 2 g/dL** com baço aumentado. Transfundir em **pequenos** volumes, pois o sangue **volta**. Repete em metade: discutir retirada.",
@@ -445,9 +445,9 @@
    "enunciado": "Adolescente com mononucleose há 2 semanas e baço de 15 cm quer voltar ao judô. A orientação é:",
    "opcoes": [
     "Esperar ao menos 3 a 4 semanas",
-    "Voltar já, usando cinta",
-    "Retirar o baço antes de lutar",
-    "Nunca mais lutar",
+    "Voltar já, com cinta",
+    "Esplenectomia antes de voltar",
+    "Afastamento definitivo da luta",
     "Voltar se sem febre"
    ],
    "correta": 0,
@@ -459,9 +459,9 @@
    "opcoes": [
     "rK39 para leishmania",
     "VDRL",
-    "Teste do suor",
+    "Sorologia para sífilis",
     "Antitransglutaminase",
-    "Dímero D"
+    "D-dímero"
    ],
    "correta": 0,
    "explicacao": "**Calazar**: febre longa, **pancitopenia**, baço **enorme**. Diferencial: **malária**, leucemia, esquistossomose. Imagem mostra nódulos em poucos. Medula confirma.",
@@ -500,7 +500,7 @@
     "PSA",
     "Calcitonina",
     "Beta-hCG",
-    "Troponina"
+    "LDH"
    ],
    "correta": 0,
    "explicacao": "O **epidermoide** produz **CA 19-9** e CEA, sem câncer. **> 5 cm** ou sintomas: cirurgia que **poupa** o baço. Pseudocisto: sem **epitélio**.",
@@ -519,8 +519,8 @@
     "Histologia da parede",
     "Cálcio na parede",
     "Tamanho do cisto",
-    "Sexo",
-    "Lado"
+    "Lobo acometido",
+    "Sexo da criança"
    ],
    "correta": 0,
    "explicacao": "Imagem **não separa** com segurança. **Epidermoide**: epitélio, parede com **trabéculas**. **Pseudocisto**: fibrose, mais **cálcio** e restos. Área rural: sorologia de **hidatidose**.",

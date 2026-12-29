@@ -258,7 +258,7 @@
     "Não; o limite é 0,1 °C",
     "Não; o limite é 0,5 °C",
     "Sim; o limite é 6 °C",
-    "Não; nenhum aumento é aceito"
+    "Não; o limite é zero"
    ],
    "correta": 0,
    "explicacao": "**Até 1,5 °C** é considerado **sem risco**. **4 °C por 5 minutos ou mais** é **potencialmente perigoso**. O tempo importa tanto quanto a elevação.",
@@ -323,7 +323,7 @@
     "Recomendar; reduz a ansiedade da mãe",
     "Aceitar se for no primeiro trimestre",
     "Aceitar se for com Doppler",
-    "Proibir qualquer US depois disso"
+    "Aceitar se o transdutor for de baixa frequência"
    ],
    "correta": 0,
    "explicacao": "**FDA, AIUM e ISUOG** desaconselham US **sem indicação médica**. Imagem de lembrança pode ser dada **durante** o exame clínico. Falta de achados em estúdio dá **falsa segurança**.",
@@ -431,10 +431,10 @@
    "enunciado": "Gestante recebeu gadolínio antes de saber da gravidez. Onde o agente pode ter ficado por mais tempo que na mãe?",
    "opcoes": [
     "No líquido amniótico",
-    "Nos ossos da mãe",
+    "No osso da mãe",
     "No leite materno",
     "Na bile do feto",
-    "Na pele da mãe"
+    "No ducto venoso"
    ],
    "correta": 0,
    "explicacao": "O feto **urina** o agente no **líquido** e o **engole** de novo: **recirculação**. Orienta-se a mãe: risco **baixo**, sem motivo para interromper. Uso só quando **essencial**.",
@@ -458,7 +458,7 @@
    "opcoes": [
     "Pela distância no tempo entre dois ciclos",
     "Pela altura das ondas em centímetros",
-    "Pela cor do traçado",
+    "Pelo brilho do traçado",
     "Pelo ângulo do cursor com a artéria",
     "Pela profundidade do coração"
    ],
@@ -512,8 +512,8 @@
     "Menos exposição e mais quadros por segundo",
     "Mais exposição e mais quadros por segundo",
     "Menos exposição e menos quadros por segundo",
-    "Só muda a cor na tela",
-    "Só muda o ângulo"
+    "Só melhora a saturação da cor",
+    "Só corrige o ângulo"
    ],
    "correta": 0,
    "explicacao": "**Caixa pequena** reduz **linhas de cor**: menos energia **total** e melhor **resolução temporal**. Atenção: caixa muito estreita pode **concentrar** energia; observar o **índice térmico**.",
