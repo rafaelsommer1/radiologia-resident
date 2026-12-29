@@ -44,6 +44,14 @@ sess = {}
 for f in glob.glob(os.path.join(NEURO, 'data', 'sessoes', '*.json')):
     s = ler(f)
     sess[s['data']] = s
+# Correções de texto feitas aqui sobre as sessões do Neurorradio (data -> trocas [campo, antes, depois], referências a somar).
+for data, t in ler(os.path.join(RAIZ, 'data', 'fonte', 'neuro_textos.json')).items():
+    s = sess[data]
+    for campo, antes, depois in t['trocas']:
+        assert s[campo].count(antes) == 1, (data, campo, antes)
+        s[campo] = s[campo].replace(antes, depois)
+    if t.get('referencias'):
+        s['referencias'] = '\n'.join([s.get('referencias') or ''] + t['referencias']).strip()
 for d in plano['dias']:
     s = sess.get(d['data'])
     if not s or d['tipo'] not in ('leitura', 'anatomia'):
@@ -59,12 +67,18 @@ for d in plano['dias']:
             c['referencias'].append(s['referencias'])
         c['figuras'] += s.get('figuras') or []
         c['links'] += s.get('links') or []
+# Alternativas revistas das questões do Neurorradio (id -> opcoes, correta, enunciado, explicacao).
+# Só valem enquanto o enunciado de origem for o mesmo da revisão ('base').
+ajustes = ler(os.path.join(RAIZ, 'data', 'fonte', 'neuro_ajustes.json'))
 for s in sess.values():
     for q in s.get('questoes') or []:
         n = q.get('cap')
         if not n:
             continue
         x = {k: v for k, v in q.items() if k not in ('data', 'cap')}
+        aj = ajustes.get(q['id'])
+        if aj and aj['base'] == q['enunciado']:
+            x.update({k: v for k, v in aj.items() if k != 'base'})
         x['id'] = f"neuro.{n}.{q['id']}"
         (cap('neuro', n)['flash'] if q.get('tipo') == 'flash' else cap('neuro', n)['questoes']).append(x)
 

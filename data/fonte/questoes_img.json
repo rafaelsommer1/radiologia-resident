@@ -8,12 +8,13 @@
   "estilo": "CBR",
   "enunciado": "Pela classificação de Bosniak versão 2019, cisto renal com **quatro ou mais septos finos e lisos**, sem nódulos, é classificado como:",
   "opcoes": [
+   "Bosniak I",
    "Bosniak II",
    "Bosniak IIF",
    "Bosniak III",
    "Bosniak IV"
   ],
-  "correta": 1,
+  "correta": 2,
   "explicacao": "Bosniak 2019: **IIF** inclui parede/septos lisos minimamente espessados (3 mm) **ou muitos (≥ 4) septos finos e lisos**. **III**: parede/septos espessos (≥ 4 mm) ou irregulares com protrusões ≤ 3 mm. **IV**: nódulo ≥ 4 mm de margem obtusa ou qualquer nódulo de margem aguda.",
   "novidade": "A versão 2019 incorporou a **RM** com critérios próprios e definiu tecnicamente “septo”, “nódulo” e “parede”, reduzindo a variabilidade entre leitores; cistos com septos ou parede apenas minimamente espessados (≤ 3 mm), antes classificados como III, passaram para IIF.",
   "ref": "Gore & Levine — Textbook of GI Radiology (rim e retroperitônio, complementar)"
@@ -27,12 +28,13 @@
   "estilo": "CBR",
   "enunciado": "Paciente cirrótico, observação hepática de **15 mm** com hiperrealce arterial não periférico e **washout não periférico**. Categoria LI-RADS v2018:",
   "opcoes": [
+   "LR-2",
    "LR-3",
    "LR-4",
    "LR-5",
    "LR-M"
   ],
-  "correta": 2,
+  "correta": 3,
   "explicacao": "LI-RADS v2018, observação de 10–19 mm com APHE não periférico: + **washout não periférico** ou **crescimento limiar** → **LR-5**; + apenas cápsula realçante → LR-4. Achados em alvo (realce periférico em anel, washout periférico) sugerem **LR-M**.",
   "novidade": "O **LI-RADS de resposta a tratamento (LR-TR)** foi atualizado em 2024 para incluir terapias locorregionais por radiação (TARE/SBRT), com nova categoria de viabilidade “nonprogressing” para lesões irradiadas.",
   "ref": "Gore & Levine — Textbook of GI Radiology, capítulo de fígado (CHC)"
@@ -46,12 +48,13 @@
   "estilo": "CBR",
   "enunciado": "Pancreatite aguda necrosante, **5 semanas** após o início, coleção heterogênea com componentes não líquidos e parede bem definida. Pela classificação de Atlanta revisada, o termo correto é:",
   "opcoes": [
-   "Coleção líquida peripancreática aguda",
-   "Pseudocisto",
+   "Pseudocisto pancreático",
+   "Necrose encapsulada",
    "Coleção necrótica aguda",
-   "Necrose encapsulada (walled-off necrosis)"
+   "Coleção líquida aguda",
+   "Abscesso pancreático"
   ],
-  "correta": 3,
+  "correta": 1,
   "explicacao": "Atlanta revisada (2012): **< 4 semanas** → coleção líquida peripancreática aguda (pancreatite intersticial) ou **coleção necrótica aguda** (necrosante). **≥ 4 semanas**, encapsuladas → **pseudocisto** (só líquido, pancreatite intersticial) ou **necrose encapsulada** (conteúdo não líquido, necrosante).",
   "novidade": "Diretriz do **ACG 2024**: TC com contraste **não** deve ser feita de rotina na admissão; reservar para dúvida diagnóstica ou falta de melhora clínica em 48–72 h, quando a necrose já é bem caracterizada.",
   "ref": "Gore & Levine — Textbook of GI Radiology, capítulo de pancreatite"
@@ -65,12 +68,13 @@
   "estilo": "CBR",
   "enunciado": "Jovem com queda sobre a mão espalmada, dor na tabaqueira anatômica e radiografias iniciais normais. Qual o próximo exame mais adequado?",
   "opcoes": [
-   "Repetir radiografia em 6 meses",
-   "RM do punho sem contraste",
+   "Ultrassom com Doppler",
    "Cintilografia óssea em 24 h",
-   "Ultrassom com Doppler"
+   "Nova radiografia em 6 semanas",
+   "RM do punho sem contraste",
+   "Artro-TC do punho"
   ],
-  "correta": 1,
+  "correta": 3,
   "explicacao": "A fratura do escafoide é oculta em até 20–25% das radiografias iniciais. O **polo proximal** tem irrigação retrógrada → maior risco de **necrose avascular** e pseudoartrose. A **RM** detecta fratura e edema ósseo precocemente.",
   "novidade": "Critérios de Adequação do **ACR** (trauma agudo de mão e punho): após radiografias negativas com suspeita de escafoide, **RM sem contraste** é o exame preferencial; TC é alternativa quando a RM não está disponível.",
   "ref": "Helms — Fundamentals of Skeletal Radiology, capítulo de trauma"
@@ -84,12 +88,13 @@
   "estilo": "CBR",
   "enunciado": "Pequena fratura-avulsão na margem **lateral** do platô tibial (fratura de Segond) está classicamente associada a:",
   "opcoes": [
+   "Lesão isolada do colateral medial",
+   "Lesão do ligamento cruzado posterior",
    "Lesão do ligamento cruzado anterior",
-   "Lesão do ligamento colateral medial isolada",
-   "Luxação patelar",
-   "Osteocondrite dissecante"
+   "Luxação lateral da patela",
+   "Avulsão do tendão patelar"
   ],
-  "correta": 0,
+  "correta": 2,
   "explicacao": "A **fratura de Segond** tem associação de 75–100% com **ruptura do LCA**, além de lesões meniscais. A Segond **reversa** (margem medial) associa-se a lesão do LCP.",
   "novidade": "A Segond hoje é entendida como avulsão do **ligamento anterolateral (LAL)**, descrito anatomicamente por Claes et al. em 2013; sua avaliação na RM tem relevância para cirurgiões que fazem tenodese extra-articular lateral junto da reconstrução do LCA.",
   "ref": "Helms — Fundamentals of Skeletal Radiology, capítulo de joelho"
@@ -103,12 +108,13 @@
   "estilo": "CBR",
   "enunciado": "Adolescente com dor no joelho. Lesão metafisária do fêmur distal, permeativa, com reação periosteal em **raios de sol** e **triângulo de Codman**. Diagnóstico mais provável:",
   "opcoes": [
-   "Osteossarcoma convencional",
    "Tumor de células gigantes",
-   "Encondroma",
-   "Defeito fibroso cortical"
+   "Condroblastoma",
+   "Cisto ósseo aneurismático",
+   "Osteomielite subaguda (Brodie)",
+   "Osteossarcoma convencional"
   ],
-  "correta": 0,
+  "correta": 4,
   "explicacao": "Padrão agressivo (zona de transição ampla, destruição permeativa, reação periosteal interrompida) na **metáfise ao redor do joelho** em adolescente = **osteossarcoma** até prova em contrário. O TCG é epífiso-metafisário, encosta no osso subcondral e ocorre após o fechamento da fise.",
   "novidade": "O **Bone-RADS** do ACR padronizou o manejo de lesões ósseas **incidentais** em TC e RM; lesões com padrão agressivo como esta não entram no algoritmo incidental e seguem direto para estadiamento com RM de todo o osso e biópsia em centro de referência.",
   "ref": "Helms — Fundamentals of Skeletal Radiology, capítulo de tumores ósseos"
@@ -123,11 +129,12 @@
   "enunciado": "Idosa de 87 anos, queda da própria altura, rebaixamento progressivo do nível de consciência. TC de crânio sem contraste (axial, janela óssea, sagital e coronal). Qual o diagnóstico mais provável?",
   "opcoes": [
    "Hematoma subdural agudo",
-   "Hematoma extradural (epidural) agudo",
    "Hemorragia subaracnóidea traumática",
+   "Contusão hemorrágica cortical",
+   "Hematoma extradural agudo",
    "Empiema subdural"
   ],
-  "correta": 1,
+  "correta": 3,
   "explicacao": "Coleção **biconvexa (lentiforme)**, hiperdensa, com efeito de massa e desvio da linha média. O hematoma extradural fica entre a tábua interna e a dura; por isso **não cruza suturas** (a dura está aderida a elas), mas pode cruzar a foice e o tentório. O subdural é em crescente, cruza suturas e não cruza a linha média.\n- Fonte típica: artéria meníngea média (fratura temporal); 10% venoso.\n- Áreas hipodensas dentro do hematoma (*swirl sign*) indicam sangramento ativo.",
   "novidade": "O **swirl sign** e a presença de hipodensidades no hematoma estão associados a expansão e pior desfecho; diretrizes da Brain Trauma Foundation (4ª ed.) mantêm a indicação cirúrgica para HED > 30 mL independentemente do Glasgow.",
   "ref": "Osborn — Encéfalo, cap. 2 (Efeitos primários do trauma no SNC)",
@@ -148,12 +155,13 @@
   "estilo": "CBR",
   "enunciado": "Homem de 43 anos com cefaleia súbita, “a pior da vida”, há 3 horas. TC sem contraste. Qual a causa mais provável deste achado e qual o próximo exame?",
   "opcoes": [
-   "Trauma; RM com SWI",
    "Aneurisma sacular rompido; angio-TC",
    "Angiopatia amiloide; RM com SWI",
-   "Trombose venosa cerebral; venografia por TC"
+   "Trauma leve não relatado; RM com SWI",
+   "Trombose venosa cerebral; venografia por TC",
+   "Vasoconstrição reversível; Doppler transcraniano"
   ],
-  "correta": 1,
+  "correta": 0,
   "explicacao": "Sangue hiperdenso nas **cisternas da base** (supra-selar, sylvianas) com dilatação dos cornos temporais (**hidrocefalia** incipiente). HSA espontânea com padrão basal → **aneurisma rompido** em ~80–85%. O próximo passo é a **angio-TC** (sensibilidade > 95% para aneurismas ≥ 3 mm); angiografia digital se negativa.\n- HSA perimesencefálica não aneurismática: sangue restrito à frente do mesencéfalo/ponte.\n- HSA de convexidade: pensar em SVCR (vasoconstrição reversível) ou angiopatia amiloide.",
   "novidade": "Diretriz AHA/ASA 2023 para HSA aneurismática: TC sem contraste feita **até 6 h** do início, lida por radiologista, praticamente exclui HSA em paciente neurologicamente íntegro. A **escala de Fisher modificada** é a recomendada para estimar risco de vasoespasmo.",
   "ref": "Osborn — Encéfalo, cap. 6 (Hemorragia subaracnóidea e aneurismas)",
@@ -175,11 +183,12 @@
   "enunciado": "Idoso em uso de anticoagulante, cefaleia após trauma leve. TC sem contraste (setas). Qual característica favorece hematoma **subdural** em vez de extradural?",
   "opcoes": [
    "Forma biconvexa limitada pelas suturas",
-   "Forma em crescente que cruza suturas",
-   "Associação obrigatória com fratura",
-   "Origem na artéria meníngea média"
+   "Origem na artéria meníngea média",
+   "Fratura temporal logo acima da coleção",
+   "Extensão pela linha média no vértex",
+   "Forma em crescente que cruza suturas"
   ],
-  "correta": 1,
+  "correta": 4,
   "explicacao": "Coleção em **crescente** na convexidade, acompanhando a curvatura do hemisfério. O subdural fica entre dura e aracnoide: **cruza suturas**, mas não cruza a foice/tentório. Origem em veias pontes (idosos, atrofia, anticoagulação).\n- Densidade evolui: agudo hiperdenso, subagudo isodenso (cuidado!), crônico hipodenso.",
   "novidade": "Três ensaios randomizados no NEJM (nov/2024: **EMBOLISE, MAGIC-MT e STEM**) mostraram que a **embolização da artéria meníngea média** reduz recorrência/progressão do hematoma subdural crônico. O radiologista passa a ser cobrado no planejamento e no controle.",
   "ref": "Osborn — Encéfalo, cap. 2 (Efeitos primários do trauma no SNC)",
@@ -200,12 +209,13 @@
   "estilo": "CBR",
   "enunciado": "Paciente com AVC isquêmico de grande vaso (oclusão de M1), 4 h do início, ASPECTS 4 na TC sem contraste. Segundo a evidência mais recente, qual a conduta?",
   "opcoes": [
-   "Contraindicar trombectomia por core extenso",
-   "Trombectomia mecânica pode ser indicada mesmo com core extenso",
-   "Somente trombólise endovenosa",
-   "Repetir TC em 24 h antes de decidir"
+   "Contraindicar a trombectomia pelo ASPECTS baixo",
+   "Fazer só trombólise endovenosa, sem trombectomia",
+   "Considerar a trombectomia, apesar do core extenso",
+   "Repetir a TC em 24 h antes de decidir",
+   "Tratar só se a perfusão mostrar core menor que 50 mL"
   ],
-  "correta": 1,
+  "correta": 2,
   "explicacao": "O **ASPECTS** avalia 10 regiões do território da ACM; cada área com hipodensidade/perda de diferenciação subtrai 1 ponto. Antes, ASPECTS < 6 era motivo para não tratar.",
   "novidade": "Ensaios de **core extenso** (RESCUE-Japan LIMIT 2022; SELECT2 e ANGEL-ASPECT 2023; TENSION e LASTE 2023–2024) mostraram benefício da trombectomia com ASPECTS 3–5 (e em alguns, até 0–2). A leitura do ASPECTS ficou ainda mais central no laudo.",
   "ref": "Osborn — Encéfalo, cap. 8 (Anatomia arterial e AVC)"
@@ -219,12 +229,13 @@
   "estilo": "CBR",
   "enunciado": "Sobre a revisão de 2024 dos critérios de McDonald para esclerose múltipla, assinale a correta:",
   "opcoes": [
-   "O nervo óptico passa a contar como 5ª topografia para disseminação no espaço",
-   "Lesões justacorticais deixaram de contar",
-   "A RM de medula foi excluída do diagnóstico",
-   "Bandas oligoclonais passaram a ser obrigatórias"
+   "As lesões justacorticais deixaram de contar para o espaço",
+   "O nervo óptico passou a contar como 5ª topografia",
+   "A RM de medula deixou de fazer parte do diagnóstico",
+   "As bandas oligoclonais passaram a ser obrigatórias",
+   "O sinal da veia central passou a ser obrigatório"
   ],
-  "correta": 0,
+  "correta": 1,
   "explicacao": "Topografias clássicas de disseminação no espaço: periventricular, cortical/justacortical, infratentorial e medula espinhal. Lesões típicas: ovoides, perpendiculares aos ventrículos (dedos de Dawson), em calos e na interface calososseptal.",
   "novidade": "Critérios de **McDonald 2024** (apresentados no ECTRIMS 2024, publicados em 2025): **nervo óptico** como 5ª região; **sinal da veia central** e **lesões com borda paramagnética** como biomarcadores de RM de apoio; possibilidade de diagnóstico em síndrome radiológica isolada com achados adicionais.",
   "ref": "Osborn — Encéfalo, cap. 15 (Doenças inflamatórias e desmielinizantes)"
@@ -239,11 +250,12 @@
   "enunciado": "Pela classificação da OMS de tumores do SNC (5ª ed., 2021), um astrocitoma difuso do adulto com mutação de IDH e necrose deve ser chamado de:",
   "opcoes": [
    "Glioblastoma IDH-mutante",
-   "Astrocitoma IDH-mutante, grau 4 da OMS",
-   "Glioblastoma secundário",
-   "Oligodendroglioma grau 3"
+   "Glioblastoma secundário grau 4",
+   "Astrocitoma anaplásico grau 3",
+   "Oligodendroglioma grau 3",
+   "Astrocitoma IDH-mutante grau 4"
   ],
-  "correta": 1,
+  "correta": 4,
   "explicacao": "Na OMS 2021 (CNS5), **glioblastoma é por definição IDH-selvagem**. Tumores IDH-mutantes com necrose/proliferação microvascular ou deleção homozigótica de CDKN2A/B são **astrocitoma IDH-mutante grau 4**. O oligodendroglioma exige IDH-mutante **e** codeleção 1p/19q.",
   "novidade": "Sinal de **T2-FLAIR mismatch** (T2 homogêneo com FLAIR hipointenso central e borda hiperintensa) é altamente específico para astrocitoma IDH-mutante sem codeleção 1p/19q, útil para o radiologista sugerir o subtipo molecular.",
   "ref": "Osborn — Encéfalo, cap. 17 (Astrocitomas)"
@@ -257,12 +269,13 @@
   "estilo": "CBR",
   "enunciado": "Mulher de 30 anos, dor torácica pleurítica à direita após queda. Radiografia PA de tórax. Qual o achado principal?",
   "opcoes": [
-   "Derrame pleural subpulmonar",
-   "Pneumotórax à direita com linha pleural visceral",
-   "Bolha enfisematosa gigante",
-   "Prega cutânea simulando pneumotórax"
+   "Derrame pleural subpulmonar à direita",
+   "Bolha enfisematosa no lobo superior",
+   "Pneumotórax com linha pleural visível",
+   "Prega cutânea que simula pneumotórax",
+   "Pneumomediastino com enfisema cervical"
   ],
-  "correta": 1,
+  "correta": 2,
   "explicacao": "Linha pleural visceral fina e nítida no hemitórax direito, **sem trama vascular lateral a ela**. Diferencial com **prega cutânea**: a prega costuma ultrapassar os limites do pulmão, é uma borda (interface) e não uma linha fina, e há vasos além dela.",
   "novidade": "**Diretriz de doença pleural da BTS (2023)**: no pneumotórax espontâneo primário, o manejo passa a priorizar **sintomas e preferência do paciente** sobre o tamanho; manejo conservador ambulatorial é opção válida mesmo em pneumotórax volumoso em paciente estável.",
   "ref": "Webb & Higgins — Thoracic Imaging, capítulo de doenças pleurais",
@@ -281,14 +294,15 @@
   "modalidade": "Radiografia AP no leito",
   "tipo": "mc",
   "estilo": "CBR",
-  "enunciado": "Paciente em UTI, ventilação mecânica, radiografia AP em decúbito dorsal. O achado circulado é conhecido como:",
+  "enunciado": "Paciente em UTI, ventilação mecânica, radiografia AP em decúbito dorsal. O aspecto do seio costofrênico circulado indica principalmente:",
   "opcoes": [
-   "Sinal da silhueta",
-   "Sinal do sulco profundo (deep sulcus sign)",
-   "Sinal do menisco",
-   "Sinal do diafragma contínuo"
+   "Pneumotórax com ar anterior e inferior",
+   "Derrame pleural livre em decúbito dorsal",
+   "Hiperinsuflação por auto-PEEP",
+   "Pneumoperitônio sob o diafragma",
+   "Enfisema subcutâneo da parede lateral"
   ],
-  "correta": 1,
+  "correta": 0,
   "explicacao": "Em decúbito dorsal, o ar pleural se acumula **anterior e inferiormente**: o seio costofrênico lateral fica anormalmente profundo e hipertransparente → **deep sulcus sign**. Outros sinais de pneumotórax em supino: hipertransparência do quadrante superior do abdome, borda cardíaca muito nítida, sinal do duplo diafragma.",
   "novidade": "Na UTI, o **ultrassom pulmonar** supera a radiografia em supino: ausência de deslizamento pleural + ausência de linhas B + **ponto pulmonar (lung point)**, que tem especificidade próxima de 100% para pneumotórax.",
   "ref": "Webb & Higgins — Thoracic Imaging, capítulo de radiologia em UTI",
@@ -307,14 +321,15 @@
   "modalidade": "Radiografia + angio-TC",
   "tipo": "mc",
   "estilo": "CBR",
-  "enunciado": "Paciente com dispneia súbita. Radiografia (círculo) e angio-TC de tórax (setas). A opacidade periférica em cunha com base pleural na radiografia é chamada de:",
+  "enunciado": "Paciente com dispneia súbita. Radiografia (círculo) e angio-TC de tórax (setas). A opacidade periférica em cunha com base pleural na radiografia corresponde a:",
   "opcoes": [
-   "Sinal de Westermark",
-   "Corcova de Hampton (Hampton hump)",
-   "Sinal de Fleischner",
-   "Sinal do halo"
+   "Atelectasia em banda",
+   "Derrame loculado na cissura",
+   "Metástase de base pleural",
+   "Infarto pulmonar",
+   "Pneumonia lobar"
   ],
-  "correta": 1,
+  "correta": 3,
   "explicacao": "**Hampton hump**: opacidade periférica, em cunha, de base pleural, que corresponde a **infarto pulmonar**. A angio-TC confirma: falha de enchimento arterial (seta azul) e consolidação periférica (setas vermelhas).\n- Westermark: oligoemia regional.\n- Fleischner: artéria pulmonar central dilatada.\n- Knuckle sign: interrupção abrupta da artéria.",
   "novidade": "Na angio-TC, **razão VD/VE > 1,0** indica disfunção de VD e deve constar do laudo (ESC 2019). Algoritmos **YEARS** e **YEARS adaptado à gestação** (NEJM 2019) reduzem o número de angio-TCs desnecessárias.",
   "ref": "Webb & Higgins — Thoracic Imaging, capítulo de embolia pulmonar",
@@ -336,11 +351,12 @@
   "enunciado": "Radiografia PA de tórax. Opacidade homogênea no hemitórax esquerdo com desvio do mediastino para a direita. Qual a interpretação correta?",
   "opcoes": [
    "Atelectasia total do pulmão esquerdo",
-   "Derrame pleural volumoso com efeito de massa",
-   "Pneumonectomia esquerda",
-   "Agenesia pulmonar"
+   "Pneumonectomia esquerda antiga",
+   "Agenesia do pulmão esquerdo",
+   "Consolidação de todo o pulmão esquerdo",
+   "Derrame pleural volumoso à esquerda"
   ],
-  "correta": 1,
+  "correta": 4,
   "explicacao": "Opacidade com **menisco** (curva de Damoiseau) e **desvio contralateral** do mediastino = derrame volumoso. Na atelectasia o desvio é **ipsilateral**. Hemitórax opaco **sem desvio**: pensar em derrame + atelectasia associados (ex.: neoplasia central obstrutiva) ou mediastino fixo.",
   "novidade": "**BTS 2023**: ultrassom torácico recomendado antes de toracocentese e na avaliação inicial do derrame unilateral; o US detecta septações e espessamento pleural que sugerem derrame complicado ou maligno.",
   "ref": "Webb & Higgins — Thoracic Imaging, capítulo de doenças pleurais",
@@ -361,10 +377,11 @@
   "estilo": "CBR",
   "enunciado": "Achado incidental em TC: nódulo sólido único de 7 mm em paciente de **baixo risco**, 50 anos. Pelas recomendações da Fleischner Society (2017), a conduta é:",
   "opcoes": [
-   "Nenhum seguimento",
-   "TC em 6–12 meses e considerar outra em 18–24 meses",
-   "PET-CT imediato",
-   "Biópsia percutânea"
+   "Nenhum seguimento, por ser de baixo risco",
+   "TC em 6 a 12 meses",
+   "TC em 3 meses, PET-CT ou biópsia",
+   "Biópsia percutânea guiada por TC",
+   "TC anual por 5 anos"
   ],
   "correta": 1,
   "explicacao": "Fleischner 2017 (nódulo sólido único, incidental, ≥ 35 anos): < 6 mm baixo risco → sem seguimento; **6–8 mm → TC em 6–12 meses**, depois considerar 18–24 meses; > 8 mm → considerar TC em 3 meses, PET-CT ou biópsia.",
@@ -380,12 +397,13 @@
   "estilo": "CBR",
   "enunciado": "Nódulo tireoidiano **sólido**, **hipoecoico**, mais largo que alto, margens lisas e sem focos ecogênicos, medindo **1,6 cm**. Pelo ACR TI-RADS, a conduta é:",
   "opcoes": [
-   "Nenhuma",
-   "Seguimento ultrassonográfico",
-   "PAAF",
-   "Cirurgia direta"
+   "Nenhuma punção ou seguimento",
+   "Seguimento em 1 ano",
+   "Seguimento em 6 meses",
+   "Punção aspirativa por agulha fina",
+   "Cirurgia sem punção prévia"
   ],
-  "correta": 2,
+  "correta": 3,
   "explicacao": "Pontos: sólido (2) + hipoecoico (2) + mais largo que alto (0) + margens lisas (0) + sem focos (0) = **4 pontos → TR4**. TR4: **PAAF se ≥ 1,5 cm**; seguimento se ≥ 1,0 cm.",
   "novidade": "O **léxico internacional de ultrassom de tireoide** (consenso multissociedades, 2023) e a proposta de um **TI-RADS internacional (I-TIRADS)** buscam reduzir as diferenças entre ACR, EU-TIRADS e K-TIRADS; vale saber os pontos de corte de cada um.",
   "ref": "Rumack — Tratado de Ultrassonografia Diagnóstica, capítulo de tireoide"
@@ -402,7 +420,8 @@
    "O-RADS 1",
    "O-RADS 2",
    "O-RADS 3",
-   "O-RADS 4"
+   "O-RADS 4",
+   "O-RADS 5"
   ],
   "correta": 1,
   "explicacao": "No O-RADS US v2022, **cisto simples < 10 cm** é **O-RADS 2** (quase certamente benigno), em qualquer fase. O-RADS 1 é reservado ao ovário normal/folículo ≤ 3 cm na pré-menopausa. Na pós-menopausa, cisto simples > 3 cm e < 10 cm: seguimento em 1 ano.",
@@ -418,12 +437,13 @@
   "estilo": "CBR",
   "enunciado": "Qual achado ultrassonográfico tem **maior valor preditivo positivo** para colecistite aguda calculosa?",
   "opcoes": [
-   "Espessamento parietal isolado",
-   "Cálculos + sinal de Murphy ultrassonográfico",
-   "Lama biliar",
-   "Líquido livre perihepático"
+   "Espessamento parietal acima de 3 mm isolado",
+   "Vesícula distendida com lama biliar",
+   "Cálculos com Murphy ultrassonográfico",
+   "Líquido pericolecístico sem cálculos",
+   "Hiperemia da parede no Doppler"
   ],
-  "correta": 1,
+  "correta": 2,
   "explicacao": "**Cálculos + Murphy ultrassonográfico** têm VPP > 90%. Espessamento parietal (> 3 mm) e líquido pericolecístico são inespecíficos (hepatopatia, ICC, hipoalbuminemia). Gás na parede = colecistite enfisematosa (diabéticos).",
   "novidade": "**Tokyo Guidelines 2018 (TG18)** continuam sendo a referência para diagnóstico e gravidade; a cintilografia hepatobiliar segue como exame mais sensível quando o US é duvidoso, e a RM é alternativa.",
   "ref": "Rumack — Tratado de Ultrassonografia Diagnóstica, capítulo de vesícula e vias biliares"
@@ -437,12 +457,13 @@
   "estilo": "CBR",
   "enunciado": "Na pesquisa de trombose venosa profunda de membro inferior, o critério diagnóstico **mais confiável** é:",
   "opcoes": [
-   "Ausência de fluxo ao Doppler colorido",
-   "Não compressibilidade completa da veia",
+   "Falta de fluxo no Doppler colorido",
    "Perda da fasicidade respiratória",
-   "Aumento do calibre venoso"
+   "Aumento do calibre da veia",
+   "Refluxo prolongado na manobra de Valsalva",
+   "Falta de compressão completa da veia"
   ],
-  "correta": 1,
+  "correta": 4,
   "explicacao": "A **não compressibilidade** venosa em modo B é o critério principal. Ausência de fasicidade sugere obstrução **proximal** (ilíaca/cava), não diagnóstico local.",
   "novidade": "Consenso da **Society of Radiologists in Ultrasound (2018)** recomenda **exame completo da perna** (coxa até panturrilha, com Doppler da femoral comum bilateral) em vez do exame de 2 pontos, para evitar repetição em 1 semana.",
   "ref": "Rumack — Tratado de Ultrassonografia Diagnóstica, capítulo de veias periféricas"
@@ -456,10 +477,11 @@
   "estilo": "CBR",
   "enunciado": "Homem de 56 anos, etilista, dor abdominal recorrente e esteatorreia. TC com contraste, cortes axiais e coronais. Qual o diagnóstico e qual achado associado merece atenção na região entre a cabeça do pâncreas e o duodeno?",
   "opcoes": [
-   "Pancreatite aguda edematosa; coleção peripancreática aguda",
-   "Pancreatite crônica calcificada; pancreatite do sulco (groove) com espessamento da parede duodenal",
-   "Adenocarcinoma de cabeça de pâncreas com metástases calcificadas",
-   "Neoplasia mucinosa papilar intraductal (IPMN) de ducto principal"
+   "Pancreatite aguda; coleção no sulco pancreatoduodenal",
+   "Pancreatite crônica; pancreatite do sulco",
+   "Adenocarcinoma da cabeça; invasão duodenal",
+   "IPMN de ducto principal; fístula para o duodeno",
+   "Pancreatite autoimune; estenose do colédoco distal"
   ],
   "correta": 1,
   "explicacao": "**Calcificações parenquimatosas e ductais difusas** são o achado mais específico de **pancreatite crônica** na TC (quase patognomônicas no contexto clínico), junto com atrofia e dilatação irregular do ducto pancreático principal.\n- A **pancreatite do sulco (groove)** acomete o sulco pancreatoduodenal: tecido em lâmina entre cabeça pancreática e duodeno, espessamento da parede duodenal e **cistos na parede do duodeno**, típica de homens etilistas.\n- Principal diagnóstico diferencial: adenocarcinoma de cabeça de pâncreas; o ducto colédoco costuma afilar suavemente na groove e de forma abrupta no câncer.",
