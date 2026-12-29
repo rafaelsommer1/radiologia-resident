@@ -102,7 +102,10 @@ tr.al{ @apply cursor-pointer hover:bg-base-200; }
 .lnk{ @apply text-primary underline bg-transparent border-0 p-0 cursor-pointer; font:inherit }
 .note{ @apply mt-2 text-center text-sm opacity-70; }
 #zoom{ @apply fixed inset-0 z-50 flex items-center justify-center bg-black/90 cursor-zoom-out; }
-#zoom img{ max-width:98vw; max-height:96vh }
+#zoom img{width:98vw;height:96vh;object-fit:contain}
+#zoomfig{width:98vw;height:96vh;padding:12px;border-radius:12px;background:#fff;color:#1b2329}
+#zoomfig svg{display:block;width:100%;height:100%}
+#zoom [hidden]{display:none}
 #zoom[hidden]{ display:none }
 .scroll{ @apply overflow-x-auto; }
 .resumo{ font-size:15.5px }
@@ -126,6 +129,7 @@ tr.al{ @apply cursor-pointer hover:bg-base-200; }
 .tabs button.on{ background:var(--color-primary); color:var(--color-primary-content); border-color:var(--color-primary) }
 .flash{ @apply flex min-h-44 flex-col justify-center text-center text-lg; }
 .flash .exp{ @apply text-left; }
+.fig{cursor:zoom-in;background:#fff;color:#1b2329;border-radius:12px;padding:8px}
 .fig svg{ @apply max-w-full; }
 .lk{ @apply block border-b border-base-300 py-3 no-underline hover:text-primary; color:inherit }
 .lk span{ @apply block; }
@@ -226,3 +230,5 @@ main .stat{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12p
 .sin textarea{ width:100%; margin-top:6px; padding:.6rem .75rem; border-radius:var(--radius-field); border:1px solid var(--color-base-300); background:var(--color-base-100); color:inherit; font:inherit }
 .sin select{ margin-top:6px }
 .flash .sin{ margin-inline:auto; text-align:left }
+/* fora de @layer: o DaisyUI põe .card figure em flex e espreme desenho e legenda lado a lado */
+.card figure{display:block}
