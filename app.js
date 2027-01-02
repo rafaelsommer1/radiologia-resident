@@ -35,6 +35,11 @@ function svgSeguro(src){
   s.removeAttribute('width');s.removeAttribute('height');s.setAttribute('style','width:100%;height:auto;max-height:420px');
   return new XMLSerializer().serializeToString(s)}catch(e){return ''}
 }
+function abreZoom(src,filtro){const i=$('#zoom img');$('#zoomfig').hidden=true;i.hidden=false;i.src=src;i.style.filter=filtro||'';$('#zoom').hidden=false}
+function abreZoomFig(fig){ // esquemas são SVG no próprio HTML: copia o desenho para a tela cheia
+ const s=fig.querySelector('svg');if(!s)return;
+ const c=s.cloneNode(true),z=$('#zoomfig');c.removeAttribute('style');z.replaceChildren(c);z.hidden=false;$('#zoom img').hidden=true;$('#zoom').hidden=false;
+}
 function urlSegura(u){try{const x=new URL(u);return x.protocol==='https:'?x.href:''}catch(e){return ''}}
 function imgSrc(im){return im&&im.src&&/^img\/[\w.-]+$/.test(im.src)?im.src:''}
 function pct(a,e){return a+e?Math.round(100*a/(a+e)):null}
@@ -272,7 +277,7 @@ function vCap(){
  else if(rota.aba==='refs')h+=`<div class="card resumo"><div class="kicker">Referências</div>${md(c.referencias)}</div>`;
  else if(rota.aba==='casos'){
   if(c.links.length)h+=`<div class="card"><div class="kicker">Casos reais para ver</div>${c.links.map(l=>{const u=urlSegura(l.url);return u?`<a class="lk" href="${esc(u)}" target="_blank" rel="noopener">🖼 ${esc(l.titulo)}<span class="mut">${l.nota?esc(l.nota)+', ':''}${esc(new URL(u).hostname.replace('www.',''))}</span></a>`:''}).join('')}</div>`;
-  if(c.figuras.length)h+=`<div class="card"><div class="kicker">Esquemas</div>${c.figuras.map(f=>`<figure style="margin:14px 0">${f.titulo?`<div style="font-weight:600;margin-bottom:6px">${esc(f.titulo)}</div>`:''}<div class="fig">${svgSeguro(f.svg||'')}</div>${f.legenda?`<figcaption class="mut" style="margin-top:6px">${md(f.legenda)}</figcaption>`:''}</figure>`).join('')}</div>`;
+  if(c.figuras.length)h+=`<div class="card"><div class="kicker">Esquemas</div>${c.figuras.map(f=>`<figure style="margin:14px 0">${f.titulo?`<div style="font-weight:600;margin-bottom:6px">${esc(f.titulo)}</div>`:''}<div class="fig" data-zoomfig="1" role="button" tabindex="0" aria-label="Ampliar esquema${f.titulo?': '+esc(f.titulo):''}">${svgSeguro(f.svg||'')}</div>${f.legenda?`<figcaption class="mut" style="margin-top:6px">${md(f.legenda)}</figcaption>`:''}</figure>`).join('')}</div>`;
  }else h+=vPratica(k,rota.aba==='flash'?'f':'q',c);
  return h;
 }
@@ -735,11 +740,12 @@ document.addEventListener('click',e=>{
  if(e.target.dataset&&e.target.dataset.semsenha){pularSenha=true;render();return}
  if(e.target.dataset&&e.target.dataset.senha){pularSenha=false;if(usuario.user_metadata)usuario={...usuario,user_metadata:{...usuario.user_metadata,rev_senha:false}};ir({v:'areas'});return}
  if(e.target.dataset&&e.target.dataset.modo){modoLogin=e.target.dataset.modo;render();return}
+ const fig=e.target.closest('[data-zoomfig]');if(fig){abreZoomFig(fig);return}
  const t=e.target.closest('button,img,tr.al');if(!t)return;
  const d=t.dataset;
  if(d.logout){sair();return}
- if(d.zoomsrc){const z=$('#zoom img');z.src=t.src;z.style.filter='';$('#zoom').hidden=false;return}
- if(d.zoom){const i=$('#qimg');if(i){const z=$('#zoom img');z.src=i.src;z.style.filter=i.style.filter;$('#zoom').hidden=false}return}
+ if(d.zoomsrc){abreZoom(t.src);return}
+ if(d.zoom){const i=$('#qimg');if(i)abreZoom(i.src,i.style.filter);return}
  if(d.inv){filtro.inv=!filtro.inv;aplicaFiltro();return}
  if(d.sin!==undefined){cliqueSin(d.sin,d);return}
  if(d.sim!==undefined){cliqueSim(d.sim,d);return}
@@ -761,7 +767,8 @@ document.addEventListener('click',e=>{
   a.resp[k]={i};const ok=i===q.correta;if(ok)a.certas++;salvar(q.id,ok,{i,...(a===rev?{rv:1}:{})});reaprender(a,q.id,ok?3:1);render();
  }
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#zoom').hidden=true});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#zoom').hidden=true;
+ else if((e.key==='Enter'||e.key===' ')&&e.target.dataset&&e.target.dataset.zoomfig){e.preventDefault();abreZoomFig(e.target)}});
 window.addEventListener('hashchange',()=>{const r=lerRota();if(hashDe(r)!==hashDe(rota)){rota=r;if(r.v==='revisao')rev=null;render()}});
 let modoLogin='senha';
 async function entrar(ev){
